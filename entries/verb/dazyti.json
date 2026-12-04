@@ -1,0 +1,93 @@
+{
+	"key": "verb/dazyti",
+	"id": "01a1db16-77ad-720d-a866-fc0aa18ca444",
+	"pos": "verb",
+	"baseForm": "dažýti",
+	"plain": "dažyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dažaũ",
+					"secondSingular": "dažaĩ",
+					"thirdSingular": "dãžo",
+					"firstPlural": "dãžome, dãžom",
+					"secondPlural": "dãžote, dãžot",
+					"thirdPlural": "dãžo"
+				},
+				"past": {
+					"firstSingular": "dažiaũ",
+					"secondSingular": "dažeĩ",
+					"thirdSingular": "dãžė",
+					"firstPlural": "dãžėme, dãžėm",
+					"secondPlural": "dãžėte, dãžėt",
+					"thirdPlural": "dãžė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dažýdavau",
+					"secondSingular": "dažýdavai",
+					"thirdSingular": "dažýdavo",
+					"firstPlural": "dažýdavome, dažýdavom",
+					"secondPlural": "dažýdavote, dažýdavot",
+					"thirdPlural": "dažýdavo"
+				},
+				"future": {
+					"firstSingular": "dažýsiu",
+					"secondSingular": "dažýsi",
+					"thirdSingular": "dažỹs",
+					"firstPlural": "dažýsime, dažýsim",
+					"secondPlural": "dažýsite, dažýsit",
+					"thirdPlural": "dažỹs"
+				},
+				"conditional": {
+					"firstSingular": "dažýčiau",
+					"secondSingular": "dažýtum, dažýtumei",
+					"thirdSingular": "dažýtų",
+					"firstPlural": "dažýtumėme, dažýtumėm, dažýtume",
+					"secondPlural": "dažýtumėte, dažýtumėt",
+					"thirdPlural": "dažýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dažýk, dažýki",
+					"secondPlural": "dažýkite, dažýkit",
+					"firstPlural": "dažýkime, dažýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

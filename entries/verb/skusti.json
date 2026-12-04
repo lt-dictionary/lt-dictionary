@@ -1,0 +1,93 @@
+{
+	"key": "verb/skusti",
+	"id": "01a1db16-77bc-765e-941f-f07e2a28e67a",
+	"pos": "verb",
+	"baseForm": "skùsti",
+	"plain": "skusti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skutù",
+					"secondSingular": "skutì",
+					"thirdSingular": "skùta",
+					"firstPlural": "skùtame, skùtam",
+					"secondPlural": "skùtate, skùtat",
+					"thirdPlural": "skùta"
+				},
+				"past": {
+					"firstSingular": "skutaũ",
+					"secondSingular": "skutaĩ",
+					"thirdSingular": "skùto",
+					"firstPlural": "skùtome, skùtom",
+					"secondPlural": "skùtote, skùtot",
+					"thirdPlural": "skùto"
+				},
+				"pastFrequent": {
+					"firstSingular": "skùsdavau",
+					"secondSingular": "skùsdavai",
+					"thirdSingular": "skùsdavo",
+					"firstPlural": "skùsdavome, skùsdavom",
+					"secondPlural": "skùsdavote, skùsdavot",
+					"thirdPlural": "skùsdavo"
+				},
+				"future": {
+					"firstSingular": "skùsiu",
+					"secondSingular": "skùsi",
+					"thirdSingular": "skùs",
+					"firstPlural": "skùsime, skùsim",
+					"secondPlural": "skùsite, skùsit",
+					"thirdPlural": "skùs"
+				},
+				"conditional": {
+					"firstSingular": "skùsčiau",
+					"secondSingular": "skùstum, skùstumei",
+					"thirdSingular": "skùstų",
+					"firstPlural": "skùstumėme, skùstumėm, skùstume",
+					"secondPlural": "skùstumėte, skùstumėt",
+					"thirdPlural": "skùstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skùsk, skùski",
+					"secondPlural": "skùskite, skùskit",
+					"firstPlural": "skùskime, skùskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

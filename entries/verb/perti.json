@@ -1,0 +1,93 @@
+{
+	"key": "verb/perti",
+	"id": "01a1db16-77c3-774a-8607-709c6272b40d",
+	"pos": "verb",
+	"baseForm": "pérti",
+	"plain": "perti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "periù",
+					"secondSingular": "perì",
+					"thirdSingular": "pẽria",
+					"firstPlural": "pẽriame, pẽriam",
+					"secondPlural": "pẽriate, pẽriat",
+					"thirdPlural": "pẽria"
+				},
+				"past": {
+					"firstSingular": "pė́riau",
+					"secondSingular": "pė́rei",
+					"thirdSingular": "pė́rė",
+					"firstPlural": "pė́rėme, pė́rėm",
+					"secondPlural": "pė́rėte, pė́rėt",
+					"thirdPlural": "pė́rė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pérdavau",
+					"secondSingular": "pérdavai",
+					"thirdSingular": "pérdavo",
+					"firstPlural": "pérdavome, pérdavom",
+					"secondPlural": "pérdavote, pérdavot",
+					"thirdPlural": "pérdavo"
+				},
+				"future": {
+					"firstSingular": "pérsiu",
+					"secondSingular": "pérsi",
+					"thirdSingular": "per̃s",
+					"firstPlural": "pérsime, pérsim",
+					"secondPlural": "pérsite, pérsit",
+					"thirdPlural": "per̃s"
+				},
+				"conditional": {
+					"firstSingular": "pérčiau",
+					"secondSingular": "pértum, pértumei",
+					"thirdSingular": "pértų",
+					"firstPlural": "pértumėme, pértumėm, pértume",
+					"secondPlural": "pértumėte, pértumėt",
+					"thirdPlural": "pértų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pérk, pérki",
+					"secondPlural": "pérkite, pérkit",
+					"firstPlural": "pérkime, pérkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

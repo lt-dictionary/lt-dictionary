@@ -1,0 +1,93 @@
+{
+	"key": "verb/giedoti",
+	"id": "01a1db16-77dc-71cb-ae10-2ce6fa9d5d77",
+	"pos": "verb",
+	"baseForm": "giedóti",
+	"plain": "giedoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gíedu",
+					"secondSingular": "gíedi",
+					"thirdSingular": "gíeda",
+					"firstPlural": "gíedame, gíedam",
+					"secondPlural": "gíedate, gíedat",
+					"thirdPlural": "gíeda"
+				},
+				"past": {
+					"firstSingular": "giedójau",
+					"secondSingular": "giedójai",
+					"thirdSingular": "giedójo",
+					"firstPlural": "giedójome, giedójom",
+					"secondPlural": "giedójote, giedójot",
+					"thirdPlural": "giedójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "giedódavau",
+					"secondSingular": "giedódavai",
+					"thirdSingular": "giedódavo",
+					"firstPlural": "giedódavome, giedódavom",
+					"secondPlural": "giedódavote, giedódavot",
+					"thirdPlural": "giedódavo"
+				},
+				"future": {
+					"firstSingular": "giedósiu",
+					"secondSingular": "giedósi",
+					"thirdSingular": "giedõs",
+					"firstPlural": "giedósime, giedósim",
+					"secondPlural": "giedósite, giedósit",
+					"thirdPlural": "giedõs"
+				},
+				"conditional": {
+					"firstSingular": "giedóčiau",
+					"secondSingular": "giedótum, giedótumei",
+					"thirdSingular": "giedótų",
+					"firstPlural": "giedótumėme, giedótumėm, giedótume",
+					"secondPlural": "giedótumėte, giedótumėt",
+					"thirdPlural": "giedótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "giedók, giedóki",
+					"secondPlural": "giedókite, giedókit",
+					"firstPlural": "giedókime, giedókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

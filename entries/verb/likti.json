@@ -1,0 +1,93 @@
+{
+	"key": "verb/likti",
+	"id": "01a1db16-77b5-75f9-b315-85029c83f85b",
+	"pos": "verb",
+	"baseForm": "lìkti",
+	"plain": "likti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "líeku",
+					"secondSingular": "líeki",
+					"thirdSingular": "líeka",
+					"firstPlural": "líekame, líekam",
+					"secondPlural": "líekate, líekat",
+					"thirdPlural": "líeka"
+				},
+				"past": {
+					"firstSingular": "likaũ",
+					"secondSingular": "likaĩ",
+					"thirdSingular": "lìko",
+					"firstPlural": "lìkome, lìkom",
+					"secondPlural": "lìkote, lìkot",
+					"thirdPlural": "lìko"
+				},
+				"pastFrequent": {
+					"firstSingular": "lìkdavau",
+					"secondSingular": "lìkdavai",
+					"thirdSingular": "lìkdavo",
+					"firstPlural": "lìkdavome, lìkdavom",
+					"secondPlural": "lìkdavote, lìkdavot",
+					"thirdPlural": "lìkdavo"
+				},
+				"future": {
+					"firstSingular": "lìksiu",
+					"secondSingular": "lìksi",
+					"thirdSingular": "lìks",
+					"firstPlural": "lìksime, lìksim",
+					"secondPlural": "lìksite, lìksit",
+					"thirdPlural": "lìks"
+				},
+				"conditional": {
+					"firstSingular": "lìkčiau",
+					"secondSingular": "lìktum, lìktumei",
+					"thirdSingular": "lìktų",
+					"firstPlural": "lìktumėme, lìktumėm, lìktume",
+					"secondPlural": "lìktumėte, lìktumėt",
+					"thirdPlural": "lìktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lìk, lìki",
+					"secondPlural": "lìkite, lìkit",
+					"firstPlural": "lìkime, lìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

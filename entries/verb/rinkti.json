@@ -1,0 +1,93 @@
+{
+	"key": "verb/rinkti",
+	"id": "01a1db16-77bc-765e-941f-b5998d0a5422",
+	"pos": "verb",
+	"baseForm": "riñkti",
+	"plain": "rinkti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "renkù",
+					"secondSingular": "renkì",
+					"thirdSingular": "reñka",
+					"firstPlural": "reñkame, reñkam",
+					"secondPlural": "reñkate, reñkat",
+					"thirdPlural": "reñka"
+				},
+				"past": {
+					"firstSingular": "rinkaũ",
+					"secondSingular": "rinkaĩ",
+					"thirdSingular": "riñko",
+					"firstPlural": "riñkome, riñkom",
+					"secondPlural": "riñkote, riñkot",
+					"thirdPlural": "riñko"
+				},
+				"pastFrequent": {
+					"firstSingular": "riñkdavau",
+					"secondSingular": "riñkdavai",
+					"thirdSingular": "riñkdavo",
+					"firstPlural": "riñkdavome, riñkdavom",
+					"secondPlural": "riñkdavote, riñkdavot",
+					"thirdPlural": "riñkdavo"
+				},
+				"future": {
+					"firstSingular": "riñksiu",
+					"secondSingular": "riñksi",
+					"thirdSingular": "riñks",
+					"firstPlural": "riñksime, riñksim",
+					"secondPlural": "riñksite, riñksit",
+					"thirdPlural": "riñks"
+				},
+				"conditional": {
+					"firstSingular": "riñkčiau",
+					"secondSingular": "riñktum, riñktumei",
+					"thirdSingular": "riñktų",
+					"firstPlural": "riñktumėme, riñktumėm, riñktume",
+					"secondPlural": "riñktumėte, riñktumėt",
+					"thirdPlural": "riñktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "riñk, riñki",
+					"secondPlural": "riñkite, riñkit",
+					"firstPlural": "riñkime, riñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

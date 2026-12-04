@@ -1,0 +1,93 @@
+{
+	"key": "verb/prakeliauti",
+	"id": "01a1db16-77b2-7695-90ae-7acf7d91c8c2",
+	"pos": "verb",
+	"baseForm": "prakeliáuti",
+	"plain": "prakeliauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prakeliáuju",
+					"secondSingular": "prakeliáuji",
+					"thirdSingular": "prakeliáuja",
+					"firstPlural": "prakeliáujame, prakeliáujam",
+					"secondPlural": "prakeliáujate, prakeliáujat",
+					"thirdPlural": "prakeliáuja"
+				},
+				"past": {
+					"firstSingular": "prakeliavaũ",
+					"secondSingular": "prakeliavaĩ",
+					"thirdSingular": "prakeliãvo",
+					"firstPlural": "prakeliãvome, prakeliãvom",
+					"secondPlural": "prakeliãvote, prakeliãvot",
+					"thirdPlural": "prakeliãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prakeliáudavau",
+					"secondSingular": "prakeliáudavai",
+					"thirdSingular": "prakeliáudavo",
+					"firstPlural": "prakeliáudavome, prakeliáudavom",
+					"secondPlural": "prakeliáudavote, prakeliáudavot",
+					"thirdPlural": "prakeliáudavo"
+				},
+				"future": {
+					"firstSingular": "prakeliáusiu",
+					"secondSingular": "prakeliáusi",
+					"thirdSingular": "prakeliaũs",
+					"firstPlural": "prakeliáusime, prakeliáusim",
+					"secondPlural": "prakeliáusite, prakeliáusit",
+					"thirdPlural": "prakeliaũs"
+				},
+				"conditional": {
+					"firstSingular": "prakeliáučiau",
+					"secondSingular": "prakeliáutum, prakeliáutumei",
+					"thirdSingular": "prakeliáutų",
+					"firstPlural": "prakeliáutumėme, prakeliáutumėm, prakeliáutume",
+					"secondPlural": "prakeliáutumėte, prakeliáutumėt",
+					"thirdPlural": "prakeliáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prakeliáuk, prakeliáuki",
+					"secondPlural": "prakeliáukite, prakeliáukit",
+					"firstPlural": "prakeliáukime, prakeliáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

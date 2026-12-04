@@ -1,0 +1,93 @@
+{
+	"key": "verb/atrasti",
+	"id": "01a1db16-77b2-7695-90ae-405adf421bf7",
+	"pos": "verb",
+	"baseForm": "atràsti",
+	"plain": "atrasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atrandù",
+					"secondSingular": "atrandì",
+					"thirdSingular": "atrañda",
+					"firstPlural": "atrañdame, atrañdam",
+					"secondPlural": "atrañdate, atrañdat",
+					"thirdPlural": "atrañda"
+				},
+				"past": {
+					"firstSingular": "atradaũ",
+					"secondSingular": "atradaĩ",
+					"thirdSingular": "atrãdo",
+					"firstPlural": "atrãdome, atrãdom",
+					"secondPlural": "atrãdote, atrãdot",
+					"thirdPlural": "atrãdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atràsdavau",
+					"secondSingular": "atràsdavai",
+					"thirdSingular": "atràsdavo",
+					"firstPlural": "atràsdavome, atràsdavom",
+					"secondPlural": "atràsdavote, atràsdavot",
+					"thirdPlural": "atràsdavo"
+				},
+				"future": {
+					"firstSingular": "atràsiu",
+					"secondSingular": "atràsi",
+					"thirdSingular": "atràs",
+					"firstPlural": "atràsime, atràsim",
+					"secondPlural": "atràsite, atràsit",
+					"thirdPlural": "atràs"
+				},
+				"conditional": {
+					"firstSingular": "atràsčiau",
+					"secondSingular": "atràstum, atràstumei",
+					"thirdSingular": "atràstų",
+					"firstPlural": "atràstumėme, atràstumėm, atràstume",
+					"secondPlural": "atràstumėte, atràstumėt",
+					"thirdPlural": "atràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atràsk, atràski",
+					"secondPlural": "atràskite, atràskit",
+					"firstPlural": "atràskime, atràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

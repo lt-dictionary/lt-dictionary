@@ -1,0 +1,93 @@
+{
+	"key": "verb/adyti",
+	"id": "01a1db16-77ba-74b9-b9e4-1ef3823c84ad",
+	"pos": "verb",
+	"baseForm": "adýti",
+	"plain": "adyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "adaũ",
+					"secondSingular": "adaĩ",
+					"thirdSingular": "ãdo",
+					"firstPlural": "ãdome, ãdom",
+					"secondPlural": "ãdote, ãdot",
+					"thirdPlural": "ãdo"
+				},
+				"past": {
+					"firstSingular": "adžiaũ",
+					"secondSingular": "adeĩ",
+					"thirdSingular": "ãdė",
+					"firstPlural": "ãdėme, ãdėm",
+					"secondPlural": "ãdėte, ãdėt",
+					"thirdPlural": "ãdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "adýdavau",
+					"secondSingular": "adýdavai",
+					"thirdSingular": "adýdavo",
+					"firstPlural": "adýdavome, adýdavom",
+					"secondPlural": "adýdavote, adýdavot",
+					"thirdPlural": "adýdavo"
+				},
+				"future": {
+					"firstSingular": "adýsiu",
+					"secondSingular": "adýsi",
+					"thirdSingular": "adỹs",
+					"firstPlural": "adýsime, adýsim",
+					"secondPlural": "adýsite, adýsit",
+					"thirdPlural": "adỹs"
+				},
+				"conditional": {
+					"firstSingular": "adýčiau",
+					"secondSingular": "adýtum, adýtumei",
+					"thirdSingular": "adýtų",
+					"firstPlural": "adýtumėme, adýtumėm, adýtume",
+					"secondPlural": "adýtumėte, adýtumėt",
+					"thirdPlural": "adýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "adýk, adýki",
+					"secondPlural": "adýkite, adýkit",
+					"firstPlural": "adýkime, adýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

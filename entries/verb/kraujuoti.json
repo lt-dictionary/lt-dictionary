@@ -1,0 +1,93 @@
+{
+	"key": "verb/kraujuoti",
+	"id": "01a1db16-77b9-715c-918c-e4336da9277a",
+	"pos": "verb",
+	"baseForm": "kraujúoti",
+	"plain": "kraujuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kraujúoju",
+					"secondSingular": "kraujúoji",
+					"thirdSingular": "kraujúoja",
+					"firstPlural": "kraujúojame, kraujúojam",
+					"secondPlural": "kraujúojate, kraujúojat",
+					"thirdPlural": "kraujúoja"
+				},
+				"past": {
+					"firstSingular": "kraujavaũ",
+					"secondSingular": "kraujavaĩ",
+					"thirdSingular": "kraujãvo",
+					"firstPlural": "kraujãvome, kraujãvom",
+					"secondPlural": "kraujãvote, kraujãvot",
+					"thirdPlural": "kraujãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kraujúodavau",
+					"secondSingular": "kraujúodavai",
+					"thirdSingular": "kraujúodavo",
+					"firstPlural": "kraujúodavome, kraujúodavom",
+					"secondPlural": "kraujúodavote, kraujúodavot",
+					"thirdPlural": "kraujúodavo"
+				},
+				"future": {
+					"firstSingular": "kraujúosiu",
+					"secondSingular": "kraujúosi",
+					"thirdSingular": "kraujuõs",
+					"firstPlural": "kraujúosime, kraujúosim",
+					"secondPlural": "kraujúosite, kraujúosit",
+					"thirdPlural": "kraujuõs"
+				},
+				"conditional": {
+					"firstSingular": "kraujúočiau",
+					"secondSingular": "kraujúotum, kraujúotumei",
+					"thirdSingular": "kraujúotų",
+					"firstPlural": "kraujúotumėme, kraujúotumėm, kraujúotume",
+					"secondPlural": "kraujúotumėte, kraujúotumėt",
+					"thirdPlural": "kraujúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kraujúok, kraujúoki",
+					"secondPlural": "kraujúokite, kraujúokit",
+					"firstPlural": "kraujúokime, kraujúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

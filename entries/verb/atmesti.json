@@ -1,0 +1,93 @@
+{
+	"key": "verb/atmesti",
+	"id": "01a1db16-77c2-75ce-bb65-289f83ef5853",
+	"pos": "verb",
+	"baseForm": "atmèsti",
+	"plain": "atmesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "àtmetu",
+					"secondSingular": "àtmeti",
+					"thirdSingular": "àtmeta",
+					"firstPlural": "àtmetame, àtmetam",
+					"secondPlural": "àtmetate, àtmetat",
+					"thirdPlural": "àtmeta"
+				},
+				"past": {
+					"firstSingular": "àtmečiau",
+					"secondSingular": "àtmetei",
+					"thirdSingular": "àtmetė",
+					"firstPlural": "àtmetėme, àtmetėm",
+					"secondPlural": "àtmetėte, àtmetėt",
+					"thirdPlural": "àtmetė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atmèsdavau",
+					"secondSingular": "atmèsdavai",
+					"thirdSingular": "atmèsdavo",
+					"firstPlural": "atmèsdavome, atmèsdavom",
+					"secondPlural": "atmèsdavote, atmèsdavot",
+					"thirdPlural": "atmèsdavo"
+				},
+				"future": {
+					"firstSingular": "atmèsiu",
+					"secondSingular": "atmèsi",
+					"thirdSingular": "atmès",
+					"firstPlural": "atmèsime, atmèsim",
+					"secondPlural": "atmèsite, atmèsit",
+					"thirdPlural": "atmès"
+				},
+				"conditional": {
+					"firstSingular": "atmèsčiau",
+					"secondSingular": "atmèstum, atmèstumei",
+					"thirdSingular": "atmèstų",
+					"firstPlural": "atmèstumėme, atmèstumėm, atmèstume",
+					"secondPlural": "atmèstumėte, atmèstumėt",
+					"thirdPlural": "atmèstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atmèsk, atmèski",
+					"secondPlural": "atmèskite, atmèskit",
+					"firstPlural": "atmèskime, atmèskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/vadovauti",
+	"id": "01a1db16-77d4-73b1-8fb9-ef98d427e1ec",
+	"pos": "verb",
+	"baseForm": "vadováuti",
+	"plain": "vadovauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vadováuju",
+					"secondSingular": "vadováuji",
+					"thirdSingular": "vadováuja",
+					"firstPlural": "vadováujame, vadováujam",
+					"secondPlural": "vadováujate, vadováujat",
+					"thirdPlural": "vadováuja"
+				},
+				"past": {
+					"firstSingular": "vadovavaũ",
+					"secondSingular": "vadovavaĩ",
+					"thirdSingular": "vadovãvo",
+					"firstPlural": "vadovãvome, vadovãvom",
+					"secondPlural": "vadovãvote, vadovãvot",
+					"thirdPlural": "vadovãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vadováudavau",
+					"secondSingular": "vadováudavai",
+					"thirdSingular": "vadováudavo",
+					"firstPlural": "vadováudavome, vadováudavom",
+					"secondPlural": "vadováudavote, vadováudavot",
+					"thirdPlural": "vadováudavo"
+				},
+				"future": {
+					"firstSingular": "vadováusiu",
+					"secondSingular": "vadováusi",
+					"thirdSingular": "vadovaũs",
+					"firstPlural": "vadováusime, vadováusim",
+					"secondPlural": "vadováusite, vadováusit",
+					"thirdPlural": "vadovaũs"
+				},
+				"conditional": {
+					"firstSingular": "vadováučiau",
+					"secondSingular": "vadováutum, vadováutumei",
+					"thirdSingular": "vadováutų",
+					"firstPlural": "vadováutumėme, vadováutumėm, vadováutume",
+					"secondPlural": "vadováutumėte, vadováutumėt",
+					"thirdPlural": "vadováutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vadováuk, vadováuki",
+					"secondPlural": "vadováukite, vadováukit",
+					"firstPlural": "vadováukime, vadováukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

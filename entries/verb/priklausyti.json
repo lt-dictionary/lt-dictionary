@@ -1,0 +1,93 @@
+{
+	"key": "verb/priklausyti",
+	"id": "01a1db16-77dd-7761-9378-7fa061cdea0f",
+	"pos": "verb",
+	"baseForm": "priklausýti",
+	"plain": "priklausyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prikláusau",
+					"secondSingular": "prikláusai",
+					"thirdSingular": "prikláuso",
+					"firstPlural": "prikláusome, prikláusom",
+					"secondPlural": "prikláusote, prikláusot",
+					"thirdPlural": "prikláuso"
+				},
+				"past": {
+					"firstSingular": "prikláusiau",
+					"secondSingular": "prikláusei",
+					"thirdSingular": "prikláusė",
+					"firstPlural": "prikláusėme, prikláusėm",
+					"secondPlural": "prikláusėte, prikláusėt",
+					"thirdPlural": "prikláusė"
+				},
+				"pastFrequent": {
+					"firstSingular": "priklausýdavau",
+					"secondSingular": "priklausýdavai",
+					"thirdSingular": "priklausýdavo",
+					"firstPlural": "priklausýdavome, priklausýdavom",
+					"secondPlural": "priklausýdavote, priklausýdavot",
+					"thirdPlural": "priklausýdavo"
+				},
+				"future": {
+					"firstSingular": "priklausýsiu",
+					"secondSingular": "priklausýsi",
+					"thirdSingular": "priklausỹs",
+					"firstPlural": "priklausýsime, priklausýsim",
+					"secondPlural": "priklausýsite, priklausýsit",
+					"thirdPlural": "priklausỹs"
+				},
+				"conditional": {
+					"firstSingular": "priklausýčiau",
+					"secondSingular": "priklausýtum, priklausýtumei",
+					"thirdSingular": "priklausýtų",
+					"firstPlural": "priklausýtumėme, priklausýtumėm, priklausýtume",
+					"secondPlural": "priklausýtumėte, priklausýtumėt",
+					"thirdPlural": "priklausýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "priklausýk, priklausýki",
+					"secondPlural": "priklausýkite, priklausýkit",
+					"firstPlural": "priklausýkime, priklausýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

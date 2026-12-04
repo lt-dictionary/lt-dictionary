@@ -1,0 +1,93 @@
+{
+	"key": "verb/koseti",
+	"id": "01a1db16-77c6-74a8-9c31-7722139a6165",
+	"pos": "verb",
+	"baseForm": "kósėti",
+	"plain": "kosėti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kósiu",
+					"secondSingular": "kósi",
+					"thirdSingular": "kósi",
+					"firstPlural": "kósime, kósim",
+					"secondPlural": "kósite, kósit",
+					"thirdPlural": "kósi"
+				},
+				"past": {
+					"firstSingular": "kósėjau",
+					"secondSingular": "kósėjai",
+					"thirdSingular": "kósėjo",
+					"firstPlural": "kósėjome, kósėjom",
+					"secondPlural": "kósėjote, kósėjot",
+					"thirdPlural": "kósėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kósėdavau",
+					"secondSingular": "kósėdavai",
+					"thirdSingular": "kósėdavo",
+					"firstPlural": "kósėdavome, kósėdavom",
+					"secondPlural": "kósėdavote, kósėdavot",
+					"thirdPlural": "kósėdavo"
+				},
+				"future": {
+					"firstSingular": "kósėsiu",
+					"secondSingular": "kósėsi",
+					"thirdSingular": "kósės",
+					"firstPlural": "kósėsime, kósėsim",
+					"secondPlural": "kósėsite, kósėsit",
+					"thirdPlural": "kósės"
+				},
+				"conditional": {
+					"firstSingular": "kósėčiau",
+					"secondSingular": "kósėtum, kósėtumei",
+					"thirdSingular": "kósėtų",
+					"firstPlural": "kósėtumėme, kósėtumėm, kósėtume",
+					"secondPlural": "kósėtumėte, kósėtumėt",
+					"thirdPlural": "kósėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kósėk, kósėki",
+					"secondPlural": "kósėkite, kósėkit",
+					"firstPlural": "kósėkime, kósėkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

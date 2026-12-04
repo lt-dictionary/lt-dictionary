@@ -1,0 +1,93 @@
+{
+	"key": "verb/pakuoti",
+	"id": "01a1db16-77db-750a-b96a-4450193bd093",
+	"pos": "verb",
+	"baseForm": "pakúoti",
+	"plain": "pakuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pakúoju",
+					"secondSingular": "pakúoji",
+					"thirdSingular": "pakúoja",
+					"firstPlural": "pakúojame, pakúojam",
+					"secondPlural": "pakúojate, pakúojat",
+					"thirdPlural": "pakúoja"
+				},
+				"past": {
+					"firstSingular": "pakavaũ",
+					"secondSingular": "pakavaĩ",
+					"thirdSingular": "pakãvo",
+					"firstPlural": "pakãvome, pakãvom",
+					"secondPlural": "pakãvote, pakãvot",
+					"thirdPlural": "pakãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pakúodavau",
+					"secondSingular": "pakúodavai",
+					"thirdSingular": "pakúodavo",
+					"firstPlural": "pakúodavome, pakúodavom",
+					"secondPlural": "pakúodavote, pakúodavot",
+					"thirdPlural": "pakúodavo"
+				},
+				"future": {
+					"firstSingular": "pakúosiu",
+					"secondSingular": "pakúosi",
+					"thirdSingular": "pakuõs",
+					"firstPlural": "pakúosime, pakúosim",
+					"secondPlural": "pakúosite, pakúosit",
+					"thirdPlural": "pakuõs"
+				},
+				"conditional": {
+					"firstSingular": "pakúočiau",
+					"secondSingular": "pakúotum, pakúotumei",
+					"thirdSingular": "pakúotų",
+					"firstPlural": "pakúotumėme, pakúotumėm, pakúotume",
+					"secondPlural": "pakúotumėte, pakúotumėt",
+					"thirdPlural": "pakúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pakúok, pakúoki",
+					"secondPlural": "pakúokite, pakúokit",
+					"firstPlural": "pakúokime, pakúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

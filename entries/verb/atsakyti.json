@@ -1,0 +1,93 @@
+{
+	"key": "verb/atsakyti",
+	"id": "019a7586-1c4b-77e4-97cf-440e5757830c",
+	"pos": "verb",
+	"baseForm": "atsakýti",
+	"plain": "atsakyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsakaũ",
+					"secondSingular": "atsakaĩ",
+					"thirdSingular": "atsãko",
+					"firstPlural": "atsãkome, atsãkom",
+					"secondPlural": "atsãkote, atsãkot",
+					"thirdPlural": "atsãko"
+				},
+				"past": {
+					"firstSingular": "atsakiaũ",
+					"secondSingular": "atsakeĩ",
+					"thirdSingular": "atsãkė",
+					"firstPlural": "atsãkėme, atsãkėm",
+					"secondPlural": "atsãkėte, atsãkėt",
+					"thirdPlural": "atsãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsakýdavau",
+					"secondSingular": "atsakýdavai",
+					"thirdSingular": "atsakýdavo",
+					"firstPlural": "atsakýdavome, atsakýdavom",
+					"secondPlural": "atsakýdavote, atsakýdavot",
+					"thirdPlural": "atsakýdavo"
+				},
+				"future": {
+					"firstSingular": "atsakýsiu",
+					"secondSingular": "atsakýsi",
+					"thirdSingular": "atsakỹs",
+					"firstPlural": "atsakýsime, atsakýsim",
+					"secondPlural": "atsakýsite, atsakýsit",
+					"thirdPlural": "atsakỹs"
+				},
+				"conditional": {
+					"firstSingular": "atsakýčiau",
+					"secondSingular": "atsakýtum, atsakýtumei",
+					"thirdSingular": "atsakýtų",
+					"firstPlural": "atsakýtumėme, atsakýtumėm, atsakýtume",
+					"secondPlural": "atsakýtumėte, atsakýtumėt",
+					"thirdPlural": "atsakýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsakýk, atsakýki",
+					"secondPlural": "atsakýkite, atsakýkit",
+					"firstPlural": "atsakýkime, atsakýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

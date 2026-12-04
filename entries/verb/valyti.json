@@ -1,0 +1,93 @@
+{
+	"key": "verb/valyti",
+	"id": "019a758c-aff9-7e9f-befb-d0eecd2bf5f6",
+	"pos": "verb",
+	"baseForm": "valýti",
+	"plain": "valyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valaũ",
+					"secondSingular": "valaĩ",
+					"thirdSingular": "vãlo",
+					"firstPlural": "vãlome, vãlom",
+					"secondPlural": "vãlote, vãlot",
+					"thirdPlural": "vãlo"
+				},
+				"past": {
+					"firstSingular": "valiaũ",
+					"secondSingular": "valeĩ",
+					"thirdSingular": "vãlė",
+					"firstPlural": "vãlėme, vãlėm",
+					"secondPlural": "vãlėte, vãlėt",
+					"thirdPlural": "vãlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "valýdavau",
+					"secondSingular": "valýdavai",
+					"thirdSingular": "valýdavo",
+					"firstPlural": "valýdavome, valýdavom",
+					"secondPlural": "valýdavote, valýdavot",
+					"thirdPlural": "valýdavo"
+				},
+				"future": {
+					"firstSingular": "valýsiu",
+					"secondSingular": "valýsi",
+					"thirdSingular": "valỹs",
+					"firstPlural": "valýsime, valýsim",
+					"secondPlural": "valýsite, valýsit",
+					"thirdPlural": "valỹs"
+				},
+				"conditional": {
+					"firstSingular": "valýčiau",
+					"secondSingular": "valýtum, valýtumei",
+					"thirdSingular": "valýtų",
+					"firstPlural": "valýtumėme, valýtumėm, valýtume",
+					"secondPlural": "valýtumėte, valýtumėt",
+					"thirdPlural": "valýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valýk, valýki",
+					"secondPlural": "valýkite, valýkit",
+					"firstPlural": "valýkime, valýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

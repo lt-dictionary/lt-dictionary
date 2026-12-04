@@ -1,0 +1,147 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/entry.schema.json",
+	"title": "One entry of the Lithuanian dictionary: a word or fixed phrase with its grammar and paradigm tables",
+	"type": "object",
+	"properties": {
+		"key": { "type": "string", "pattern": "^[a-z]+/[a-z0-9-]+$", "description": "<part of speech>/<slug>, also the file's path under entries/." },
+		"id": { "type": "string", "minLength": 1, "description": "A stable id that does not change when the entry is renamed." },
+		"pos": { "enum": ["noun", "verb", "adjective", "adverb", "participle", "pronoun", "preposition", "conjunction", "particle", "interjection"] },
+		"baseForm": { "type": "string", "minLength": 1, "description": "The dictionary form with stress marks." },
+		"plain": { "type": "string", "minLength": 1, "description": "The base form without stress marks, letter case kept." },
+		"facts": {
+			"type": "array",
+			"description": "Grammatical facts in display order. `key` names the fact: a gender, a participle type, reflexive, derivedFrom, an aspect, a pronoun type or governs.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"key": { "type": "string", "minLength": 1 },
+					"text": { "type": "string", "minLength": 1, "description": "For derivedFrom: the base form of the verb." },
+					"entry": { "$ref": "#/$defs/entryKey", "description": "For derivedFrom: the verb's entry, when the dictionary holds it." },
+					"cases": { "type": "array", "items": { "type": "string" }, "description": "For governs: the cases a preposition governs." }
+				},
+				"required": ["key"],
+				"additionalProperties": false
+			}
+		},
+		"tables": {
+			"type": "array",
+			"description": "Paradigm tables in display order.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"title": { "type": "string", "minLength": 1, "description": "declension, pronominal, comparative, superlative, conjugation or imperative." },
+					"titleText": { "type": ["string", "null"], "description": "The entry's own word that belongs in the title, such as a comparative's base form." },
+					"rows": { "type": "array", "items": { "type": "string" } },
+					"columns": { "type": "array", "items": { "type": "string" } },
+					"cells": {
+						"type": "object",
+						"description": "column -> row -> form. Several forms of one cell are separated by a comma, the main form first.",
+						"additionalProperties": { "type": "object", "additionalProperties": { "type": "string" } }
+					}
+				},
+				"required": ["title", "titleText", "rows", "columns", "cells"],
+				"additionalProperties": false
+			}
+		},
+		"participles": {
+			"type": "array",
+			"description": "For a verb: the participles derived from it that the dictionary holds.",
+			"items": {
+				"type": "object",
+				"properties": { "text": { "type": "string" }, "type": { "type": "string" }, "entry": { "$ref": "#/$defs/entryKey" } },
+				"required": ["text", "type", "entry"],
+				"additionalProperties": false
+			}
+		},
+		"idioms": {
+			"type": "array",
+			"description": "For a verb: the idioms it heads that the dictionary holds.",
+			"items": {
+				"type": "object",
+				"properties": { "text": { "type": "string" }, "entry": { "$ref": "#/$defs/entryKey" } },
+				"required": ["text", "entry"],
+				"additionalProperties": false
+			}
+		},
+		"categories": {
+			"type": "array",
+			"description": "The categories of lt-categories the entry is a member of, by scheme id and then by the category's position.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"id": { "type": "string" },
+					"scheme": { "type": "string" },
+					"position": { "type": "integer", "minimum": 1, "description": "The member's place in the category, from 1." }
+				},
+				"required": ["id", "scheme", "position"],
+				"additionalProperties": false
+			}
+		},
+		"translations": { "$ref": "#/$defs/translationLists", "description": "Not in the current release." },
+		"senses": {
+			"type": "array",
+			"description": "Not in the current release.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"text": { "type": "string" },
+					"translations": { "$ref": "#/$defs/translationTexts" },
+					"source": { "type": "object", "properties": { "name": { "type": "string" } }, "required": ["name"], "additionalProperties": false },
+					"case": { "type": "string" },
+					"examples": { "type": "array", "items": { "$ref": "#/$defs/example" } }
+				},
+				"required": ["text", "translations", "examples"],
+				"additionalProperties": false
+			}
+		},
+		"examples": { "type": "array", "items": { "$ref": "#/$defs/example" }, "description": "Not in the current release." },
+		"phrases": {
+			"type": "array",
+			"description": "Not in the current release.",
+			"items": { "type": "object", "properties": { "text": { "type": "string" } }, "required": ["text"], "additionalProperties": false }
+		},
+		"collocations": { "type": "array", "items": { "type": "string" }, "description": "Not in the current release." },
+		"synonyms": { "type": "array", "items": { "$ref": "#/$defs/related" }, "description": "Not in the current release." },
+		"antonyms": { "type": "array", "items": { "$ref": "#/$defs/related" }, "description": "Not in the current release." },
+		"attributions": {
+			"type": "array",
+			"description": "Not in the current release. The sources of the translations and senses.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"name": { "type": "string" },
+					"url": { "type": "string" },
+					"license": { "type": "string" },
+					"licenseUrl": { "type": "string" },
+					"page": { "type": "string" }
+				},
+				"required": ["name", "url"],
+				"additionalProperties": false
+			}
+		}
+	},
+	"required": ["key", "id", "pos", "baseForm", "plain", "facts", "tables", "participles", "idioms", "categories"],
+	"additionalProperties": false,
+	"$defs": {
+		"entryKey": { "type": "string", "pattern": "^[a-z]+/[a-z0-9-]+$" },
+		"translationLists": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
+		"translationTexts": { "type": "object", "additionalProperties": { "type": "string" } },
+		"example": {
+			"type": "object",
+			"properties": {
+				"label": { "type": "array", "items": { "type": "string" }, "description": "The paradigm cell the example illustrates." },
+				"text": { "type": "string" },
+				"translations": { "$ref": "#/$defs/translationTexts" }
+			},
+			"required": ["label", "text", "translations"],
+			"additionalProperties": false
+		},
+		"related": {
+			"type": "object",
+			"properties": { "text": { "type": "string" }, "entry": { "$ref": "#/$defs/entryKey" }, "translations": { "$ref": "#/$defs/translationLists" } },
+			"required": ["text", "translations"],
+			"additionalProperties": false
+		}
+	}
+}

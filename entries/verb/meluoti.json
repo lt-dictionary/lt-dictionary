@@ -1,0 +1,93 @@
+{
+	"key": "verb/meluoti",
+	"id": "01a1db16-77da-775e-895d-d999b322646f",
+	"pos": "verb",
+	"baseForm": "melúoti",
+	"plain": "meluoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "melúoju",
+					"secondSingular": "melúoji",
+					"thirdSingular": "melúoja",
+					"firstPlural": "melúojame, melúojam",
+					"secondPlural": "melúojate, melúojat",
+					"thirdPlural": "melúoja"
+				},
+				"past": {
+					"firstSingular": "melavaũ",
+					"secondSingular": "melavaĩ",
+					"thirdSingular": "melãvo",
+					"firstPlural": "melãvome, melãvom",
+					"secondPlural": "melãvote, melãvot",
+					"thirdPlural": "melãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "melúodavau",
+					"secondSingular": "melúodavai",
+					"thirdSingular": "melúodavo",
+					"firstPlural": "melúodavome, melúodavom",
+					"secondPlural": "melúodavote, melúodavot",
+					"thirdPlural": "melúodavo"
+				},
+				"future": {
+					"firstSingular": "melúosiu",
+					"secondSingular": "melúosi",
+					"thirdSingular": "meluõs",
+					"firstPlural": "melúosime, melúosim",
+					"secondPlural": "melúosite, melúosit",
+					"thirdPlural": "meluõs"
+				},
+				"conditional": {
+					"firstSingular": "melúočiau",
+					"secondSingular": "melúotum, melúotumei",
+					"thirdSingular": "melúotų",
+					"firstPlural": "melúotumėme, melúotumėm, melúotume",
+					"secondPlural": "melúotumėte, melúotumėt",
+					"thirdPlural": "melúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "melúok, melúoki",
+					"secondPlural": "melúokite, melúokit",
+					"firstPlural": "melúokime, melúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

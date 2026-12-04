@@ -1,0 +1,93 @@
+{
+	"key": "verb/barti",
+	"id": "01a1db16-77bc-765e-941f-fc678cebe98f",
+	"pos": "verb",
+	"baseForm": "bárti",
+	"plain": "barti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "barù",
+					"secondSingular": "barì",
+					"thirdSingular": "bãra",
+					"firstPlural": "bãrame, bãram",
+					"secondPlural": "bãrate, bãrat",
+					"thirdPlural": "bãra"
+				},
+				"past": {
+					"firstSingular": "bariaũ",
+					"secondSingular": "bareĩ",
+					"thirdSingular": "bãrė",
+					"firstPlural": "bãrėme, bãrėm",
+					"secondPlural": "bãrėte, bãrėt",
+					"thirdPlural": "bãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bárdavau",
+					"secondSingular": "bárdavai",
+					"thirdSingular": "bárdavo",
+					"firstPlural": "bárdavome, bárdavom",
+					"secondPlural": "bárdavote, bárdavot",
+					"thirdPlural": "bárdavo"
+				},
+				"future": {
+					"firstSingular": "bársiu",
+					"secondSingular": "bársi",
+					"thirdSingular": "bar̃s",
+					"firstPlural": "bársime, bársim",
+					"secondPlural": "bársite, bársit",
+					"thirdPlural": "bar̃s"
+				},
+				"conditional": {
+					"firstSingular": "bárčiau",
+					"secondSingular": "bártum, bártumei",
+					"thirdSingular": "bártų",
+					"firstPlural": "bártumėme, bártumėm, bártume",
+					"secondPlural": "bártumėte, bártumėt",
+					"thirdPlural": "bártų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bárk, bárki",
+					"secondPlural": "bárkite, bárkit",
+					"firstPlural": "bárkime, bárkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

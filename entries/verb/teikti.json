@@ -1,0 +1,93 @@
+{
+	"key": "verb/teikti",
+	"id": "01a1db16-77bb-76f8-b535-5ffa1c60480c",
+	"pos": "verb",
+	"baseForm": "teĩkti",
+	"plain": "teikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teikiù",
+					"secondSingular": "teikì",
+					"thirdSingular": "teĩkia",
+					"firstPlural": "teĩkiame, teĩkiam",
+					"secondPlural": "teĩkiate, teĩkiat",
+					"thirdPlural": "teĩkia"
+				},
+				"past": {
+					"firstSingular": "teikiaũ",
+					"secondSingular": "teikeĩ",
+					"thirdSingular": "teĩkė",
+					"firstPlural": "teĩkėme, teĩkėm",
+					"secondPlural": "teĩkėte, teĩkėt",
+					"thirdPlural": "teĩkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "teĩkdavau",
+					"secondSingular": "teĩkdavai",
+					"thirdSingular": "teĩkdavo",
+					"firstPlural": "teĩkdavome, teĩkdavom",
+					"secondPlural": "teĩkdavote, teĩkdavot",
+					"thirdPlural": "teĩkdavo"
+				},
+				"future": {
+					"firstSingular": "teĩksiu",
+					"secondSingular": "teĩksi",
+					"thirdSingular": "teĩks",
+					"firstPlural": "teĩksime, teĩksim",
+					"secondPlural": "teĩksite, teĩksit",
+					"thirdPlural": "teĩks"
+				},
+				"conditional": {
+					"firstSingular": "teĩkčiau",
+					"secondSingular": "teĩktum, teĩktumei",
+					"thirdSingular": "teĩktų",
+					"firstPlural": "teĩktumėme, teĩktumėm, teĩktume",
+					"secondPlural": "teĩktumėte, teĩktumėt",
+					"thirdPlural": "teĩktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teĩk, teĩki",
+					"secondPlural": "teĩkite, teĩkit",
+					"firstPlural": "teĩkime, teĩkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

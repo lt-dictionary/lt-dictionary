@@ -1,0 +1,93 @@
+{
+	"key": "verb/stoti",
+	"id": "01a1db16-77dc-71cb-ae11-acb45b6ca724",
+	"pos": "verb",
+	"baseForm": "stóti",
+	"plain": "stoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stóju",
+					"secondSingular": "stóji",
+					"thirdSingular": "stója",
+					"firstPlural": "stójame, stójam",
+					"secondPlural": "stójate, stójat",
+					"thirdPlural": "stója"
+				},
+				"past": {
+					"firstSingular": "stójau",
+					"secondSingular": "stójai",
+					"thirdSingular": "stójo",
+					"firstPlural": "stójome, stójom",
+					"secondPlural": "stójote, stójot",
+					"thirdPlural": "stójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "stódavau",
+					"secondSingular": "stódavai",
+					"thirdSingular": "stódavo",
+					"firstPlural": "stódavome, stódavom",
+					"secondPlural": "stódavote, stódavot",
+					"thirdPlural": "stódavo"
+				},
+				"future": {
+					"firstSingular": "stósiu",
+					"secondSingular": "stósi",
+					"thirdSingular": "stõs",
+					"firstPlural": "stósime, stósim",
+					"secondPlural": "stósite, stósit",
+					"thirdPlural": "stõs"
+				},
+				"conditional": {
+					"firstSingular": "stóčiau",
+					"secondSingular": "stótum, stótumei",
+					"thirdSingular": "stótų",
+					"firstPlural": "stótumėme, stótumėm, stótume",
+					"secondPlural": "stótumėte, stótumėt",
+					"thirdPlural": "stótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stók, stóki",
+					"secondPlural": "stókite, stókit",
+					"firstPlural": "stókime, stókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

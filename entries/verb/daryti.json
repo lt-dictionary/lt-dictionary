@@ -1,0 +1,93 @@
+{
+	"key": "verb/daryti",
+	"id": "019a7586-b23d-7917-8d9c-17d5dc851311",
+	"pos": "verb",
+	"baseForm": "darýti",
+	"plain": "daryti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "daraũ",
+					"secondSingular": "daraĩ",
+					"thirdSingular": "dãro",
+					"firstPlural": "dãrome, dãrom",
+					"secondPlural": "dãrote, dãrot",
+					"thirdPlural": "dãro"
+				},
+				"past": {
+					"firstSingular": "dariaũ",
+					"secondSingular": "dareĩ",
+					"thirdSingular": "dãrė",
+					"firstPlural": "dãrėme, dãrėm",
+					"secondPlural": "dãrėte, dãrėt",
+					"thirdPlural": "dãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "darýdavau",
+					"secondSingular": "darýdavai",
+					"thirdSingular": "darýdavo",
+					"firstPlural": "darýdavome, darýdavom",
+					"secondPlural": "darýdavote, darýdavot",
+					"thirdPlural": "darýdavo"
+				},
+				"future": {
+					"firstSingular": "darýsiu",
+					"secondSingular": "darýsi",
+					"thirdSingular": "darỹs",
+					"firstPlural": "darýsime, darýsim",
+					"secondPlural": "darýsite, darýsit",
+					"thirdPlural": "darỹs"
+				},
+				"conditional": {
+					"firstSingular": "darýčiau",
+					"secondSingular": "darýtum, darýtumei",
+					"thirdSingular": "darýtų",
+					"firstPlural": "darýtumėme, darýtumėm, darýtume",
+					"secondPlural": "darýtumėte, darýtumėt",
+					"thirdPlural": "darýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "darýk, darýki",
+					"secondPlural": "darýkite, darýkit",
+					"firstPlural": "darýkime, darýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/joti",
+	"id": "01a1db16-77bf-746d-a8bd-c974084268b4",
+	"pos": "verb",
+	"baseForm": "jóti",
+	"plain": "joti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jóju",
+					"secondSingular": "jóji",
+					"thirdSingular": "jója",
+					"firstPlural": "jójame, jójam",
+					"secondPlural": "jójate, jójat",
+					"thirdPlural": "jója"
+				},
+				"past": {
+					"firstSingular": "jójau",
+					"secondSingular": "jójai",
+					"thirdSingular": "jójo",
+					"firstPlural": "jójome, jójom",
+					"secondPlural": "jójote, jójot",
+					"thirdPlural": "jójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "jódavau",
+					"secondSingular": "jódavai",
+					"thirdSingular": "jódavo",
+					"firstPlural": "jódavome, jódavom",
+					"secondPlural": "jódavote, jódavot",
+					"thirdPlural": "jódavo"
+				},
+				"future": {
+					"firstSingular": "jósiu",
+					"secondSingular": "jósi",
+					"thirdSingular": "jõs",
+					"firstPlural": "jósime, jósim",
+					"secondPlural": "jósite, jósit",
+					"thirdPlural": "jõs"
+				},
+				"conditional": {
+					"firstSingular": "jóčiau",
+					"secondSingular": "jótum, jótumei",
+					"thirdSingular": "jótų",
+					"firstPlural": "jótumėme, jótumėm, jótume",
+					"secondPlural": "jótumėte, jótumėt",
+					"thirdPlural": "jótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jók, jóki",
+					"secondPlural": "jókite, jókit",
+					"firstPlural": "jókime, jókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

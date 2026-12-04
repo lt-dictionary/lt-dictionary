@@ -1,0 +1,93 @@
+{
+	"key": "verb/atlikti",
+	"id": "01a1db16-77d4-73b1-8fba-84d8cc128a21",
+	"pos": "verb",
+	"baseForm": "atlìkti",
+	"plain": "atlikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atliekù",
+					"secondSingular": "atliekì",
+					"thirdSingular": "atliẽka",
+					"firstPlural": "atliẽkame, atliẽkam",
+					"secondPlural": "atliẽkate, atliẽkat",
+					"thirdPlural": "atliẽka"
+				},
+				"past": {
+					"firstSingular": "atlikaũ",
+					"secondSingular": "atlikaĩ",
+					"thirdSingular": "atlìko",
+					"firstPlural": "atlìkome, atlìkom",
+					"secondPlural": "atlìkote, atlìkot",
+					"thirdPlural": "atlìko"
+				},
+				"pastFrequent": {
+					"firstSingular": "atlìkdavau",
+					"secondSingular": "atlìkdavai",
+					"thirdSingular": "atlìkdavo",
+					"firstPlural": "atlìkdavome, atlìkdavom",
+					"secondPlural": "atlìkdavote, atlìkdavot",
+					"thirdPlural": "atlìkdavo"
+				},
+				"future": {
+					"firstSingular": "atlìksiu",
+					"secondSingular": "atlìksi",
+					"thirdSingular": "atlìks",
+					"firstPlural": "atlìksime, atlìksim",
+					"secondPlural": "atlìksite, atlìksit",
+					"thirdPlural": "atlìks"
+				},
+				"conditional": {
+					"firstSingular": "atlìkčiau",
+					"secondSingular": "atlìktum, atlìktumei",
+					"thirdSingular": "atlìktų",
+					"firstPlural": "atlìktumėme, atlìktumėm, atlìktume",
+					"secondPlural": "atlìktumėte, atlìktumėt",
+					"thirdPlural": "atlìktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atlìk, atlìki",
+					"secondPlural": "atlìkite, atlìkit",
+					"firstPlural": "atlìkime, atlìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

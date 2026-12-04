@@ -1,0 +1,93 @@
+{
+	"key": "verb/netekti",
+	"id": "01a1db16-77d4-73b1-8fba-44ba167a4128",
+	"pos": "verb",
+	"baseForm": "netèkti",
+	"plain": "netekti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "netenkù",
+					"secondSingular": "netenkì",
+					"thirdSingular": "neteñka",
+					"firstPlural": "neteñkame, neteñkam",
+					"secondPlural": "neteñkate, neteñkat",
+					"thirdPlural": "neteñka"
+				},
+				"past": {
+					"firstSingular": "nẽtekau",
+					"secondSingular": "nẽtekai",
+					"thirdSingular": "nẽteko",
+					"firstPlural": "nẽtekome, nẽtekom",
+					"secondPlural": "nẽtekote, nẽtekot",
+					"thirdPlural": "nẽteko"
+				},
+				"pastFrequent": {
+					"firstSingular": "netèkdavau",
+					"secondSingular": "netèkdavai",
+					"thirdSingular": "netèkdavo",
+					"firstPlural": "netèkdavome, netèkdavom",
+					"secondPlural": "netèkdavote, netèkdavot",
+					"thirdPlural": "netèkdavo"
+				},
+				"future": {
+					"firstSingular": "netèksiu",
+					"secondSingular": "netèksi",
+					"thirdSingular": "netèks",
+					"firstPlural": "netèksime, netèksim",
+					"secondPlural": "netèksite, netèksit",
+					"thirdPlural": "netèks"
+				},
+				"conditional": {
+					"firstSingular": "netèkčiau",
+					"secondSingular": "netèktum, netèktumei",
+					"thirdSingular": "netèktų",
+					"firstPlural": "netèktumėme, netèktumėm, netèktume",
+					"secondPlural": "netèktumėte, netèktumėt",
+					"thirdPlural": "netèktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "netèk, netèki",
+					"secondPlural": "netèkite, netèkit",
+					"firstPlural": "netèkime, netèkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

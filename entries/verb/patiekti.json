@@ -1,0 +1,93 @@
+{
+	"key": "verb/patiekti",
+	"id": "01a1db16-77c8-7583-80fd-d7e86a7f5ea2",
+	"pos": "verb",
+	"baseForm": "patíekti",
+	"plain": "patiekti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patíekiu",
+					"secondSingular": "patíeki",
+					"thirdSingular": "patíekia",
+					"firstPlural": "patíekiame, patíekiam",
+					"secondPlural": "patíekiate, patíekiat",
+					"thirdPlural": "patíekia"
+				},
+				"past": {
+					"firstSingular": "patíekiau",
+					"secondSingular": "patíekei",
+					"thirdSingular": "patíekė",
+					"firstPlural": "patíekėme, patíekėm",
+					"secondPlural": "patíekėte, patíekėt",
+					"thirdPlural": "patíekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "patíekdavau",
+					"secondSingular": "patíekdavai",
+					"thirdSingular": "patíekdavo",
+					"firstPlural": "patíekdavome, patíekdavom",
+					"secondPlural": "patíekdavote, patíekdavot",
+					"thirdPlural": "patíekdavo"
+				},
+				"future": {
+					"firstSingular": "patíeksiu",
+					"secondSingular": "patíeksi",
+					"thirdSingular": "patíeks",
+					"firstPlural": "patíeksime, patíeksim",
+					"secondPlural": "patíeksite, patíeksit",
+					"thirdPlural": "patíeks"
+				},
+				"conditional": {
+					"firstSingular": "patíekčiau",
+					"secondSingular": "patíektum, patíektumei",
+					"thirdSingular": "patíektų",
+					"firstPlural": "patíektumėme, patíektumėm, patíektume",
+					"secondPlural": "patíektumėte, patíektumėt",
+					"thirdPlural": "patíektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patíek, patíeki",
+					"secondPlural": "patíekite, patíekit",
+					"firstPlural": "patíekime, patíekim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

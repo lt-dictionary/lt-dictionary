@@ -1,0 +1,93 @@
+{
+	"key": "verb/surasti",
+	"id": "01a1db16-77c6-74a8-9c31-2446fb3206d3",
+	"pos": "verb",
+	"baseForm": "suràsti",
+	"plain": "surasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "surandù",
+					"secondSingular": "surandì",
+					"thirdSingular": "surañda",
+					"firstPlural": "surañdame, surañdam",
+					"secondPlural": "surañdate, surañdat",
+					"thirdPlural": "surañda"
+				},
+				"past": {
+					"firstSingular": "suradaũ",
+					"secondSingular": "suradaĩ",
+					"thirdSingular": "surãdo",
+					"firstPlural": "surãdome, surãdom",
+					"secondPlural": "surãdote, surãdot",
+					"thirdPlural": "surãdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "suràsdavau",
+					"secondSingular": "suràsdavai",
+					"thirdSingular": "suràsdavo",
+					"firstPlural": "suràsdavome, suràsdavom",
+					"secondPlural": "suràsdavote, suràsdavot",
+					"thirdPlural": "suràsdavo"
+				},
+				"future": {
+					"firstSingular": "suràsiu",
+					"secondSingular": "suràsi",
+					"thirdSingular": "suràs",
+					"firstPlural": "suràsime, suràsim",
+					"secondPlural": "suràsite, suràsit",
+					"thirdPlural": "suràs"
+				},
+				"conditional": {
+					"firstSingular": "suràsčiau",
+					"secondSingular": "suràstum, suràstumei",
+					"thirdSingular": "suràstų",
+					"firstPlural": "suràstumėme, suràstumėm, suràstume",
+					"secondPlural": "suràstumėte, suràstumėt",
+					"thirdPlural": "suràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suràsk, suràski",
+					"secondPlural": "suràskite, suràskit",
+					"firstPlural": "suràskime, suràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

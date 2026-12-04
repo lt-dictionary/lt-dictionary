@@ -1,0 +1,93 @@
+{
+	"key": "verb/palikti",
+	"id": "01a1db16-77e5-71b7-a84b-c45c636c3d9d",
+	"pos": "verb",
+	"baseForm": "palìkti",
+	"plain": "palikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palíeku",
+					"secondSingular": "palíeki",
+					"thirdSingular": "palíeka",
+					"firstPlural": "palíekame, palíekam",
+					"secondPlural": "palíekate, palíekat",
+					"thirdPlural": "palíeka"
+				},
+				"past": {
+					"firstSingular": "palikaũ",
+					"secondSingular": "palikaĩ",
+					"thirdSingular": "palìko",
+					"firstPlural": "palìkome, palìkom",
+					"secondPlural": "palìkote, palìkot",
+					"thirdPlural": "palìko"
+				},
+				"pastFrequent": {
+					"firstSingular": "palìkdavau",
+					"secondSingular": "palìkdavai",
+					"thirdSingular": "palìkdavo",
+					"firstPlural": "palìkdavome, palìkdavom",
+					"secondPlural": "palìkdavote, palìkdavot",
+					"thirdPlural": "palìkdavo"
+				},
+				"future": {
+					"firstSingular": "palìksiu",
+					"secondSingular": "palìksi",
+					"thirdSingular": "palìks",
+					"firstPlural": "palìksime, palìksim",
+					"secondPlural": "palìksite, palìksit",
+					"thirdPlural": "palìks"
+				},
+				"conditional": {
+					"firstSingular": "palìkčiau",
+					"secondSingular": "palìktum, palìktumei",
+					"thirdSingular": "palìktų",
+					"firstPlural": "palìktumėme, palìktumėm, palìktume",
+					"secondPlural": "palìktumėte, palìktumėt",
+					"thirdPlural": "palìktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palìk, palìki",
+					"secondPlural": "palìkite, palìkit",
+					"firstPlural": "palìkime, palìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

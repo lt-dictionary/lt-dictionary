@@ -1,0 +1,93 @@
+{
+	"key": "verb/sprogti",
+	"id": "01a1db16-77d7-7531-9a81-104b8a55a064",
+	"pos": "verb",
+	"baseForm": "sprógti",
+	"plain": "sprogti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sprógstu",
+					"secondSingular": "sprógsti",
+					"thirdSingular": "sprógsta",
+					"firstPlural": "sprógstame, sprógstam",
+					"secondPlural": "sprógstate, sprógstat",
+					"thirdPlural": "sprógsta"
+				},
+				"past": {
+					"firstSingular": "sprógau",
+					"secondSingular": "sprógai",
+					"thirdSingular": "sprógo",
+					"firstPlural": "sprógome, sprógom",
+					"secondPlural": "sprógote, sprógot",
+					"thirdPlural": "sprógo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sprógdavau",
+					"secondSingular": "sprógdavai",
+					"thirdSingular": "sprógdavo",
+					"firstPlural": "sprógdavome, sprógdavom",
+					"secondPlural": "sprógdavote, sprógdavot",
+					"thirdPlural": "sprógdavo"
+				},
+				"future": {
+					"firstSingular": "sprógsiu",
+					"secondSingular": "sprógsi",
+					"thirdSingular": "sprógs",
+					"firstPlural": "sprógsime, sprógsim",
+					"secondPlural": "sprógsite, sprógsit",
+					"thirdPlural": "sprógs"
+				},
+				"conditional": {
+					"firstSingular": "sprógčiau",
+					"secondSingular": "sprógtum, sprógtumei",
+					"thirdSingular": "sprógtų",
+					"firstPlural": "sprógtumėme, sprógtumėm, sprógtume",
+					"secondPlural": "sprógtumėte, sprógtumėt",
+					"thirdPlural": "sprógtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sprók, spróki",
+					"secondPlural": "sprókite, sprókit",
+					"firstPlural": "sprókime, sprókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/teisti",
+	"id": "01a1db16-77a3-751a-9f42-de0fd103e348",
+	"pos": "verb",
+	"baseForm": "teĩsti",
+	"plain": "teisti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teisiù",
+					"secondSingular": "teisì",
+					"thirdSingular": "teĩsia",
+					"firstPlural": "teĩsiame, teĩsiam",
+					"secondPlural": "teĩsiate, teĩsiat",
+					"thirdPlural": "teĩsia"
+				},
+				"past": {
+					"firstSingular": "teisiaũ",
+					"secondSingular": "teiseĩ",
+					"thirdSingular": "teĩsė",
+					"firstPlural": "teĩsėme, teĩsėm",
+					"secondPlural": "teĩsėte, teĩsėt",
+					"thirdPlural": "teĩsė"
+				},
+				"pastFrequent": {
+					"firstSingular": "teĩsdavau",
+					"secondSingular": "teĩsdavai",
+					"thirdSingular": "teĩsdavo",
+					"firstPlural": "teĩsdavome, teĩsdavom",
+					"secondPlural": "teĩsdavote, teĩsdavot",
+					"thirdPlural": "teĩsdavo"
+				},
+				"future": {
+					"firstSingular": "teĩsiu",
+					"secondSingular": "teĩsi",
+					"thirdSingular": "teĩs",
+					"firstPlural": "teĩsime, teĩsim",
+					"secondPlural": "teĩsite, teĩsit",
+					"thirdPlural": "teĩs"
+				},
+				"conditional": {
+					"firstSingular": "teĩsčiau",
+					"secondSingular": "teĩstum, teĩstumei",
+					"thirdSingular": "teĩstų",
+					"firstPlural": "teĩstumėme, teĩstumėm, teĩstume",
+					"secondPlural": "teĩstumėte, teĩstumėt",
+					"thirdPlural": "teĩstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teĩsk, teĩski",
+					"secondPlural": "teĩskite, teĩskit",
+					"firstPlural": "teĩskime, teĩskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

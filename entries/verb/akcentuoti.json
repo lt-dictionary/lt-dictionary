@@ -1,0 +1,93 @@
+{
+	"key": "verb/akcentuoti",
+	"id": "01a1db16-77d6-75af-84ac-ecc696741535",
+	"pos": "verb",
+	"baseForm": "akcentúoti",
+	"plain": "akcentuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "akcentúoju",
+					"secondSingular": "akcentúoji",
+					"thirdSingular": "akcentúoja",
+					"firstPlural": "akcentúojame, akcentúojam",
+					"secondPlural": "akcentúojate, akcentúojat",
+					"thirdPlural": "akcentúoja"
+				},
+				"past": {
+					"firstSingular": "akcentavaũ",
+					"secondSingular": "akcentavaĩ",
+					"thirdSingular": "akcentãvo",
+					"firstPlural": "akcentãvome, akcentãvom",
+					"secondPlural": "akcentãvote, akcentãvot",
+					"thirdPlural": "akcentãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "akcentúodavau",
+					"secondSingular": "akcentúodavai",
+					"thirdSingular": "akcentúodavo",
+					"firstPlural": "akcentúodavome, akcentúodavom",
+					"secondPlural": "akcentúodavote, akcentúodavot",
+					"thirdPlural": "akcentúodavo"
+				},
+				"future": {
+					"firstSingular": "akcentúosiu",
+					"secondSingular": "akcentúosi",
+					"thirdSingular": "akcentuõs",
+					"firstPlural": "akcentúosime, akcentúosim",
+					"secondPlural": "akcentúosite, akcentúosit",
+					"thirdPlural": "akcentuõs"
+				},
+				"conditional": {
+					"firstSingular": "akcentúočiau",
+					"secondSingular": "akcentúotum, akcentúotumei",
+					"thirdSingular": "akcentúotų",
+					"firstPlural": "akcentúotumėme, akcentúotumėm, akcentúotume",
+					"secondPlural": "akcentúotumėte, akcentúotumėt",
+					"thirdPlural": "akcentúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "akcentúok, akcentúoki",
+					"secondPlural": "akcentúokite, akcentúokit",
+					"firstPlural": "akcentúokime, akcentúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

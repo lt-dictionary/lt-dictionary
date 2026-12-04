@@ -1,0 +1,93 @@
+{
+	"key": "verb/mesti",
+	"id": "01a1db16-77a2-7347-acad-83752a57327b",
+	"pos": "verb",
+	"baseForm": "mèsti",
+	"plain": "mesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "metù",
+					"secondSingular": "metì",
+					"thirdSingular": "mẽta",
+					"firstPlural": "mẽtame, mẽtam",
+					"secondPlural": "mẽtate, mẽtat",
+					"thirdPlural": "mẽta"
+				},
+				"past": {
+					"firstSingular": "mečiaũ",
+					"secondSingular": "meteĩ",
+					"thirdSingular": "mẽtė",
+					"firstPlural": "mẽtėme, mẽtėm",
+					"secondPlural": "mẽtėte, mẽtėt",
+					"thirdPlural": "mẽtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mèsdavau",
+					"secondSingular": "mèsdavai",
+					"thirdSingular": "mèsdavo",
+					"firstPlural": "mèsdavome, mèsdavom",
+					"secondPlural": "mèsdavote, mèsdavot",
+					"thirdPlural": "mèsdavo"
+				},
+				"future": {
+					"firstSingular": "mèsiu",
+					"secondSingular": "mèsi",
+					"thirdSingular": "mès",
+					"firstPlural": "mèsime, mèsim",
+					"secondPlural": "mèsite, mèsit",
+					"thirdPlural": "mès"
+				},
+				"conditional": {
+					"firstSingular": "mèsčiau",
+					"secondSingular": "mèstum, mèstumei",
+					"thirdSingular": "mèstų",
+					"firstPlural": "mèstumėme, mèstumėm, mèstume",
+					"secondPlural": "mèstumėte, mèstumėt",
+					"thirdPlural": "mèstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mèsk, mèski",
+					"secondPlural": "mèskite, mèskit",
+					"firstPlural": "mèskime, mèskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

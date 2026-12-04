@@ -1,0 +1,93 @@
+{
+	"key": "verb/krauti",
+	"id": "01a1db16-77dd-7761-9379-be1e19b245b7",
+	"pos": "verb",
+	"baseForm": "kráuti",
+	"plain": "krauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kráunu",
+					"secondSingular": "kráuni",
+					"thirdSingular": "kráuna",
+					"firstPlural": "kráuname, kráunam",
+					"secondPlural": "kráunate, kráunat",
+					"thirdPlural": "kráuna"
+				},
+				"past": {
+					"firstSingular": "kroviaũ",
+					"secondSingular": "kroveĩ",
+					"thirdSingular": "krõvė",
+					"firstPlural": "krõvėme, krõvėm",
+					"secondPlural": "krõvėte, krõvėt",
+					"thirdPlural": "krõvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kráudavau",
+					"secondSingular": "kráudavai",
+					"thirdSingular": "kráudavo",
+					"firstPlural": "kráudavome, kráudavom",
+					"secondPlural": "kráudavote, kráudavot",
+					"thirdPlural": "kráudavo"
+				},
+				"future": {
+					"firstSingular": "kráusiu",
+					"secondSingular": "kráusi",
+					"thirdSingular": "kraũs",
+					"firstPlural": "kráusime, kráusim",
+					"secondPlural": "kráusite, kráusit",
+					"thirdPlural": "kraũs"
+				},
+				"conditional": {
+					"firstSingular": "kráučiau",
+					"secondSingular": "kráutum, kráutumei",
+					"thirdSingular": "kráutų",
+					"firstPlural": "kráutumėme, kráutumėm, kráutume",
+					"secondPlural": "kráutumėte, kráutumėt",
+					"thirdPlural": "kráutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kráuk, kráuki",
+					"secondPlural": "kráukite, kráukit",
+					"firstPlural": "kráukime, kráukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

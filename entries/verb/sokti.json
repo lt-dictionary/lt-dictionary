@@ -1,0 +1,93 @@
+{
+	"key": "verb/sokti",
+	"id": "01a1db16-77af-73c8-b65b-861a567a59a1",
+	"pos": "verb",
+	"baseForm": "šókti",
+	"plain": "šokti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šóku",
+					"secondSingular": "šóki",
+					"thirdSingular": "šóka",
+					"firstPlural": "šókame, šókam",
+					"secondPlural": "šókate, šókat",
+					"thirdPlural": "šóka"
+				},
+				"past": {
+					"firstSingular": "šókau",
+					"secondSingular": "šókai",
+					"thirdSingular": "šóko",
+					"firstPlural": "šókome, šókom",
+					"secondPlural": "šókote, šókot",
+					"thirdPlural": "šóko"
+				},
+				"pastFrequent": {
+					"firstSingular": "šókdavau",
+					"secondSingular": "šókdavai",
+					"thirdSingular": "šókdavo",
+					"firstPlural": "šókdavome, šókdavom",
+					"secondPlural": "šókdavote, šókdavot",
+					"thirdPlural": "šókdavo"
+				},
+				"future": {
+					"firstSingular": "šóksiu",
+					"secondSingular": "šóksi",
+					"thirdSingular": "šóks",
+					"firstPlural": "šóksime, šóksim",
+					"secondPlural": "šóksite, šóksit",
+					"thirdPlural": "šóks"
+				},
+				"conditional": {
+					"firstSingular": "šókčiau",
+					"secondSingular": "šóktum, šóktumei",
+					"thirdSingular": "šóktų",
+					"firstPlural": "šóktumėme, šóktumėm, šóktume",
+					"secondPlural": "šóktumėte, šóktumėt",
+					"thirdPlural": "šóktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šók, šóki",
+					"secondPlural": "šókite, šókit",
+					"firstPlural": "šókime, šókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

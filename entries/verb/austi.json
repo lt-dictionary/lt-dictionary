@@ -1,0 +1,93 @@
+{
+	"key": "verb/austi",
+	"id": "01a1db16-77bd-725a-b852-fae69d773d58",
+	"pos": "verb",
+	"baseForm": "áusti",
+	"plain": "austi",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "áudžiu",
+					"secondSingular": "áudi",
+					"thirdSingular": "áudžia",
+					"firstPlural": "áudžiame, áudžiam",
+					"secondPlural": "áudžiate, áudžiat",
+					"thirdPlural": "áudžia"
+				},
+				"past": {
+					"firstSingular": "áudžiau",
+					"secondSingular": "áudei",
+					"thirdSingular": "áudė",
+					"firstPlural": "áudėme, áudėm",
+					"secondPlural": "áudėte, áudėt",
+					"thirdPlural": "áudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "áusdavau",
+					"secondSingular": "áusdavai",
+					"thirdSingular": "áusdavo",
+					"firstPlural": "áusdavome, áusdavom",
+					"secondPlural": "áusdavote, áusdavot",
+					"thirdPlural": "áusdavo"
+				},
+				"future": {
+					"firstSingular": "áusiu",
+					"secondSingular": "áusi",
+					"thirdSingular": "áus",
+					"firstPlural": "áusime, áusim",
+					"secondPlural": "áusite, áusit",
+					"thirdPlural": "áus"
+				},
+				"conditional": {
+					"firstSingular": "áusčiau",
+					"secondSingular": "áustum, áustumei",
+					"thirdSingular": "áustų",
+					"firstPlural": "áustumėme, áustumėm, áustume",
+					"secondPlural": "áustumėte, áustumėt",
+					"thirdPlural": "áustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "áusk, áuski",
+					"secondPlural": "áuskite, áuskit",
+					"firstPlural": "áuskime, áuskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

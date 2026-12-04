@@ -1,0 +1,93 @@
+{
+	"key": "verb/busti",
+	"id": "01a1db16-77ac-7641-8a96-ccecfe764bf8",
+	"pos": "verb",
+	"baseForm": "bùsti",
+	"plain": "busti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bundù",
+					"secondSingular": "bundì",
+					"thirdSingular": "buñda",
+					"firstPlural": "buñdame, buñdam",
+					"secondPlural": "buñdate, buñdat",
+					"thirdPlural": "buñda"
+				},
+				"past": {
+					"firstSingular": "budaũ",
+					"secondSingular": "budaĩ",
+					"thirdSingular": "bùdo",
+					"firstPlural": "bùdome, bùdom",
+					"secondPlural": "bùdote, bùdot",
+					"thirdPlural": "bùdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bùsdavau",
+					"secondSingular": "bùsdavai",
+					"thirdSingular": "bùsdavo",
+					"firstPlural": "bùsdavome, bùsdavom",
+					"secondPlural": "bùsdavote, bùsdavot",
+					"thirdPlural": "bùsdavo"
+				},
+				"future": {
+					"firstSingular": "bùsiu",
+					"secondSingular": "bùsi",
+					"thirdSingular": "bùs",
+					"firstPlural": "bùsime, bùsim",
+					"secondPlural": "bùsite, bùsit",
+					"thirdPlural": "bùs"
+				},
+				"conditional": {
+					"firstSingular": "bùsčiau",
+					"secondSingular": "bùstum, bùstumei",
+					"thirdSingular": "bùstų",
+					"firstPlural": "bùstumėme, bùstumėm, bùstume",
+					"secondPlural": "bùstumėte, bùstumėt",
+					"thirdPlural": "bùstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bùsk, bùski",
+					"secondPlural": "bùskite, bùskit",
+					"firstPlural": "bùskime, bùskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

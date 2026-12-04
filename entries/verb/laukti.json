@@ -1,0 +1,93 @@
+{
+	"key": "verb/laukti",
+	"id": "019a7588-be86-7915-89a6-9dd73896f036",
+	"pos": "verb",
+	"baseForm": "láukti",
+	"plain": "laukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "láukiu",
+					"secondSingular": "láuki",
+					"thirdSingular": "láukia",
+					"firstPlural": "láukiame, láukiam",
+					"secondPlural": "láukiate, láukiat",
+					"thirdPlural": "láukia"
+				},
+				"past": {
+					"firstSingular": "láukiau",
+					"secondSingular": "láukei",
+					"thirdSingular": "láukė",
+					"firstPlural": "láukėme, láukėm",
+					"secondPlural": "láukėte, láukėt",
+					"thirdPlural": "láukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "láukdavau",
+					"secondSingular": "láukdavai",
+					"thirdSingular": "láukdavo",
+					"firstPlural": "láukdavome, láukdavom",
+					"secondPlural": "láukdavote, láukdavot",
+					"thirdPlural": "láukdavo"
+				},
+				"future": {
+					"firstSingular": "láuksiu",
+					"secondSingular": "láuksi",
+					"thirdSingular": "láuks",
+					"firstPlural": "láuksime, láuksim",
+					"secondPlural": "láuksite, láuksit",
+					"thirdPlural": "láuks"
+				},
+				"conditional": {
+					"firstSingular": "láukčiau",
+					"secondSingular": "láuktum, láuktumei",
+					"thirdSingular": "láuktų",
+					"firstPlural": "láuktumėme, láuktumėm, láuktume",
+					"secondPlural": "láuktumėte, láuktumėt",
+					"thirdPlural": "láuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "láuk, láuki",
+					"secondPlural": "láukite, láukit",
+					"firstPlural": "láukime, láukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

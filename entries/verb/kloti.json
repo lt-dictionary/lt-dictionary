@@ -1,0 +1,93 @@
+{
+	"key": "verb/kloti",
+	"id": "01a1db16-77de-749f-8743-2e7c050d0741",
+	"pos": "verb",
+	"baseForm": "klóti",
+	"plain": "kloti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klóju",
+					"secondSingular": "klóji",
+					"thirdSingular": "klója",
+					"firstPlural": "klójame, klójam",
+					"secondPlural": "klójate, klójat",
+					"thirdPlural": "klója"
+				},
+				"past": {
+					"firstSingular": "klójau",
+					"secondSingular": "klójai",
+					"thirdSingular": "klójo",
+					"firstPlural": "klójome, klójom",
+					"secondPlural": "klójote, klójot",
+					"thirdPlural": "klójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klódavau",
+					"secondSingular": "klódavai",
+					"thirdSingular": "klódavo",
+					"firstPlural": "klódavome, klódavom",
+					"secondPlural": "klódavote, klódavot",
+					"thirdPlural": "klódavo"
+				},
+				"future": {
+					"firstSingular": "klósiu",
+					"secondSingular": "klósi",
+					"thirdSingular": "klõs",
+					"firstPlural": "klósime, klósim",
+					"secondPlural": "klósite, klósit",
+					"thirdPlural": "klõs"
+				},
+				"conditional": {
+					"firstSingular": "klóčiau",
+					"secondSingular": "klótum, klótumei",
+					"thirdSingular": "klótų",
+					"firstPlural": "klótumėme, klótumėm, klótume",
+					"secondPlural": "klótumėte, klótumėt",
+					"thirdPlural": "klótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klók, klóki",
+					"secondPlural": "klókite, klókit",
+					"firstPlural": "klókime, klókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

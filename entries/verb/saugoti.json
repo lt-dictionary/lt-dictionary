@@ -1,0 +1,93 @@
+{
+	"key": "verb/saugoti",
+	"id": "01a1db16-77d0-7548-8ffa-1ba6dab3711d",
+	"pos": "verb",
+	"baseForm": "sáugoti",
+	"plain": "saugoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sáugau",
+					"secondSingular": "sáugai",
+					"thirdSingular": "sáugo",
+					"firstPlural": "sáugome, sáugom",
+					"secondPlural": "sáugote, sáugot",
+					"thirdPlural": "sáugo"
+				},
+				"past": {
+					"firstSingular": "sáugojau",
+					"secondSingular": "sáugojai",
+					"thirdSingular": "sáugojo",
+					"firstPlural": "sáugojome, sáugojom",
+					"secondPlural": "sáugojote, sáugojot",
+					"thirdPlural": "sáugojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sáugodavau",
+					"secondSingular": "sáugodavai",
+					"thirdSingular": "sáugodavo",
+					"firstPlural": "sáugodavome, sáugodavom",
+					"secondPlural": "sáugodavote, sáugodavot",
+					"thirdPlural": "sáugodavo"
+				},
+				"future": {
+					"firstSingular": "sáugosiu",
+					"secondSingular": "sáugosi",
+					"thirdSingular": "sáugos",
+					"firstPlural": "sáugosime, sáugosim",
+					"secondPlural": "sáugosite, sáugosit",
+					"thirdPlural": "sáugos"
+				},
+				"conditional": {
+					"firstSingular": "sáugočiau",
+					"secondSingular": "sáugotum, sáugotumei",
+					"thirdSingular": "sáugotų",
+					"firstPlural": "sáugotumėme, sáugotumėm, sáugotume",
+					"secondPlural": "sáugotumėte, sáugotumėt",
+					"thirdPlural": "sáugotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sáugok, sáugoki",
+					"secondPlural": "sáugokite, sáugokit",
+					"firstPlural": "sáugokime, sáugokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

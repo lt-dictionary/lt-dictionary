@@ -1,0 +1,93 @@
+{
+	"key": "verb/pasiekti",
+	"id": "01a1db16-77d9-740f-8675-936143e38dd9",
+	"pos": "verb",
+	"baseForm": "pasíekti",
+	"plain": "pasiekti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasíekiu",
+					"secondSingular": "pasíeki",
+					"thirdSingular": "pasíekia",
+					"firstPlural": "pasíekiame, pasíekiam",
+					"secondPlural": "pasíekiate, pasíekiat",
+					"thirdPlural": "pasíekia"
+				},
+				"past": {
+					"firstSingular": "pasíekiau",
+					"secondSingular": "pasíekei",
+					"thirdSingular": "pasíekė",
+					"firstPlural": "pasíekėme, pasíekėm",
+					"secondPlural": "pasíekėte, pasíekėt",
+					"thirdPlural": "pasíekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasíekdavau",
+					"secondSingular": "pasíekdavai",
+					"thirdSingular": "pasíekdavo",
+					"firstPlural": "pasíekdavome, pasíekdavom",
+					"secondPlural": "pasíekdavote, pasíekdavot",
+					"thirdPlural": "pasíekdavo"
+				},
+				"future": {
+					"firstSingular": "pasíeksiu",
+					"secondSingular": "pasíeksi",
+					"thirdSingular": "pasíeks",
+					"firstPlural": "pasíeksime, pasíeksim",
+					"secondPlural": "pasíeksite, pasíeksit",
+					"thirdPlural": "pasíeks"
+				},
+				"conditional": {
+					"firstSingular": "pasíekčiau",
+					"secondSingular": "pasíektum, pasíektumei",
+					"thirdSingular": "pasíektų",
+					"firstPlural": "pasíektumėme, pasíektumėm, pasíektume",
+					"secondPlural": "pasíektumėte, pasíektumėt",
+					"thirdPlural": "pasíektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasíek, pasíeki",
+					"secondPlural": "pasíekite, pasíekit",
+					"firstPlural": "pasíekime, pasíekim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

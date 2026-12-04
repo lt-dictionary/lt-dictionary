@@ -1,0 +1,93 @@
+{
+	"key": "verb/klausti",
+	"id": "019a7588-7c51-7428-9cdc-3d56c91d25ef",
+	"pos": "verb",
+	"baseForm": "kláusti",
+	"plain": "klausti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kláusiu",
+					"secondSingular": "kláusi",
+					"thirdSingular": "kláusia",
+					"firstPlural": "kláusiame, kláusiam",
+					"secondPlural": "kláusiate, kláusiat",
+					"thirdPlural": "kláusia"
+				},
+				"past": {
+					"firstSingular": "kláusiau",
+					"secondSingular": "kláusei",
+					"thirdSingular": "kláusė",
+					"firstPlural": "kláusėme, kláusėm",
+					"secondPlural": "kláusėte, kláusėt",
+					"thirdPlural": "kláusė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kláusdavau",
+					"secondSingular": "kláusdavai",
+					"thirdSingular": "kláusdavo",
+					"firstPlural": "kláusdavome, kláusdavom",
+					"secondPlural": "kláusdavote, kláusdavot",
+					"thirdPlural": "kláusdavo"
+				},
+				"future": {
+					"firstSingular": "kláusiu",
+					"secondSingular": "kláusi",
+					"thirdSingular": "kláus",
+					"firstPlural": "kláusime, kláusim",
+					"secondPlural": "kláusite, kláusit",
+					"thirdPlural": "kláus"
+				},
+				"conditional": {
+					"firstSingular": "kláusčiau",
+					"secondSingular": "kláustum, kláustumei",
+					"thirdSingular": "kláustų",
+					"firstPlural": "kláustumėme, kláustumėm, kláustume",
+					"secondPlural": "kláustumėte, kláustumėt",
+					"thirdPlural": "kláustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kláusk, kláuski",
+					"secondPlural": "kláuskite, kláuskit",
+					"firstPlural": "kláuskime, kláuskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

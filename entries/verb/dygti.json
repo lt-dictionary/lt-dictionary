@@ -1,0 +1,93 @@
+{
+	"key": "verb/dygti",
+	"id": "01a1db16-77bc-765e-941f-8a26d975be81",
+	"pos": "verb",
+	"baseForm": "dýgti",
+	"plain": "dygti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dýgstu",
+					"secondSingular": "dýgsti",
+					"thirdSingular": "dýgsta",
+					"firstPlural": "dýgstame, dýgstam",
+					"secondPlural": "dýgstate, dýgstat",
+					"thirdPlural": "dýgsta"
+				},
+				"past": {
+					"firstSingular": "dýgau",
+					"secondSingular": "dýgai",
+					"thirdSingular": "dýgo",
+					"firstPlural": "dýgome, dýgom",
+					"secondPlural": "dýgote, dýgot",
+					"thirdPlural": "dýgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dýgdavau",
+					"secondSingular": "dýgdavai",
+					"thirdSingular": "dýgdavo",
+					"firstPlural": "dýgdavome, dýgdavom",
+					"secondPlural": "dýgdavote, dýgdavot",
+					"thirdPlural": "dýgdavo"
+				},
+				"future": {
+					"firstSingular": "dýgsiu",
+					"secondSingular": "dýgsi",
+					"thirdSingular": "dýgs",
+					"firstPlural": "dýgsime, dýgsim",
+					"secondPlural": "dýgsite, dýgsit",
+					"thirdPlural": "dýgs"
+				},
+				"conditional": {
+					"firstSingular": "dýgčiau",
+					"secondSingular": "dýgtum, dýgtumei",
+					"thirdSingular": "dýgtų",
+					"firstPlural": "dýgtumėme, dýgtumėm, dýgtume",
+					"secondPlural": "dýgtumėte, dýgtumėt",
+					"thirdPlural": "dýgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dýk, dýki",
+					"secondPlural": "dýkite, dýkit",
+					"firstPlural": "dýkime, dýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

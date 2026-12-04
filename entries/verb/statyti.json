@@ -1,0 +1,93 @@
+{
+	"key": "verb/statyti",
+	"id": "01a1db16-77cb-7640-963d-0b1ded9c3041",
+	"pos": "verb",
+	"baseForm": "statýti",
+	"plain": "statyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stataũ",
+					"secondSingular": "stataĩ",
+					"thirdSingular": "stãto",
+					"firstPlural": "stãtome, stãtom",
+					"secondPlural": "stãtote, stãtot",
+					"thirdPlural": "stãto"
+				},
+				"past": {
+					"firstSingular": "stačiaũ",
+					"secondSingular": "stateĩ",
+					"thirdSingular": "stãtė",
+					"firstPlural": "stãtėme, stãtėm",
+					"secondPlural": "stãtėte, stãtėt",
+					"thirdPlural": "stãtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "statýdavau",
+					"secondSingular": "statýdavai",
+					"thirdSingular": "statýdavo",
+					"firstPlural": "statýdavome, statýdavom",
+					"secondPlural": "statýdavote, statýdavot",
+					"thirdPlural": "statýdavo"
+				},
+				"future": {
+					"firstSingular": "statýsiu",
+					"secondSingular": "statýsi",
+					"thirdSingular": "statỹs",
+					"firstPlural": "statýsime, statýsim",
+					"secondPlural": "statýsite, statýsit",
+					"thirdPlural": "statỹs"
+				},
+				"conditional": {
+					"firstSingular": "statýčiau",
+					"secondSingular": "statýtum, statýtumei",
+					"thirdSingular": "statýtų",
+					"firstPlural": "statýtumėme, statýtumėm, statýtume",
+					"secondPlural": "statýtumėte, statýtumėt",
+					"thirdPlural": "statýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "statýk, statýki",
+					"secondPlural": "statýkite, statýkit",
+					"firstPlural": "statýkime, statýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

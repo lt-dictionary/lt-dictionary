@@ -1,0 +1,93 @@
+{
+	"key": "verb/sverti",
+	"id": "01a1db16-77da-775e-895c-d590ccc6b63c",
+	"pos": "verb",
+	"baseForm": "svérti",
+	"plain": "sverti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sveriù",
+					"secondSingular": "sverì",
+					"thirdSingular": "svẽria",
+					"firstPlural": "svẽriame, svẽriam",
+					"secondPlural": "svẽriate, svẽriat",
+					"thirdPlural": "svẽria"
+				},
+				"past": {
+					"firstSingular": "svė́riau",
+					"secondSingular": "svė́rei",
+					"thirdSingular": "svė́rė",
+					"firstPlural": "svė́rėme, svė́rėm",
+					"secondPlural": "svė́rėte, svė́rėt",
+					"thirdPlural": "svė́rė"
+				},
+				"pastFrequent": {
+					"firstSingular": "svérdavau",
+					"secondSingular": "svérdavai",
+					"thirdSingular": "svérdavo",
+					"firstPlural": "svérdavome, svérdavom",
+					"secondPlural": "svérdavote, svérdavot",
+					"thirdPlural": "svérdavo"
+				},
+				"future": {
+					"firstSingular": "svérsiu",
+					"secondSingular": "svérsi",
+					"thirdSingular": "sver̃s",
+					"firstPlural": "svérsime, svérsim",
+					"secondPlural": "svérsite, svérsit",
+					"thirdPlural": "sver̃s"
+				},
+				"conditional": {
+					"firstSingular": "svérčiau",
+					"secondSingular": "svértum, svértumei",
+					"thirdSingular": "svértų",
+					"firstPlural": "svértumėme, svértumėm, svértume",
+					"secondPlural": "svértumėte, svértumėt",
+					"thirdPlural": "svértų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svérk, svérki",
+					"secondPlural": "svérkite, svérkit",
+					"firstPlural": "svérkime, svérkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

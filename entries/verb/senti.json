@@ -1,0 +1,93 @@
+{
+	"key": "verb/senti",
+	"id": "01a1db16-77a0-7773-9dde-7485736c4b6b",
+	"pos": "verb",
+	"baseForm": "señti",
+	"plain": "senti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "senstù",
+					"secondSingular": "senstì",
+					"thirdSingular": "señsta",
+					"firstPlural": "señstame, señstam",
+					"secondPlural": "señstate, señstat",
+					"thirdPlural": "señsta"
+				},
+				"past": {
+					"firstSingular": "senaũ",
+					"secondSingular": "senaĩ",
+					"thirdSingular": "sẽno",
+					"firstPlural": "sẽnome, sẽnom",
+					"secondPlural": "sẽnote, sẽnot",
+					"thirdPlural": "sẽno"
+				},
+				"pastFrequent": {
+					"firstSingular": "señdavau",
+					"secondSingular": "señdavai",
+					"thirdSingular": "señdavo",
+					"firstPlural": "señdavome, señdavom",
+					"secondPlural": "señdavote, señdavot",
+					"thirdPlural": "señdavo"
+				},
+				"future": {
+					"firstSingular": "señsiu",
+					"secondSingular": "señsi",
+					"thirdSingular": "señs",
+					"firstPlural": "señsime, señsim",
+					"secondPlural": "señsite, señsit",
+					"thirdPlural": "señs"
+				},
+				"conditional": {
+					"firstSingular": "señčiau",
+					"secondSingular": "señtum, señtumei",
+					"thirdSingular": "señtų",
+					"firstPlural": "señtumėme, señtumėm, señtume",
+					"secondPlural": "señtumėte, señtumėt",
+					"thirdPlural": "señtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "señk, señki",
+					"secondPlural": "señkite, señkit",
+					"firstPlural": "señkime, señkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/linkti",
+	"id": "01a1db16-77dc-71cb-ae11-2e0e20edfffc",
+	"pos": "verb",
+	"baseForm": "liñkti",
+	"plain": "linkti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "linkstù",
+					"secondSingular": "linkstì",
+					"thirdSingular": "liñksta",
+					"firstPlural": "liñkstame, liñkstam",
+					"secondPlural": "liñkstate, liñkstat",
+					"thirdPlural": "liñksta"
+				},
+				"past": {
+					"firstSingular": "linkaũ",
+					"secondSingular": "linkaĩ",
+					"thirdSingular": "liñko",
+					"firstPlural": "liñkome, liñkom",
+					"secondPlural": "liñkote, liñkot",
+					"thirdPlural": "liñko"
+				},
+				"pastFrequent": {
+					"firstSingular": "liñkdavau",
+					"secondSingular": "liñkdavai",
+					"thirdSingular": "liñkdavo",
+					"firstPlural": "liñkdavome, liñkdavom",
+					"secondPlural": "liñkdavote, liñkdavot",
+					"thirdPlural": "liñkdavo"
+				},
+				"future": {
+					"firstSingular": "liñksiu",
+					"secondSingular": "liñksi",
+					"thirdSingular": "liñks",
+					"firstPlural": "liñksime, liñksim",
+					"secondPlural": "liñksite, liñksit",
+					"thirdPlural": "liñks"
+				},
+				"conditional": {
+					"firstSingular": "liñkčiau",
+					"secondSingular": "liñktum, liñktumei",
+					"thirdSingular": "liñktų",
+					"firstPlural": "liñktumėme, liñktumėm, liñktume",
+					"secondPlural": "liñktumėte, liñktumėt",
+					"thirdPlural": "liñktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liñk, liñki",
+					"secondPlural": "liñkite, liñkit",
+					"firstPlural": "liñkime, liñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

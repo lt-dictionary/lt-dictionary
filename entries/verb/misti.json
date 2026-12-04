@@ -1,0 +1,93 @@
+{
+	"key": "verb/misti",
+	"id": "01a1db16-77a4-736b-a86e-57b264d40590",
+	"pos": "verb",
+	"baseForm": "mìsti",
+	"plain": "misti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mistù",
+					"secondSingular": "mistì",
+					"thirdSingular": "mìsta",
+					"firstPlural": "mìstame, mìstam",
+					"secondPlural": "mìstate, mìstat",
+					"thirdPlural": "mìsta"
+				},
+				"past": {
+					"firstSingular": "mitaũ",
+					"secondSingular": "mitaĩ",
+					"thirdSingular": "mìto",
+					"firstPlural": "mìtome, mìtom",
+					"secondPlural": "mìtote, mìtot",
+					"thirdPlural": "mìto"
+				},
+				"pastFrequent": {
+					"firstSingular": "mìsdavau",
+					"secondSingular": "mìsdavai",
+					"thirdSingular": "mìsdavo",
+					"firstPlural": "mìsdavome, mìsdavom",
+					"secondPlural": "mìsdavote, mìsdavot",
+					"thirdPlural": "mìsdavo"
+				},
+				"future": {
+					"firstSingular": "mìsiu",
+					"secondSingular": "mìsi",
+					"thirdSingular": "mìs",
+					"firstPlural": "mìsime, mìsim",
+					"secondPlural": "mìsite, mìsit",
+					"thirdPlural": "mìs"
+				},
+				"conditional": {
+					"firstSingular": "mìsčiau",
+					"secondSingular": "mìstum, mìstumei",
+					"thirdSingular": "mìstų",
+					"firstPlural": "mìstumėme, mìstumėm, mìstume",
+					"secondPlural": "mìstumėte, mìstumėt",
+					"thirdPlural": "mìstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mìsk, mìski",
+					"secondPlural": "mìskite, mìskit",
+					"firstPlural": "mìskime, mìskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

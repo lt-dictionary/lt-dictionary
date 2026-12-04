@@ -1,0 +1,93 @@
+{
+	"key": "verb/uosti",
+	"id": "01a1db16-77a7-719a-971e-2a268f575d20",
+	"pos": "verb",
+	"baseForm": "úosti",
+	"plain": "uosti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "úodžiu",
+					"secondSingular": "úodi",
+					"thirdSingular": "úodžia",
+					"firstPlural": "úodžiame, úodžiam",
+					"secondPlural": "úodžiate, úodžiat",
+					"thirdPlural": "úodžia"
+				},
+				"past": {
+					"firstSingular": "úodžiau",
+					"secondSingular": "úodei",
+					"thirdSingular": "úodė",
+					"firstPlural": "úodėme, úodėm",
+					"secondPlural": "úodėte, úodėt",
+					"thirdPlural": "úodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "úosdavau",
+					"secondSingular": "úosdavai",
+					"thirdSingular": "úosdavo",
+					"firstPlural": "úosdavome, úosdavom",
+					"secondPlural": "úosdavote, úosdavot",
+					"thirdPlural": "úosdavo"
+				},
+				"future": {
+					"firstSingular": "úosiu",
+					"secondSingular": "úosi",
+					"thirdSingular": "úos",
+					"firstPlural": "úosime, úosim",
+					"secondPlural": "úosite, úosit",
+					"thirdPlural": "úos"
+				},
+				"conditional": {
+					"firstSingular": "úosčiau",
+					"secondSingular": "úostum, úostumei",
+					"thirdSingular": "úostų",
+					"firstPlural": "úostumėme, úostumėm, úostume",
+					"secondPlural": "úostumėte, úostumėt",
+					"thirdPlural": "úostų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "úosk, úoski",
+					"secondPlural": "úoskite, úoskit",
+					"firstPlural": "úoskime, úoskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

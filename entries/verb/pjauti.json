@@ -1,0 +1,93 @@
+{
+	"key": "verb/pjauti",
+	"id": "01a1db16-77d9-740f-8676-37d8cecb56fe",
+	"pos": "verb",
+	"baseForm": "pjáuti",
+	"plain": "pjauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pjáunu",
+					"secondSingular": "pjáuni",
+					"thirdSingular": "pjáuna",
+					"firstPlural": "pjáuname, pjáunam",
+					"secondPlural": "pjáunate, pjáunat",
+					"thirdPlural": "pjáuna"
+				},
+				"past": {
+					"firstSingular": "pjóviau",
+					"secondSingular": "pjóvei",
+					"thirdSingular": "pjóvė",
+					"firstPlural": "pjóvėme, pjóvėm",
+					"secondPlural": "pjóvėte, pjóvėt",
+					"thirdPlural": "pjóvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pjáudavau",
+					"secondSingular": "pjáudavai",
+					"thirdSingular": "pjáudavo",
+					"firstPlural": "pjáudavome, pjáudavom",
+					"secondPlural": "pjáudavote, pjáudavot",
+					"thirdPlural": "pjáudavo"
+				},
+				"future": {
+					"firstSingular": "pjáusiu",
+					"secondSingular": "pjáusi",
+					"thirdSingular": "pjaũs",
+					"firstPlural": "pjáusime, pjáusim",
+					"secondPlural": "pjáusite, pjáusit",
+					"thirdPlural": "pjaũs"
+				},
+				"conditional": {
+					"firstSingular": "pjáučiau",
+					"secondSingular": "pjáutum, pjáutumei",
+					"thirdSingular": "pjáutų",
+					"firstPlural": "pjáutumėme, pjáutumėm, pjáutume",
+					"secondPlural": "pjáutumėte, pjáutumėt",
+					"thirdPlural": "pjáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pjáuk, pjáuki",
+					"secondPlural": "pjáukite, pjáukit",
+					"firstPlural": "pjáukime, pjáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

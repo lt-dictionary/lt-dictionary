@@ -1,0 +1,93 @@
+{
+	"key": "verb/lengvinti",
+	"id": "01a1db16-77e4-703d-b340-b9623d699e6e",
+	"pos": "verb",
+	"baseForm": "lengviñti",
+	"plain": "lengvinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lengvinù",
+					"secondSingular": "lengvinì",
+					"thirdSingular": "lengvìna",
+					"firstPlural": "lengvìname, lengvìnam",
+					"secondPlural": "lengvìnate, lengvìnat",
+					"thirdPlural": "lengvìna"
+				},
+				"past": {
+					"firstSingular": "lengvinaũ",
+					"secondSingular": "lengvinaĩ",
+					"thirdSingular": "lengvìno",
+					"firstPlural": "lengvìnome, lengvìnom",
+					"secondPlural": "lengvìnote, lengvìnot",
+					"thirdPlural": "lengvìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "lengviñdavau",
+					"secondSingular": "lengviñdavai",
+					"thirdSingular": "lengviñdavo",
+					"firstPlural": "lengviñdavome, lengviñdavom",
+					"secondPlural": "lengviñdavote, lengviñdavot",
+					"thirdPlural": "lengviñdavo"
+				},
+				"future": {
+					"firstSingular": "lengviñsiu",
+					"secondSingular": "lengviñsi",
+					"thirdSingular": "lengviñs",
+					"firstPlural": "lengviñsime, lengviñsim",
+					"secondPlural": "lengviñsite, lengviñsit",
+					"thirdPlural": "lengviñs"
+				},
+				"conditional": {
+					"firstSingular": "lengviñčiau",
+					"secondSingular": "lengviñtum, lengviñtumei",
+					"thirdSingular": "lengviñtų",
+					"firstPlural": "lengviñtumėme, lengviñtumėm, lengviñtume",
+					"secondPlural": "lengviñtumėte, lengviñtumėt",
+					"thirdPlural": "lengviñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lengviñk, lengviñki",
+					"secondPlural": "lengviñkite, lengviñkit",
+					"firstPlural": "lengviñkime, lengviñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

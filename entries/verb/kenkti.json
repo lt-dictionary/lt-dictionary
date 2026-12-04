@@ -1,0 +1,93 @@
+{
+	"key": "verb/kenkti",
+	"id": "01a1db16-77c1-7143-95a9-09413d539828",
+	"pos": "verb",
+	"baseForm": "keñkti",
+	"plain": "kenkti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kenkiù",
+					"secondSingular": "kenkì",
+					"thirdSingular": "keñkia",
+					"firstPlural": "keñkiame, keñkiam",
+					"secondPlural": "keñkiate, keñkiat",
+					"thirdPlural": "keñkia"
+				},
+				"past": {
+					"firstSingular": "kenkiaũ",
+					"secondSingular": "kenkeĩ",
+					"thirdSingular": "keñkė",
+					"firstPlural": "keñkėme, keñkėm",
+					"secondPlural": "keñkėte, keñkėt",
+					"thirdPlural": "keñkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "keñkdavau",
+					"secondSingular": "keñkdavai",
+					"thirdSingular": "keñkdavo",
+					"firstPlural": "keñkdavome, keñkdavom",
+					"secondPlural": "keñkdavote, keñkdavot",
+					"thirdPlural": "keñkdavo"
+				},
+				"future": {
+					"firstSingular": "keñksiu",
+					"secondSingular": "keñksi",
+					"thirdSingular": "keñks",
+					"firstPlural": "keñksime, keñksim",
+					"secondPlural": "keñksite, keñksit",
+					"thirdPlural": "keñks"
+				},
+				"conditional": {
+					"firstSingular": "keñkčiau",
+					"secondSingular": "keñktum, keñktumei",
+					"thirdSingular": "keñktų",
+					"firstPlural": "keñktumėme, keñktumėm, keñktume",
+					"secondPlural": "keñktumėte, keñktumėt",
+					"thirdPlural": "keñktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "keñk, keñki",
+					"secondPlural": "keñkite, keñkit",
+					"firstPlural": "keñkime, keñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

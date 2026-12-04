@@ -1,0 +1,93 @@
+{
+	"key": "verb/plakti",
+	"id": "01a1db16-77c3-774a-8607-cecb8b58afd4",
+	"pos": "verb",
+	"baseForm": "plàkti",
+	"plain": "plakti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "plakù",
+					"secondSingular": "plakì",
+					"thirdSingular": "plãka",
+					"firstPlural": "plãkame, plãkam",
+					"secondPlural": "plãkate, plãkat",
+					"thirdPlural": "plãka"
+				},
+				"past": {
+					"firstSingular": "plakiaũ",
+					"secondSingular": "plakeĩ",
+					"thirdSingular": "plãkė",
+					"firstPlural": "plãkėme, plãkėm",
+					"secondPlural": "plãkėte, plãkėt",
+					"thirdPlural": "plãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "plàkdavau",
+					"secondSingular": "plàkdavai",
+					"thirdSingular": "plàkdavo",
+					"firstPlural": "plàkdavome, plàkdavom",
+					"secondPlural": "plàkdavote, plàkdavot",
+					"thirdPlural": "plàkdavo"
+				},
+				"future": {
+					"firstSingular": "plàksiu",
+					"secondSingular": "plàksi",
+					"thirdSingular": "plàks",
+					"firstPlural": "plàksime, plàksim",
+					"secondPlural": "plàksite, plàksit",
+					"thirdPlural": "plàks"
+				},
+				"conditional": {
+					"firstSingular": "plàkčiau",
+					"secondSingular": "plàktum, plàktumei",
+					"thirdSingular": "plàktų",
+					"firstPlural": "plàktumėme, plàktumėm, plàktume",
+					"secondPlural": "plàktumėte, plàktumėt",
+					"thirdPlural": "plàktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "plàk, plàki",
+					"secondPlural": "plàkite, plàkit",
+					"firstPlural": "plàkime, plàkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

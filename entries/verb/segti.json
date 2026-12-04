@@ -1,0 +1,93 @@
+{
+	"key": "verb/segti",
+	"id": "01a1db16-77bf-746d-a8bd-e167d897c805",
+	"pos": "verb",
+	"baseForm": "sègti",
+	"plain": "segti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "segù",
+					"secondSingular": "segì",
+					"thirdSingular": "sẽga",
+					"firstPlural": "sẽgame, sẽgam",
+					"secondPlural": "sẽgate, sẽgat",
+					"thirdPlural": "sẽga"
+				},
+				"past": {
+					"firstSingular": "segiaũ",
+					"secondSingular": "segeĩ",
+					"thirdSingular": "sẽgė",
+					"firstPlural": "sẽgėme, sẽgėm",
+					"secondPlural": "sẽgėte, sẽgėt",
+					"thirdPlural": "sẽgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sègdavau",
+					"secondSingular": "sègdavai",
+					"thirdSingular": "sègdavo",
+					"firstPlural": "sègdavome, sègdavom",
+					"secondPlural": "sègdavote, sègdavot",
+					"thirdPlural": "sègdavo"
+				},
+				"future": {
+					"firstSingular": "sègsiu",
+					"secondSingular": "sègsi",
+					"thirdSingular": "sègs",
+					"firstPlural": "sègsime, sègsim",
+					"secondPlural": "sègsite, sègsit",
+					"thirdPlural": "sègs"
+				},
+				"conditional": {
+					"firstSingular": "sègčiau",
+					"secondSingular": "sègtum, sègtumei",
+					"thirdSingular": "sègtų",
+					"firstPlural": "sègtumėme, sègtumėm, sègtume",
+					"secondPlural": "sègtumėte, sègtumėt",
+					"thirdPlural": "sègtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sèk, sèki",
+					"secondPlural": "sèkite, sèkit",
+					"firstPlural": "sèkime, sèkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

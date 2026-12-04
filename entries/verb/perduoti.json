@@ -1,0 +1,93 @@
+{
+	"key": "verb/perduoti",
+	"id": "01a1db16-77b0-7373-8042-7586a898b3e3",
+	"pos": "verb",
+	"baseForm": "perdúoti",
+	"plain": "perduoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perdúodu",
+					"secondSingular": "perdúodi",
+					"thirdSingular": "perdúoda",
+					"firstPlural": "perdúodame, perdúodam",
+					"secondPlural": "perdúodate, perdúodat",
+					"thirdPlural": "perdúoda"
+				},
+				"past": {
+					"firstSingular": "pérdaviau",
+					"secondSingular": "pérdavei",
+					"thirdSingular": "pérdavė",
+					"firstPlural": "pérdavėme, pérdavėm",
+					"secondPlural": "pérdavėte, pérdavėt",
+					"thirdPlural": "pérdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perdúodavau",
+					"secondSingular": "perdúodavai",
+					"thirdSingular": "perdúodavo",
+					"firstPlural": "perdúodavome, perdúodavom",
+					"secondPlural": "perdúodavote, perdúodavot",
+					"thirdPlural": "perdúodavo"
+				},
+				"future": {
+					"firstSingular": "perdúosiu",
+					"secondSingular": "perdúosi",
+					"thirdSingular": "perduõs",
+					"firstPlural": "perdúosime, perdúosim",
+					"secondPlural": "perdúosite, perdúosit",
+					"thirdPlural": "perduõs"
+				},
+				"conditional": {
+					"firstSingular": "perdúočiau",
+					"secondSingular": "perdúotum, perdúotumei",
+					"thirdSingular": "perdúotų",
+					"firstPlural": "perdúotumėme, perdúotumėm, perdúotume",
+					"secondPlural": "perdúotumėte, perdúotumėt",
+					"thirdPlural": "perdúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perdúok, perdúoki",
+					"secondPlural": "perdúokite, perdúokit",
+					"firstPlural": "perdúokime, perdúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

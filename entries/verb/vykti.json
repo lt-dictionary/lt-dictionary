@@ -1,0 +1,93 @@
+{
+	"key": "verb/vykti",
+	"id": "01a1db16-77c4-7597-9866-2f7653a2e1b1",
+	"pos": "verb",
+	"baseForm": "výkti",
+	"plain": "vykti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "výkstu",
+					"secondSingular": "výksti",
+					"thirdSingular": "výksta",
+					"firstPlural": "výkstame, výkstam",
+					"secondPlural": "výkstate, výkstat",
+					"thirdPlural": "výksta"
+				},
+				"past": {
+					"firstSingular": "výkau",
+					"secondSingular": "výkai",
+					"thirdSingular": "výko",
+					"firstPlural": "výkome, výkom",
+					"secondPlural": "výkote, výkot",
+					"thirdPlural": "výko"
+				},
+				"pastFrequent": {
+					"firstSingular": "výkdavau",
+					"secondSingular": "výkdavai",
+					"thirdSingular": "výkdavo",
+					"firstPlural": "výkdavome, výkdavom",
+					"secondPlural": "výkdavote, výkdavot",
+					"thirdPlural": "výkdavo"
+				},
+				"future": {
+					"firstSingular": "výksiu",
+					"secondSingular": "výksi",
+					"thirdSingular": "výks",
+					"firstPlural": "výksime, výksim",
+					"secondPlural": "výksite, výksit",
+					"thirdPlural": "výks"
+				},
+				"conditional": {
+					"firstSingular": "výkčiau",
+					"secondSingular": "výktum, výktumei",
+					"thirdSingular": "výktų",
+					"firstPlural": "výktumėme, výktumėm, výktume",
+					"secondPlural": "výktumėte, výktumėt",
+					"thirdPlural": "výktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "výk, výki",
+					"secondPlural": "výkite, výkit",
+					"firstPlural": "výkime, výkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

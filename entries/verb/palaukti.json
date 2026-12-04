@@ -1,0 +1,93 @@
+{
+	"key": "verb/palaukti",
+	"id": "01a1db16-77b2-7695-90ae-5f8fa17ee7bf",
+	"pos": "verb",
+	"baseForm": "paláukti",
+	"plain": "palaukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "paláukiu",
+					"secondSingular": "paláuki",
+					"thirdSingular": "paláukia",
+					"firstPlural": "paláukiame, paláukiam",
+					"secondPlural": "paláukiate, paláukiat",
+					"thirdPlural": "paláukia"
+				},
+				"past": {
+					"firstSingular": "paláukiau",
+					"secondSingular": "paláukei",
+					"thirdSingular": "paláukė",
+					"firstPlural": "paláukėme, paláukėm",
+					"secondPlural": "paláukėte, paláukėt",
+					"thirdPlural": "paláukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "paláukdavau",
+					"secondSingular": "paláukdavai",
+					"thirdSingular": "paláukdavo",
+					"firstPlural": "paláukdavome, paláukdavom",
+					"secondPlural": "paláukdavote, paláukdavot",
+					"thirdPlural": "paláukdavo"
+				},
+				"future": {
+					"firstSingular": "paláuksiu",
+					"secondSingular": "paláuksi",
+					"thirdSingular": "paláuks",
+					"firstPlural": "paláuksime, paláuksim",
+					"secondPlural": "paláuksite, paláuksit",
+					"thirdPlural": "paláuks"
+				},
+				"conditional": {
+					"firstSingular": "paláukčiau",
+					"secondSingular": "paláuktum, paláuktumei",
+					"thirdSingular": "paláuktų",
+					"firstPlural": "paláuktumėme, paláuktumėm, paláuktume",
+					"secondPlural": "paláuktumėte, paláuktumėt",
+					"thirdPlural": "paláuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "paláuk, paláuki",
+					"secondPlural": "paláukite, paláukit",
+					"firstPlural": "paláukime, paláukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

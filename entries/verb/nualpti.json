@@ -1,0 +1,93 @@
+{
+	"key": "verb/nualpti",
+	"id": "01a1db16-77e5-71b7-a84c-3993ade79601",
+	"pos": "verb",
+	"baseForm": "nuálpti",
+	"plain": "nualpti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuálpstu",
+					"secondSingular": "nuálpsti",
+					"thirdSingular": "nuálpsta",
+					"firstPlural": "nuálpstame, nuálpstam",
+					"secondPlural": "nuálpstate, nuálpstat",
+					"thirdPlural": "nuálpsta"
+				},
+				"past": {
+					"firstSingular": "nuálpau",
+					"secondSingular": "nuálpai",
+					"thirdSingular": "nuálpo",
+					"firstPlural": "nuálpome, nuálpom",
+					"secondPlural": "nuálpote, nuálpot",
+					"thirdPlural": "nuálpo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuálpdavau",
+					"secondSingular": "nuálpdavai",
+					"thirdSingular": "nuálpdavo",
+					"firstPlural": "nuálpdavome, nuálpdavom",
+					"secondPlural": "nuálpdavote, nuálpdavot",
+					"thirdPlural": "nuálpdavo"
+				},
+				"future": {
+					"firstSingular": "nuálpsiu",
+					"secondSingular": "nuálpsi",
+					"thirdSingular": "nuálps",
+					"firstPlural": "nuálpsime, nuálpsim",
+					"secondPlural": "nuálpsite, nuálpsit",
+					"thirdPlural": "nuálps"
+				},
+				"conditional": {
+					"firstSingular": "nuálpčiau",
+					"secondSingular": "nuálptum, nuálptumei",
+					"thirdSingular": "nuálptų",
+					"firstPlural": "nuálptumėme, nuálptumėm, nuálptume",
+					"secondPlural": "nuálptumėte, nuálptumėt",
+					"thirdPlural": "nuálptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuálpk, nuálpki",
+					"secondPlural": "nuálpkite, nuálpkit",
+					"firstPlural": "nuálpkime, nuálpkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

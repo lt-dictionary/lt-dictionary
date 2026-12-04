@@ -1,0 +1,93 @@
+{
+	"key": "verb/juokauti",
+	"id": "01a1db16-77da-775e-895d-a3752101d4a6",
+	"pos": "verb",
+	"baseForm": "juokáuti",
+	"plain": "juokauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "juokáuju",
+					"secondSingular": "juokáuji",
+					"thirdSingular": "juokáuja",
+					"firstPlural": "juokáujame, juokáujam",
+					"secondPlural": "juokáujate, juokáujat",
+					"thirdPlural": "juokáuja"
+				},
+				"past": {
+					"firstSingular": "juokavaũ",
+					"secondSingular": "juokavaĩ",
+					"thirdSingular": "juokãvo",
+					"firstPlural": "juokãvome, juokãvom",
+					"secondPlural": "juokãvote, juokãvot",
+					"thirdPlural": "juokãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "juokáudavau",
+					"secondSingular": "juokáudavai",
+					"thirdSingular": "juokáudavo",
+					"firstPlural": "juokáudavome, juokáudavom",
+					"secondPlural": "juokáudavote, juokáudavot",
+					"thirdPlural": "juokáudavo"
+				},
+				"future": {
+					"firstSingular": "juokáusiu",
+					"secondSingular": "juokáusi",
+					"thirdSingular": "juokaũs",
+					"firstPlural": "juokáusime, juokáusim",
+					"secondPlural": "juokáusite, juokáusit",
+					"thirdPlural": "juokaũs"
+				},
+				"conditional": {
+					"firstSingular": "juokáučiau",
+					"secondSingular": "juokáutum, juokáutumei",
+					"thirdSingular": "juokáutų",
+					"firstPlural": "juokáutumėme, juokáutumėm, juokáutume",
+					"secondPlural": "juokáutumėte, juokáutumėt",
+					"thirdPlural": "juokáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "juokáuk, juokáuki",
+					"secondPlural": "juokáukite, juokáukit",
+					"firstPlural": "juokáukime, juokáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

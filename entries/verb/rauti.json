@@ -1,0 +1,93 @@
+{
+	"key": "verb/rauti",
+	"id": "01a1db16-77c0-77c0-8f47-73d4e3b469fc",
+	"pos": "verb",
+	"baseForm": "ráuti",
+	"plain": "rauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ráunu",
+					"secondSingular": "ráuni",
+					"thirdSingular": "ráuna",
+					"firstPlural": "ráuname, ráunam",
+					"secondPlural": "ráunate, ráunat",
+					"thirdPlural": "ráuna"
+				},
+				"past": {
+					"firstSingular": "róviau",
+					"secondSingular": "róvei",
+					"thirdSingular": "róvė",
+					"firstPlural": "róvėme, róvėm",
+					"secondPlural": "róvėte, róvėt",
+					"thirdPlural": "róvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ráudavau",
+					"secondSingular": "ráudavai",
+					"thirdSingular": "ráudavo",
+					"firstPlural": "ráudavome, ráudavom",
+					"secondPlural": "ráudavote, ráudavot",
+					"thirdPlural": "ráudavo"
+				},
+				"future": {
+					"firstSingular": "ráusiu",
+					"secondSingular": "ráusi",
+					"thirdSingular": "raũs",
+					"firstPlural": "ráusime, ráusim",
+					"secondPlural": "ráusite, ráusit",
+					"thirdPlural": "raũs"
+				},
+				"conditional": {
+					"firstSingular": "ráučiau",
+					"secondSingular": "ráutum, ráutumei",
+					"thirdSingular": "ráutų",
+					"firstPlural": "ráutumėme, ráutumėm, ráutume",
+					"secondPlural": "ráutumėte, ráutumėt",
+					"thirdPlural": "ráutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ráuk, ráuki",
+					"secondPlural": "ráukite, ráukit",
+					"firstPlural": "ráukime, ráukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

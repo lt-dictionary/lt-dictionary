@@ -1,0 +1,93 @@
+{
+	"key": "verb/pateikti",
+	"id": "01a1db16-77cc-71c1-9948-9cbc05f5b4c4",
+	"pos": "verb",
+	"baseForm": "patéikti",
+	"plain": "pateikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patéikiu",
+					"secondSingular": "patéiki",
+					"thirdSingular": "patéikia",
+					"firstPlural": "patéikiame, patéikiam",
+					"secondPlural": "patéikiate, patéikiat",
+					"thirdPlural": "patéikia"
+				},
+				"past": {
+					"firstSingular": "patéikiau",
+					"secondSingular": "patéikei",
+					"thirdSingular": "patéikė",
+					"firstPlural": "patéikėme, patéikėm",
+					"secondPlural": "patéikėte, patéikėt",
+					"thirdPlural": "patéikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "patéikdavau",
+					"secondSingular": "patéikdavai",
+					"thirdSingular": "patéikdavo",
+					"firstPlural": "patéikdavome, patéikdavom",
+					"secondPlural": "patéikdavote, patéikdavot",
+					"thirdPlural": "patéikdavo"
+				},
+				"future": {
+					"firstSingular": "patéiksiu",
+					"secondSingular": "patéiksi",
+					"thirdSingular": "patéiks",
+					"firstPlural": "patéiksime, patéiksim",
+					"secondPlural": "patéiksite, patéiksit",
+					"thirdPlural": "patéiks"
+				},
+				"conditional": {
+					"firstSingular": "patéikčiau",
+					"secondSingular": "patéiktum, patéiktumei",
+					"thirdSingular": "patéiktų",
+					"firstPlural": "patéiktumėme, patéiktumėm, patéiktume",
+					"secondPlural": "patéiktumėte, patéiktumėt",
+					"thirdPlural": "patéiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patéik, patéiki",
+					"secondPlural": "patéikite, patéikit",
+					"firstPlural": "patéikime, patéikim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/isvalyti",
+	"id": "01a1db16-77b7-75e9-a42f-325a4d78e9fc",
+	"pos": "verb",
+	"baseForm": "išvalýti",
+	"plain": "išvalyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ìšvalau",
+					"secondSingular": "ìšvalai",
+					"thirdSingular": "ìšvalo",
+					"firstPlural": "ìšvalome, ìšvalom",
+					"secondPlural": "ìšvalote, ìšvalot",
+					"thirdPlural": "ìšvalo"
+				},
+				"past": {
+					"firstSingular": "ìšvaliau",
+					"secondSingular": "ìšvalei",
+					"thirdSingular": "ìšvalė",
+					"firstPlural": "ìšvalėme, ìšvalėm",
+					"secondPlural": "ìšvalėte, ìšvalėt",
+					"thirdPlural": "ìšvalė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išvalýdavau",
+					"secondSingular": "išvalýdavai",
+					"thirdSingular": "išvalýdavo",
+					"firstPlural": "išvalýdavome, išvalýdavom",
+					"secondPlural": "išvalýdavote, išvalýdavot",
+					"thirdPlural": "išvalýdavo"
+				},
+				"future": {
+					"firstSingular": "išvalýsiu",
+					"secondSingular": "išvalýsi",
+					"thirdSingular": "išvalỹs",
+					"firstPlural": "išvalýsime, išvalýsim",
+					"secondPlural": "išvalýsite, išvalýsit",
+					"thirdPlural": "išvalỹs"
+				},
+				"conditional": {
+					"firstSingular": "išvalýčiau",
+					"secondSingular": "išvalýtum, išvalýtumei",
+					"thirdSingular": "išvalýtų",
+					"firstPlural": "išvalýtumėme, išvalýtumėm, išvalýtume",
+					"secondPlural": "išvalýtumėte, išvalýtumėt",
+					"thirdPlural": "išvalýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išvalýk, išvalýki",
+					"secondPlural": "išvalýkite, išvalýkit",
+					"firstPlural": "išvalýkime, išvalýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

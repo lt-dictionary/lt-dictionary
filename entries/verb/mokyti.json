@@ -1,0 +1,93 @@
+{
+	"key": "verb/mokyti",
+	"id": "019a7589-2075-7c87-885b-0aa2e5195c34",
+	"pos": "verb",
+	"baseForm": "mókyti",
+	"plain": "mokyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mókau",
+					"secondSingular": "mókai",
+					"thirdSingular": "móko",
+					"firstPlural": "mókome, mókom",
+					"secondPlural": "mókote, mókot",
+					"thirdPlural": "móko"
+				},
+				"past": {
+					"firstSingular": "mókiau",
+					"secondSingular": "mókei",
+					"thirdSingular": "mókė",
+					"firstPlural": "mókėme, mókėm",
+					"secondPlural": "mókėte, mókėt",
+					"thirdPlural": "mókė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mókydavau",
+					"secondSingular": "mókydavai",
+					"thirdSingular": "mókydavo",
+					"firstPlural": "mókydavome, mókydavom",
+					"secondPlural": "mókydavote, mókydavot",
+					"thirdPlural": "mókydavo"
+				},
+				"future": {
+					"firstSingular": "mókysiu",
+					"secondSingular": "mókysi",
+					"thirdSingular": "mókys",
+					"firstPlural": "mókysime, mókysim",
+					"secondPlural": "mókysite, mókysit",
+					"thirdPlural": "mókys"
+				},
+				"conditional": {
+					"firstSingular": "mókyčiau",
+					"secondSingular": "mókytum, mókytumei",
+					"thirdSingular": "mókytų",
+					"firstPlural": "mókytumėme, mókytumėm, mókytume",
+					"secondPlural": "mókytumėte, mókytumėt",
+					"thirdPlural": "mókytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mókyk, mókyki",
+					"secondPlural": "mókykite, mókykit",
+					"firstPlural": "mókykime, mókykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

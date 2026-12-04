@@ -1,0 +1,93 @@
+{
+	"key": "verb/zvejoti",
+	"id": "01a1db16-77e4-703d-b341-ab72b0143717",
+	"pos": "verb",
+	"baseForm": "žvejóti",
+	"plain": "žvejoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žvejóju",
+					"secondSingular": "žvejóji",
+					"thirdSingular": "žvejója",
+					"firstPlural": "žvejójame, žvejójam",
+					"secondPlural": "žvejójate, žvejójat",
+					"thirdPlural": "žvejója"
+				},
+				"past": {
+					"firstSingular": "žvejójau",
+					"secondSingular": "žvejójai",
+					"thirdSingular": "žvejójo",
+					"firstPlural": "žvejójome, žvejójom",
+					"secondPlural": "žvejójote, žvejójot",
+					"thirdPlural": "žvejójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žvejódavau",
+					"secondSingular": "žvejódavai",
+					"thirdSingular": "žvejódavo",
+					"firstPlural": "žvejódavome, žvejódavom",
+					"secondPlural": "žvejódavote, žvejódavot",
+					"thirdPlural": "žvejódavo"
+				},
+				"future": {
+					"firstSingular": "žvejósiu",
+					"secondSingular": "žvejósi",
+					"thirdSingular": "žvejõs",
+					"firstPlural": "žvejósime, žvejósim",
+					"secondPlural": "žvejósite, žvejósit",
+					"thirdPlural": "žvejõs"
+				},
+				"conditional": {
+					"firstSingular": "žvejóčiau",
+					"secondSingular": "žvejótum, žvejótumei",
+					"thirdSingular": "žvejótų",
+					"firstPlural": "žvejótumėme, žvejótumėm, žvejótume",
+					"secondPlural": "žvejótumėte, žvejótumėt",
+					"thirdPlural": "žvejótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žvejók, žvejóki",
+					"secondPlural": "žvejókite, žvejókit",
+					"firstPlural": "žvejókime, žvejókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

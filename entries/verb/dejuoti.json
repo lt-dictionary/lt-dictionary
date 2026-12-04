@@ -1,0 +1,93 @@
+{
+	"key": "verb/dejuoti",
+	"id": "01a1db16-77e5-71b7-a84c-294401e6fd61",
+	"pos": "verb",
+	"baseForm": "dejúoti",
+	"plain": "dejuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dejúoju",
+					"secondSingular": "dejúoji",
+					"thirdSingular": "dejúoja",
+					"firstPlural": "dejúojame, dejúojam",
+					"secondPlural": "dejúojate, dejúojat",
+					"thirdPlural": "dejúoja"
+				},
+				"past": {
+					"firstSingular": "dejavaũ",
+					"secondSingular": "dejavaĩ",
+					"thirdSingular": "dejãvo",
+					"firstPlural": "dejãvome, dejãvom",
+					"secondPlural": "dejãvote, dejãvot",
+					"thirdPlural": "dejãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dejúodavau",
+					"secondSingular": "dejúodavai",
+					"thirdSingular": "dejúodavo",
+					"firstPlural": "dejúodavome, dejúodavom",
+					"secondPlural": "dejúodavote, dejúodavot",
+					"thirdPlural": "dejúodavo"
+				},
+				"future": {
+					"firstSingular": "dejúosiu",
+					"secondSingular": "dejúosi",
+					"thirdSingular": "dejuõs",
+					"firstPlural": "dejúosime, dejúosim",
+					"secondPlural": "dejúosite, dejúosit",
+					"thirdPlural": "dejuõs"
+				},
+				"conditional": {
+					"firstSingular": "dejúočiau",
+					"secondSingular": "dejúotum, dejúotumei",
+					"thirdSingular": "dejúotų",
+					"firstPlural": "dejúotumėme, dejúotumėm, dejúotume",
+					"secondPlural": "dejúotumėte, dejúotumėt",
+					"thirdPlural": "dejúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dejúok, dejúoki",
+					"secondPlural": "dejúokite, dejúokit",
+					"firstPlural": "dejúokime, dejúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

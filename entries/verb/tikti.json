@@ -1,0 +1,93 @@
+{
+	"key": "verb/tikti",
+	"id": "01a1db16-77da-775e-895d-22d927bd1dd2",
+	"pos": "verb",
+	"baseForm": "tìkti",
+	"plain": "tikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tinkù",
+					"secondSingular": "tinkì",
+					"thirdSingular": "tiñka",
+					"firstPlural": "tiñkame, tiñkam",
+					"secondPlural": "tiñkate, tiñkat",
+					"thirdPlural": "tiñka"
+				},
+				"past": {
+					"firstSingular": "tikaũ",
+					"secondSingular": "tikaĩ",
+					"thirdSingular": "tìko",
+					"firstPlural": "tìkome, tìkom",
+					"secondPlural": "tìkote, tìkot",
+					"thirdPlural": "tìko"
+				},
+				"pastFrequent": {
+					"firstSingular": "tìkdavau",
+					"secondSingular": "tìkdavai",
+					"thirdSingular": "tìkdavo",
+					"firstPlural": "tìkdavome, tìkdavom",
+					"secondPlural": "tìkdavote, tìkdavot",
+					"thirdPlural": "tìkdavo"
+				},
+				"future": {
+					"firstSingular": "tìksiu",
+					"secondSingular": "tìksi",
+					"thirdSingular": "tìks",
+					"firstPlural": "tìksime, tìksim",
+					"secondPlural": "tìksite, tìksit",
+					"thirdPlural": "tìks"
+				},
+				"conditional": {
+					"firstSingular": "tìkčiau",
+					"secondSingular": "tìktum, tìktumei",
+					"thirdSingular": "tìktų",
+					"firstPlural": "tìktumėme, tìktumėm, tìktume",
+					"secondPlural": "tìktumėte, tìktumėt",
+					"thirdPlural": "tìktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tìk, tìki",
+					"secondPlural": "tìkite, tìkit",
+					"firstPlural": "tìkime, tìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

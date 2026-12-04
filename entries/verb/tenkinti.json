@@ -1,0 +1,93 @@
+{
+	"key": "verb/tenkinti",
+	"id": "01a1db16-77da-775e-895d-32e5ffb1b010",
+	"pos": "verb",
+	"baseForm": "teñkinti",
+	"plain": "tenkinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teñkinu",
+					"secondSingular": "teñkini",
+					"thirdSingular": "teñkina",
+					"firstPlural": "teñkiname, teñkinam",
+					"secondPlural": "teñkinate, teñkinat",
+					"thirdPlural": "teñkina"
+				},
+				"past": {
+					"firstSingular": "teñkinau",
+					"secondSingular": "teñkinai",
+					"thirdSingular": "teñkino",
+					"firstPlural": "teñkinome, teñkinom",
+					"secondPlural": "teñkinote, teñkinot",
+					"thirdPlural": "teñkino"
+				},
+				"pastFrequent": {
+					"firstSingular": "teñkindavau",
+					"secondSingular": "teñkindavai",
+					"thirdSingular": "teñkindavo",
+					"firstPlural": "teñkindavome, teñkindavom",
+					"secondPlural": "teñkindavote, teñkindavot",
+					"thirdPlural": "teñkindavo"
+				},
+				"future": {
+					"firstSingular": "teñkinsiu",
+					"secondSingular": "teñkinsi",
+					"thirdSingular": "teñkins",
+					"firstPlural": "teñkinsime, teñkinsim",
+					"secondPlural": "teñkinsite, teñkinsit",
+					"thirdPlural": "teñkins"
+				},
+				"conditional": {
+					"firstSingular": "teñkinčiau",
+					"secondSingular": "teñkintum, teñkintumei",
+					"thirdSingular": "teñkintų",
+					"firstPlural": "teñkintumėme, teñkintumėm, teñkintume",
+					"secondPlural": "teñkintumėte, teñkintumėt",
+					"thirdPlural": "teñkintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teñkink, teñkinki",
+					"secondPlural": "teñkinkite, teñkinkit",
+					"firstPlural": "teñkinkime, teñkinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

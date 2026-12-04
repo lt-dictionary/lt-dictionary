@@ -1,0 +1,93 @@
+{
+	"key": "verb/egzistuoti",
+	"id": "01a1db16-77dd-7761-9378-b89a9d045d2a",
+	"pos": "verb",
+	"baseForm": "egzistúoti",
+	"plain": "egzistuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "egzistúoju",
+					"secondSingular": "egzistúoji",
+					"thirdSingular": "egzistúoja",
+					"firstPlural": "egzistúojame, egzistúojam",
+					"secondPlural": "egzistúojate, egzistúojat",
+					"thirdPlural": "egzistúoja"
+				},
+				"past": {
+					"firstSingular": "egzistavaũ",
+					"secondSingular": "egzistavaĩ",
+					"thirdSingular": "egzistãvo",
+					"firstPlural": "egzistãvome, egzistãvom",
+					"secondPlural": "egzistãvote, egzistãvot",
+					"thirdPlural": "egzistãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "egzistúodavau",
+					"secondSingular": "egzistúodavai",
+					"thirdSingular": "egzistúodavo",
+					"firstPlural": "egzistúodavome, egzistúodavom",
+					"secondPlural": "egzistúodavote, egzistúodavot",
+					"thirdPlural": "egzistúodavo"
+				},
+				"future": {
+					"firstSingular": "egzistúosiu",
+					"secondSingular": "egzistúosi",
+					"thirdSingular": "egzistuõs",
+					"firstPlural": "egzistúosime, egzistúosim",
+					"secondPlural": "egzistúosite, egzistúosit",
+					"thirdPlural": "egzistuõs"
+				},
+				"conditional": {
+					"firstSingular": "egzistúočiau",
+					"secondSingular": "egzistúotum, egzistúotumei",
+					"thirdSingular": "egzistúotų",
+					"firstPlural": "egzistúotumėme, egzistúotumėm, egzistúotume",
+					"secondPlural": "egzistúotumėte, egzistúotumėt",
+					"thirdPlural": "egzistúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "egzistúok, egzistúoki",
+					"secondPlural": "egzistúokite, egzistúokit",
+					"firstPlural": "egzistúokime, egzistúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

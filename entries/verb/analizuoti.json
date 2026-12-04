@@ -1,0 +1,93 @@
+{
+	"key": "verb/analizuoti",
+	"id": "01a1db16-77e5-71b7-a84c-14b411cc4a40",
+	"pos": "verb",
+	"baseForm": "analizúoti",
+	"plain": "analizuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "analizúoju",
+					"secondSingular": "analizúoji",
+					"thirdSingular": "analizúoja",
+					"firstPlural": "analizúojame, analizúojam",
+					"secondPlural": "analizúojate, analizúojat",
+					"thirdPlural": "analizúoja"
+				},
+				"past": {
+					"firstSingular": "analizavaũ",
+					"secondSingular": "analizavaĩ",
+					"thirdSingular": "analizãvo",
+					"firstPlural": "analizãvome, analizãvom",
+					"secondPlural": "analizãvote, analizãvot",
+					"thirdPlural": "analizãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "analizúodavau",
+					"secondSingular": "analizúodavai",
+					"thirdSingular": "analizúodavo",
+					"firstPlural": "analizúodavome, analizúodavom",
+					"secondPlural": "analizúodavote, analizúodavot",
+					"thirdPlural": "analizúodavo"
+				},
+				"future": {
+					"firstSingular": "analizúosiu",
+					"secondSingular": "analizúosi",
+					"thirdSingular": "analizuõs",
+					"firstPlural": "analizúosime, analizúosim",
+					"secondPlural": "analizúosite, analizúosit",
+					"thirdPlural": "analizuõs"
+				},
+				"conditional": {
+					"firstSingular": "analizúočiau",
+					"secondSingular": "analizúotum, analizúotumei",
+					"thirdSingular": "analizúotų",
+					"firstPlural": "analizúotumėme, analizúotumėm, analizúotume",
+					"secondPlural": "analizúotumėte, analizúotumėt",
+					"thirdPlural": "analizúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "analizúok, analizúoki",
+					"secondPlural": "analizúokite, analizúokit",
+					"firstPlural": "analizúokime, analizúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

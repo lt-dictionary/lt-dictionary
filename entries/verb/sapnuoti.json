@@ -1,0 +1,93 @@
+{
+	"key": "verb/sapnuoti",
+	"id": "01a1db16-77ab-74ec-a03b-e7238a1f8c3d",
+	"pos": "verb",
+	"baseForm": "sapnúoti",
+	"plain": "sapnuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sapnúoju",
+					"secondSingular": "sapnúoji",
+					"thirdSingular": "sapnúoja",
+					"firstPlural": "sapnúojame, sapnúojam",
+					"secondPlural": "sapnúojate, sapnúojat",
+					"thirdPlural": "sapnúoja"
+				},
+				"past": {
+					"firstSingular": "sapnavaũ",
+					"secondSingular": "sapnavaĩ",
+					"thirdSingular": "sapnãvo",
+					"firstPlural": "sapnãvome, sapnãvom",
+					"secondPlural": "sapnãvote, sapnãvot",
+					"thirdPlural": "sapnãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sapnúodavau",
+					"secondSingular": "sapnúodavai",
+					"thirdSingular": "sapnúodavo",
+					"firstPlural": "sapnúodavome, sapnúodavom",
+					"secondPlural": "sapnúodavote, sapnúodavot",
+					"thirdPlural": "sapnúodavo"
+				},
+				"future": {
+					"firstSingular": "sapnúosiu",
+					"secondSingular": "sapnúosi",
+					"thirdSingular": "sapnuõs",
+					"firstPlural": "sapnúosime, sapnúosim",
+					"secondPlural": "sapnúosite, sapnúosit",
+					"thirdPlural": "sapnuõs"
+				},
+				"conditional": {
+					"firstSingular": "sapnúočiau",
+					"secondSingular": "sapnúotum, sapnúotumei",
+					"thirdSingular": "sapnúotų",
+					"firstPlural": "sapnúotumėme, sapnúotumėm, sapnúotume",
+					"secondPlural": "sapnúotumėte, sapnúotumėt",
+					"thirdPlural": "sapnúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sapnúok, sapnúoki",
+					"secondPlural": "sapnúokite, sapnúokit",
+					"firstPlural": "sapnúokime, sapnúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

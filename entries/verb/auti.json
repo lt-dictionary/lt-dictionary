@@ -1,0 +1,93 @@
+{
+	"key": "verb/auti",
+	"id": "01a1db16-77bc-765e-941f-26feda9e3531",
+	"pos": "verb",
+	"baseForm": "aũti",
+	"plain": "auti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aunù",
+					"secondSingular": "aunì",
+					"thirdSingular": "aũna",
+					"firstPlural": "aũname, aũnam",
+					"secondPlural": "aũnate, aũnat",
+					"thirdPlural": "aũna"
+				},
+				"past": {
+					"firstSingular": "aviaũ",
+					"secondSingular": "aveĩ",
+					"thirdSingular": "ãvė",
+					"firstPlural": "ãvėme, ãvėm",
+					"secondPlural": "ãvėte, ãvėt",
+					"thirdPlural": "ãvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "aũdavau",
+					"secondSingular": "aũdavai",
+					"thirdSingular": "aũdavo",
+					"firstPlural": "aũdavome, aũdavom",
+					"secondPlural": "aũdavote, aũdavot",
+					"thirdPlural": "aũdavo"
+				},
+				"future": {
+					"firstSingular": "aũsiu",
+					"secondSingular": "aũsi",
+					"thirdSingular": "aũs",
+					"firstPlural": "aũsime, aũsim",
+					"secondPlural": "aũsite, aũsit",
+					"thirdPlural": "aũs"
+				},
+				"conditional": {
+					"firstSingular": "aũčiau",
+					"secondSingular": "aũtum, aũtumei",
+					"thirdSingular": "aũtų",
+					"firstPlural": "aũtumėme, aũtumėm, aũtume",
+					"secondPlural": "aũtumėte, aũtumėt",
+					"thirdPlural": "aũtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aũk, aũki",
+					"secondPlural": "aũkite, aũkit",
+					"firstPlural": "aũkime, aũkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/vartoti",
+	"id": "01a1db16-77ac-7641-8a97-340afc1c118f",
+	"pos": "verb",
+	"baseForm": "vartóti",
+	"plain": "vartoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vartóju",
+					"secondSingular": "vartóji",
+					"thirdSingular": "vartója",
+					"firstPlural": "vartójame, vartójam",
+					"secondPlural": "vartójate, vartójat",
+					"thirdPlural": "vartója"
+				},
+				"past": {
+					"firstSingular": "vartójau",
+					"secondSingular": "vartójai",
+					"thirdSingular": "vartójo",
+					"firstPlural": "vartójome, vartójom",
+					"secondPlural": "vartójote, vartójot",
+					"thirdPlural": "vartójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vartódavau",
+					"secondSingular": "vartódavai",
+					"thirdSingular": "vartódavo",
+					"firstPlural": "vartódavome, vartódavom",
+					"secondPlural": "vartódavote, vartódavot",
+					"thirdPlural": "vartódavo"
+				},
+				"future": {
+					"firstSingular": "vartósiu",
+					"secondSingular": "vartósi",
+					"thirdSingular": "vartõs",
+					"firstPlural": "vartósime, vartósim",
+					"secondPlural": "vartósite, vartósit",
+					"thirdPlural": "vartõs"
+				},
+				"conditional": {
+					"firstSingular": "vartóčiau",
+					"secondSingular": "vartótum, vartótumei",
+					"thirdSingular": "vartótų",
+					"firstPlural": "vartótumėme, vartótumėm, vartótume",
+					"secondPlural": "vartótumėte, vartótumėt",
+					"thirdPlural": "vartótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vartók, vartóki",
+					"secondPlural": "vartókite, vartókit",
+					"firstPlural": "vartókime, vartókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

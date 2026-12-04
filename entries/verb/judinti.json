@@ -1,0 +1,93 @@
+{
+	"key": "verb/judinti",
+	"id": "01a1db16-77ac-7641-8a97-2c3bc5997ee2",
+	"pos": "verb",
+	"baseForm": "jùdinti",
+	"plain": "judinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jùdinu",
+					"secondSingular": "jùdini",
+					"thirdSingular": "jùdina",
+					"firstPlural": "jùdiname, jùdinam",
+					"secondPlural": "jùdinate, jùdinat",
+					"thirdPlural": "jùdina"
+				},
+				"past": {
+					"firstSingular": "jùdinau",
+					"secondSingular": "jùdinai",
+					"thirdSingular": "jùdino",
+					"firstPlural": "jùdinome, jùdinom",
+					"secondPlural": "jùdinote, jùdinot",
+					"thirdPlural": "jùdino"
+				},
+				"pastFrequent": {
+					"firstSingular": "jùdindavau",
+					"secondSingular": "jùdindavai",
+					"thirdSingular": "jùdindavo",
+					"firstPlural": "jùdindavome, jùdindavom",
+					"secondPlural": "jùdindavote, jùdindavot",
+					"thirdPlural": "jùdindavo"
+				},
+				"future": {
+					"firstSingular": "jùdinsiu",
+					"secondSingular": "jùdinsi",
+					"thirdSingular": "jùdins",
+					"firstPlural": "jùdinsime, jùdinsim",
+					"secondPlural": "jùdinsite, jùdinsit",
+					"thirdPlural": "jùdins"
+				},
+				"conditional": {
+					"firstSingular": "jùdinčiau",
+					"secondSingular": "jùdintum, jùdintumei",
+					"thirdSingular": "jùdintų",
+					"firstPlural": "jùdintumėme, jùdintumėm, jùdintume",
+					"secondPlural": "jùdintumėte, jùdintumėt",
+					"thirdPlural": "jùdintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jùdink, jùdinki",
+					"secondPlural": "jùdinkite, jùdinkit",
+					"firstPlural": "jùdinkime, jùdinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

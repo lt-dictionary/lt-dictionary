@@ -1,0 +1,93 @@
+{
+	"key": "verb/dovanoti",
+	"id": "01a1db16-77dd-7761-9378-e3641ec79269",
+	"pos": "verb",
+	"baseForm": "dovanóti",
+	"plain": "dovanoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dovanóju",
+					"secondSingular": "dovanóji",
+					"thirdSingular": "dovanója",
+					"firstPlural": "dovanójame, dovanójam",
+					"secondPlural": "dovanójate, dovanójat",
+					"thirdPlural": "dovanója"
+				},
+				"past": {
+					"firstSingular": "dovanójau",
+					"secondSingular": "dovanójai",
+					"thirdSingular": "dovanójo",
+					"firstPlural": "dovanójome, dovanójom",
+					"secondPlural": "dovanójote, dovanójot",
+					"thirdPlural": "dovanójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dovanódavau",
+					"secondSingular": "dovanódavai",
+					"thirdSingular": "dovanódavo",
+					"firstPlural": "dovanódavome, dovanódavom",
+					"secondPlural": "dovanódavote, dovanódavot",
+					"thirdPlural": "dovanódavo"
+				},
+				"future": {
+					"firstSingular": "dovanósiu",
+					"secondSingular": "dovanósi",
+					"thirdSingular": "dovanõs",
+					"firstPlural": "dovanósime, dovanósim",
+					"secondPlural": "dovanósite, dovanósit",
+					"thirdPlural": "dovanõs"
+				},
+				"conditional": {
+					"firstSingular": "dovanóčiau",
+					"secondSingular": "dovanótum, dovanótumei",
+					"thirdSingular": "dovanótų",
+					"firstPlural": "dovanótumėme, dovanótumėm, dovanótume",
+					"secondPlural": "dovanótumėte, dovanótumėt",
+					"thirdPlural": "dovanótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dovanók, dovanóki",
+					"secondPlural": "dovanókite, dovanókit",
+					"firstPlural": "dovanókime, dovanókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

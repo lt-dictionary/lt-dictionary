@@ -1,0 +1,93 @@
+{
+	"key": "verb/planuoti",
+	"id": "01a1db16-77d0-7548-8ffa-0de493c63339",
+	"pos": "verb",
+	"baseForm": "planúoti",
+	"plain": "planuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "planúoju",
+					"secondSingular": "planúoji",
+					"thirdSingular": "planúoja",
+					"firstPlural": "planúojame, planúojam",
+					"secondPlural": "planúojate, planúojat",
+					"thirdPlural": "planúoja"
+				},
+				"past": {
+					"firstSingular": "planavaũ",
+					"secondSingular": "planavaĩ",
+					"thirdSingular": "planãvo",
+					"firstPlural": "planãvome, planãvom",
+					"secondPlural": "planãvote, planãvot",
+					"thirdPlural": "planãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "planúodavau",
+					"secondSingular": "planúodavai",
+					"thirdSingular": "planúodavo",
+					"firstPlural": "planúodavome, planúodavom",
+					"secondPlural": "planúodavote, planúodavot",
+					"thirdPlural": "planúodavo"
+				},
+				"future": {
+					"firstSingular": "planúosiu",
+					"secondSingular": "planúosi",
+					"thirdSingular": "planuõs",
+					"firstPlural": "planúosime, planúosim",
+					"secondPlural": "planúosite, planúosit",
+					"thirdPlural": "planuõs"
+				},
+				"conditional": {
+					"firstSingular": "planúočiau",
+					"secondSingular": "planúotum, planúotumei",
+					"thirdSingular": "planúotų",
+					"firstPlural": "planúotumėme, planúotumėm, planúotume",
+					"secondPlural": "planúotumėte, planúotumėt",
+					"thirdPlural": "planúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "planúok, planúoki",
+					"secondPlural": "planúokite, planúokit",
+					"firstPlural": "planúokime, planúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

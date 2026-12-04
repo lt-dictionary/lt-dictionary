@@ -1,0 +1,93 @@
+{
+	"key": "verb/pasiduoti",
+	"id": "01a1db16-77e2-74cc-9774-c04c0bd66e35",
+	"pos": "verb",
+	"baseForm": "pasidúoti",
+	"plain": "pasiduoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasidúodu",
+					"secondSingular": "pasidúodi",
+					"thirdSingular": "pasidúoda",
+					"firstPlural": "pasidúodame, pasidúodam",
+					"secondPlural": "pasidúodate, pasidúodat",
+					"thirdPlural": "pasidúoda"
+				},
+				"past": {
+					"firstSingular": "pasìdaviau",
+					"secondSingular": "pasìdavei",
+					"thirdSingular": "pasìdavė",
+					"firstPlural": "pasìdavėme, pasìdavėm",
+					"secondPlural": "pasìdavėte, pasìdavėt",
+					"thirdPlural": "pasìdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasidúodavau",
+					"secondSingular": "pasidúodavai",
+					"thirdSingular": "pasidúodavo",
+					"firstPlural": "pasidúodavome, pasidúodavom",
+					"secondPlural": "pasidúodavote, pasidúodavot",
+					"thirdPlural": "pasidúodavo"
+				},
+				"future": {
+					"firstSingular": "pasidúosiu",
+					"secondSingular": "pasidúosi",
+					"thirdSingular": "pasiduõs",
+					"firstPlural": "pasidúosime, pasidúosim",
+					"secondPlural": "pasidúosite, pasidúosit",
+					"thirdPlural": "pasiduõs"
+				},
+				"conditional": {
+					"firstSingular": "pasidúočiau",
+					"secondSingular": "pasidúotum, pasidúotumei",
+					"thirdSingular": "pasidúotų",
+					"firstPlural": "pasidúotumėme, pasidúotumėm, pasidúotume",
+					"secondPlural": "pasidúotumėte, pasidúotumėt",
+					"thirdPlural": "pasidúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasidúok, pasidúoki",
+					"secondPlural": "pasidúokite, pasidúokit",
+					"firstPlural": "pasidúokime, pasidúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

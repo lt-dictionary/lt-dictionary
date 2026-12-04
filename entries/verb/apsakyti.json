@@ -1,0 +1,93 @@
+{
+	"key": "verb/apsakyti",
+	"id": "01a1db16-77b0-7373-8042-8dfead0fd7c0",
+	"pos": "verb",
+	"baseForm": "apsakýti",
+	"plain": "apsakyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apsakaũ",
+					"secondSingular": "apsakaĩ",
+					"thirdSingular": "apsãko",
+					"firstPlural": "apsãkome, apsãkom",
+					"secondPlural": "apsãkote, apsãkot",
+					"thirdPlural": "apsãko"
+				},
+				"past": {
+					"firstSingular": "apsakiaũ",
+					"secondSingular": "apsakeĩ",
+					"thirdSingular": "apsãkė",
+					"firstPlural": "apsãkėme, apsãkėm",
+					"secondPlural": "apsãkėte, apsãkėt",
+					"thirdPlural": "apsãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apsakýdavau",
+					"secondSingular": "apsakýdavai",
+					"thirdSingular": "apsakýdavo",
+					"firstPlural": "apsakýdavome, apsakýdavom",
+					"secondPlural": "apsakýdavote, apsakýdavot",
+					"thirdPlural": "apsakýdavo"
+				},
+				"future": {
+					"firstSingular": "apsakýsiu",
+					"secondSingular": "apsakýsi",
+					"thirdSingular": "apsakỹs",
+					"firstPlural": "apsakýsime, apsakýsim",
+					"secondPlural": "apsakýsite, apsakýsit",
+					"thirdPlural": "apsakỹs"
+				},
+				"conditional": {
+					"firstSingular": "apsakýčiau",
+					"secondSingular": "apsakýtum, apsakýtumei",
+					"thirdSingular": "apsakýtų",
+					"firstPlural": "apsakýtumėme, apsakýtumėm, apsakýtume",
+					"secondPlural": "apsakýtumėte, apsakýtumėt",
+					"thirdPlural": "apsakýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apsakýk, apsakýki",
+					"secondPlural": "apsakýkite, apsakýkit",
+					"firstPlural": "apsakýkime, apsakýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

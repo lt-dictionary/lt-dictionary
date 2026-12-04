@@ -1,0 +1,97 @@
+{
+	"key": "verb/sakyti",
+	"id": "019a758b-2f11-748d-a16f-4aa4aae48653",
+	"pos": "verb",
+	"baseForm": "sakýti",
+	"plain": "sakyti",
+	"facts": [
+		{
+			"key": "imperfective"
+		}
+	],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sakaũ",
+					"secondSingular": "sakaĩ",
+					"thirdSingular": "sãko",
+					"firstPlural": "sãkome, sãkom",
+					"secondPlural": "sãkote, sãkot",
+					"thirdPlural": "sãko"
+				},
+				"past": {
+					"firstSingular": "sakiaũ",
+					"secondSingular": "sakeĩ",
+					"thirdSingular": "sãkė",
+					"firstPlural": "sãkėme, sãkėm",
+					"secondPlural": "sãkėte, sãkėt",
+					"thirdPlural": "sãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sakýdavau",
+					"secondSingular": "sakýdavai",
+					"thirdSingular": "sakýdavo",
+					"firstPlural": "sakýdavome, sakýdavom",
+					"secondPlural": "sakýdavote, sakýdavot",
+					"thirdPlural": "sakýdavo"
+				},
+				"future": {
+					"firstSingular": "sakýsiu",
+					"secondSingular": "sakýsi",
+					"thirdSingular": "sakỹs",
+					"firstPlural": "sakýsime, sakýsim",
+					"secondPlural": "sakýsite, sakýsit",
+					"thirdPlural": "sakỹs"
+				},
+				"conditional": {
+					"firstSingular": "sakýčiau",
+					"secondSingular": "sakýtum, sakýtumei",
+					"thirdSingular": "sakýtų",
+					"firstPlural": "sakýtumėme, sakýtumėm, sakýtume",
+					"secondPlural": "sakýtumėte, sakýtumėt",
+					"thirdPlural": "sakýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sakýk, sakýki",
+					"secondPlural": "sakýkite, sakýkit",
+					"firstPlural": "sakýkime, sakýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/kaukti",
+	"id": "01a1db16-77d9-740f-8675-679ef0edffe4",
+	"pos": "verb",
+	"baseForm": "kaũkti",
+	"plain": "kaukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaukiù",
+					"secondSingular": "kaukì",
+					"thirdSingular": "kaũkia",
+					"firstPlural": "kaũkiame, kaũkiam",
+					"secondPlural": "kaũkiate, kaũkiat",
+					"thirdPlural": "kaũkia"
+				},
+				"past": {
+					"firstSingular": "kaukiaũ",
+					"secondSingular": "kaukeĩ",
+					"thirdSingular": "kaũkė",
+					"firstPlural": "kaũkėme, kaũkėm",
+					"secondPlural": "kaũkėte, kaũkėt",
+					"thirdPlural": "kaũkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaũkdavau",
+					"secondSingular": "kaũkdavai",
+					"thirdSingular": "kaũkdavo",
+					"firstPlural": "kaũkdavome, kaũkdavom",
+					"secondPlural": "kaũkdavote, kaũkdavot",
+					"thirdPlural": "kaũkdavo"
+				},
+				"future": {
+					"firstSingular": "kaũksiu",
+					"secondSingular": "kaũksi",
+					"thirdSingular": "kaũks",
+					"firstPlural": "kaũksime, kaũksim",
+					"secondPlural": "kaũksite, kaũksit",
+					"thirdPlural": "kaũks"
+				},
+				"conditional": {
+					"firstSingular": "kaũkčiau",
+					"secondSingular": "kaũktum, kaũktumei",
+					"thirdSingular": "kaũktų",
+					"firstPlural": "kaũktumėme, kaũktumėm, kaũktume",
+					"secondPlural": "kaũktumėte, kaũktumėt",
+					"thirdPlural": "kaũktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kaũk, kaũki",
+					"secondPlural": "kaũkite, kaũkit",
+					"firstPlural": "kaũkime, kaũkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

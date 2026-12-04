@@ -1,0 +1,93 @@
+{
+	"key": "verb/numatyti",
+	"id": "01a1db16-77d6-75af-84ad-71130d4ef998",
+	"pos": "verb",
+	"baseForm": "numatýti",
+	"plain": "numatyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nùmatau",
+					"secondSingular": "nùmatai",
+					"thirdSingular": "nùmato",
+					"firstPlural": "nùmatome, nùmatom",
+					"secondPlural": "nùmatote, nùmatot",
+					"thirdPlural": "nùmato"
+				},
+				"past": {
+					"firstSingular": "nùmačiau",
+					"secondSingular": "nùmatei",
+					"thirdSingular": "nùmatė",
+					"firstPlural": "nùmatėme, nùmatėm",
+					"secondPlural": "nùmatėte, nùmatėt",
+					"thirdPlural": "nùmatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "numatýdavau",
+					"secondSingular": "numatýdavai",
+					"thirdSingular": "numatýdavo",
+					"firstPlural": "numatýdavome, numatýdavom",
+					"secondPlural": "numatýdavote, numatýdavot",
+					"thirdPlural": "numatýdavo"
+				},
+				"future": {
+					"firstSingular": "numatýsiu",
+					"secondSingular": "numatýsi",
+					"thirdSingular": "numatỹs",
+					"firstPlural": "numatýsime, numatýsim",
+					"secondPlural": "numatýsite, numatýsit",
+					"thirdPlural": "numatỹs"
+				},
+				"conditional": {
+					"firstSingular": "numatýčiau",
+					"secondSingular": "numatýtum, numatýtumei",
+					"thirdSingular": "numatýtų",
+					"firstPlural": "numatýtumėme, numatýtumėm, numatýtume",
+					"secondPlural": "numatýtumėte, numatýtumėt",
+					"thirdPlural": "numatýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "numatýk, numatýki",
+					"secondPlural": "numatýkite, numatýkit",
+					"firstPlural": "numatýkime, numatýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

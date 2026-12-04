@@ -1,0 +1,93 @@
+{
+	"key": "verb/programuoti",
+	"id": "019a758a-7972-7927-ad1d-210939c8e480",
+	"pos": "verb",
+	"baseForm": "programúoti",
+	"plain": "programuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "programúoju",
+					"secondSingular": "programúoji",
+					"thirdSingular": "programúoja",
+					"firstPlural": "programúojame, programúojam",
+					"secondPlural": "programúojate, programúojat",
+					"thirdPlural": "programúoja"
+				},
+				"past": {
+					"firstSingular": "programavaũ",
+					"secondSingular": "programavaĩ",
+					"thirdSingular": "programãvo",
+					"firstPlural": "programãvome, programãvom",
+					"secondPlural": "programãvote, programãvot",
+					"thirdPlural": "programãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "programúodavau",
+					"secondSingular": "programúodavai",
+					"thirdSingular": "programúodavo",
+					"firstPlural": "programúodavome, programúodavom",
+					"secondPlural": "programúodavote, programúodavot",
+					"thirdPlural": "programúodavo"
+				},
+				"future": {
+					"firstSingular": "programúosiu",
+					"secondSingular": "programúosi",
+					"thirdSingular": "programuõs",
+					"firstPlural": "programúosime, programúosim",
+					"secondPlural": "programúosite, programúosit",
+					"thirdPlural": "programuõs"
+				},
+				"conditional": {
+					"firstSingular": "programúočiau",
+					"secondSingular": "programúotum, programúotumei",
+					"thirdSingular": "programúotų",
+					"firstPlural": "programúotumėme, programúotumėm, programúotume",
+					"secondPlural": "programúotumėte, programúotumėt",
+					"thirdPlural": "programúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "programúok, programúoki",
+					"secondPlural": "programúokite, programúokit",
+					"firstPlural": "programúokime, programúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

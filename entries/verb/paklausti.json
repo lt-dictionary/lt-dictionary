@@ -1,0 +1,93 @@
+{
+	"key": "verb/paklausti",
+	"id": "019a7589-aff6-7d81-9417-ffb55adae959",
+	"pos": "verb",
+	"baseForm": "pakláusti",
+	"plain": "paklausti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pakláusiu",
+					"secondSingular": "pakláusi",
+					"thirdSingular": "pakláusia",
+					"firstPlural": "pakláusiame, pakláusiam",
+					"secondPlural": "pakláusiate, pakláusiat",
+					"thirdPlural": "pakláusia"
+				},
+				"past": {
+					"firstSingular": "pakláusiau",
+					"secondSingular": "pakláusei",
+					"thirdSingular": "pakláusė",
+					"firstPlural": "pakláusėme, pakláusėm",
+					"secondPlural": "pakláusėte, pakláusėt",
+					"thirdPlural": "pakláusė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pakláusdavau",
+					"secondSingular": "pakláusdavai",
+					"thirdSingular": "pakláusdavo",
+					"firstPlural": "pakláusdavome, pakláusdavom",
+					"secondPlural": "pakláusdavote, pakláusdavot",
+					"thirdPlural": "pakláusdavo"
+				},
+				"future": {
+					"firstSingular": "pakláusiu",
+					"secondSingular": "pakláusi",
+					"thirdSingular": "pakláus",
+					"firstPlural": "pakláusime, pakláusim",
+					"secondPlural": "pakláusite, pakláusit",
+					"thirdPlural": "pakláus"
+				},
+				"conditional": {
+					"firstSingular": "pakláusčiau",
+					"secondSingular": "pakláustum, pakláustumei",
+					"thirdSingular": "pakláustų",
+					"firstPlural": "pakláustumėme, pakláustumėm, pakláustume",
+					"secondPlural": "pakláustumėte, pakláustumėt",
+					"thirdPlural": "pakláustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pakláusk, pakláuski",
+					"secondPlural": "pakláuskite, pakláuskit",
+					"firstPlural": "pakláuskime, pakláuskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

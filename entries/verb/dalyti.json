@@ -1,0 +1,93 @@
+{
+	"key": "verb/dalyti",
+	"id": "01a1db16-77dc-71cb-ae11-dcfe4094fd44",
+	"pos": "verb",
+	"baseForm": "dalýti",
+	"plain": "dalyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dãliju",
+					"secondSingular": "dãliji",
+					"thirdSingular": "dãlija",
+					"firstPlural": "dãlijame, dãlijam",
+					"secondPlural": "dãlijate, dãlijat",
+					"thirdPlural": "dãlija"
+				},
+				"past": {
+					"firstSingular": "dãlijau",
+					"secondSingular": "dãlijai",
+					"thirdSingular": "dãlijo",
+					"firstPlural": "dãlijome, dãlijom",
+					"secondPlural": "dãlijote, dãlijot",
+					"thirdPlural": "dãlijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dalýdavau",
+					"secondSingular": "dalýdavai",
+					"thirdSingular": "dalýdavo",
+					"firstPlural": "dalýdavome, dalýdavom",
+					"secondPlural": "dalýdavote, dalýdavot",
+					"thirdPlural": "dalýdavo"
+				},
+				"future": {
+					"firstSingular": "dalýsiu",
+					"secondSingular": "dalýsi",
+					"thirdSingular": "dalỹs",
+					"firstPlural": "dalýsime, dalýsim",
+					"secondPlural": "dalýsite, dalýsit",
+					"thirdPlural": "dalỹs"
+				},
+				"conditional": {
+					"firstSingular": "dalýčiau",
+					"secondSingular": "dalýtum, dalýtumei",
+					"thirdSingular": "dalýtų",
+					"firstPlural": "dalýtumėme, dalýtumėm, dalýtume",
+					"secondPlural": "dalýtumėte, dalýtumėt",
+					"thirdPlural": "dalýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dalýk, dalýki",
+					"secondPlural": "dalýkite, dalýkit",
+					"firstPlural": "dalýkime, dalýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/tekti",
+	"id": "01a1db16-77c1-7143-95a9-80fec09f4115",
+	"pos": "verb",
+	"baseForm": "tèkti",
+	"plain": "tekti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tenkù",
+					"secondSingular": "tenkì",
+					"thirdSingular": "teñka",
+					"firstPlural": "teñkame, teñkam",
+					"secondPlural": "teñkate, teñkat",
+					"thirdPlural": "teñka"
+				},
+				"past": {
+					"firstSingular": "tekaũ",
+					"secondSingular": "tekaĩ",
+					"thirdSingular": "tẽko",
+					"firstPlural": "tẽkome, tẽkom",
+					"secondPlural": "tẽkote, tẽkot",
+					"thirdPlural": "tẽko"
+				},
+				"pastFrequent": {
+					"firstSingular": "tèkdavau",
+					"secondSingular": "tèkdavai",
+					"thirdSingular": "tèkdavo",
+					"firstPlural": "tèkdavome, tèkdavom",
+					"secondPlural": "tèkdavote, tèkdavot",
+					"thirdPlural": "tèkdavo"
+				},
+				"future": {
+					"firstSingular": "tèksiu",
+					"secondSingular": "tèksi",
+					"thirdSingular": "tèks",
+					"firstPlural": "tèksime, tèksim",
+					"secondPlural": "tèksite, tèksit",
+					"thirdPlural": "tèks"
+				},
+				"conditional": {
+					"firstSingular": "tèkčiau",
+					"secondSingular": "tèktum, tèktumei",
+					"thirdSingular": "tèktų",
+					"firstPlural": "tèktumėme, tèktumėm, tèktume",
+					"secondPlural": "tèktumėte, tèktumėt",
+					"thirdPlural": "tèktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tèk, tèki",
+					"secondPlural": "tèkite, tèkit",
+					"firstPlural": "tèkime, tèkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

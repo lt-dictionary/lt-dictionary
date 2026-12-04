@@ -1,0 +1,93 @@
+{
+	"key": "verb/lyti",
+	"id": "01a1db16-77b0-7373-8042-4cfa7f53258d",
+	"pos": "verb",
+	"baseForm": "lýti",
+	"plain": "lyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lyjù",
+					"secondSingular": "lyjì",
+					"thirdSingular": "lỹja",
+					"firstPlural": "lỹjame, lỹjam",
+					"secondPlural": "lỹjate, lỹjat",
+					"thirdPlural": "lỹja"
+				},
+				"past": {
+					"firstSingular": "lijaũ",
+					"secondSingular": "lijaĩ",
+					"thirdSingular": "lìjo",
+					"firstPlural": "lìjome, lìjom",
+					"secondPlural": "lìjote, lìjot",
+					"thirdPlural": "lìjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lýdavau",
+					"secondSingular": "lýdavai",
+					"thirdSingular": "lýdavo",
+					"firstPlural": "lýdavome, lýdavom",
+					"secondPlural": "lýdavote, lýdavot",
+					"thirdPlural": "lýdavo"
+				},
+				"future": {
+					"firstSingular": "lýsiu",
+					"secondSingular": "lýsi",
+					"thirdSingular": "lỹs",
+					"firstPlural": "lýsime, lýsim",
+					"secondPlural": "lýsite, lýsit",
+					"thirdPlural": "lỹs"
+				},
+				"conditional": {
+					"firstSingular": "lýčiau",
+					"secondSingular": "lýtum, lýtumei",
+					"thirdSingular": "lýtų",
+					"firstPlural": "lýtumėme, lýtumėm, lýtume",
+					"secondPlural": "lýtumėte, lýtumėt",
+					"thirdPlural": "lýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lýk, lýki",
+					"secondPlural": "lýkite, lýkit",
+					"firstPlural": "lýkime, lýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

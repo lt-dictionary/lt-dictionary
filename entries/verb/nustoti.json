@@ -1,0 +1,93 @@
+{
+	"key": "verb/nustoti",
+	"id": "01a1db16-77ca-766b-bc7c-8288d48a9c2c",
+	"pos": "verb",
+	"baseForm": "nustóti",
+	"plain": "nustoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nustóju",
+					"secondSingular": "nustóji",
+					"thirdSingular": "nustója",
+					"firstPlural": "nustójame, nustójam",
+					"secondPlural": "nustójate, nustójat",
+					"thirdPlural": "nustója"
+				},
+				"past": {
+					"firstSingular": "nustójau",
+					"secondSingular": "nustójai",
+					"thirdSingular": "nustójo",
+					"firstPlural": "nustójome, nustójom",
+					"secondPlural": "nustójote, nustójot",
+					"thirdPlural": "nustójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nustódavau",
+					"secondSingular": "nustódavai",
+					"thirdSingular": "nustódavo",
+					"firstPlural": "nustódavome, nustódavom",
+					"secondPlural": "nustódavote, nustódavot",
+					"thirdPlural": "nustódavo"
+				},
+				"future": {
+					"firstSingular": "nustósiu",
+					"secondSingular": "nustósi",
+					"thirdSingular": "nustõs",
+					"firstPlural": "nustósime, nustósim",
+					"secondPlural": "nustósite, nustósit",
+					"thirdPlural": "nustõs"
+				},
+				"conditional": {
+					"firstSingular": "nustóčiau",
+					"secondSingular": "nustótum, nustótumei",
+					"thirdSingular": "nustótų",
+					"firstPlural": "nustótumėme, nustótumėm, nustótume",
+					"secondPlural": "nustótumėte, nustótumėt",
+					"thirdPlural": "nustótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nustók, nustóki",
+					"secondPlural": "nustókite, nustókit",
+					"firstPlural": "nustókime, nustókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

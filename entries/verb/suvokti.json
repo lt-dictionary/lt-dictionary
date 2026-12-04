@@ -1,0 +1,93 @@
+{
+	"key": "verb/suvokti",
+	"id": "01a1db16-77e0-71ea-be2a-2d23fbe96679",
+	"pos": "verb",
+	"baseForm": "suvókti",
+	"plain": "suvokti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suvokiù",
+					"secondSingular": "suvokì",
+					"thirdSingular": "suvõkia",
+					"firstPlural": "suvõkiame, suvõkiam",
+					"secondPlural": "suvõkiate, suvõkiat",
+					"thirdPlural": "suvõkia"
+				},
+				"past": {
+					"firstSingular": "suvokiaũ",
+					"secondSingular": "suvokeĩ",
+					"thirdSingular": "suvõkė",
+					"firstPlural": "suvõkėme, suvõkėm",
+					"secondPlural": "suvõkėte, suvõkėt",
+					"thirdPlural": "suvõkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suvókdavau",
+					"secondSingular": "suvókdavai",
+					"thirdSingular": "suvókdavo",
+					"firstPlural": "suvókdavome, suvókdavom",
+					"secondPlural": "suvókdavote, suvókdavot",
+					"thirdPlural": "suvókdavo"
+				},
+				"future": {
+					"firstSingular": "suvóksiu",
+					"secondSingular": "suvóksi",
+					"thirdSingular": "suvóks",
+					"firstPlural": "suvóksime, suvóksim",
+					"secondPlural": "suvóksite, suvóksit",
+					"thirdPlural": "suvóks"
+				},
+				"conditional": {
+					"firstSingular": "suvókčiau",
+					"secondSingular": "suvóktum, suvóktumei",
+					"thirdSingular": "suvóktų",
+					"firstPlural": "suvóktumėme, suvóktumėm, suvóktume",
+					"secondPlural": "suvóktumėte, suvóktumėt",
+					"thirdPlural": "suvóktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suvók, suvóki",
+					"secondPlural": "suvókite, suvókit",
+					"firstPlural": "suvókime, suvókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

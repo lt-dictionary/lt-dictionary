@@ -1,0 +1,93 @@
+{
+	"key": "verb/sieti",
+	"id": "01a1db16-77a4-736b-a86e-8d849ca9583c",
+	"pos": "verb",
+	"baseForm": "síeti",
+	"plain": "sieti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "síeju",
+					"secondSingular": "síeji",
+					"thirdSingular": "síeja",
+					"firstPlural": "síejame, síejam",
+					"secondPlural": "síejate, síejat",
+					"thirdPlural": "síeja"
+				},
+				"past": {
+					"firstSingular": "síejau",
+					"secondSingular": "síejai",
+					"thirdSingular": "síejo",
+					"firstPlural": "síejome, síejom",
+					"secondPlural": "síejote, síejot",
+					"thirdPlural": "síejo"
+				},
+				"pastFrequent": {
+					"firstSingular": "síedavau",
+					"secondSingular": "síedavai",
+					"thirdSingular": "síedavo",
+					"firstPlural": "síedavome, síedavom",
+					"secondPlural": "síedavote, síedavot",
+					"thirdPlural": "síedavo"
+				},
+				"future": {
+					"firstSingular": "síesiu",
+					"secondSingular": "síesi",
+					"thirdSingular": "siẽs",
+					"firstPlural": "síesime, síesim",
+					"secondPlural": "síesite, síesit",
+					"thirdPlural": "siẽs"
+				},
+				"conditional": {
+					"firstSingular": "síečiau",
+					"secondSingular": "síetum, síetumei",
+					"thirdSingular": "síetų",
+					"firstPlural": "síetumėme, síetumėm, síetume",
+					"secondPlural": "síetumėte, síetumėt",
+					"thirdPlural": "síetų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "síek, síeki",
+					"secondPlural": "síekite, síekit",
+					"firstPlural": "síekime, síekim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

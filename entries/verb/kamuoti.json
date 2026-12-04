@@ -1,0 +1,93 @@
+{
+	"key": "verb/kamuoti",
+	"id": "01a1db16-77d9-740f-8675-0893a768b542",
+	"pos": "verb",
+	"baseForm": "kamúoti",
+	"plain": "kamuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kamúoju",
+					"secondSingular": "kamúoji",
+					"thirdSingular": "kamúoja",
+					"firstPlural": "kamúojame, kamúojam",
+					"secondPlural": "kamúojate, kamúojat",
+					"thirdPlural": "kamúoja"
+				},
+				"past": {
+					"firstSingular": "kamavaũ",
+					"secondSingular": "kamavaĩ",
+					"thirdSingular": "kamãvo",
+					"firstPlural": "kamãvome, kamãvom",
+					"secondPlural": "kamãvote, kamãvot",
+					"thirdPlural": "kamãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kamúodavau",
+					"secondSingular": "kamúodavai",
+					"thirdSingular": "kamúodavo",
+					"firstPlural": "kamúodavome, kamúodavom",
+					"secondPlural": "kamúodavote, kamúodavot",
+					"thirdPlural": "kamúodavo"
+				},
+				"future": {
+					"firstSingular": "kamúosiu",
+					"secondSingular": "kamúosi",
+					"thirdSingular": "kamuõs",
+					"firstPlural": "kamúosime, kamúosim",
+					"secondPlural": "kamúosite, kamúosit",
+					"thirdPlural": "kamuõs"
+				},
+				"conditional": {
+					"firstSingular": "kamúočiau",
+					"secondSingular": "kamúotum, kamúotumei",
+					"thirdSingular": "kamúotų",
+					"firstPlural": "kamúotumėme, kamúotumėm, kamúotume",
+					"secondPlural": "kamúotumėte, kamúotumėt",
+					"thirdPlural": "kamúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kamúok, kamúoki",
+					"secondPlural": "kamúokite, kamúokit",
+					"firstPlural": "kamúokime, kamúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

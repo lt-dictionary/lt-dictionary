@@ -1,0 +1,93 @@
+{
+	"key": "verb/suskaityti",
+	"id": "01a1db16-77dc-71cb-ae11-c83d19ddaf30",
+	"pos": "verb",
+	"baseForm": "suskaitýti",
+	"plain": "suskaityti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suskaitaũ",
+					"secondSingular": "suskaitaĩ",
+					"thirdSingular": "suskaĩto",
+					"firstPlural": "suskaĩtome, suskaĩtom",
+					"secondPlural": "suskaĩtote, suskaĩtot",
+					"thirdPlural": "suskaĩto"
+				},
+				"past": {
+					"firstSingular": "suskaičiaũ",
+					"secondSingular": "suskaiteĩ",
+					"thirdSingular": "suskaĩtė",
+					"firstPlural": "suskaĩtėme, suskaĩtėm",
+					"secondPlural": "suskaĩtėte, suskaĩtėt",
+					"thirdPlural": "suskaĩtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suskaitýdavau",
+					"secondSingular": "suskaitýdavai",
+					"thirdSingular": "suskaitýdavo",
+					"firstPlural": "suskaitýdavome, suskaitýdavom",
+					"secondPlural": "suskaitýdavote, suskaitýdavot",
+					"thirdPlural": "suskaitýdavo"
+				},
+				"future": {
+					"firstSingular": "suskaitýsiu",
+					"secondSingular": "suskaitýsi",
+					"thirdSingular": "suskaitỹs",
+					"firstPlural": "suskaitýsime, suskaitýsim",
+					"secondPlural": "suskaitýsite, suskaitýsit",
+					"thirdPlural": "suskaitỹs"
+				},
+				"conditional": {
+					"firstSingular": "suskaitýčiau",
+					"secondSingular": "suskaitýtum, suskaitýtumei",
+					"thirdSingular": "suskaitýtų",
+					"firstPlural": "suskaitýtumėme, suskaitýtumėm, suskaitýtume",
+					"secondPlural": "suskaitýtumėte, suskaitýtumėt",
+					"thirdPlural": "suskaitýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suskaitýk, suskaitýki",
+					"secondPlural": "suskaitýkite, suskaitýkit",
+					"firstPlural": "suskaitýkime, suskaitýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

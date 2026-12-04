@@ -1,0 +1,93 @@
+{
+	"key": "verb/rakti",
+	"id": "01a1db16-77dc-71cb-ae10-8c9aec477b23",
+	"pos": "verb",
+	"baseForm": "ràkti",
+	"plain": "rakti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rakù",
+					"secondSingular": "rakì",
+					"thirdSingular": "rãka",
+					"firstPlural": "rãkame, rãkam",
+					"secondPlural": "rãkate, rãkat",
+					"thirdPlural": "rãka"
+				},
+				"past": {
+					"firstSingular": "rakiaũ",
+					"secondSingular": "rakeĩ",
+					"thirdSingular": "rãkė",
+					"firstPlural": "rãkėme, rãkėm",
+					"secondPlural": "rãkėte, rãkėt",
+					"thirdPlural": "rãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ràkdavau",
+					"secondSingular": "ràkdavai",
+					"thirdSingular": "ràkdavo",
+					"firstPlural": "ràkdavome, ràkdavom",
+					"secondPlural": "ràkdavote, ràkdavot",
+					"thirdPlural": "ràkdavo"
+				},
+				"future": {
+					"firstSingular": "ràksiu",
+					"secondSingular": "ràksi",
+					"thirdSingular": "ràks",
+					"firstPlural": "ràksime, ràksim",
+					"secondPlural": "ràksite, ràksit",
+					"thirdPlural": "ràks"
+				},
+				"conditional": {
+					"firstSingular": "ràkčiau",
+					"secondSingular": "ràktum, ràktumei",
+					"thirdSingular": "ràktų",
+					"firstPlural": "ràktumėme, ràktumėm, ràktume",
+					"secondPlural": "ràktumėte, ràktumėt",
+					"thirdPlural": "ràktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ràk, ràki",
+					"secondPlural": "ràkite, ràkit",
+					"firstPlural": "ràkime, ràkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

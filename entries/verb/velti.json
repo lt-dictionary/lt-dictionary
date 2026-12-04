@@ -1,0 +1,93 @@
+{
+	"key": "verb/velti",
+	"id": "01a1db16-77c4-7597-9866-59e7181f8838",
+	"pos": "verb",
+	"baseForm": "vélti",
+	"plain": "velti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veliù",
+					"secondSingular": "velì",
+					"thirdSingular": "vẽlia",
+					"firstPlural": "vẽliame, vẽliam",
+					"secondPlural": "vẽliate, vẽliat",
+					"thirdPlural": "vẽlia"
+				},
+				"past": {
+					"firstSingular": "vė́liau",
+					"secondSingular": "vė́lei",
+					"thirdSingular": "vė́lė",
+					"firstPlural": "vė́lėme, vė́lėm",
+					"secondPlural": "vė́lėte, vė́lėt",
+					"thirdPlural": "vė́lė"
+				},
+				"pastFrequent": {
+					"firstSingular": "véldavau",
+					"secondSingular": "véldavai",
+					"thirdSingular": "véldavo",
+					"firstPlural": "véldavome, véldavom",
+					"secondPlural": "véldavote, véldavot",
+					"thirdPlural": "véldavo"
+				},
+				"future": {
+					"firstSingular": "vélsiu",
+					"secondSingular": "vélsi",
+					"thirdSingular": "vel̃s",
+					"firstPlural": "vélsime, vélsim",
+					"secondPlural": "vélsite, vélsit",
+					"thirdPlural": "vel̃s"
+				},
+				"conditional": {
+					"firstSingular": "vélčiau",
+					"secondSingular": "véltum, véltumei",
+					"thirdSingular": "véltų",
+					"firstPlural": "véltumėme, véltumėm, véltume",
+					"secondPlural": "véltumėte, véltumėt",
+					"thirdPlural": "véltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vélk, vélki",
+					"secondPlural": "vélkite, vélkit",
+					"firstPlural": "vélkime, vélkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

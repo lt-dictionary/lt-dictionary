@@ -1,0 +1,93 @@
+{
+	"key": "verb/vilti",
+	"id": "01a1db16-77bc-765e-9420-57b773e2da39",
+	"pos": "verb",
+	"baseForm": "vìlti",
+	"plain": "vilti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "viliù",
+					"secondSingular": "vilì",
+					"thirdSingular": "vìlia",
+					"firstPlural": "vìliame, vìliam",
+					"secondPlural": "vìliate, vìliat",
+					"thirdPlural": "vìlia"
+				},
+				"past": {
+					"firstSingular": "výliau",
+					"secondSingular": "výlei",
+					"thirdSingular": "výlė",
+					"firstPlural": "výlėme, výlėm",
+					"secondPlural": "výlėte, výlėt",
+					"thirdPlural": "výlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vìldavau",
+					"secondSingular": "vìldavai",
+					"thirdSingular": "vìldavo",
+					"firstPlural": "vìldavome, vìldavom",
+					"secondPlural": "vìldavote, vìldavot",
+					"thirdPlural": "vìldavo"
+				},
+				"future": {
+					"firstSingular": "vìlsiu",
+					"secondSingular": "vìlsi",
+					"thirdSingular": "vil̃s",
+					"firstPlural": "vìlsime, vìlsim",
+					"secondPlural": "vìlsite, vìlsit",
+					"thirdPlural": "vil̃s"
+				},
+				"conditional": {
+					"firstSingular": "vìlčiau",
+					"secondSingular": "vìltum, vìltumei",
+					"thirdSingular": "vìltų",
+					"firstPlural": "vìltumėme, vìltumėm, vìltume",
+					"secondPlural": "vìltumėte, vìltumėt",
+					"thirdPlural": "vìltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vìlk, vìlki",
+					"secondPlural": "vìlkite, vìlkit",
+					"firstPlural": "vìlkime, vìlkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

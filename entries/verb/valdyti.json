@@ -1,0 +1,93 @@
+{
+	"key": "verb/valdyti",
+	"id": "01a1db16-77ac-7641-8a97-33a926b42aab",
+	"pos": "verb",
+	"baseForm": "valdýti",
+	"plain": "valdyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valdaũ",
+					"secondSingular": "valdaĩ",
+					"thirdSingular": "val̃do",
+					"firstPlural": "val̃dome, val̃dom",
+					"secondPlural": "val̃dote, val̃dot",
+					"thirdPlural": "val̃do"
+				},
+				"past": {
+					"firstSingular": "valdžiaũ",
+					"secondSingular": "valdeĩ",
+					"thirdSingular": "val̃dė",
+					"firstPlural": "val̃dėme, val̃dėm",
+					"secondPlural": "val̃dėte, val̃dėt",
+					"thirdPlural": "val̃dė"
+				},
+				"pastFrequent": {
+					"firstSingular": "valdýdavau",
+					"secondSingular": "valdýdavai",
+					"thirdSingular": "valdýdavo",
+					"firstPlural": "valdýdavome, valdýdavom",
+					"secondPlural": "valdýdavote, valdýdavot",
+					"thirdPlural": "valdýdavo"
+				},
+				"future": {
+					"firstSingular": "valdýsiu",
+					"secondSingular": "valdýsi",
+					"thirdSingular": "valdỹs",
+					"firstPlural": "valdýsime, valdýsim",
+					"secondPlural": "valdýsite, valdýsit",
+					"thirdPlural": "valdỹs"
+				},
+				"conditional": {
+					"firstSingular": "valdýčiau",
+					"secondSingular": "valdýtum, valdýtumei",
+					"thirdSingular": "valdýtų",
+					"firstPlural": "valdýtumėme, valdýtumėm, valdýtume",
+					"secondPlural": "valdýtumėte, valdýtumėt",
+					"thirdPlural": "valdýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valdýk, valdýki",
+					"secondPlural": "valdýkite, valdýkit",
+					"firstPlural": "valdýkime, valdýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/keisti",
+	"id": "01a1db16-77b4-71ba-a759-f2fc5ea21c3f",
+	"pos": "verb",
+	"baseForm": "keĩsti",
+	"plain": "keisti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keičiù",
+					"secondSingular": "keitì",
+					"thirdSingular": "keĩčia",
+					"firstPlural": "keĩčiame, keĩčiam",
+					"secondPlural": "keĩčiate, keĩčiat",
+					"thirdPlural": "keĩčia"
+				},
+				"past": {
+					"firstSingular": "keičiaũ",
+					"secondSingular": "keiteĩ",
+					"thirdSingular": "keĩtė",
+					"firstPlural": "keĩtėme, keĩtėm",
+					"secondPlural": "keĩtėte, keĩtėt",
+					"thirdPlural": "keĩtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "keĩsdavau",
+					"secondSingular": "keĩsdavai",
+					"thirdSingular": "keĩsdavo",
+					"firstPlural": "keĩsdavome, keĩsdavom",
+					"secondPlural": "keĩsdavote, keĩsdavot",
+					"thirdPlural": "keĩsdavo"
+				},
+				"future": {
+					"firstSingular": "keĩsiu",
+					"secondSingular": "keĩsi",
+					"thirdSingular": "keĩs",
+					"firstPlural": "keĩsime, keĩsim",
+					"secondPlural": "keĩsite, keĩsit",
+					"thirdPlural": "keĩs"
+				},
+				"conditional": {
+					"firstSingular": "keĩsčiau",
+					"secondSingular": "keĩstum, keĩstumei",
+					"thirdSingular": "keĩstų",
+					"firstPlural": "keĩstumėme, keĩstumėm, keĩstume",
+					"secondPlural": "keĩstumėte, keĩstumėt",
+					"thirdPlural": "keĩstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "keĩsk, keĩski",
+					"secondPlural": "keĩskite, keĩskit",
+					"firstPlural": "keĩskime, keĩskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

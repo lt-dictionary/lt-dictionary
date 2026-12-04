@@ -1,0 +1,93 @@
+{
+	"key": "verb/nukariauti",
+	"id": "01a1db16-77e3-720b-9a5d-d72450320f08",
+	"pos": "verb",
+	"baseForm": "nukariáuti",
+	"plain": "nukariauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nukariáuju",
+					"secondSingular": "nukariáuji",
+					"thirdSingular": "nukariáuja",
+					"firstPlural": "nukariáujame, nukariáujam",
+					"secondPlural": "nukariáujate, nukariáujat",
+					"thirdPlural": "nukariáuja"
+				},
+				"past": {
+					"firstSingular": "nukariavaũ",
+					"secondSingular": "nukariavaĩ",
+					"thirdSingular": "nukariãvo",
+					"firstPlural": "nukariãvome, nukariãvom",
+					"secondPlural": "nukariãvote, nukariãvot",
+					"thirdPlural": "nukariãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nukariáudavau",
+					"secondSingular": "nukariáudavai",
+					"thirdSingular": "nukariáudavo",
+					"firstPlural": "nukariáudavome, nukariáudavom",
+					"secondPlural": "nukariáudavote, nukariáudavot",
+					"thirdPlural": "nukariáudavo"
+				},
+				"future": {
+					"firstSingular": "nukariáusiu",
+					"secondSingular": "nukariáusi",
+					"thirdSingular": "nukariaũs",
+					"firstPlural": "nukariáusime, nukariáusim",
+					"secondPlural": "nukariáusite, nukariáusit",
+					"thirdPlural": "nukariaũs"
+				},
+				"conditional": {
+					"firstSingular": "nukariáučiau",
+					"secondSingular": "nukariáutum, nukariáutumei",
+					"thirdSingular": "nukariáutų",
+					"firstPlural": "nukariáutumėme, nukariáutumėm, nukariáutume",
+					"secondPlural": "nukariáutumėte, nukariáutumėt",
+					"thirdPlural": "nukariáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nukariáuk, nukariáuki",
+					"secondPlural": "nukariáukite, nukariáukit",
+					"firstPlural": "nukariáukime, nukariáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

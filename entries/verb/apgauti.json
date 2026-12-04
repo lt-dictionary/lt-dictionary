@@ -1,0 +1,93 @@
+{
+	"key": "verb/apgauti",
+	"id": "01a1db16-77ad-720d-a866-c00a583fa952",
+	"pos": "verb",
+	"baseForm": "apgáuti",
+	"plain": "apgauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apgáunu",
+					"secondSingular": "apgáuni",
+					"thirdSingular": "apgáuna",
+					"firstPlural": "apgáuname, apgáunam",
+					"secondPlural": "apgáunate, apgáunat",
+					"thirdPlural": "apgáuna"
+				},
+				"past": {
+					"firstSingular": "apgavaũ",
+					"secondSingular": "apgavaĩ",
+					"thirdSingular": "apgãvo",
+					"firstPlural": "apgãvome, apgãvom",
+					"secondPlural": "apgãvote, apgãvot",
+					"thirdPlural": "apgãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apgáudavau",
+					"secondSingular": "apgáudavai",
+					"thirdSingular": "apgáudavo",
+					"firstPlural": "apgáudavome, apgáudavom",
+					"secondPlural": "apgáudavote, apgáudavot",
+					"thirdPlural": "apgáudavo"
+				},
+				"future": {
+					"firstSingular": "apgáusiu",
+					"secondSingular": "apgáusi",
+					"thirdSingular": "apgaũs",
+					"firstPlural": "apgáusime, apgáusim",
+					"secondPlural": "apgáusite, apgáusit",
+					"thirdPlural": "apgaũs"
+				},
+				"conditional": {
+					"firstSingular": "apgáučiau",
+					"secondSingular": "apgáutum, apgáutumei",
+					"thirdSingular": "apgáutų",
+					"firstPlural": "apgáutumėme, apgáutumėm, apgáutume",
+					"secondPlural": "apgáutumėte, apgáutumėt",
+					"thirdPlural": "apgáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apgáuk, apgáuki",
+					"secondPlural": "apgáukite, apgáukit",
+					"firstPlural": "apgáukime, apgáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/junkti",
+	"id": "01a1db16-77e0-71ea-be2a-30f5943527d6",
+	"pos": "verb",
+	"baseForm": "juñkti",
+	"plain": "junkti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "junkstù",
+					"secondSingular": "junkstì",
+					"thirdSingular": "juñksta",
+					"firstPlural": "juñkstame, juñkstam",
+					"secondPlural": "juñkstate, juñkstat",
+					"thirdPlural": "juñksta"
+				},
+				"past": {
+					"firstSingular": "junkaũ",
+					"secondSingular": "junkaĩ",
+					"thirdSingular": "juñko",
+					"firstPlural": "juñkome, juñkom",
+					"secondPlural": "juñkote, juñkot",
+					"thirdPlural": "juñko"
+				},
+				"pastFrequent": {
+					"firstSingular": "juñkdavau",
+					"secondSingular": "juñkdavai",
+					"thirdSingular": "juñkdavo",
+					"firstPlural": "juñkdavome, juñkdavom",
+					"secondPlural": "juñkdavote, juñkdavot",
+					"thirdPlural": "juñkdavo"
+				},
+				"future": {
+					"firstSingular": "juñksiu",
+					"secondSingular": "juñksi",
+					"thirdSingular": "juñks",
+					"firstPlural": "juñksime, juñksim",
+					"secondPlural": "juñksite, juñksit",
+					"thirdPlural": "juñks"
+				},
+				"conditional": {
+					"firstSingular": "juñkčiau",
+					"secondSingular": "juñktum, juñktumei",
+					"thirdSingular": "juñktų",
+					"firstPlural": "juñktumėme, juñktumėm, juñktume",
+					"secondPlural": "juñktumėte, juñktumėt",
+					"thirdPlural": "juñktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "juñk, juñki",
+					"secondPlural": "juñkite, juñkit",
+					"firstPlural": "juñkime, juñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

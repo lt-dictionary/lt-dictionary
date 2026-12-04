@@ -1,0 +1,93 @@
+{
+	"key": "verb/prarasti",
+	"id": "01a1db16-77e4-703d-b340-e652258db98a",
+	"pos": "verb",
+	"baseForm": "praràsti",
+	"plain": "prarasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prarandù",
+					"secondSingular": "prarandì",
+					"thirdSingular": "prarañda",
+					"firstPlural": "prarañdame, prarañdam",
+					"secondPlural": "prarañdate, prarañdat",
+					"thirdPlural": "prarañda"
+				},
+				"past": {
+					"firstSingular": "praradaũ",
+					"secondSingular": "praradaĩ",
+					"thirdSingular": "prarãdo",
+					"firstPlural": "prarãdome, prarãdom",
+					"secondPlural": "prarãdote, prarãdot",
+					"thirdPlural": "prarãdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "praràsdavau",
+					"secondSingular": "praràsdavai",
+					"thirdSingular": "praràsdavo",
+					"firstPlural": "praràsdavome, praràsdavom",
+					"secondPlural": "praràsdavote, praràsdavot",
+					"thirdPlural": "praràsdavo"
+				},
+				"future": {
+					"firstSingular": "praràsiu",
+					"secondSingular": "praràsi",
+					"thirdSingular": "praràs",
+					"firstPlural": "praràsime, praràsim",
+					"secondPlural": "praràsite, praràsit",
+					"thirdPlural": "praràs"
+				},
+				"conditional": {
+					"firstSingular": "praràsčiau",
+					"secondSingular": "praràstum, praràstumei",
+					"thirdSingular": "praràstų",
+					"firstPlural": "praràstumėme, praràstumėm, praràstume",
+					"secondPlural": "praràstumėte, praràstumėt",
+					"thirdPlural": "praràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "praràsk, praràski",
+					"secondPlural": "praràskite, praràskit",
+					"firstPlural": "praràskime, praràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

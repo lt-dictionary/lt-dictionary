@@ -1,0 +1,93 @@
+{
+	"key": "verb/deklaruoti",
+	"id": "01a1db16-77d6-75af-84ac-e27945146fce",
+	"pos": "verb",
+	"baseForm": "deklarúoti",
+	"plain": "deklaruoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "deklarúoju",
+					"secondSingular": "deklarúoji",
+					"thirdSingular": "deklarúoja",
+					"firstPlural": "deklarúojame, deklarúojam",
+					"secondPlural": "deklarúojate, deklarúojat",
+					"thirdPlural": "deklarúoja"
+				},
+				"past": {
+					"firstSingular": "deklaravaũ",
+					"secondSingular": "deklaravaĩ",
+					"thirdSingular": "deklarãvo",
+					"firstPlural": "deklarãvome, deklarãvom",
+					"secondPlural": "deklarãvote, deklarãvot",
+					"thirdPlural": "deklarãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "deklarúodavau",
+					"secondSingular": "deklarúodavai",
+					"thirdSingular": "deklarúodavo",
+					"firstPlural": "deklarúodavome, deklarúodavom",
+					"secondPlural": "deklarúodavote, deklarúodavot",
+					"thirdPlural": "deklarúodavo"
+				},
+				"future": {
+					"firstSingular": "deklarúosiu",
+					"secondSingular": "deklarúosi",
+					"thirdSingular": "deklaruõs",
+					"firstPlural": "deklarúosime, deklarúosim",
+					"secondPlural": "deklarúosite, deklarúosit",
+					"thirdPlural": "deklaruõs"
+				},
+				"conditional": {
+					"firstSingular": "deklarúočiau",
+					"secondSingular": "deklarúotum, deklarúotumei",
+					"thirdSingular": "deklarúotų",
+					"firstPlural": "deklarúotumėme, deklarúotumėm, deklarúotume",
+					"secondPlural": "deklarúotumėte, deklarúotumėt",
+					"thirdPlural": "deklarúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "deklarúok, deklarúoki",
+					"secondPlural": "deklarúokite, deklarúokit",
+					"firstPlural": "deklarúokime, deklarúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

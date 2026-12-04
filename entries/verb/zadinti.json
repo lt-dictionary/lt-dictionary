@@ -1,0 +1,93 @@
+{
+	"key": "verb/zadinti",
+	"id": "01a1db16-77de-749f-8743-1c796d5b2ca9",
+	"pos": "verb",
+	"baseForm": "žãdinti",
+	"plain": "žadinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žãdinu",
+					"secondSingular": "žãdini",
+					"thirdSingular": "žãdina",
+					"firstPlural": "žãdiname, žãdinam",
+					"secondPlural": "žãdinate, žãdinat",
+					"thirdPlural": "žãdina"
+				},
+				"past": {
+					"firstSingular": "žãdinau",
+					"secondSingular": "žãdinai",
+					"thirdSingular": "žãdino",
+					"firstPlural": "žãdinome, žãdinom",
+					"secondPlural": "žãdinote, žãdinot",
+					"thirdPlural": "žãdino"
+				},
+				"pastFrequent": {
+					"firstSingular": "žãdindavau",
+					"secondSingular": "žãdindavai",
+					"thirdSingular": "žãdindavo",
+					"firstPlural": "žãdindavome, žãdindavom",
+					"secondPlural": "žãdindavote, žãdindavot",
+					"thirdPlural": "žãdindavo"
+				},
+				"future": {
+					"firstSingular": "žãdinsiu",
+					"secondSingular": "žãdinsi",
+					"thirdSingular": "žãdins",
+					"firstPlural": "žãdinsime, žãdinsim",
+					"secondPlural": "žãdinsite, žãdinsit",
+					"thirdPlural": "žãdins"
+				},
+				"conditional": {
+					"firstSingular": "žãdinčiau",
+					"secondSingular": "žãdintum, žãdintumei",
+					"thirdSingular": "žãdintų",
+					"firstPlural": "žãdintumėme, žãdintumėm, žãdintume",
+					"secondPlural": "žãdintumėte, žãdintumėt",
+					"thirdPlural": "žãdintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žãdink, žãdinki",
+					"secondPlural": "žãdinkite, žãdinkit",
+					"firstPlural": "žãdinkime, žãdinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

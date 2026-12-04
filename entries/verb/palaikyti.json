@@ -1,0 +1,93 @@
+{
+	"key": "verb/palaikyti",
+	"id": "01a1db16-77e5-71b7-a84b-a229d1c4707e",
+	"pos": "verb",
+	"baseForm": "palaikýti",
+	"plain": "palaikyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palaikaũ",
+					"secondSingular": "palaikaĩ",
+					"thirdSingular": "palaĩko",
+					"firstPlural": "palaĩkome, palaĩkom",
+					"secondPlural": "palaĩkote, palaĩkot",
+					"thirdPlural": "palaĩko"
+				},
+				"past": {
+					"firstSingular": "palaikiaũ",
+					"secondSingular": "palaikeĩ",
+					"thirdSingular": "palaĩkė",
+					"firstPlural": "palaĩkėme, palaĩkėm",
+					"secondPlural": "palaĩkėte, palaĩkėt",
+					"thirdPlural": "palaĩkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "palaikýdavau",
+					"secondSingular": "palaikýdavai",
+					"thirdSingular": "palaikýdavo",
+					"firstPlural": "palaikýdavome, palaikýdavom",
+					"secondPlural": "palaikýdavote, palaikýdavot",
+					"thirdPlural": "palaikýdavo"
+				},
+				"future": {
+					"firstSingular": "palaikýsiu",
+					"secondSingular": "palaikýsi",
+					"thirdSingular": "palaikỹs",
+					"firstPlural": "palaikýsime, palaikýsim",
+					"secondPlural": "palaikýsite, palaikýsit",
+					"thirdPlural": "palaikỹs"
+				},
+				"conditional": {
+					"firstSingular": "palaikýčiau",
+					"secondSingular": "palaikýtum, palaikýtumei",
+					"thirdSingular": "palaikýtų",
+					"firstPlural": "palaikýtumėme, palaikýtumėm, palaikýtume",
+					"secondPlural": "palaikýtumėte, palaikýtumėt",
+					"thirdPlural": "palaikýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palaikýk, palaikýki",
+					"secondPlural": "palaikýkite, palaikýkit",
+					"firstPlural": "palaikýkime, palaikýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

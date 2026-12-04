@@ -1,0 +1,93 @@
+{
+	"key": "verb/komandiruoti",
+	"id": "01a1db16-77e4-703d-b342-067698ff567c",
+	"pos": "verb",
+	"baseForm": "komandirúoti",
+	"plain": "komandiruoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "komandirúoju",
+					"secondSingular": "komandirúoji",
+					"thirdSingular": "komandirúoja",
+					"firstPlural": "komandirúojame, komandirúojam",
+					"secondPlural": "komandirúojate, komandirúojat",
+					"thirdPlural": "komandirúoja"
+				},
+				"past": {
+					"firstSingular": "komandiravaũ",
+					"secondSingular": "komandiravaĩ",
+					"thirdSingular": "komandirãvo",
+					"firstPlural": "komandirãvome, komandirãvom",
+					"secondPlural": "komandirãvote, komandirãvot",
+					"thirdPlural": "komandirãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "komandirúodavau",
+					"secondSingular": "komandirúodavai",
+					"thirdSingular": "komandirúodavo",
+					"firstPlural": "komandirúodavome, komandirúodavom",
+					"secondPlural": "komandirúodavote, komandirúodavot",
+					"thirdPlural": "komandirúodavo"
+				},
+				"future": {
+					"firstSingular": "komandirúosiu",
+					"secondSingular": "komandirúosi",
+					"thirdSingular": "komandiruõs",
+					"firstPlural": "komandirúosime, komandirúosim",
+					"secondPlural": "komandirúosite, komandirúosit",
+					"thirdPlural": "komandiruõs"
+				},
+				"conditional": {
+					"firstSingular": "komandirúočiau",
+					"secondSingular": "komandirúotum, komandirúotumei",
+					"thirdSingular": "komandirúotų",
+					"firstPlural": "komandirúotumėme, komandirúotumėm, komandirúotume",
+					"secondPlural": "komandirúotumėte, komandirúotumėt",
+					"thirdPlural": "komandirúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "komandirúok, komandirúoki",
+					"secondPlural": "komandirúokite, komandirúokit",
+					"firstPlural": "komandirúokime, komandirúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

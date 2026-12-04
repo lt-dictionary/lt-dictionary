@@ -1,0 +1,93 @@
+{
+	"key": "verb/kelti",
+	"id": "01a1db16-77c0-77c0-8f47-a16e64c7f72c",
+	"pos": "verb",
+	"baseForm": "kélti",
+	"plain": "kelti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keliù",
+					"secondSingular": "kelì",
+					"thirdSingular": "kẽlia",
+					"firstPlural": "kẽliame, kẽliam",
+					"secondPlural": "kẽliate, kẽliat",
+					"thirdPlural": "kẽlia"
+				},
+				"past": {
+					"firstSingular": "kė́liau",
+					"secondSingular": "kė́lei",
+					"thirdSingular": "kė́lė",
+					"firstPlural": "kė́lėme, kė́lėm",
+					"secondPlural": "kė́lėte, kė́lėt",
+					"thirdPlural": "kė́lė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kéldavau",
+					"secondSingular": "kéldavai",
+					"thirdSingular": "kéldavo",
+					"firstPlural": "kéldavome, kéldavom",
+					"secondPlural": "kéldavote, kéldavot",
+					"thirdPlural": "kéldavo"
+				},
+				"future": {
+					"firstSingular": "kélsiu",
+					"secondSingular": "kélsi",
+					"thirdSingular": "kel̃s",
+					"firstPlural": "kélsime, kélsim",
+					"secondPlural": "kélsite, kélsit",
+					"thirdPlural": "kel̃s"
+				},
+				"conditional": {
+					"firstSingular": "kélčiau",
+					"secondSingular": "kéltum, kéltumei",
+					"thirdSingular": "kéltų",
+					"firstPlural": "kéltumėme, kéltumėm, kéltume",
+					"secondPlural": "kéltumėte, kéltumėt",
+					"thirdPlural": "kéltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kélk, kélki",
+					"secondPlural": "kélkite, kélkit",
+					"firstPlural": "kélkime, kélkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

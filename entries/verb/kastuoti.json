@@ -1,0 +1,93 @@
+{
+	"key": "verb/kastuoti",
+	"id": "01a1db16-77dd-7761-9379-274760e84df4",
+	"pos": "verb",
+	"baseForm": "kaštúoti",
+	"plain": "kaštuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaštúoju",
+					"secondSingular": "kaštúoji",
+					"thirdSingular": "kaštúoja",
+					"firstPlural": "kaštúojame, kaštúojam",
+					"secondPlural": "kaštúojate, kaštúojat",
+					"thirdPlural": "kaštúoja"
+				},
+				"past": {
+					"firstSingular": "kaštavaũ",
+					"secondSingular": "kaštavaĩ",
+					"thirdSingular": "kaštãvo",
+					"firstPlural": "kaštãvome, kaštãvom",
+					"secondPlural": "kaštãvote, kaštãvot",
+					"thirdPlural": "kaštãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaštúodavau",
+					"secondSingular": "kaštúodavai",
+					"thirdSingular": "kaštúodavo",
+					"firstPlural": "kaštúodavome, kaštúodavom",
+					"secondPlural": "kaštúodavote, kaštúodavot",
+					"thirdPlural": "kaštúodavo"
+				},
+				"future": {
+					"firstSingular": "kaštúosiu",
+					"secondSingular": "kaštúosi",
+					"thirdSingular": "kaštuõs",
+					"firstPlural": "kaštúosime, kaštúosim",
+					"secondPlural": "kaštúosite, kaštúosit",
+					"thirdPlural": "kaštuõs"
+				},
+				"conditional": {
+					"firstSingular": "kaštúočiau",
+					"secondSingular": "kaštúotum, kaštúotumei",
+					"thirdSingular": "kaštúotų",
+					"firstPlural": "kaštúotumėme, kaštúotumėm, kaštúotume",
+					"secondPlural": "kaštúotumėte, kaštúotumėt",
+					"thirdPlural": "kaštúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kaštúok, kaštúoki",
+					"secondPlural": "kaštúokite, kaštúokit",
+					"firstPlural": "kaštúokime, kaštúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

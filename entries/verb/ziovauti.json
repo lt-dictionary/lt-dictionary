@@ -1,0 +1,93 @@
+{
+	"key": "verb/ziovauti",
+	"id": "01a1db16-77c9-75ac-a71e-10258fd28d1f",
+	"pos": "verb",
+	"baseForm": "žiováuti",
+	"plain": "žiovauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žiováuju",
+					"secondSingular": "žiováuji",
+					"thirdSingular": "žiováuja",
+					"firstPlural": "žiováujame, žiováujam",
+					"secondPlural": "žiováujate, žiováujat",
+					"thirdPlural": "žiováuja"
+				},
+				"past": {
+					"firstSingular": "žiovavaũ",
+					"secondSingular": "žiovavaĩ",
+					"thirdSingular": "žiovãvo",
+					"firstPlural": "žiovãvome, žiovãvom",
+					"secondPlural": "žiovãvote, žiovãvot",
+					"thirdPlural": "žiovãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žiováudavau",
+					"secondSingular": "žiováudavai",
+					"thirdSingular": "žiováudavo",
+					"firstPlural": "žiováudavome, žiováudavom",
+					"secondPlural": "žiováudavote, žiováudavot",
+					"thirdPlural": "žiováudavo"
+				},
+				"future": {
+					"firstSingular": "žiováusiu",
+					"secondSingular": "žiováusi",
+					"thirdSingular": "žiovaũs",
+					"firstPlural": "žiováusime, žiováusim",
+					"secondPlural": "žiováusite, žiováusit",
+					"thirdPlural": "žiovaũs"
+				},
+				"conditional": {
+					"firstSingular": "žiováučiau",
+					"secondSingular": "žiováutum, žiováutumei",
+					"thirdSingular": "žiováutų",
+					"firstPlural": "žiováutumėme, žiováutumėm, žiováutume",
+					"secondPlural": "žiováutumėte, žiováutumėt",
+					"thirdPlural": "žiováutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žiováuk, žiováuki",
+					"secondPlural": "žiováukite, žiováukit",
+					"firstPlural": "žiováukime, žiováukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

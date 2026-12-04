@@ -1,0 +1,93 @@
+{
+	"key": "verb/varyti",
+	"id": "01a1db16-77bd-725a-b853-53e707fddaf0",
+	"pos": "verb",
+	"baseForm": "varýti",
+	"plain": "varyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "varaũ",
+					"secondSingular": "varaĩ",
+					"thirdSingular": "vãro",
+					"firstPlural": "vãrome, vãrom",
+					"secondPlural": "vãrote, vãrot",
+					"thirdPlural": "vãro"
+				},
+				"past": {
+					"firstSingular": "variaũ",
+					"secondSingular": "vareĩ",
+					"thirdSingular": "vãrė",
+					"firstPlural": "vãrėme, vãrėm",
+					"secondPlural": "vãrėte, vãrėt",
+					"thirdPlural": "vãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "varýdavau",
+					"secondSingular": "varýdavai",
+					"thirdSingular": "varýdavo",
+					"firstPlural": "varýdavome, varýdavom",
+					"secondPlural": "varýdavote, varýdavot",
+					"thirdPlural": "varýdavo"
+				},
+				"future": {
+					"firstSingular": "varýsiu",
+					"secondSingular": "varýsi",
+					"thirdSingular": "varỹs",
+					"firstPlural": "varýsime, varýsim",
+					"secondPlural": "varýsite, varýsit",
+					"thirdPlural": "varỹs"
+				},
+				"conditional": {
+					"firstSingular": "varýčiau",
+					"secondSingular": "varýtum, varýtumei",
+					"thirdSingular": "varýtų",
+					"firstPlural": "varýtumėme, varýtumėm, varýtume",
+					"secondPlural": "varýtumėte, varýtumėt",
+					"thirdPlural": "varýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "varýk, varýki",
+					"secondPlural": "varýkite, varýkit",
+					"firstPlural": "varýkime, varýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

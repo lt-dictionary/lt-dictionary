@@ -1,0 +1,93 @@
+{
+	"key": "verb/matyti",
+	"id": "019a7588-ed05-7d67-bdbb-3d885ec68235",
+	"pos": "verb",
+	"baseForm": "matýti",
+	"plain": "matyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mataũ",
+					"secondSingular": "mataĩ",
+					"thirdSingular": "mãto",
+					"firstPlural": "mãtome, mãtom",
+					"secondPlural": "mãtote, mãtot",
+					"thirdPlural": "mãto"
+				},
+				"past": {
+					"firstSingular": "mačiaũ",
+					"secondSingular": "mateĩ",
+					"thirdSingular": "mãtė",
+					"firstPlural": "mãtėme, mãtėm",
+					"secondPlural": "mãtėte, mãtėt",
+					"thirdPlural": "mãtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "matýdavau",
+					"secondSingular": "matýdavai",
+					"thirdSingular": "matýdavo",
+					"firstPlural": "matýdavome, matýdavom",
+					"secondPlural": "matýdavote, matýdavot",
+					"thirdPlural": "matýdavo"
+				},
+				"future": {
+					"firstSingular": "matýsiu",
+					"secondSingular": "matýsi",
+					"thirdSingular": "matỹs",
+					"firstPlural": "matýsime, matýsim",
+					"secondPlural": "matýsite, matýsit",
+					"thirdPlural": "matỹs"
+				},
+				"conditional": {
+					"firstSingular": "matýčiau",
+					"secondSingular": "matýtum, matýtumei",
+					"thirdSingular": "matýtų",
+					"firstPlural": "matýtumėme, matýtumėm, matýtume",
+					"secondPlural": "matýtumėte, matýtumėt",
+					"thirdPlural": "matýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "matýk, matýki",
+					"secondPlural": "matýkite, matýkit",
+					"firstPlural": "matýkime, matýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

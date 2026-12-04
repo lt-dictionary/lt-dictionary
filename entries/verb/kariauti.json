@@ -1,0 +1,93 @@
+{
+	"key": "verb/kariauti",
+	"id": "01a1db16-77e2-74cc-9774-fb1500c36d85",
+	"pos": "verb",
+	"baseForm": "kariáuti",
+	"plain": "kariauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kariáuju",
+					"secondSingular": "kariáuji",
+					"thirdSingular": "kariáuja",
+					"firstPlural": "kariáujame, kariáujam",
+					"secondPlural": "kariáujate, kariáujat",
+					"thirdPlural": "kariáuja"
+				},
+				"past": {
+					"firstSingular": "kariavaũ",
+					"secondSingular": "kariavaĩ",
+					"thirdSingular": "kariãvo",
+					"firstPlural": "kariãvome, kariãvom",
+					"secondPlural": "kariãvote, kariãvot",
+					"thirdPlural": "kariãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kariáudavau",
+					"secondSingular": "kariáudavai",
+					"thirdSingular": "kariáudavo",
+					"firstPlural": "kariáudavome, kariáudavom",
+					"secondPlural": "kariáudavote, kariáudavot",
+					"thirdPlural": "kariáudavo"
+				},
+				"future": {
+					"firstSingular": "kariáusiu",
+					"secondSingular": "kariáusi",
+					"thirdSingular": "kariaũs",
+					"firstPlural": "kariáusime, kariáusim",
+					"secondPlural": "kariáusite, kariáusit",
+					"thirdPlural": "kariaũs"
+				},
+				"conditional": {
+					"firstSingular": "kariáučiau",
+					"secondSingular": "kariáutum, kariáutumei",
+					"thirdSingular": "kariáutų",
+					"firstPlural": "kariáutumėme, kariáutumėm, kariáutume",
+					"secondPlural": "kariáutumėte, kariáutumėt",
+					"thirdPlural": "kariáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kariáuk, kariáuki",
+					"secondPlural": "kariáukite, kariáukit",
+					"firstPlural": "kariáukime, kariáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

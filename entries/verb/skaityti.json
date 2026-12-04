@@ -1,0 +1,93 @@
+{
+	"key": "verb/skaityti",
+	"id": "019a758b-583b-76be-8b12-67b83ae07dab",
+	"pos": "verb",
+	"baseForm": "skaitýti",
+	"plain": "skaityti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skaitaũ",
+					"secondSingular": "skaitaĩ",
+					"thirdSingular": "skaĩto",
+					"firstPlural": "skaĩtome, skaĩtom",
+					"secondPlural": "skaĩtote, skaĩtot",
+					"thirdPlural": "skaĩto"
+				},
+				"past": {
+					"firstSingular": "skaičiaũ",
+					"secondSingular": "skaiteĩ",
+					"thirdSingular": "skaĩtė",
+					"firstPlural": "skaĩtėme, skaĩtėm",
+					"secondPlural": "skaĩtėte, skaĩtėt",
+					"thirdPlural": "skaĩtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skaitýdavau",
+					"secondSingular": "skaitýdavai",
+					"thirdSingular": "skaitýdavo",
+					"firstPlural": "skaitýdavome, skaitýdavom",
+					"secondPlural": "skaitýdavote, skaitýdavot",
+					"thirdPlural": "skaitýdavo"
+				},
+				"future": {
+					"firstSingular": "skaitýsiu",
+					"secondSingular": "skaitýsi",
+					"thirdSingular": "skaitỹs",
+					"firstPlural": "skaitýsime, skaitýsim",
+					"secondPlural": "skaitýsite, skaitýsit",
+					"thirdPlural": "skaitỹs"
+				},
+				"conditional": {
+					"firstSingular": "skaitýčiau",
+					"secondSingular": "skaitýtum, skaitýtumei",
+					"thirdSingular": "skaitýtų",
+					"firstPlural": "skaitýtumėme, skaitýtumėm, skaitýtume",
+					"secondPlural": "skaitýtumėte, skaitýtumėt",
+					"thirdPlural": "skaitýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skaitýk, skaitýki",
+					"secondPlural": "skaitýkite, skaitýkit",
+					"firstPlural": "skaitýkime, skaitýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

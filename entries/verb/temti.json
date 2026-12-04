@@ -1,0 +1,93 @@
+{
+	"key": "verb/temti",
+	"id": "01a1db16-77e2-74cc-9774-d3c1ba0286d2",
+	"pos": "verb",
+	"baseForm": "tem̃ti",
+	"plain": "temti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "temstù",
+					"secondSingular": "temstì",
+					"thirdSingular": "tem̃sta",
+					"firstPlural": "tem̃stame, tem̃stam",
+					"secondPlural": "tem̃state, tem̃stat",
+					"thirdPlural": "tem̃sta"
+				},
+				"past": {
+					"firstSingular": "temaũ",
+					"secondSingular": "temaĩ",
+					"thirdSingular": "tẽmo",
+					"firstPlural": "tẽmome, tẽmom",
+					"secondPlural": "tẽmote, tẽmot",
+					"thirdPlural": "tẽmo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tem̃davau",
+					"secondSingular": "tem̃davai",
+					"thirdSingular": "tem̃davo",
+					"firstPlural": "tem̃davome, tem̃davom",
+					"secondPlural": "tem̃davote, tem̃davot",
+					"thirdPlural": "tem̃davo"
+				},
+				"future": {
+					"firstSingular": "tem̃siu",
+					"secondSingular": "tem̃si",
+					"thirdSingular": "tem̃s",
+					"firstPlural": "tem̃sime, tem̃sim",
+					"secondPlural": "tem̃site, tem̃sit",
+					"thirdPlural": "tem̃s"
+				},
+				"conditional": {
+					"firstSingular": "tem̃čiau",
+					"secondSingular": "tem̃tum, tem̃tumei",
+					"thirdSingular": "tem̃tų",
+					"firstPlural": "tem̃tumėme, tem̃tumėm, tem̃tume",
+					"secondPlural": "tem̃tumėte, tem̃tumėt",
+					"thirdPlural": "tem̃tų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tem̃k, tem̃ki",
+					"secondPlural": "tem̃kite, tem̃kit",
+					"firstPlural": "tem̃kime, tem̃kim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/rasti",
+	"id": "019a758a-9ec1-7207-b818-8a20bef7c46c",
+	"pos": "verb",
+	"baseForm": "ràsti",
+	"plain": "rasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "randù",
+					"secondSingular": "randì",
+					"thirdSingular": "rañda",
+					"firstPlural": "rañdame, rañdam",
+					"secondPlural": "rañdate, rañdat",
+					"thirdPlural": "rañda"
+				},
+				"past": {
+					"firstSingular": "radaũ",
+					"secondSingular": "radaĩ",
+					"thirdSingular": "rãdo",
+					"firstPlural": "rãdome, rãdom",
+					"secondPlural": "rãdote, rãdot",
+					"thirdPlural": "rãdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ràsdavau",
+					"secondSingular": "ràsdavai",
+					"thirdSingular": "ràsdavo",
+					"firstPlural": "ràsdavome, ràsdavom",
+					"secondPlural": "ràsdavote, ràsdavot",
+					"thirdPlural": "ràsdavo"
+				},
+				"future": {
+					"firstSingular": "ràsiu",
+					"secondSingular": "ràsi",
+					"thirdSingular": "ràs",
+					"firstPlural": "ràsime, ràsim",
+					"secondPlural": "ràsite, ràsit",
+					"thirdPlural": "ràs"
+				},
+				"conditional": {
+					"firstSingular": "ràsčiau",
+					"secondSingular": "ràstum, ràstumei",
+					"thirdSingular": "ràstų",
+					"firstPlural": "ràstumėme, ràstumėm, ràstume",
+					"secondPlural": "ràstumėte, ràstumėt",
+					"thirdPlural": "ràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ràsk, ràski",
+					"secondPlural": "ràskite, ràskit",
+					"firstPlural": "ràskime, ràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/salinti",
+	"id": "01a1db16-77bf-746d-a8be-039c3903fa81",
+	"pos": "verb",
+	"baseForm": "šãlinti",
+	"plain": "šalinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šãlinu",
+					"secondSingular": "šãlini",
+					"thirdSingular": "šãlina",
+					"firstPlural": "šãliname, šãlinam",
+					"secondPlural": "šãlinate, šãlinat",
+					"thirdPlural": "šãlina"
+				},
+				"past": {
+					"firstSingular": "šãlinau",
+					"secondSingular": "šãlinai",
+					"thirdSingular": "šãlino",
+					"firstPlural": "šãlinome, šãlinom",
+					"secondPlural": "šãlinote, šãlinot",
+					"thirdPlural": "šãlino"
+				},
+				"pastFrequent": {
+					"firstSingular": "šãlindavau",
+					"secondSingular": "šãlindavai",
+					"thirdSingular": "šãlindavo",
+					"firstPlural": "šãlindavome, šãlindavom",
+					"secondPlural": "šãlindavote, šãlindavot",
+					"thirdPlural": "šãlindavo"
+				},
+				"future": {
+					"firstSingular": "šãlinsiu",
+					"secondSingular": "šãlinsi",
+					"thirdSingular": "šãlins",
+					"firstPlural": "šãlinsime, šãlinsim",
+					"secondPlural": "šãlinsite, šãlinsit",
+					"thirdPlural": "šãlins"
+				},
+				"conditional": {
+					"firstSingular": "šãlinčiau",
+					"secondSingular": "šãlintum, šãlintumei",
+					"thirdSingular": "šãlintų",
+					"firstPlural": "šãlintumėme, šãlintumėm, šãlintume",
+					"secondPlural": "šãlintumėte, šãlintumėt",
+					"thirdPlural": "šãlintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šãlink, šãlinki",
+					"secondPlural": "šãlinkite, šãlinkit",
+					"firstPlural": "šãlinkime, šãlinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

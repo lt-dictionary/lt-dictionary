@@ -1,0 +1,93 @@
+{
+	"key": "verb/rodyti",
+	"id": "01a1db16-77be-757a-9b13-b11b9c51612d",
+	"pos": "verb",
+	"baseForm": "ródyti",
+	"plain": "rodyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ródau",
+					"secondSingular": "ródai",
+					"thirdSingular": "ródo",
+					"firstPlural": "ródome, ródom",
+					"secondPlural": "ródote, ródot",
+					"thirdPlural": "ródo"
+				},
+				"past": {
+					"firstSingular": "ródžiau",
+					"secondSingular": "ródei",
+					"thirdSingular": "ródė",
+					"firstPlural": "ródėme, ródėm",
+					"secondPlural": "ródėte, ródėt",
+					"thirdPlural": "ródė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ródydavau",
+					"secondSingular": "ródydavai",
+					"thirdSingular": "ródydavo",
+					"firstPlural": "ródydavome, ródydavom",
+					"secondPlural": "ródydavote, ródydavot",
+					"thirdPlural": "ródydavo"
+				},
+				"future": {
+					"firstSingular": "ródysiu",
+					"secondSingular": "ródysi",
+					"thirdSingular": "ródys",
+					"firstPlural": "ródysime, ródysim",
+					"secondPlural": "ródysite, ródysit",
+					"thirdPlural": "ródys"
+				},
+				"conditional": {
+					"firstSingular": "ródyčiau",
+					"secondSingular": "ródytum, ródytumei",
+					"thirdSingular": "ródytų",
+					"firstPlural": "ródytumėme, ródytumėm, ródytume",
+					"secondPlural": "ródytumėte, ródytumėt",
+					"thirdPlural": "ródytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ródyk, ródyki",
+					"secondPlural": "ródykite, ródykit",
+					"firstPlural": "ródykime, ródykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

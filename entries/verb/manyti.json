@@ -1,0 +1,93 @@
+{
+	"key": "verb/manyti",
+	"id": "019a7588-df64-73d1-b8a4-015bda48b3eb",
+	"pos": "verb",
+	"baseForm": "manýti",
+	"plain": "manyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "manaũ",
+					"secondSingular": "manaĩ",
+					"thirdSingular": "mãno",
+					"firstPlural": "mãnome, mãnom",
+					"secondPlural": "mãnote, mãnot",
+					"thirdPlural": "mãno"
+				},
+				"past": {
+					"firstSingular": "maniaũ",
+					"secondSingular": "maneĩ",
+					"thirdSingular": "mãnė",
+					"firstPlural": "mãnėme, mãnėm",
+					"secondPlural": "mãnėte, mãnėt",
+					"thirdPlural": "mãnė"
+				},
+				"pastFrequent": {
+					"firstSingular": "manýdavau",
+					"secondSingular": "manýdavai",
+					"thirdSingular": "manýdavo",
+					"firstPlural": "manýdavome, manýdavom",
+					"secondPlural": "manýdavote, manýdavot",
+					"thirdPlural": "manýdavo"
+				},
+				"future": {
+					"firstSingular": "manýsiu",
+					"secondSingular": "manýsi",
+					"thirdSingular": "manỹs",
+					"firstPlural": "manýsime, manýsim",
+					"secondPlural": "manýsite, manýsit",
+					"thirdPlural": "manỹs"
+				},
+				"conditional": {
+					"firstSingular": "manýčiau",
+					"secondSingular": "manýtum, manýtumei",
+					"thirdSingular": "manýtų",
+					"firstPlural": "manýtumėme, manýtumėm, manýtume",
+					"secondPlural": "manýtumėte, manýtumėt",
+					"thirdPlural": "manýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "manýk, manýki",
+					"secondPlural": "manýkite, manýkit",
+					"firstPlural": "manýkime, manýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

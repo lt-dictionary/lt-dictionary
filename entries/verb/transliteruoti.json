@@ -1,0 +1,93 @@
+{
+	"key": "verb/transliteruoti",
+	"id": "01a1db16-77b2-7695-90ae-aca734c8250d",
+	"pos": "verb",
+	"baseForm": "transliterúoti",
+	"plain": "transliteruoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "transliterúoju",
+					"secondSingular": "transliterúoji",
+					"thirdSingular": "transliterúoja",
+					"firstPlural": "transliterúojame, transliterúojam",
+					"secondPlural": "transliterúojate, transliterúojat",
+					"thirdPlural": "transliterúoja"
+				},
+				"past": {
+					"firstSingular": "transliteravaũ",
+					"secondSingular": "transliteravaĩ",
+					"thirdSingular": "transliterãvo",
+					"firstPlural": "transliterãvome, transliterãvom",
+					"secondPlural": "transliterãvote, transliterãvot",
+					"thirdPlural": "transliterãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "transliterúodavau",
+					"secondSingular": "transliterúodavai",
+					"thirdSingular": "transliterúodavo",
+					"firstPlural": "transliterúodavome, transliterúodavom",
+					"secondPlural": "transliterúodavote, transliterúodavot",
+					"thirdPlural": "transliterúodavo"
+				},
+				"future": {
+					"firstSingular": "transliterúosiu",
+					"secondSingular": "transliterúosi",
+					"thirdSingular": "transliteruõs",
+					"firstPlural": "transliterúosime, transliterúosim",
+					"secondPlural": "transliterúosite, transliterúosit",
+					"thirdPlural": "transliteruõs"
+				},
+				"conditional": {
+					"firstSingular": "transliterúočiau",
+					"secondSingular": "transliterúotum, transliterúotumei",
+					"thirdSingular": "transliterúotų",
+					"firstPlural": "transliterúotumėme, transliterúotumėm, transliterúotume",
+					"secondPlural": "transliterúotumėte, transliterúotumėt",
+					"thirdPlural": "transliterúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "transliterúok, transliterúoki",
+					"secondPlural": "transliterúokite, transliterúokit",
+					"firstPlural": "transliterúokime, transliterúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

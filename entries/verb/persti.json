@@ -1,0 +1,93 @@
+{
+	"key": "verb/persti",
+	"id": "01a1db16-77b7-75e9-a42e-d52b173880c5",
+	"pos": "verb",
+	"baseForm": "pérsti",
+	"plain": "persti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pérdu",
+					"secondSingular": "pérdi",
+					"thirdSingular": "pérda",
+					"firstPlural": "pérdame, pérdam",
+					"secondPlural": "pérdate, pérdat",
+					"thirdPlural": "pérda"
+				},
+				"past": {
+					"firstSingular": "pérdžiau",
+					"secondSingular": "pérdei",
+					"thirdSingular": "pérdė",
+					"firstPlural": "pérdėme, pérdėm",
+					"secondPlural": "pérdėte, pérdėt",
+					"thirdPlural": "pérdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pérsdavau",
+					"secondSingular": "pérsdavai",
+					"thirdSingular": "pérsdavo",
+					"firstPlural": "pérsdavome, pérsdavom",
+					"secondPlural": "pérsdavote, pérsdavot",
+					"thirdPlural": "pérsdavo"
+				},
+				"future": {
+					"firstSingular": "pérsiu",
+					"secondSingular": "pérsi",
+					"thirdSingular": "pérs",
+					"firstPlural": "pérsime, pérsim",
+					"secondPlural": "pérsite, pérsit",
+					"thirdPlural": "pérs"
+				},
+				"conditional": {
+					"firstSingular": "pérsčiau",
+					"secondSingular": "pérstum, pérstumei",
+					"thirdSingular": "pérstų",
+					"firstPlural": "pérstumėme, pérstumėm, pérstume",
+					"secondPlural": "pérstumėte, pérstumėt",
+					"thirdPlural": "pérstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pérsk, pérski",
+					"secondPlural": "pérskite, pérskit",
+					"firstPlural": "pérskime, pérskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

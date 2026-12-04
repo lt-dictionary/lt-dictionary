@@ -1,0 +1,93 @@
+{
+	"key": "verb/kopijuoti",
+	"id": "019a7588-9718-78e0-9db0-5a9ec0b07ff2",
+	"pos": "verb",
+	"baseForm": "kopijúoti",
+	"plain": "kopijuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kopijúoju",
+					"secondSingular": "kopijúoji",
+					"thirdSingular": "kopijúoja",
+					"firstPlural": "kopijúojame, kopijúojam",
+					"secondPlural": "kopijúojate, kopijúojat",
+					"thirdPlural": "kopijúoja"
+				},
+				"past": {
+					"firstSingular": "kopijavaũ",
+					"secondSingular": "kopijavaĩ",
+					"thirdSingular": "kopijãvo",
+					"firstPlural": "kopijãvome, kopijãvom",
+					"secondPlural": "kopijãvote, kopijãvot",
+					"thirdPlural": "kopijãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kopijúodavau",
+					"secondSingular": "kopijúodavai",
+					"thirdSingular": "kopijúodavo",
+					"firstPlural": "kopijúodavome, kopijúodavom",
+					"secondPlural": "kopijúodavote, kopijúodavot",
+					"thirdPlural": "kopijúodavo"
+				},
+				"future": {
+					"firstSingular": "kopijúosiu",
+					"secondSingular": "kopijúosi",
+					"thirdSingular": "kopijuõs",
+					"firstPlural": "kopijúosime, kopijúosim",
+					"secondPlural": "kopijúosite, kopijúosit",
+					"thirdPlural": "kopijuõs"
+				},
+				"conditional": {
+					"firstSingular": "kopijúočiau",
+					"secondSingular": "kopijúotum, kopijúotumei",
+					"thirdSingular": "kopijúotų",
+					"firstPlural": "kopijúotumėme, kopijúotumėm, kopijúotume",
+					"secondPlural": "kopijúotumėte, kopijúotumėt",
+					"thirdPlural": "kopijúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kopijúok, kopijúoki",
+					"secondPlural": "kopijúokite, kopijúokit",
+					"firstPlural": "kopijúokime, kopijúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

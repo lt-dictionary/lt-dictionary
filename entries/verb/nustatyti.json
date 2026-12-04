@@ -1,0 +1,93 @@
+{
+	"key": "verb/nustatyti",
+	"id": "01a1db16-77cf-72a4-846b-432c303871a1",
+	"pos": "verb",
+	"baseForm": "nustatýti",
+	"plain": "nustatyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nustataũ",
+					"secondSingular": "nustataĩ",
+					"thirdSingular": "nustãto",
+					"firstPlural": "nustãtome, nustãtom",
+					"secondPlural": "nustãtote, nustãtot",
+					"thirdPlural": "nustãto"
+				},
+				"past": {
+					"firstSingular": "nustačiaũ",
+					"secondSingular": "nustateĩ",
+					"thirdSingular": "nustãtė",
+					"firstPlural": "nustãtėme, nustãtėm",
+					"secondPlural": "nustãtėte, nustãtėt",
+					"thirdPlural": "nustãtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nustatýdavau",
+					"secondSingular": "nustatýdavai",
+					"thirdSingular": "nustatýdavo",
+					"firstPlural": "nustatýdavome, nustatýdavom",
+					"secondPlural": "nustatýdavote, nustatýdavot",
+					"thirdPlural": "nustatýdavo"
+				},
+				"future": {
+					"firstSingular": "nustatýsiu",
+					"secondSingular": "nustatýsi",
+					"thirdSingular": "nustatỹs",
+					"firstPlural": "nustatýsime, nustatýsim",
+					"secondPlural": "nustatýsite, nustatýsit",
+					"thirdPlural": "nustatỹs"
+				},
+				"conditional": {
+					"firstSingular": "nustatýčiau",
+					"secondSingular": "nustatýtum, nustatýtumei",
+					"thirdSingular": "nustatýtų",
+					"firstPlural": "nustatýtumėme, nustatýtumėm, nustatýtume",
+					"secondPlural": "nustatýtumėte, nustatýtumėt",
+					"thirdPlural": "nustatýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nustatýk, nustatýki",
+					"secondPlural": "nustatýkite, nustatýkit",
+					"firstPlural": "nustatýkime, nustatýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

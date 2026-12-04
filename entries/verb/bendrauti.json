@@ -1,0 +1,93 @@
+{
+	"key": "verb/bendrauti",
+	"id": "01a1db16-77ad-720d-a866-9f24bec7ff45",
+	"pos": "verb",
+	"baseForm": "bendráuti",
+	"plain": "bendrauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bendráuju",
+					"secondSingular": "bendráuji",
+					"thirdSingular": "bendráuja",
+					"firstPlural": "bendráujame, bendráujam",
+					"secondPlural": "bendráujate, bendráujat",
+					"thirdPlural": "bendráuja"
+				},
+				"past": {
+					"firstSingular": "bendravaũ",
+					"secondSingular": "bendravaĩ",
+					"thirdSingular": "bendrãvo",
+					"firstPlural": "bendrãvome, bendrãvom",
+					"secondPlural": "bendrãvote, bendrãvot",
+					"thirdPlural": "bendrãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bendráudavau",
+					"secondSingular": "bendráudavai",
+					"thirdSingular": "bendráudavo",
+					"firstPlural": "bendráudavome, bendráudavom",
+					"secondPlural": "bendráudavote, bendráudavot",
+					"thirdPlural": "bendráudavo"
+				},
+				"future": {
+					"firstSingular": "bendráusiu",
+					"secondSingular": "bendráusi",
+					"thirdSingular": "bendraũs",
+					"firstPlural": "bendráusime, bendráusim",
+					"secondPlural": "bendráusite, bendráusit",
+					"thirdPlural": "bendraũs"
+				},
+				"conditional": {
+					"firstSingular": "bendráučiau",
+					"secondSingular": "bendráutum, bendráutumei",
+					"thirdSingular": "bendráutų",
+					"firstPlural": "bendráutumėme, bendráutumėm, bendráutume",
+					"secondPlural": "bendráutumėte, bendráutumėt",
+					"thirdPlural": "bendráutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bendráuk, bendráuki",
+					"secondPlural": "bendráukite, bendráukit",
+					"firstPlural": "bendráukime, bendráukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

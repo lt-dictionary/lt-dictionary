@@ -1,0 +1,93 @@
+{
+	"key": "verb/dalyvauti",
+	"id": "01a1db16-77d1-751d-8fe4-b34dc1e9d4ce",
+	"pos": "verb",
+	"baseForm": "dalyváuti",
+	"plain": "dalyvauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dalyváuju",
+					"secondSingular": "dalyváuji",
+					"thirdSingular": "dalyváuja",
+					"firstPlural": "dalyváujame, dalyváujam",
+					"secondPlural": "dalyváujate, dalyváujat",
+					"thirdPlural": "dalyváuja"
+				},
+				"past": {
+					"firstSingular": "dalyvavaũ",
+					"secondSingular": "dalyvavaĩ",
+					"thirdSingular": "dalyvãvo",
+					"firstPlural": "dalyvãvome, dalyvãvom",
+					"secondPlural": "dalyvãvote, dalyvãvot",
+					"thirdPlural": "dalyvãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dalyváudavau",
+					"secondSingular": "dalyváudavai",
+					"thirdSingular": "dalyváudavo",
+					"firstPlural": "dalyváudavome, dalyváudavom",
+					"secondPlural": "dalyváudavote, dalyváudavot",
+					"thirdPlural": "dalyváudavo"
+				},
+				"future": {
+					"firstSingular": "dalyváusiu",
+					"secondSingular": "dalyváusi",
+					"thirdSingular": "dalyvaũs",
+					"firstPlural": "dalyváusime, dalyváusim",
+					"secondPlural": "dalyváusite, dalyváusit",
+					"thirdPlural": "dalyvaũs"
+				},
+				"conditional": {
+					"firstSingular": "dalyváučiau",
+					"secondSingular": "dalyváutum, dalyváutumei",
+					"thirdSingular": "dalyváutų",
+					"firstPlural": "dalyváutumėme, dalyváutumėm, dalyváutume",
+					"secondPlural": "dalyváutumėte, dalyváutumėt",
+					"thirdPlural": "dalyváutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dalyváuk, dalyváuki",
+					"secondPlural": "dalyváukite, dalyváukit",
+					"firstPlural": "dalyváukime, dalyváukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

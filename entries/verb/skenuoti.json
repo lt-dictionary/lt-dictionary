@@ -1,0 +1,93 @@
+{
+	"key": "verb/skenuoti",
+	"id": "01a1db16-77db-750a-b969-992194fbfa5c",
+	"pos": "verb",
+	"baseForm": "skenúoti",
+	"plain": "skenuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skenúoju",
+					"secondSingular": "skenúoji",
+					"thirdSingular": "skenúoja",
+					"firstPlural": "skenúojame, skenúojam",
+					"secondPlural": "skenúojate, skenúojat",
+					"thirdPlural": "skenúoja"
+				},
+				"past": {
+					"firstSingular": "skenavaũ",
+					"secondSingular": "skenavaĩ",
+					"thirdSingular": "skenãvo",
+					"firstPlural": "skenãvome, skenãvom",
+					"secondPlural": "skenãvote, skenãvot",
+					"thirdPlural": "skenãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skenúodavau",
+					"secondSingular": "skenúodavai",
+					"thirdSingular": "skenúodavo",
+					"firstPlural": "skenúodavome, skenúodavom",
+					"secondPlural": "skenúodavote, skenúodavot",
+					"thirdPlural": "skenúodavo"
+				},
+				"future": {
+					"firstSingular": "skenúosiu",
+					"secondSingular": "skenúosi",
+					"thirdSingular": "skenuõs",
+					"firstPlural": "skenúosime, skenúosim",
+					"secondPlural": "skenúosite, skenúosit",
+					"thirdPlural": "skenuõs"
+				},
+				"conditional": {
+					"firstSingular": "skenúočiau",
+					"secondSingular": "skenúotum, skenúotumei",
+					"thirdSingular": "skenúotų",
+					"firstPlural": "skenúotumėme, skenúotumėm, skenúotume",
+					"secondPlural": "skenúotumėte, skenúotumėt",
+					"thirdPlural": "skenúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skenúok, skenúoki",
+					"secondPlural": "skenúokite, skenúokit",
+					"firstPlural": "skenúokime, skenúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

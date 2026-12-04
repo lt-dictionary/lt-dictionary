@@ -1,0 +1,93 @@
+{
+	"key": "verb/pazinti",
+	"id": "01a1db16-77c7-7701-a22d-c5186c19309c",
+	"pos": "verb",
+	"baseForm": "pažiñti",
+	"plain": "pažinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pažįstù",
+					"secondSingular": "pažįstì",
+					"thirdSingular": "pažį̃sta",
+					"firstPlural": "pažį̃stame, pažį̃stam",
+					"secondPlural": "pažį̃state, pažį̃stat",
+					"thirdPlural": "pažį̃sta"
+				},
+				"past": {
+					"firstSingular": "pažinaũ",
+					"secondSingular": "pažinaĩ",
+					"thirdSingular": "pažìno",
+					"firstPlural": "pažìnome, pažìnom",
+					"secondPlural": "pažìnote, pažìnot",
+					"thirdPlural": "pažìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "pažiñdavau",
+					"secondSingular": "pažiñdavai",
+					"thirdSingular": "pažiñdavo",
+					"firstPlural": "pažiñdavome, pažiñdavom",
+					"secondPlural": "pažiñdavote, pažiñdavot",
+					"thirdPlural": "pažiñdavo"
+				},
+				"future": {
+					"firstSingular": "pažiñsiu",
+					"secondSingular": "pažiñsi",
+					"thirdSingular": "pažiñs",
+					"firstPlural": "pažiñsime, pažiñsim",
+					"secondPlural": "pažiñsite, pažiñsit",
+					"thirdPlural": "pažiñs"
+				},
+				"conditional": {
+					"firstSingular": "pažiñčiau",
+					"secondSingular": "pažiñtum, pažiñtumei",
+					"thirdSingular": "pažiñtų",
+					"firstPlural": "pažiñtumėme, pažiñtumėm, pažiñtume",
+					"secondPlural": "pažiñtumėte, pažiñtumėt",
+					"thirdPlural": "pažiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pažiñk, pažiñki",
+					"secondPlural": "pažiñkite, pažiñkit",
+					"firstPlural": "pažiñkime, pažiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

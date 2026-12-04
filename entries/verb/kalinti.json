@@ -1,0 +1,93 @@
+{
+	"key": "verb/kalinti",
+	"id": "01a1db16-77df-73ef-9bbd-7ddd2bf13753",
+	"pos": "verb",
+	"baseForm": "kãlinti",
+	"plain": "kalinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kãlinu",
+					"secondSingular": "kãlini",
+					"thirdSingular": "kãlina",
+					"firstPlural": "kãliname, kãlinam",
+					"secondPlural": "kãlinate, kãlinat",
+					"thirdPlural": "kãlina"
+				},
+				"past": {
+					"firstSingular": "kãlinau",
+					"secondSingular": "kãlinai",
+					"thirdSingular": "kãlino",
+					"firstPlural": "kãlinome, kãlinom",
+					"secondPlural": "kãlinote, kãlinot",
+					"thirdPlural": "kãlino"
+				},
+				"pastFrequent": {
+					"firstSingular": "kãlindavau",
+					"secondSingular": "kãlindavai",
+					"thirdSingular": "kãlindavo",
+					"firstPlural": "kãlindavome, kãlindavom",
+					"secondPlural": "kãlindavote, kãlindavot",
+					"thirdPlural": "kãlindavo"
+				},
+				"future": {
+					"firstSingular": "kãlinsiu",
+					"secondSingular": "kãlinsi",
+					"thirdSingular": "kãlins",
+					"firstPlural": "kãlinsime, kãlinsim",
+					"secondPlural": "kãlinsite, kãlinsit",
+					"thirdPlural": "kãlins"
+				},
+				"conditional": {
+					"firstSingular": "kãlinčiau",
+					"secondSingular": "kãlintum, kãlintumei",
+					"thirdSingular": "kãlintų",
+					"firstPlural": "kãlintumėme, kãlintumėm, kãlintume",
+					"secondPlural": "kãlintumėte, kãlintumėt",
+					"thirdPlural": "kãlintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kãlink, kãlinki",
+					"secondPlural": "kãlinkite, kãlinkit",
+					"firstPlural": "kãlinkime, kãlinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

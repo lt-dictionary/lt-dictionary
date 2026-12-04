@@ -1,0 +1,93 @@
+{
+	"key": "verb/keliauti",
+	"id": "019a7588-485b-7514-b92d-ed5a683be902",
+	"pos": "verb",
+	"baseForm": "keliáuti",
+	"plain": "keliauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keliáuju",
+					"secondSingular": "keliáuji",
+					"thirdSingular": "keliáuja",
+					"firstPlural": "keliáujame, keliáujam",
+					"secondPlural": "keliáujate, keliáujat",
+					"thirdPlural": "keliáuja"
+				},
+				"past": {
+					"firstSingular": "keliavaũ",
+					"secondSingular": "keliavaĩ",
+					"thirdSingular": "keliãvo",
+					"firstPlural": "keliãvome, keliãvom",
+					"secondPlural": "keliãvote, keliãvot",
+					"thirdPlural": "keliãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "keliáudavau",
+					"secondSingular": "keliáudavai",
+					"thirdSingular": "keliáudavo",
+					"firstPlural": "keliáudavome, keliáudavom",
+					"secondPlural": "keliáudavote, keliáudavot",
+					"thirdPlural": "keliáudavo"
+				},
+				"future": {
+					"firstSingular": "keliáusiu",
+					"secondSingular": "keliáusi",
+					"thirdSingular": "keliaũs",
+					"firstPlural": "keliáusime, keliáusim",
+					"secondPlural": "keliáusite, keliáusit",
+					"thirdPlural": "keliaũs"
+				},
+				"conditional": {
+					"firstSingular": "keliáučiau",
+					"secondSingular": "keliáutum, keliáutumei",
+					"thirdSingular": "keliáutų",
+					"firstPlural": "keliáutumėme, keliáutumėm, keliáutume",
+					"secondPlural": "keliáutumėte, keliáutumėt",
+					"thirdPlural": "keliáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "keliáuk, keliáuki",
+					"secondPlural": "keliáukite, keliáukit",
+					"firstPlural": "keliáukime, keliáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

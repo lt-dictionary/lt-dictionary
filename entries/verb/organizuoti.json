@@ -1,0 +1,93 @@
+{
+	"key": "verb/organizuoti",
+	"id": "01a1db16-77d4-73b1-8fba-543ded5a1788",
+	"pos": "verb",
+	"baseForm": "organizúoti",
+	"plain": "organizuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "organizúoju",
+					"secondSingular": "organizúoji",
+					"thirdSingular": "organizúoja",
+					"firstPlural": "organizúojame, organizúojam",
+					"secondPlural": "organizúojate, organizúojat",
+					"thirdPlural": "organizúoja"
+				},
+				"past": {
+					"firstSingular": "organizavaũ",
+					"secondSingular": "organizavaĩ",
+					"thirdSingular": "organizãvo",
+					"firstPlural": "organizãvome, organizãvom",
+					"secondPlural": "organizãvote, organizãvot",
+					"thirdPlural": "organizãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "organizúodavau",
+					"secondSingular": "organizúodavai",
+					"thirdSingular": "organizúodavo",
+					"firstPlural": "organizúodavome, organizúodavom",
+					"secondPlural": "organizúodavote, organizúodavot",
+					"thirdPlural": "organizúodavo"
+				},
+				"future": {
+					"firstSingular": "organizúosiu",
+					"secondSingular": "organizúosi",
+					"thirdSingular": "organizuõs",
+					"firstPlural": "organizúosime, organizúosim",
+					"secondPlural": "organizúosite, organizúosit",
+					"thirdPlural": "organizuõs"
+				},
+				"conditional": {
+					"firstSingular": "organizúočiau",
+					"secondSingular": "organizúotum, organizúotumei",
+					"thirdSingular": "organizúotų",
+					"firstPlural": "organizúotumėme, organizúotumėm, organizúotume",
+					"secondPlural": "organizúotumėte, organizúotumėt",
+					"thirdPlural": "organizúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "organizúok, organizúoki",
+					"secondPlural": "organizúokite, organizúokit",
+					"firstPlural": "organizúokime, organizúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

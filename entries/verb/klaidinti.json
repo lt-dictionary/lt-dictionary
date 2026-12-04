@@ -1,0 +1,93 @@
+{
+	"key": "verb/klaidinti",
+	"id": "01a1db16-77e5-71b7-a84c-f7d2ee8c9e48",
+	"pos": "verb",
+	"baseForm": "klaidiñti",
+	"plain": "klaidinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klaidinù",
+					"secondSingular": "klaidinì",
+					"thirdSingular": "klaidìna",
+					"firstPlural": "klaidìname, klaidìnam",
+					"secondPlural": "klaidìnate, klaidìnat",
+					"thirdPlural": "klaidìna"
+				},
+				"past": {
+					"firstSingular": "klaidinaũ",
+					"secondSingular": "klaidinaĩ",
+					"thirdSingular": "klaidìno",
+					"firstPlural": "klaidìnome, klaidìnom",
+					"secondPlural": "klaidìnote, klaidìnot",
+					"thirdPlural": "klaidìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "klaidiñdavau",
+					"secondSingular": "klaidiñdavai",
+					"thirdSingular": "klaidiñdavo",
+					"firstPlural": "klaidiñdavome, klaidiñdavom",
+					"secondPlural": "klaidiñdavote, klaidiñdavot",
+					"thirdPlural": "klaidiñdavo"
+				},
+				"future": {
+					"firstSingular": "klaidiñsiu",
+					"secondSingular": "klaidiñsi",
+					"thirdSingular": "klaidiñs",
+					"firstPlural": "klaidiñsime, klaidiñsim",
+					"secondPlural": "klaidiñsite, klaidiñsit",
+					"thirdPlural": "klaidiñs"
+				},
+				"conditional": {
+					"firstSingular": "klaidiñčiau",
+					"secondSingular": "klaidiñtum, klaidiñtumei",
+					"thirdSingular": "klaidiñtų",
+					"firstPlural": "klaidiñtumėme, klaidiñtumėm, klaidiñtume",
+					"secondPlural": "klaidiñtumėte, klaidiñtumėt",
+					"thirdPlural": "klaidiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klaidiñk, klaidiñki",
+					"secondPlural": "klaidiñkite, klaidiñkit",
+					"firstPlural": "klaidiñkime, klaidiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/medzioti",
+	"id": "01a1db16-77b3-7046-bd1d-a4744d75624e",
+	"pos": "verb",
+	"baseForm": "medžióti",
+	"plain": "medžioti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "medžióju",
+					"secondSingular": "medžióji",
+					"thirdSingular": "medžiója",
+					"firstPlural": "medžiójame, medžiójam",
+					"secondPlural": "medžiójate, medžiójat",
+					"thirdPlural": "medžiója"
+				},
+				"past": {
+					"firstSingular": "medžiójau",
+					"secondSingular": "medžiójai",
+					"thirdSingular": "medžiójo",
+					"firstPlural": "medžiójome, medžiójom",
+					"secondPlural": "medžiójote, medžiójot",
+					"thirdPlural": "medžiójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "medžiódavau",
+					"secondSingular": "medžiódavai",
+					"thirdSingular": "medžiódavo",
+					"firstPlural": "medžiódavome, medžiódavom",
+					"secondPlural": "medžiódavote, medžiódavot",
+					"thirdPlural": "medžiódavo"
+				},
+				"future": {
+					"firstSingular": "medžiósiu",
+					"secondSingular": "medžiósi",
+					"thirdSingular": "medžiõs",
+					"firstPlural": "medžiósime, medžiósim",
+					"secondPlural": "medžiósite, medžiósit",
+					"thirdPlural": "medžiõs"
+				},
+				"conditional": {
+					"firstSingular": "medžióčiau",
+					"secondSingular": "medžiótum, medžiótumei",
+					"thirdSingular": "medžiótų",
+					"firstPlural": "medžiótumėme, medžiótumėm, medžiótume",
+					"secondPlural": "medžiótumėte, medžiótumėt",
+					"thirdPlural": "medžiótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "medžiók, medžióki",
+					"secondPlural": "medžiókite, medžiókit",
+					"firstPlural": "medžiókime, medžiókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

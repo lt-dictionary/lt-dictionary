@@ -1,0 +1,93 @@
+{
+	"key": "verb/uostyti",
+	"id": "01a1db16-77dc-71cb-ae11-cc6750f8d5e9",
+	"pos": "verb",
+	"baseForm": "úostyti",
+	"plain": "uostyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "úostau",
+					"secondSingular": "úostai",
+					"thirdSingular": "úosto",
+					"firstPlural": "úostome, úostom",
+					"secondPlural": "úostote, úostot",
+					"thirdPlural": "úosto"
+				},
+				"past": {
+					"firstSingular": "úosčiau",
+					"secondSingular": "úostei",
+					"thirdSingular": "úostė",
+					"firstPlural": "úostėme, úostėm",
+					"secondPlural": "úostėte, úostėt",
+					"thirdPlural": "úostė"
+				},
+				"pastFrequent": {
+					"firstSingular": "úostydavau",
+					"secondSingular": "úostydavai",
+					"thirdSingular": "úostydavo",
+					"firstPlural": "úostydavome, úostydavom",
+					"secondPlural": "úostydavote, úostydavot",
+					"thirdPlural": "úostydavo"
+				},
+				"future": {
+					"firstSingular": "úostysiu",
+					"secondSingular": "úostysi",
+					"thirdSingular": "úostys",
+					"firstPlural": "úostysime, úostysim",
+					"secondPlural": "úostysite, úostysit",
+					"thirdPlural": "úostys"
+				},
+				"conditional": {
+					"firstSingular": "úostyčiau",
+					"secondSingular": "úostytum, úostytumei",
+					"thirdSingular": "úostytų",
+					"firstPlural": "úostytumėme, úostytumėm, úostytume",
+					"secondPlural": "úostytumėte, úostytumėt",
+					"thirdPlural": "úostytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "úostyk, úostyki",
+					"secondPlural": "úostykite, úostykit",
+					"firstPlural": "úostykime, úostykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

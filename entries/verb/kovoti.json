@@ -1,0 +1,93 @@
+{
+	"key": "verb/kovoti",
+	"id": "01a1db16-77d4-73b1-8fba-c0175c50d141",
+	"pos": "verb",
+	"baseForm": "kovóti",
+	"plain": "kovoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kovóju",
+					"secondSingular": "kovóji",
+					"thirdSingular": "kovója",
+					"firstPlural": "kovójame, kovójam",
+					"secondPlural": "kovójate, kovójat",
+					"thirdPlural": "kovója"
+				},
+				"past": {
+					"firstSingular": "kovójau",
+					"secondSingular": "kovójai",
+					"thirdSingular": "kovójo",
+					"firstPlural": "kovójome, kovójom",
+					"secondPlural": "kovójote, kovójot",
+					"thirdPlural": "kovójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kovódavau",
+					"secondSingular": "kovódavai",
+					"thirdSingular": "kovódavo",
+					"firstPlural": "kovódavome, kovódavom",
+					"secondPlural": "kovódavote, kovódavot",
+					"thirdPlural": "kovódavo"
+				},
+				"future": {
+					"firstSingular": "kovósiu",
+					"secondSingular": "kovósi",
+					"thirdSingular": "kovõs",
+					"firstPlural": "kovósime, kovósim",
+					"secondPlural": "kovósite, kovósit",
+					"thirdPlural": "kovõs"
+				},
+				"conditional": {
+					"firstSingular": "kovóčiau",
+					"secondSingular": "kovótum, kovótumei",
+					"thirdSingular": "kovótų",
+					"firstPlural": "kovótumėme, kovótumėm, kovótume",
+					"secondPlural": "kovótumėte, kovótumėt",
+					"thirdPlural": "kovótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kovók, kovóki",
+					"secondPlural": "kovókite, kovókit",
+					"firstPlural": "kovókime, kovókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

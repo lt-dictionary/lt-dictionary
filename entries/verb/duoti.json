@@ -1,0 +1,93 @@
+{
+	"key": "verb/duoti",
+	"id": "019a7586-ebcc-70d6-8a21-bbb948c73392",
+	"pos": "verb",
+	"baseForm": "dúoti",
+	"plain": "duoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dúodu",
+					"secondSingular": "dúodi",
+					"thirdSingular": "dúoda",
+					"firstPlural": "dúodame, dúodam",
+					"secondPlural": "dúodate, dúodat",
+					"thirdPlural": "dúoda"
+				},
+				"past": {
+					"firstSingular": "daviaũ",
+					"secondSingular": "daveĩ",
+					"thirdSingular": "dãvė",
+					"firstPlural": "dãvėme, dãvėm",
+					"secondPlural": "dãvėte, dãvėt",
+					"thirdPlural": "dãvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dúodavau",
+					"secondSingular": "dúodavai",
+					"thirdSingular": "dúodavo",
+					"firstPlural": "dúodavome, dúodavom",
+					"secondPlural": "dúodavote, dúodavot",
+					"thirdPlural": "dúodavo"
+				},
+				"future": {
+					"firstSingular": "dúosiu",
+					"secondSingular": "dúosi",
+					"thirdSingular": "duõs",
+					"firstPlural": "dúosime, dúosim",
+					"secondPlural": "dúosite, dúosit",
+					"thirdPlural": "duõs"
+				},
+				"conditional": {
+					"firstSingular": "dúočiau",
+					"secondSingular": "dúotum, dúotumei",
+					"thirdSingular": "dúotų",
+					"firstPlural": "dúotumėme, dúotumėm, dúotume",
+					"secondPlural": "dúotumėte, dúotumėt",
+					"thirdPlural": "dúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dúok, dúoki",
+					"secondPlural": "dúokite, dúokit",
+					"firstPlural": "dúokime, dúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

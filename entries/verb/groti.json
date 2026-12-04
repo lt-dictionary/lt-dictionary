@@ -1,0 +1,93 @@
+{
+	"key": "verb/groti",
+	"id": "01a1db16-77be-757a-9b13-946a5bbb748d",
+	"pos": "verb",
+	"baseForm": "gróti",
+	"plain": "groti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gróju",
+					"secondSingular": "gróji",
+					"thirdSingular": "grója",
+					"firstPlural": "grójame, grójam",
+					"secondPlural": "grójate, grójat",
+					"thirdPlural": "grója"
+				},
+				"past": {
+					"firstSingular": "grójau",
+					"secondSingular": "grójai",
+					"thirdSingular": "grójo",
+					"firstPlural": "grójome, grójom",
+					"secondPlural": "grójote, grójot",
+					"thirdPlural": "grójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gródavau",
+					"secondSingular": "gródavai",
+					"thirdSingular": "gródavo",
+					"firstPlural": "gródavome, gródavom",
+					"secondPlural": "gródavote, gródavot",
+					"thirdPlural": "gródavo"
+				},
+				"future": {
+					"firstSingular": "grósiu",
+					"secondSingular": "grósi",
+					"thirdSingular": "grõs",
+					"firstPlural": "grósime, grósim",
+					"secondPlural": "grósite, grósit",
+					"thirdPlural": "grõs"
+				},
+				"conditional": {
+					"firstSingular": "gróčiau",
+					"secondSingular": "grótum, grótumei",
+					"thirdSingular": "grótų",
+					"firstPlural": "grótumėme, grótumėm, grótume",
+					"secondPlural": "grótumėte, grótumėt",
+					"thirdPlural": "grótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "grók, gróki",
+					"secondPlural": "grókite, grókit",
+					"firstPlural": "grókime, grókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

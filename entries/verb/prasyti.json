@@ -1,0 +1,93 @@
+{
+	"key": "verb/prasyti",
+	"id": "01a1db16-77c7-7701-a22e-0385787d39b6",
+	"pos": "verb",
+	"baseForm": "prašýti",
+	"plain": "prašyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prašaũ",
+					"secondSingular": "prašaĩ",
+					"thirdSingular": "prãšo",
+					"firstPlural": "prãšome, prãšom",
+					"secondPlural": "prãšote, prãšot",
+					"thirdPlural": "prãšo"
+				},
+				"past": {
+					"firstSingular": "prašiaũ",
+					"secondSingular": "prašeĩ",
+					"thirdSingular": "prãšė",
+					"firstPlural": "prãšėme, prãšėm",
+					"secondPlural": "prãšėte, prãšėt",
+					"thirdPlural": "prãšė"
+				},
+				"pastFrequent": {
+					"firstSingular": "prašýdavau",
+					"secondSingular": "prašýdavai",
+					"thirdSingular": "prašýdavo",
+					"firstPlural": "prašýdavome, prašýdavom",
+					"secondPlural": "prašýdavote, prašýdavot",
+					"thirdPlural": "prašýdavo"
+				},
+				"future": {
+					"firstSingular": "prašýsiu",
+					"secondSingular": "prašýsi",
+					"thirdSingular": "prašỹs",
+					"firstPlural": "prašýsime, prašýsim",
+					"secondPlural": "prašýsite, prašýsit",
+					"thirdPlural": "prašỹs"
+				},
+				"conditional": {
+					"firstSingular": "prašýčiau",
+					"secondSingular": "prašýtum, prašýtumei",
+					"thirdSingular": "prašýtų",
+					"firstPlural": "prašýtumėme, prašýtumėm, prašýtume",
+					"secondPlural": "prašýtumėte, prašýtumėt",
+					"thirdPlural": "prašýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prašýk, prašýki",
+					"secondPlural": "prašýkite, prašýkit",
+					"firstPlural": "prašýkime, prašýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

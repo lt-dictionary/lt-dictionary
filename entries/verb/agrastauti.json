@@ -1,0 +1,93 @@
+{
+	"key": "verb/agrastauti",
+	"id": "01a1db16-77df-73ef-9bbd-20ee4511dbe0",
+	"pos": "verb",
+	"baseForm": "agrastáuti",
+	"plain": "agrastauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "agrastáuju",
+					"secondSingular": "agrastáuji",
+					"thirdSingular": "agrastáuja",
+					"firstPlural": "agrastáujame, agrastáujam",
+					"secondPlural": "agrastáujate, agrastáujat",
+					"thirdPlural": "agrastáuja"
+				},
+				"past": {
+					"firstSingular": "agrastavaũ",
+					"secondSingular": "agrastavaĩ",
+					"thirdSingular": "agrastãvo",
+					"firstPlural": "agrastãvome, agrastãvom",
+					"secondPlural": "agrastãvote, agrastãvot",
+					"thirdPlural": "agrastãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "agrastáudavau",
+					"secondSingular": "agrastáudavai",
+					"thirdSingular": "agrastáudavo",
+					"firstPlural": "agrastáudavome, agrastáudavom",
+					"secondPlural": "agrastáudavote, agrastáudavot",
+					"thirdPlural": "agrastáudavo"
+				},
+				"future": {
+					"firstSingular": "agrastáusiu",
+					"secondSingular": "agrastáusi",
+					"thirdSingular": "agrastaũs",
+					"firstPlural": "agrastáusime, agrastáusim",
+					"secondPlural": "agrastáusite, agrastáusit",
+					"thirdPlural": "agrastaũs"
+				},
+				"conditional": {
+					"firstSingular": "agrastáučiau",
+					"secondSingular": "agrastáutum, agrastáutumei",
+					"thirdSingular": "agrastáutų",
+					"firstPlural": "agrastáutumėme, agrastáutumėm, agrastáutume",
+					"secondPlural": "agrastáutumėte, agrastáutumėt",
+					"thirdPlural": "agrastáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "agrastáuk, agrastáuki",
+					"secondPlural": "agrastáukite, agrastáukit",
+					"firstPlural": "agrastáukime, agrastáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

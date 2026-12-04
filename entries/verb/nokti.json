@@ -1,0 +1,93 @@
+{
+	"key": "verb/nokti",
+	"id": "01a1db16-77b7-75e9-a42e-87e046dba347",
+	"pos": "verb",
+	"baseForm": "nókti",
+	"plain": "nokti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nókstu",
+					"secondSingular": "nóksti",
+					"thirdSingular": "nóksta",
+					"firstPlural": "nókstame, nókstam",
+					"secondPlural": "nókstate, nókstat",
+					"thirdPlural": "nóksta"
+				},
+				"past": {
+					"firstSingular": "nókau",
+					"secondSingular": "nókai",
+					"thirdSingular": "nóko",
+					"firstPlural": "nókome, nókom",
+					"secondPlural": "nókote, nókot",
+					"thirdPlural": "nóko"
+				},
+				"pastFrequent": {
+					"firstSingular": "nókdavau",
+					"secondSingular": "nókdavai",
+					"thirdSingular": "nókdavo",
+					"firstPlural": "nókdavome, nókdavom",
+					"secondPlural": "nókdavote, nókdavot",
+					"thirdPlural": "nókdavo"
+				},
+				"future": {
+					"firstSingular": "nóksiu",
+					"secondSingular": "nóksi",
+					"thirdSingular": "nóks",
+					"firstPlural": "nóksime, nóksim",
+					"secondPlural": "nóksite, nóksit",
+					"thirdPlural": "nóks"
+				},
+				"conditional": {
+					"firstSingular": "nókčiau",
+					"secondSingular": "nóktum, nóktumei",
+					"thirdSingular": "nóktų",
+					"firstPlural": "nóktumėme, nóktumėm, nóktume",
+					"secondPlural": "nóktumėte, nóktumėt",
+					"thirdPlural": "nóktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nók, nóki",
+					"secondPlural": "nókite, nókit",
+					"firstPlural": "nókime, nókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

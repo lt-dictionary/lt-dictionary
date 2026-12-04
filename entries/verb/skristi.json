@@ -1,0 +1,93 @@
+{
+	"key": "verb/skristi",
+	"id": "019a758b-7370-75c7-a2af-c80c5133b317",
+	"pos": "verb",
+	"baseForm": "skrìsti",
+	"plain": "skristi",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skrendù",
+					"secondSingular": "skrendì",
+					"thirdSingular": "skreñda",
+					"firstPlural": "skreñdame, skreñdam",
+					"secondPlural": "skreñdate, skreñdat",
+					"thirdPlural": "skreñda"
+				},
+				"past": {
+					"firstSingular": "skridaũ",
+					"secondSingular": "skridaĩ",
+					"thirdSingular": "skrìdo",
+					"firstPlural": "skrìdome, skrìdom",
+					"secondPlural": "skrìdote, skrìdot",
+					"thirdPlural": "skrìdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skrìsdavau",
+					"secondSingular": "skrìsdavai",
+					"thirdSingular": "skrìsdavo",
+					"firstPlural": "skrìsdavome, skrìsdavom",
+					"secondPlural": "skrìsdavote, skrìsdavot",
+					"thirdPlural": "skrìsdavo"
+				},
+				"future": {
+					"firstSingular": "skrìsiu",
+					"secondSingular": "skrìsi",
+					"thirdSingular": "skrìs",
+					"firstPlural": "skrìsime, skrìsim",
+					"secondPlural": "skrìsite, skrìsit",
+					"thirdPlural": "skrìs"
+				},
+				"conditional": {
+					"firstSingular": "skrìsčiau",
+					"secondSingular": "skrìstum, skrìstumei",
+					"thirdSingular": "skrìstų",
+					"firstPlural": "skrìstumėme, skrìstumėm, skrìstume",
+					"secondPlural": "skrìstumėte, skrìstumėt",
+					"thirdPlural": "skrìstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skrìsk, skrìski",
+					"secondPlural": "skrìskite, skrìskit",
+					"firstPlural": "skrìskime, skrìskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

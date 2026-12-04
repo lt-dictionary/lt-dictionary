@@ -1,0 +1,93 @@
+{
+	"key": "verb/poti",
+	"id": "01a1db16-77a4-736b-a86e-50813dc625fd",
+	"pos": "verb",
+	"baseForm": "póti",
+	"plain": "poti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "póju",
+					"secondSingular": "póji",
+					"thirdSingular": "pója",
+					"firstPlural": "pójame, pójam",
+					"secondPlural": "pójate, pójat",
+					"thirdPlural": "pója"
+				},
+				"past": {
+					"firstSingular": "pójau",
+					"secondSingular": "pójai",
+					"thirdSingular": "pójo",
+					"firstPlural": "pójome, pójom",
+					"secondPlural": "pójote, pójot",
+					"thirdPlural": "pójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pódavau",
+					"secondSingular": "pódavai",
+					"thirdSingular": "pódavo",
+					"firstPlural": "pódavome, pódavom",
+					"secondPlural": "pódavote, pódavot",
+					"thirdPlural": "pódavo"
+				},
+				"future": {
+					"firstSingular": "pósiu",
+					"secondSingular": "pósi",
+					"thirdSingular": "põs",
+					"firstPlural": "pósime, pósim",
+					"secondPlural": "pósite, pósit",
+					"thirdPlural": "põs"
+				},
+				"conditional": {
+					"firstSingular": "póčiau",
+					"secondSingular": "pótum, pótumei",
+					"thirdSingular": "pótų",
+					"firstPlural": "pótumėme, pótumėm, pótume",
+					"secondPlural": "pótumėte, pótumėt",
+					"thirdPlural": "pótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pók, póki",
+					"secondPlural": "pókite, pókit",
+					"firstPlural": "pókime, pókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

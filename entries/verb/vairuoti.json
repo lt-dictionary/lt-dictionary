@@ -1,0 +1,93 @@
+{
+	"key": "verb/vairuoti",
+	"id": "01a1db16-77d6-75af-84ad-307cd000ed6b",
+	"pos": "verb",
+	"baseForm": "vairúoti",
+	"plain": "vairuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vairúoju",
+					"secondSingular": "vairúoji",
+					"thirdSingular": "vairúoja",
+					"firstPlural": "vairúojame, vairúojam",
+					"secondPlural": "vairúojate, vairúojat",
+					"thirdPlural": "vairúoja"
+				},
+				"past": {
+					"firstSingular": "nairavaũ",
+					"secondSingular": "nairavaĩ",
+					"thirdSingular": "nairãvo",
+					"firstPlural": "nairãvome, nairãvom",
+					"secondPlural": "nairãvote, nairãvot",
+					"thirdPlural": "nairãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vairúodavau",
+					"secondSingular": "vairúodavai",
+					"thirdSingular": "vairúodavo",
+					"firstPlural": "vairúodavome, vairúodavom",
+					"secondPlural": "vairúodavote, vairúodavot",
+					"thirdPlural": "vairúodavo"
+				},
+				"future": {
+					"firstSingular": "vairúosiu",
+					"secondSingular": "vairúosi",
+					"thirdSingular": "vairuõs",
+					"firstPlural": "vairúosime, vairúosim",
+					"secondPlural": "vairúosite, vairúosit",
+					"thirdPlural": "vairuõs"
+				},
+				"conditional": {
+					"firstSingular": "vairúočiau",
+					"secondSingular": "vairúotum, vairúotumei",
+					"thirdSingular": "vairúotų",
+					"firstPlural": "vairúotumėme, vairúotumėm, vairúotume",
+					"secondPlural": "vairúotumėte, vairúotumėt",
+					"thirdPlural": "vairúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vairúok, vairúoki",
+					"secondPlural": "vairúokite, vairúokit",
+					"firstPlural": "vairúokime, vairúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/ketinti",
+	"id": "01a1db16-77e3-720b-9a5d-e888dc3d4654",
+	"pos": "verb",
+	"baseForm": "ketiñti",
+	"plain": "ketinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ketinù",
+					"secondSingular": "ketinì",
+					"thirdSingular": "ketìna",
+					"firstPlural": "ketìname, ketìnam",
+					"secondPlural": "ketìnate, ketìnat",
+					"thirdPlural": "ketìna"
+				},
+				"past": {
+					"firstSingular": "ketinaũ",
+					"secondSingular": "ketinaĩ",
+					"thirdSingular": "ketìno",
+					"firstPlural": "ketìnome, ketìnom",
+					"secondPlural": "ketìnote, ketìnot",
+					"thirdPlural": "ketìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "ketiñdavau",
+					"secondSingular": "ketiñdavai",
+					"thirdSingular": "ketiñdavo",
+					"firstPlural": "ketiñdavome, ketiñdavom",
+					"secondPlural": "ketiñdavote, ketiñdavot",
+					"thirdPlural": "ketiñdavo"
+				},
+				"future": {
+					"firstSingular": "ketiñsiu",
+					"secondSingular": "ketiñsi",
+					"thirdSingular": "ketiñs",
+					"firstPlural": "ketiñsime, ketiñsim",
+					"secondPlural": "ketiñsite, ketiñsit",
+					"thirdPlural": "ketiñs"
+				},
+				"conditional": {
+					"firstSingular": "ketiñčiau",
+					"secondSingular": "ketiñtum, ketiñtumei",
+					"thirdSingular": "ketiñtų",
+					"firstPlural": "ketiñtumėme, ketiñtumėm, ketiñtume",
+					"secondPlural": "ketiñtumėte, ketiñtumėt",
+					"thirdPlural": "ketiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ketiñk, ketiñki",
+					"secondPlural": "ketiñkite, ketiñkit",
+					"firstPlural": "ketiñkime, ketiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

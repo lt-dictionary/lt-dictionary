@@ -1,0 +1,93 @@
+{
+	"key": "verb/griauti",
+	"id": "01a1db16-77dc-71cb-ae10-fb5c93f8e81d",
+	"pos": "verb",
+	"baseForm": "griáuti",
+	"plain": "griauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "griáunu",
+					"secondSingular": "griáuni",
+					"thirdSingular": "griáuna",
+					"firstPlural": "griáuname, griáunam",
+					"secondPlural": "griáunate, griáunat",
+					"thirdPlural": "griáuna"
+				},
+				"past": {
+					"firstSingular": "grioviaũ",
+					"secondSingular": "grioveĩ",
+					"thirdSingular": "griõvė",
+					"firstPlural": "griõvėme, griõvėm",
+					"secondPlural": "griõvėte, griõvėt",
+					"thirdPlural": "griõvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "griáudavau",
+					"secondSingular": "griáudavai",
+					"thirdSingular": "griáudavo",
+					"firstPlural": "griáudavome, griáudavom",
+					"secondPlural": "griáudavote, griáudavot",
+					"thirdPlural": "griáudavo"
+				},
+				"future": {
+					"firstSingular": "griáusiu",
+					"secondSingular": "griáusi",
+					"thirdSingular": "griaũs",
+					"firstPlural": "griáusime, griáusim",
+					"secondPlural": "griáusite, griáusit",
+					"thirdPlural": "griaũs"
+				},
+				"conditional": {
+					"firstSingular": "griáučiau",
+					"secondSingular": "griáutum, griáutumei",
+					"thirdSingular": "griáutų",
+					"firstPlural": "griáutumėme, griáutumėm, griáutume",
+					"secondPlural": "griáutumėte, griáutumėt",
+					"thirdPlural": "griáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "griáuk, griáuki",
+					"secondPlural": "griáukite, griáukit",
+					"firstPlural": "griáukime, griáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

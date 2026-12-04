@@ -1,0 +1,93 @@
+{
+	"key": "verb/parduoti",
+	"id": "019a7589-bfe6-73a0-b9e6-8b5bace19fb6",
+	"pos": "verb",
+	"baseForm": "pardúoti",
+	"plain": "parduoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pardúodu",
+					"secondSingular": "pardúodi",
+					"thirdSingular": "pardúoda",
+					"firstPlural": "pardúodame, pardúodam",
+					"secondPlural": "pardúodate, pardúodat",
+					"thirdPlural": "pardúoda"
+				},
+				"past": {
+					"firstSingular": "pardaviaũ",
+					"secondSingular": "pardaveĩ",
+					"thirdSingular": "pardãvė",
+					"firstPlural": "pardãvėme, pardãvėm",
+					"secondPlural": "pardãvėte, pardãvėt",
+					"thirdPlural": "pardãvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pardúodavau",
+					"secondSingular": "pardúodavai",
+					"thirdSingular": "pardúodavo",
+					"firstPlural": "pardúodavome, pardúodavom",
+					"secondPlural": "pardúodavote, pardúodavot",
+					"thirdPlural": "pardúodavo"
+				},
+				"future": {
+					"firstSingular": "pardúosiu",
+					"secondSingular": "pardúosi",
+					"thirdSingular": "parduõs",
+					"firstPlural": "pardúosime, pardúosim",
+					"secondPlural": "pardúosite, pardúosit",
+					"thirdPlural": "parduõs"
+				},
+				"conditional": {
+					"firstSingular": "pardúočiau",
+					"secondSingular": "pardúotum, pardúotumei",
+					"thirdSingular": "pardúotų",
+					"firstPlural": "pardúotumėme, pardúotumėm, pardúotume",
+					"secondPlural": "pardúotumėte, pardúotumėt",
+					"thirdPlural": "pardúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pardúok, pardúoki",
+					"secondPlural": "pardúokite, pardúokit",
+					"firstPlural": "pardúokime, pardúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

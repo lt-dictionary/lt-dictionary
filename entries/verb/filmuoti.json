@@ -1,0 +1,93 @@
+{
+	"key": "verb/filmuoti",
+	"id": "01a1db16-77c6-74a8-9c31-86bb5ec5482e",
+	"pos": "verb",
+	"baseForm": "filmúoti",
+	"plain": "filmuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "filmúoju",
+					"secondSingular": "filmúoji",
+					"thirdSingular": "filmúoja",
+					"firstPlural": "filmúojame, filmúojam",
+					"secondPlural": "filmúojate, filmúojat",
+					"thirdPlural": "filmúoja"
+				},
+				"past": {
+					"firstSingular": "filmavaũ",
+					"secondSingular": "filmavaĩ",
+					"thirdSingular": "filmãvo",
+					"firstPlural": "filmãvome, filmãvom",
+					"secondPlural": "filmãvote, filmãvot",
+					"thirdPlural": "filmãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "filmúodavau",
+					"secondSingular": "filmúodavai",
+					"thirdSingular": "filmúodavo",
+					"firstPlural": "filmúodavome, filmúodavom",
+					"secondPlural": "filmúodavote, filmúodavot",
+					"thirdPlural": "filmúodavo"
+				},
+				"future": {
+					"firstSingular": "filmúosiu",
+					"secondSingular": "filmúosi",
+					"thirdSingular": "filmuõs",
+					"firstPlural": "filmúosime, filmúosim",
+					"secondPlural": "filmúosite, filmúosit",
+					"thirdPlural": "filmuõs"
+				},
+				"conditional": {
+					"firstSingular": "filmúočiau",
+					"secondSingular": "filmúotum, filmúotumei",
+					"thirdSingular": "filmúotų",
+					"firstPlural": "filmúotumėme, filmúotumėm, filmúotume",
+					"secondPlural": "filmúotumėte, filmúotumėt",
+					"thirdPlural": "filmúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "filmúok, filmúoki",
+					"secondPlural": "filmúokite, filmúokit",
+					"firstPlural": "filmúokime, filmúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

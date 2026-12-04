@@ -1,0 +1,93 @@
+{
+	"key": "verb/uzkariauti",
+	"id": "01a1db16-77e3-720b-9a5d-d19234e8c81c",
+	"pos": "verb",
+	"baseForm": "užkariáuti",
+	"plain": "užkariauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užkariáuju",
+					"secondSingular": "užkariáuji",
+					"thirdSingular": "užkariáuja",
+					"firstPlural": "užkariáujame, užkariáujam",
+					"secondPlural": "užkariáujate, užkariáujat",
+					"thirdPlural": "užkariáuja"
+				},
+				"past": {
+					"firstSingular": "užkariavaũ",
+					"secondSingular": "užkariavaĩ",
+					"thirdSingular": "užkariãvo",
+					"firstPlural": "užkariãvome, užkariãvom",
+					"secondPlural": "užkariãvote, užkariãvot",
+					"thirdPlural": "užkariãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "užkariáudavau",
+					"secondSingular": "užkariáudavai",
+					"thirdSingular": "užkariáudavo",
+					"firstPlural": "užkariáudavome, užkariáudavom",
+					"secondPlural": "užkariáudavote, užkariáudavot",
+					"thirdPlural": "užkariáudavo"
+				},
+				"future": {
+					"firstSingular": "užkariáusiu",
+					"secondSingular": "užkariáusi",
+					"thirdSingular": "užkariaũs",
+					"firstPlural": "užkariáusime, užkariáusim",
+					"secondPlural": "užkariáusite, užkariáusit",
+					"thirdPlural": "užkariaũs"
+				},
+				"conditional": {
+					"firstSingular": "užkariáučiau",
+					"secondSingular": "užkariáutum, užkariáutumei",
+					"thirdSingular": "užkariáutų",
+					"firstPlural": "užkariáutumėme, užkariáutumėm, užkariáutume",
+					"secondPlural": "užkariáutumėte, užkariáutumėt",
+					"thirdPlural": "užkariáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užkariáuk, užkariáuki",
+					"secondPlural": "užkariáukite, užkariáukit",
+					"firstPlural": "užkariáukime, užkariáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

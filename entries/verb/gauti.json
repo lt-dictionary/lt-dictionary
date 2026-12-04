@@ -1,0 +1,93 @@
+{
+	"key": "verb/gauti",
+	"id": "019a7587-22e0-774d-9241-ab61883d2dd1",
+	"pos": "verb",
+	"baseForm": "gáuti",
+	"plain": "gauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gáunu",
+					"secondSingular": "gáuni",
+					"thirdSingular": "gáuna",
+					"firstPlural": "gáuname, gáunam",
+					"secondPlural": "gáunate, gáunat",
+					"thirdPlural": "gáuna"
+				},
+				"past": {
+					"firstSingular": "gavaũ",
+					"secondSingular": "gavaĩ",
+					"thirdSingular": "gãvo",
+					"firstPlural": "gãvome, gãvom",
+					"secondPlural": "gãvote, gãvot",
+					"thirdPlural": "gãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gáudavau",
+					"secondSingular": "gáudavai",
+					"thirdSingular": "gáudavo",
+					"firstPlural": "gáudavome, gáudavom",
+					"secondPlural": "gáudavote, gáudavot",
+					"thirdPlural": "gáudavo"
+				},
+				"future": {
+					"firstSingular": "gáusiu",
+					"secondSingular": "gáusi",
+					"thirdSingular": "gaũs",
+					"firstPlural": "gáusime, gáusim",
+					"secondPlural": "gáusite, gáusit",
+					"thirdPlural": "gaũs"
+				},
+				"conditional": {
+					"firstSingular": "gáučiau",
+					"secondSingular": "gáutum, gáutumei",
+					"thirdSingular": "gáutų",
+					"firstPlural": "gáutumėme, gáutumėm, gáutume",
+					"secondPlural": "gáutumėte, gáutumėt",
+					"thirdPlural": "gáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gáuk, gáuki",
+					"secondPlural": "gáukite, gáukit",
+					"firstPlural": "gáukime, gáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/liaupsinti",
+	"id": "01a1db16-77bc-765e-941f-a755cb8753c8",
+	"pos": "verb",
+	"baseForm": "liaupsiñti",
+	"plain": "liaupsinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "liaupsinù",
+					"secondSingular": "liaupsinì",
+					"thirdSingular": "liaupsìna",
+					"firstPlural": "liaupsìname, liaupsìnam",
+					"secondPlural": "liaupsìnate, liaupsìnat",
+					"thirdPlural": "liaupsìna"
+				},
+				"past": {
+					"firstSingular": "liaupsinaũ",
+					"secondSingular": "liaupsinaĩ",
+					"thirdSingular": "liaupsìno",
+					"firstPlural": "liaupsìnome, liaupsìnom",
+					"secondPlural": "liaupsìnote, liaupsìnot",
+					"thirdPlural": "liaupsìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "liaupsiñdavau",
+					"secondSingular": "liaupsiñdavai",
+					"thirdSingular": "liaupsiñdavo",
+					"firstPlural": "liaupsiñdavome, liaupsiñdavom",
+					"secondPlural": "liaupsiñdavote, liaupsiñdavot",
+					"thirdPlural": "liaupsiñdavo"
+				},
+				"future": {
+					"firstSingular": "liaupsiñsiu",
+					"secondSingular": "liaupsiñsi",
+					"thirdSingular": "liaupsiñs",
+					"firstPlural": "liaupsiñsime, liaupsiñsim",
+					"secondPlural": "liaupsiñsite, liaupsiñsit",
+					"thirdPlural": "liaupsiñs"
+				},
+				"conditional": {
+					"firstSingular": "liaupsiñčiau",
+					"secondSingular": "liaupsiñtum, liaupsiñtumei",
+					"thirdSingular": "liaupsiñtų",
+					"firstPlural": "liaupsiñtumėme, liaupsiñtumėm, liaupsiñtume",
+					"secondPlural": "liaupsiñtumėte, liaupsiñtumėt",
+					"thirdPlural": "liaupsiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liaupsiñk, liaupsiñki",
+					"secondPlural": "liaupsiñkite, liaupsiñkit",
+					"firstPlural": "liaupsiñkime, liaupsiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

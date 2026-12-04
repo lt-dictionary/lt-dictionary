@@ -1,0 +1,93 @@
+{
+	"key": "verb/vysniauti",
+	"id": "01a1db16-77df-73ef-9bbd-47a7c15497fe",
+	"pos": "verb",
+	"baseForm": "vyšniáuti",
+	"plain": "vyšniauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vyšniáuju",
+					"secondSingular": "vyšniáuji",
+					"thirdSingular": "vyšniáuja",
+					"firstPlural": "vyšniáujame, vyšniáujam",
+					"secondPlural": "vyšniáujate, vyšniáujat",
+					"thirdPlural": "vyšniáuja"
+				},
+				"past": {
+					"firstSingular": "vyšniavaũ",
+					"secondSingular": "vyšniavaĩ",
+					"thirdSingular": "vyšniãvo",
+					"firstPlural": "vyšniãvome, vyšniãvom",
+					"secondPlural": "vyšniãvote, vyšniãvot",
+					"thirdPlural": "vyšniãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vyšniáudavau",
+					"secondSingular": "vyšniáudavai",
+					"thirdSingular": "vyšniáudavo",
+					"firstPlural": "vyšniáudavome, vyšniáudavom",
+					"secondPlural": "vyšniáudavote, vyšniáudavot",
+					"thirdPlural": "vyšniáudavo"
+				},
+				"future": {
+					"firstSingular": "vyšniáusiu",
+					"secondSingular": "vyšniáusi",
+					"thirdSingular": "vyšniaũs",
+					"firstPlural": "vyšniáusime, vyšniáusim",
+					"secondPlural": "vyšniáusite, vyšniáusit",
+					"thirdPlural": "vyšniaũs"
+				},
+				"conditional": {
+					"firstSingular": "vyšniáučiau",
+					"secondSingular": "vyšniáutum, vyšniáutumei",
+					"thirdSingular": "vyšniáutų",
+					"firstPlural": "vyšniáutumėme, vyšniáutumėm, vyšniáutume",
+					"secondPlural": "vyšniáutumėte, vyšniáutumėt",
+					"thirdPlural": "vyšniáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vyšniáuk, vyšniáuki",
+					"secondPlural": "vyšniáukite, vyšniáukit",
+					"firstPlural": "vyšniáukime, vyšniáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

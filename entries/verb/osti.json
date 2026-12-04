@@ -1,0 +1,93 @@
+{
+	"key": "verb/osti",
+	"id": "01a1db16-77e1-76fd-9a9b-be57b2f5875f",
+	"pos": "verb",
+	"baseForm": "óšti",
+	"plain": "ošti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "óšiu",
+					"secondSingular": "óši",
+					"thirdSingular": "óšia",
+					"firstPlural": "óšiame, óšiam",
+					"secondPlural": "óšiate, óšiat",
+					"thirdPlural": "óšia"
+				},
+				"past": {
+					"firstSingular": "óšiau",
+					"secondSingular": "óšei",
+					"thirdSingular": "óšė",
+					"firstPlural": "óšėme, óšėm",
+					"secondPlural": "óšėte, óšėt",
+					"thirdPlural": "óšė"
+				},
+				"pastFrequent": {
+					"firstSingular": "óšdavau",
+					"secondSingular": "óšdavai",
+					"thirdSingular": "óšdavo",
+					"firstPlural": "óšdavome, óšdavom",
+					"secondPlural": "óšdavote, óšdavot",
+					"thirdPlural": "óšdavo"
+				},
+				"future": {
+					"firstSingular": "óšiu",
+					"secondSingular": "óši",
+					"thirdSingular": "óš",
+					"firstPlural": "óšime, óšim",
+					"secondPlural": "óšite, óšit",
+					"thirdPlural": "óš"
+				},
+				"conditional": {
+					"firstSingular": "óščiau",
+					"secondSingular": "óštum, óštumei",
+					"thirdSingular": "óštų",
+					"firstPlural": "óštumėme, óštumėm, óštume",
+					"secondPlural": "óštumėte, óštumėt",
+					"thirdPlural": "óštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "óšk, óški",
+					"secondPlural": "óškite, óškit",
+					"firstPlural": "óškime, óškim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

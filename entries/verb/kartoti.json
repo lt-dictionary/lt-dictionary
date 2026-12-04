@@ -1,0 +1,93 @@
+{
+	"key": "verb/kartoti",
+	"id": "01a1db16-77af-73c8-b65b-888d6a0cc5ca",
+	"pos": "verb",
+	"baseForm": "kartóti",
+	"plain": "kartoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kartóju",
+					"secondSingular": "kartóji",
+					"thirdSingular": "kartója",
+					"firstPlural": "kartójame, kartójam",
+					"secondPlural": "kartójate, kartójat",
+					"thirdPlural": "kartója"
+				},
+				"past": {
+					"firstSingular": "kartójau",
+					"secondSingular": "kartójai",
+					"thirdSingular": "kartójo",
+					"firstPlural": "kartójome, kartójom",
+					"secondPlural": "kartójote, kartójot",
+					"thirdPlural": "kartójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kartódavau",
+					"secondSingular": "kartódavai",
+					"thirdSingular": "kartódavo",
+					"firstPlural": "kartódavome, kartódavom",
+					"secondPlural": "kartódavote, kartódavot",
+					"thirdPlural": "kartódavo"
+				},
+				"future": {
+					"firstSingular": "kartósiu",
+					"secondSingular": "kartósi",
+					"thirdSingular": "kartõs",
+					"firstPlural": "kartósime, kartósim",
+					"secondPlural": "kartósite, kartósit",
+					"thirdPlural": "kartõs"
+				},
+				"conditional": {
+					"firstSingular": "kartóčiau",
+					"secondSingular": "kartótum, kartótumei",
+					"thirdSingular": "kartótų",
+					"firstPlural": "kartótumėme, kartótumėm, kartótume",
+					"secondPlural": "kartótumėte, kartótumėt",
+					"thirdPlural": "kartótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kartók, kartóki",
+					"secondPlural": "kartókite, kartókit",
+					"firstPlural": "kartókime, kartókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/zinoti",
+	"id": "019a758d-38a2-78c8-94c3-1a919cf32047",
+	"pos": "verb",
+	"baseForm": "žinóti",
+	"plain": "žinoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žinaũ",
+					"secondSingular": "žinaĩ",
+					"thirdSingular": "žìno",
+					"firstPlural": "žìnome, žìnom",
+					"secondPlural": "žìnote, žìnot",
+					"thirdPlural": "žìno"
+				},
+				"past": {
+					"firstSingular": "žinójau",
+					"secondSingular": "žinójai",
+					"thirdSingular": "žinójo",
+					"firstPlural": "žinójome, žinójom",
+					"secondPlural": "žinójote, žinójot",
+					"thirdPlural": "žinójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žinódavau",
+					"secondSingular": "žinódavai",
+					"thirdSingular": "žinódavo",
+					"firstPlural": "žinódavome, žinódavom",
+					"secondPlural": "žinódavote, žinódavot",
+					"thirdPlural": "žinódavo"
+				},
+				"future": {
+					"firstSingular": "žinósiu",
+					"secondSingular": "žinósi",
+					"thirdSingular": "žinõs",
+					"firstPlural": "žinósime, žinósim",
+					"secondPlural": "žinósite, žinósit",
+					"thirdPlural": "žinõs"
+				},
+				"conditional": {
+					"firstSingular": "žinóčiau",
+					"secondSingular": "žinótum, žinótumei",
+					"thirdSingular": "žinótų",
+					"firstPlural": "žinótumėme, žinótumėm, žinótume",
+					"secondPlural": "žinótumėte, žinótumėt",
+					"thirdPlural": "žinótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žinók, žinóki",
+					"secondPlural": "žinókite, žinókit",
+					"firstPlural": "žinókime, žinókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

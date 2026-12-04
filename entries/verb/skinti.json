@@ -1,0 +1,93 @@
+{
+	"key": "verb/skinti",
+	"id": "01a1db16-77bf-746d-a8bd-db75413ecdd4",
+	"pos": "verb",
+	"baseForm": "skiñti",
+	"plain": "skinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skinù",
+					"secondSingular": "skinì",
+					"thirdSingular": "skìna",
+					"firstPlural": "skìname, skìnam",
+					"secondPlural": "skìnate, skìnat",
+					"thirdPlural": "skìna"
+				},
+				"past": {
+					"firstSingular": "skýniau",
+					"secondSingular": "skýnei",
+					"thirdSingular": "skýnė",
+					"firstPlural": "skýnėme, skýnėm",
+					"secondPlural": "skýnėte, skýnėt",
+					"thirdPlural": "skýnė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skiñdavau",
+					"secondSingular": "skiñdavai",
+					"thirdSingular": "skiñdavo",
+					"firstPlural": "skiñdavome, skiñdavom",
+					"secondPlural": "skiñdavote, skiñdavot",
+					"thirdPlural": "skiñdavo"
+				},
+				"future": {
+					"firstSingular": "skiñsiu",
+					"secondSingular": "skiñsi",
+					"thirdSingular": "skiñs",
+					"firstPlural": "skiñsime, skiñsim",
+					"secondPlural": "skiñsite, skiñsit",
+					"thirdPlural": "skiñs"
+				},
+				"conditional": {
+					"firstSingular": "skiñčiau",
+					"secondSingular": "skiñtum, skiñtumei",
+					"thirdSingular": "skiñtų",
+					"firstPlural": "skiñtumėme, skiñtumėm, skiñtume",
+					"secondPlural": "skiñtumėte, skiñtumėt",
+					"thirdPlural": "skiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skiñk, skiñki",
+					"secondPlural": "skiñkite, skiñkit",
+					"firstPlural": "skiñkime, skiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/kakti",
+	"id": "01a1db16-77bb-76f8-b535-6e46df8f25ea",
+	"pos": "verb",
+	"baseForm": "kàkti",
+	"plain": "kakti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kankù",
+					"secondSingular": "kankì",
+					"thirdSingular": "kañka",
+					"firstPlural": "kañkame, kañkam",
+					"secondPlural": "kañkate, kañkat",
+					"thirdPlural": "kañka"
+				},
+				"past": {
+					"firstSingular": "kakaũ",
+					"secondSingular": "kakaĩ",
+					"thirdSingular": "kàko",
+					"firstPlural": "kàkome, kàkom",
+					"secondPlural": "kàkote, kàkot",
+					"thirdPlural": "kàko"
+				},
+				"pastFrequent": {
+					"firstSingular": "kàkdavau",
+					"secondSingular": "kàkdavai",
+					"thirdSingular": "kàkdavo",
+					"firstPlural": "kàkdavome, kàkdavom",
+					"secondPlural": "kàkdavote, kàkdavot",
+					"thirdPlural": "kàkdavo"
+				},
+				"future": {
+					"firstSingular": "kàksiu",
+					"secondSingular": "kàksi",
+					"thirdSingular": "kàks",
+					"firstPlural": "kàksime, kàksim",
+					"secondPlural": "kàksite, kàksit",
+					"thirdPlural": "kàks"
+				},
+				"conditional": {
+					"firstSingular": "kàkčiau",
+					"secondSingular": "kàktum, kàktumei",
+					"thirdSingular": "kàktų",
+					"firstPlural": "kàktumėme, kàktumėm, kàktume",
+					"secondPlural": "kàktumėte, kàktumėt",
+					"thirdPlural": "kàktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kàk, kàki",
+					"secondPlural": "kàkite, kàkit",
+					"firstPlural": "kàkime, kàkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

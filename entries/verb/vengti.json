@@ -1,0 +1,93 @@
+{
+	"key": "verb/vengti",
+	"id": "01a1db16-77e1-76fd-9a9b-9c2c6325a986",
+	"pos": "verb",
+	"baseForm": "veñgti",
+	"plain": "vengti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vengiù",
+					"secondSingular": "vengì",
+					"thirdSingular": "veñgia",
+					"firstPlural": "veñgiame, veñgiam",
+					"secondPlural": "veñgiate, veñgiat",
+					"thirdPlural": "veñgia"
+				},
+				"past": {
+					"firstSingular": "vengiaũ",
+					"secondSingular": "vengeĩ",
+					"thirdSingular": "veñgė",
+					"firstPlural": "veñgėme, veñgėm",
+					"secondPlural": "veñgėte, veñgėt",
+					"thirdPlural": "veñgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "veñgdavau",
+					"secondSingular": "veñgdavai",
+					"thirdSingular": "veñgdavo",
+					"firstPlural": "veñgdavome, veñgdavom",
+					"secondPlural": "veñgdavote, veñgdavot",
+					"thirdPlural": "veñgdavo"
+				},
+				"future": {
+					"firstSingular": "veñgsiu",
+					"secondSingular": "veñgsi",
+					"thirdSingular": "veñgs",
+					"firstPlural": "veñgsime, veñgsim",
+					"secondPlural": "veñgsite, veñgsit",
+					"thirdPlural": "veñgs"
+				},
+				"conditional": {
+					"firstSingular": "veñgčiau",
+					"secondSingular": "veñgtum, veñgtumei",
+					"thirdSingular": "veñgtų",
+					"firstPlural": "veñgtumėme, veñgtumėm, veñgtume",
+					"secondPlural": "veñgtumėte, veñgtumėt",
+					"thirdPlural": "veñgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "veñk, veñki",
+					"secondPlural": "veñkite, veñkit",
+					"firstPlural": "veñkime, veñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

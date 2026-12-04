@@ -1,0 +1,93 @@
+{
+	"key": "verb/risti",
+	"id": "01a1db16-77a2-7347-acad-bdd9685995e4",
+	"pos": "verb",
+	"baseForm": "rìsti",
+	"plain": "risti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ritù",
+					"secondSingular": "ritì",
+					"thirdSingular": "rìta",
+					"firstPlural": "rìtame, rìtam",
+					"secondPlural": "rìtate, rìtat",
+					"thirdPlural": "rìta"
+				},
+				"past": {
+					"firstSingular": "ritaũ",
+					"secondSingular": "ritaĩ",
+					"thirdSingular": "rìto",
+					"firstPlural": "rìtome, rìtom",
+					"secondPlural": "rìtote, rìtot",
+					"thirdPlural": "rìto"
+				},
+				"pastFrequent": {
+					"firstSingular": "rìsdavau",
+					"secondSingular": "rìsdavai",
+					"thirdSingular": "rìsdavo",
+					"firstPlural": "rìsdavome, rìsdavom",
+					"secondPlural": "rìsdavote, rìsdavot",
+					"thirdPlural": "rìsdavo"
+				},
+				"future": {
+					"firstSingular": "rìsiu",
+					"secondSingular": "rìsi",
+					"thirdSingular": "rìs",
+					"firstPlural": "rìsime, rìsim",
+					"secondPlural": "rìsite, rìsit",
+					"thirdPlural": "rìs"
+				},
+				"conditional": {
+					"firstSingular": "rìsčiau",
+					"secondSingular": "rìstum, rìstumei",
+					"thirdSingular": "rìstų",
+					"firstPlural": "rìstumėme, rìstumėm, rìstume",
+					"secondPlural": "rìstumėte, rìstumėt",
+					"thirdPlural": "rìstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rìsk, rìski",
+					"secondPlural": "rìskite, rìskit",
+					"firstPlural": "rìskime, rìskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

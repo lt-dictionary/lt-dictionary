@@ -1,0 +1,93 @@
+{
+	"key": "verb/prasti",
+	"id": "01a1db16-77bb-76f8-b535-648f89f6a7d9",
+	"pos": "verb",
+	"baseForm": "pràsti",
+	"plain": "prasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prantù",
+					"secondSingular": "prantì",
+					"thirdSingular": "prañta",
+					"firstPlural": "prañtame, prañtam",
+					"secondPlural": "prañtate, prañtat",
+					"thirdPlural": "prañta"
+				},
+				"past": {
+					"firstSingular": "prataũ",
+					"secondSingular": "prataĩ",
+					"thirdSingular": "prãto",
+					"firstPlural": "prãtome, prãtom",
+					"secondPlural": "prãtote, prãtot",
+					"thirdPlural": "prãto"
+				},
+				"pastFrequent": {
+					"firstSingular": "pràsdavau",
+					"secondSingular": "pràsdavai",
+					"thirdSingular": "pràsdavo",
+					"firstPlural": "pràsdavome, pràsdavom",
+					"secondPlural": "pràsdavote, pràsdavot",
+					"thirdPlural": "pràsdavo"
+				},
+				"future": {
+					"firstSingular": "pràsiu",
+					"secondSingular": "pràsi",
+					"thirdSingular": "pràs",
+					"firstPlural": "pràsime, pràsim",
+					"secondPlural": "pràsite, pràsit",
+					"thirdPlural": "pràs"
+				},
+				"conditional": {
+					"firstSingular": "pràsčiau",
+					"secondSingular": "pràstum, pràstumei",
+					"thirdSingular": "pràstų",
+					"firstPlural": "pràstumėme, pràstumėm, pràstume",
+					"secondPlural": "pràstumėte, pràstumėt",
+					"thirdPlural": "pràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pràsk, pràski",
+					"secondPlural": "pràskite, pràskit",
+					"firstPlural": "pràskime, pràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

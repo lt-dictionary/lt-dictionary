@@ -1,0 +1,93 @@
+{
+	"key": "verb/niaukti",
+	"id": "01a1db16-77bf-746d-a8bd-8cb4427361ca",
+	"pos": "verb",
+	"baseForm": "niáukti",
+	"plain": "niaukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "niáukiu",
+					"secondSingular": "niáuki",
+					"thirdSingular": "niáukia",
+					"firstPlural": "niáukiame, niáukiam",
+					"secondPlural": "niáukiate, niáukiat",
+					"thirdPlural": "niáukia"
+				},
+				"past": {
+					"firstSingular": "niáukiau",
+					"secondSingular": "niáukei",
+					"thirdSingular": "niáukė",
+					"firstPlural": "niáukėme, niáukėm",
+					"secondPlural": "niáukėte, niáukėt",
+					"thirdPlural": "niáukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "niáukdavau",
+					"secondSingular": "niáukdavai",
+					"thirdSingular": "niáukdavo",
+					"firstPlural": "niáukdavome, niáukdavom",
+					"secondPlural": "niáukdavote, niáukdavot",
+					"thirdPlural": "niáukdavo"
+				},
+				"future": {
+					"firstSingular": "niáuksiu",
+					"secondSingular": "niáuksi",
+					"thirdSingular": "niáuks",
+					"firstPlural": "niáuksime, niáuksim",
+					"secondPlural": "niáuksite, niáuksit",
+					"thirdPlural": "niáuks"
+				},
+				"conditional": {
+					"firstSingular": "niáukčiau",
+					"secondSingular": "niáuktum, niáuktumei",
+					"thirdSingular": "niáuktų",
+					"firstPlural": "niáuktumėme, niáuktumėm, niáuktume",
+					"secondPlural": "niáuktumėte, niáuktumėt",
+					"thirdPlural": "niáuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "niáuk, niáuki",
+					"secondPlural": "niáukite, niáukit",
+					"firstPlural": "niáukime, niáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/liesti",
+	"id": "01a1db16-77dc-71cb-ae11-24829b8697ef",
+	"pos": "verb",
+	"baseForm": "liẽsti",
+	"plain": "liesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "liečiù",
+					"secondSingular": "lietì",
+					"thirdSingular": "liẽčia",
+					"firstPlural": "liẽčiame, liẽčiam",
+					"secondPlural": "liẽčiate, liẽčiat",
+					"thirdPlural": "liẽčia"
+				},
+				"past": {
+					"firstSingular": "liečiaũ",
+					"secondSingular": "lieteĩ",
+					"thirdSingular": "liẽtė",
+					"firstPlural": "liẽtėme, liẽtėm",
+					"secondPlural": "liẽtėte, liẽtėt",
+					"thirdPlural": "liẽtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "liẽsdavau",
+					"secondSingular": "liẽsdavai",
+					"thirdSingular": "liẽsdavo",
+					"firstPlural": "liẽsdavome, liẽsdavom",
+					"secondPlural": "liẽsdavote, liẽsdavot",
+					"thirdPlural": "liẽsdavo"
+				},
+				"future": {
+					"firstSingular": "liẽsiu",
+					"secondSingular": "liẽsi",
+					"thirdSingular": "liẽs",
+					"firstPlural": "liẽsime, liẽsim",
+					"secondPlural": "liẽsite, liẽsit",
+					"thirdPlural": "liẽs"
+				},
+				"conditional": {
+					"firstSingular": "liẽsčiau",
+					"secondSingular": "liẽstum, liẽstumei",
+					"thirdSingular": "liẽstų",
+					"firstPlural": "liẽstumėme, liẽstumėm, liẽstume",
+					"secondPlural": "liẽstumėte, liẽstumėt",
+					"thirdPlural": "liẽstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liẽsk, liẽski",
+					"secondPlural": "liẽskite, liẽskit",
+					"firstPlural": "liẽskime, liẽskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

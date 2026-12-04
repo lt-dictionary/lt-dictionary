@@ -1,0 +1,93 @@
+{
+	"key": "verb/bliauti",
+	"id": "01a1db16-77c5-77de-902b-062cf6cd2a66",
+	"pos": "verb",
+	"baseForm": "bliáuti",
+	"plain": "bliauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bliáunu",
+					"secondSingular": "bliáuni",
+					"thirdSingular": "bliáuna",
+					"firstPlural": "bliáuname, bliáunam",
+					"secondPlural": "bliáunate, bliáunat",
+					"thirdPlural": "bliáuna"
+				},
+				"past": {
+					"firstSingular": "blióviau",
+					"secondSingular": "blióvei",
+					"thirdSingular": "blióvė",
+					"firstPlural": "blióvėme, blióvėm",
+					"secondPlural": "blióvėte, blióvėt",
+					"thirdPlural": "blióvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bliáudavau",
+					"secondSingular": "bliáudavai",
+					"thirdSingular": "bliáudavo",
+					"firstPlural": "bliáudavome, bliáudavom",
+					"secondPlural": "bliáudavote, bliáudavot",
+					"thirdPlural": "bliáudavo"
+				},
+				"future": {
+					"firstSingular": "bliáusiu",
+					"secondSingular": "bliáusi",
+					"thirdSingular": "bliaũs",
+					"firstPlural": "bliáusime, bliáusim",
+					"secondPlural": "bliáusite, bliáusit",
+					"thirdPlural": "bliaũs"
+				},
+				"conditional": {
+					"firstSingular": "bliáučiau",
+					"secondSingular": "bliáutum, bliáutumei",
+					"thirdSingular": "bliáutų",
+					"firstPlural": "bliáutumėme, bliáutumėm, bliáutume",
+					"secondPlural": "bliáutumėte, bliáutumėt",
+					"thirdPlural": "bliáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bliáuk, bliáuki",
+					"secondPlural": "bliáukite, bliáukit",
+					"firstPlural": "bliáukime, bliáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

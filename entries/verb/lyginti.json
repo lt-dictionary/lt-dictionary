@@ -1,0 +1,93 @@
+{
+	"key": "verb/lyginti",
+	"id": "01a1db16-77e3-720b-9a5d-15128b23af13",
+	"pos": "verb",
+	"baseForm": "lýginti",
+	"plain": "lyginti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lýginu",
+					"secondSingular": "lýgini",
+					"thirdSingular": "lýgina",
+					"firstPlural": "lýginame, lýginam",
+					"secondPlural": "lýginate, lýginat",
+					"thirdPlural": "lýgina"
+				},
+				"past": {
+					"firstSingular": "lýginau",
+					"secondSingular": "lýginai",
+					"thirdSingular": "lýgino",
+					"firstPlural": "lýginome, lýginom",
+					"secondPlural": "lýginote, lýginot",
+					"thirdPlural": "lýgino"
+				},
+				"pastFrequent": {
+					"firstSingular": "lýgindavau",
+					"secondSingular": "lýgindavai",
+					"thirdSingular": "lýgindavo",
+					"firstPlural": "lýgindavome, lýgindavom",
+					"secondPlural": "lýgindavote, lýgindavot",
+					"thirdPlural": "lýgindavo"
+				},
+				"future": {
+					"firstSingular": "lýginsiu",
+					"secondSingular": "lýginsi",
+					"thirdSingular": "lýgins",
+					"firstPlural": "lýginsime, lýginsim",
+					"secondPlural": "lýginsite, lýginsit",
+					"thirdPlural": "lýgins"
+				},
+				"conditional": {
+					"firstSingular": "lýginčiau",
+					"secondSingular": "lýgintum, lýgintumei",
+					"thirdSingular": "lýgintų",
+					"firstPlural": "lýgintumėme, lýgintumėm, lýgintume",
+					"secondPlural": "lýgintumėte, lýgintumėt",
+					"thirdPlural": "lýgintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lýgink, lýginki",
+					"secondPlural": "lýginkite, lýginkit",
+					"firstPlural": "lýginkime, lýginkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/ateiti",
+	"id": "01a1db16-77b0-7373-8042-132b5a87af9b",
+	"pos": "verb",
+	"baseForm": "ateĩti",
+	"plain": "ateiti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ateinù",
+					"secondSingular": "ateinì",
+					"thirdSingular": "ateĩna",
+					"firstPlural": "ateĩname, ateĩnam",
+					"secondPlural": "ateĩnate, ateĩnat",
+					"thirdPlural": "ateĩna"
+				},
+				"past": {
+					"firstSingular": "atėjaũ",
+					"secondSingular": "atėjaĩ",
+					"thirdSingular": "atė̃jo",
+					"firstPlural": "atė̃jome, atė̃jom",
+					"secondPlural": "atė̃jote, atė̃jot",
+					"thirdPlural": "atė̃jo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ateĩdavau",
+					"secondSingular": "ateĩdavai",
+					"thirdSingular": "ateĩdavo",
+					"firstPlural": "ateĩdavome, ateĩdavom",
+					"secondPlural": "ateĩdavote, ateĩdavot",
+					"thirdPlural": "ateĩdavo"
+				},
+				"future": {
+					"firstSingular": "ateĩsiu",
+					"secondSingular": "ateĩsi",
+					"thirdSingular": "ateĩs",
+					"firstPlural": "ateĩsime, ateĩsim",
+					"secondPlural": "ateĩsite, ateĩsit",
+					"thirdPlural": "ateĩs"
+				},
+				"conditional": {
+					"firstSingular": "ateĩčiau",
+					"secondSingular": "ateĩtum, ateĩtumei",
+					"thirdSingular": "ateĩtų",
+					"firstPlural": "ateĩtumėme, ateĩtumėm, ateĩtume",
+					"secondPlural": "ateĩtumėte, ateĩtumėt",
+					"thirdPlural": "ateĩtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ateĩk, ateĩki",
+					"secondPlural": "ateĩkite, ateĩkit",
+					"firstPlural": "ateĩkime, ateĩkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

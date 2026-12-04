@@ -1,0 +1,93 @@
+{
+	"key": "verb/pastatyti",
+	"id": "01a1db16-77ca-766b-bc7c-05dd717c3e40",
+	"pos": "verb",
+	"baseForm": "pastatýti",
+	"plain": "pastatyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pastataũ",
+					"secondSingular": "pastataĩ",
+					"thirdSingular": "pastãto",
+					"firstPlural": "pastãtome, pastãtom",
+					"secondPlural": "pastãtote, pastãtot",
+					"thirdPlural": "pastãto"
+				},
+				"past": {
+					"firstSingular": "pastačiaũ",
+					"secondSingular": "pastateĩ",
+					"thirdSingular": "pastãtė",
+					"firstPlural": "pastãtėme, pastãtėm",
+					"secondPlural": "pastãtėte, pastãtėt",
+					"thirdPlural": "pastãtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pastatýdavau",
+					"secondSingular": "pastatýdavai",
+					"thirdSingular": "pastatýdavo",
+					"firstPlural": "pastatýdavome, pastatýdavom",
+					"secondPlural": "pastatýdavote, pastatýdavot",
+					"thirdPlural": "pastatýdavo"
+				},
+				"future": {
+					"firstSingular": "pastatýsiu",
+					"secondSingular": "pastatýsi",
+					"thirdSingular": "pastatỹs",
+					"firstPlural": "pastatýsime, pastatýsim",
+					"secondPlural": "pastatýsite, pastatýsit",
+					"thirdPlural": "pastatỹs"
+				},
+				"conditional": {
+					"firstSingular": "pastatýčiau",
+					"secondSingular": "pastatýtum, pastatýtumei",
+					"thirdSingular": "pastatýtų",
+					"firstPlural": "pastatýtumėme, pastatýtumėm, pastatýtume",
+					"secondPlural": "pastatýtumėte, pastatýtumėt",
+					"thirdPlural": "pastatýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pastatýk, pastatýki",
+					"secondPlural": "pastatýkite, pastatýkit",
+					"firstPlural": "pastatýkime, pastatýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

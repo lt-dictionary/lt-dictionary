@@ -1,0 +1,93 @@
+{
+	"key": "verb/landzioti",
+	"id": "01a1db16-77bc-765e-941f-b31f960ad429",
+	"pos": "verb",
+	"baseForm": "landžióti",
+	"plain": "landžioti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "landžióju",
+					"secondSingular": "landžióji",
+					"thirdSingular": "landžiója",
+					"firstPlural": "landžiójame, landžiójam",
+					"secondPlural": "landžiójate, landžiójat",
+					"thirdPlural": "landžiója"
+				},
+				"past": {
+					"firstSingular": "landžiójau",
+					"secondSingular": "landžiójai",
+					"thirdSingular": "landžiójo",
+					"firstPlural": "landžiójome, landžiójom",
+					"secondPlural": "landžiójote, landžiójot",
+					"thirdPlural": "landžiójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "landžiódavau",
+					"secondSingular": "landžiódavai",
+					"thirdSingular": "landžiódavo",
+					"firstPlural": "landžiódavome, landžiódavom",
+					"secondPlural": "landžiódavote, landžiódavot",
+					"thirdPlural": "landžiódavo"
+				},
+				"future": {
+					"firstSingular": "landžiósiu",
+					"secondSingular": "landžiósi",
+					"thirdSingular": "landžiõs",
+					"firstPlural": "landžiósime, landžiósim",
+					"secondPlural": "landžiósite, landžiósit",
+					"thirdPlural": "landžiõs"
+				},
+				"conditional": {
+					"firstSingular": "landžióčiau",
+					"secondSingular": "landžiótum, landžiótumei",
+					"thirdSingular": "landžiótų",
+					"firstPlural": "landžiótumėme, landžiótumėm, landžiótume",
+					"secondPlural": "landžiótumėte, landžiótumėt",
+					"thirdPlural": "landžiótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "landžiók, landžióki",
+					"secondPlural": "landžiókite, landžiókit",
+					"firstPlural": "landžiókime, landžiókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

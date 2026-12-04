@@ -1,0 +1,99 @@
+{
+	"key": "verb/uzdaryti",
+	"id": "019a758c-6cf3-757c-91ea-67647783e88d",
+	"pos": "verb",
+	"baseForm": "uždarýti",
+	"plain": "uždaryti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "uždaraũ",
+					"secondSingular": "uždaraĩ",
+					"thirdSingular": "uždãro",
+					"firstPlural": "uždãrome, uždãrom",
+					"secondPlural": "uždãrote, uždãrot",
+					"thirdPlural": "uždãro"
+				},
+				"past": {
+					"firstSingular": "uždariaũ",
+					"secondSingular": "uždareĩ",
+					"thirdSingular": "uždãrė",
+					"firstPlural": "uždãrėme, uždãrėm",
+					"secondPlural": "uždãrėte, uždãrėt",
+					"thirdPlural": "uždãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "uždarýdavau",
+					"secondSingular": "uždarýdavai",
+					"thirdSingular": "uždarýdavo",
+					"firstPlural": "uždarýdavome, uždarýdavom",
+					"secondPlural": "uždarýdavote, uždarýdavot",
+					"thirdPlural": "uždarýdavo"
+				},
+				"future": {
+					"firstSingular": "uždarýsiu",
+					"secondSingular": "uždarýsi",
+					"thirdSingular": "uždarỹs",
+					"firstPlural": "uždarýsime, uždarýsim",
+					"secondPlural": "uždarýsite, uždarýsit",
+					"thirdPlural": "uždarỹs"
+				},
+				"conditional": {
+					"firstSingular": "uždarýčiau",
+					"secondSingular": "uždarýtum, uždarýtumei",
+					"thirdSingular": "uždarýtų",
+					"firstPlural": "uždarýtumėme, uždarýtumėm, uždarýtume",
+					"secondPlural": "uždarýtumėte, uždarýtumėt",
+					"thirdPlural": "uždarýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "uždarýk, uždarýki",
+					"secondPlural": "uždarýkite, uždarýkit",
+					"firstPlural": "uždarýkime, uždarýkim"
+				}
+			}
+		}
+	],
+	"participles": [
+		{
+			"text": "uždarýtas",
+			"type": "past-passive",
+			"entry": "participle/uzdarytas"
+		}
+	],
+	"idioms": [],
+	"categories": []
+}

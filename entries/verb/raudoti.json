@@ -1,0 +1,93 @@
+{
+	"key": "verb/raudoti",
+	"id": "01a1db16-77c0-77c0-8f47-bbabcdce251c",
+	"pos": "verb",
+	"baseForm": "raudóti",
+	"plain": "raudoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "raudù",
+					"secondSingular": "raudì",
+					"thirdSingular": "raũda",
+					"firstPlural": "raũdame, raũdam",
+					"secondPlural": "raũdate, raũdat",
+					"thirdPlural": "raũda"
+				},
+				"past": {
+					"firstSingular": "raudójau",
+					"secondSingular": "raudójai",
+					"thirdSingular": "raudójo",
+					"firstPlural": "raudójome, raudójom",
+					"secondPlural": "raudójote, raudójot",
+					"thirdPlural": "raudójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "raudódavau",
+					"secondSingular": "raudódavai",
+					"thirdSingular": "raudódavo",
+					"firstPlural": "raudódavome, raudódavom",
+					"secondPlural": "raudódavote, raudódavot",
+					"thirdPlural": "raudódavo"
+				},
+				"future": {
+					"firstSingular": "raudósiu",
+					"secondSingular": "raudósi",
+					"thirdSingular": "raudõs",
+					"firstPlural": "raudósime, raudósim",
+					"secondPlural": "raudósite, raudósit",
+					"thirdPlural": "raudõs"
+				},
+				"conditional": {
+					"firstSingular": "raudóčiau",
+					"secondSingular": "raudótum, raudótumei",
+					"thirdSingular": "raudótų",
+					"firstPlural": "raudótumėme, raudótumėm, raudótume",
+					"secondPlural": "raudótumėte, raudótumėt",
+					"thirdPlural": "raudótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "raudók, raudóki",
+					"secondPlural": "raudókite, raudókit",
+					"firstPlural": "raudókime, raudókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

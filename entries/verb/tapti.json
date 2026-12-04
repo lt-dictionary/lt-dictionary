@@ -1,0 +1,93 @@
+{
+	"key": "verb/tapti",
+	"id": "01a1db16-77cd-707e-9241-c743bccb6ad2",
+	"pos": "verb",
+	"baseForm": "tàpti",
+	"plain": "tapti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tampù",
+					"secondSingular": "tampì",
+					"thirdSingular": "tam̃pa",
+					"firstPlural": "tam̃pame, tam̃pam",
+					"secondPlural": "tam̃pate, tam̃pat",
+					"thirdPlural": "tam̃pa"
+				},
+				"past": {
+					"firstSingular": "tapaũ",
+					"secondSingular": "tapaĩ",
+					"thirdSingular": "tãpo",
+					"firstPlural": "tãpome, tãpom",
+					"secondPlural": "tãpote, tãpot",
+					"thirdPlural": "tãpo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tàpdavau",
+					"secondSingular": "tàpdavai",
+					"thirdSingular": "tàpdavo",
+					"firstPlural": "tàpdavome, tàpdavom",
+					"secondPlural": "tàpdavote, tàpdavot",
+					"thirdPlural": "tàpdavo"
+				},
+				"future": {
+					"firstSingular": "tàpsiu",
+					"secondSingular": "tàpsi",
+					"thirdSingular": "tàps",
+					"firstPlural": "tàpsime, tàpsim",
+					"secondPlural": "tàpsite, tàpsit",
+					"thirdPlural": "tàps"
+				},
+				"conditional": {
+					"firstSingular": "tàpčiau",
+					"secondSingular": "tàptum, tàptumei",
+					"thirdSingular": "tàptų",
+					"firstPlural": "tàptumėme, tàptumėm, tàptume",
+					"secondPlural": "tàptumėte, tàptumėt",
+					"thirdPlural": "tàptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tàpk, tàpki",
+					"secondPlural": "tàpkite, tàpkit",
+					"firstPlural": "tàpkime, tàpkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

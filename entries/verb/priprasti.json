@@ -1,0 +1,93 @@
+{
+	"key": "verb/priprasti",
+	"id": "01a1db16-77d9-740f-8675-84e8ed020a2b",
+	"pos": "verb",
+	"baseForm": "pripràsti",
+	"plain": "priprasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "priprantù",
+					"secondSingular": "priprantì",
+					"thirdSingular": "priprañta",
+					"firstPlural": "priprañtame, priprañtam",
+					"secondPlural": "priprañtate, priprañtat",
+					"thirdPlural": "priprañta"
+				},
+				"past": {
+					"firstSingular": "priprataũ",
+					"secondSingular": "priprataĩ",
+					"thirdSingular": "priprãto",
+					"firstPlural": "priprãtome, priprãtom",
+					"secondPlural": "priprãtote, priprãtot",
+					"thirdPlural": "priprãto"
+				},
+				"pastFrequent": {
+					"firstSingular": "pripràsdavau",
+					"secondSingular": "pripràsdavai",
+					"thirdSingular": "pripràsdavo",
+					"firstPlural": "pripràsdavome, pripràsdavom",
+					"secondPlural": "pripràsdavote, pripràsdavot",
+					"thirdPlural": "pripràsdavo"
+				},
+				"future": {
+					"firstSingular": "pripràsiu",
+					"secondSingular": "pripràsi",
+					"thirdSingular": "pripràs",
+					"firstPlural": "pripràsime, pripràsim",
+					"secondPlural": "pripràsite, pripràsit",
+					"thirdPlural": "pripràs"
+				},
+				"conditional": {
+					"firstSingular": "pripràsčiau",
+					"secondSingular": "pripràstum, pripràstumei",
+					"thirdSingular": "pripràstų",
+					"firstPlural": "pripràstumėme, pripràstumėm, pripràstume",
+					"secondPlural": "pripràstumėte, pripràstumėt",
+					"thirdPlural": "pripràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pripràsk, pripràski",
+					"secondPlural": "pripràskite, pripràskit",
+					"firstPlural": "pripràskime, pripràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

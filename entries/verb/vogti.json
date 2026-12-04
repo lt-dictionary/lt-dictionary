@@ -1,0 +1,93 @@
+{
+	"key": "verb/vogti",
+	"id": "01a1db16-77c6-74a8-9c31-1afe297e117f",
+	"pos": "verb",
+	"baseForm": "võgti",
+	"plain": "vogti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vagiù",
+					"secondSingular": "vagì",
+					"thirdSingular": "vãgia",
+					"firstPlural": "vãgiame, vãgiam",
+					"secondPlural": "vãgiate, vãgiat",
+					"thirdPlural": "vãgia"
+				},
+				"past": {
+					"firstSingular": "vogiaũ",
+					"secondSingular": "vogeĩ",
+					"thirdSingular": "võgė",
+					"firstPlural": "võgėme, võgėm",
+					"secondPlural": "võgėte, võgėt",
+					"thirdPlural": "võgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "võgdavau",
+					"secondSingular": "võgdavai",
+					"thirdSingular": "võgdavo",
+					"firstPlural": "võgdavome, võgdavom",
+					"secondPlural": "võgdavote, võgdavot",
+					"thirdPlural": "võgdavo"
+				},
+				"future": {
+					"firstSingular": "võgsiu",
+					"secondSingular": "võgsi",
+					"thirdSingular": "võgs",
+					"firstPlural": "võgsime, võgsim",
+					"secondPlural": "võgsite, võgsit",
+					"thirdPlural": "võgs"
+				},
+				"conditional": {
+					"firstSingular": "võgčiau",
+					"secondSingular": "võgtum, võgtumei",
+					"thirdSingular": "võgtų",
+					"firstPlural": "võgtumėme, võgtumėm, võgtume",
+					"secondPlural": "võgtumėte, võgtumėt",
+					"thirdPlural": "võgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "võk, võki",
+					"secondPlural": "võkite, võkit",
+					"firstPlural": "võkime, võkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

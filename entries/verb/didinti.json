@@ -1,0 +1,93 @@
+{
+	"key": "verb/didinti",
+	"id": "01a1db16-77d4-73b1-8fb9-a48d24cf083c",
+	"pos": "verb",
+	"baseForm": "dìdinti",
+	"plain": "didinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dìdinu",
+					"secondSingular": "dìdini",
+					"thirdSingular": "dìdina",
+					"firstPlural": "dìdiname, dìdinam",
+					"secondPlural": "dìdinate, dìdinat",
+					"thirdPlural": "dìdina"
+				},
+				"past": {
+					"firstSingular": "dìdinau",
+					"secondSingular": "dìdinai",
+					"thirdSingular": "dìdino",
+					"firstPlural": "dìdinome, dìdinom",
+					"secondPlural": "dìdinote, dìdinot",
+					"thirdPlural": "dìdino"
+				},
+				"pastFrequent": {
+					"firstSingular": "dìdindavau",
+					"secondSingular": "dìdindavai",
+					"thirdSingular": "dìdindavo",
+					"firstPlural": "dìdindavome, dìdindavom",
+					"secondPlural": "dìdindavote, dìdindavot",
+					"thirdPlural": "dìdindavo"
+				},
+				"future": {
+					"firstSingular": "dìdinsiu",
+					"secondSingular": "dìdinsi",
+					"thirdSingular": "dìdins",
+					"firstPlural": "dìdinsime, dìdinsim",
+					"secondPlural": "dìdinsite, dìdinsit",
+					"thirdPlural": "dìdins"
+				},
+				"conditional": {
+					"firstSingular": "dìdinčiau",
+					"secondSingular": "dìdintum, dìdintumei",
+					"thirdSingular": "dìdintų",
+					"firstPlural": "dìdintumėme, dìdintumėm, dìdintume",
+					"secondPlural": "dìdintumėte, dìdintumėt",
+					"thirdPlural": "dìdintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dìdink, dìdinki",
+					"secondPlural": "dìdinkite, dìdinkit",
+					"firstPlural": "dìdinkime, dìdinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

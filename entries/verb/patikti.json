@@ -1,0 +1,93 @@
+{
+	"key": "verb/patikti",
+	"id": "01a1db16-77ab-74ec-a03c-3799b4a7563e",
+	"pos": "verb",
+	"baseForm": "patìkti",
+	"plain": "patikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patinkù",
+					"secondSingular": "patinkì",
+					"thirdSingular": "patiñka",
+					"firstPlural": "patiñkame, patiñkam",
+					"secondPlural": "patiñkate, patiñkat",
+					"thirdPlural": "patiñka"
+				},
+				"past": {
+					"firstSingular": "patikaũ",
+					"secondSingular": "patikaĩ",
+					"thirdSingular": "patìko",
+					"firstPlural": "patìkome, patìkom",
+					"secondPlural": "patìkote, patìkot",
+					"thirdPlural": "patìko"
+				},
+				"pastFrequent": {
+					"firstSingular": "patìkdavau",
+					"secondSingular": "patìkdavai",
+					"thirdSingular": "patìkdavo",
+					"firstPlural": "patìkdavome, patìkdavom",
+					"secondPlural": "patìkdavote, patìkdavot",
+					"thirdPlural": "patìkdavo"
+				},
+				"future": {
+					"firstSingular": "patìksiu",
+					"secondSingular": "patìksi",
+					"thirdSingular": "patìks",
+					"firstPlural": "patìksime, patìksim",
+					"secondPlural": "patìksite, patìksit",
+					"thirdPlural": "patìks"
+				},
+				"conditional": {
+					"firstSingular": "patìkčiau",
+					"secondSingular": "patìktum, patìktumei",
+					"thirdSingular": "patìktų",
+					"firstPlural": "patìktumėme, patìktumėm, patìktume",
+					"secondPlural": "patìktumėte, patìktumėt",
+					"thirdPlural": "patìktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patìk, patìki",
+					"secondPlural": "patìkite, patìkit",
+					"firstPlural": "patìkime, patìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

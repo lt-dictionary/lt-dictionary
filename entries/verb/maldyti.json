@@ -1,0 +1,93 @@
+{
+	"key": "verb/maldyti",
+	"id": "01a1db16-77dc-71cb-ae10-26cc69799bd1",
+	"pos": "verb",
+	"baseForm": "máldyti",
+	"plain": "maldyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "máldau",
+					"secondSingular": "máldai",
+					"thirdSingular": "máldo",
+					"firstPlural": "máldome, máldom",
+					"secondPlural": "máldote, máldot",
+					"thirdPlural": "máldo"
+				},
+				"past": {
+					"firstSingular": "máldžiau",
+					"secondSingular": "máldei",
+					"thirdSingular": "máldė",
+					"firstPlural": "máldėme, máldėm",
+					"secondPlural": "máldėte, máldėt",
+					"thirdPlural": "máldė"
+				},
+				"pastFrequent": {
+					"firstSingular": "máldydavau",
+					"secondSingular": "máldydavai",
+					"thirdSingular": "máldydavo",
+					"firstPlural": "máldydavome, máldydavom",
+					"secondPlural": "máldydavote, máldydavot",
+					"thirdPlural": "máldydavo"
+				},
+				"future": {
+					"firstSingular": "máldysiu",
+					"secondSingular": "máldysi",
+					"thirdSingular": "máldys",
+					"firstPlural": "máldysime, máldysim",
+					"secondPlural": "máldysite, máldysit",
+					"thirdPlural": "máldys"
+				},
+				"conditional": {
+					"firstSingular": "máldyčiau",
+					"secondSingular": "máldytum, máldytumei",
+					"thirdSingular": "máldytų",
+					"firstPlural": "máldytumėme, máldytumėm, máldytume",
+					"secondPlural": "máldytumėte, máldytumėt",
+					"thirdPlural": "máldytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "máldyk, máldyki",
+					"secondPlural": "máldykite, máldykit",
+					"firstPlural": "máldykime, máldykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

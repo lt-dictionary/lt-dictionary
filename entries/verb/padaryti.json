@@ -1,0 +1,93 @@
+{
+	"key": "verb/padaryti",
+	"id": "01a1db16-77dc-71cb-ae10-b68cd52c1331",
+	"pos": "verb",
+	"baseForm": "padarýti",
+	"plain": "padaryti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "padaraũ",
+					"secondSingular": "padaraĩ",
+					"thirdSingular": "padãro",
+					"firstPlural": "padãrome, padãrom",
+					"secondPlural": "padãrote, padãrot",
+					"thirdPlural": "padãro"
+				},
+				"past": {
+					"firstSingular": "padariaũ",
+					"secondSingular": "padareĩ",
+					"thirdSingular": "padãrė",
+					"firstPlural": "padãrėme, padãrėm",
+					"secondPlural": "padãrėte, padãrėt",
+					"thirdPlural": "padãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "padarýdavau",
+					"secondSingular": "padarýdavai",
+					"thirdSingular": "padarýdavo",
+					"firstPlural": "padarýdavome, padarýdavom",
+					"secondPlural": "padarýdavote, padarýdavot",
+					"thirdPlural": "padarýdavo"
+				},
+				"future": {
+					"firstSingular": "padarýsiu",
+					"secondSingular": "padarýsi",
+					"thirdSingular": "padarỹs",
+					"firstPlural": "padarýsime, padarýsim",
+					"secondPlural": "padarýsite, padarýsit",
+					"thirdPlural": "padarỹs"
+				},
+				"conditional": {
+					"firstSingular": "padarýčiau",
+					"secondSingular": "padarýtum, padarýtumei",
+					"thirdSingular": "padarýtų",
+					"firstPlural": "padarýtumėme, padarýtumėm, padarýtume",
+					"secondPlural": "padarýtumėte, padarýtumėt",
+					"thirdPlural": "padarýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "padarýk, padarýki",
+					"secondPlural": "padarýkite, padarýkit",
+					"firstPlural": "padarýkime, padarýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

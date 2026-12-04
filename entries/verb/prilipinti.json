@@ -1,0 +1,93 @@
+{
+	"key": "verb/prilipinti",
+	"id": "01a1db16-77e5-71b7-a84b-ec6821fa9c95",
+	"pos": "verb",
+	"baseForm": "prilìpinti",
+	"plain": "prilipinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prilìpinu",
+					"secondSingular": "prilìpini",
+					"thirdSingular": "prilìpina",
+					"firstPlural": "prilìpiname, prilìpinam",
+					"secondPlural": "prilìpinate, prilìpinat",
+					"thirdPlural": "prilìpina"
+				},
+				"past": {
+					"firstSingular": "prilìpinau",
+					"secondSingular": "prilìpinai",
+					"thirdSingular": "prilìpino",
+					"firstPlural": "prilìpinome, prilìpinom",
+					"secondPlural": "prilìpinote, prilìpinot",
+					"thirdPlural": "prilìpino"
+				},
+				"pastFrequent": {
+					"firstSingular": "prilìpindavau",
+					"secondSingular": "prilìpindavai",
+					"thirdSingular": "prilìpindavo",
+					"firstPlural": "prilìpindavome, prilìpindavom",
+					"secondPlural": "prilìpindavote, prilìpindavot",
+					"thirdPlural": "prilìpindavo"
+				},
+				"future": {
+					"firstSingular": "prilìpinsiu",
+					"secondSingular": "prilìpinsi",
+					"thirdSingular": "prilìpins",
+					"firstPlural": "prilìpinsime, prilìpinsim",
+					"secondPlural": "prilìpinsite, prilìpinsit",
+					"thirdPlural": "prilìpins"
+				},
+				"conditional": {
+					"firstSingular": "prilìpinčiau",
+					"secondSingular": "prilìpintum, prilìpintumei",
+					"thirdSingular": "prilìpintų",
+					"firstPlural": "prilìpintumėme, prilìpintumėm, prilìpintume",
+					"secondPlural": "prilìpintumėte, prilìpintumėt",
+					"thirdPlural": "prilìpintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prilìpink, prilìpinki",
+					"secondPlural": "prilìpinkite, prilìpinkit",
+					"firstPlural": "prilìpinkime, prilìpinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

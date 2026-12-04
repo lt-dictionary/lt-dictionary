@@ -1,0 +1,93 @@
+{
+	"key": "verb/besti",
+	"id": "01a1db16-77c5-77de-902a-f42de5dd6812",
+	"pos": "verb",
+	"baseForm": "bèsti",
+	"plain": "besti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bendù",
+					"secondSingular": "bendì",
+					"thirdSingular": "beñda",
+					"firstPlural": "beñdame, beñdam",
+					"secondPlural": "beñdate, beñdat",
+					"thirdPlural": "beñda"
+				},
+				"past": {
+					"firstSingular": "bedžiaũ",
+					"secondSingular": "bedeĩ",
+					"thirdSingular": "bẽdė",
+					"firstPlural": "bẽdėme, bẽdėm",
+					"secondPlural": "bẽdėte, bẽdėt",
+					"thirdPlural": "bẽdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bèsdavau",
+					"secondSingular": "bèsdavai",
+					"thirdSingular": "bèsdavo",
+					"firstPlural": "bèsdavome, bèsdavom",
+					"secondPlural": "bèsdavote, bèsdavot",
+					"thirdPlural": "bèsdavo"
+				},
+				"future": {
+					"firstSingular": "bèsiu",
+					"secondSingular": "bèsi",
+					"thirdSingular": "bès",
+					"firstPlural": "bèsime, bèsim",
+					"secondPlural": "bèsite, bèsit",
+					"thirdPlural": "bès"
+				},
+				"conditional": {
+					"firstSingular": "bèsčiau",
+					"secondSingular": "bèstum, bèstumei",
+					"thirdSingular": "bèstų",
+					"firstPlural": "bèstumėme, bèstumėm, bèstume",
+					"secondPlural": "bèstumėte, bèstumėt",
+					"thirdPlural": "bèstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bèsk, bèski",
+					"secondPlural": "bèskite, bèskit",
+					"firstPlural": "bèskime, bèskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

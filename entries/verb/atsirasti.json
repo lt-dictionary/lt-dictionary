@@ -1,0 +1,93 @@
+{
+	"key": "verb/atsirasti",
+	"id": "01a1db16-77b2-7695-90ae-3d666055e85d",
+	"pos": "verb",
+	"baseForm": "atsiràsti",
+	"plain": "atsirasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsirandù",
+					"secondSingular": "atsirandì",
+					"thirdSingular": "atsirañda",
+					"firstPlural": "atsirañdame, atsirañdam",
+					"secondPlural": "atsirañdate, atsirañdat",
+					"thirdPlural": "atsirañda"
+				},
+				"past": {
+					"firstSingular": "atsiradaũ",
+					"secondSingular": "atsiradaĩ",
+					"thirdSingular": "atsirãdo",
+					"firstPlural": "atsirãdome, atsirãdom",
+					"secondPlural": "atsirãdote, atsirãdot",
+					"thirdPlural": "atsirãdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsiràsdavau",
+					"secondSingular": "atsiràsdavai",
+					"thirdSingular": "atsiràsdavo",
+					"firstPlural": "atsiràsdavome, atsiràsdavom",
+					"secondPlural": "atsiràsdavote, atsiràsdavot",
+					"thirdPlural": "atsiràsdavo"
+				},
+				"future": {
+					"firstSingular": "atsiràsiu",
+					"secondSingular": "atsiràsi",
+					"thirdSingular": "atsiràs",
+					"firstPlural": "atsiràsime, atsiràsim",
+					"secondPlural": "atsiràsite, atsiràsit",
+					"thirdPlural": "atsiràs"
+				},
+				"conditional": {
+					"firstSingular": "atsiràsčiau",
+					"secondSingular": "atsiràstum, atsiràstumei",
+					"thirdSingular": "atsiràstų",
+					"firstPlural": "atsiràstumėme, atsiràstumėm, atsiràstume",
+					"secondPlural": "atsiràstumėte, atsiràstumėt",
+					"thirdPlural": "atsiràstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsiràsk, atsiràski",
+					"secondPlural": "atsiràskite, atsiràskit",
+					"firstPlural": "atsiràskime, atsiràskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

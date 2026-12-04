@@ -1,0 +1,93 @@
+{
+	"key": "verb/jaudinti",
+	"id": "01a1db16-77d4-73b1-8fb9-9a21331789b0",
+	"pos": "verb",
+	"baseForm": "jáudinti",
+	"plain": "jaudinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jáudinu",
+					"secondSingular": "jáudini",
+					"thirdSingular": "jáudina",
+					"firstPlural": "jáudiname, jáudinam",
+					"secondPlural": "jáudinate, jáudinat",
+					"thirdPlural": "jáudina"
+				},
+				"past": {
+					"firstSingular": "jáudinau",
+					"secondSingular": "jáudinai",
+					"thirdSingular": "jáudino",
+					"firstPlural": "jáudinome, jáudinom",
+					"secondPlural": "jáudinote, jáudinot",
+					"thirdPlural": "jáudino"
+				},
+				"pastFrequent": {
+					"firstSingular": "jáudindavau",
+					"secondSingular": "jáudindavai",
+					"thirdSingular": "jáudindavo",
+					"firstPlural": "jáudindavome, jáudindavom",
+					"secondPlural": "jáudindavote, jáudindavot",
+					"thirdPlural": "jáudindavo"
+				},
+				"future": {
+					"firstSingular": "jáudinsiu",
+					"secondSingular": "jáudinsi",
+					"thirdSingular": "jáudins",
+					"firstPlural": "jáudinsime, jáudinsim",
+					"secondPlural": "jáudinsite, jáudinsit",
+					"thirdPlural": "jáudins"
+				},
+				"conditional": {
+					"firstSingular": "jáudinčiau",
+					"secondSingular": "jáudintum, jáudintumei",
+					"thirdSingular": "jáudintų",
+					"firstPlural": "jáudintumėme, jáudintumėm, jáudintume",
+					"secondPlural": "jáudintumėte, jáudintumėt",
+					"thirdPlural": "jáudintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jáudink, jáudinki",
+					"secondPlural": "jáudinkite, jáudinkit",
+					"firstPlural": "jáudinkime, jáudinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

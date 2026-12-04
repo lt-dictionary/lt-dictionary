@@ -1,0 +1,93 @@
+{
+	"key": "verb/brukniauti",
+	"id": "01a1db16-77de-749f-8743-f8189012af07",
+	"pos": "verb",
+	"baseForm": "brùkniauti",
+	"plain": "brukniauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "brùkniauju",
+					"secondSingular": "brùkniauji",
+					"thirdSingular": "brùkniauja",
+					"firstPlural": "brùkniaujame, brùkniaujam",
+					"secondPlural": "brùkniaujate, brùkniaujat",
+					"thirdPlural": "brùkniauja"
+				},
+				"past": {
+					"firstSingular": "brùkniavau",
+					"secondSingular": "brùkniavai",
+					"thirdSingular": "brùkniavo",
+					"firstPlural": "brùkniavome, brùkniavom",
+					"secondPlural": "brùkniavote, brùkniavot",
+					"thirdPlural": "brùkniavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "brùkniaudavau",
+					"secondSingular": "brùkniaudavai",
+					"thirdSingular": "brùkniaudavo",
+					"firstPlural": "brùkniaudavome, brùkniaudavom",
+					"secondPlural": "brùkniaudavote, brùkniaudavot",
+					"thirdPlural": "brùkniaudavo"
+				},
+				"future": {
+					"firstSingular": "brùkniausiu",
+					"secondSingular": "brùkniausi",
+					"thirdSingular": "brùkniaus",
+					"firstPlural": "brùkniausime, brùkniausim",
+					"secondPlural": "brùkniausite, brùkniausit",
+					"thirdPlural": "brùkniaus"
+				},
+				"conditional": {
+					"firstSingular": "brùkniaučiau",
+					"secondSingular": "brùkniautum, brùkniautumei",
+					"thirdSingular": "brùkniautų",
+					"firstPlural": "brùkniautumėme, brùkniautumėm, brùkniautume",
+					"secondPlural": "brùkniautumėte, brùkniautumėt",
+					"thirdPlural": "brùkniautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brùkniauk, brùkniauki",
+					"secondPlural": "brùkniaukite, brùkniaukit",
+					"firstPlural": "brùkniaukime, brùkniaukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

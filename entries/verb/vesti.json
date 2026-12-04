@@ -1,0 +1,93 @@
+{
+	"key": "verb/vesti",
+	"id": "01a1db16-77a3-751a-9f42-aa15fe7099d3",
+	"pos": "verb",
+	"baseForm": "vèsti",
+	"plain": "vesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vedù",
+					"secondSingular": "vedì",
+					"thirdSingular": "vẽda",
+					"firstPlural": "vẽdame, vẽdam",
+					"secondPlural": "vẽdate, vẽdat",
+					"thirdPlural": "vẽda"
+				},
+				"past": {
+					"firstSingular": "vedžiaũ",
+					"secondSingular": "vedeĩ",
+					"thirdSingular": "vẽdė",
+					"firstPlural": "vẽdėme, vẽdėm",
+					"secondPlural": "vẽdėte, vẽdėt",
+					"thirdPlural": "vẽdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vèsdavau",
+					"secondSingular": "vèsdavai",
+					"thirdSingular": "vèsdavo",
+					"firstPlural": "vèsdavome, vèsdavom",
+					"secondPlural": "vèsdavote, vèsdavot",
+					"thirdPlural": "vèsdavo"
+				},
+				"future": {
+					"firstSingular": "vèsiu",
+					"secondSingular": "vèsi",
+					"thirdSingular": "vès",
+					"firstPlural": "vèsime, vèsim",
+					"secondPlural": "vèsite, vèsit",
+					"thirdPlural": "vès"
+				},
+				"conditional": {
+					"firstSingular": "vèsčiau",
+					"secondSingular": "vèstum, vèstumei",
+					"thirdSingular": "vèstų",
+					"firstPlural": "vèstumėme, vèstumėm, vèstume",
+					"secondPlural": "vèstumėte, vèstumėt",
+					"thirdPlural": "vèstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vèsk, vèski",
+					"secondPlural": "vèskite, vèskit",
+					"firstPlural": "vèskime, vèskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/atleisti",
+	"id": "01a1db16-77e4-703d-b341-d72ecd38d272",
+	"pos": "verb",
+	"baseForm": "atléisti",
+	"plain": "atleisti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atléidžiu",
+					"secondSingular": "atléidi",
+					"thirdSingular": "atléidžia",
+					"firstPlural": "atléidžiame, atléidžiam",
+					"secondPlural": "atléidžiate, atléidžiat",
+					"thirdPlural": "atléidžia"
+				},
+				"past": {
+					"firstSingular": "atléidau",
+					"secondSingular": "atléidai",
+					"thirdSingular": "atléido",
+					"firstPlural": "atléidome, atléidom",
+					"secondPlural": "atléidote, atléidot",
+					"thirdPlural": "atléido"
+				},
+				"pastFrequent": {
+					"firstSingular": "atléisdavau",
+					"secondSingular": "atléisdavai",
+					"thirdSingular": "atléisdavo",
+					"firstPlural": "atléisdavome, atléisdavom",
+					"secondPlural": "atléisdavote, atléisdavot",
+					"thirdPlural": "atléisdavo"
+				},
+				"future": {
+					"firstSingular": "atléisiu",
+					"secondSingular": "atléisi",
+					"thirdSingular": "atléis",
+					"firstPlural": "atléisime, atléisim",
+					"secondPlural": "atléisite, atléisit",
+					"thirdPlural": "atléis"
+				},
+				"conditional": {
+					"firstSingular": "atléisčiau",
+					"secondSingular": "atléistum, atléistumei",
+					"thirdSingular": "atléistų",
+					"firstPlural": "atléistumėme, atléistumėm, atléistume",
+					"secondPlural": "atléistumėte, atléistumėt",
+					"thirdPlural": "atléistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atléisk, atléiski",
+					"secondPlural": "atléiskite, atléiskit",
+					"firstPlural": "atléiskime, atléiskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

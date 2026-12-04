@@ -1,0 +1,93 @@
+{
+	"key": "verb/svaigti",
+	"id": "01a1db16-77e6-7070-9247-a2a6999f83b8",
+	"pos": "verb",
+	"baseForm": "svaĩgti",
+	"plain": "svaigti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svaigstù",
+					"secondSingular": "svaigstì",
+					"thirdSingular": "svaĩgsta",
+					"firstPlural": "svaĩgstame, svaĩgstam",
+					"secondPlural": "svaĩgstate, svaĩgstat",
+					"thirdPlural": "svaĩgsta"
+				},
+				"past": {
+					"firstSingular": "svaigaũ",
+					"secondSingular": "svaigaĩ",
+					"thirdSingular": "svaĩgo",
+					"firstPlural": "svaĩgome, svaĩgom",
+					"secondPlural": "svaĩgote, svaĩgot",
+					"thirdPlural": "svaĩgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "svaĩgdavau",
+					"secondSingular": "svaĩgdavai",
+					"thirdSingular": "svaĩgdavo",
+					"firstPlural": "svaĩgdavome, svaĩgdavom",
+					"secondPlural": "svaĩgdavote, svaĩgdavot",
+					"thirdPlural": "svaĩgdavo"
+				},
+				"future": {
+					"firstSingular": "svaĩgsiu",
+					"secondSingular": "svaĩgsi",
+					"thirdSingular": "svaĩgs",
+					"firstPlural": "svaĩgsime, svaĩgsim",
+					"secondPlural": "svaĩgsite, svaĩgsit",
+					"thirdPlural": "svaĩgs"
+				},
+				"conditional": {
+					"firstSingular": "svaĩgčiau",
+					"secondSingular": "svaĩgtum, svaĩgtumei",
+					"thirdSingular": "svaĩgtų",
+					"firstPlural": "svaĩgtumėme, svaĩgtumėm, svaĩgtume",
+					"secondPlural": "svaĩgtumėte, svaĩgtumėt",
+					"thirdPlural": "svaĩgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svaĩk, svaĩki",
+					"secondPlural": "svaĩkite, svaĩkit",
+					"firstPlural": "svaĩkime, svaĩkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

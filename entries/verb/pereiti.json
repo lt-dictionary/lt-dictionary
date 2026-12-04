@@ -1,0 +1,93 @@
+{
+	"key": "verb/pereiti",
+	"id": "01a1db16-77db-750a-b96a-6941d685565c",
+	"pos": "verb",
+	"baseForm": "pereĩti",
+	"plain": "pereiti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pereinù",
+					"secondSingular": "pereinì",
+					"thirdSingular": "pereĩna",
+					"firstPlural": "pereĩname, pereĩnam",
+					"secondPlural": "pereĩnate, pereĩnat",
+					"thirdPlural": "pereĩna"
+				},
+				"past": {
+					"firstSingular": "perėjaũ",
+					"secondSingular": "perėjaĩ",
+					"thirdSingular": "perė̃jo",
+					"firstPlural": "perė̃jome, perė̃jom",
+					"secondPlural": "perė̃jote, perė̃jot",
+					"thirdPlural": "perė̃jo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pereĩdavau",
+					"secondSingular": "pereĩdavai",
+					"thirdSingular": "pereĩdavo",
+					"firstPlural": "pereĩdavome, pereĩdavom",
+					"secondPlural": "pereĩdavote, pereĩdavot",
+					"thirdPlural": "pereĩdavo"
+				},
+				"future": {
+					"firstSingular": "pereĩsiu",
+					"secondSingular": "pereĩsi",
+					"thirdSingular": "pereĩs",
+					"firstPlural": "pereĩsime, pereĩsim",
+					"secondPlural": "pereĩsite, pereĩsit",
+					"thirdPlural": "pereĩs"
+				},
+				"conditional": {
+					"firstSingular": "pereĩčiau",
+					"secondSingular": "pereĩtum, pereĩtumei",
+					"thirdSingular": "pereĩtų",
+					"firstPlural": "pereĩtumėme, pereĩtumėm, pereĩtume",
+					"secondPlural": "pereĩtumėte, pereĩtumėt",
+					"thirdPlural": "pereĩtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pereĩk, pereĩki",
+					"secondPlural": "pereĩkite, pereĩkit",
+					"firstPlural": "pereĩkime, pereĩkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

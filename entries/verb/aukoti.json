@@ -1,0 +1,93 @@
+{
+	"key": "verb/aukoti",
+	"id": "01a1db16-77dd-7761-9378-de7875855c67",
+	"pos": "verb",
+	"baseForm": "aukóti",
+	"plain": "aukoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aukóju",
+					"secondSingular": "aukóji",
+					"thirdSingular": "aukója",
+					"firstPlural": "aukójame, aukójam",
+					"secondPlural": "aukójate, aukójat",
+					"thirdPlural": "aukója"
+				},
+				"past": {
+					"firstSingular": "aukójau",
+					"secondSingular": "aukójai",
+					"thirdSingular": "aukójo",
+					"firstPlural": "aukójome, aukójom",
+					"secondPlural": "aukójote, aukójot",
+					"thirdPlural": "aukójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "aukódavau",
+					"secondSingular": "aukódavai",
+					"thirdSingular": "aukódavo",
+					"firstPlural": "aukódavome, aukódavom",
+					"secondPlural": "aukódavote, aukódavot",
+					"thirdPlural": "aukódavo"
+				},
+				"future": {
+					"firstSingular": "aukósiu",
+					"secondSingular": "aukósi",
+					"thirdSingular": "aukõs",
+					"firstPlural": "aukósime, aukósim",
+					"secondPlural": "aukósite, aukósit",
+					"thirdPlural": "aukõs"
+				},
+				"conditional": {
+					"firstSingular": "aukóčiau",
+					"secondSingular": "aukótum, aukótumei",
+					"thirdSingular": "aukótų",
+					"firstPlural": "aukótumėme, aukótumėm, aukótume",
+					"secondPlural": "aukótumėte, aukótumėt",
+					"thirdPlural": "aukótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aukók, aukóki",
+					"secondPlural": "aukókite, aukókit",
+					"firstPlural": "aukókime, aukókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/atakuoti",
+	"id": "01a1db16-77b7-75e9-a42f-0156500a391d",
+	"pos": "verb",
+	"baseForm": "atakúoti",
+	"plain": "atakuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atakúoju",
+					"secondSingular": "atakúoji",
+					"thirdSingular": "atakúoja",
+					"firstPlural": "atakúojame, atakúojam",
+					"secondPlural": "atakúojate, atakúojat",
+					"thirdPlural": "atakúoja"
+				},
+				"past": {
+					"firstSingular": "atakavaũ",
+					"secondSingular": "atakavaĩ",
+					"thirdSingular": "atakãvo",
+					"firstPlural": "atakãvome, atakãvom",
+					"secondPlural": "atakãvote, atakãvot",
+					"thirdPlural": "atakãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atakúodavau",
+					"secondSingular": "atakúodavai",
+					"thirdSingular": "atakúodavo",
+					"firstPlural": "atakúodavome, atakúodavom",
+					"secondPlural": "atakúodavote, atakúodavot",
+					"thirdPlural": "atakúodavo"
+				},
+				"future": {
+					"firstSingular": "atakúosiu",
+					"secondSingular": "atakúosi",
+					"thirdSingular": "atakuõs",
+					"firstPlural": "atakúosime, atakúosim",
+					"secondPlural": "atakúosite, atakúosit",
+					"thirdPlural": "atakuõs"
+				},
+				"conditional": {
+					"firstSingular": "atakúočiau",
+					"secondSingular": "atakúotum, atakúotumei",
+					"thirdSingular": "atakúotų",
+					"firstPlural": "atakúotumėme, atakúotumėm, atakúotume",
+					"secondPlural": "atakúotumėte, atakúotumėt",
+					"thirdPlural": "atakúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atakúok, atakúoki",
+					"secondPlural": "atakúokite, atakúokit",
+					"firstPlural": "atakúokime, atakúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

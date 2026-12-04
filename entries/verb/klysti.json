@@ -1,0 +1,93 @@
+{
+	"key": "verb/klysti",
+	"id": "01a1db16-77e5-71b7-a84c-f1fd251cd546",
+	"pos": "verb",
+	"baseForm": "klýsti",
+	"plain": "klysti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klýstu",
+					"secondSingular": "klýsti",
+					"thirdSingular": "klýsta",
+					"firstPlural": "klýstame, klýstam",
+					"secondPlural": "klýstate, klýstat",
+					"thirdPlural": "klýsta"
+				},
+				"past": {
+					"firstSingular": "klýdau",
+					"secondSingular": "klýdai",
+					"thirdSingular": "klýdo",
+					"firstPlural": "klýdome, klýdom",
+					"secondPlural": "klýdote, klýdot",
+					"thirdPlural": "klýdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klýsdavau",
+					"secondSingular": "klýsdavai",
+					"thirdSingular": "klýsdavo",
+					"firstPlural": "klýsdavome, klýsdavom",
+					"secondPlural": "klýsdavote, klýsdavot",
+					"thirdPlural": "klýsdavo"
+				},
+				"future": {
+					"firstSingular": "klýsiu",
+					"secondSingular": "klýsi",
+					"thirdSingular": "klýs",
+					"firstPlural": "klýsime, klýsim",
+					"secondPlural": "klýsite, klýsit",
+					"thirdPlural": "klýs"
+				},
+				"conditional": {
+					"firstSingular": "klýsčiau",
+					"secondSingular": "klýstum, klýstumei",
+					"thirdSingular": "klýstų",
+					"firstPlural": "klýstumėme, klýstumėm, klýstume",
+					"secondPlural": "klýstumėte, klýstumėt",
+					"thirdPlural": "klýstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klýsk, klýski",
+					"secondPlural": "klýskite, klýskit",
+					"firstPlural": "klýskime, klýskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

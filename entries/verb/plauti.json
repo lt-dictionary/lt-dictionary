@@ -1,0 +1,93 @@
+{
+	"key": "verb/plauti",
+	"id": "019a758a-0e57-7b6b-b347-64a39292ce6e",
+	"pos": "verb",
+	"baseForm": "pláuti",
+	"plain": "plauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pláunu",
+					"secondSingular": "pláuni",
+					"thirdSingular": "pláuna",
+					"firstPlural": "pláuname, pláunam",
+					"secondPlural": "pláunate, pláunat",
+					"thirdPlural": "pláuna"
+				},
+				"past": {
+					"firstSingular": "plóviau",
+					"secondSingular": "plóvei",
+					"thirdSingular": "plóvė",
+					"firstPlural": "plóvėme, plóvėm",
+					"secondPlural": "plóvėte, plóvėt",
+					"thirdPlural": "plóvė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pláudavau",
+					"secondSingular": "pláudavai",
+					"thirdSingular": "pláudavo",
+					"firstPlural": "pláudavome, pláudavom",
+					"secondPlural": "pláudavote, pláudavot",
+					"thirdPlural": "pláudavo"
+				},
+				"future": {
+					"firstSingular": "pláusiu",
+					"secondSingular": "pláusi",
+					"thirdSingular": "plaũs",
+					"firstPlural": "pláusime, pláusim",
+					"secondPlural": "pláusite, pláusit",
+					"thirdPlural": "plaũs"
+				},
+				"conditional": {
+					"firstSingular": "pláučiau",
+					"secondSingular": "pláutum, pláutumei",
+					"thirdSingular": "pláutų",
+					"firstPlural": "pláutumėme, pláutumėm, pláutume",
+					"secondPlural": "pláutumėte, pláutumėt",
+					"thirdPlural": "pláutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pláuk, pláuki",
+					"secondPlural": "pláukite, pláukit",
+					"firstPlural": "pláukime, pláukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

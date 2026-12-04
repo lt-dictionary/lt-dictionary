@@ -1,0 +1,93 @@
+{
+	"key": "verb/regti",
+	"id": "01a1db16-77d9-740f-8675-b3985ad3cbc1",
+	"pos": "verb",
+	"baseForm": "règti",
+	"plain": "regti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "regiù",
+					"secondSingular": "regì",
+					"thirdSingular": "rẽgia",
+					"firstPlural": "rẽgiame, rẽgiam",
+					"secondPlural": "rẽgiate, rẽgiat",
+					"thirdPlural": "rẽgia"
+				},
+				"past": {
+					"firstSingular": "regiaũ",
+					"secondSingular": "regeĩ",
+					"thirdSingular": "rẽgė",
+					"firstPlural": "rẽgėme, rẽgėm",
+					"secondPlural": "rẽgėte, rẽgėt",
+					"thirdPlural": "rẽgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "règdavau",
+					"secondSingular": "règdavai",
+					"thirdSingular": "règdavo",
+					"firstPlural": "règdavome, règdavom",
+					"secondPlural": "règdavote, règdavot",
+					"thirdPlural": "règdavo"
+				},
+				"future": {
+					"firstSingular": "règsiu",
+					"secondSingular": "règsi",
+					"thirdSingular": "règs",
+					"firstPlural": "règsime, règsim",
+					"secondPlural": "règsite, règsit",
+					"thirdPlural": "règs"
+				},
+				"conditional": {
+					"firstSingular": "règčiau",
+					"secondSingular": "règtum, règtumei",
+					"thirdSingular": "règtų",
+					"firstPlural": "règtumėme, règtumėm, règtume",
+					"secondPlural": "règtumėte, règtumėt",
+					"thirdPlural": "règtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rèk, rèki",
+					"secondPlural": "rèkite, rèkit",
+					"firstPlural": "rèkime, rèkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

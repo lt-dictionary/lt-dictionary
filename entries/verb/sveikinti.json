@@ -1,0 +1,93 @@
+{
+	"key": "verb/sveikinti",
+	"id": "01a1db16-77bc-765e-941f-975c07a313ab",
+	"pos": "verb",
+	"baseForm": "svéikinti",
+	"plain": "sveikinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svéikinu",
+					"secondSingular": "svéikini",
+					"thirdSingular": "svéikina",
+					"firstPlural": "svéikiname, svéikinam",
+					"secondPlural": "svéikinate, svéikinat",
+					"thirdPlural": "svéikina"
+				},
+				"past": {
+					"firstSingular": "svéikinau",
+					"secondSingular": "svéikinai",
+					"thirdSingular": "svéikino",
+					"firstPlural": "svéikinome, svéikinom",
+					"secondPlural": "svéikinote, svéikinot",
+					"thirdPlural": "svéikino"
+				},
+				"pastFrequent": {
+					"firstSingular": "svéikindavau",
+					"secondSingular": "svéikindavai",
+					"thirdSingular": "svéikindavo",
+					"firstPlural": "svéikindavome, svéikindavom",
+					"secondPlural": "svéikindavote, svéikindavot",
+					"thirdPlural": "svéikindavo"
+				},
+				"future": {
+					"firstSingular": "svéikinsiu",
+					"secondSingular": "svéikinsi",
+					"thirdSingular": "svéikins",
+					"firstPlural": "svéikinsime, svéikinsim",
+					"secondPlural": "svéikinsite, svéikinsit",
+					"thirdPlural": "svéikins"
+				},
+				"conditional": {
+					"firstSingular": "svéikinčiau",
+					"secondSingular": "svéikintum, svéikintumei",
+					"thirdSingular": "svéikintų",
+					"firstPlural": "svéikintumėme, svéikintumėm, svéikintume",
+					"secondPlural": "svéikintumėte, svéikintumėt",
+					"thirdPlural": "svéikintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svéikink, svéikinki",
+					"secondPlural": "svéikinkite, svéikinkit",
+					"firstPlural": "svéikinkime, svéikinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

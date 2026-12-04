@@ -1,0 +1,99 @@
+{
+	"key": "verb/aiskinti",
+	"id": "019a7585-8667-7395-8750-5503c776daf0",
+	"pos": "verb",
+	"baseForm": "áiškinti",
+	"plain": "aiškinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "áiškinu",
+					"secondSingular": "áiškini",
+					"thirdSingular": "áiškina",
+					"firstPlural": "áiškiname, áiškinam",
+					"secondPlural": "áiškinate, áiškinat",
+					"thirdPlural": "áiškina"
+				},
+				"past": {
+					"firstSingular": "áiškinau",
+					"secondSingular": "áiškinai",
+					"thirdSingular": "áiškino",
+					"firstPlural": "áiškinome, áiškinom",
+					"secondPlural": "áiškinote, áiškinot",
+					"thirdPlural": "áiškino"
+				},
+				"pastFrequent": {
+					"firstSingular": "áiškindavau",
+					"secondSingular": "áiškindavai",
+					"thirdSingular": "áiškindavo",
+					"firstPlural": "áiškindavome, áiškindavom",
+					"secondPlural": "áiškindavote, áiškindavot",
+					"thirdPlural": "áiškindavo"
+				},
+				"future": {
+					"firstSingular": "áiškinsiu",
+					"secondSingular": "áiškinsi",
+					"thirdSingular": "áiškins",
+					"firstPlural": "áiškinsime, áiškinsim",
+					"secondPlural": "áiškinsite, áiškinsit",
+					"thirdPlural": "áiškins"
+				},
+				"conditional": {
+					"firstSingular": "áiškinčiau",
+					"secondSingular": "áiškintum, áiškintumei",
+					"thirdSingular": "áiškintų",
+					"firstPlural": "áiškintumėme, áiškintumėm, áiškintume",
+					"secondPlural": "áiškintumėte, áiškintumėt",
+					"thirdPlural": "áiškintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "áiškink, áiškinki",
+					"secondPlural": "áiškinkite, áiškinkit",
+					"firstPlural": "áiškinkime, áiškinkim"
+				}
+			}
+		}
+	],
+	"participles": [
+		{
+			"text": "áiškintas",
+			"type": "past-passive",
+			"entry": "participle/aiskintas"
+		}
+	],
+	"idioms": [],
+	"categories": []
+}

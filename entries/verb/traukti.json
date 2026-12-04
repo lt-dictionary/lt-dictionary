@@ -1,0 +1,93 @@
+{
+	"key": "verb/traukti",
+	"id": "01a1db16-77c5-77de-902b-d8f63b65b174",
+	"pos": "verb",
+	"baseForm": "tráukti",
+	"plain": "traukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tráukiu",
+					"secondSingular": "tráuki",
+					"thirdSingular": "tráukia",
+					"firstPlural": "tráukiame, tráukiam",
+					"secondPlural": "tráukiate, tráukiat",
+					"thirdPlural": "tráukia"
+				},
+				"past": {
+					"firstSingular": "tráukiau",
+					"secondSingular": "tráukei",
+					"thirdSingular": "tráukė",
+					"firstPlural": "tráukėme, tráukėm",
+					"secondPlural": "tráukėte, tráukėt",
+					"thirdPlural": "tráukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "tráukdavau",
+					"secondSingular": "tráukdavai",
+					"thirdSingular": "tráukdavo",
+					"firstPlural": "tráukdavome, tráukdavom",
+					"secondPlural": "tráukdavote, tráukdavot",
+					"thirdPlural": "tráukdavo"
+				},
+				"future": {
+					"firstSingular": "tráuksiu",
+					"secondSingular": "tráuksi",
+					"thirdSingular": "tráuks",
+					"firstPlural": "tráuksime, tráuksim",
+					"secondPlural": "tráuksite, tráuksit",
+					"thirdPlural": "tráuks"
+				},
+				"conditional": {
+					"firstSingular": "tráukčiau",
+					"secondSingular": "tráuktum, tráuktumei",
+					"thirdSingular": "tráuktų",
+					"firstPlural": "tráuktumėme, tráuktumėm, tráuktume",
+					"secondPlural": "tráuktumėte, tráuktumėt",
+					"thirdPlural": "tráuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tráuk, tráuki",
+					"secondPlural": "tráukite, tráukit",
+					"firstPlural": "tráukime, tráukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

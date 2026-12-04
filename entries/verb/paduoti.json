@@ -1,0 +1,93 @@
+{
+	"key": "verb/paduoti",
+	"id": "01a1db16-77b0-7373-8042-5f1d0ebbcaa8",
+	"pos": "verb",
+	"baseForm": "padúoti",
+	"plain": "paduoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "padúodu",
+					"secondSingular": "padúodi",
+					"thirdSingular": "padúoda",
+					"firstPlural": "padúodame, padúodam",
+					"secondPlural": "padúodate, padúodat",
+					"thirdPlural": "padúoda"
+				},
+				"past": {
+					"firstSingular": "pãdaviau",
+					"secondSingular": "pãdavei",
+					"thirdSingular": "pãdavė",
+					"firstPlural": "pãdavėme, pãdavėm",
+					"secondPlural": "pãdavėte, pãdavėt",
+					"thirdPlural": "pãdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "padúodavau",
+					"secondSingular": "padúodavai",
+					"thirdSingular": "padúodavo",
+					"firstPlural": "padúodavome, padúodavom",
+					"secondPlural": "padúodavote, padúodavot",
+					"thirdPlural": "padúodavo"
+				},
+				"future": {
+					"firstSingular": "padúosiu",
+					"secondSingular": "padúosi",
+					"thirdSingular": "paduõs",
+					"firstPlural": "padúosime, padúosim",
+					"secondPlural": "padúosite, padúosit",
+					"thirdPlural": "paduõs"
+				},
+				"conditional": {
+					"firstSingular": "padúočiau",
+					"secondSingular": "padúotum, padúotumei",
+					"thirdSingular": "padúotų",
+					"firstPlural": "padúotumėme, padúotumėm, padúotume",
+					"secondPlural": "padúotumėte, padúotumėt",
+					"thirdPlural": "padúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "padúok, padúoki",
+					"secondPlural": "padúokite, padúokit",
+					"firstPlural": "padúokime, padúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

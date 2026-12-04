@@ -1,0 +1,93 @@
+{
+	"key": "verb/pagauti",
+	"id": "01a1db16-77bc-765e-9420-0eec7c48cc99",
+	"pos": "verb",
+	"baseForm": "pagáuti",
+	"plain": "pagauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pagáunu",
+					"secondSingular": "pagáuni",
+					"thirdSingular": "pagáuna",
+					"firstPlural": "pagáuname, pagáunam",
+					"secondPlural": "pagáunate, pagáunat",
+					"thirdPlural": "pagáuna"
+				},
+				"past": {
+					"firstSingular": "pagavaũ",
+					"secondSingular": "pagavaĩ",
+					"thirdSingular": "pagãvo",
+					"firstPlural": "pagãvome, pagãvom",
+					"secondPlural": "pagãvote, pagãvot",
+					"thirdPlural": "pagãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pagáudavau",
+					"secondSingular": "pagáudavai",
+					"thirdSingular": "pagáudavo",
+					"firstPlural": "pagáudavome, pagáudavom",
+					"secondPlural": "pagáudavote, pagáudavot",
+					"thirdPlural": "pagáudavo"
+				},
+				"future": {
+					"firstSingular": "pagáusiu",
+					"secondSingular": "pagáusi",
+					"thirdSingular": "pagaũs",
+					"firstPlural": "pagáusime, pagáusim",
+					"secondPlural": "pagáusite, pagáusit",
+					"thirdPlural": "pagaũs"
+				},
+				"conditional": {
+					"firstSingular": "pagáučiau",
+					"secondSingular": "pagáutum, pagáutumei",
+					"thirdSingular": "pagáutų",
+					"firstPlural": "pagáutumėme, pagáutumėm, pagáutume",
+					"secondPlural": "pagáutumėte, pagáutumėt",
+					"thirdPlural": "pagáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pagáuk, pagáuki",
+					"secondPlural": "pagáukite, pagáukit",
+					"firstPlural": "pagáukime, pagáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

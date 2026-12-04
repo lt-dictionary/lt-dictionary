@@ -1,0 +1,93 @@
+{
+	"key": "verb/leisti",
+	"id": "01a1db16-77c7-7701-a22e-40598b8c35e4",
+	"pos": "verb",
+	"baseForm": "léisti",
+	"plain": "leisti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "léidžiu",
+					"secondSingular": "léidi",
+					"thirdSingular": "léidžia",
+					"firstPlural": "léidžiame, léidžiam",
+					"secondPlural": "léidžiate, léidžiat",
+					"thirdPlural": "léidžia"
+				},
+				"past": {
+					"firstSingular": "léidau",
+					"secondSingular": "léidai",
+					"thirdSingular": "léido",
+					"firstPlural": "léidome, léidom",
+					"secondPlural": "léidote, léidot",
+					"thirdPlural": "léido"
+				},
+				"pastFrequent": {
+					"firstSingular": "léisdavau",
+					"secondSingular": "léisdavai",
+					"thirdSingular": "léisdavo",
+					"firstPlural": "léisdavome, léisdavom",
+					"secondPlural": "léisdavote, léisdavot",
+					"thirdPlural": "léisdavo"
+				},
+				"future": {
+					"firstSingular": "léisiu",
+					"secondSingular": "léisi",
+					"thirdSingular": "léis",
+					"firstPlural": "léisime, léisim",
+					"secondPlural": "léisite, léisit",
+					"thirdPlural": "léis"
+				},
+				"conditional": {
+					"firstSingular": "léisčiau",
+					"secondSingular": "léistum, léistumei",
+					"thirdSingular": "léistų",
+					"firstPlural": "léistumėme, léistumėm, léistume",
+					"secondPlural": "léistumėte, léistumėt",
+					"thirdPlural": "léistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "léisk, léiski",
+					"secondPlural": "léiskite, léiskit",
+					"firstPlural": "léiskime, léiskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

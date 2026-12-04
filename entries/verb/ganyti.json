@@ -1,0 +1,93 @@
+{
+	"key": "verb/ganyti",
+	"id": "01a1db16-77be-757a-9b13-e10d9945ec8e",
+	"pos": "verb",
+	"baseForm": "ganýti",
+	"plain": "ganyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ganaũ",
+					"secondSingular": "ganaĩ",
+					"thirdSingular": "gãno",
+					"firstPlural": "gãnome, gãnom",
+					"secondPlural": "gãnote, gãnot",
+					"thirdPlural": "gãno"
+				},
+				"past": {
+					"firstSingular": "ganiaũ",
+					"secondSingular": "ganeĩ",
+					"thirdSingular": "gãnė",
+					"firstPlural": "gãnėme, gãnėm",
+					"secondPlural": "gãnėte, gãnėt",
+					"thirdPlural": "gãnė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ganýdavau",
+					"secondSingular": "ganýdavai",
+					"thirdSingular": "ganýdavo",
+					"firstPlural": "ganýdavome, ganýdavom",
+					"secondPlural": "ganýdavote, ganýdavot",
+					"thirdPlural": "ganýdavo"
+				},
+				"future": {
+					"firstSingular": "ganýsiu",
+					"secondSingular": "ganýsi",
+					"thirdSingular": "ganỹs",
+					"firstPlural": "ganýsime, ganýsim",
+					"secondPlural": "ganýsite, ganýsit",
+					"thirdPlural": "ganỹs"
+				},
+				"conditional": {
+					"firstSingular": "ganýčiau",
+					"secondSingular": "ganýtum, ganýtumei",
+					"thirdSingular": "ganýtų",
+					"firstPlural": "ganýtumėme, ganýtumėm, ganýtume",
+					"secondPlural": "ganýtumėte, ganýtumėt",
+					"thirdPlural": "ganýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ganýk, ganýki",
+					"secondPlural": "ganýkite, ganýkit",
+					"firstPlural": "ganýkime, ganýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

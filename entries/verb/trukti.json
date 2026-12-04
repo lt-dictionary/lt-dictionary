@@ -1,0 +1,93 @@
+{
+	"key": "verb/trukti",
+	"id": "01a1db16-77cf-72a4-846b-3dd09be0a3d0",
+	"pos": "verb",
+	"baseForm": "trùkti",
+	"plain": "trukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trunkù",
+					"secondSingular": "trunkì",
+					"thirdSingular": "truñka",
+					"firstPlural": "truñkame, truñkam",
+					"secondPlural": "truñkate, truñkat",
+					"thirdPlural": "truñka"
+				},
+				"past": {
+					"firstSingular": "trukaũ",
+					"secondSingular": "trukaĩ",
+					"thirdSingular": "trùko",
+					"firstPlural": "trùkome, trùkom",
+					"secondPlural": "trùkote, trùkot",
+					"thirdPlural": "trùko"
+				},
+				"pastFrequent": {
+					"firstSingular": "trùkdavau",
+					"secondSingular": "trùkdavai",
+					"thirdSingular": "trùkdavo",
+					"firstPlural": "trùkdavome, trùkdavom",
+					"secondPlural": "trùkdavote, trùkdavot",
+					"thirdPlural": "trùkdavo"
+				},
+				"future": {
+					"firstSingular": "trùksiu",
+					"secondSingular": "trùksi",
+					"thirdSingular": "trùks",
+					"firstPlural": "trùksime, trùksim",
+					"secondPlural": "trùksite, trùksit",
+					"thirdPlural": "trùks"
+				},
+				"conditional": {
+					"firstSingular": "trùkčiau",
+					"secondSingular": "trùktum, trùktumei",
+					"thirdSingular": "trùktų",
+					"firstPlural": "trùktumėme, trùktumėm, trùktume",
+					"secondPlural": "trùktumėte, trùktumėt",
+					"thirdPlural": "trùktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trùk, trùki",
+					"secondPlural": "trùkite, trùkit",
+					"firstPlural": "trùkime, trùkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

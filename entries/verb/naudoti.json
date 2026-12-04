@@ -1,0 +1,93 @@
+{
+	"key": "verb/naudoti",
+	"id": "01a1db16-77d4-73b1-8fb9-c5268c095fba",
+	"pos": "verb",
+	"baseForm": "naudóti",
+	"plain": "naudoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "naudóju",
+					"secondSingular": "naudóji",
+					"thirdSingular": "naudója",
+					"firstPlural": "naudójame, naudójam",
+					"secondPlural": "naudójate, naudójat",
+					"thirdPlural": "naudója"
+				},
+				"past": {
+					"firstSingular": "naudójau",
+					"secondSingular": "naudójai",
+					"thirdSingular": "naudójo",
+					"firstPlural": "naudójome, naudójom",
+					"secondPlural": "naudójote, naudójot",
+					"thirdPlural": "naudójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "naudódavau",
+					"secondSingular": "naudódavai",
+					"thirdSingular": "naudódavo",
+					"firstPlural": "naudódavome, naudódavom",
+					"secondPlural": "naudódavote, naudódavot",
+					"thirdPlural": "naudódavo"
+				},
+				"future": {
+					"firstSingular": "naudósiu",
+					"secondSingular": "naudósi",
+					"thirdSingular": "naudõs",
+					"firstPlural": "naudósime, naudósim",
+					"secondPlural": "naudósite, naudósit",
+					"thirdPlural": "naudõs"
+				},
+				"conditional": {
+					"firstSingular": "naudóčiau",
+					"secondSingular": "naudótum, naudótumei",
+					"thirdSingular": "naudótų",
+					"firstPlural": "naudótumėme, naudótumėm, naudótume",
+					"secondPlural": "naudótumėte, naudótumėt",
+					"thirdPlural": "naudótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "naudók, naudóki",
+					"secondPlural": "naudókite, naudókit",
+					"firstPlural": "naudókime, naudókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

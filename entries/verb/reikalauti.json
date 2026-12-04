@@ -1,0 +1,93 @@
+{
+	"key": "verb/reikalauti",
+	"id": "01a1db16-77d0-7548-8ffa-0b72f2c427b4",
+	"pos": "verb",
+	"baseForm": "reikaláuti",
+	"plain": "reikalauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "reikaláuju",
+					"secondSingular": "reikaláuji",
+					"thirdSingular": "reikaláuja",
+					"firstPlural": "reikaláujame, reikaláujam",
+					"secondPlural": "reikaláujate, reikaláujat",
+					"thirdPlural": "reikaláuja"
+				},
+				"past": {
+					"firstSingular": "reikalavaũ",
+					"secondSingular": "reikalavaĩ",
+					"thirdSingular": "reikalãvo",
+					"firstPlural": "reikalãvome, reikalãvom",
+					"secondPlural": "reikalãvote, reikalãvot",
+					"thirdPlural": "reikalãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "reikaláudavau",
+					"secondSingular": "reikaláudavai",
+					"thirdSingular": "reikaláudavo",
+					"firstPlural": "reikaláudavome, reikaláudavom",
+					"secondPlural": "reikaláudavote, reikaláudavot",
+					"thirdPlural": "reikaláudavo"
+				},
+				"future": {
+					"firstSingular": "reikaláusiu",
+					"secondSingular": "reikaláusi",
+					"thirdSingular": "reikalaũs",
+					"firstPlural": "reikaláusime, reikaláusim",
+					"secondPlural": "reikaláusite, reikaláusit",
+					"thirdPlural": "reikalaũs"
+				},
+				"conditional": {
+					"firstSingular": "reikaláučiau",
+					"secondSingular": "reikaláutum, reikaláutumei",
+					"thirdSingular": "reikaláutų",
+					"firstPlural": "reikaláutumėme, reikaláutumėm, reikaláutume",
+					"secondPlural": "reikaláutumėte, reikaláutumėt",
+					"thirdPlural": "reikaláutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "reikaláuk, reikaláuki",
+					"secondPlural": "reikaláukite, reikaláukit",
+					"firstPlural": "reikaláukime, reikaláukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

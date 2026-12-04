@@ -1,0 +1,93 @@
+{
+	"key": "verb/dalinti",
+	"id": "01a1db16-77dc-71cb-ae11-db5bc6ca2d53",
+	"pos": "verb",
+	"baseForm": "daliñti",
+	"plain": "dalinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dalinù",
+					"secondSingular": "dalinì",
+					"thirdSingular": "dalìna",
+					"firstPlural": "dalìname, dalìnam",
+					"secondPlural": "dalìnate, dalìnat",
+					"thirdPlural": "dalìna"
+				},
+				"past": {
+					"firstSingular": "dalinaũ",
+					"secondSingular": "dalinaĩ",
+					"thirdSingular": "dalìno",
+					"firstPlural": "dalìnome, dalìnom",
+					"secondPlural": "dalìnote, dalìnot",
+					"thirdPlural": "dalìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "daliñdavau",
+					"secondSingular": "daliñdavai",
+					"thirdSingular": "daliñdavo",
+					"firstPlural": "daliñdavome, daliñdavom",
+					"secondPlural": "daliñdavote, daliñdavot",
+					"thirdPlural": "daliñdavo"
+				},
+				"future": {
+					"firstSingular": "daliñsiu",
+					"secondSingular": "daliñsi",
+					"thirdSingular": "daliñs",
+					"firstPlural": "daliñsime, daliñsim",
+					"secondPlural": "daliñsite, daliñsit",
+					"thirdPlural": "daliñs"
+				},
+				"conditional": {
+					"firstSingular": "daliñčiau",
+					"secondSingular": "daliñtum, daliñtumei",
+					"thirdSingular": "daliñtų",
+					"firstPlural": "daliñtumėme, daliñtumėm, daliñtume",
+					"secondPlural": "daliñtumėte, daliñtumėt",
+					"thirdPlural": "daliñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "daliñk, daliñki",
+					"secondPlural": "daliñkite, daliñkit",
+					"firstPlural": "daliñkime, daliñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

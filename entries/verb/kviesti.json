@@ -1,0 +1,93 @@
+{
+	"key": "verb/kviesti",
+	"id": "01a1db16-77c4-7597-9865-fbb06e161232",
+	"pos": "verb",
+	"baseForm": "kviẽsti",
+	"plain": "kviesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kviečiù",
+					"secondSingular": "kvietì",
+					"thirdSingular": "kviẽčia",
+					"firstPlural": "kviẽčiame, kviẽčiam",
+					"secondPlural": "kviẽčiate, kviẽčiat",
+					"thirdPlural": "kviẽčia"
+				},
+				"past": {
+					"firstSingular": "kviečiaũ",
+					"secondSingular": "kvieteĩ",
+					"thirdSingular": "kviẽtė",
+					"firstPlural": "kviẽtėme, kviẽtėm",
+					"secondPlural": "kviẽtėte, kviẽtėt",
+					"thirdPlural": "kviẽtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kviẽsdavau",
+					"secondSingular": "kviẽsdavai",
+					"thirdSingular": "kviẽsdavo",
+					"firstPlural": "kviẽsdavome, kviẽsdavom",
+					"secondPlural": "kviẽsdavote, kviẽsdavot",
+					"thirdPlural": "kviẽsdavo"
+				},
+				"future": {
+					"firstSingular": "kviẽsiu",
+					"secondSingular": "kviẽsi",
+					"thirdSingular": "kviẽs",
+					"firstPlural": "kviẽsime, kviẽsim",
+					"secondPlural": "kviẽsite, kviẽsit",
+					"thirdPlural": "kviẽs"
+				},
+				"conditional": {
+					"firstSingular": "kviẽsčiau",
+					"secondSingular": "kviẽstum, kviẽstumei",
+					"thirdSingular": "kviẽstų",
+					"firstPlural": "kviẽstumėme, kviẽstumėm, kviẽstume",
+					"secondPlural": "kviẽstumėte, kviẽstumėt",
+					"thirdPlural": "kviẽstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kviẽsk, kviẽski",
+					"secondPlural": "kviẽskite, kviẽskit",
+					"firstPlural": "kviẽskime, kviẽskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

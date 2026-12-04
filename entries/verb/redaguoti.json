@@ -1,0 +1,93 @@
+{
+	"key": "verb/redaguoti",
+	"id": "019a758a-d0dc-7145-8f20-c0acf71ba196",
+	"pos": "verb",
+	"baseForm": "redagúoti",
+	"plain": "redaguoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "redagúoju",
+					"secondSingular": "redagúoji",
+					"thirdSingular": "redagúoja",
+					"firstPlural": "redagúojame, redagúojam",
+					"secondPlural": "redagúojate, redagúojat",
+					"thirdPlural": "redagúoja"
+				},
+				"past": {
+					"firstSingular": "redagavaũ",
+					"secondSingular": "redagavaĩ",
+					"thirdSingular": "redagãvo",
+					"firstPlural": "redagãvome, redagãvom",
+					"secondPlural": "redagãvote, redagãvot",
+					"thirdPlural": "redagãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "redagúodavau",
+					"secondSingular": "redagúodavai",
+					"thirdSingular": "redagúodavo",
+					"firstPlural": "redagúodavome, redagúodavom",
+					"secondPlural": "redagúodavote, redagúodavot",
+					"thirdPlural": "redagúodavo"
+				},
+				"future": {
+					"firstSingular": "redagúosiu",
+					"secondSingular": "redagúosi",
+					"thirdSingular": "redaguõs",
+					"firstPlural": "redagúosime, redagúosim",
+					"secondPlural": "redagúosite, redagúosit",
+					"thirdPlural": "redaguõs"
+				},
+				"conditional": {
+					"firstSingular": "redagúočiau",
+					"secondSingular": "redagúotum, redagúotumei",
+					"thirdSingular": "redagúotų",
+					"firstPlural": "redagúotumėme, redagúotumėm, redagúotume",
+					"secondPlural": "redagúotumėte, redagúotumėt",
+					"thirdPlural": "redagúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "redagúok, redagúoki",
+					"secondPlural": "redagúokite, redagúokit",
+					"firstPlural": "redagúokime, redagúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

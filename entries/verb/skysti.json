@@ -1,0 +1,93 @@
+{
+	"key": "verb/skysti",
+	"id": "01a1db16-77af-73c8-b65b-2e2b4d5b8fbc",
+	"pos": "verb",
+	"baseForm": "skýsti",
+	"plain": "skysti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skýstu",
+					"secondSingular": "skýsti",
+					"thirdSingular": "skýsta",
+					"firstPlural": "skýstame, skýstam",
+					"secondPlural": "skýstate, skýstat",
+					"thirdPlural": "skýsta"
+				},
+				"past": {
+					"firstSingular": "skýdau",
+					"secondSingular": "skýdai",
+					"thirdSingular": "skýdo",
+					"firstPlural": "skýdome, skýdom",
+					"secondPlural": "skýdote, skýdot",
+					"thirdPlural": "skýdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skýsdavau",
+					"secondSingular": "skýsdavai",
+					"thirdSingular": "skýsdavo",
+					"firstPlural": "skýsdavome, skýsdavom",
+					"secondPlural": "skýsdavote, skýsdavot",
+					"thirdPlural": "skýsdavo"
+				},
+				"future": {
+					"firstSingular": "skýsiu",
+					"secondSingular": "skýsi",
+					"thirdSingular": "skýs",
+					"firstPlural": "skýsime, skýsim",
+					"secondPlural": "skýsite, skýsit",
+					"thirdPlural": "skýs"
+				},
+				"conditional": {
+					"firstSingular": "skýsčiau",
+					"secondSingular": "skýstum, skýstumei",
+					"thirdSingular": "skýstų",
+					"firstPlural": "skýstumėme, skýstumėm, skýstume",
+					"secondPlural": "skýstumėte, skýstumėt",
+					"thirdPlural": "skýstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skýsk, skýski",
+					"secondPlural": "skýskite, skýskit",
+					"firstPlural": "skýskime, skýskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/pasveikinti",
+	"id": "01a1db16-77dc-71cb-ae11-153e775d3292",
+	"pos": "verb",
+	"baseForm": "pasvéikinti",
+	"plain": "pasveikinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasvéikinu",
+					"secondSingular": "pasvéikini",
+					"thirdSingular": "pasvéikina",
+					"firstPlural": "pasvéikiname, pasvéikinam",
+					"secondPlural": "pasvéikinate, pasvéikinat",
+					"thirdPlural": "pasvéikina"
+				},
+				"past": {
+					"firstSingular": "pasvéikinau",
+					"secondSingular": "pasvéikinai",
+					"thirdSingular": "pasvéikino",
+					"firstPlural": "pasvéikinome, pasvéikinom",
+					"secondPlural": "pasvéikinote, pasvéikinot",
+					"thirdPlural": "pasvéikino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasvéikindavau",
+					"secondSingular": "pasvéikindavai",
+					"thirdSingular": "pasvéikindavo",
+					"firstPlural": "pasvéikindavome, pasvéikindavom",
+					"secondPlural": "pasvéikindavote, pasvéikindavot",
+					"thirdPlural": "pasvéikindavo"
+				},
+				"future": {
+					"firstSingular": "pasvéikinsiu",
+					"secondSingular": "pasvéikinsi",
+					"thirdSingular": "pasvéikins",
+					"firstPlural": "pasvéikinsime, pasvéikinsim",
+					"secondPlural": "pasvéikinsite, pasvéikinsit",
+					"thirdPlural": "pasvéikins"
+				},
+				"conditional": {
+					"firstSingular": "pasvéikinčiau",
+					"secondSingular": "pasvéikintum, pasvéikintumei",
+					"thirdSingular": "pasvéikintų",
+					"firstPlural": "pasvéikintumėme, pasvéikintumėm, pasvéikintume",
+					"secondPlural": "pasvéikintumėte, pasvéikintumėt",
+					"thirdPlural": "pasvéikintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasvéikink, pasvéikinki",
+					"secondPlural": "pasvéikinkite, pasvéikinkit",
+					"firstPlural": "pasvéikinkime, pasvéikinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

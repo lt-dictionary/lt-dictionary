@@ -1,0 +1,93 @@
+{
+	"key": "verb/perlaikyti",
+	"id": "01a1db16-77e5-71b7-a84b-a4006f84b996",
+	"pos": "verb",
+	"baseForm": "perlaikýti",
+	"plain": "perlaikyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perlaikaũ",
+					"secondSingular": "perlaikaĩ",
+					"thirdSingular": "perlaĩko",
+					"firstPlural": "perlaĩkome, perlaĩkom",
+					"secondPlural": "perlaĩkote, perlaĩkot",
+					"thirdPlural": "perlaĩko"
+				},
+				"past": {
+					"firstSingular": "perlaikiaũ",
+					"secondSingular": "perlaikeĩ",
+					"thirdSingular": "perlaĩkė",
+					"firstPlural": "perlaĩkėme, perlaĩkėm",
+					"secondPlural": "perlaĩkėte, perlaĩkėt",
+					"thirdPlural": "perlaĩkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perlaikýdavau",
+					"secondSingular": "perlaikýdavai",
+					"thirdSingular": "perlaikýdavo",
+					"firstPlural": "perlaikýdavome, perlaikýdavom",
+					"secondPlural": "perlaikýdavote, perlaikýdavot",
+					"thirdPlural": "perlaikýdavo"
+				},
+				"future": {
+					"firstSingular": "perlaikýsiu",
+					"secondSingular": "perlaikýsi",
+					"thirdSingular": "perlaikỹs",
+					"firstPlural": "perlaikýsime, perlaikýsim",
+					"secondPlural": "perlaikýsite, perlaikýsit",
+					"thirdPlural": "perlaikỹs"
+				},
+				"conditional": {
+					"firstSingular": "perlaikýčiau",
+					"secondSingular": "perlaikýtum, perlaikýtumei",
+					"thirdSingular": "perlaikýtų",
+					"firstPlural": "perlaikýtumėme, perlaikýtumėm, perlaikýtume",
+					"secondPlural": "perlaikýtumėte, perlaikýtumėt",
+					"thirdPlural": "perlaikýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perlaikýk, perlaikýki",
+					"secondPlural": "perlaikýkite, perlaikýkit",
+					"firstPlural": "perlaikýkime, perlaikýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

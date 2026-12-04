@@ -1,0 +1,93 @@
+{
+	"key": "verb/suvalgyti",
+	"id": "01a1db16-77b0-7373-8042-e3f3bc8c3a84",
+	"pos": "verb",
+	"baseForm": "suválgyti",
+	"plain": "suvalgyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suválgau",
+					"secondSingular": "suválgai",
+					"thirdSingular": "suválgo",
+					"firstPlural": "suválgome, suválgom",
+					"secondPlural": "suválgote, suválgot",
+					"thirdPlural": "suválgo"
+				},
+				"past": {
+					"firstSingular": "suválgiau",
+					"secondSingular": "suválgei",
+					"thirdSingular": "suválgė",
+					"firstPlural": "suválgėme, suválgėm",
+					"secondPlural": "suválgėte, suválgėt",
+					"thirdPlural": "suválgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suválgydavau",
+					"secondSingular": "suválgydavai",
+					"thirdSingular": "suválgydavo",
+					"firstPlural": "suválgydavome, suválgydavom",
+					"secondPlural": "suválgydavote, suválgydavot",
+					"thirdPlural": "suválgydavo"
+				},
+				"future": {
+					"firstSingular": "suválgysiu",
+					"secondSingular": "suválgysi",
+					"thirdSingular": "suválgys",
+					"firstPlural": "suválgysime, suválgysim",
+					"secondPlural": "suválgysite, suválgysit",
+					"thirdPlural": "suválgys"
+				},
+				"conditional": {
+					"firstSingular": "suválgyčiau",
+					"secondSingular": "suválgytum, suválgytumei",
+					"thirdSingular": "suválgytų",
+					"firstPlural": "suválgytumėme, suválgytumėm, suválgytume",
+					"secondPlural": "suválgytumėte, suválgytumėt",
+					"thirdPlural": "suválgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suválgyk, suválgyki",
+					"secondPlural": "suválgykite, suválgykit",
+					"firstPlural": "suválgykime, suválgykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

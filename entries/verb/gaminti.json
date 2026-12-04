@@ -1,0 +1,93 @@
+{
+	"key": "verb/gaminti",
+	"id": "01a1db16-77d4-73b1-8fba-815976ffd967",
+	"pos": "verb",
+	"baseForm": "gamiñti",
+	"plain": "gaminti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gãminu",
+					"secondSingular": "gãmini",
+					"thirdSingular": "gãmina",
+					"firstPlural": "gãminame, gãminam",
+					"secondPlural": "gãminate, gãminat",
+					"thirdPlural": "gãmina"
+				},
+				"past": {
+					"firstSingular": "gãminau",
+					"secondSingular": "gãminai",
+					"thirdSingular": "gãmino",
+					"firstPlural": "gãminome, gãminom",
+					"secondPlural": "gãminote, gãminot",
+					"thirdPlural": "gãmino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gamiñdavau",
+					"secondSingular": "gamiñdavai",
+					"thirdSingular": "gamiñdavo",
+					"firstPlural": "gamiñdavome, gamiñdavom",
+					"secondPlural": "gamiñdavote, gamiñdavot",
+					"thirdPlural": "gamiñdavo"
+				},
+				"future": {
+					"firstSingular": "gamiñsiu",
+					"secondSingular": "gamiñsi",
+					"thirdSingular": "gamiñs",
+					"firstPlural": "gamiñsime, gamiñsim",
+					"secondPlural": "gamiñsite, gamiñsit",
+					"thirdPlural": "gamiñs"
+				},
+				"conditional": {
+					"firstSingular": "gamiñčiau",
+					"secondSingular": "gamiñtum, gamiñtumei",
+					"thirdSingular": "gamiñtų",
+					"firstPlural": "gamiñtumėme, gamiñtumėm, gamiñtume",
+					"secondPlural": "gamiñtumėte, gamiñtumėt",
+					"thirdPlural": "gamiñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gamiñk, gamiñki",
+					"secondPlural": "gamiñkite, gamiñkit",
+					"firstPlural": "gamiñkime, gamiñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

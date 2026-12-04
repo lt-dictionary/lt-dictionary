@@ -1,0 +1,93 @@
+{
+	"key": "verb/sviesti",
+	"id": "01a1db16-77dc-71cb-ae11-b1713c404dd6",
+	"pos": "verb",
+	"baseForm": "šviẽsti",
+	"plain": "šviesti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šviečiù",
+					"secondSingular": "švietì",
+					"thirdSingular": "šviẽčia",
+					"firstPlural": "šviẽčiame, šviẽčiam",
+					"secondPlural": "šviẽčiate, šviẽčiat",
+					"thirdPlural": "šviẽčia"
+				},
+				"past": {
+					"firstSingular": "šviečiaũ",
+					"secondSingular": "švieteĩ",
+					"thirdSingular": "šviẽtė",
+					"firstPlural": "šviẽtėme, šviẽtėm",
+					"secondPlural": "šviẽtėte, šviẽtėt",
+					"thirdPlural": "šviẽtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "šviẽsdavau",
+					"secondSingular": "šviẽsdavai",
+					"thirdSingular": "šviẽsdavo",
+					"firstPlural": "šviẽsdavome, šviẽsdavom",
+					"secondPlural": "šviẽsdavote, šviẽsdavot",
+					"thirdPlural": "šviẽsdavo"
+				},
+				"future": {
+					"firstSingular": "šviẽsiu",
+					"secondSingular": "šviẽsi",
+					"thirdSingular": "šviẽs",
+					"firstPlural": "šviẽsime, šviẽsim",
+					"secondPlural": "šviẽsite, šviẽsit",
+					"thirdPlural": "šviẽs"
+				},
+				"conditional": {
+					"firstSingular": "šviẽsčiau",
+					"secondSingular": "šviẽstum, šviẽstumei",
+					"thirdSingular": "šviẽstų",
+					"firstPlural": "šviẽstumėme, šviẽstumėm, šviẽstume",
+					"secondPlural": "šviẽstumėte, šviẽstumėt",
+					"thirdPlural": "šviẽstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šviẽsk, šviẽski",
+					"secondPlural": "šviẽskite, šviẽskit",
+					"firstPlural": "šviẽskime, šviẽskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

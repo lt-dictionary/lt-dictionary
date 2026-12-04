@@ -1,0 +1,93 @@
+{
+	"key": "verb/tikrinti",
+	"id": "01a1db16-77cb-7640-963d-7e288666b5ae",
+	"pos": "verb",
+	"baseForm": "tìkrinti",
+	"plain": "tikrinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tìkrinu",
+					"secondSingular": "tìkrini",
+					"thirdSingular": "tìkrina",
+					"firstPlural": "tìkriname, tìkrinam",
+					"secondPlural": "tìkrinate, tìkrinat",
+					"thirdPlural": "tìkrina"
+				},
+				"past": {
+					"firstSingular": "tìkrinau",
+					"secondSingular": "tìkrinai",
+					"thirdSingular": "tìkrino",
+					"firstPlural": "tìkrinome, tìkrinom",
+					"secondPlural": "tìkrinote, tìkrinot",
+					"thirdPlural": "tìkrino"
+				},
+				"pastFrequent": {
+					"firstSingular": "tìkrindavau",
+					"secondSingular": "tìkrindavai",
+					"thirdSingular": "tìkrindavo",
+					"firstPlural": "tìkrindavome, tìkrindavom",
+					"secondPlural": "tìkrindavote, tìkrindavot",
+					"thirdPlural": "tìkrindavo"
+				},
+				"future": {
+					"firstSingular": "tìkrinsiu",
+					"secondSingular": "tìkrinsi",
+					"thirdSingular": "tìkrins",
+					"firstPlural": "tìkrinsime, tìkrinsim",
+					"secondPlural": "tìkrinsite, tìkrinsit",
+					"thirdPlural": "tìkrins"
+				},
+				"conditional": {
+					"firstSingular": "tìkrinčiau",
+					"secondSingular": "tìkrintum, tìkrintumei",
+					"thirdSingular": "tìkrintų",
+					"firstPlural": "tìkrintumėme, tìkrintumėm, tìkrintume",
+					"secondPlural": "tìkrintumėte, tìkrintumėt",
+					"thirdPlural": "tìkrintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tìkrink, tìkrinki",
+					"secondPlural": "tìkrinkite, tìkrinkit",
+					"firstPlural": "tìkrinkime, tìkrinkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

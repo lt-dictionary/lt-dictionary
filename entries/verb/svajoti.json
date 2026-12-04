@@ -1,0 +1,93 @@
+{
+	"key": "verb/svajoti",
+	"id": "01a1db16-77e2-74cc-9774-72ecc1b0d501",
+	"pos": "verb",
+	"baseForm": "svajóti",
+	"plain": "svajoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svajóju",
+					"secondSingular": "svajóji",
+					"thirdSingular": "svajója",
+					"firstPlural": "svajójame, svajójam",
+					"secondPlural": "svajójate, svajójat",
+					"thirdPlural": "svajója"
+				},
+				"past": {
+					"firstSingular": "svajójau",
+					"secondSingular": "svajójai",
+					"thirdSingular": "svajójo",
+					"firstPlural": "svajójome, svajójom",
+					"secondPlural": "svajójote, svajójot",
+					"thirdPlural": "svajójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "svajódavau",
+					"secondSingular": "svajódavai",
+					"thirdSingular": "svajódavo",
+					"firstPlural": "svajódavome, svajódavom",
+					"secondPlural": "svajódavote, svajódavot",
+					"thirdPlural": "svajódavo"
+				},
+				"future": {
+					"firstSingular": "svajósiu",
+					"secondSingular": "svajósi",
+					"thirdSingular": "svajõs",
+					"firstPlural": "svajósime, svajósim",
+					"secondPlural": "svajósite, svajósit",
+					"thirdPlural": "svajõs"
+				},
+				"conditional": {
+					"firstSingular": "svajóčiau",
+					"secondSingular": "svajótum, svajótumei",
+					"thirdSingular": "svajótų",
+					"firstPlural": "svajótumėme, svajótumėm, svajótume",
+					"secondPlural": "svajótumėte, svajótumėt",
+					"thirdPlural": "svajótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svajók, svajóki",
+					"secondPlural": "svajókite, svajókit",
+					"firstPlural": "svajókime, svajókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

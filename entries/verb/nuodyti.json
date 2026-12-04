@@ -1,0 +1,93 @@
+{
+	"key": "verb/nuodyti",
+	"id": "01a1db16-77d9-740f-8674-ef4d4b3f766d",
+	"pos": "verb",
+	"baseForm": "núodyti",
+	"plain": "nuodyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "núodiju",
+					"secondSingular": "núodiji",
+					"thirdSingular": "núodija",
+					"firstPlural": "núodijame, núodijam",
+					"secondPlural": "núodijate, núodijat",
+					"thirdPlural": "núodija"
+				},
+				"past": {
+					"firstSingular": "núodijau",
+					"secondSingular": "núodijai",
+					"thirdSingular": "núodijo",
+					"firstPlural": "núodijome, núodijom",
+					"secondPlural": "núodijote, núodijot",
+					"thirdPlural": "núodijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "núodydavau",
+					"secondSingular": "núodydavai",
+					"thirdSingular": "núodydavo",
+					"firstPlural": "núodydavome, núodydavom",
+					"secondPlural": "núodydavote, núodydavot",
+					"thirdPlural": "núodydavo"
+				},
+				"future": {
+					"firstSingular": "núodysiu",
+					"secondSingular": "núodysi",
+					"thirdSingular": "núodys",
+					"firstPlural": "núodysime, núodysim",
+					"secondPlural": "núodysite, núodysit",
+					"thirdPlural": "núodys"
+				},
+				"conditional": {
+					"firstSingular": "núodyčiau",
+					"secondSingular": "núodytum, núodytumei",
+					"thirdSingular": "núodytų",
+					"firstPlural": "núodytumėme, núodytumėm, núodytume",
+					"secondPlural": "núodytumėte, núodytumėt",
+					"thirdPlural": "núodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "núodyk, núodyki",
+					"secondPlural": "núodykite, núodykit",
+					"firstPlural": "núodykime, núodykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

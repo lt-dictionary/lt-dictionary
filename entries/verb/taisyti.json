@@ -1,0 +1,93 @@
+{
+	"key": "verb/taisyti",
+	"id": "01a1db16-77d9-740f-8675-6f7230af943c",
+	"pos": "verb",
+	"baseForm": "taisýti",
+	"plain": "taisyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "taisaũ",
+					"secondSingular": "taisaĩ",
+					"thirdSingular": "taĩso",
+					"firstPlural": "taĩsome, taĩsom",
+					"secondPlural": "taĩsote, taĩsot",
+					"thirdPlural": "taĩso"
+				},
+				"past": {
+					"firstSingular": "taisiaũ",
+					"secondSingular": "taiseĩ",
+					"thirdSingular": "taĩsė",
+					"firstPlural": "taĩsėme, taĩsėm",
+					"secondPlural": "taĩsėte, taĩsėt",
+					"thirdPlural": "taĩsė"
+				},
+				"pastFrequent": {
+					"firstSingular": "taisýdavau",
+					"secondSingular": "taisýdavai",
+					"thirdSingular": "taisýdavo",
+					"firstPlural": "taisýdavome, taisýdavom",
+					"secondPlural": "taisýdavote, taisýdavot",
+					"thirdPlural": "taisýdavo"
+				},
+				"future": {
+					"firstSingular": "taisýsiu",
+					"secondSingular": "taisýsi",
+					"thirdSingular": "taisỹs",
+					"firstPlural": "taisýsime, taisýsim",
+					"secondPlural": "taisýsite, taisýsit",
+					"thirdPlural": "taisỹs"
+				},
+				"conditional": {
+					"firstSingular": "taisýčiau",
+					"secondSingular": "taisýtum, taisýtumei",
+					"thirdSingular": "taisýtų",
+					"firstPlural": "taisýtumėme, taisýtumėm, taisýtume",
+					"secondPlural": "taisýtumėte, taisýtumėt",
+					"thirdPlural": "taisýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "taisýk, taisýki",
+					"secondPlural": "taisýkite, taisýkit",
+					"firstPlural": "taisýkime, taisýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

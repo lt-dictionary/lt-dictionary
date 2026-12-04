@@ -1,0 +1,93 @@
+{
+	"key": "verb/vadinti",
+	"id": "01a1db16-77c5-77de-902b-c114a812bc8e",
+	"pos": "verb",
+	"baseForm": "vadìnti",
+	"plain": "vadinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vadinù",
+					"secondSingular": "vadinì",
+					"thirdSingular": "vadìna",
+					"firstPlural": "vadìname, vadìnam",
+					"secondPlural": "vadìnate, vadìnat",
+					"thirdPlural": "vadìna"
+				},
+				"past": {
+					"firstSingular": "vadinaũ",
+					"secondSingular": "vadinaĩ",
+					"thirdSingular": "vadìno",
+					"firstPlural": "vadìnome, vadìnom",
+					"secondPlural": "vadìnote, vadìnot",
+					"thirdPlural": "vadìno"
+				},
+				"pastFrequent": {
+					"firstSingular": "vadìndavau",
+					"secondSingular": "vadìndavai",
+					"thirdSingular": "vadìndavo",
+					"firstPlural": "vadìndavome, vadìndavom",
+					"secondPlural": "vadìndavote, vadìndavot",
+					"thirdPlural": "vadìndavo"
+				},
+				"future": {
+					"firstSingular": "vadìnsiu",
+					"secondSingular": "vadìnsi",
+					"thirdSingular": "vadiñs",
+					"firstPlural": "vadìnsime, vadìnsim",
+					"secondPlural": "vadìnsite, vadìnsit",
+					"thirdPlural": "vadiñs"
+				},
+				"conditional": {
+					"firstSingular": "vadìnčiau",
+					"secondSingular": "vadìntum, vadìntumei",
+					"thirdSingular": "vadìntų",
+					"firstPlural": "vadìntumėme, vadìntumėm, vadìntume",
+					"secondPlural": "vadìntumėte, vadìntumėt",
+					"thirdPlural": "vadìntų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vadìnk, vadìnki",
+					"secondPlural": "vadìnkite, vadìnkit",
+					"firstPlural": "vadìnkime, vadìnkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

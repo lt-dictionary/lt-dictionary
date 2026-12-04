@@ -1,0 +1,93 @@
+{
+	"key": "verb/veikti",
+	"id": "01a1db16-77ca-766b-bc7c-2b27feefb1c9",
+	"pos": "verb",
+	"baseForm": "veĩkti",
+	"plain": "veikti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veikiù",
+					"secondSingular": "veikì",
+					"thirdSingular": "veĩkia",
+					"firstPlural": "veĩkiame, veĩkiam",
+					"secondPlural": "veĩkiate, veĩkiat",
+					"thirdPlural": "veĩkia"
+				},
+				"past": {
+					"firstSingular": "veikiaũ",
+					"secondSingular": "veikeĩ",
+					"thirdSingular": "veĩkė",
+					"firstPlural": "veĩkėme, veĩkėm",
+					"secondPlural": "veĩkėte, veĩkėt",
+					"thirdPlural": "veĩkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "veĩkdavau",
+					"secondSingular": "veĩkdavai",
+					"thirdSingular": "veĩkdavo",
+					"firstPlural": "veĩkdavome, veĩkdavom",
+					"secondPlural": "veĩkdavote, veĩkdavot",
+					"thirdPlural": "veĩkdavo"
+				},
+				"future": {
+					"firstSingular": "veĩksiu",
+					"secondSingular": "veĩksi",
+					"thirdSingular": "veĩks",
+					"firstPlural": "veĩksime, veĩksim",
+					"secondPlural": "veĩksite, veĩksit",
+					"thirdPlural": "veĩks"
+				},
+				"conditional": {
+					"firstSingular": "veĩkčiau",
+					"secondSingular": "veĩktum, veĩktumei",
+					"thirdSingular": "veĩktų",
+					"firstPlural": "veĩktumėme, veĩktumėm, veĩktume",
+					"secondPlural": "veĩktumėte, veĩktumėt",
+					"thirdPlural": "veĩktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "veĩk, veĩki",
+					"secondPlural": "veĩkite, veĩkit",
+					"firstPlural": "veĩkime, veĩkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

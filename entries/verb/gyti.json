@@ -1,0 +1,93 @@
+{
+	"key": "verb/gyti",
+	"id": "01a1db16-77bc-765e-941f-7069869f453f",
+	"pos": "verb",
+	"baseForm": "gýti",
+	"plain": "gyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gýju",
+					"secondSingular": "gýji",
+					"thirdSingular": "gýja",
+					"firstPlural": "gýjame, gýjam",
+					"secondPlural": "gýjate, gýjat",
+					"thirdPlural": "gýja"
+				},
+				"past": {
+					"firstSingular": "gijaũ",
+					"secondSingular": "gijaĩ",
+					"thirdSingular": "gìjo",
+					"firstPlural": "gìjome, gìjom",
+					"secondPlural": "gìjote, gìjot",
+					"thirdPlural": "gìjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gýdavau",
+					"secondSingular": "gýdavai",
+					"thirdSingular": "gýdavo",
+					"firstPlural": "gýdavome, gýdavom",
+					"secondPlural": "gýdavote, gýdavot",
+					"thirdPlural": "gýdavo"
+				},
+				"future": {
+					"firstSingular": "gýsiu",
+					"secondSingular": "gýsi",
+					"thirdSingular": "gỹs",
+					"firstPlural": "gýsime, gýsim",
+					"secondPlural": "gýsite, gýsit",
+					"thirdPlural": "gỹs"
+				},
+				"conditional": {
+					"firstSingular": "gýčiau",
+					"secondSingular": "gýtum, gýtumei",
+					"thirdSingular": "gýtų",
+					"firstPlural": "gýtumėme, gýtumėm, gýtume",
+					"secondPlural": "gýtumėte, gýtumėt",
+					"thirdPlural": "gýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gýk, gýki",
+					"secondPlural": "gýkite, gýkit",
+					"firstPlural": "gýkime, gýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

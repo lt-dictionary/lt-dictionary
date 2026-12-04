@@ -1,0 +1,93 @@
+{
+	"key": "verb/privalgyti",
+	"id": "01a1db16-77b0-7373-8042-efca871a6e3b",
+	"pos": "verb",
+	"baseForm": "priválgyti",
+	"plain": "privalgyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "priválgau",
+					"secondSingular": "priválgai",
+					"thirdSingular": "priválgo",
+					"firstPlural": "priválgome, priválgom",
+					"secondPlural": "priválgote, priválgot",
+					"thirdPlural": "priválgo"
+				},
+				"past": {
+					"firstSingular": "priválgiau",
+					"secondSingular": "priválgei",
+					"thirdSingular": "priválgė",
+					"firstPlural": "priválgėme, priválgėm",
+					"secondPlural": "priválgėte, priválgėt",
+					"thirdPlural": "priválgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "priválgydavau",
+					"secondSingular": "priválgydavai",
+					"thirdSingular": "priválgydavo",
+					"firstPlural": "priválgydavome, priválgydavom",
+					"secondPlural": "priválgydavote, priválgydavot",
+					"thirdPlural": "priválgydavo"
+				},
+				"future": {
+					"firstSingular": "priválgysiu",
+					"secondSingular": "priválgysi",
+					"thirdSingular": "priválgys",
+					"firstPlural": "priválgysime, priválgysim",
+					"secondPlural": "priválgysite, priválgysit",
+					"thirdPlural": "priválgys"
+				},
+				"conditional": {
+					"firstSingular": "priválgyčiau",
+					"secondSingular": "priválgytum, priválgytumei",
+					"thirdSingular": "priválgytų",
+					"firstPlural": "priválgytumėme, priválgytumėm, priválgytume",
+					"secondPlural": "priválgytumėte, priválgytumėt",
+					"thirdPlural": "priválgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "priválgyk, priválgyki",
+					"secondPlural": "priválgykite, priválgykit",
+					"firstPlural": "priválgykime, priválgykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

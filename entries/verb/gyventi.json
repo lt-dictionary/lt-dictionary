@@ -1,0 +1,93 @@
+{
+	"key": "verb/gyventi",
+	"id": "019a7587-a633-78a4-96c9-bca498c02632",
+	"pos": "verb",
+	"baseForm": "gyvénti",
+	"plain": "gyventi",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gyvenù",
+					"secondSingular": "gyvenì",
+					"thirdSingular": "gyvẽna",
+					"firstPlural": "gyvẽname, gyvẽnam",
+					"secondPlural": "gyvẽnate, gyvẽnat",
+					"thirdPlural": "gyvẽna"
+				},
+				"past": {
+					"firstSingular": "gyvenaũ",
+					"secondSingular": "gyvenaĩ",
+					"thirdSingular": "gyvẽno",
+					"firstPlural": "gyvẽnome, gyvẽnom",
+					"secondPlural": "gyvẽnote, gyvẽnot",
+					"thirdPlural": "gyvẽno"
+				},
+				"pastFrequent": {
+					"firstSingular": "gyvéndavau",
+					"secondSingular": "gyvéndavai",
+					"thirdSingular": "gyvéndavo",
+					"firstPlural": "gyvéndavome, gyvéndavom",
+					"secondPlural": "gyvéndavote, gyvéndavot",
+					"thirdPlural": "gyvéndavo"
+				},
+				"future": {
+					"firstSingular": "gyvénsiu",
+					"secondSingular": "gyvénsi",
+					"thirdSingular": "gyveñs",
+					"firstPlural": "gyvénsime, gyvénsim",
+					"secondPlural": "gyvénsite, gyvénsit",
+					"thirdPlural": "gyveñs"
+				},
+				"conditional": {
+					"firstSingular": "gyvénčiau",
+					"secondSingular": "gyvéntum, gyvéntumei",
+					"thirdSingular": "gyvéntų",
+					"firstPlural": "gyvéntumėme, gyvéntumėm, gyvéntume",
+					"secondPlural": "gyvéntumėte, gyvéntumėt",
+					"thirdPlural": "gyvéntų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gyvénk, gyvénki",
+					"secondPlural": "gyvénkite, gyvénkit",
+					"firstPlural": "gyvénkime, gyvénkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

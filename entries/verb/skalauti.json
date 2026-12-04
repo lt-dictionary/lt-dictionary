@@ -1,0 +1,93 @@
+{
+	"key": "verb/skalauti",
+	"id": "01a1db16-77dd-7761-9379-2f0ee2f2e7e4",
+	"pos": "verb",
+	"baseForm": "skaláuti",
+	"plain": "skalauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skaláuju",
+					"secondSingular": "skaláuji",
+					"thirdSingular": "skaláuja",
+					"firstPlural": "skaláujame, skaláujam",
+					"secondPlural": "skaláujate, skaláujat",
+					"thirdPlural": "skaláuja"
+				},
+				"past": {
+					"firstSingular": "skalavaũ",
+					"secondSingular": "skalavaĩ",
+					"thirdSingular": "skalãvo",
+					"firstPlural": "skalãvome, skalãvom",
+					"secondPlural": "skalãvote, skalãvot",
+					"thirdPlural": "skalãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skaláudavau",
+					"secondSingular": "skaláudavai",
+					"thirdSingular": "skaláudavo",
+					"firstPlural": "skaláudavome, skaláudavom",
+					"secondPlural": "skaláudavote, skaláudavot",
+					"thirdPlural": "skaláudavo"
+				},
+				"future": {
+					"firstSingular": "skaláusiu",
+					"secondSingular": "skaláusi",
+					"thirdSingular": "skalaũs",
+					"firstPlural": "skaláusime, skaláusim",
+					"secondPlural": "skaláusite, skaláusit",
+					"thirdPlural": "skalaũs"
+				},
+				"conditional": {
+					"firstSingular": "skaláučiau",
+					"secondSingular": "skaláutum, skaláutumei",
+					"thirdSingular": "skaláutų",
+					"firstPlural": "skaláutumėme, skaláutumėm, skaláutume",
+					"secondPlural": "skaláutumėte, skaláutumėt",
+					"thirdPlural": "skaláutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skaláuk, skaláuki",
+					"secondPlural": "skaláukite, skaláukit",
+					"firstPlural": "skaláukime, skaláukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/persivalgyti",
+	"id": "01a1db16-77e4-703d-b341-c871fd715524",
+	"pos": "verb",
+	"baseForm": "persiválgyti",
+	"plain": "persivalgyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "persiválgau",
+					"secondSingular": "persiválgai",
+					"thirdSingular": "persiválgo",
+					"firstPlural": "persiválgome, persiválgom",
+					"secondPlural": "persiválgote, persiválgot",
+					"thirdPlural": "persiválgo"
+				},
+				"past": {
+					"firstSingular": "persiválgiau",
+					"secondSingular": "persiválgei",
+					"thirdSingular": "persiválgė",
+					"firstPlural": "persiválgėme, persiválgėm",
+					"secondPlural": "persiválgėte, persiválgėt",
+					"thirdPlural": "persiválgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "persiválgydavau",
+					"secondSingular": "persiválgydavai",
+					"thirdSingular": "persiválgydavo",
+					"firstPlural": "persiválgydavome, persiválgydavom",
+					"secondPlural": "persiválgydavote, persiválgydavot",
+					"thirdPlural": "persiválgydavo"
+				},
+				"future": {
+					"firstSingular": "persiválgysiu",
+					"secondSingular": "persiválgysi",
+					"thirdSingular": "persiválgys",
+					"firstPlural": "persiválgysime, persiválgysim",
+					"secondPlural": "persiválgysite, persiválgysit",
+					"thirdPlural": "persiválgys"
+				},
+				"conditional": {
+					"firstSingular": "persiválgyčiau",
+					"secondSingular": "persiválgytum, persiválgytumei",
+					"thirdSingular": "persiválgytų",
+					"firstPlural": "persiválgytumėme, persiválgytumėm, persiválgytume",
+					"secondPlural": "persiválgytumėte, persiválgytumėt",
+					"thirdPlural": "persiválgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "persiválgyk, persiválgyki",
+					"secondPlural": "persiválgykite, persiválgykit",
+					"firstPlural": "persiválgykime, persiválgykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

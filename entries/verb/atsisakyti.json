@@ -1,0 +1,93 @@
+{
+	"key": "verb/atsisakyti",
+	"id": "01a1db16-77e4-703d-b340-d43fb120f4a4",
+	"pos": "verb",
+	"baseForm": "atsisakýti",
+	"plain": "atsisakyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsisakaũ",
+					"secondSingular": "atsisakaĩ",
+					"thirdSingular": "atsisãko",
+					"firstPlural": "atsisãkome, atsisãkom",
+					"secondPlural": "atsisãkote, atsisãkot",
+					"thirdPlural": "atsisãko"
+				},
+				"past": {
+					"firstSingular": "atsisakiaũ",
+					"secondSingular": "atsisakeĩ",
+					"thirdSingular": "atsisãkė",
+					"firstPlural": "atsisãkėme, atsisãkėm",
+					"secondPlural": "atsisãkėte, atsisãkėt",
+					"thirdPlural": "atsisãkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsisakýdavau",
+					"secondSingular": "atsisakýdavai",
+					"thirdSingular": "atsisakýdavo",
+					"firstPlural": "atsisakýdavome, atsisakýdavom",
+					"secondPlural": "atsisakýdavote, atsisakýdavot",
+					"thirdPlural": "atsisakýdavo"
+				},
+				"future": {
+					"firstSingular": "atsisakýsiu",
+					"secondSingular": "atsisakýsi",
+					"thirdSingular": "atsisakỹs",
+					"firstPlural": "atsisakýsime, atsisakýsim",
+					"secondPlural": "atsisakýsite, atsisakýsit",
+					"thirdPlural": "atsisakỹs"
+				},
+				"conditional": {
+					"firstSingular": "atsisakýčiau",
+					"secondSingular": "atsisakýtum, atsisakýtumei",
+					"thirdSingular": "atsisakýtų",
+					"firstPlural": "atsisakýtumėme, atsisakýtumėm, atsisakýtume",
+					"secondPlural": "atsisakýtumėte, atsisakýtumėt",
+					"thirdPlural": "atsisakýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsisakýk, atsisakýki",
+					"secondPlural": "atsisakýkite, atsisakýkit",
+					"firstPlural": "atsisakýkime, atsisakýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

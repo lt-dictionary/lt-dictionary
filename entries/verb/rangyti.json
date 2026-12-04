@@ -1,0 +1,93 @@
+{
+	"key": "verb/rangyti",
+	"id": "01a1db16-77dc-71cb-ae11-8c9a55382e5a",
+	"pos": "verb",
+	"baseForm": "rangýti",
+	"plain": "rangyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rangaũ",
+					"secondSingular": "rangaĩ",
+					"thirdSingular": "rañgo",
+					"firstPlural": "rañgome, rañgom",
+					"secondPlural": "rañgote, rañgot",
+					"thirdPlural": "rañgo"
+				},
+				"past": {
+					"firstSingular": "rangiaũ",
+					"secondSingular": "rangeĩ",
+					"thirdSingular": "rañgė",
+					"firstPlural": "rañgėme, rañgėm",
+					"secondPlural": "rañgėte, rañgėt",
+					"thirdPlural": "rañgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rangýdavau",
+					"secondSingular": "rangýdavai",
+					"thirdSingular": "rangýdavo",
+					"firstPlural": "rangýdavome, rangýdavom",
+					"secondPlural": "rangýdavote, rangýdavot",
+					"thirdPlural": "rangýdavo"
+				},
+				"future": {
+					"firstSingular": "rangýsiu",
+					"secondSingular": "rangýsi",
+					"thirdSingular": "rangỹs",
+					"firstPlural": "rangýsime, rangýsim",
+					"secondPlural": "rangýsite, rangýsit",
+					"thirdPlural": "rangỹs"
+				},
+				"conditional": {
+					"firstSingular": "rangýčiau",
+					"secondSingular": "rangýtum, rangýtumei",
+					"thirdSingular": "rangýtų",
+					"firstPlural": "rangýtumėme, rangýtumėm, rangýtume",
+					"secondPlural": "rangýtumėte, rangýtumėt",
+					"thirdPlural": "rangýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rangýk, rangýki",
+					"secondPlural": "rangýkite, rangýkit",
+					"firstPlural": "rangýkime, rangýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

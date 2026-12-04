@@ -1,0 +1,93 @@
+{
+	"key": "verb/kasti",
+	"id": "01a1db16-77a3-751a-9f43-68648de32bd7",
+	"pos": "verb",
+	"baseForm": "kàsti",
+	"plain": "kasti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kasù",
+					"secondSingular": "kasì",
+					"thirdSingular": "kãsa",
+					"firstPlural": "kãsame, kãsam",
+					"secondPlural": "kãsate, kãsat",
+					"thirdPlural": "kãsa"
+				},
+				"past": {
+					"firstSingular": "kasiaũ",
+					"secondSingular": "kaseĩ",
+					"thirdSingular": "kãsė",
+					"firstPlural": "kãsėme, kãsėm",
+					"secondPlural": "kãsėte, kãsėt",
+					"thirdPlural": "kãsė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kàsdavau",
+					"secondSingular": "kàsdavai",
+					"thirdSingular": "kàsdavo",
+					"firstPlural": "kàsdavome, kàsdavom",
+					"secondPlural": "kàsdavote, kàsdavot",
+					"thirdPlural": "kàsdavo"
+				},
+				"future": {
+					"firstSingular": "kàsiu",
+					"secondSingular": "kàsi",
+					"thirdSingular": "kàs",
+					"firstPlural": "kàsime, kàsim",
+					"secondPlural": "kàsite, kàsit",
+					"thirdPlural": "kàs"
+				},
+				"conditional": {
+					"firstSingular": "kàsčiau",
+					"secondSingular": "kàstum, kàstumei",
+					"thirdSingular": "kàstų",
+					"firstPlural": "kàstumėme, kàstumėm, kàstume",
+					"secondPlural": "kàstumėte, kàstumėt",
+					"thirdPlural": "kàstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kàsk, kàski",
+					"secondPlural": "kàskite, kàskit",
+					"firstPlural": "kàskime, kàskim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

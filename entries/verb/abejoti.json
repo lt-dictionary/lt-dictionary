@@ -1,0 +1,93 @@
+{
+	"key": "verb/abejoti",
+	"id": "01a1db16-77ab-74ec-a03b-d53fe7da2d24",
+	"pos": "verb",
+	"baseForm": "abejóti",
+	"plain": "abejoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "abejóju",
+					"secondSingular": "abejóji",
+					"thirdSingular": "abejója",
+					"firstPlural": "abejójame, abejójam",
+					"secondPlural": "abejójate, abejójat",
+					"thirdPlural": "abejója"
+				},
+				"past": {
+					"firstSingular": "abejójau",
+					"secondSingular": "abejójai",
+					"thirdSingular": "abejójo",
+					"firstPlural": "abejójome, abejójom",
+					"secondPlural": "abejójote, abejójot",
+					"thirdPlural": "abejójo"
+				},
+				"pastFrequent": {
+					"firstSingular": "abejódavau",
+					"secondSingular": "abejódavai",
+					"thirdSingular": "abejódavo",
+					"firstPlural": "abejódavome, abejódavom",
+					"secondPlural": "abejódavote, abejódavot",
+					"thirdPlural": "abejódavo"
+				},
+				"future": {
+					"firstSingular": "abejósiu",
+					"secondSingular": "abejósi",
+					"thirdSingular": "abejõs",
+					"firstPlural": "abejósime, abejósim",
+					"secondPlural": "abejósite, abejósit",
+					"thirdPlural": "abejõs"
+				},
+				"conditional": {
+					"firstSingular": "abejóčiau",
+					"secondSingular": "abejótum, abejótumei",
+					"thirdSingular": "abejótų",
+					"firstPlural": "abejótumėme, abejótumėm, abejótume",
+					"secondPlural": "abejótumėte, abejótumėt",
+					"thirdPlural": "abejótų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "abejók, abejóki",
+					"secondPlural": "abejókite, abejókit",
+					"firstPlural": "abejókime, abejókim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/laizyti",
+	"id": "01a1db16-77ab-74ec-a03b-914384ea65c2",
+	"pos": "verb",
+	"baseForm": "laižýti",
+	"plain": "laižyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laižaũ",
+					"secondSingular": "laižaĩ",
+					"thirdSingular": "laĩžo",
+					"firstPlural": "laĩžome, laĩžom",
+					"secondPlural": "laĩžote, laĩžot",
+					"thirdPlural": "laĩžo"
+				},
+				"past": {
+					"firstSingular": "laižiaũ",
+					"secondSingular": "laižeĩ",
+					"thirdSingular": "laĩžė",
+					"firstPlural": "laĩžėme, laĩžėm",
+					"secondPlural": "laĩžėte, laĩžėt",
+					"thirdPlural": "laĩžė"
+				},
+				"pastFrequent": {
+					"firstSingular": "laižýdavau",
+					"secondSingular": "laižýdavai",
+					"thirdSingular": "laižýdavo",
+					"firstPlural": "laižýdavome, laižýdavom",
+					"secondPlural": "laižýdavote, laižýdavot",
+					"thirdPlural": "laižýdavo"
+				},
+				"future": {
+					"firstSingular": "laižýsiu",
+					"secondSingular": "laižýsi",
+					"thirdSingular": "laižỹs",
+					"firstPlural": "laižýsime, laižýsim",
+					"secondPlural": "laižýsite, laižýsit",
+					"thirdPlural": "laižỹs"
+				},
+				"conditional": {
+					"firstSingular": "laižýčiau",
+					"secondSingular": "laižýtum, laižýtumei",
+					"thirdSingular": "laižýtų",
+					"firstPlural": "laižýtumėme, laižýtumėm, laižýtume",
+					"secondPlural": "laižýtumėte, laižýtumėt",
+					"thirdPlural": "laižýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laižýk, laižýki",
+					"secondPlural": "laižýkite, laižýkit",
+					"firstPlural": "laižýkime, laižýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

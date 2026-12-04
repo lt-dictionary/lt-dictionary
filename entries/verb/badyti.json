@@ -1,0 +1,93 @@
+{
+	"key": "verb/badyti",
+	"id": "01a1db16-77a7-719a-971e-3d8d2d08bddc",
+	"pos": "verb",
+	"baseForm": "badýti",
+	"plain": "badyti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "badaũ",
+					"secondSingular": "badaĩ",
+					"thirdSingular": "bãdo",
+					"firstPlural": "bãdome, bãdom",
+					"secondPlural": "bãdote, bãdot",
+					"thirdPlural": "bãdo"
+				},
+				"past": {
+					"firstSingular": "badžiaũ",
+					"secondSingular": "badeĩ",
+					"thirdSingular": "bãdė",
+					"firstPlural": "bãdėme, bãdėm",
+					"secondPlural": "bãdėte, bãdėt",
+					"thirdPlural": "bãdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "badýdavau",
+					"secondSingular": "badýdavai",
+					"thirdSingular": "badýdavo",
+					"firstPlural": "badýdavome, badýdavom",
+					"secondPlural": "badýdavote, badýdavot",
+					"thirdPlural": "badýdavo"
+				},
+				"future": {
+					"firstSingular": "badýsiu",
+					"secondSingular": "badýsi",
+					"thirdSingular": "badỹs",
+					"firstPlural": "badýsime, badýsim",
+					"secondPlural": "badýsite, badýsit",
+					"thirdPlural": "badỹs"
+				},
+				"conditional": {
+					"firstSingular": "badýčiau",
+					"secondSingular": "badýtum, badýtumei",
+					"thirdSingular": "badýtų",
+					"firstPlural": "badýtumėme, badýtumėm, badýtume",
+					"secondPlural": "badýtumėte, badýtumėt",
+					"thirdPlural": "badýtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "badýk, badýki",
+					"secondPlural": "badýkite, badýkit",
+					"firstPlural": "badýkime, badýkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

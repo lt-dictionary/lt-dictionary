@@ -1,0 +1,93 @@
+{
+	"key": "verb/vakarieniauti",
+	"id": "01a1db16-77db-750a-b96a-5f98022875e9",
+	"pos": "verb",
+	"baseForm": "vakarieniáuti",
+	"plain": "vakarieniauti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vakarieniáuju",
+					"secondSingular": "vakarieniáuji",
+					"thirdSingular": "vakarieniáuja",
+					"firstPlural": "vakarieniáujame, vakarieniáujam",
+					"secondPlural": "vakarieniáujate, vakarieniáujat",
+					"thirdPlural": "vakarieniáuja"
+				},
+				"past": {
+					"firstSingular": "vakarieniavaũ",
+					"secondSingular": "vakarieniavaĩ",
+					"thirdSingular": "vakarieniãvo",
+					"firstPlural": "vakarieniãvome, vakarieniãvom",
+					"secondPlural": "vakarieniãvote, vakarieniãvot",
+					"thirdPlural": "vakarieniãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vakarieniáudavau",
+					"secondSingular": "vakarieniáudavai",
+					"thirdSingular": "vakarieniáudavo",
+					"firstPlural": "vakarieniáudavome, vakarieniáudavom",
+					"secondPlural": "vakarieniáudavote, vakarieniáudavot",
+					"thirdPlural": "vakarieniáudavo"
+				},
+				"future": {
+					"firstSingular": "vakarieniáusiu",
+					"secondSingular": "vakarieniáusi",
+					"thirdSingular": "vakarieniaũs",
+					"firstPlural": "vakarieniáusime, vakarieniáusim",
+					"secondPlural": "vakarieniáusite, vakarieniáusit",
+					"thirdPlural": "vakarieniaũs"
+				},
+				"conditional": {
+					"firstSingular": "vakarieniáučiau",
+					"secondSingular": "vakarieniáutum, vakarieniáutumei",
+					"thirdSingular": "vakarieniáutų",
+					"firstPlural": "vakarieniáutumėme, vakarieniáutumėm, vakarieniáutume",
+					"secondPlural": "vakarieniáutumėte, vakarieniáutumėt",
+					"thirdPlural": "vakarieniáutų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vakarieniáuk, vakarieniáuki",
+					"secondPlural": "vakarieniáukite, vakarieniáukit",
+					"firstPlural": "vakarieniáukime, vakarieniáukim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

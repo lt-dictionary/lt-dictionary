@@ -1,0 +1,93 @@
+{
+	"key": "verb/arti",
+	"id": "01a1db16-779f-741d-b0fd-480b6a8277a1",
+	"pos": "verb",
+	"baseForm": "árti",
+	"plain": "arti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ariù",
+					"secondSingular": "arì",
+					"thirdSingular": "ãria",
+					"firstPlural": "ãriame, ãriam",
+					"secondPlural": "ãriate, ãriat",
+					"thirdPlural": "ãria"
+				},
+				"past": {
+					"firstSingular": "ariaũ",
+					"secondSingular": "areĩ",
+					"thirdSingular": "ãrė",
+					"firstPlural": "ãrėme, ãrėm",
+					"secondPlural": "ãrėte, ãrėt",
+					"thirdPlural": "ãrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "árdavau",
+					"secondSingular": "árdavai",
+					"thirdSingular": "árdavo",
+					"firstPlural": "árdavome, árdavom",
+					"secondPlural": "árdavote, árdavot",
+					"thirdPlural": "árdavo"
+				},
+				"future": {
+					"firstSingular": "ársiu",
+					"secondSingular": "ársi",
+					"thirdSingular": "ar̃s",
+					"firstPlural": "ársime, ársim",
+					"secondPlural": "ársite, ársit",
+					"thirdPlural": "ar̃s"
+				},
+				"conditional": {
+					"firstSingular": "árčiau",
+					"secondSingular": "ártum, ártumei",
+					"thirdSingular": "ártų",
+					"firstPlural": "ártumėme, ártumėm, ártume",
+					"secondPlural": "ártumėte, ártumėt",
+					"thirdPlural": "ártų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "árk, árki",
+					"secondPlural": "árkite, árkit",
+					"firstPlural": "árkime, árkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

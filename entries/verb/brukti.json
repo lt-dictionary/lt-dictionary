@@ -1,0 +1,93 @@
+{
+	"key": "verb/brukti",
+	"id": "01a1db16-77bd-725a-b853-c1248b302163",
+	"pos": "verb",
+	"baseForm": "brùkti",
+	"plain": "brukti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "brukù",
+					"secondSingular": "brukì",
+					"thirdSingular": "brùka",
+					"firstPlural": "brùkame, brùkam",
+					"secondPlural": "brùkate, brùkat",
+					"thirdPlural": "brùka"
+				},
+				"past": {
+					"firstSingular": "brukaũ",
+					"secondSingular": "brukaĩ",
+					"thirdSingular": "brùko",
+					"firstPlural": "brùkome, brùkom",
+					"secondPlural": "brùkote, brùkot",
+					"thirdPlural": "brùko"
+				},
+				"pastFrequent": {
+					"firstSingular": "brùkdavau",
+					"secondSingular": "brùkdavai",
+					"thirdSingular": "brùkdavo",
+					"firstPlural": "brùkdavome, brùkdavom",
+					"secondPlural": "brùkdavote, brùkdavot",
+					"thirdPlural": "brùkdavo"
+				},
+				"future": {
+					"firstSingular": "brùksiu",
+					"secondSingular": "brùksi",
+					"thirdSingular": "brùks",
+					"firstPlural": "brùksime, brùksim",
+					"secondPlural": "brùksite, brùksit",
+					"thirdPlural": "brùks"
+				},
+				"conditional": {
+					"firstSingular": "brùkčiau",
+					"secondSingular": "brùktum, brùktumei",
+					"thirdSingular": "brùktų",
+					"firstPlural": "brùktumėme, brùktumėm, brùktume",
+					"secondPlural": "brùktumėte, brùktumėt",
+					"thirdPlural": "brùktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brùk, brùki",
+					"secondPlural": "brùkite, brùkit",
+					"firstPlural": "brùkime, brùkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/klijuoti",
+	"id": "01a1db16-77de-749f-8743-7e2d59a9aa61",
+	"pos": "verb",
+	"baseForm": "klijúoti",
+	"plain": "klijuoti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klijúoju",
+					"secondSingular": "klijúoji",
+					"thirdSingular": "klijúoja",
+					"firstPlural": "klijúojame, klijúojam",
+					"secondPlural": "klijúojate, klijúojat",
+					"thirdPlural": "klijúoja"
+				},
+				"past": {
+					"firstSingular": "klijavaũ",
+					"secondSingular": "klijavaĩ",
+					"thirdSingular": "klijãvo",
+					"firstPlural": "klijãvome, klijãvom",
+					"secondPlural": "klijãvote, klijãvot",
+					"thirdPlural": "klijãvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klijúodavau",
+					"secondSingular": "klijúodavai",
+					"thirdSingular": "klijúodavo",
+					"firstPlural": "klijúodavome, klijúodavom",
+					"secondPlural": "klijúodavote, klijúodavot",
+					"thirdPlural": "klijúodavo"
+				},
+				"future": {
+					"firstSingular": "klijúosiu",
+					"secondSingular": "klijúosi",
+					"thirdSingular": "klijuõs",
+					"firstPlural": "klijúosime, klijúosim",
+					"secondPlural": "klijúosite, klijúosit",
+					"thirdPlural": "klijuõs"
+				},
+				"conditional": {
+					"firstSingular": "klijúočiau",
+					"secondSingular": "klijúotum, klijúotumei",
+					"thirdSingular": "klijúotų",
+					"firstPlural": "klijúotumėme, klijúotumėm, klijúotume",
+					"secondPlural": "klijúotumėte, klijúotumėt",
+					"thirdPlural": "klijúotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klijúok, klijúoki",
+					"secondPlural": "klijúokite, klijúokit",
+					"firstPlural": "klijúokime, klijúokim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

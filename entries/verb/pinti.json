@@ -1,0 +1,93 @@
+{
+	"key": "verb/pinti",
+	"id": "01a1db16-77a4-736b-a86e-8bbe14490232",
+	"pos": "verb",
+	"baseForm": "piñti",
+	"plain": "pinti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pinù",
+					"secondSingular": "pinì",
+					"thirdSingular": "pìna",
+					"firstPlural": "pìname, pìnam",
+					"secondPlural": "pìnate, pìnat",
+					"thirdPlural": "pìna"
+				},
+				"past": {
+					"firstSingular": "pýniau",
+					"secondSingular": "pýnei",
+					"thirdSingular": "pýnė",
+					"firstPlural": "pýnėme, pýnėm",
+					"secondPlural": "pýnėte, pýnėt",
+					"thirdPlural": "pýnė"
+				},
+				"pastFrequent": {
+					"firstSingular": "piñdavau",
+					"secondSingular": "piñdavai",
+					"thirdSingular": "piñdavo",
+					"firstPlural": "piñdavome, piñdavom",
+					"secondPlural": "piñdavote, piñdavot",
+					"thirdPlural": "piñdavo"
+				},
+				"future": {
+					"firstSingular": "piñsiu",
+					"secondSingular": "piñsi",
+					"thirdSingular": "piñs",
+					"firstPlural": "piñsime, piñsim",
+					"secondPlural": "piñsite, piñsit",
+					"thirdPlural": "piñs"
+				},
+				"conditional": {
+					"firstSingular": "piñčiau",
+					"secondSingular": "piñtum, piñtumei",
+					"thirdSingular": "piñtų",
+					"firstPlural": "piñtumėme, piñtumėm, piñtume",
+					"secondPlural": "piñtumėte, piñtumėt",
+					"thirdPlural": "piñtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "piñk, piñki",
+					"secondPlural": "piñkite, piñkit",
+					"firstPlural": "piñkime, piñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

@@ -1,0 +1,93 @@
+{
+	"key": "verb/dingti",
+	"id": "01a1db16-77be-757a-9b13-1bbc11e655d4",
+	"pos": "verb",
+	"baseForm": "diñgti",
+	"plain": "dingti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dingstù",
+					"secondSingular": "dingstì",
+					"thirdSingular": "diñgsta",
+					"firstPlural": "diñgstame, diñgstam",
+					"secondPlural": "diñgstate, diñgstat",
+					"thirdPlural": "diñgsta"
+				},
+				"past": {
+					"firstSingular": "dingaũ",
+					"secondSingular": "dingaĩ",
+					"thirdSingular": "diñgo",
+					"firstPlural": "diñgome, diñgom",
+					"secondPlural": "diñgote, diñgot",
+					"thirdPlural": "diñgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "diñgdavau",
+					"secondSingular": "diñgdavai",
+					"thirdSingular": "diñgdavo",
+					"firstPlural": "diñgdavome, diñgdavom",
+					"secondPlural": "diñgdavote, diñgdavot",
+					"thirdPlural": "diñgdavo"
+				},
+				"future": {
+					"firstSingular": "diñgsiu",
+					"secondSingular": "diñgsi",
+					"thirdSingular": "diñgs",
+					"firstPlural": "diñgsime, diñgsim",
+					"secondPlural": "diñgsite, diñgsit",
+					"thirdPlural": "diñgs"
+				},
+				"conditional": {
+					"firstSingular": "diñgčiau",
+					"secondSingular": "diñgtum, diñgtumei",
+					"thirdSingular": "diñgtų",
+					"firstPlural": "diñgtumėme, diñgtumėm, diñgtume",
+					"secondPlural": "diñgtumėte, diñgtumėt",
+					"thirdPlural": "diñgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "diñk, diñki",
+					"secondPlural": "diñkite, diñkit",
+					"firstPlural": "diñkime, diñkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

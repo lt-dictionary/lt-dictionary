@@ -1,0 +1,93 @@
+{
+	"key": "verb/snigti",
+	"id": "01a1db16-77c6-74a8-9c31-5fede49349c0",
+	"pos": "verb",
+	"baseForm": "snìgti",
+	"plain": "snigti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sningù",
+					"secondSingular": "sningì",
+					"thirdSingular": "sniñga",
+					"firstPlural": "sniñgame, sniñgam",
+					"secondPlural": "sniñgate, sniñgat",
+					"thirdPlural": "sniñga"
+				},
+				"past": {
+					"firstSingular": "snigaũ",
+					"secondSingular": "snigaĩ",
+					"thirdSingular": "snìgo",
+					"firstPlural": "snìgome, snìgom",
+					"secondPlural": "snìgote, snìgot",
+					"thirdPlural": "snìgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "snìgdavau",
+					"secondSingular": "snìgdavai",
+					"thirdSingular": "snìgdavo",
+					"firstPlural": "snìgdavome, snìgdavom",
+					"secondPlural": "snìgdavote, snìgdavot",
+					"thirdPlural": "snìgdavo"
+				},
+				"future": {
+					"firstSingular": "snìgsiu",
+					"secondSingular": "snìgsi",
+					"thirdSingular": "snìgs",
+					"firstPlural": "snìgsime, snìgsim",
+					"secondPlural": "snìgsite, snìgsit",
+					"thirdPlural": "snìgs"
+				},
+				"conditional": {
+					"firstSingular": "snìgčiau",
+					"secondSingular": "snìgtum, snìgtumei",
+					"thirdSingular": "snìgtų",
+					"firstPlural": "snìgtumėme, snìgtumėm, snìgtume",
+					"secondPlural": "snìgtumėte, snìgtumėt",
+					"thirdPlural": "snìgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "snìk, snìki",
+					"secondPlural": "snìkite, snìkit",
+					"firstPlural": "snìkime, snìkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}

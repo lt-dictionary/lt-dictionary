@@ -1,0 +1,93 @@
+{
+	"key": "verb/nykti",
+	"id": "01a1db16-77dc-71cb-ae11-29c38b5b1d91",
+	"pos": "verb",
+	"baseForm": "nỹkti",
+	"plain": "nykti",
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nykstù",
+					"secondSingular": "nykstì",
+					"thirdSingular": "nỹksta",
+					"firstPlural": "nỹkstame, nỹkstam",
+					"secondPlural": "nỹkstate, nỹkstat",
+					"thirdPlural": "nỹksta"
+				},
+				"past": {
+					"firstSingular": "nykaũ",
+					"secondSingular": "nykaĩ",
+					"thirdSingular": "nỹko",
+					"firstPlural": "nỹkome, nỹkom",
+					"secondPlural": "nỹkote, nỹkot",
+					"thirdPlural": "nỹko"
+				},
+				"pastFrequent": {
+					"firstSingular": "nỹkdavau",
+					"secondSingular": "nỹkdavai",
+					"thirdSingular": "nỹkdavo",
+					"firstPlural": "nỹkdavome, nỹkdavom",
+					"secondPlural": "nỹkdavote, nỹkdavot",
+					"thirdPlural": "nỹkdavo"
+				},
+				"future": {
+					"firstSingular": "nỹksiu",
+					"secondSingular": "nỹksi",
+					"thirdSingular": "nỹks",
+					"firstPlural": "nỹksime, nỹksim",
+					"secondPlural": "nỹksite, nỹksit",
+					"thirdPlural": "nỹks"
+				},
+				"conditional": {
+					"firstSingular": "nỹkčiau",
+					"secondSingular": "nỹktum, nỹktumei",
+					"thirdSingular": "nỹktų",
+					"firstPlural": "nỹktumėme, nỹktumėm, nỹktume",
+					"secondPlural": "nỹktumėte, nỹktumėt",
+					"thirdPlural": "nỹktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nỹk, nỹki",
+					"secondPlural": "nỹkite, nỹkit",
+					"firstPlural": "nỹkime, nỹkim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": []
+}
