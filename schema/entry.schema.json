@@ -78,7 +78,7 @@
 				"additionalProperties": false
 			}
 		},
-		"translations": { "$ref": "#/$defs/translationLists", "description": "Not in the current release." },
+		"translations": { "$ref": "#/$defs/translationLists", "description": "Translations by language code, each a list of texts." },
 		"senses": {
 			"type": "array",
 			"description": "Not in the current release.",
