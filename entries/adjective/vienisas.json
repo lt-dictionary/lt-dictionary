@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "víenišas",
 	"plain": "vienišas",
+	"stressedForms": [
+		"víenišas"
+	],
+	"plainForms": [
+		"vienišas",
+		"vieniši",
+		"vieniša",
+		"vienišos",
+		"vienišo",
+		"vienišų",
+		"vienišam",
+		"vienišiems",
+		"vienišai",
+		"vienišoms",
+		"vienišą",
+		"vienišus",
+		"vienišu",
+		"vienišais",
+		"vienišomis",
+		"vienišame",
+		"vienišuose",
+		"vienišoje",
+		"vienišose",
+		"vienišasis",
+		"vienišieji",
+		"vienišoji",
+		"vienišosios",
+		"vienišojo",
+		"vienišųjų",
+		"vienišajam",
+		"vienišiesiems",
+		"vienišajai",
+		"vienišosioms",
+		"vienišąjį",
+		"vienišuosius",
+		"vienišąją",
+		"vienišąsias",
+		"vienišuoju",
+		"vienišaisiais",
+		"vienišąja",
+		"vienišosiomis",
+		"vienišajame",
+		"vienišuosiuose",
+		"vienišojoje",
+		"vienišosiose",
+		"vienišesnis",
+		"vienišesni",
+		"vienišesnė",
+		"vienišesnės",
+		"vienišesnio",
+		"vienišesnių",
+		"vienišesniam",
+		"vienišesniems",
+		"vienišesnei",
+		"vienišesnėms",
+		"vienišesnį",
+		"vienišesnius",
+		"vienišesnę",
+		"vienišesnes",
+		"vienišesniu",
+		"vienišesniais",
+		"vienišesne",
+		"vienišesnėmis",
+		"vienišesniame",
+		"vienišesniuose",
+		"vienišesnėje",
+		"vienišesnėse",
+		"vienišiausias",
+		"vienišiausi",
+		"vienišiausia",
+		"vienišiausios",
+		"vienišiausio",
+		"vienišiausių",
+		"vienišiausiam",
+		"vienišiausiems",
+		"vienišiausiai",
+		"vienišiausioms",
+		"vienišiausią",
+		"vienišiausius",
+		"vienišiausiu",
+		"vienišiausiais",
+		"vienišiausiomis",
+		"vienišiausiame",
+		"vienišiausiuose",
+		"vienišiausioje",
+		"vienišiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "vienišiáusiomis",
 					"locative": "vienišiáusiose",
 					"vocative": "vienišiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienišas",
+					"genitive": "vienišo",
+					"dative": "vienišam",
+					"accusative": "vienišą",
+					"instrumental": "vienišu",
+					"locative": "vienišame",
+					"vocative": "vienišas"
+				},
+				"masculine.plural": {
+					"nominative": "vieniši",
+					"genitive": "vienišų",
+					"dative": "vienišiems",
+					"accusative": "vienišus",
+					"instrumental": "vienišais",
+					"locative": "vienišuose",
+					"vocative": "vieniši"
+				},
+				"feminine.singular": {
+					"nominative": "vieniša",
+					"genitive": "vienišos",
+					"dative": "vienišai",
+					"accusative": "vienišą",
+					"instrumental": "vieniša",
+					"locative": "vienišoje",
+					"vocative": "vieniša"
+				},
+				"feminine.plural": {
+					"nominative": "vienišos",
+					"genitive": "vienišų",
+					"dative": "vienišoms",
+					"accusative": "vienišas",
+					"instrumental": "vienišomis",
+					"locative": "vienišose",
+					"vocative": "vienišos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienišasis",
+					"genitive": "vienišojo",
+					"dative": "vienišajam",
+					"accusative": "vienišąjį",
+					"instrumental": "vienišuoju",
+					"locative": "vienišajame",
+					"vocative": "vienišasis"
+				},
+				"masculine.plural": {
+					"nominative": "vienišieji",
+					"genitive": "vienišųjų",
+					"dative": "vienišiesiems",
+					"accusative": "vienišuosius",
+					"instrumental": "vienišaisiais",
+					"locative": "vienišuosiuose",
+					"vocative": "vienišieji"
+				},
+				"feminine.singular": {
+					"nominative": "vienišoji",
+					"genitive": "vienišosios",
+					"dative": "vienišajai",
+					"accusative": "vienišąją",
+					"instrumental": "vienišąja",
+					"locative": "vienišojoje",
+					"vocative": "vienišoji"
+				},
+				"feminine.plural": {
+					"nominative": "vienišosios",
+					"genitive": "vienišųjų",
+					"dative": "vienišosioms",
+					"accusative": "vienišąsias",
+					"instrumental": "vienišosiomis",
+					"locative": "vienišosiose",
+					"vocative": "vienišosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vienišesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienišesnis",
+					"genitive": "vienišesnio",
+					"dative": "vienišesniam",
+					"accusative": "vienišesnį",
+					"instrumental": "vienišesniu",
+					"locative": "vienišesniame",
+					"vocative": "vienišesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vienišesni",
+					"genitive": "vienišesnių",
+					"dative": "vienišesniems",
+					"accusative": "vienišesnius",
+					"instrumental": "vienišesniais",
+					"locative": "vienišesniuose",
+					"vocative": "vienišesni"
+				},
+				"feminine.singular": {
+					"nominative": "vienišesnė",
+					"genitive": "vienišesnės",
+					"dative": "vienišesnei",
+					"accusative": "vienišesnę",
+					"instrumental": "vienišesne",
+					"locative": "vienišesnėje",
+					"vocative": "vienišesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vienišesnės",
+					"genitive": "vienišesnių",
+					"dative": "vienišesnėms",
+					"accusative": "vienišesnes",
+					"instrumental": "vienišesnėmis",
+					"locative": "vienišesnėse",
+					"vocative": "vienišesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vienišiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienišiausias",
+					"genitive": "vienišiausio",
+					"dative": "vienišiausiam",
+					"accusative": "vienišiausią",
+					"instrumental": "vienišiausiu",
+					"locative": "vienišiausiame",
+					"vocative": "vienišiausias"
+				},
+				"masculine.plural": {
+					"nominative": "vienišiausi",
+					"genitive": "vienišiausių",
+					"dative": "vienišiausiems",
+					"accusative": "vienišiausius",
+					"instrumental": "vienišiausiais",
+					"locative": "vienišiausiuose",
+					"vocative": "vienišiausi"
+				},
+				"feminine.singular": {
+					"nominative": "vienišiausia",
+					"genitive": "vienišiausios",
+					"dative": "vienišiausiai",
+					"accusative": "vienišiausią",
+					"instrumental": "vienišiausia",
+					"locative": "vienišiausioje",
+					"vocative": "vienišiausia"
+				},
+				"feminine.plural": {
+					"nominative": "vienišiausios",
+					"genitive": "vienišiausių",
+					"dative": "vienišiausioms",
+					"accusative": "vienišiausias",
+					"instrumental": "vienišiausiomis",
+					"locative": "vienišiausiose",
+					"vocative": "vienišiausios"
 				}
 			}
 		}

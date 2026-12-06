@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "klaidiñti",
 	"plain": "klaidinti",
+	"stressedForms": [
+		"klaidiñti"
+	],
+	"plainForms": [
+		"klaidinti",
+		"klaidinu",
+		"klaidinau",
+		"klaidindavau",
+		"klaidinsiu",
+		"klaidinčiau",
+		"klaidini",
+		"klaidinai",
+		"klaidindavai",
+		"klaidinsi",
+		"klaidintum",
+		"klaidintumei",
+		"klaidina",
+		"klaidino",
+		"klaidindavo",
+		"klaidins",
+		"klaidintų",
+		"klaidiname",
+		"klaidinam",
+		"klaidinome",
+		"klaidinom",
+		"klaidindavome",
+		"klaidindavom",
+		"klaidinsime",
+		"klaidinsim",
+		"klaidintumėme",
+		"klaidintumėm",
+		"klaidintume",
+		"klaidinate",
+		"klaidinat",
+		"klaidinote",
+		"klaidinot",
+		"klaidindavote",
+		"klaidindavot",
+		"klaidinsite",
+		"klaidinsit",
+		"klaidintumėte",
+		"klaidintumėt",
+		"klaidink",
+		"klaidinki",
+		"klaidinkime",
+		"klaidinkim",
+		"klaidinkite",
+		"klaidinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "klaidiñk, klaidiñki",
 					"secondPlural": "klaidiñkite, klaidiñkit",
 					"firstPlural": "klaidiñkime, klaidiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klaidinu",
+					"secondSingular": "klaidini",
+					"thirdSingular": "klaidina",
+					"firstPlural": "klaidiname, klaidinam",
+					"secondPlural": "klaidinate, klaidinat",
+					"thirdPlural": "klaidina"
+				},
+				"past": {
+					"firstSingular": "klaidinau",
+					"secondSingular": "klaidinai",
+					"thirdSingular": "klaidino",
+					"firstPlural": "klaidinome, klaidinom",
+					"secondPlural": "klaidinote, klaidinot",
+					"thirdPlural": "klaidino"
+				},
+				"pastFrequent": {
+					"firstSingular": "klaidindavau",
+					"secondSingular": "klaidindavai",
+					"thirdSingular": "klaidindavo",
+					"firstPlural": "klaidindavome, klaidindavom",
+					"secondPlural": "klaidindavote, klaidindavot",
+					"thirdPlural": "klaidindavo"
+				},
+				"future": {
+					"firstSingular": "klaidinsiu",
+					"secondSingular": "klaidinsi",
+					"thirdSingular": "klaidins",
+					"firstPlural": "klaidinsime, klaidinsim",
+					"secondPlural": "klaidinsite, klaidinsit",
+					"thirdPlural": "klaidins"
+				},
+				"conditional": {
+					"firstSingular": "klaidinčiau",
+					"secondSingular": "klaidintum, klaidintumei",
+					"thirdSingular": "klaidintų",
+					"firstPlural": "klaidintumėme, klaidintumėm, klaidintume",
+					"secondPlural": "klaidintumėte, klaidintumėt",
+					"thirdPlural": "klaidintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klaidink, klaidinki",
+					"secondPlural": "klaidinkite, klaidinkit",
+					"firstPlural": "klaidinkime, klaidinkim"
 				}
 			}
 		}

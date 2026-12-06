@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "luõmas",
 	"plain": "luomas",
+	"stressedForms": [
+		"luõmas"
+	],
+	"plainForms": [
+		"luomas",
+		"luomai",
+		"luomo",
+		"luomų",
+		"luomui",
+		"luomams",
+		"luomą",
+		"luomus",
+		"luomu",
+		"luomais",
+		"luome",
+		"luomuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "luõmais",
 					"locative": "luõmuose",
 					"vocative": "luõmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "luomas",
+					"genitive": "luomo",
+					"dative": "luomui",
+					"accusative": "luomą",
+					"instrumental": "luomu",
+					"locative": "luome",
+					"vocative": "luome"
+				},
+				"plural": {
+					"nominative": "luomai",
+					"genitive": "luomų",
+					"dative": "luomams",
+					"accusative": "luomus",
+					"instrumental": "luomais",
+					"locative": "luomuose",
+					"vocative": "luomai"
 				}
 			}
 		}

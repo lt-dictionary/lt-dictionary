@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "į́sakymas",
 	"plain": "įsakymas",
+	"stressedForms": [
+		"į́sakymas"
+	],
+	"plainForms": [
+		"įsakymas",
+		"įsakymai",
+		"įsakymo",
+		"įsakymų",
+		"įsakymui",
+		"įsakymams",
+		"įsakymą",
+		"įsakymus",
+		"įsakymu",
+		"įsakymais",
+		"įsakyme",
+		"įsakymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "į́sakymais",
 					"locative": "į́sakymuose",
 					"vocative": "į́sakymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "įsakymas",
+					"genitive": "įsakymo",
+					"dative": "įsakymui",
+					"accusative": "įsakymą",
+					"instrumental": "įsakymu",
+					"locative": "įsakyme",
+					"vocative": "įsakyme"
+				},
+				"plural": {
+					"nominative": "įsakymai",
+					"genitive": "įsakymų",
+					"dative": "įsakymams",
+					"accusative": "įsakymus",
+					"instrumental": "įsakymais",
+					"locative": "įsakymuose",
+					"vocative": "įsakymai"
 				}
 			}
 		}

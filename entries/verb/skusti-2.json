@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skų̃sti",
 	"plain": "skųsti",
+	"stressedForms": [
+		"skų̃sti"
+	],
+	"plainForms": [
+		"skųsti",
+		"skundžiu",
+		"skundžiau",
+		"skųsdavau",
+		"skųsiu",
+		"skųsčiau",
+		"skundi",
+		"skundei",
+		"skųsdavai",
+		"skųsi",
+		"skųstum",
+		"skųstumei",
+		"skundžia",
+		"skundė",
+		"skųsdavo",
+		"skųs",
+		"skųstų",
+		"skundžiame",
+		"skundžiam",
+		"skundėme",
+		"skundėm",
+		"skųsdavome",
+		"skųsdavom",
+		"skųsime",
+		"skųsim",
+		"skųstumėme",
+		"skųstumėm",
+		"skųstume",
+		"skundžiate",
+		"skundžiat",
+		"skundėte",
+		"skundėt",
+		"skųsdavote",
+		"skųsdavot",
+		"skųsite",
+		"skųsit",
+		"skųstumėte",
+		"skųstumėt",
+		"skųsk",
+		"skųski",
+		"skųskime",
+		"skųskim",
+		"skųskite",
+		"skųskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skų̃sk, skų̃ski",
 					"secondPlural": "skų̃skite, skų̃skit",
 					"firstPlural": "skų̃skime, skų̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skundžiu",
+					"secondSingular": "skundi",
+					"thirdSingular": "skundžia",
+					"firstPlural": "skundžiame, skundžiam",
+					"secondPlural": "skundžiate, skundžiat",
+					"thirdPlural": "skundžia"
+				},
+				"past": {
+					"firstSingular": "skundžiau",
+					"secondSingular": "skundei",
+					"thirdSingular": "skundė",
+					"firstPlural": "skundėme, skundėm",
+					"secondPlural": "skundėte, skundėt",
+					"thirdPlural": "skundė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skųsdavau",
+					"secondSingular": "skųsdavai",
+					"thirdSingular": "skųsdavo",
+					"firstPlural": "skųsdavome, skųsdavom",
+					"secondPlural": "skųsdavote, skųsdavot",
+					"thirdPlural": "skųsdavo"
+				},
+				"future": {
+					"firstSingular": "skųsiu",
+					"secondSingular": "skųsi",
+					"thirdSingular": "skųs",
+					"firstPlural": "skųsime, skųsim",
+					"secondPlural": "skųsite, skųsit",
+					"thirdPlural": "skųs"
+				},
+				"conditional": {
+					"firstSingular": "skųsčiau",
+					"secondSingular": "skųstum, skųstumei",
+					"thirdSingular": "skųstų",
+					"firstPlural": "skųstumėme, skųstumėm, skųstume",
+					"secondPlural": "skųstumėte, skųstumėt",
+					"thirdPlural": "skųstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skųsk, skųski",
+					"secondPlural": "skųskite, skųskit",
+					"firstPlural": "skųskime, skųskim"
 				}
 			}
 		}

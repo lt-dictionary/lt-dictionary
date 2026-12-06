@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "lygmuõ",
 	"plain": "lygmuo",
+	"stressedForms": [
+		"lygmuõ"
+	],
+	"plainForms": [
+		"lygmuo",
+		"lygmenys",
+		"lygmens",
+		"lygmenų",
+		"lygmeniui",
+		"lygmenims",
+		"lygmenį",
+		"lygmenis",
+		"lygmeniu",
+		"lygmenimis",
+		"lygmenyje",
+		"lygmenyse",
+		"lygmenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "lygmenimìs",
 					"locative": "lygmenysè",
 					"vocative": "lỹgmenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lygmuo",
+					"genitive": "lygmens",
+					"dative": "lygmeniui",
+					"accusative": "lygmenį",
+					"instrumental": "lygmeniu",
+					"locative": "lygmenyje",
+					"vocative": "lygmenie"
+				},
+				"plural": {
+					"nominative": "lygmenys",
+					"genitive": "lygmenų",
+					"dative": "lygmenims",
+					"accusative": "lygmenis",
+					"instrumental": "lygmenimis",
+					"locative": "lygmenyse",
+					"vocative": "lygmenys"
 				}
 			}
 		}

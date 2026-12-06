@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bur̃ti",
 	"plain": "burti",
+	"stressedForms": [
+		"bur̃ti"
+	],
+	"plainForms": [
+		"burti",
+		"buriu",
+		"buriau",
+		"burdavau",
+		"bursiu",
+		"burčiau",
+		"buri",
+		"burei",
+		"burdavai",
+		"bursi",
+		"burtum",
+		"burtumei",
+		"buria",
+		"burė",
+		"burdavo",
+		"burs",
+		"burtų",
+		"buriame",
+		"buriam",
+		"burėme",
+		"burėm",
+		"burdavome",
+		"burdavom",
+		"bursime",
+		"bursim",
+		"burtumėme",
+		"burtumėm",
+		"burtume",
+		"buriate",
+		"buriat",
+		"burėte",
+		"burėt",
+		"burdavote",
+		"burdavot",
+		"bursite",
+		"bursit",
+		"burtumėte",
+		"burtumėt",
+		"burk",
+		"burki",
+		"burkime",
+		"burkim",
+		"burkite",
+		"burkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bur̃k, bur̃ki",
 					"secondPlural": "bur̃kite, bur̃kit",
 					"firstPlural": "bur̃kime, bur̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "buriu",
+					"secondSingular": "buri",
+					"thirdSingular": "buria",
+					"firstPlural": "buriame, buriam",
+					"secondPlural": "buriate, buriat",
+					"thirdPlural": "buria"
+				},
+				"past": {
+					"firstSingular": "buriau",
+					"secondSingular": "burei",
+					"thirdSingular": "burė",
+					"firstPlural": "burėme, burėm",
+					"secondPlural": "burėte, burėt",
+					"thirdPlural": "burė"
+				},
+				"pastFrequent": {
+					"firstSingular": "burdavau",
+					"secondSingular": "burdavai",
+					"thirdSingular": "burdavo",
+					"firstPlural": "burdavome, burdavom",
+					"secondPlural": "burdavote, burdavot",
+					"thirdPlural": "burdavo"
+				},
+				"future": {
+					"firstSingular": "bursiu",
+					"secondSingular": "bursi",
+					"thirdSingular": "burs",
+					"firstPlural": "bursime, bursim",
+					"secondPlural": "bursite, bursit",
+					"thirdPlural": "burs"
+				},
+				"conditional": {
+					"firstSingular": "burčiau",
+					"secondSingular": "burtum, burtumei",
+					"thirdSingular": "burtų",
+					"firstPlural": "burtumėme, burtumėm, burtume",
+					"secondPlural": "burtumėte, burtumėt",
+					"thirdPlural": "burtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "burk, burki",
+					"secondPlural": "burkite, burkit",
+					"firstPlural": "burkime, burkim"
 				}
 			}
 		}

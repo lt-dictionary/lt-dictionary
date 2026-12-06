@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvìtas",
 	"plain": "kvitas",
+	"stressedForms": [
+		"kvìtas"
+	],
+	"plainForms": [
+		"kvitas",
+		"kvitai",
+		"kvito",
+		"kvitų",
+		"kvitui",
+		"kvitams",
+		"kvitą",
+		"kvitus",
+		"kvitu",
+		"kvitais",
+		"kvite",
+		"kvituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvìtais",
 					"locative": "kvìtuose",
 					"vocative": "kvìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvitas",
+					"genitive": "kvito",
+					"dative": "kvitui",
+					"accusative": "kvitą",
+					"instrumental": "kvitu",
+					"locative": "kvite",
+					"vocative": "kvite"
+				},
+				"plural": {
+					"nominative": "kvitai",
+					"genitive": "kvitų",
+					"dative": "kvitams",
+					"accusative": "kvitus",
+					"instrumental": "kvitais",
+					"locative": "kvituose",
+					"vocative": "kvitai"
 				}
 			}
 		}

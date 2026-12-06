@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "sibórgis",
 	"plain": "siborgis",
+	"stressedForms": [
+		"sibórgis"
+	],
+	"plainForms": [
+		"siborgis",
+		"siborgiai",
+		"siborgio",
+		"siborgių",
+		"siborgiui",
+		"siborgiams",
+		"siborgį",
+		"siborgius",
+		"siborgiu",
+		"siborgiais",
+		"siborgyje",
+		"siborgiuose",
+		"siborgi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "sibórgiais",
 					"locative": "sibórgiuose",
 					"vocative": "sibórgiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "siborgis",
+					"genitive": "siborgio",
+					"dative": "siborgiui",
+					"accusative": "siborgį",
+					"instrumental": "siborgiu",
+					"locative": "siborgyje",
+					"vocative": "siborgi"
+				},
+				"plural": {
+					"nominative": "siborgiai",
+					"genitive": "siborgių",
+					"dative": "siborgiams",
+					"accusative": "siborgius",
+					"instrumental": "siborgiais",
+					"locative": "siborgiuose",
+					"vocative": "siborgiai"
 				}
 			}
 		}

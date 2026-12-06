@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "graĩkas",
 	"plain": "graikas",
+	"stressedForms": [
+		"graĩkas"
+	],
+	"plainForms": [
+		"graikas",
+		"graikai",
+		"graiko",
+		"graikų",
+		"graikui",
+		"graikams",
+		"graiką",
+		"graikus",
+		"graiku",
+		"graikais",
+		"graike",
+		"graikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "graikaĩs",
 					"locative": "graikuosè",
 					"vocative": "graikaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "graikas",
+					"genitive": "graiko",
+					"dative": "graikui",
+					"accusative": "graiką",
+					"instrumental": "graiku",
+					"locative": "graike",
+					"vocative": "graike"
+				},
+				"plural": {
+					"nominative": "graikai",
+					"genitive": "graikų",
+					"dative": "graikams",
+					"accusative": "graikus",
+					"instrumental": "graikais",
+					"locative": "graikuose",
+					"vocative": "graikai"
 				}
 			}
 		}

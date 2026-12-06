@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "avíena",
 	"plain": "aviena",
+	"stressedForms": [
+		"avíena"
+	],
+	"plainForms": [
+		"aviena",
+		"avienos",
+		"avienų",
+		"avienai",
+		"avienoms",
+		"avieną",
+		"avienas",
+		"avienomis",
+		"avienoje",
+		"avienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "avíenomis",
 					"locative": "avíenose",
 					"vocative": "avíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aviena",
+					"genitive": "avienos",
+					"dative": "avienai",
+					"accusative": "avieną",
+					"instrumental": "aviena",
+					"locative": "avienoje",
+					"vocative": "aviena"
+				},
+				"plural": {
+					"nominative": "avienos",
+					"genitive": "avienų",
+					"dative": "avienoms",
+					"accusative": "avienas",
+					"instrumental": "avienomis",
+					"locative": "avienose",
+					"vocative": "avienos"
 				}
 			}
 		}

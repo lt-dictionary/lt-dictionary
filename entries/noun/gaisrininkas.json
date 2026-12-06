@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gaĩsrininkas",
 	"plain": "gaisrininkas",
+	"stressedForms": [
+		"gaĩsrininkas"
+	],
+	"plainForms": [
+		"gaisrininkas",
+		"gaisrininkai",
+		"gaisrininko",
+		"gaisrininkų",
+		"gaisrininkui",
+		"gaisrininkams",
+		"gaisrininką",
+		"gaisrininkus",
+		"gaisrininku",
+		"gaisrininkais",
+		"gaisrininke",
+		"gaisrininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gaĩsrininkais",
 					"locative": "gaĩsrininkuose",
 					"vocative": "gaĩsrininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gaisrininkas",
+					"genitive": "gaisrininko",
+					"dative": "gaisrininkui",
+					"accusative": "gaisrininką",
+					"instrumental": "gaisrininku",
+					"locative": "gaisrininke",
+					"vocative": "gaisrininke"
+				},
+				"plural": {
+					"nominative": "gaisrininkai",
+					"genitive": "gaisrininkų",
+					"dative": "gaisrininkams",
+					"accusative": "gaisrininkus",
+					"instrumental": "gaisrininkais",
+					"locative": "gaisrininkuose",
+					"vocative": "gaisrininkai"
 				}
 			}
 		}

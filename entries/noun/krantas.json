@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "krañtas",
 	"plain": "krantas",
+	"stressedForms": [
+		"krañtas"
+	],
+	"plainForms": [
+		"krantas",
+		"krantai",
+		"kranto",
+		"krantų",
+		"krantui",
+		"krantams",
+		"krantą",
+		"krantus",
+		"krantu",
+		"krantais",
+		"krante",
+		"krantuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "krantaĩs",
 					"locative": "krantuosè",
 					"vocative": "krantaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krantas",
+					"genitive": "kranto",
+					"dative": "krantui",
+					"accusative": "krantą",
+					"instrumental": "krantu",
+					"locative": "krante",
+					"vocative": "krante"
+				},
+				"plural": {
+					"nominative": "krantai",
+					"genitive": "krantų",
+					"dative": "krantams",
+					"accusative": "krantus",
+					"instrumental": "krantais",
+					"locative": "krantuose",
+					"vocative": "krantai"
 				}
 			}
 		}

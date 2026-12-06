@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "veñgriškas",
 	"plain": "vengriškas",
+	"stressedForms": [
+		"veñgriškas"
+	],
+	"plainForms": [
+		"vengriškas",
+		"vengriški",
+		"vengriška",
+		"vengriškos",
+		"vengriško",
+		"vengriškų",
+		"vengriškam",
+		"vengriškiems",
+		"vengriškai",
+		"vengriškoms",
+		"vengrišką",
+		"vengriškus",
+		"vengrišku",
+		"vengriškais",
+		"vengriškomis",
+		"vengriškame",
+		"vengriškuose",
+		"vengriškoje",
+		"vengriškose",
+		"vengriškasis",
+		"vengriškieji",
+		"vengriškoji",
+		"vengriškosios",
+		"vengriškojo",
+		"vengriškųjų",
+		"vengriškajam",
+		"vengriškiesiems",
+		"vengriškajai",
+		"vengriškosioms",
+		"vengriškąjį",
+		"vengriškuosius",
+		"vengriškąją",
+		"vengriškąsias",
+		"vengriškuoju",
+		"vengriškaisiais",
+		"vengriškąja",
+		"vengriškosiomis",
+		"vengriškajame",
+		"vengriškuosiuose",
+		"vengriškojoje",
+		"vengriškosiose",
+		"vengriškesnis",
+		"vengriškesni",
+		"vengriškesnė",
+		"vengriškesnės",
+		"vengriškesnio",
+		"vengriškesnių",
+		"vengriškesniam",
+		"vengriškesniems",
+		"vengriškesnei",
+		"vengriškesnėms",
+		"vengriškesnį",
+		"vengriškesnius",
+		"vengriškesnę",
+		"vengriškesnes",
+		"vengriškesniu",
+		"vengriškesniais",
+		"vengriškesne",
+		"vengriškesnėmis",
+		"vengriškesniame",
+		"vengriškesniuose",
+		"vengriškesnėje",
+		"vengriškesnėse",
+		"vengriškiausias",
+		"vengriškiausi",
+		"vengriškiausia",
+		"vengriškiausios",
+		"vengriškiausio",
+		"vengriškiausių",
+		"vengriškiausiam",
+		"vengriškiausiems",
+		"vengriškiausiai",
+		"vengriškiausioms",
+		"vengriškiausią",
+		"vengriškiausius",
+		"vengriškiausiu",
+		"vengriškiausiais",
+		"vengriškiausiomis",
+		"vengriškiausiame",
+		"vengriškiausiuose",
+		"vengriškiausioje",
+		"vengriškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "vengriškiáusiomis",
 					"locative": "vengriškiáusiose",
 					"vocative": "vengriškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vengriškas",
+					"genitive": "vengriško",
+					"dative": "vengriškam",
+					"accusative": "vengrišką",
+					"instrumental": "vengrišku",
+					"locative": "vengriškame",
+					"vocative": "vengriškas"
+				},
+				"masculine.plural": {
+					"nominative": "vengriški",
+					"genitive": "vengriškų",
+					"dative": "vengriškiems",
+					"accusative": "vengriškus",
+					"instrumental": "vengriškais",
+					"locative": "vengriškuose",
+					"vocative": "vengriški"
+				},
+				"feminine.singular": {
+					"nominative": "vengriška",
+					"genitive": "vengriškos",
+					"dative": "vengriškai",
+					"accusative": "vengrišką",
+					"instrumental": "vengriška",
+					"locative": "vengriškoje",
+					"vocative": "vengriška"
+				},
+				"feminine.plural": {
+					"nominative": "vengriškos",
+					"genitive": "vengriškų",
+					"dative": "vengriškoms",
+					"accusative": "vengriškas",
+					"instrumental": "vengriškomis",
+					"locative": "vengriškose",
+					"vocative": "vengriškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vengriškasis",
+					"genitive": "vengriškojo",
+					"dative": "vengriškajam",
+					"accusative": "vengriškąjį",
+					"instrumental": "vengriškuoju",
+					"locative": "vengriškajame",
+					"vocative": "vengriškasis"
+				},
+				"masculine.plural": {
+					"nominative": "vengriškieji",
+					"genitive": "vengriškųjų",
+					"dative": "vengriškiesiems",
+					"accusative": "vengriškuosius",
+					"instrumental": "vengriškaisiais",
+					"locative": "vengriškuosiuose",
+					"vocative": "vengriškieji"
+				},
+				"feminine.singular": {
+					"nominative": "vengriškoji",
+					"genitive": "vengriškosios",
+					"dative": "vengriškajai",
+					"accusative": "vengriškąją",
+					"instrumental": "vengriškąja",
+					"locative": "vengriškojoje",
+					"vocative": "vengriškoji"
+				},
+				"feminine.plural": {
+					"nominative": "vengriškosios",
+					"genitive": "vengriškųjų",
+					"dative": "vengriškosioms",
+					"accusative": "vengriškąsias",
+					"instrumental": "vengriškosiomis",
+					"locative": "vengriškosiose",
+					"vocative": "vengriškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vengriškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vengriškesnis",
+					"genitive": "vengriškesnio",
+					"dative": "vengriškesniam",
+					"accusative": "vengriškesnį",
+					"instrumental": "vengriškesniu",
+					"locative": "vengriškesniame",
+					"vocative": "vengriškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vengriškesni",
+					"genitive": "vengriškesnių",
+					"dative": "vengriškesniems",
+					"accusative": "vengriškesnius",
+					"instrumental": "vengriškesniais",
+					"locative": "vengriškesniuose",
+					"vocative": "vengriškesni"
+				},
+				"feminine.singular": {
+					"nominative": "vengriškesnė",
+					"genitive": "vengriškesnės",
+					"dative": "vengriškesnei",
+					"accusative": "vengriškesnę",
+					"instrumental": "vengriškesne",
+					"locative": "vengriškesnėje",
+					"vocative": "vengriškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vengriškesnės",
+					"genitive": "vengriškesnių",
+					"dative": "vengriškesnėms",
+					"accusative": "vengriškesnes",
+					"instrumental": "vengriškesnėmis",
+					"locative": "vengriškesnėse",
+					"vocative": "vengriškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vengriškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vengriškiausias",
+					"genitive": "vengriškiausio",
+					"dative": "vengriškiausiam",
+					"accusative": "vengriškiausią",
+					"instrumental": "vengriškiausiu",
+					"locative": "vengriškiausiame",
+					"vocative": "vengriškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "vengriškiausi",
+					"genitive": "vengriškiausių",
+					"dative": "vengriškiausiems",
+					"accusative": "vengriškiausius",
+					"instrumental": "vengriškiausiais",
+					"locative": "vengriškiausiuose",
+					"vocative": "vengriškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "vengriškiausia",
+					"genitive": "vengriškiausios",
+					"dative": "vengriškiausiai",
+					"accusative": "vengriškiausią",
+					"instrumental": "vengriškiausia",
+					"locative": "vengriškiausioje",
+					"vocative": "vengriškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "vengriškiausios",
+					"genitive": "vengriškiausių",
+					"dative": "vengriškiausioms",
+					"accusative": "vengriškiausias",
+					"instrumental": "vengriškiausiomis",
+					"locative": "vengriškiausiose",
+					"vocative": "vengriškiausios"
 				}
 			}
 		}

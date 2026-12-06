@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "spalvà",
 	"plain": "spalva",
+	"stressedForms": [
+		"spalvà"
+	],
+	"plainForms": [
+		"spalva",
+		"spalvos",
+		"spalvų",
+		"spalvai",
+		"spalvoms",
+		"spalvą",
+		"spalvas",
+		"spalvomis",
+		"spalvoje",
+		"spalvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "spalvomìs",
 					"locative": "spalvosè",
 					"vocative": "spal̃vos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "spalva",
+					"genitive": "spalvos",
+					"dative": "spalvai",
+					"accusative": "spalvą",
+					"instrumental": "spalva",
+					"locative": "spalvoje",
+					"vocative": "spalva"
+				},
+				"plural": {
+					"nominative": "spalvos",
+					"genitive": "spalvų",
+					"dative": "spalvoms",
+					"accusative": "spalvas",
+					"instrumental": "spalvomis",
+					"locative": "spalvose",
+					"vocative": "spalvos"
 				}
 			}
 		}

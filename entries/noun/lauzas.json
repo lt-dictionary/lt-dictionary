@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "láužas",
 	"plain": "laužas",
+	"stressedForms": [
+		"láužas"
+	],
+	"plainForms": [
+		"laužas",
+		"laužai",
+		"laužo",
+		"laužų",
+		"laužui",
+		"laužams",
+		"laužą",
+		"laužus",
+		"laužu",
+		"laužais",
+		"lauže",
+		"laužuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laužaĩs",
 					"locative": "laužuosè",
 					"vocative": "laužaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laužas",
+					"genitive": "laužo",
+					"dative": "laužui",
+					"accusative": "laužą",
+					"instrumental": "laužu",
+					"locative": "lauže",
+					"vocative": "lauže"
+				},
+				"plural": {
+					"nominative": "laužai",
+					"genitive": "laužų",
+					"dative": "laužams",
+					"accusative": "laužus",
+					"instrumental": "laužais",
+					"locative": "laužuose",
+					"vocative": "laužai"
 				}
 			}
 		}

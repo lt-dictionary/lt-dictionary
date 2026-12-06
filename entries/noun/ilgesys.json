@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "ilgesỹs",
 	"plain": "ilgesys",
+	"stressedForms": [
+		"ilgesỹs"
+	],
+	"plainForms": [
+		"ilgesys",
+		"ilgesiai",
+		"ilgesio",
+		"ilgesių",
+		"ilgesiui",
+		"ilgesiams",
+		"ilgesį",
+		"ilgesius",
+		"ilgesiu",
+		"ilgesiais",
+		"ilgesyje",
+		"ilgesiuose",
+		"ilgesy"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "ilgesiaĩs",
 					"locative": "ilgesiuosè",
 					"vocative": "ilgesiaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ilgesys",
+					"genitive": "ilgesio",
+					"dative": "ilgesiui",
+					"accusative": "ilgesį",
+					"instrumental": "ilgesiu",
+					"locative": "ilgesyje",
+					"vocative": "ilgesy"
+				},
+				"plural": {
+					"nominative": "ilgesiai",
+					"genitive": "ilgesių",
+					"dative": "ilgesiams",
+					"accusative": "ilgesius",
+					"instrumental": "ilgesiais",
+					"locative": "ilgesiuose",
+					"vocative": "ilgesiai"
 				}
 			}
 		}

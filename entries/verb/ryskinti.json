@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rỹškinti",
 	"plain": "ryškinti",
+	"stressedForms": [
+		"rỹškinti"
+	],
+	"plainForms": [
+		"ryškinti",
+		"ryškinu",
+		"ryškinau",
+		"ryškindavau",
+		"ryškinsiu",
+		"ryškinčiau",
+		"ryškini",
+		"ryškinai",
+		"ryškindavai",
+		"ryškinsi",
+		"ryškintum",
+		"ryškintumei",
+		"ryškina",
+		"ryškino",
+		"ryškindavo",
+		"ryškins",
+		"ryškintų",
+		"ryškiname",
+		"ryškinam",
+		"ryškinome",
+		"ryškinom",
+		"ryškindavome",
+		"ryškindavom",
+		"ryškinsime",
+		"ryškinsim",
+		"ryškintumėme",
+		"ryškintumėm",
+		"ryškintume",
+		"ryškinate",
+		"ryškinat",
+		"ryškinote",
+		"ryškinot",
+		"ryškindavote",
+		"ryškindavot",
+		"ryškinsite",
+		"ryškinsit",
+		"ryškintumėte",
+		"ryškintumėt",
+		"ryškink",
+		"ryškinki",
+		"ryškinkime",
+		"ryškinkim",
+		"ryškinkite",
+		"ryškinkit"
+	],
 	"facts": [
 		{
 			"key": "imperfective"
@@ -87,6 +136,88 @@
 					"secondSingular": "rỹškink, rỹškinki",
 					"secondPlural": "rỹškinkite, rỹškinkit",
 					"firstPlural": "rỹškinkime, rỹškinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ryškinu",
+					"secondSingular": "ryškini",
+					"thirdSingular": "ryškina",
+					"firstPlural": "ryškiname, ryškinam",
+					"secondPlural": "ryškinate, ryškinat",
+					"thirdPlural": "ryškina"
+				},
+				"past": {
+					"firstSingular": "ryškinau",
+					"secondSingular": "ryškinai",
+					"thirdSingular": "ryškino",
+					"firstPlural": "ryškinome, ryškinom",
+					"secondPlural": "ryškinote, ryškinot",
+					"thirdPlural": "ryškino"
+				},
+				"pastFrequent": {
+					"firstSingular": "ryškindavau",
+					"secondSingular": "ryškindavai",
+					"thirdSingular": "ryškindavo",
+					"firstPlural": "ryškindavome, ryškindavom",
+					"secondPlural": "ryškindavote, ryškindavot",
+					"thirdPlural": "ryškindavo"
+				},
+				"future": {
+					"firstSingular": "ryškinsiu",
+					"secondSingular": "ryškinsi",
+					"thirdSingular": "ryškins",
+					"firstPlural": "ryškinsime, ryškinsim",
+					"secondPlural": "ryškinsite, ryškinsit",
+					"thirdPlural": "ryškins"
+				},
+				"conditional": {
+					"firstSingular": "ryškinčiau",
+					"secondSingular": "ryškintum, ryškintumei",
+					"thirdSingular": "ryškintų",
+					"firstPlural": "ryškintumėme, ryškintumėm, ryškintume",
+					"secondPlural": "ryškintumėte, ryškintumėt",
+					"thirdPlural": "ryškintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ryškink, ryškinki",
+					"secondPlural": "ryškinkite, ryškinkit",
+					"firstPlural": "ryškinkime, ryškinkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skir̃ti",
 	"plain": "skirti",
+	"stressedForms": [
+		"skir̃ti"
+	],
+	"plainForms": [
+		"skirti",
+		"skiriu",
+		"skyriau",
+		"skirdavau",
+		"skirsiu",
+		"skirčiau",
+		"skiri",
+		"skyrei",
+		"skirdavai",
+		"skirsi",
+		"skirtum",
+		"skirtumei",
+		"skiria",
+		"skyrė",
+		"skirdavo",
+		"skirs",
+		"skirtų",
+		"skiriame",
+		"skiriam",
+		"skyrėme",
+		"skyrėm",
+		"skirdavome",
+		"skirdavom",
+		"skirsime",
+		"skirsim",
+		"skirtumėme",
+		"skirtumėm",
+		"skirtume",
+		"skiriate",
+		"skiriat",
+		"skyrėte",
+		"skyrėt",
+		"skirdavote",
+		"skirdavot",
+		"skirsite",
+		"skirsit",
+		"skirtumėte",
+		"skirtumėt",
+		"skirk",
+		"skirki",
+		"skirkime",
+		"skirkim",
+		"skirkite",
+		"skirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skir̃k, skir̃ki",
 					"secondPlural": "skir̃kite, skir̃kit",
 					"firstPlural": "skir̃kime, skir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skiriu",
+					"secondSingular": "skiri",
+					"thirdSingular": "skiria",
+					"firstPlural": "skiriame, skiriam",
+					"secondPlural": "skiriate, skiriat",
+					"thirdPlural": "skiria"
+				},
+				"past": {
+					"firstSingular": "skyriau",
+					"secondSingular": "skyrei",
+					"thirdSingular": "skyrė",
+					"firstPlural": "skyrėme, skyrėm",
+					"secondPlural": "skyrėte, skyrėt",
+					"thirdPlural": "skyrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skirdavau",
+					"secondSingular": "skirdavai",
+					"thirdSingular": "skirdavo",
+					"firstPlural": "skirdavome, skirdavom",
+					"secondPlural": "skirdavote, skirdavot",
+					"thirdPlural": "skirdavo"
+				},
+				"future": {
+					"firstSingular": "skirsiu",
+					"secondSingular": "skirsi",
+					"thirdSingular": "skirs",
+					"firstPlural": "skirsime, skirsim",
+					"secondPlural": "skirsite, skirsit",
+					"thirdPlural": "skirs"
+				},
+				"conditional": {
+					"firstSingular": "skirčiau",
+					"secondSingular": "skirtum, skirtumei",
+					"thirdSingular": "skirtų",
+					"firstPlural": "skirtumėme, skirtumėm, skirtume",
+					"secondPlural": "skirtumėte, skirtumėt",
+					"thirdPlural": "skirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skirk, skirki",
+					"secondPlural": "skirkite, skirkit",
+					"firstPlural": "skirkime, skirkim"
 				}
 			}
 		}

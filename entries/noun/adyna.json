@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "adýna",
 	"plain": "adyna",
+	"stressedForms": [
+		"adýna"
+	],
+	"plainForms": [
+		"adyna",
+		"adynos",
+		"adynų",
+		"adynai",
+		"adynoms",
+		"adyną",
+		"adynas",
+		"adynomis",
+		"adynoje",
+		"adynose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "adýnomis",
 					"locative": "adýnose",
 					"vocative": "adýnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adyna",
+					"genitive": "adynos",
+					"dative": "adynai",
+					"accusative": "adyną",
+					"instrumental": "adyna",
+					"locative": "adynoje",
+					"vocative": "adyna"
+				},
+				"plural": {
+					"nominative": "adynos",
+					"genitive": "adynų",
+					"dative": "adynoms",
+					"accusative": "adynas",
+					"instrumental": "adynomis",
+					"locative": "adynose",
+					"vocative": "adynos"
 				}
 			}
 		}

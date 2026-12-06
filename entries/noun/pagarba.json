@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pagarbà",
 	"plain": "pagarba",
+	"stressedForms": [
+		"pagarbà"
+	],
+	"plainForms": [
+		"pagarba",
+		"pagarbos",
+		"pagarbų",
+		"pagarbai",
+		"pagarboms",
+		"pagarbą",
+		"pagarbas",
+		"pagarbomis",
+		"pagarboje",
+		"pagarbose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pagarbomìs",
 					"locative": "pagarbosè",
 					"vocative": "pagar̃bos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pagarba",
+					"genitive": "pagarbos",
+					"dative": "pagarbai",
+					"accusative": "pagarbą",
+					"instrumental": "pagarba",
+					"locative": "pagarboje",
+					"vocative": "pagarba"
+				},
+				"plural": {
+					"nominative": "pagarbos",
+					"genitive": "pagarbų",
+					"dative": "pagarboms",
+					"accusative": "pagarbas",
+					"instrumental": "pagarbomis",
+					"locative": "pagarbose",
+					"vocative": "pagarbos"
 				}
 			}
 		}

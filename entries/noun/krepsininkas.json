@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "krẽpšininkas",
 	"plain": "krepšininkas",
+	"stressedForms": [
+		"krẽpšininkas"
+	],
+	"plainForms": [
+		"krepšininkas",
+		"krepšininkai",
+		"krepšininko",
+		"krepšininkų",
+		"krepšininkui",
+		"krepšininkams",
+		"krepšininką",
+		"krepšininkus",
+		"krepšininku",
+		"krepšininkais",
+		"krepšininke",
+		"krepšininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "krẽpšininkais",
 					"locative": "krẽpšininkuose",
 					"vocative": "krẽpšininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krepšininkas",
+					"genitive": "krepšininko",
+					"dative": "krepšininkui",
+					"accusative": "krepšininką",
+					"instrumental": "krepšininku",
+					"locative": "krepšininke",
+					"vocative": "krepšininke"
+				},
+				"plural": {
+					"nominative": "krepšininkai",
+					"genitive": "krepšininkų",
+					"dative": "krepšininkams",
+					"accusative": "krepšininkus",
+					"instrumental": "krepšininkais",
+					"locative": "krepšininkuose",
+					"vocative": "krepšininkai"
 				}
 			}
 		}

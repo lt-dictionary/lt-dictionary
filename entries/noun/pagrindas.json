@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãgrindas",
 	"plain": "pagrindas",
+	"stressedForms": [
+		"pãgrindas"
+	],
+	"plainForms": [
+		"pagrindas",
+		"pagrindai",
+		"pagrindo",
+		"pagrindų",
+		"pagrindui",
+		"pagrindams",
+		"pagrindą",
+		"pagrindus",
+		"pagrindu",
+		"pagrindais",
+		"pagrinde",
+		"pagrinduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pagrindaĩs",
 					"locative": "pagrinduosè",
 					"vocative": "pagrindaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pagrindas",
+					"genitive": "pagrindo",
+					"dative": "pagrindui",
+					"accusative": "pagrindą",
+					"instrumental": "pagrindu",
+					"locative": "pagrinde",
+					"vocative": "pagrinde"
+				},
+				"plural": {
+					"nominative": "pagrindai",
+					"genitive": "pagrindų",
+					"dative": "pagrindams",
+					"accusative": "pagrindus",
+					"instrumental": "pagrindais",
+					"locative": "pagrinduose",
+					"vocative": "pagrindai"
 				}
 			}
 		}

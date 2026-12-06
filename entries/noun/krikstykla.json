@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "krikštyklà",
 	"plain": "krikštykla",
+	"stressedForms": [
+		"krikštyklà"
+	],
+	"plainForms": [
+		"krikštykla",
+		"krikštyklos",
+		"krikštyklų",
+		"krikštyklai",
+		"krikštykloms",
+		"krikštyklą",
+		"krikštyklas",
+		"krikštyklomis",
+		"krikštykloje",
+		"krikštyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "krikštỹklomis",
 					"locative": "krikštỹklose",
 					"vocative": "krikštỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krikštykla",
+					"genitive": "krikštyklos",
+					"dative": "krikštyklai",
+					"accusative": "krikštyklą",
+					"instrumental": "krikštykla",
+					"locative": "krikštykloje",
+					"vocative": "krikštykla"
+				},
+				"plural": {
+					"nominative": "krikštyklos",
+					"genitive": "krikštyklų",
+					"dative": "krikštykloms",
+					"accusative": "krikštyklas",
+					"instrumental": "krikštyklomis",
+					"locative": "krikštyklose",
+					"vocative": "krikštyklos"
 				}
 			}
 		}

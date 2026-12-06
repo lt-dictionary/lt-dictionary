@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "daiktãvardis",
 	"plain": "daiktavardis",
+	"stressedForms": [
+		"daiktãvardis"
+	],
+	"plainForms": [
+		"daiktavardis",
+		"daiktavardžiai",
+		"daiktavardžio",
+		"daiktavardžių",
+		"daiktavardžiui",
+		"daiktavardžiams",
+		"daiktavardį",
+		"daiktavardžius",
+		"daiktavardžiu",
+		"daiktavardžiais",
+		"daiktavardyje",
+		"daiktavardžiuose",
+		"daiktavardi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "daiktãvardžiais",
 					"locative": "daiktãvardžiuose",
 					"vocative": "daiktãvardžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "daiktavardis",
+					"genitive": "daiktavardžio",
+					"dative": "daiktavardžiui",
+					"accusative": "daiktavardį",
+					"instrumental": "daiktavardžiu",
+					"locative": "daiktavardyje",
+					"vocative": "daiktavardi"
+				},
+				"plural": {
+					"nominative": "daiktavardžiai",
+					"genitive": "daiktavardžių",
+					"dative": "daiktavardžiams",
+					"accusative": "daiktavardžius",
+					"instrumental": "daiktavardžiais",
+					"locative": "daiktavardžiuose",
+					"vocative": "daiktavardžiai"
 				}
 			}
 		}

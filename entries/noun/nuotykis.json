@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "núotykis",
 	"plain": "nuotykis",
+	"stressedForms": [
+		"núotykis"
+	],
+	"plainForms": [
+		"nuotykis",
+		"nuotykiai",
+		"nuotykio",
+		"nuotykių",
+		"nuotykiui",
+		"nuotykiams",
+		"nuotykį",
+		"nuotykius",
+		"nuotykiu",
+		"nuotykiais",
+		"nuotykyje",
+		"nuotykiuose",
+		"nuotyki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "núotykiais",
 					"locative": "núotykiuose",
 					"vocative": "núotykiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nuotykis",
+					"genitive": "nuotykio",
+					"dative": "nuotykiui",
+					"accusative": "nuotykį",
+					"instrumental": "nuotykiu",
+					"locative": "nuotykyje",
+					"vocative": "nuotyki"
+				},
+				"plural": {
+					"nominative": "nuotykiai",
+					"genitive": "nuotykių",
+					"dative": "nuotykiams",
+					"accusative": "nuotykius",
+					"instrumental": "nuotykiais",
+					"locative": "nuotykiuose",
+					"vocative": "nuotykiai"
 				}
 			}
 		}

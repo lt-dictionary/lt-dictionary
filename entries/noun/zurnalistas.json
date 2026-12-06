@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žurnalìstas",
 	"plain": "žurnalistas",
+	"stressedForms": [
+		"žurnalìstas"
+	],
+	"plainForms": [
+		"žurnalistas",
+		"žurnalistai",
+		"žurnalisto",
+		"žurnalistų",
+		"žurnalistui",
+		"žurnalistams",
+		"žurnalistą",
+		"žurnalistus",
+		"žurnalistu",
+		"žurnalistais",
+		"žurnaliste",
+		"žurnalistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žurnalìstais",
 					"locative": "žurnalìstuose",
 					"vocative": "žurnalìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žurnalistas",
+					"genitive": "žurnalisto",
+					"dative": "žurnalistui",
+					"accusative": "žurnalistą",
+					"instrumental": "žurnalistu",
+					"locative": "žurnaliste",
+					"vocative": "žurnaliste"
+				},
+				"plural": {
+					"nominative": "žurnalistai",
+					"genitive": "žurnalistų",
+					"dative": "žurnalistams",
+					"accusative": "žurnalistus",
+					"instrumental": "žurnalistais",
+					"locative": "žurnalistuose",
+					"vocative": "žurnalistai"
 				}
 			}
 		}

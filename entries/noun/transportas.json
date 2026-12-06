@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "transpòrtas",
 	"plain": "transportas",
+	"stressedForms": [
+		"transpòrtas"
+	],
+	"plainForms": [
+		"transportas",
+		"transportai",
+		"transporto",
+		"transportų",
+		"transportui",
+		"transportams",
+		"transportą",
+		"transportus",
+		"transportu",
+		"transportais",
+		"transporte",
+		"transportuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "transpòrtais",
 					"locative": "transpòrtuose",
 					"vocative": "transpòrtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "transportas",
+					"genitive": "transporto",
+					"dative": "transportui",
+					"accusative": "transportą",
+					"instrumental": "transportu",
+					"locative": "transporte",
+					"vocative": "transporte"
+				},
+				"plural": {
+					"nominative": "transportai",
+					"genitive": "transportų",
+					"dative": "transportams",
+					"accusative": "transportus",
+					"instrumental": "transportais",
+					"locative": "transportuose",
+					"vocative": "transportai"
 				}
 			}
 		}

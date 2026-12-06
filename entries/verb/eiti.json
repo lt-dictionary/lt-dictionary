@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "eĩti",
 	"plain": "eiti",
+	"stressedForms": [
+		"eĩti"
+	],
+	"plainForms": [
+		"eiti",
+		"einu",
+		"ėjau",
+		"eidavau",
+		"eisiu",
+		"eičiau",
+		"eini",
+		"ėjai",
+		"eidavai",
+		"eisi",
+		"eitum",
+		"eitumei",
+		"eina",
+		"ėjo",
+		"eidavo",
+		"eis",
+		"eitų",
+		"einame",
+		"einam",
+		"ėjome",
+		"ėjom",
+		"eidavome",
+		"eidavom",
+		"eisime",
+		"eisim",
+		"eitumėme",
+		"eitumėm",
+		"eitume",
+		"einate",
+		"einat",
+		"ėjote",
+		"ėjot",
+		"eidavote",
+		"eidavot",
+		"eisite",
+		"eisit",
+		"eitumėte",
+		"eitumėt",
+		"eik",
+		"eiki",
+		"eikime",
+		"eikim",
+		"eikite",
+		"eikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "eĩk, eĩki",
 					"secondPlural": "eĩkite, eĩkit",
 					"firstPlural": "eĩkime, eĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "einu",
+					"secondSingular": "eini",
+					"thirdSingular": "eina",
+					"firstPlural": "einame, einam",
+					"secondPlural": "einate, einat",
+					"thirdPlural": "eina"
+				},
+				"past": {
+					"firstSingular": "ėjau",
+					"secondSingular": "ėjai",
+					"thirdSingular": "ėjo",
+					"firstPlural": "ėjome, ėjom",
+					"secondPlural": "ėjote, ėjot",
+					"thirdPlural": "ėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "eidavau",
+					"secondSingular": "eidavai",
+					"thirdSingular": "eidavo",
+					"firstPlural": "eidavome, eidavom",
+					"secondPlural": "eidavote, eidavot",
+					"thirdPlural": "eidavo"
+				},
+				"future": {
+					"firstSingular": "eisiu",
+					"secondSingular": "eisi",
+					"thirdSingular": "eis",
+					"firstPlural": "eisime, eisim",
+					"secondPlural": "eisite, eisit",
+					"thirdPlural": "eis"
+				},
+				"conditional": {
+					"firstSingular": "eičiau",
+					"secondSingular": "eitum, eitumei",
+					"thirdSingular": "eitų",
+					"firstPlural": "eitumėme, eitumėm, eitume",
+					"secondPlural": "eitumėte, eitumėt",
+					"thirdPlural": "eitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "eik, eiki",
+					"secondPlural": "eikite, eikit",
+					"firstPlural": "eikime, eikim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žaĩsti",
 	"plain": "žaisti",
+	"stressedForms": [
+		"žaĩsti"
+	],
+	"plainForms": [
+		"žaisti",
+		"žaidžiu",
+		"žaidžiau",
+		"žaisdavau",
+		"žaisiu",
+		"žaisčiau",
+		"žaidi",
+		"žaidei",
+		"žaisdavai",
+		"žaisi",
+		"žaistum",
+		"žaistumei",
+		"žaidžia",
+		"žaidė",
+		"žaisdavo",
+		"žais",
+		"žaistų",
+		"žaidžiame",
+		"žaidžiam",
+		"žaidėme",
+		"žaidėm",
+		"žaisdavome",
+		"žaisdavom",
+		"žaisime",
+		"žaisim",
+		"žaistumėme",
+		"žaistumėm",
+		"žaistume",
+		"žaidžiate",
+		"žaidžiat",
+		"žaidėte",
+		"žaidėt",
+		"žaisdavote",
+		"žaisdavot",
+		"žaisite",
+		"žaisit",
+		"žaistumėte",
+		"žaistumėt",
+		"žaisk",
+		"žaiski",
+		"žaiskime",
+		"žaiskim",
+		"žaiskite",
+		"žaiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žaĩsk, žaĩski",
 					"secondPlural": "žaĩskite, žaĩskit",
 					"firstPlural": "žaĩskime, žaĩskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žaidžiu",
+					"secondSingular": "žaidi",
+					"thirdSingular": "žaidžia",
+					"firstPlural": "žaidžiame, žaidžiam",
+					"secondPlural": "žaidžiate, žaidžiat",
+					"thirdPlural": "žaidžia"
+				},
+				"past": {
+					"firstSingular": "žaidžiau",
+					"secondSingular": "žaidei",
+					"thirdSingular": "žaidė",
+					"firstPlural": "žaidėme, žaidėm",
+					"secondPlural": "žaidėte, žaidėt",
+					"thirdPlural": "žaidė"
+				},
+				"pastFrequent": {
+					"firstSingular": "žaisdavau",
+					"secondSingular": "žaisdavai",
+					"thirdSingular": "žaisdavo",
+					"firstPlural": "žaisdavome, žaisdavom",
+					"secondPlural": "žaisdavote, žaisdavot",
+					"thirdPlural": "žaisdavo"
+				},
+				"future": {
+					"firstSingular": "žaisiu",
+					"secondSingular": "žaisi",
+					"thirdSingular": "žais",
+					"firstPlural": "žaisime, žaisim",
+					"secondPlural": "žaisite, žaisit",
+					"thirdPlural": "žais"
+				},
+				"conditional": {
+					"firstSingular": "žaisčiau",
+					"secondSingular": "žaistum, žaistumei",
+					"thirdSingular": "žaistų",
+					"firstPlural": "žaistumėme, žaistumėm, žaistume",
+					"secondPlural": "žaistumėte, žaistumėt",
+					"thirdPlural": "žaistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žaisk, žaiski",
+					"secondPlural": "žaiskite, žaiskit",
+					"firstPlural": "žaiskime, žaiskim"
 				}
 			}
 		}

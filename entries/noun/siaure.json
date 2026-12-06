@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "šiáurė",
 	"plain": "šiaurė",
+	"stressedForms": [
+		"šiáurė"
+	],
+	"plainForms": [
+		"šiaurė",
+		"šiaurės",
+		"šiaurių",
+		"šiaurei",
+		"šiaurėms",
+		"šiaurę",
+		"šiaures",
+		"šiaure",
+		"šiaurėmis",
+		"šiaurėje",
+		"šiaurėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "šiáurėmis",
 					"locative": "šiáurėse",
 					"vocative": "šiáurės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiaurė",
+					"genitive": "šiaurės",
+					"dative": "šiaurei",
+					"accusative": "šiaurę",
+					"instrumental": "šiaure",
+					"locative": "šiaurėje",
+					"vocative": "šiaure"
+				},
+				"plural": {
+					"nominative": "šiaurės",
+					"genitive": "šiaurių",
+					"dative": "šiaurėms",
+					"accusative": "šiaures",
+					"instrumental": "šiaurėmis",
+					"locative": "šiaurėse",
+					"vocative": "šiaurės"
 				}
 			}
 		}

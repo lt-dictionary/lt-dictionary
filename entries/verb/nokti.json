@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nókti",
 	"plain": "nokti",
+	"stressedForms": [
+		"nókti"
+	],
+	"plainForms": [
+		"nokti",
+		"nokstu",
+		"nokau",
+		"nokdavau",
+		"noksiu",
+		"nokčiau",
+		"noksti",
+		"nokai",
+		"nokdavai",
+		"noksi",
+		"noktum",
+		"noktumei",
+		"noksta",
+		"noko",
+		"nokdavo",
+		"noks",
+		"noktų",
+		"nokstame",
+		"nokstam",
+		"nokome",
+		"nokom",
+		"nokdavome",
+		"nokdavom",
+		"noksime",
+		"noksim",
+		"noktumėme",
+		"noktumėm",
+		"noktume",
+		"nokstate",
+		"nokstat",
+		"nokote",
+		"nokot",
+		"nokdavote",
+		"nokdavot",
+		"noksite",
+		"noksit",
+		"noktumėte",
+		"noktumėt",
+		"nok",
+		"noki",
+		"nokime",
+		"nokim",
+		"nokite",
+		"nokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nók, nóki",
 					"secondPlural": "nókite, nókit",
 					"firstPlural": "nókime, nókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nokstu",
+					"secondSingular": "noksti",
+					"thirdSingular": "noksta",
+					"firstPlural": "nokstame, nokstam",
+					"secondPlural": "nokstate, nokstat",
+					"thirdPlural": "noksta"
+				},
+				"past": {
+					"firstSingular": "nokau",
+					"secondSingular": "nokai",
+					"thirdSingular": "noko",
+					"firstPlural": "nokome, nokom",
+					"secondPlural": "nokote, nokot",
+					"thirdPlural": "noko"
+				},
+				"pastFrequent": {
+					"firstSingular": "nokdavau",
+					"secondSingular": "nokdavai",
+					"thirdSingular": "nokdavo",
+					"firstPlural": "nokdavome, nokdavom",
+					"secondPlural": "nokdavote, nokdavot",
+					"thirdPlural": "nokdavo"
+				},
+				"future": {
+					"firstSingular": "noksiu",
+					"secondSingular": "noksi",
+					"thirdSingular": "noks",
+					"firstPlural": "noksime, noksim",
+					"secondPlural": "noksite, noksit",
+					"thirdPlural": "noks"
+				},
+				"conditional": {
+					"firstSingular": "nokčiau",
+					"secondSingular": "noktum, noktumei",
+					"thirdSingular": "noktų",
+					"firstPlural": "noktumėme, noktumėm, noktume",
+					"secondPlural": "noktumėte, noktumėt",
+					"thirdPlural": "noktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nok, noki",
+					"secondPlural": "nokite, nokit",
+					"firstPlural": "nokime, nokim"
 				}
 			}
 		}

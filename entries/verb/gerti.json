@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ger̃ti",
 	"plain": "gerti",
+	"stressedForms": [
+		"ger̃ti"
+	],
+	"plainForms": [
+		"gerti",
+		"geriu",
+		"gėriau",
+		"gerdavau",
+		"gersiu",
+		"gerčiau",
+		"geri",
+		"gėrei",
+		"gerdavai",
+		"gersi",
+		"gertum",
+		"gertumei",
+		"geria",
+		"gėrė",
+		"gerdavo",
+		"gers",
+		"gertų",
+		"geriame",
+		"geriam",
+		"gėrėme",
+		"gėrėm",
+		"gerdavome",
+		"gerdavom",
+		"gersime",
+		"gersim",
+		"gertumėme",
+		"gertumėm",
+		"gertume",
+		"geriate",
+		"geriat",
+		"gėrėte",
+		"gėrėt",
+		"gerdavote",
+		"gerdavot",
+		"gersite",
+		"gersit",
+		"gertumėte",
+		"gertumėt",
+		"gerk",
+		"gerki",
+		"gerkime",
+		"gerkim",
+		"gerkite",
+		"gerkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ger̃k, ger̃ki",
 					"secondPlural": "ger̃kite, ger̃kit",
 					"firstPlural": "ger̃kime, ger̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "geriu",
+					"secondSingular": "geri",
+					"thirdSingular": "geria",
+					"firstPlural": "geriame, geriam",
+					"secondPlural": "geriate, geriat",
+					"thirdPlural": "geria"
+				},
+				"past": {
+					"firstSingular": "gėriau",
+					"secondSingular": "gėrei",
+					"thirdSingular": "gėrė",
+					"firstPlural": "gėrėme, gėrėm",
+					"secondPlural": "gėrėte, gėrėt",
+					"thirdPlural": "gėrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gerdavau",
+					"secondSingular": "gerdavai",
+					"thirdSingular": "gerdavo",
+					"firstPlural": "gerdavome, gerdavom",
+					"secondPlural": "gerdavote, gerdavot",
+					"thirdPlural": "gerdavo"
+				},
+				"future": {
+					"firstSingular": "gersiu",
+					"secondSingular": "gersi",
+					"thirdSingular": "gers",
+					"firstPlural": "gersime, gersim",
+					"secondPlural": "gersite, gersit",
+					"thirdPlural": "gers"
+				},
+				"conditional": {
+					"firstSingular": "gerčiau",
+					"secondSingular": "gertum, gertumei",
+					"thirdSingular": "gertų",
+					"firstPlural": "gertumėme, gertumėm, gertume",
+					"secondPlural": "gertumėte, gertumėt",
+					"thirdPlural": "gertų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gerk, gerki",
+					"secondPlural": "gerkite, gerkit",
+					"firstPlural": "gerkime, gerkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užmìgti",
 	"plain": "užmigti",
+	"stressedForms": [
+		"užmìgti"
+	],
+	"plainForms": [
+		"užmigti",
+		"užmingu",
+		"užmigau",
+		"užmigdavau",
+		"užmigsiu",
+		"užmigčiau",
+		"užmingi",
+		"užmigai",
+		"užmigdavai",
+		"užmigsi",
+		"užmigtum",
+		"užmigtumei",
+		"užminga",
+		"užmigo",
+		"užmigdavo",
+		"užmigs",
+		"užmigtų",
+		"užmingame",
+		"užmingam",
+		"užmigome",
+		"užmigom",
+		"užmigdavome",
+		"užmigdavom",
+		"užmigsime",
+		"užmigsim",
+		"užmigtumėme",
+		"užmigtumėm",
+		"užmigtume",
+		"užmingate",
+		"užmingat",
+		"užmigote",
+		"užmigot",
+		"užmigdavote",
+		"užmigdavot",
+		"užmigsite",
+		"užmigsit",
+		"užmigtumėte",
+		"užmigtumėt",
+		"užmik",
+		"užmiki",
+		"užmikime",
+		"užmikim",
+		"užmikite",
+		"užmikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užmìk, užmìki",
 					"secondPlural": "užmìkite, užmìkit",
 					"firstPlural": "užmìkime, užmìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užmingu",
+					"secondSingular": "užmingi",
+					"thirdSingular": "užminga",
+					"firstPlural": "užmingame, užmingam",
+					"secondPlural": "užmingate, užmingat",
+					"thirdPlural": "užminga"
+				},
+				"past": {
+					"firstSingular": "užmigau",
+					"secondSingular": "užmigai",
+					"thirdSingular": "užmigo",
+					"firstPlural": "užmigome, užmigom",
+					"secondPlural": "užmigote, užmigot",
+					"thirdPlural": "užmigo"
+				},
+				"pastFrequent": {
+					"firstSingular": "užmigdavau",
+					"secondSingular": "užmigdavai",
+					"thirdSingular": "užmigdavo",
+					"firstPlural": "užmigdavome, užmigdavom",
+					"secondPlural": "užmigdavote, užmigdavot",
+					"thirdPlural": "užmigdavo"
+				},
+				"future": {
+					"firstSingular": "užmigsiu",
+					"secondSingular": "užmigsi",
+					"thirdSingular": "užmigs",
+					"firstPlural": "užmigsime, užmigsim",
+					"secondPlural": "užmigsite, užmigsit",
+					"thirdPlural": "užmigs"
+				},
+				"conditional": {
+					"firstSingular": "užmigčiau",
+					"secondSingular": "užmigtum, užmigtumei",
+					"thirdSingular": "užmigtų",
+					"firstPlural": "užmigtumėme, užmigtumėm, užmigtume",
+					"secondPlural": "užmigtumėte, užmigtumėt",
+					"thirdPlural": "užmigtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užmik, užmiki",
+					"secondPlural": "užmikite, užmikit",
+					"firstPlural": "užmikime, užmikim"
 				}
 			}
 		}

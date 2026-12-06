@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įkalbė́ti",
 	"plain": "įkalbėti",
+	"stressedForms": [
+		"įkalbė́ti"
+	],
+	"plainForms": [
+		"įkalbėti",
+		"įkalbu",
+		"įkalbėjau",
+		"įkalbėdavau",
+		"įkalbėsiu",
+		"įkalbėčiau",
+		"įkalbi",
+		"įkalbėjai",
+		"įkalbėdavai",
+		"įkalbėsi",
+		"įkalbėtum",
+		"įkalbėtumei",
+		"įkalba",
+		"įkalbėjo",
+		"įkalbėdavo",
+		"įkalbės",
+		"įkalbėtų",
+		"įkalbame",
+		"įkalbam",
+		"įkalbėjome",
+		"įkalbėjom",
+		"įkalbėdavome",
+		"įkalbėdavom",
+		"įkalbėsime",
+		"įkalbėsim",
+		"įkalbėtumėme",
+		"įkalbėtumėm",
+		"įkalbėtume",
+		"įkalbate",
+		"įkalbat",
+		"įkalbėjote",
+		"įkalbėjot",
+		"įkalbėdavote",
+		"įkalbėdavot",
+		"įkalbėsite",
+		"įkalbėsit",
+		"įkalbėtumėte",
+		"įkalbėtumėt",
+		"įkalbėk",
+		"įkalbėki",
+		"įkalbėkime",
+		"įkalbėkim",
+		"įkalbėkite",
+		"įkalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įkalbė́k, įkalbė́ki",
 					"secondPlural": "įkalbė́kite, įkalbė́kit",
 					"firstPlural": "įkalbė́kime, įkalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įkalbu",
+					"secondSingular": "įkalbi",
+					"thirdSingular": "įkalba",
+					"firstPlural": "įkalbame, įkalbam",
+					"secondPlural": "įkalbate, įkalbat",
+					"thirdPlural": "įkalba"
+				},
+				"past": {
+					"firstSingular": "įkalbėjau",
+					"secondSingular": "įkalbėjai",
+					"thirdSingular": "įkalbėjo",
+					"firstPlural": "įkalbėjome, įkalbėjom",
+					"secondPlural": "įkalbėjote, įkalbėjot",
+					"thirdPlural": "įkalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "įkalbėdavau",
+					"secondSingular": "įkalbėdavai",
+					"thirdSingular": "įkalbėdavo",
+					"firstPlural": "įkalbėdavome, įkalbėdavom",
+					"secondPlural": "įkalbėdavote, įkalbėdavot",
+					"thirdPlural": "įkalbėdavo"
+				},
+				"future": {
+					"firstSingular": "įkalbėsiu",
+					"secondSingular": "įkalbėsi",
+					"thirdSingular": "įkalbės",
+					"firstPlural": "įkalbėsime, įkalbėsim",
+					"secondPlural": "įkalbėsite, įkalbėsit",
+					"thirdPlural": "įkalbės"
+				},
+				"conditional": {
+					"firstSingular": "įkalbėčiau",
+					"secondSingular": "įkalbėtum, įkalbėtumei",
+					"thirdSingular": "įkalbėtų",
+					"firstPlural": "įkalbėtumėme, įkalbėtumėm, įkalbėtume",
+					"secondPlural": "įkalbėtumėte, įkalbėtumėt",
+					"thirdPlural": "įkalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įkalbėk, įkalbėki",
+					"secondPlural": "įkalbėkite, įkalbėkit",
+					"firstPlural": "įkalbėkime, įkalbėkim"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kišẽnė",
 	"plain": "kišenė",
+	"stressedForms": [
+		"kišẽnė"
+	],
+	"plainForms": [
+		"kišenė",
+		"kišenės",
+		"kišenių",
+		"kišenei",
+		"kišenėms",
+		"kišenę",
+		"kišenes",
+		"kišene",
+		"kišenėmis",
+		"kišenėje",
+		"kišenėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kišẽnėmis",
 					"locative": "kišẽnėse",
 					"vocative": "kišẽnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kišenė",
+					"genitive": "kišenės",
+					"dative": "kišenei",
+					"accusative": "kišenę",
+					"instrumental": "kišene",
+					"locative": "kišenėje",
+					"vocative": "kišene"
+				},
+				"plural": {
+					"nominative": "kišenės",
+					"genitive": "kišenių",
+					"dative": "kišenėms",
+					"accusative": "kišenes",
+					"instrumental": "kišenėmis",
+					"locative": "kišenėse",
+					"vocative": "kišenės"
 				}
 			}
 		}

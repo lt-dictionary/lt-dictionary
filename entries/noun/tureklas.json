@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "turė̃klas",
 	"plain": "turėklas",
+	"stressedForms": [
+		"turė̃klas"
+	],
+	"plainForms": [
+		"turėklas",
+		"turėklai",
+		"turėklo",
+		"turėklų",
+		"turėklui",
+		"turėklams",
+		"turėklą",
+		"turėklus",
+		"turėklu",
+		"turėklais",
+		"turėkle",
+		"turėkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "turė̃klais",
 					"locative": "turė̃kluose",
 					"vocative": "turė̃klai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "turėklas",
+					"genitive": "turėklo",
+					"dative": "turėklui",
+					"accusative": "turėklą",
+					"instrumental": "turėklu",
+					"locative": "turėkle",
+					"vocative": "turėkle"
+				},
+				"plural": {
+					"nominative": "turėklai",
+					"genitive": "turėklų",
+					"dative": "turėklams",
+					"accusative": "turėklus",
+					"instrumental": "turėklais",
+					"locative": "turėkluose",
+					"vocative": "turėklai"
 				}
 			}
 		}

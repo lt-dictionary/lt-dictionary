@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "brakoniẽrius",
 	"plain": "brakonierius",
+	"stressedForms": [
+		"brakoniẽrius"
+	],
+	"plainForms": [
+		"brakonierius",
+		"brakonieriai",
+		"brakonieriaus",
+		"brakonierių",
+		"brakonieriui",
+		"brakonieriams",
+		"brakonieriumi",
+		"brakonieriais",
+		"brakonieriuje",
+		"brakonieriuose",
+		"brakonieriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "brakoniẽriais",
 					"locative": "brakoniẽriuose",
 					"vocative": "brakoniẽriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "brakonierius",
+					"genitive": "brakonieriaus",
+					"dative": "brakonieriui",
+					"accusative": "brakonierių",
+					"instrumental": "brakonieriumi",
+					"locative": "brakonieriuje",
+					"vocative": "brakonieriau"
+				},
+				"plural": {
+					"nominative": "brakonieriai",
+					"genitive": "brakonierių",
+					"dative": "brakonieriams",
+					"accusative": "brakonierius",
+					"instrumental": "brakonieriais",
+					"locative": "brakonieriuose",
+					"vocative": "brakonieriai"
 				}
 			}
 		}

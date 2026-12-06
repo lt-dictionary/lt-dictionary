@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šlapìmas",
 	"plain": "šlapimas",
+	"stressedForms": [
+		"šlapìmas"
+	],
+	"plainForms": [
+		"šlapimas",
+		"šlapimai",
+		"šlapimo",
+		"šlapimų",
+		"šlapimui",
+		"šlapimams",
+		"šlapimą",
+		"šlapimus",
+		"šlapimu",
+		"šlapimais",
+		"šlapime",
+		"šlapimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šlapìmais",
 					"locative": "šlapìmuose",
 					"vocative": "šlapìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šlapimas",
+					"genitive": "šlapimo",
+					"dative": "šlapimui",
+					"accusative": "šlapimą",
+					"instrumental": "šlapimu",
+					"locative": "šlapime",
+					"vocative": "šlapime"
+				},
+				"plural": {
+					"nominative": "šlapimai",
+					"genitive": "šlapimų",
+					"dative": "šlapimams",
+					"accusative": "šlapimus",
+					"instrumental": "šlapimais",
+					"locative": "šlapimuose",
+					"vocative": "šlapimai"
 				}
 			}
 		}

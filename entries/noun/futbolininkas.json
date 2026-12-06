@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fùtbolininkas",
 	"plain": "futbolininkas",
+	"stressedForms": [
+		"fùtbolininkas"
+	],
+	"plainForms": [
+		"futbolininkas",
+		"futbolininkai",
+		"futbolininko",
+		"futbolininkų",
+		"futbolininkui",
+		"futbolininkams",
+		"futbolininką",
+		"futbolininkus",
+		"futbolininku",
+		"futbolininkais",
+		"futbolininke",
+		"futbolininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fùtbolininkais",
 					"locative": "fùtbolininkuose",
 					"vocative": "fùtbolininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "futbolininkas",
+					"genitive": "futbolininko",
+					"dative": "futbolininkui",
+					"accusative": "futbolininką",
+					"instrumental": "futbolininku",
+					"locative": "futbolininke",
+					"vocative": "futbolininke"
+				},
+				"plural": {
+					"nominative": "futbolininkai",
+					"genitive": "futbolininkų",
+					"dative": "futbolininkams",
+					"accusative": "futbolininkus",
+					"instrumental": "futbolininkais",
+					"locative": "futbolininkuose",
+					"vocative": "futbolininkai"
 				}
 			}
 		}

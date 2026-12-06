@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ledýnas",
 	"plain": "ledynas",
+	"stressedForms": [
+		"ledýnas"
+	],
+	"plainForms": [
+		"ledynas",
+		"ledynai",
+		"ledyno",
+		"ledynų",
+		"ledynui",
+		"ledynams",
+		"ledyną",
+		"ledynus",
+		"ledynu",
+		"ledynais",
+		"ledyne",
+		"ledynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ledýnais",
 					"locative": "ledýnuose",
 					"vocative": "ledýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ledynas",
+					"genitive": "ledyno",
+					"dative": "ledynui",
+					"accusative": "ledyną",
+					"instrumental": "ledynu",
+					"locative": "ledyne",
+					"vocative": "ledyne"
+				},
+				"plural": {
+					"nominative": "ledynai",
+					"genitive": "ledynų",
+					"dative": "ledynams",
+					"accusative": "ledynus",
+					"instrumental": "ledynais",
+					"locative": "ledynuose",
+					"vocative": "ledynai"
 				}
 			}
 		}

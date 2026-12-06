@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tem̃ti",
 	"plain": "temti",
+	"stressedForms": [
+		"tem̃ti"
+	],
+	"plainForms": [
+		"temti",
+		"temstu",
+		"temau",
+		"temdavau",
+		"temsiu",
+		"temčiau",
+		"temsti",
+		"temai",
+		"temdavai",
+		"temsi",
+		"temtum",
+		"temtumei",
+		"temsta",
+		"temo",
+		"temdavo",
+		"tems",
+		"temtų",
+		"temstame",
+		"temstam",
+		"temome",
+		"temom",
+		"temdavome",
+		"temdavom",
+		"temsime",
+		"temsim",
+		"temtumėme",
+		"temtumėm",
+		"temtume",
+		"temstate",
+		"temstat",
+		"temote",
+		"temot",
+		"temdavote",
+		"temdavot",
+		"temsite",
+		"temsit",
+		"temtumėte",
+		"temtumėt",
+		"temk",
+		"temki",
+		"temkime",
+		"temkim",
+		"temkite",
+		"temkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tem̃k, tem̃ki",
 					"secondPlural": "tem̃kite, tem̃kit",
 					"firstPlural": "tem̃kime, tem̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "temstu",
+					"secondSingular": "temsti",
+					"thirdSingular": "temsta",
+					"firstPlural": "temstame, temstam",
+					"secondPlural": "temstate, temstat",
+					"thirdPlural": "temsta"
+				},
+				"past": {
+					"firstSingular": "temau",
+					"secondSingular": "temai",
+					"thirdSingular": "temo",
+					"firstPlural": "temome, temom",
+					"secondPlural": "temote, temot",
+					"thirdPlural": "temo"
+				},
+				"pastFrequent": {
+					"firstSingular": "temdavau",
+					"secondSingular": "temdavai",
+					"thirdSingular": "temdavo",
+					"firstPlural": "temdavome, temdavom",
+					"secondPlural": "temdavote, temdavot",
+					"thirdPlural": "temdavo"
+				},
+				"future": {
+					"firstSingular": "temsiu",
+					"secondSingular": "temsi",
+					"thirdSingular": "tems",
+					"firstPlural": "temsime, temsim",
+					"secondPlural": "temsite, temsit",
+					"thirdPlural": "tems"
+				},
+				"conditional": {
+					"firstSingular": "temčiau",
+					"secondSingular": "temtum, temtumei",
+					"thirdSingular": "temtų",
+					"firstPlural": "temtumėme, temtumėm, temtume",
+					"secondPlural": "temtumėte, temtumėt",
+					"thirdPlural": "temtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "temk, temki",
+					"secondPlural": "temkite, temkit",
+					"firstPlural": "temkime, temkim"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "leñkiškas",
 	"plain": "lenkiškas",
+	"stressedForms": [
+		"leñkiškas"
+	],
+	"plainForms": [
+		"lenkiškas",
+		"lenkiški",
+		"lenkiška",
+		"lenkiškos",
+		"lenkiško",
+		"lenkiškų",
+		"lenkiškam",
+		"lenkiškiems",
+		"lenkiškai",
+		"lenkiškoms",
+		"lenkišką",
+		"lenkiškus",
+		"lenkišku",
+		"lenkiškais",
+		"lenkiškomis",
+		"lenkiškame",
+		"lenkiškuose",
+		"lenkiškoje",
+		"lenkiškose",
+		"lenkiškasis",
+		"lenkiškieji",
+		"lenkiškoji",
+		"lenkiškosios",
+		"lenkiškojo",
+		"lenkiškųjų",
+		"lenkiškajam",
+		"lenkiškiesiems",
+		"lenkiškajai",
+		"lenkiškosioms",
+		"lenkiškąjį",
+		"lenkiškuosius",
+		"lenkiškąją",
+		"lenkiškąsias",
+		"lenkiškuoju",
+		"lenkiškaisiais",
+		"lenkiškąja",
+		"lenkiškosiomis",
+		"lenkiškajame",
+		"lenkiškuosiuose",
+		"lenkiškojoje",
+		"lenkiškosiose",
+		"lenkiškesnis",
+		"lenkiškesni",
+		"lenkiškesnė",
+		"lenkiškesnės",
+		"lenkiškesnio",
+		"lenkiškesnių",
+		"lenkiškesniam",
+		"lenkiškesniems",
+		"lenkiškesnei",
+		"lenkiškesnėms",
+		"lenkiškesnį",
+		"lenkiškesnius",
+		"lenkiškesnę",
+		"lenkiškesnes",
+		"lenkiškesniu",
+		"lenkiškesniais",
+		"lenkiškesne",
+		"lenkiškesnėmis",
+		"lenkiškesniame",
+		"lenkiškesniuose",
+		"lenkiškesnėje",
+		"lenkiškesnėse",
+		"lenkiškiausias",
+		"lenkiškiausi",
+		"lenkiškiausia",
+		"lenkiškiausios",
+		"lenkiškiausio",
+		"lenkiškiausių",
+		"lenkiškiausiam",
+		"lenkiškiausiems",
+		"lenkiškiausiai",
+		"lenkiškiausioms",
+		"lenkiškiausią",
+		"lenkiškiausius",
+		"lenkiškiausiu",
+		"lenkiškiausiais",
+		"lenkiškiausiomis",
+		"lenkiškiausiame",
+		"lenkiškiausiuose",
+		"lenkiškiausioje",
+		"lenkiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "lenkiškiáusiomis",
 					"locative": "lenkiškiáusiose",
 					"vocative": "lenkiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lenkiškas",
+					"genitive": "lenkiško",
+					"dative": "lenkiškam",
+					"accusative": "lenkišką",
+					"instrumental": "lenkišku",
+					"locative": "lenkiškame",
+					"vocative": "lenkiškas"
+				},
+				"masculine.plural": {
+					"nominative": "lenkiški",
+					"genitive": "lenkiškų",
+					"dative": "lenkiškiems",
+					"accusative": "lenkiškus",
+					"instrumental": "lenkiškais",
+					"locative": "lenkiškuose",
+					"vocative": "lenkiški"
+				},
+				"feminine.singular": {
+					"nominative": "lenkiška",
+					"genitive": "lenkiškos",
+					"dative": "lenkiškai",
+					"accusative": "lenkišką",
+					"instrumental": "lenkiška",
+					"locative": "lenkiškoje",
+					"vocative": "lenkiška"
+				},
+				"feminine.plural": {
+					"nominative": "lenkiškos",
+					"genitive": "lenkiškų",
+					"dative": "lenkiškoms",
+					"accusative": "lenkiškas",
+					"instrumental": "lenkiškomis",
+					"locative": "lenkiškose",
+					"vocative": "lenkiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lenkiškasis",
+					"genitive": "lenkiškojo",
+					"dative": "lenkiškajam",
+					"accusative": "lenkiškąjį",
+					"instrumental": "lenkiškuoju",
+					"locative": "lenkiškajame",
+					"vocative": "lenkiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "lenkiškieji",
+					"genitive": "lenkiškųjų",
+					"dative": "lenkiškiesiems",
+					"accusative": "lenkiškuosius",
+					"instrumental": "lenkiškaisiais",
+					"locative": "lenkiškuosiuose",
+					"vocative": "lenkiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "lenkiškoji",
+					"genitive": "lenkiškosios",
+					"dative": "lenkiškajai",
+					"accusative": "lenkiškąją",
+					"instrumental": "lenkiškąja",
+					"locative": "lenkiškojoje",
+					"vocative": "lenkiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "lenkiškosios",
+					"genitive": "lenkiškųjų",
+					"dative": "lenkiškosioms",
+					"accusative": "lenkiškąsias",
+					"instrumental": "lenkiškosiomis",
+					"locative": "lenkiškosiose",
+					"vocative": "lenkiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lenkiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lenkiškesnis",
+					"genitive": "lenkiškesnio",
+					"dative": "lenkiškesniam",
+					"accusative": "lenkiškesnį",
+					"instrumental": "lenkiškesniu",
+					"locative": "lenkiškesniame",
+					"vocative": "lenkiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lenkiškesni",
+					"genitive": "lenkiškesnių",
+					"dative": "lenkiškesniems",
+					"accusative": "lenkiškesnius",
+					"instrumental": "lenkiškesniais",
+					"locative": "lenkiškesniuose",
+					"vocative": "lenkiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "lenkiškesnė",
+					"genitive": "lenkiškesnės",
+					"dative": "lenkiškesnei",
+					"accusative": "lenkiškesnę",
+					"instrumental": "lenkiškesne",
+					"locative": "lenkiškesnėje",
+					"vocative": "lenkiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lenkiškesnės",
+					"genitive": "lenkiškesnių",
+					"dative": "lenkiškesnėms",
+					"accusative": "lenkiškesnes",
+					"instrumental": "lenkiškesnėmis",
+					"locative": "lenkiškesnėse",
+					"vocative": "lenkiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lenkiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lenkiškiausias",
+					"genitive": "lenkiškiausio",
+					"dative": "lenkiškiausiam",
+					"accusative": "lenkiškiausią",
+					"instrumental": "lenkiškiausiu",
+					"locative": "lenkiškiausiame",
+					"vocative": "lenkiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "lenkiškiausi",
+					"genitive": "lenkiškiausių",
+					"dative": "lenkiškiausiems",
+					"accusative": "lenkiškiausius",
+					"instrumental": "lenkiškiausiais",
+					"locative": "lenkiškiausiuose",
+					"vocative": "lenkiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "lenkiškiausia",
+					"genitive": "lenkiškiausios",
+					"dative": "lenkiškiausiai",
+					"accusative": "lenkiškiausią",
+					"instrumental": "lenkiškiausia",
+					"locative": "lenkiškiausioje",
+					"vocative": "lenkiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "lenkiškiausios",
+					"genitive": "lenkiškiausių",
+					"dative": "lenkiškiausioms",
+					"accusative": "lenkiškiausias",
+					"instrumental": "lenkiškiausiomis",
+					"locative": "lenkiškiausiose",
+					"vocative": "lenkiškiausios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tar̃ti",
 	"plain": "tarti",
+	"stressedForms": [
+		"tar̃ti"
+	],
+	"plainForms": [
+		"tarti",
+		"tariu",
+		"tariau",
+		"tardavau",
+		"tarsiu",
+		"tarčiau",
+		"tari",
+		"tarei",
+		"tardavai",
+		"tarsi",
+		"tartum",
+		"tartumei",
+		"taria",
+		"tarė",
+		"tardavo",
+		"tars",
+		"tartų",
+		"tariame",
+		"tariam",
+		"tarėme",
+		"tarėm",
+		"tardavome",
+		"tardavom",
+		"tarsime",
+		"tarsim",
+		"tartumėme",
+		"tartumėm",
+		"tartume",
+		"tariate",
+		"tariat",
+		"tarėte",
+		"tarėt",
+		"tardavote",
+		"tardavot",
+		"tarsite",
+		"tarsit",
+		"tartumėte",
+		"tartumėt",
+		"tark",
+		"tarki",
+		"tarkime",
+		"tarkim",
+		"tarkite",
+		"tarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tar̃k, tar̃ki",
 					"secondPlural": "tar̃kite, tar̃kit",
 					"firstPlural": "tar̃kime, tar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tariu",
+					"secondSingular": "tari",
+					"thirdSingular": "taria",
+					"firstPlural": "tariame, tariam",
+					"secondPlural": "tariate, tariat",
+					"thirdPlural": "taria"
+				},
+				"past": {
+					"firstSingular": "tariau",
+					"secondSingular": "tarei",
+					"thirdSingular": "tarė",
+					"firstPlural": "tarėme, tarėm",
+					"secondPlural": "tarėte, tarėt",
+					"thirdPlural": "tarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "tardavau",
+					"secondSingular": "tardavai",
+					"thirdSingular": "tardavo",
+					"firstPlural": "tardavome, tardavom",
+					"secondPlural": "tardavote, tardavot",
+					"thirdPlural": "tardavo"
+				},
+				"future": {
+					"firstSingular": "tarsiu",
+					"secondSingular": "tarsi",
+					"thirdSingular": "tars",
+					"firstPlural": "tarsime, tarsim",
+					"secondPlural": "tarsite, tarsit",
+					"thirdPlural": "tars"
+				},
+				"conditional": {
+					"firstSingular": "tarčiau",
+					"secondSingular": "tartum, tartumei",
+					"thirdSingular": "tartų",
+					"firstPlural": "tartumėme, tartumėm, tartume",
+					"secondPlural": "tartumėte, tartumėt",
+					"thirdPlural": "tartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tark, tarki",
+					"secondPlural": "tarkite, tarkit",
+					"firstPlural": "tarkime, tarkim"
 				}
 			}
 		}

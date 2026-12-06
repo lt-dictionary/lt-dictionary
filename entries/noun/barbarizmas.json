@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "barbarìzmas",
 	"plain": "barbarizmas",
+	"stressedForms": [
+		"barbarìzmas"
+	],
+	"plainForms": [
+		"barbarizmas",
+		"barbarizmai",
+		"barbarizmo",
+		"barbarizmų",
+		"barbarizmui",
+		"barbarizmams",
+		"barbarizmą",
+		"barbarizmus",
+		"barbarizmu",
+		"barbarizmais",
+		"barbarizme",
+		"barbarizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "barbarìzmais",
 					"locative": "barbarìzmuose",
 					"vocative": "barbarìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "barbarizmas",
+					"genitive": "barbarizmo",
+					"dative": "barbarizmui",
+					"accusative": "barbarizmą",
+					"instrumental": "barbarizmu",
+					"locative": "barbarizme",
+					"vocative": "barbarizme"
+				},
+				"plural": {
+					"nominative": "barbarizmai",
+					"genitive": "barbarizmų",
+					"dative": "barbarizmams",
+					"accusative": "barbarizmus",
+					"instrumental": "barbarizmais",
+					"locative": "barbarizmuose",
+					"vocative": "barbarizmai"
 				}
 			}
 		}

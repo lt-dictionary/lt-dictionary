@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "susitìkti",
 	"plain": "susitikti",
+	"stressedForms": [
+		"susitìkti"
+	],
+	"plainForms": [
+		"susitikti",
+		"susitinku",
+		"susitikau",
+		"susitikdavau",
+		"susitiksiu",
+		"susitikčiau",
+		"susitinki",
+		"susitikai",
+		"susitikdavai",
+		"susitiksi",
+		"susitiktum",
+		"susitiktumei",
+		"susitinka",
+		"susitiko",
+		"susitikdavo",
+		"susitiks",
+		"susitiktų",
+		"susitinkame",
+		"susitinkam",
+		"susitikome",
+		"susitikom",
+		"susitikdavome",
+		"susitikdavom",
+		"susitiksime",
+		"susitiksim",
+		"susitiktumėme",
+		"susitiktumėm",
+		"susitiktume",
+		"susitinkate",
+		"susitinkat",
+		"susitikote",
+		"susitikot",
+		"susitikdavote",
+		"susitikdavot",
+		"susitiksite",
+		"susitiksit",
+		"susitiktumėte",
+		"susitiktumėt",
+		"susitik",
+		"susitiki",
+		"susitikime",
+		"susitikim",
+		"susitikite",
+		"susitikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "susitìk, susitìki",
 					"secondPlural": "susitìkite, susitìkit",
 					"firstPlural": "susitìkime, susitìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "susitinku",
+					"secondSingular": "susitinki",
+					"thirdSingular": "susitinka",
+					"firstPlural": "susitinkame, susitinkam",
+					"secondPlural": "susitinkate, susitinkat",
+					"thirdPlural": "susitinka"
+				},
+				"past": {
+					"firstSingular": "susitikau",
+					"secondSingular": "susitikai",
+					"thirdSingular": "susitiko",
+					"firstPlural": "susitikome, susitikom",
+					"secondPlural": "susitikote, susitikot",
+					"thirdPlural": "susitiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "susitikdavau",
+					"secondSingular": "susitikdavai",
+					"thirdSingular": "susitikdavo",
+					"firstPlural": "susitikdavome, susitikdavom",
+					"secondPlural": "susitikdavote, susitikdavot",
+					"thirdPlural": "susitikdavo"
+				},
+				"future": {
+					"firstSingular": "susitiksiu",
+					"secondSingular": "susitiksi",
+					"thirdSingular": "susitiks",
+					"firstPlural": "susitiksime, susitiksim",
+					"secondPlural": "susitiksite, susitiksit",
+					"thirdPlural": "susitiks"
+				},
+				"conditional": {
+					"firstSingular": "susitikčiau",
+					"secondSingular": "susitiktum, susitiktumei",
+					"thirdSingular": "susitiktų",
+					"firstPlural": "susitiktumėme, susitiktumėm, susitiktume",
+					"secondPlural": "susitiktumėte, susitiktumėt",
+					"thirdPlural": "susitiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "susitik, susitiki",
+					"secondPlural": "susitikite, susitikit",
+					"firstPlural": "susitikime, susitikim"
 				}
 			}
 		}

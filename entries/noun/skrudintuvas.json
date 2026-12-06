@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skrudintùvas",
 	"plain": "skrudintuvas",
+	"stressedForms": [
+		"skrudintùvas"
+	],
+	"plainForms": [
+		"skrudintuvas",
+		"skrudintuvai",
+		"skrudintuvo",
+		"skrudintuvų",
+		"skrudintuvui",
+		"skrudintuvams",
+		"skrudintuvą",
+		"skrudintuvus",
+		"skrudintuvu",
+		"skrudintuvais",
+		"skrudintuve",
+		"skrudintuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skrudintùvais",
 					"locative": "skrudintùvuose",
 					"vocative": "skrudintùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skrudintuvas",
+					"genitive": "skrudintuvo",
+					"dative": "skrudintuvui",
+					"accusative": "skrudintuvą",
+					"instrumental": "skrudintuvu",
+					"locative": "skrudintuve",
+					"vocative": "skrudintuve"
+				},
+				"plural": {
+					"nominative": "skrudintuvai",
+					"genitive": "skrudintuvų",
+					"dative": "skrudintuvams",
+					"accusative": "skrudintuvus",
+					"instrumental": "skrudintuvais",
+					"locative": "skrudintuvuose",
+					"vocative": "skrudintuvai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vélti",
 	"plain": "velti",
+	"stressedForms": [
+		"vélti"
+	],
+	"plainForms": [
+		"velti",
+		"veliu",
+		"vėliau",
+		"veldavau",
+		"velsiu",
+		"velčiau",
+		"veli",
+		"vėlei",
+		"veldavai",
+		"velsi",
+		"veltum",
+		"veltumei",
+		"velia",
+		"vėlė",
+		"veldavo",
+		"vels",
+		"veltų",
+		"veliame",
+		"veliam",
+		"vėlėme",
+		"vėlėm",
+		"veldavome",
+		"veldavom",
+		"velsime",
+		"velsim",
+		"veltumėme",
+		"veltumėm",
+		"veltume",
+		"veliate",
+		"veliat",
+		"vėlėte",
+		"vėlėt",
+		"veldavote",
+		"veldavot",
+		"velsite",
+		"velsit",
+		"veltumėte",
+		"veltumėt",
+		"velk",
+		"velki",
+		"velkime",
+		"velkim",
+		"velkite",
+		"velkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vélk, vélki",
 					"secondPlural": "vélkite, vélkit",
 					"firstPlural": "vélkime, vélkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veliu",
+					"secondSingular": "veli",
+					"thirdSingular": "velia",
+					"firstPlural": "veliame, veliam",
+					"secondPlural": "veliate, veliat",
+					"thirdPlural": "velia"
+				},
+				"past": {
+					"firstSingular": "vėliau",
+					"secondSingular": "vėlei",
+					"thirdSingular": "vėlė",
+					"firstPlural": "vėlėme, vėlėm",
+					"secondPlural": "vėlėte, vėlėt",
+					"thirdPlural": "vėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "veldavau",
+					"secondSingular": "veldavai",
+					"thirdSingular": "veldavo",
+					"firstPlural": "veldavome, veldavom",
+					"secondPlural": "veldavote, veldavot",
+					"thirdPlural": "veldavo"
+				},
+				"future": {
+					"firstSingular": "velsiu",
+					"secondSingular": "velsi",
+					"thirdSingular": "vels",
+					"firstPlural": "velsime, velsim",
+					"secondPlural": "velsite, velsit",
+					"thirdPlural": "vels"
+				},
+				"conditional": {
+					"firstSingular": "velčiau",
+					"secondSingular": "veltum, veltumei",
+					"thirdSingular": "veltų",
+					"firstPlural": "veltumėme, veltumėm, veltume",
+					"secondPlural": "veltumėte, veltumėt",
+					"thirdPlural": "veltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "velk, velki",
+					"secondPlural": "velkite, velkit",
+					"firstPlural": "velkime, velkim"
 				}
 			}
 		}

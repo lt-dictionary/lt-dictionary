@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lañkas",
 	"plain": "lankas",
+	"stressedForms": [
+		"lañkas"
+	],
+	"plainForms": [
+		"lankas",
+		"lankai",
+		"lanko",
+		"lankų",
+		"lankui",
+		"lankams",
+		"lanką",
+		"lankus",
+		"lanku",
+		"lankais",
+		"lanke",
+		"lankuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lankaĩs",
 					"locative": "lankuosè",
 					"vocative": "lankaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lankas",
+					"genitive": "lanko",
+					"dative": "lankui",
+					"accusative": "lanką",
+					"instrumental": "lanku",
+					"locative": "lanke",
+					"vocative": "lanke"
+				},
+				"plural": {
+					"nominative": "lankai",
+					"genitive": "lankų",
+					"dative": "lankams",
+					"accusative": "lankus",
+					"instrumental": "lankais",
+					"locative": "lankuose",
+					"vocative": "lankai"
 				}
 			}
 		}

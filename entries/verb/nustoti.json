@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nustóti",
 	"plain": "nustoti",
+	"stressedForms": [
+		"nustóti"
+	],
+	"plainForms": [
+		"nustoti",
+		"nustoju",
+		"nustojau",
+		"nustodavau",
+		"nustosiu",
+		"nustočiau",
+		"nustoji",
+		"nustojai",
+		"nustodavai",
+		"nustosi",
+		"nustotum",
+		"nustotumei",
+		"nustoja",
+		"nustojo",
+		"nustodavo",
+		"nustos",
+		"nustotų",
+		"nustojame",
+		"nustojam",
+		"nustojome",
+		"nustojom",
+		"nustodavome",
+		"nustodavom",
+		"nustosime",
+		"nustosim",
+		"nustotumėme",
+		"nustotumėm",
+		"nustotume",
+		"nustojate",
+		"nustojat",
+		"nustojote",
+		"nustojot",
+		"nustodavote",
+		"nustodavot",
+		"nustosite",
+		"nustosit",
+		"nustotumėte",
+		"nustotumėt",
+		"nustok",
+		"nustoki",
+		"nustokime",
+		"nustokim",
+		"nustokite",
+		"nustokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nustók, nustóki",
 					"secondPlural": "nustókite, nustókit",
 					"firstPlural": "nustókime, nustókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nustoju",
+					"secondSingular": "nustoji",
+					"thirdSingular": "nustoja",
+					"firstPlural": "nustojame, nustojam",
+					"secondPlural": "nustojate, nustojat",
+					"thirdPlural": "nustoja"
+				},
+				"past": {
+					"firstSingular": "nustojau",
+					"secondSingular": "nustojai",
+					"thirdSingular": "nustojo",
+					"firstPlural": "nustojome, nustojom",
+					"secondPlural": "nustojote, nustojot",
+					"thirdPlural": "nustojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nustodavau",
+					"secondSingular": "nustodavai",
+					"thirdSingular": "nustodavo",
+					"firstPlural": "nustodavome, nustodavom",
+					"secondPlural": "nustodavote, nustodavot",
+					"thirdPlural": "nustodavo"
+				},
+				"future": {
+					"firstSingular": "nustosiu",
+					"secondSingular": "nustosi",
+					"thirdSingular": "nustos",
+					"firstPlural": "nustosime, nustosim",
+					"secondPlural": "nustosite, nustosit",
+					"thirdPlural": "nustos"
+				},
+				"conditional": {
+					"firstSingular": "nustočiau",
+					"secondSingular": "nustotum, nustotumei",
+					"thirdSingular": "nustotų",
+					"firstPlural": "nustotumėme, nustotumėm, nustotume",
+					"secondPlural": "nustotumėte, nustotumėt",
+					"thirdPlural": "nustotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nustok, nustoki",
+					"secondPlural": "nustokite, nustokit",
+					"firstPlural": "nustokime, nustokim"
 				}
 			}
 		}

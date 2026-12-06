@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "giẽsmininkas",
 	"plain": "giesmininkas",
+	"stressedForms": [
+		"giẽsmininkas"
+	],
+	"plainForms": [
+		"giesmininkas",
+		"giesmininkai",
+		"giesmininko",
+		"giesmininkų",
+		"giesmininkui",
+		"giesmininkams",
+		"giesmininką",
+		"giesmininkus",
+		"giesmininku",
+		"giesmininkais",
+		"giesmininke",
+		"giesmininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "giẽsmininkais",
 					"locative": "giẽsmininkuose",
 					"vocative": "giẽsmininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "giesmininkas",
+					"genitive": "giesmininko",
+					"dative": "giesmininkui",
+					"accusative": "giesmininką",
+					"instrumental": "giesmininku",
+					"locative": "giesmininke",
+					"vocative": "giesmininke"
+				},
+				"plural": {
+					"nominative": "giesmininkai",
+					"genitive": "giesmininkų",
+					"dative": "giesmininkams",
+					"accusative": "giesmininkus",
+					"instrumental": "giesmininkais",
+					"locative": "giesmininkuose",
+					"vocative": "giesmininkai"
 				}
 			}
 		}

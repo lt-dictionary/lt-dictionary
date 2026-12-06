@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "reikalãvimas",
 	"plain": "reikalavimas",
+	"stressedForms": [
+		"reikalãvimas"
+	],
+	"plainForms": [
+		"reikalavimas",
+		"reikalavimai",
+		"reikalavimo",
+		"reikalavimų",
+		"reikalavimui",
+		"reikalavimams",
+		"reikalavimą",
+		"reikalavimus",
+		"reikalavimu",
+		"reikalavimais",
+		"reikalavime",
+		"reikalavimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "reikalãvimais",
 					"locative": "reikalãvimuose",
 					"vocative": "reikalãvimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "reikalavimas",
+					"genitive": "reikalavimo",
+					"dative": "reikalavimui",
+					"accusative": "reikalavimą",
+					"instrumental": "reikalavimu",
+					"locative": "reikalavime",
+					"vocative": "reikalavime"
+				},
+				"plural": {
+					"nominative": "reikalavimai",
+					"genitive": "reikalavimų",
+					"dative": "reikalavimams",
+					"accusative": "reikalavimus",
+					"instrumental": "reikalavimais",
+					"locative": "reikalavimuose",
+					"vocative": "reikalavimai"
 				}
 			}
 		}

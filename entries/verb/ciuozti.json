@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "čiuõžti",
 	"plain": "čiuožti",
+	"stressedForms": [
+		"čiuõžti"
+	],
+	"plainForms": [
+		"čiuožti",
+		"čiuožiu",
+		"čiuožiau",
+		"čiuoždavau",
+		"čiuošiu",
+		"čiuožčiau",
+		"čiuoži",
+		"čiuožei",
+		"čiuoždavai",
+		"čiuoši",
+		"čiuožtum",
+		"čiuožtumei",
+		"čiuožia",
+		"čiuožė",
+		"čiuoždavo",
+		"čiuoš",
+		"čiuožtų",
+		"čiuožiame",
+		"čiuožiam",
+		"čiuožėme",
+		"čiuožėm",
+		"čiuoždavome",
+		"čiuoždavom",
+		"čiuošime",
+		"čiuošim",
+		"čiuožtumėme",
+		"čiuožtumėm",
+		"čiuožtume",
+		"čiuožiate",
+		"čiuožiat",
+		"čiuožėte",
+		"čiuožėt",
+		"čiuoždavote",
+		"čiuoždavot",
+		"čiuošite",
+		"čiuošit",
+		"čiuožtumėte",
+		"čiuožtumėt",
+		"čiuožk",
+		"čiuožki",
+		"čiuožkime",
+		"čiuožkim",
+		"čiuožkite",
+		"čiuožkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "čiuõžk, čiuõžki",
 					"secondPlural": "čiuõžkite, čiuõžkit",
 					"firstPlural": "čiuõžkime, čiuõžkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "čiuožiu",
+					"secondSingular": "čiuoži",
+					"thirdSingular": "čiuožia",
+					"firstPlural": "čiuožiame, čiuožiam",
+					"secondPlural": "čiuožiate, čiuožiat",
+					"thirdPlural": "čiuožia"
+				},
+				"past": {
+					"firstSingular": "čiuožiau",
+					"secondSingular": "čiuožei",
+					"thirdSingular": "čiuožė",
+					"firstPlural": "čiuožėme, čiuožėm",
+					"secondPlural": "čiuožėte, čiuožėt",
+					"thirdPlural": "čiuožė"
+				},
+				"pastFrequent": {
+					"firstSingular": "čiuoždavau",
+					"secondSingular": "čiuoždavai",
+					"thirdSingular": "čiuoždavo",
+					"firstPlural": "čiuoždavome, čiuoždavom",
+					"secondPlural": "čiuoždavote, čiuoždavot",
+					"thirdPlural": "čiuoždavo"
+				},
+				"future": {
+					"firstSingular": "čiuošiu",
+					"secondSingular": "čiuoši",
+					"thirdSingular": "čiuoš",
+					"firstPlural": "čiuošime, čiuošim",
+					"secondPlural": "čiuošite, čiuošit",
+					"thirdPlural": "čiuoš"
+				},
+				"conditional": {
+					"firstSingular": "čiuožčiau",
+					"secondSingular": "čiuožtum, čiuožtumei",
+					"thirdSingular": "čiuožtų",
+					"firstPlural": "čiuožtumėme, čiuožtumėm, čiuožtume",
+					"secondPlural": "čiuožtumėte, čiuožtumėt",
+					"thirdPlural": "čiuožtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "čiuožk, čiuožki",
+					"secondPlural": "čiuožkite, čiuožkit",
+					"firstPlural": "čiuožkime, čiuožkim"
 				}
 			}
 		}

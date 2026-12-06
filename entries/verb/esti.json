@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ė́sti",
 	"plain": "ėsti",
+	"stressedForms": [
+		"ė́sti"
+	],
+	"plainForms": [
+		"ėsti",
+		"ėdu",
+		"ėdžiau",
+		"ėsdavau",
+		"ėsiu",
+		"ėsčiau",
+		"ėdi",
+		"ėdei",
+		"ėsdavai",
+		"ėsi",
+		"ėstum",
+		"ėstumei",
+		"ėda",
+		"ėdė",
+		"ėsdavo",
+		"ės",
+		"ėstų",
+		"ėdame",
+		"ėdam",
+		"ėdėme",
+		"ėdėm",
+		"ėsdavome",
+		"ėsdavom",
+		"ėsime",
+		"ėsim",
+		"ėstumėme",
+		"ėstumėm",
+		"ėstume",
+		"ėdate",
+		"ėdat",
+		"ėdėte",
+		"ėdėt",
+		"ėsdavote",
+		"ėsdavot",
+		"ėsite",
+		"ėsit",
+		"ėstumėte",
+		"ėstumėt",
+		"ėsk",
+		"ėski",
+		"ėskime",
+		"ėskim",
+		"ėskite",
+		"ėskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ė́sk, ė́ski",
 					"secondPlural": "ė́skite, ė́skit",
 					"firstPlural": "ė́skime, ė́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ėdu",
+					"secondSingular": "ėdi",
+					"thirdSingular": "ėda",
+					"firstPlural": "ėdame, ėdam",
+					"secondPlural": "ėdate, ėdat",
+					"thirdPlural": "ėda"
+				},
+				"past": {
+					"firstSingular": "ėdžiau",
+					"secondSingular": "ėdei",
+					"thirdSingular": "ėdė",
+					"firstPlural": "ėdėme, ėdėm",
+					"secondPlural": "ėdėte, ėdėt",
+					"thirdPlural": "ėdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ėsdavau",
+					"secondSingular": "ėsdavai",
+					"thirdSingular": "ėsdavo",
+					"firstPlural": "ėsdavome, ėsdavom",
+					"secondPlural": "ėsdavote, ėsdavot",
+					"thirdPlural": "ėsdavo"
+				},
+				"future": {
+					"firstSingular": "ėsiu",
+					"secondSingular": "ėsi",
+					"thirdSingular": "ės",
+					"firstPlural": "ėsime, ėsim",
+					"secondPlural": "ėsite, ėsit",
+					"thirdPlural": "ės"
+				},
+				"conditional": {
+					"firstSingular": "ėsčiau",
+					"secondSingular": "ėstum, ėstumei",
+					"thirdSingular": "ėstų",
+					"firstPlural": "ėstumėme, ėstumėm, ėstume",
+					"secondPlural": "ėstumėte, ėstumėt",
+					"thirdPlural": "ėstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ėsk, ėski",
+					"secondPlural": "ėskite, ėskit",
+					"firstPlural": "ėskime, ėskim"
 				}
 			}
 		}

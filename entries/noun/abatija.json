@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "abatijà",
 	"plain": "abatija",
+	"stressedForms": [
+		"abatijà"
+	],
+	"plainForms": [
+		"abatija",
+		"abatijos",
+		"abatijų",
+		"abatijai",
+		"abatijoms",
+		"abatiją",
+		"abatijas",
+		"abatijomis",
+		"abatijoje",
+		"abatijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "abatìjomis",
 					"locative": "abatìjose",
 					"vocative": "abatìjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abatija",
+					"genitive": "abatijos",
+					"dative": "abatijai",
+					"accusative": "abatiją",
+					"instrumental": "abatija",
+					"locative": "abatijoje",
+					"vocative": "abatija"
+				},
+				"plural": {
+					"nominative": "abatijos",
+					"genitive": "abatijų",
+					"dative": "abatijoms",
+					"accusative": "abatijas",
+					"instrumental": "abatijomis",
+					"locative": "abatijose",
+					"vocative": "abatijos"
 				}
 			}
 		}

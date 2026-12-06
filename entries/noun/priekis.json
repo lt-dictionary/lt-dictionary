@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "príekis",
 	"plain": "priekis",
+	"stressedForms": [
+		"príekis"
+	],
+	"plainForms": [
+		"priekis",
+		"priekiai",
+		"priekio",
+		"priekių",
+		"priekiui",
+		"priekiams",
+		"priekį",
+		"priekius",
+		"priekiu",
+		"priekiais",
+		"priekyje",
+		"priekiuose",
+		"prieki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "príekiais",
 					"locative": "príekiuose",
 					"vocative": "príekiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priekis",
+					"genitive": "priekio",
+					"dative": "priekiui",
+					"accusative": "priekį",
+					"instrumental": "priekiu",
+					"locative": "priekyje",
+					"vocative": "prieki"
+				},
+				"plural": {
+					"nominative": "priekiai",
+					"genitive": "priekių",
+					"dative": "priekiams",
+					"accusative": "priekius",
+					"instrumental": "priekiais",
+					"locative": "priekiuose",
+					"vocative": "priekiai"
 				}
 			}
 		}

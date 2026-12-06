@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "svãras",
 	"plain": "svaras",
+	"stressedForms": [
+		"svãras"
+	],
+	"plainForms": [
+		"svaras",
+		"svarai",
+		"svaro",
+		"svarų",
+		"svarui",
+		"svarams",
+		"svarą",
+		"svarus",
+		"svaru",
+		"svarais",
+		"svare",
+		"svaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "svãrais",
 					"locative": "svãruose",
 					"vocative": "svãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svaras",
+					"genitive": "svaro",
+					"dative": "svarui",
+					"accusative": "svarą",
+					"instrumental": "svaru",
+					"locative": "svare",
+					"vocative": "svare"
+				},
+				"plural": {
+					"nominative": "svarai",
+					"genitive": "svarų",
+					"dative": "svarams",
+					"accusative": "svarus",
+					"instrumental": "svarais",
+					"locative": "svaruose",
+					"vocative": "svarai"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "automobìlis",
 	"plain": "automobilis",
+	"stressedForms": [
+		"automobìlis"
+	],
+	"plainForms": [
+		"automobilis",
+		"automobiliai",
+		"automobilio",
+		"automobilių",
+		"automobiliui",
+		"automobiliams",
+		"automobilį",
+		"automobilius",
+		"automobiliu",
+		"automobiliais",
+		"automobilyje",
+		"automobiliuose",
+		"automobili"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "automobìliais",
 					"locative": "automobìliuose",
 					"vocative": "automobìliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "automobilis",
+					"genitive": "automobilio",
+					"dative": "automobiliui",
+					"accusative": "automobilį",
+					"instrumental": "automobiliu",
+					"locative": "automobilyje",
+					"vocative": "automobili"
+				},
+				"plural": {
+					"nominative": "automobiliai",
+					"genitive": "automobilių",
+					"dative": "automobiliams",
+					"accusative": "automobilius",
+					"instrumental": "automobiliais",
+					"locative": "automobiliuose",
+					"vocative": "automobiliai"
 				}
 			}
 		}

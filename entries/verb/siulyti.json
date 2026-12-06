@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "siū́lyti",
 	"plain": "siūlyti",
+	"stressedForms": [
+		"siū́lyti"
+	],
+	"plainForms": [
+		"siūlyti",
+		"siūlau",
+		"siūliau",
+		"siūlydavau",
+		"siūlysiu",
+		"siūlyčiau",
+		"siūlai",
+		"siūlei",
+		"siūlydavai",
+		"siūlysi",
+		"siūlytum",
+		"siūlytumei",
+		"siūlo",
+		"siūlė",
+		"siūlydavo",
+		"siūlys",
+		"siūlytų",
+		"siūlome",
+		"siūlom",
+		"siūlėme",
+		"siūlėm",
+		"siūlydavome",
+		"siūlydavom",
+		"siūlysime",
+		"siūlysim",
+		"siūlytumėme",
+		"siūlytumėm",
+		"siūlytume",
+		"siūlote",
+		"siūlot",
+		"siūlėte",
+		"siūlėt",
+		"siūlydavote",
+		"siūlydavot",
+		"siūlysite",
+		"siūlysit",
+		"siūlytumėte",
+		"siūlytumėt",
+		"siūlyk",
+		"siūlyki",
+		"siūlykime",
+		"siūlykim",
+		"siūlykite",
+		"siūlykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "siū́lyk, siū́lyki",
 					"secondPlural": "siū́lykite, siū́lykit",
 					"firstPlural": "siū́lykime, siū́lykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "siūlau",
+					"secondSingular": "siūlai",
+					"thirdSingular": "siūlo",
+					"firstPlural": "siūlome, siūlom",
+					"secondPlural": "siūlote, siūlot",
+					"thirdPlural": "siūlo"
+				},
+				"past": {
+					"firstSingular": "siūliau",
+					"secondSingular": "siūlei",
+					"thirdSingular": "siūlė",
+					"firstPlural": "siūlėme, siūlėm",
+					"secondPlural": "siūlėte, siūlėt",
+					"thirdPlural": "siūlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "siūlydavau",
+					"secondSingular": "siūlydavai",
+					"thirdSingular": "siūlydavo",
+					"firstPlural": "siūlydavome, siūlydavom",
+					"secondPlural": "siūlydavote, siūlydavot",
+					"thirdPlural": "siūlydavo"
+				},
+				"future": {
+					"firstSingular": "siūlysiu",
+					"secondSingular": "siūlysi",
+					"thirdSingular": "siūlys",
+					"firstPlural": "siūlysime, siūlysim",
+					"secondPlural": "siūlysite, siūlysit",
+					"thirdPlural": "siūlys"
+				},
+				"conditional": {
+					"firstSingular": "siūlyčiau",
+					"secondSingular": "siūlytum, siūlytumei",
+					"thirdSingular": "siūlytų",
+					"firstPlural": "siūlytumėme, siūlytumėm, siūlytume",
+					"secondPlural": "siūlytumėte, siūlytumėt",
+					"thirdPlural": "siūlytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "siūlyk, siūlyki",
+					"secondPlural": "siūlykite, siūlykit",
+					"firstPlural": "siūlykime, siūlykim"
 				}
 			}
 		}

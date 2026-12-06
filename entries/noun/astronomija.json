@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "astronòmija",
 	"plain": "astronomija",
+	"stressedForms": [
+		"astronòmija"
+	],
+	"plainForms": [
+		"astronomija",
+		"astronomijos",
+		"astronomijų",
+		"astronomijai",
+		"astronomijoms",
+		"astronomiją",
+		"astronomijas",
+		"astronomijomis",
+		"astronomijoje",
+		"astronomijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "astronòmijomis",
 					"locative": "astronòmijose",
 					"vocative": "astronòmijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "astronomija",
+					"genitive": "astronomijos",
+					"dative": "astronomijai",
+					"accusative": "astronomiją",
+					"instrumental": "astronomija",
+					"locative": "astronomijoje",
+					"vocative": "astronomija"
+				},
+				"plural": {
+					"nominative": "astronomijos",
+					"genitive": "astronomijų",
+					"dative": "astronomijoms",
+					"accusative": "astronomijas",
+					"instrumental": "astronomijomis",
+					"locative": "astronomijose",
+					"vocative": "astronomijos"
 				}
 			}
 		}

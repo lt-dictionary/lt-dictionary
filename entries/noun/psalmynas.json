@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "psalmýnas",
 	"plain": "psalmynas",
+	"stressedForms": [
+		"psalmýnas"
+	],
+	"plainForms": [
+		"psalmynas",
+		"psalmynai",
+		"psalmyno",
+		"psalmynų",
+		"psalmynui",
+		"psalmynams",
+		"psalmyną",
+		"psalmynus",
+		"psalmynu",
+		"psalmynais",
+		"psalmyne",
+		"psalmynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "psalmýnais",
 					"locative": "psalmýnuose",
 					"vocative": "psalmýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "psalmynas",
+					"genitive": "psalmyno",
+					"dative": "psalmynui",
+					"accusative": "psalmyną",
+					"instrumental": "psalmynu",
+					"locative": "psalmyne",
+					"vocative": "psalmyne"
+				},
+				"plural": {
+					"nominative": "psalmynai",
+					"genitive": "psalmynų",
+					"dative": "psalmynams",
+					"accusative": "psalmynus",
+					"instrumental": "psalmynais",
+					"locative": "psalmynuose",
+					"vocative": "psalmynai"
 				}
 			}
 		}

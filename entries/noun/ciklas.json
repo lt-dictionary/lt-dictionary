@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "cìklas",
 	"plain": "ciklas",
+	"stressedForms": [
+		"cìklas"
+	],
+	"plainForms": [
+		"ciklas",
+		"ciklai",
+		"ciklo",
+		"ciklų",
+		"ciklui",
+		"ciklams",
+		"ciklą",
+		"ciklus",
+		"ciklu",
+		"ciklais",
+		"cikle",
+		"cikluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "cìklais",
 					"locative": "cìkluose",
 					"vocative": "cìklai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ciklas",
+					"genitive": "ciklo",
+					"dative": "ciklui",
+					"accusative": "ciklą",
+					"instrumental": "ciklu",
+					"locative": "cikle",
+					"vocative": "cikle"
+				},
+				"plural": {
+					"nominative": "ciklai",
+					"genitive": "ciklų",
+					"dative": "ciklams",
+					"accusative": "ciklus",
+					"instrumental": "ciklais",
+					"locative": "cikluose",
+					"vocative": "ciklai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ver̃žti",
 	"plain": "veržti",
+	"stressedForms": [
+		"ver̃žti"
+	],
+	"plainForms": [
+		"veržti",
+		"veržiu",
+		"veržiau",
+		"verždavau",
+		"veršiu",
+		"veržčiau",
+		"verži",
+		"veržei",
+		"verždavai",
+		"verši",
+		"veržtum",
+		"veržtumei",
+		"veržia",
+		"veržė",
+		"verždavo",
+		"verš",
+		"veržtų",
+		"veržiame",
+		"veržiam",
+		"veržėme",
+		"veržėm",
+		"verždavome",
+		"verždavom",
+		"veršime",
+		"veršim",
+		"veržtumėme",
+		"veržtumėm",
+		"veržtume",
+		"veržiate",
+		"veržiat",
+		"veržėte",
+		"veržėt",
+		"verždavote",
+		"verždavot",
+		"veršite",
+		"veršit",
+		"veržtumėte",
+		"veržtumėt",
+		"veržk",
+		"veržki",
+		"veržkime",
+		"veržkim",
+		"veržkite",
+		"veržkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ver̃žk, ver̃žki",
 					"secondPlural": "ver̃žkite, ver̃žkit",
 					"firstPlural": "ver̃žkime, ver̃žkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veržiu",
+					"secondSingular": "verži",
+					"thirdSingular": "veržia",
+					"firstPlural": "veržiame, veržiam",
+					"secondPlural": "veržiate, veržiat",
+					"thirdPlural": "veržia"
+				},
+				"past": {
+					"firstSingular": "veržiau",
+					"secondSingular": "veržei",
+					"thirdSingular": "veržė",
+					"firstPlural": "veržėme, veržėm",
+					"secondPlural": "veržėte, veržėt",
+					"thirdPlural": "veržė"
+				},
+				"pastFrequent": {
+					"firstSingular": "verždavau",
+					"secondSingular": "verždavai",
+					"thirdSingular": "verždavo",
+					"firstPlural": "verždavome, verždavom",
+					"secondPlural": "verždavote, verždavot",
+					"thirdPlural": "verždavo"
+				},
+				"future": {
+					"firstSingular": "veršiu",
+					"secondSingular": "verši",
+					"thirdSingular": "verš",
+					"firstPlural": "veršime, veršim",
+					"secondPlural": "veršite, veršit",
+					"thirdPlural": "verš"
+				},
+				"conditional": {
+					"firstSingular": "veržčiau",
+					"secondSingular": "veržtum, veržtumei",
+					"thirdSingular": "veržtų",
+					"firstPlural": "veržtumėme, veržtumėm, veržtume",
+					"secondPlural": "veržtumėte, veržtumėt",
+					"thirdPlural": "veržtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "veržk, veržki",
+					"secondPlural": "veržkite, veržkit",
+					"firstPlural": "veržkime, veržkim"
 				}
 			}
 		}

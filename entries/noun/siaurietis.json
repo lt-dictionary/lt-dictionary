@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "šiauriẽtis",
 	"plain": "šiaurietis",
+	"stressedForms": [
+		"šiauriẽtis"
+	],
+	"plainForms": [
+		"šiaurietis",
+		"šiauriečiai",
+		"šiauriečio",
+		"šiauriečių",
+		"šiauriečiui",
+		"šiauriečiams",
+		"šiaurietį",
+		"šiauriečius",
+		"šiauriečiu",
+		"šiauriečiais",
+		"šiaurietyje",
+		"šiauriečiuose",
+		"šiaurieti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "šiauriẽčiais",
 					"locative": "šiauriẽčiuose",
 					"vocative": "šiauriẽčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiaurietis",
+					"genitive": "šiauriečio",
+					"dative": "šiauriečiui",
+					"accusative": "šiaurietį",
+					"instrumental": "šiauriečiu",
+					"locative": "šiaurietyje",
+					"vocative": "šiaurieti"
+				},
+				"plural": {
+					"nominative": "šiauriečiai",
+					"genitive": "šiauriečių",
+					"dative": "šiauriečiams",
+					"accusative": "šiauriečius",
+					"instrumental": "šiauriečiais",
+					"locative": "šiauriečiuose",
+					"vocative": "šiauriečiai"
 				}
 			}
 		}

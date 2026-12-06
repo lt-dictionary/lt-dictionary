@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "piratãvimas",
 	"plain": "piratavimas",
+	"stressedForms": [
+		"piratãvimas"
+	],
+	"plainForms": [
+		"piratavimas",
+		"piratavimai",
+		"piratavimo",
+		"piratavimų",
+		"piratavimui",
+		"piratavimams",
+		"piratavimą",
+		"piratavimus",
+		"piratavimu",
+		"piratavimais",
+		"piratavime",
+		"piratavimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "piratãvimais",
 					"locative": "piratãvimuose",
 					"vocative": "piratãvimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piratavimas",
+					"genitive": "piratavimo",
+					"dative": "piratavimui",
+					"accusative": "piratavimą",
+					"instrumental": "piratavimu",
+					"locative": "piratavime",
+					"vocative": "piratavime"
+				},
+				"plural": {
+					"nominative": "piratavimai",
+					"genitive": "piratavimų",
+					"dative": "piratavimams",
+					"accusative": "piratavimus",
+					"instrumental": "piratavimais",
+					"locative": "piratavimuose",
+					"vocative": "piratavimai"
 				}
 			}
 		}

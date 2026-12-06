@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Ãfrika",
 	"plain": "Afrika",
+	"stressedForms": [
+		"Ãfrika"
+	],
+	"plainForms": [
+		"Afrika",
+		"Afrikos",
+		"Afrikų",
+		"Afrikai",
+		"Afrikoms",
+		"Afriką",
+		"Afrikas",
+		"Afrikomis",
+		"Afrikoje",
+		"Afrikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Ãfrikomis",
 					"locative": "Ãfrikose",
 					"vocative": "Ãfrikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Afrika",
+					"genitive": "Afrikos",
+					"dative": "Afrikai",
+					"accusative": "Afriką",
+					"instrumental": "Afrika",
+					"locative": "Afrikoje",
+					"vocative": "Afrika"
+				},
+				"plural": {
+					"nominative": "Afrikos",
+					"genitive": "Afrikų",
+					"dative": "Afrikoms",
+					"accusative": "Afrikas",
+					"instrumental": "Afrikomis",
+					"locative": "Afrikose",
+					"vocative": "Afrikos"
 				}
 			}
 		}

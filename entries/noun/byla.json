@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "bylà",
 	"plain": "byla",
+	"stressedForms": [
+		"bylà"
+	],
+	"plainForms": [
+		"byla",
+		"bylos",
+		"bylų",
+		"bylai",
+		"byloms",
+		"bylą",
+		"bylas",
+		"bylomis",
+		"byloje",
+		"bylose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "bylomìs",
 					"locative": "bylosè",
 					"vocative": "bỹlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "byla",
+					"genitive": "bylos",
+					"dative": "bylai",
+					"accusative": "bylą",
+					"instrumental": "byla",
+					"locative": "byloje",
+					"vocative": "byla"
+				},
+				"plural": {
+					"nominative": "bylos",
+					"genitive": "bylų",
+					"dative": "byloms",
+					"accusative": "bylas",
+					"instrumental": "bylomis",
+					"locative": "bylose",
+					"vocative": "bylos"
 				}
 			}
 		}

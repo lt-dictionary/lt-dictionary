@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "evangèlija",
 	"plain": "evangelija",
+	"stressedForms": [
+		"evangèlija"
+	],
+	"plainForms": [
+		"evangelija",
+		"evangelijos",
+		"evangelijų",
+		"evangelijai",
+		"evangelijoms",
+		"evangeliją",
+		"evangelijas",
+		"evangelijomis",
+		"evangelijoje",
+		"evangelijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "evangèlijomis",
 					"locative": "evangèlijose",
 					"vocative": "evangèlijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "evangelija",
+					"genitive": "evangelijos",
+					"dative": "evangelijai",
+					"accusative": "evangeliją",
+					"instrumental": "evangelija",
+					"locative": "evangelijoje",
+					"vocative": "evangelija"
+				},
+				"plural": {
+					"nominative": "evangelijos",
+					"genitive": "evangelijų",
+					"dative": "evangelijoms",
+					"accusative": "evangelijas",
+					"instrumental": "evangelijomis",
+					"locative": "evangelijose",
+					"vocative": "evangelijos"
 				}
 			}
 		}

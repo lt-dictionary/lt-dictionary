@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "niáukti",
 	"plain": "niaukti",
+	"stressedForms": [
+		"niáukti"
+	],
+	"plainForms": [
+		"niaukti",
+		"niaukiu",
+		"niaukiau",
+		"niaukdavau",
+		"niauksiu",
+		"niaukčiau",
+		"niauki",
+		"niaukei",
+		"niaukdavai",
+		"niauksi",
+		"niauktum",
+		"niauktumei",
+		"niaukia",
+		"niaukė",
+		"niaukdavo",
+		"niauks",
+		"niauktų",
+		"niaukiame",
+		"niaukiam",
+		"niaukėme",
+		"niaukėm",
+		"niaukdavome",
+		"niaukdavom",
+		"niauksime",
+		"niauksim",
+		"niauktumėme",
+		"niauktumėm",
+		"niauktume",
+		"niaukiate",
+		"niaukiat",
+		"niaukėte",
+		"niaukėt",
+		"niaukdavote",
+		"niaukdavot",
+		"niauksite",
+		"niauksit",
+		"niauktumėte",
+		"niauktumėt",
+		"niauk",
+		"niaukime",
+		"niaukim",
+		"niaukite",
+		"niaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "niáuk, niáuki",
 					"secondPlural": "niáukite, niáukit",
 					"firstPlural": "niáukime, niáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "niaukiu",
+					"secondSingular": "niauki",
+					"thirdSingular": "niaukia",
+					"firstPlural": "niaukiame, niaukiam",
+					"secondPlural": "niaukiate, niaukiat",
+					"thirdPlural": "niaukia"
+				},
+				"past": {
+					"firstSingular": "niaukiau",
+					"secondSingular": "niaukei",
+					"thirdSingular": "niaukė",
+					"firstPlural": "niaukėme, niaukėm",
+					"secondPlural": "niaukėte, niaukėt",
+					"thirdPlural": "niaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "niaukdavau",
+					"secondSingular": "niaukdavai",
+					"thirdSingular": "niaukdavo",
+					"firstPlural": "niaukdavome, niaukdavom",
+					"secondPlural": "niaukdavote, niaukdavot",
+					"thirdPlural": "niaukdavo"
+				},
+				"future": {
+					"firstSingular": "niauksiu",
+					"secondSingular": "niauksi",
+					"thirdSingular": "niauks",
+					"firstPlural": "niauksime, niauksim",
+					"secondPlural": "niauksite, niauksit",
+					"thirdPlural": "niauks"
+				},
+				"conditional": {
+					"firstSingular": "niaukčiau",
+					"secondSingular": "niauktum, niauktumei",
+					"thirdSingular": "niauktų",
+					"firstPlural": "niauktumėme, niauktumėm, niauktume",
+					"secondPlural": "niauktumėte, niauktumėt",
+					"thirdPlural": "niauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "niauk, niauki",
+					"secondPlural": "niaukite, niaukit",
+					"firstPlural": "niaukime, niaukim"
 				}
 			}
 		}

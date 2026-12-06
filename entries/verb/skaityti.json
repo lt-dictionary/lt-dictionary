@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skaitýti",
 	"plain": "skaityti",
+	"stressedForms": [
+		"skaitýti"
+	],
+	"plainForms": [
+		"skaityti",
+		"skaitau",
+		"skaičiau",
+		"skaitydavau",
+		"skaitysiu",
+		"skaityčiau",
+		"skaitai",
+		"skaitei",
+		"skaitydavai",
+		"skaitysi",
+		"skaitytum",
+		"skaitytumei",
+		"skaito",
+		"skaitė",
+		"skaitydavo",
+		"skaitys",
+		"skaitytų",
+		"skaitome",
+		"skaitom",
+		"skaitėme",
+		"skaitėm",
+		"skaitydavome",
+		"skaitydavom",
+		"skaitysime",
+		"skaitysim",
+		"skaitytumėme",
+		"skaitytumėm",
+		"skaitytume",
+		"skaitote",
+		"skaitot",
+		"skaitėte",
+		"skaitėt",
+		"skaitydavote",
+		"skaitydavot",
+		"skaitysite",
+		"skaitysit",
+		"skaitytumėte",
+		"skaitytumėt",
+		"skaityk",
+		"skaityki",
+		"skaitykime",
+		"skaitykim",
+		"skaitykite",
+		"skaitykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skaitýk, skaitýki",
 					"secondPlural": "skaitýkite, skaitýkit",
 					"firstPlural": "skaitýkime, skaitýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skaitau",
+					"secondSingular": "skaitai",
+					"thirdSingular": "skaito",
+					"firstPlural": "skaitome, skaitom",
+					"secondPlural": "skaitote, skaitot",
+					"thirdPlural": "skaito"
+				},
+				"past": {
+					"firstSingular": "skaičiau",
+					"secondSingular": "skaitei",
+					"thirdSingular": "skaitė",
+					"firstPlural": "skaitėme, skaitėm",
+					"secondPlural": "skaitėte, skaitėt",
+					"thirdPlural": "skaitė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skaitydavau",
+					"secondSingular": "skaitydavai",
+					"thirdSingular": "skaitydavo",
+					"firstPlural": "skaitydavome, skaitydavom",
+					"secondPlural": "skaitydavote, skaitydavot",
+					"thirdPlural": "skaitydavo"
+				},
+				"future": {
+					"firstSingular": "skaitysiu",
+					"secondSingular": "skaitysi",
+					"thirdSingular": "skaitys",
+					"firstPlural": "skaitysime, skaitysim",
+					"secondPlural": "skaitysite, skaitysit",
+					"thirdPlural": "skaitys"
+				},
+				"conditional": {
+					"firstSingular": "skaityčiau",
+					"secondSingular": "skaitytum, skaitytumei",
+					"thirdSingular": "skaitytų",
+					"firstPlural": "skaitytumėme, skaitytumėm, skaitytume",
+					"secondPlural": "skaitytumėte, skaitytumėt",
+					"thirdPlural": "skaitytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skaityk, skaityki",
+					"secondPlural": "skaitykite, skaitykit",
+					"firstPlural": "skaitykime, skaitykim"
 				}
 			}
 		}

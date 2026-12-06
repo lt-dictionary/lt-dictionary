@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "lydinỹs",
 	"plain": "lydinys",
+	"stressedForms": [
+		"lydinỹs"
+	],
+	"plainForms": [
+		"lydinys",
+		"lydiniai",
+		"lydinio",
+		"lydinių",
+		"lydiniui",
+		"lydiniams",
+		"lydinį",
+		"lydinius",
+		"lydiniu",
+		"lydiniais",
+		"lydinyje",
+		"lydiniuose",
+		"lydiny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "lydiniaĩs",
 					"locative": "lydiniuosè",
 					"vocative": "lydiniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lydinys",
+					"genitive": "lydinio",
+					"dative": "lydiniui",
+					"accusative": "lydinį",
+					"instrumental": "lydiniu",
+					"locative": "lydinyje",
+					"vocative": "lydiny"
+				},
+				"plural": {
+					"nominative": "lydiniai",
+					"genitive": "lydinių",
+					"dative": "lydiniams",
+					"accusative": "lydinius",
+					"instrumental": "lydiniais",
+					"locative": "lydiniuose",
+					"vocative": "lydiniai"
 				}
 			}
 		}

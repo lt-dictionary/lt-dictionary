@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "rãdijas",
 	"plain": "radijas",
+	"stressedForms": [
+		"rãdijas"
+	],
+	"plainForms": [
+		"radijas",
+		"radijai",
+		"radijo",
+		"radijų",
+		"radijui",
+		"radijams",
+		"radiją",
+		"radijus",
+		"radiju",
+		"radijais",
+		"radijuje",
+		"radijuose",
+		"radijau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "rãdijais",
 					"locative": "rãdijuose",
 					"vocative": "rãdijai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "radijas",
+					"genitive": "radijo",
+					"dative": "radijui",
+					"accusative": "radiją",
+					"instrumental": "radiju",
+					"locative": "radijuje",
+					"vocative": "radijau"
+				},
+				"plural": {
+					"nominative": "radijai",
+					"genitive": "radijų",
+					"dative": "radijams",
+					"accusative": "radijus",
+					"instrumental": "radijais",
+					"locative": "radijuose",
+					"vocative": "radijai"
 				}
 			}
 		}

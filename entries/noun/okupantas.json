@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "okupántas",
 	"plain": "okupantas",
+	"stressedForms": [
+		"okupántas"
+	],
+	"plainForms": [
+		"okupantas",
+		"okupantai",
+		"okupanto",
+		"okupantų",
+		"okupantui",
+		"okupantams",
+		"okupantą",
+		"okupantus",
+		"okupantu",
+		"okupantais",
+		"okupante",
+		"okupantuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "okupántais",
 					"locative": "okupántuose",
 					"vocative": "okupántai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "okupantas",
+					"genitive": "okupanto",
+					"dative": "okupantui",
+					"accusative": "okupantą",
+					"instrumental": "okupantu",
+					"locative": "okupante",
+					"vocative": "okupante"
+				},
+				"plural": {
+					"nominative": "okupantai",
+					"genitive": "okupantų",
+					"dative": "okupantams",
+					"accusative": "okupantus",
+					"instrumental": "okupantais",
+					"locative": "okupantuose",
+					"vocative": "okupantai"
 				}
 			}
 		}

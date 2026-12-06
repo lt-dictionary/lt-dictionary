@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "brùkniauti",
 	"plain": "brukniauti",
+	"stressedForms": [
+		"brùkniauti"
+	],
+	"plainForms": [
+		"brukniauti",
+		"brukniauju",
+		"brukniavau",
+		"brukniaudavau",
+		"brukniausiu",
+		"brukniaučiau",
+		"brukniauji",
+		"brukniavai",
+		"brukniaudavai",
+		"brukniausi",
+		"brukniautum",
+		"brukniautumei",
+		"brukniauja",
+		"brukniavo",
+		"brukniaudavo",
+		"brukniaus",
+		"brukniautų",
+		"brukniaujame",
+		"brukniaujam",
+		"brukniavome",
+		"brukniavom",
+		"brukniaudavome",
+		"brukniaudavom",
+		"brukniausime",
+		"brukniausim",
+		"brukniautumėme",
+		"brukniautumėm",
+		"brukniautume",
+		"brukniaujate",
+		"brukniaujat",
+		"brukniavote",
+		"brukniavot",
+		"brukniaudavote",
+		"brukniaudavot",
+		"brukniausite",
+		"brukniausit",
+		"brukniautumėte",
+		"brukniautumėt",
+		"brukniauk",
+		"brukniauki",
+		"brukniaukime",
+		"brukniaukim",
+		"brukniaukite",
+		"brukniaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "brùkniauk, brùkniauki",
 					"secondPlural": "brùkniaukite, brùkniaukit",
 					"firstPlural": "brùkniaukime, brùkniaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "brukniauju",
+					"secondSingular": "brukniauji",
+					"thirdSingular": "brukniauja",
+					"firstPlural": "brukniaujame, brukniaujam",
+					"secondPlural": "brukniaujate, brukniaujat",
+					"thirdPlural": "brukniauja"
+				},
+				"past": {
+					"firstSingular": "brukniavau",
+					"secondSingular": "brukniavai",
+					"thirdSingular": "brukniavo",
+					"firstPlural": "brukniavome, brukniavom",
+					"secondPlural": "brukniavote, brukniavot",
+					"thirdPlural": "brukniavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "brukniaudavau",
+					"secondSingular": "brukniaudavai",
+					"thirdSingular": "brukniaudavo",
+					"firstPlural": "brukniaudavome, brukniaudavom",
+					"secondPlural": "brukniaudavote, brukniaudavot",
+					"thirdPlural": "brukniaudavo"
+				},
+				"future": {
+					"firstSingular": "brukniausiu",
+					"secondSingular": "brukniausi",
+					"thirdSingular": "brukniaus",
+					"firstPlural": "brukniausime, brukniausim",
+					"secondPlural": "brukniausite, brukniausit",
+					"thirdPlural": "brukniaus"
+				},
+				"conditional": {
+					"firstSingular": "brukniaučiau",
+					"secondSingular": "brukniautum, brukniautumei",
+					"thirdSingular": "brukniautų",
+					"firstPlural": "brukniautumėme, brukniautumėm, brukniautume",
+					"secondPlural": "brukniautumėte, brukniautumėt",
+					"thirdPlural": "brukniautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brukniauk, brukniauki",
+					"secondPlural": "brukniaukite, brukniaukit",
+					"firstPlural": "brukniaukime, brukniaukim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sãvininkas",
 	"plain": "savininkas",
+	"stressedForms": [
+		"sãvininkas"
+	],
+	"plainForms": [
+		"savininkas",
+		"savininkai",
+		"savininko",
+		"savininkų",
+		"savininkui",
+		"savininkams",
+		"savininką",
+		"savininkus",
+		"savininku",
+		"savininkais",
+		"savininke",
+		"savininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sãvininkais",
 					"locative": "sãvininkuose",
 					"vocative": "sãvininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "savininkas",
+					"genitive": "savininko",
+					"dative": "savininkui",
+					"accusative": "savininką",
+					"instrumental": "savininku",
+					"locative": "savininke",
+					"vocative": "savininke"
+				},
+				"plural": {
+					"nominative": "savininkai",
+					"genitive": "savininkų",
+					"dative": "savininkams",
+					"accusative": "savininkus",
+					"instrumental": "savininkais",
+					"locative": "savininkuose",
+					"vocative": "savininkai"
 				}
 			}
 		}

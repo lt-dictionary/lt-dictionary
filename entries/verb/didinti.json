@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dìdinti",
 	"plain": "didinti",
+	"stressedForms": [
+		"dìdinti"
+	],
+	"plainForms": [
+		"didinti",
+		"didinu",
+		"didinau",
+		"didindavau",
+		"didinsiu",
+		"didinčiau",
+		"didini",
+		"didinai",
+		"didindavai",
+		"didinsi",
+		"didintum",
+		"didintumei",
+		"didina",
+		"didino",
+		"didindavo",
+		"didins",
+		"didintų",
+		"didiname",
+		"didinam",
+		"didinome",
+		"didinom",
+		"didindavome",
+		"didindavom",
+		"didinsime",
+		"didinsim",
+		"didintumėme",
+		"didintumėm",
+		"didintume",
+		"didinate",
+		"didinat",
+		"didinote",
+		"didinot",
+		"didindavote",
+		"didindavot",
+		"didinsite",
+		"didinsit",
+		"didintumėte",
+		"didintumėt",
+		"didink",
+		"didinki",
+		"didinkime",
+		"didinkim",
+		"didinkite",
+		"didinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dìdink, dìdinki",
 					"secondPlural": "dìdinkite, dìdinkit",
 					"firstPlural": "dìdinkime, dìdinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "didinu",
+					"secondSingular": "didini",
+					"thirdSingular": "didina",
+					"firstPlural": "didiname, didinam",
+					"secondPlural": "didinate, didinat",
+					"thirdPlural": "didina"
+				},
+				"past": {
+					"firstSingular": "didinau",
+					"secondSingular": "didinai",
+					"thirdSingular": "didino",
+					"firstPlural": "didinome, didinom",
+					"secondPlural": "didinote, didinot",
+					"thirdPlural": "didino"
+				},
+				"pastFrequent": {
+					"firstSingular": "didindavau",
+					"secondSingular": "didindavai",
+					"thirdSingular": "didindavo",
+					"firstPlural": "didindavome, didindavom",
+					"secondPlural": "didindavote, didindavot",
+					"thirdPlural": "didindavo"
+				},
+				"future": {
+					"firstSingular": "didinsiu",
+					"secondSingular": "didinsi",
+					"thirdSingular": "didins",
+					"firstPlural": "didinsime, didinsim",
+					"secondPlural": "didinsite, didinsit",
+					"thirdPlural": "didins"
+				},
+				"conditional": {
+					"firstSingular": "didinčiau",
+					"secondSingular": "didintum, didintumei",
+					"thirdSingular": "didintų",
+					"firstPlural": "didintumėme, didintumėm, didintume",
+					"secondPlural": "didintumėte, didintumėt",
+					"thirdPlural": "didintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "didink, didinki",
+					"secondPlural": "didinkite, didinkit",
+					"firstPlural": "didinkime, didinkim"
 				}
 			}
 		}

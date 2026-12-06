@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ąžuolýnas",
 	"plain": "ąžuolynas",
+	"stressedForms": [
+		"ąžuolýnas"
+	],
+	"plainForms": [
+		"ąžuolynas",
+		"ąžuolynai",
+		"ąžuolyno",
+		"ąžuolynų",
+		"ąžuolynui",
+		"ąžuolynams",
+		"ąžuolyną",
+		"ąžuolynus",
+		"ąžuolynu",
+		"ąžuolynais",
+		"ąžuolyne",
+		"ąžuolynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ąžuolýnais",
 					"locative": "ąžuolýnuose",
 					"vocative": "ąžuolýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ąžuolynas",
+					"genitive": "ąžuolyno",
+					"dative": "ąžuolynui",
+					"accusative": "ąžuolyną",
+					"instrumental": "ąžuolynu",
+					"locative": "ąžuolyne",
+					"vocative": "ąžuolyne"
+				},
+				"plural": {
+					"nominative": "ąžuolynai",
+					"genitive": "ąžuolynų",
+					"dative": "ąžuolynams",
+					"accusative": "ąžuolynus",
+					"instrumental": "ąžuolynais",
+					"locative": "ąžuolynuose",
+					"vocative": "ąžuolynai"
 				}
 			}
 		}

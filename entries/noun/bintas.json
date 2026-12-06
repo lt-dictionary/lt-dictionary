@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "biñtas",
 	"plain": "bintas",
+	"stressedForms": [
+		"biñtas"
+	],
+	"plainForms": [
+		"bintas",
+		"bintai",
+		"binto",
+		"bintų",
+		"bintui",
+		"bintams",
+		"bintą",
+		"bintus",
+		"bintu",
+		"bintais",
+		"binte",
+		"bintuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "biñtais",
 					"locative": "biñtuose",
 					"vocative": "biñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bintas",
+					"genitive": "binto",
+					"dative": "bintui",
+					"accusative": "bintą",
+					"instrumental": "bintu",
+					"locative": "binte",
+					"vocative": "binte"
+				},
+				"plural": {
+					"nominative": "bintai",
+					"genitive": "bintų",
+					"dative": "bintams",
+					"accusative": "bintus",
+					"instrumental": "bintais",
+					"locative": "bintuose",
+					"vocative": "bintai"
 				}
 			}
 		}

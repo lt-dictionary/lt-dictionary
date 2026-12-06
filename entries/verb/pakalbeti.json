@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pakalbė́ti",
 	"plain": "pakalbėti",
+	"stressedForms": [
+		"pakalbė́ti"
+	],
+	"plainForms": [
+		"pakalbėti",
+		"pakalbu",
+		"pakalbėjau",
+		"pakalbėdavau",
+		"pakalbėsiu",
+		"pakalbėčiau",
+		"pakalbi",
+		"pakalbėjai",
+		"pakalbėdavai",
+		"pakalbėsi",
+		"pakalbėtum",
+		"pakalbėtumei",
+		"pakalba",
+		"pakalbėjo",
+		"pakalbėdavo",
+		"pakalbės",
+		"pakalbėtų",
+		"pakalbame",
+		"pakalbam",
+		"pakalbėjome",
+		"pakalbėjom",
+		"pakalbėdavome",
+		"pakalbėdavom",
+		"pakalbėsime",
+		"pakalbėsim",
+		"pakalbėtumėme",
+		"pakalbėtumėm",
+		"pakalbėtume",
+		"pakalbate",
+		"pakalbat",
+		"pakalbėjote",
+		"pakalbėjot",
+		"pakalbėdavote",
+		"pakalbėdavot",
+		"pakalbėsite",
+		"pakalbėsit",
+		"pakalbėtumėte",
+		"pakalbėtumėt",
+		"pakalbėk",
+		"pakalbėki",
+		"pakalbėkime",
+		"pakalbėkim",
+		"pakalbėkite",
+		"pakalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pakalbė́k, pakalbė́ki",
 					"secondPlural": "pakalbė́kite, pakalbė́kit",
 					"firstPlural": "pakalbė́kime, pakalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pakalbu",
+					"secondSingular": "pakalbi",
+					"thirdSingular": "pakalba",
+					"firstPlural": "pakalbame, pakalbam",
+					"secondPlural": "pakalbate, pakalbat",
+					"thirdPlural": "pakalba"
+				},
+				"past": {
+					"firstSingular": "pakalbėjau",
+					"secondSingular": "pakalbėjai",
+					"thirdSingular": "pakalbėjo",
+					"firstPlural": "pakalbėjome, pakalbėjom",
+					"secondPlural": "pakalbėjote, pakalbėjot",
+					"thirdPlural": "pakalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pakalbėdavau",
+					"secondSingular": "pakalbėdavai",
+					"thirdSingular": "pakalbėdavo",
+					"firstPlural": "pakalbėdavome, pakalbėdavom",
+					"secondPlural": "pakalbėdavote, pakalbėdavot",
+					"thirdPlural": "pakalbėdavo"
+				},
+				"future": {
+					"firstSingular": "pakalbėsiu",
+					"secondSingular": "pakalbėsi",
+					"thirdSingular": "pakalbės",
+					"firstPlural": "pakalbėsime, pakalbėsim",
+					"secondPlural": "pakalbėsite, pakalbėsit",
+					"thirdPlural": "pakalbės"
+				},
+				"conditional": {
+					"firstSingular": "pakalbėčiau",
+					"secondSingular": "pakalbėtum, pakalbėtumei",
+					"thirdSingular": "pakalbėtų",
+					"firstPlural": "pakalbėtumėme, pakalbėtumėm, pakalbėtume",
+					"secondPlural": "pakalbėtumėte, pakalbėtumėt",
+					"thirdPlural": "pakalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pakalbėk, pakalbėki",
+					"secondPlural": "pakalbėkite, pakalbėkit",
+					"firstPlural": "pakalbėkime, pakalbėkim"
 				}
 			}
 		}

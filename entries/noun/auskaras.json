@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áuskaras",
 	"plain": "auskaras",
+	"stressedForms": [
+		"áuskaras"
+	],
+	"plainForms": [
+		"auskaras",
+		"auskarai",
+		"auskaro",
+		"auskarų",
+		"auskarui",
+		"auskarams",
+		"auskarą",
+		"auskarus",
+		"auskaru",
+		"auskarais",
+		"auskare",
+		"auskaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "auskaraĩs",
 					"locative": "auskaruosè",
 					"vocative": "auskaraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "auskaras",
+					"genitive": "auskaro",
+					"dative": "auskarui",
+					"accusative": "auskarą",
+					"instrumental": "auskaru",
+					"locative": "auskare",
+					"vocative": "auskare"
+				},
+				"plural": {
+					"nominative": "auskarai",
+					"genitive": "auskarų",
+					"dative": "auskarams",
+					"accusative": "auskarus",
+					"instrumental": "auskarais",
+					"locative": "auskaruose",
+					"vocative": "auskarai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "delegãtas",
 	"plain": "delegatas",
+	"stressedForms": [
+		"delegãtas"
+	],
+	"plainForms": [
+		"delegatas",
+		"delegatai",
+		"delegato",
+		"delegatų",
+		"delegatui",
+		"delegatams",
+		"delegatą",
+		"delegatus",
+		"delegatu",
+		"delegatais",
+		"delegate",
+		"delegatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "delegãtais",
 					"locative": "delegãtuose",
 					"vocative": "delegãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "delegatas",
+					"genitive": "delegato",
+					"dative": "delegatui",
+					"accusative": "delegatą",
+					"instrumental": "delegatu",
+					"locative": "delegate",
+					"vocative": "delegate"
+				},
+				"plural": {
+					"nominative": "delegatai",
+					"genitive": "delegatų",
+					"dative": "delegatams",
+					"accusative": "delegatus",
+					"instrumental": "delegatais",
+					"locative": "delegatuose",
+					"vocative": "delegatai"
 				}
 			}
 		}

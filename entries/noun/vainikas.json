@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vainìkas",
 	"plain": "vainikas",
+	"stressedForms": [
+		"vainìkas"
+	],
+	"plainForms": [
+		"vainikas",
+		"vainikai",
+		"vainiko",
+		"vainikų",
+		"vainikui",
+		"vainikams",
+		"vainiką",
+		"vainikus",
+		"vainiku",
+		"vainikais",
+		"vainike",
+		"vainikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vainìkais",
 					"locative": "vainìkuose",
 					"vocative": "vainìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vainikas",
+					"genitive": "vainiko",
+					"dative": "vainikui",
+					"accusative": "vainiką",
+					"instrumental": "vainiku",
+					"locative": "vainike",
+					"vocative": "vainike"
+				},
+				"plural": {
+					"nominative": "vainikai",
+					"genitive": "vainikų",
+					"dative": "vainikams",
+					"accusative": "vainikus",
+					"instrumental": "vainikais",
+					"locative": "vainikuose",
+					"vocative": "vainikai"
 				}
 			}
 		}

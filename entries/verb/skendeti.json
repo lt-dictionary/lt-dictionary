@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "skendė́ti",
 	"plain": "skendėti",
+	"stressedForms": [
+		"skendė́ti"
+	],
+	"plainForms": [
+		"skendėti",
+		"skendžiu",
+		"skendėjau",
+		"skendėdavau",
+		"skendėsiu",
+		"skendėčiau",
+		"skendi",
+		"skendėjai",
+		"skendėdavai",
+		"skendėsi",
+		"skendėtum",
+		"skendėtumei",
+		"skendėjo",
+		"skendėdavo",
+		"skendės",
+		"skendėtų",
+		"skendime",
+		"skendim",
+		"skendėjome",
+		"skendėjom",
+		"skendėdavome",
+		"skendėdavom",
+		"skendėsime",
+		"skendėsim",
+		"skendėtumėme",
+		"skendėtumėm",
+		"skendėtume",
+		"skendite",
+		"skendit",
+		"skendėjote",
+		"skendėjot",
+		"skendėdavote",
+		"skendėdavot",
+		"skendėsite",
+		"skendėsit",
+		"skendėtumėte",
+		"skendėtumėt",
+		"skendėk",
+		"skendėki",
+		"skendėkime",
+		"skendėkim",
+		"skendėkite",
+		"skendėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "skendė́k, skendė́ki",
 					"secondPlural": "skendė́kite, skendė́kit",
 					"firstPlural": "skendė́kime, skendė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skendžiu",
+					"secondSingular": "skendi",
+					"thirdSingular": "skendi",
+					"firstPlural": "skendime, skendim",
+					"secondPlural": "skendite, skendit",
+					"thirdPlural": "skendi"
+				},
+				"past": {
+					"firstSingular": "skendėjau",
+					"secondSingular": "skendėjai",
+					"thirdSingular": "skendėjo",
+					"firstPlural": "skendėjome, skendėjom",
+					"secondPlural": "skendėjote, skendėjot",
+					"thirdPlural": "skendėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skendėdavau",
+					"secondSingular": "skendėdavai",
+					"thirdSingular": "skendėdavo",
+					"firstPlural": "skendėdavome, skendėdavom",
+					"secondPlural": "skendėdavote, skendėdavot",
+					"thirdPlural": "skendėdavo"
+				},
+				"future": {
+					"firstSingular": "skendėsiu",
+					"secondSingular": "skendėsi",
+					"thirdSingular": "skendės",
+					"firstPlural": "skendėsime, skendėsim",
+					"secondPlural": "skendėsite, skendėsit",
+					"thirdPlural": "skendės"
+				},
+				"conditional": {
+					"firstSingular": "skendėčiau",
+					"secondSingular": "skendėtum, skendėtumei",
+					"thirdSingular": "skendėtų",
+					"firstPlural": "skendėtumėme, skendėtumėm, skendėtume",
+					"secondPlural": "skendėtumėte, skendėtumėt",
+					"thirdPlural": "skendėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skendėk, skendėki",
+					"secondPlural": "skendėkite, skendėkit",
+					"firstPlural": "skendėkime, skendėkim"
 				}
 			}
 		}

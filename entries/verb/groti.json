@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gróti",
 	"plain": "groti",
+	"stressedForms": [
+		"gróti"
+	],
+	"plainForms": [
+		"groti",
+		"groju",
+		"grojau",
+		"grodavau",
+		"grosiu",
+		"gročiau",
+		"groji",
+		"grojai",
+		"grodavai",
+		"grosi",
+		"grotum",
+		"grotumei",
+		"groja",
+		"grojo",
+		"grodavo",
+		"gros",
+		"grotų",
+		"grojame",
+		"grojam",
+		"grojome",
+		"grojom",
+		"grodavome",
+		"grodavom",
+		"grosime",
+		"grosim",
+		"grotumėme",
+		"grotumėm",
+		"grotume",
+		"grojate",
+		"grojat",
+		"grojote",
+		"grojot",
+		"grodavote",
+		"grodavot",
+		"grosite",
+		"grosit",
+		"grotumėte",
+		"grotumėt",
+		"grok",
+		"groki",
+		"grokime",
+		"grokim",
+		"grokite",
+		"grokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "grók, gróki",
 					"secondPlural": "grókite, grókit",
 					"firstPlural": "grókime, grókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "groju",
+					"secondSingular": "groji",
+					"thirdSingular": "groja",
+					"firstPlural": "grojame, grojam",
+					"secondPlural": "grojate, grojat",
+					"thirdPlural": "groja"
+				},
+				"past": {
+					"firstSingular": "grojau",
+					"secondSingular": "grojai",
+					"thirdSingular": "grojo",
+					"firstPlural": "grojome, grojom",
+					"secondPlural": "grojote, grojot",
+					"thirdPlural": "grojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "grodavau",
+					"secondSingular": "grodavai",
+					"thirdSingular": "grodavo",
+					"firstPlural": "grodavome, grodavom",
+					"secondPlural": "grodavote, grodavot",
+					"thirdPlural": "grodavo"
+				},
+				"future": {
+					"firstSingular": "grosiu",
+					"secondSingular": "grosi",
+					"thirdSingular": "gros",
+					"firstPlural": "grosime, grosim",
+					"secondPlural": "grosite, grosit",
+					"thirdPlural": "gros"
+				},
+				"conditional": {
+					"firstSingular": "gročiau",
+					"secondSingular": "grotum, grotumei",
+					"thirdSingular": "grotų",
+					"firstPlural": "grotumėme, grotumėm, grotume",
+					"secondPlural": "grotumėte, grotumėt",
+					"thirdPlural": "grotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "grok, groki",
+					"secondPlural": "grokite, grokit",
+					"firstPlural": "grokime, grokim"
 				}
 			}
 		}

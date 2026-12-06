@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "lietùvė",
 	"plain": "lietuvė",
+	"stressedForms": [
+		"lietùvė"
+	],
+	"plainForms": [
+		"lietuvė",
+		"lietuvės",
+		"lietuvių",
+		"lietuvei",
+		"lietuvėms",
+		"lietuvę",
+		"lietuves",
+		"lietuve",
+		"lietuvėmis",
+		"lietuvėje",
+		"lietuvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "lietùvėmis",
 					"locative": "lietùvėse",
 					"vocative": "lietùvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lietuvė",
+					"genitive": "lietuvės",
+					"dative": "lietuvei",
+					"accusative": "lietuvę",
+					"instrumental": "lietuve",
+					"locative": "lietuvėje",
+					"vocative": "lietuve"
+				},
+				"plural": {
+					"nominative": "lietuvės",
+					"genitive": "lietuvių",
+					"dative": "lietuvėms",
+					"accusative": "lietuves",
+					"instrumental": "lietuvėmis",
+					"locative": "lietuvėse",
+					"vocative": "lietuvės"
 				}
 			}
 		}

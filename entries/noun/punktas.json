@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "puñktas",
 	"plain": "punktas",
+	"stressedForms": [
+		"puñktas"
+	],
+	"plainForms": [
+		"punktas",
+		"punktai",
+		"punkto",
+		"punktų",
+		"punktui",
+		"punktams",
+		"punktą",
+		"punktus",
+		"punktu",
+		"punktais",
+		"punkte",
+		"punktuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "puñktais",
 					"locative": "puñktuose",
 					"vocative": "puñktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "punktas",
+					"genitive": "punkto",
+					"dative": "punktui",
+					"accusative": "punktą",
+					"instrumental": "punktu",
+					"locative": "punkte",
+					"vocative": "punkte"
+				},
+				"plural": {
+					"nominative": "punktai",
+					"genitive": "punktų",
+					"dative": "punktams",
+					"accusative": "punktus",
+					"instrumental": "punktais",
+					"locative": "punktuose",
+					"vocative": "punktai"
 				}
 			}
 		}

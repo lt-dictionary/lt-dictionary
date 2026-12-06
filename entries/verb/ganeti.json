@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "ganė́ti",
 	"plain": "ganėti",
+	"stressedForms": [
+		"ganė́ti"
+	],
+	"plainForms": [
+		"ganėti",
+		"ganiu",
+		"ganėjau",
+		"ganėdavau",
+		"ganėsiu",
+		"ganėčiau",
+		"gani",
+		"ganėjai",
+		"ganėdavai",
+		"ganėsi",
+		"ganėtum",
+		"ganėtumei",
+		"ganėjo",
+		"ganėdavo",
+		"ganės",
+		"ganėtų",
+		"ganime",
+		"ganim",
+		"ganėjome",
+		"ganėjom",
+		"ganėdavome",
+		"ganėdavom",
+		"ganėsime",
+		"ganėsim",
+		"ganėtumėme",
+		"ganėtumėm",
+		"ganėtume",
+		"ganite",
+		"ganit",
+		"ganėjote",
+		"ganėjot",
+		"ganėdavote",
+		"ganėdavot",
+		"ganėsite",
+		"ganėsit",
+		"ganėtumėte",
+		"ganėtumėt",
+		"ganėk",
+		"ganėki",
+		"ganėkime",
+		"ganėkim",
+		"ganėkite",
+		"ganėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "ganė́k, ganė́ki",
 					"secondPlural": "ganė́kite, ganė́kit",
 					"firstPlural": "ganė́kime, ganė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ganiu",
+					"secondSingular": "gani",
+					"thirdSingular": "gani",
+					"firstPlural": "ganime, ganim",
+					"secondPlural": "ganite, ganit",
+					"thirdPlural": "gani"
+				},
+				"past": {
+					"firstSingular": "ganėjau",
+					"secondSingular": "ganėjai",
+					"thirdSingular": "ganėjo",
+					"firstPlural": "ganėjome, ganėjom",
+					"secondPlural": "ganėjote, ganėjot",
+					"thirdPlural": "ganėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ganėdavau",
+					"secondSingular": "ganėdavai",
+					"thirdSingular": "ganėdavo",
+					"firstPlural": "ganėdavome, ganėdavom",
+					"secondPlural": "ganėdavote, ganėdavot",
+					"thirdPlural": "ganėdavo"
+				},
+				"future": {
+					"firstSingular": "ganėsiu",
+					"secondSingular": "ganėsi",
+					"thirdSingular": "ganės",
+					"firstPlural": "ganėsime, ganėsim",
+					"secondPlural": "ganėsite, ganėsit",
+					"thirdPlural": "ganės"
+				},
+				"conditional": {
+					"firstSingular": "ganėčiau",
+					"secondSingular": "ganėtum, ganėtumei",
+					"thirdSingular": "ganėtų",
+					"firstPlural": "ganėtumėme, ganėtumėm, ganėtume",
+					"secondPlural": "ganėtumėte, ganėtumėt",
+					"thirdPlural": "ganėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ganėk, ganėki",
+					"secondPlural": "ganėkite, ganėkit",
+					"firstPlural": "ganėkime, ganėkim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "sáulėtekis",
 	"plain": "saulėtekis",
+	"stressedForms": [
+		"sáulėtekis"
+	],
+	"plainForms": [
+		"saulėtekis",
+		"saulėtekiai",
+		"saulėtekio",
+		"saulėtekių",
+		"saulėtekiui",
+		"saulėtekiams",
+		"saulėtekį",
+		"saulėtekius",
+		"saulėtekiu",
+		"saulėtekiais",
+		"saulėtekyje",
+		"saulėtekiuose",
+		"saulėteki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "sáulėtekiais",
 					"locative": "sáulėtekiuose",
 					"vocative": "sáulėtekiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "saulėtekis",
+					"genitive": "saulėtekio",
+					"dative": "saulėtekiui",
+					"accusative": "saulėtekį",
+					"instrumental": "saulėtekiu",
+					"locative": "saulėtekyje",
+					"vocative": "saulėteki"
+				},
+				"plural": {
+					"nominative": "saulėtekiai",
+					"genitive": "saulėtekių",
+					"dative": "saulėtekiams",
+					"accusative": "saulėtekius",
+					"instrumental": "saulėtekiais",
+					"locative": "saulėtekiuose",
+					"vocative": "saulėtekiai"
 				}
 			}
 		}

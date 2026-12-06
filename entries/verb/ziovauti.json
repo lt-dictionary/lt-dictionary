@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žiováuti",
 	"plain": "žiovauti",
+	"stressedForms": [
+		"žiováuti"
+	],
+	"plainForms": [
+		"žiovauti",
+		"žiovauju",
+		"žiovavau",
+		"žiovaudavau",
+		"žiovausiu",
+		"žiovaučiau",
+		"žiovauji",
+		"žiovavai",
+		"žiovaudavai",
+		"žiovausi",
+		"žiovautum",
+		"žiovautumei",
+		"žiovauja",
+		"žiovavo",
+		"žiovaudavo",
+		"žiovaus",
+		"žiovautų",
+		"žiovaujame",
+		"žiovaujam",
+		"žiovavome",
+		"žiovavom",
+		"žiovaudavome",
+		"žiovaudavom",
+		"žiovausime",
+		"žiovausim",
+		"žiovautumėme",
+		"žiovautumėm",
+		"žiovautume",
+		"žiovaujate",
+		"žiovaujat",
+		"žiovavote",
+		"žiovavot",
+		"žiovaudavote",
+		"žiovaudavot",
+		"žiovausite",
+		"žiovausit",
+		"žiovautumėte",
+		"žiovautumėt",
+		"žiovauk",
+		"žiovauki",
+		"žiovaukime",
+		"žiovaukim",
+		"žiovaukite",
+		"žiovaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žiováuk, žiováuki",
 					"secondPlural": "žiováukite, žiováukit",
 					"firstPlural": "žiováukime, žiováukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žiovauju",
+					"secondSingular": "žiovauji",
+					"thirdSingular": "žiovauja",
+					"firstPlural": "žiovaujame, žiovaujam",
+					"secondPlural": "žiovaujate, žiovaujat",
+					"thirdPlural": "žiovauja"
+				},
+				"past": {
+					"firstSingular": "žiovavau",
+					"secondSingular": "žiovavai",
+					"thirdSingular": "žiovavo",
+					"firstPlural": "žiovavome, žiovavom",
+					"secondPlural": "žiovavote, žiovavot",
+					"thirdPlural": "žiovavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žiovaudavau",
+					"secondSingular": "žiovaudavai",
+					"thirdSingular": "žiovaudavo",
+					"firstPlural": "žiovaudavome, žiovaudavom",
+					"secondPlural": "žiovaudavote, žiovaudavot",
+					"thirdPlural": "žiovaudavo"
+				},
+				"future": {
+					"firstSingular": "žiovausiu",
+					"secondSingular": "žiovausi",
+					"thirdSingular": "žiovaus",
+					"firstPlural": "žiovausime, žiovausim",
+					"secondPlural": "žiovausite, žiovausit",
+					"thirdPlural": "žiovaus"
+				},
+				"conditional": {
+					"firstSingular": "žiovaučiau",
+					"secondSingular": "žiovautum, žiovautumei",
+					"thirdSingular": "žiovautų",
+					"firstPlural": "žiovautumėme, žiovautumėm, žiovautume",
+					"secondPlural": "žiovautumėte, žiovautumėt",
+					"thirdPlural": "žiovautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žiovauk, žiovauki",
+					"secondPlural": "žiovaukite, žiovaukit",
+					"firstPlural": "žiovaukime, žiovaukim"
 				}
 			}
 		}

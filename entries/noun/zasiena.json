@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žąsíena",
 	"plain": "žąsiena",
+	"stressedForms": [
+		"žąsíena"
+	],
+	"plainForms": [
+		"žąsiena",
+		"žąsienos",
+		"žąsienų",
+		"žąsienai",
+		"žąsienoms",
+		"žąsieną",
+		"žąsienas",
+		"žąsienomis",
+		"žąsienoje",
+		"žąsienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žąsíenomis",
 					"locative": "žąsíenose",
 					"vocative": "žąsíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žąsiena",
+					"genitive": "žąsienos",
+					"dative": "žąsienai",
+					"accusative": "žąsieną",
+					"instrumental": "žąsiena",
+					"locative": "žąsienoje",
+					"vocative": "žąsiena"
+				},
+				"plural": {
+					"nominative": "žąsienos",
+					"genitive": "žąsienų",
+					"dative": "žąsienoms",
+					"accusative": "žąsienas",
+					"instrumental": "žąsienomis",
+					"locative": "žąsienose",
+					"vocative": "žąsienos"
 				}
 			}
 		}

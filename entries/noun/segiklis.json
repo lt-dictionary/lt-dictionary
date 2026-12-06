@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "segìklis",
 	"plain": "segiklis",
+	"stressedForms": [
+		"segìklis"
+	],
+	"plainForms": [
+		"segiklis",
+		"segikliai",
+		"segiklio",
+		"segiklių",
+		"segikliui",
+		"segikliams",
+		"segiklį",
+		"segiklius",
+		"segikliu",
+		"segikliais",
+		"segiklyje",
+		"segikliuose",
+		"segikli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "segìkliais",
 					"locative": "segìkliuose",
 					"vocative": "segìkliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "segiklis",
+					"genitive": "segiklio",
+					"dative": "segikliui",
+					"accusative": "segiklį",
+					"instrumental": "segikliu",
+					"locative": "segiklyje",
+					"vocative": "segikli"
+				},
+				"plural": {
+					"nominative": "segikliai",
+					"genitive": "segiklių",
+					"dative": "segikliams",
+					"accusative": "segiklius",
+					"instrumental": "segikliais",
+					"locative": "segikliuose",
+					"vocative": "segikliai"
 				}
 			}
 		}

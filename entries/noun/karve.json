@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kárvė",
 	"plain": "karvė",
+	"stressedForms": [
+		"kárvė"
+	],
+	"plainForms": [
+		"karvė",
+		"karvės",
+		"karvių",
+		"karvei",
+		"karvėms",
+		"karvę",
+		"karves",
+		"karve",
+		"karvėmis",
+		"karvėje",
+		"karvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kárvėmis",
 					"locative": "kárvėse",
 					"vocative": "kárvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karvė",
+					"genitive": "karvės",
+					"dative": "karvei",
+					"accusative": "karvę",
+					"instrumental": "karve",
+					"locative": "karvėje",
+					"vocative": "karve"
+				},
+				"plural": {
+					"nominative": "karvės",
+					"genitive": "karvių",
+					"dative": "karvėms",
+					"accusative": "karves",
+					"instrumental": "karvėmis",
+					"locative": "karvėse",
+					"vocative": "karvės"
 				}
 			}
 		}

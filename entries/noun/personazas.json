@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "personãžas",
 	"plain": "personažas",
+	"stressedForms": [
+		"personãžas"
+	],
+	"plainForms": [
+		"personažas",
+		"personažai",
+		"personažo",
+		"personažų",
+		"personažui",
+		"personažams",
+		"personažą",
+		"personažus",
+		"personažu",
+		"personažais",
+		"personaže",
+		"personažuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "personãžais",
 					"locative": "personãžuose",
 					"vocative": "personãžai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "personažas",
+					"genitive": "personažo",
+					"dative": "personažui",
+					"accusative": "personažą",
+					"instrumental": "personažu",
+					"locative": "personaže",
+					"vocative": "personaže"
+				},
+				"plural": {
+					"nominative": "personažai",
+					"genitive": "personažų",
+					"dative": "personažams",
+					"accusative": "personažus",
+					"instrumental": "personažais",
+					"locative": "personažuose",
+					"vocative": "personažai"
 				}
 			}
 		}

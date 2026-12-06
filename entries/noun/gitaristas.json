@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gitarìstas",
 	"plain": "gitaristas",
+	"stressedForms": [
+		"gitarìstas"
+	],
+	"plainForms": [
+		"gitaristas",
+		"gitaristai",
+		"gitaristo",
+		"gitaristų",
+		"gitaristui",
+		"gitaristams",
+		"gitaristą",
+		"gitaristus",
+		"gitaristu",
+		"gitaristais",
+		"gitariste",
+		"gitaristuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gitarìstais",
 					"locative": "gitarìstuose",
 					"vocative": "gitarìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gitaristas",
+					"genitive": "gitaristo",
+					"dative": "gitaristui",
+					"accusative": "gitaristą",
+					"instrumental": "gitaristu",
+					"locative": "gitariste",
+					"vocative": "gitariste"
+				},
+				"plural": {
+					"nominative": "gitaristai",
+					"genitive": "gitaristų",
+					"dative": "gitaristams",
+					"accusative": "gitaristus",
+					"instrumental": "gitaristais",
+					"locative": "gitaristuose",
+					"vocative": "gitaristai"
 				}
 			}
 		}

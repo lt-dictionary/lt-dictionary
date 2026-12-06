@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "rė́kti",
 	"plain": "rėkti",
+	"stressedForms": [
+		"rė́kti"
+	],
+	"plainForms": [
+		"rėkti",
+		"rėkiu",
+		"rėkiau",
+		"rėkdavau",
+		"rėksiu",
+		"rėkčiau",
+		"rėki",
+		"rėkei",
+		"rėkdavai",
+		"rėksi",
+		"rėktum",
+		"rėktumei",
+		"rėkia",
+		"rėkė",
+		"rėkdavo",
+		"rėks",
+		"rėktų",
+		"rėkiame",
+		"rėkiam",
+		"rėkėme",
+		"rėkėm",
+		"rėkdavome",
+		"rėkdavom",
+		"rėksime",
+		"rėksim",
+		"rėktumėme",
+		"rėktumėm",
+		"rėktume",
+		"rėkiate",
+		"rėkiat",
+		"rėkėte",
+		"rėkėt",
+		"rėkdavote",
+		"rėkdavot",
+		"rėksite",
+		"rėksit",
+		"rėktumėte",
+		"rėktumėt",
+		"rėk",
+		"rėkime",
+		"rėkim",
+		"rėkite",
+		"rėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "rė́k, rė́ki",
 					"secondPlural": "rė́kite, rė́kit",
 					"firstPlural": "rė́kime, rė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rėkiu",
+					"secondSingular": "rėki",
+					"thirdSingular": "rėkia",
+					"firstPlural": "rėkiame, rėkiam",
+					"secondPlural": "rėkiate, rėkiat",
+					"thirdPlural": "rėkia"
+				},
+				"past": {
+					"firstSingular": "rėkiau",
+					"secondSingular": "rėkei",
+					"thirdSingular": "rėkė",
+					"firstPlural": "rėkėme, rėkėm",
+					"secondPlural": "rėkėte, rėkėt",
+					"thirdPlural": "rėkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rėkdavau",
+					"secondSingular": "rėkdavai",
+					"thirdSingular": "rėkdavo",
+					"firstPlural": "rėkdavome, rėkdavom",
+					"secondPlural": "rėkdavote, rėkdavot",
+					"thirdPlural": "rėkdavo"
+				},
+				"future": {
+					"firstSingular": "rėksiu",
+					"secondSingular": "rėksi",
+					"thirdSingular": "rėks",
+					"firstPlural": "rėksime, rėksim",
+					"secondPlural": "rėksite, rėksit",
+					"thirdPlural": "rėks"
+				},
+				"conditional": {
+					"firstSingular": "rėkčiau",
+					"secondSingular": "rėktum, rėktumei",
+					"thirdSingular": "rėktų",
+					"firstPlural": "rėktumėme, rėktumėm, rėktume",
+					"secondPlural": "rėktumėte, rėktumėt",
+					"thirdPlural": "rėktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rėk, rėki",
+					"secondPlural": "rėkite, rėkit",
+					"firstPlural": "rėkime, rėkim"
 				}
 			}
 		}

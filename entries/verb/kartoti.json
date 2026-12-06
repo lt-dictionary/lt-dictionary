@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kartóti",
 	"plain": "kartoti",
+	"stressedForms": [
+		"kartóti"
+	],
+	"plainForms": [
+		"kartoti",
+		"kartoju",
+		"kartojau",
+		"kartodavau",
+		"kartosiu",
+		"kartočiau",
+		"kartoji",
+		"kartojai",
+		"kartodavai",
+		"kartosi",
+		"kartotum",
+		"kartotumei",
+		"kartoja",
+		"kartojo",
+		"kartodavo",
+		"kartos",
+		"kartotų",
+		"kartojame",
+		"kartojam",
+		"kartojome",
+		"kartojom",
+		"kartodavome",
+		"kartodavom",
+		"kartosime",
+		"kartosim",
+		"kartotumėme",
+		"kartotumėm",
+		"kartotume",
+		"kartojate",
+		"kartojat",
+		"kartojote",
+		"kartojot",
+		"kartodavote",
+		"kartodavot",
+		"kartosite",
+		"kartosit",
+		"kartotumėte",
+		"kartotumėt",
+		"kartok",
+		"kartoki",
+		"kartokime",
+		"kartokim",
+		"kartokite",
+		"kartokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kartók, kartóki",
 					"secondPlural": "kartókite, kartókit",
 					"firstPlural": "kartókime, kartókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kartoju",
+					"secondSingular": "kartoji",
+					"thirdSingular": "kartoja",
+					"firstPlural": "kartojame, kartojam",
+					"secondPlural": "kartojate, kartojat",
+					"thirdPlural": "kartoja"
+				},
+				"past": {
+					"firstSingular": "kartojau",
+					"secondSingular": "kartojai",
+					"thirdSingular": "kartojo",
+					"firstPlural": "kartojome, kartojom",
+					"secondPlural": "kartojote, kartojot",
+					"thirdPlural": "kartojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kartodavau",
+					"secondSingular": "kartodavai",
+					"thirdSingular": "kartodavo",
+					"firstPlural": "kartodavome, kartodavom",
+					"secondPlural": "kartodavote, kartodavot",
+					"thirdPlural": "kartodavo"
+				},
+				"future": {
+					"firstSingular": "kartosiu",
+					"secondSingular": "kartosi",
+					"thirdSingular": "kartos",
+					"firstPlural": "kartosime, kartosim",
+					"secondPlural": "kartosite, kartosit",
+					"thirdPlural": "kartos"
+				},
+				"conditional": {
+					"firstSingular": "kartočiau",
+					"secondSingular": "kartotum, kartotumei",
+					"thirdSingular": "kartotų",
+					"firstPlural": "kartotumėme, kartotumėm, kartotume",
+					"secondPlural": "kartotumėte, kartotumėt",
+					"thirdPlural": "kartotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kartok, kartoki",
+					"secondPlural": "kartokite, kartokit",
+					"firstPlural": "kartokime, kartokim"
 				}
 			}
 		}

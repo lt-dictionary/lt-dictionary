@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "savivaldýbė",
 	"plain": "savivaldybė",
+	"stressedForms": [
+		"savivaldýbė"
+	],
+	"plainForms": [
+		"savivaldybė",
+		"savivaldybės",
+		"savivaldybių",
+		"savivaldybei",
+		"savivaldybėms",
+		"savivaldybę",
+		"savivaldybes",
+		"savivaldybe",
+		"savivaldybėmis",
+		"savivaldybėje",
+		"savivaldybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "savivaldýbėmis",
 					"locative": "savivaldýbėse",
 					"vocative": "savivaldýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "savivaldybė",
+					"genitive": "savivaldybės",
+					"dative": "savivaldybei",
+					"accusative": "savivaldybę",
+					"instrumental": "savivaldybe",
+					"locative": "savivaldybėje",
+					"vocative": "savivaldybe"
+				},
+				"plural": {
+					"nominative": "savivaldybės",
+					"genitive": "savivaldybių",
+					"dative": "savivaldybėms",
+					"accusative": "savivaldybes",
+					"instrumental": "savivaldybėmis",
+					"locative": "savivaldybėse",
+					"vocative": "savivaldybės"
 				}
 			}
 		}

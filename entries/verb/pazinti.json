@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pažiñti",
 	"plain": "pažinti",
+	"stressedForms": [
+		"pažiñti"
+	],
+	"plainForms": [
+		"pažinti",
+		"pažįstu",
+		"pažinau",
+		"pažindavau",
+		"pažinsiu",
+		"pažinčiau",
+		"pažįsti",
+		"pažinai",
+		"pažindavai",
+		"pažinsi",
+		"pažintum",
+		"pažintumei",
+		"pažįsta",
+		"pažino",
+		"pažindavo",
+		"pažins",
+		"pažintų",
+		"pažįstame",
+		"pažįstam",
+		"pažinome",
+		"pažinom",
+		"pažindavome",
+		"pažindavom",
+		"pažinsime",
+		"pažinsim",
+		"pažintumėme",
+		"pažintumėm",
+		"pažintume",
+		"pažįstate",
+		"pažįstat",
+		"pažinote",
+		"pažinot",
+		"pažindavote",
+		"pažindavot",
+		"pažinsite",
+		"pažinsit",
+		"pažintumėte",
+		"pažintumėt",
+		"pažink",
+		"pažinki",
+		"pažinkime",
+		"pažinkim",
+		"pažinkite",
+		"pažinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pažiñk, pažiñki",
 					"secondPlural": "pažiñkite, pažiñkit",
 					"firstPlural": "pažiñkime, pažiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pažįstu",
+					"secondSingular": "pažįsti",
+					"thirdSingular": "pažįsta",
+					"firstPlural": "pažįstame, pažįstam",
+					"secondPlural": "pažįstate, pažįstat",
+					"thirdPlural": "pažįsta"
+				},
+				"past": {
+					"firstSingular": "pažinau",
+					"secondSingular": "pažinai",
+					"thirdSingular": "pažino",
+					"firstPlural": "pažinome, pažinom",
+					"secondPlural": "pažinote, pažinot",
+					"thirdPlural": "pažino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pažindavau",
+					"secondSingular": "pažindavai",
+					"thirdSingular": "pažindavo",
+					"firstPlural": "pažindavome, pažindavom",
+					"secondPlural": "pažindavote, pažindavot",
+					"thirdPlural": "pažindavo"
+				},
+				"future": {
+					"firstSingular": "pažinsiu",
+					"secondSingular": "pažinsi",
+					"thirdSingular": "pažins",
+					"firstPlural": "pažinsime, pažinsim",
+					"secondPlural": "pažinsite, pažinsit",
+					"thirdPlural": "pažins"
+				},
+				"conditional": {
+					"firstSingular": "pažinčiau",
+					"secondSingular": "pažintum, pažintumei",
+					"thirdSingular": "pažintų",
+					"firstPlural": "pažintumėme, pažintumėm, pažintume",
+					"secondPlural": "pažintumėte, pažintumėt",
+					"thirdPlural": "pažintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pažink, pažinki",
+					"secondPlural": "pažinkite, pažinkit",
+					"firstPlural": "pažinkime, pažinkim"
 				}
 			}
 		}

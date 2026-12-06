@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "balnóti",
 	"plain": "balnoti",
+	"stressedForms": [
+		"balnóti"
+	],
+	"plainForms": [
+		"balnoti",
+		"balnoju",
+		"balnojau",
+		"balnodavau",
+		"balnosiu",
+		"balnočiau",
+		"balnoji",
+		"balnojai",
+		"balnodavai",
+		"balnosi",
+		"balnotum",
+		"balnotumei",
+		"balnoja",
+		"balnojo",
+		"balnodavo",
+		"balnos",
+		"balnotų",
+		"balnojame",
+		"balnojam",
+		"balnojome",
+		"balnojom",
+		"balnodavome",
+		"balnodavom",
+		"balnosime",
+		"balnosim",
+		"balnotumėme",
+		"balnotumėm",
+		"balnotume",
+		"balnojate",
+		"balnojat",
+		"balnojote",
+		"balnojot",
+		"balnodavote",
+		"balnodavot",
+		"balnosite",
+		"balnosit",
+		"balnotumėte",
+		"balnotumėt",
+		"balnok",
+		"balnoki",
+		"balnokime",
+		"balnokim",
+		"balnokite",
+		"balnokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "balnók, balnóki",
 					"secondPlural": "balnókite, balnókit",
 					"firstPlural": "balnókime, balnókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "balnoju",
+					"secondSingular": "balnoji",
+					"thirdSingular": "balnoja",
+					"firstPlural": "balnojame, balnojam",
+					"secondPlural": "balnojate, balnojat",
+					"thirdPlural": "balnoja"
+				},
+				"past": {
+					"firstSingular": "balnojau",
+					"secondSingular": "balnojai",
+					"thirdSingular": "balnojo",
+					"firstPlural": "balnojome, balnojom",
+					"secondPlural": "balnojote, balnojot",
+					"thirdPlural": "balnojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "balnodavau",
+					"secondSingular": "balnodavai",
+					"thirdSingular": "balnodavo",
+					"firstPlural": "balnodavome, balnodavom",
+					"secondPlural": "balnodavote, balnodavot",
+					"thirdPlural": "balnodavo"
+				},
+				"future": {
+					"firstSingular": "balnosiu",
+					"secondSingular": "balnosi",
+					"thirdSingular": "balnos",
+					"firstPlural": "balnosime, balnosim",
+					"secondPlural": "balnosite, balnosit",
+					"thirdPlural": "balnos"
+				},
+				"conditional": {
+					"firstSingular": "balnočiau",
+					"secondSingular": "balnotum, balnotumei",
+					"thirdSingular": "balnotų",
+					"firstPlural": "balnotumėme, balnotumėm, balnotume",
+					"secondPlural": "balnotumėte, balnotumėt",
+					"thirdPlural": "balnotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "balnok, balnoki",
+					"secondPlural": "balnokite, balnokit",
+					"firstPlural": "balnokime, balnokim"
 				}
 			}
 		}

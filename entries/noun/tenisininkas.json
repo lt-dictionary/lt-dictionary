@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tènisininkas",
 	"plain": "tenisininkas",
+	"stressedForms": [
+		"tènisininkas"
+	],
+	"plainForms": [
+		"tenisininkas",
+		"tenisininkai",
+		"tenisininko",
+		"tenisininkų",
+		"tenisininkui",
+		"tenisininkams",
+		"tenisininką",
+		"tenisininkus",
+		"tenisininku",
+		"tenisininkais",
+		"tenisininke",
+		"tenisininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tènisininkais",
 					"locative": "tènisininkuose",
 					"vocative": "tènisininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tenisininkas",
+					"genitive": "tenisininko",
+					"dative": "tenisininkui",
+					"accusative": "tenisininką",
+					"instrumental": "tenisininku",
+					"locative": "tenisininke",
+					"vocative": "tenisininke"
+				},
+				"plural": {
+					"nominative": "tenisininkai",
+					"genitive": "tenisininkų",
+					"dative": "tenisininkams",
+					"accusative": "tenisininkus",
+					"instrumental": "tenisininkais",
+					"locative": "tenisininkuose",
+					"vocative": "tenisininkai"
 				}
 			}
 		}

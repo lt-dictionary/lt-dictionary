@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "jaũsti",
 	"plain": "jausti",
+	"stressedForms": [
+		"jaũsti"
+	],
+	"plainForms": [
+		"jausti",
+		"jaučiu",
+		"jaučiau",
+		"jausdavau",
+		"jausiu",
+		"jausčiau",
+		"jauti",
+		"jautei",
+		"jausdavai",
+		"jausi",
+		"jaustum",
+		"jaustumei",
+		"jaučia",
+		"jautė",
+		"jausdavo",
+		"jaus",
+		"jaustų",
+		"jaučiame",
+		"jaučiam",
+		"jautėme",
+		"jautėm",
+		"jausdavome",
+		"jausdavom",
+		"jausime",
+		"jausim",
+		"jaustumėme",
+		"jaustumėm",
+		"jaustume",
+		"jaučiate",
+		"jaučiat",
+		"jautėte",
+		"jautėt",
+		"jausdavote",
+		"jausdavot",
+		"jausite",
+		"jausit",
+		"jaustumėte",
+		"jaustumėt",
+		"jausk",
+		"jauski",
+		"jauskime",
+		"jauskim",
+		"jauskite",
+		"jauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "jaũsk, jaũski",
 					"secondPlural": "jaũskite, jaũskit",
 					"firstPlural": "jaũskime, jaũskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jaučiu",
+					"secondSingular": "jauti",
+					"thirdSingular": "jaučia",
+					"firstPlural": "jaučiame, jaučiam",
+					"secondPlural": "jaučiate, jaučiat",
+					"thirdPlural": "jaučia"
+				},
+				"past": {
+					"firstSingular": "jaučiau",
+					"secondSingular": "jautei",
+					"thirdSingular": "jautė",
+					"firstPlural": "jautėme, jautėm",
+					"secondPlural": "jautėte, jautėt",
+					"thirdPlural": "jautė"
+				},
+				"pastFrequent": {
+					"firstSingular": "jausdavau",
+					"secondSingular": "jausdavai",
+					"thirdSingular": "jausdavo",
+					"firstPlural": "jausdavome, jausdavom",
+					"secondPlural": "jausdavote, jausdavot",
+					"thirdPlural": "jausdavo"
+				},
+				"future": {
+					"firstSingular": "jausiu",
+					"secondSingular": "jausi",
+					"thirdSingular": "jaus",
+					"firstPlural": "jausime, jausim",
+					"secondPlural": "jausite, jausit",
+					"thirdPlural": "jaus"
+				},
+				"conditional": {
+					"firstSingular": "jausčiau",
+					"secondSingular": "jaustum, jaustumei",
+					"thirdSingular": "jaustų",
+					"firstPlural": "jaustumėme, jaustumėm, jaustume",
+					"secondPlural": "jaustumėte, jaustumėt",
+					"thirdPlural": "jaustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jausk, jauski",
+					"secondPlural": "jauskite, jauskit",
+					"firstPlural": "jauskime, jauskim"
 				}
 			}
 		}

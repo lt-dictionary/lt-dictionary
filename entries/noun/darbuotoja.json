@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "darbúotoja",
 	"plain": "darbuotoja",
+	"stressedForms": [
+		"darbúotoja"
+	],
+	"plainForms": [
+		"darbuotoja",
+		"darbuotojos",
+		"darbuotojų",
+		"darbuotojai",
+		"darbuotojoms",
+		"darbuotoją",
+		"darbuotojas",
+		"darbuotojomis",
+		"darbuotojoje",
+		"darbuotojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "darbúotojomis",
 					"locative": "darbúotojose",
 					"vocative": "darbúotojos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "darbuotoja",
+					"genitive": "darbuotojos",
+					"dative": "darbuotojai",
+					"accusative": "darbuotoją",
+					"instrumental": "darbuotoja",
+					"locative": "darbuotojoje",
+					"vocative": "darbuotoja"
+				},
+				"plural": {
+					"nominative": "darbuotojos",
+					"genitive": "darbuotojų",
+					"dative": "darbuotojoms",
+					"accusative": "darbuotojas",
+					"instrumental": "darbuotojomis",
+					"locative": "darbuotojose",
+					"vocative": "darbuotojos"
 				}
 			}
 		}

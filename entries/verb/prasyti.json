@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prašýti",
 	"plain": "prašyti",
+	"stressedForms": [
+		"prašýti"
+	],
+	"plainForms": [
+		"prašyti",
+		"prašau",
+		"prašiau",
+		"prašydavau",
+		"prašysiu",
+		"prašyčiau",
+		"prašai",
+		"prašei",
+		"prašydavai",
+		"prašysi",
+		"prašytum",
+		"prašytumei",
+		"prašo",
+		"prašė",
+		"prašydavo",
+		"prašys",
+		"prašytų",
+		"prašome",
+		"prašom",
+		"prašėme",
+		"prašėm",
+		"prašydavome",
+		"prašydavom",
+		"prašysime",
+		"prašysim",
+		"prašytumėme",
+		"prašytumėm",
+		"prašytume",
+		"prašote",
+		"prašot",
+		"prašėte",
+		"prašėt",
+		"prašydavote",
+		"prašydavot",
+		"prašysite",
+		"prašysit",
+		"prašytumėte",
+		"prašytumėt",
+		"prašyk",
+		"prašyki",
+		"prašykime",
+		"prašykim",
+		"prašykite",
+		"prašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prašýk, prašýki",
 					"secondPlural": "prašýkite, prašýkit",
 					"firstPlural": "prašýkime, prašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prašau",
+					"secondSingular": "prašai",
+					"thirdSingular": "prašo",
+					"firstPlural": "prašome, prašom",
+					"secondPlural": "prašote, prašot",
+					"thirdPlural": "prašo"
+				},
+				"past": {
+					"firstSingular": "prašiau",
+					"secondSingular": "prašei",
+					"thirdSingular": "prašė",
+					"firstPlural": "prašėme, prašėm",
+					"secondPlural": "prašėte, prašėt",
+					"thirdPlural": "prašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "prašydavau",
+					"secondSingular": "prašydavai",
+					"thirdSingular": "prašydavo",
+					"firstPlural": "prašydavome, prašydavom",
+					"secondPlural": "prašydavote, prašydavot",
+					"thirdPlural": "prašydavo"
+				},
+				"future": {
+					"firstSingular": "prašysiu",
+					"secondSingular": "prašysi",
+					"thirdSingular": "prašys",
+					"firstPlural": "prašysime, prašysim",
+					"secondPlural": "prašysite, prašysit",
+					"thirdPlural": "prašys"
+				},
+				"conditional": {
+					"firstSingular": "prašyčiau",
+					"secondSingular": "prašytum, prašytumei",
+					"thirdSingular": "prašytų",
+					"firstPlural": "prašytumėme, prašytumėm, prašytume",
+					"secondPlural": "prašytumėte, prašytumėt",
+					"thirdPlural": "prašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prašyk, prašyki",
+					"secondPlural": "prašykite, prašykit",
+					"firstPlural": "prašykime, prašykim"
 				}
 			}
 		}

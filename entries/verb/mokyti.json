@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mókyti",
 	"plain": "mokyti",
+	"stressedForms": [
+		"mókyti"
+	],
+	"plainForms": [
+		"mokyti",
+		"mokau",
+		"mokiau",
+		"mokydavau",
+		"mokysiu",
+		"mokyčiau",
+		"mokai",
+		"mokei",
+		"mokydavai",
+		"mokysi",
+		"mokytum",
+		"mokytumei",
+		"moko",
+		"mokė",
+		"mokydavo",
+		"mokys",
+		"mokytų",
+		"mokome",
+		"mokom",
+		"mokėme",
+		"mokėm",
+		"mokydavome",
+		"mokydavom",
+		"mokysime",
+		"mokysim",
+		"mokytumėme",
+		"mokytumėm",
+		"mokytume",
+		"mokote",
+		"mokot",
+		"mokėte",
+		"mokėt",
+		"mokydavote",
+		"mokydavot",
+		"mokysite",
+		"mokysit",
+		"mokytumėte",
+		"mokytumėt",
+		"mokyk",
+		"mokyki",
+		"mokykime",
+		"mokykim",
+		"mokykite",
+		"mokykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mókyk, mókyki",
 					"secondPlural": "mókykite, mókykit",
 					"firstPlural": "mókykime, mókykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mokau",
+					"secondSingular": "mokai",
+					"thirdSingular": "moko",
+					"firstPlural": "mokome, mokom",
+					"secondPlural": "mokote, mokot",
+					"thirdPlural": "moko"
+				},
+				"past": {
+					"firstSingular": "mokiau",
+					"secondSingular": "mokei",
+					"thirdSingular": "mokė",
+					"firstPlural": "mokėme, mokėm",
+					"secondPlural": "mokėte, mokėt",
+					"thirdPlural": "mokė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mokydavau",
+					"secondSingular": "mokydavai",
+					"thirdSingular": "mokydavo",
+					"firstPlural": "mokydavome, mokydavom",
+					"secondPlural": "mokydavote, mokydavot",
+					"thirdPlural": "mokydavo"
+				},
+				"future": {
+					"firstSingular": "mokysiu",
+					"secondSingular": "mokysi",
+					"thirdSingular": "mokys",
+					"firstPlural": "mokysime, mokysim",
+					"secondPlural": "mokysite, mokysit",
+					"thirdPlural": "mokys"
+				},
+				"conditional": {
+					"firstSingular": "mokyčiau",
+					"secondSingular": "mokytum, mokytumei",
+					"thirdSingular": "mokytų",
+					"firstPlural": "mokytumėme, mokytumėm, mokytume",
+					"secondPlural": "mokytumėte, mokytumėt",
+					"thirdPlural": "mokytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mokyk, mokyki",
+					"secondPlural": "mokykite, mokykit",
+					"firstPlural": "mokykime, mokykim"
 				}
 			}
 		}

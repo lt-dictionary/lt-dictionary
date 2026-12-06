@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "są́skaita",
 	"plain": "sąskaita",
+	"stressedForms": [
+		"są́skaita"
+	],
+	"plainForms": [
+		"sąskaita",
+		"sąskaitos",
+		"sąskaitų",
+		"sąskaitai",
+		"sąskaitoms",
+		"sąskaitą",
+		"sąskaitas",
+		"sąskaitomis",
+		"sąskaitoje",
+		"sąskaitose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "są́skaitomis",
 					"locative": "są́skaitose",
 					"vocative": "są́skaitos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sąskaita",
+					"genitive": "sąskaitos",
+					"dative": "sąskaitai",
+					"accusative": "sąskaitą",
+					"instrumental": "sąskaita",
+					"locative": "sąskaitoje",
+					"vocative": "sąskaita"
+				},
+				"plural": {
+					"nominative": "sąskaitos",
+					"genitive": "sąskaitų",
+					"dative": "sąskaitoms",
+					"accusative": "sąskaitas",
+					"instrumental": "sąskaitomis",
+					"locative": "sąskaitose",
+					"vocative": "sąskaitos"
 				}
 			}
 		}

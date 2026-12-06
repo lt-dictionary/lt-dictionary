@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "akcìnis",
 	"plain": "akcinis",
+	"stressedForms": [
+		"akcìnis"
+	],
+	"plainForms": [
+		"akcinis",
+		"akciniai",
+		"akcinė",
+		"akcinės",
+		"akcinio",
+		"akcinių",
+		"akciniam",
+		"akciniams",
+		"akcinei",
+		"akcinėms",
+		"akcinį",
+		"akcinius",
+		"akcinę",
+		"akcines",
+		"akciniu",
+		"akciniais",
+		"akcine",
+		"akcinėmis",
+		"akciniame",
+		"akciniuose",
+		"akcinėje",
+		"akcinėse",
+		"akcinysis",
+		"akcinieji",
+		"akcinioji",
+		"akciniosios",
+		"akciniojo",
+		"akciniųjų",
+		"akciniajam",
+		"akciniesiems",
+		"akciniajai",
+		"akciniosioms",
+		"akcinįjį",
+		"akciniuosius",
+		"akciniąją",
+		"akciniąsias",
+		"akciniuoju",
+		"akciniaisiais",
+		"akciniąja",
+		"akciniosiomis",
+		"akciniajame",
+		"akciniuosiuose",
+		"akciniojoje",
+		"akciniosiose",
+		"akcinesnis",
+		"akcinesni",
+		"akcinesnė",
+		"akcinesnės",
+		"akcinesnio",
+		"akcinesnių",
+		"akcinesniam",
+		"akcinesniems",
+		"akcinesnei",
+		"akcinesnėms",
+		"akcinesnį",
+		"akcinesnius",
+		"akcinesnę",
+		"akcinesnes",
+		"akcinesniu",
+		"akcinesniais",
+		"akcinesne",
+		"akcinesnėmis",
+		"akcinesniame",
+		"akcinesniuose",
+		"akcinesnėje",
+		"akcinesnėse",
+		"akciniausias",
+		"akciniausi",
+		"akciniausia",
+		"akciniausios",
+		"akciniausio",
+		"akciniausių",
+		"akciniausiam",
+		"akciniausiems",
+		"akciniausiai",
+		"akciniausioms",
+		"akciniausią",
+		"akciniausius",
+		"akciniausiu",
+		"akciniausiais",
+		"akciniausiomis",
+		"akciniausiame",
+		"akciniausiuose",
+		"akciniausioje",
+		"akciniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "akciniáusiomis",
 					"locative": "akciniáusiose",
 					"vocative": "akciniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akcinis",
+					"genitive": "akcinio",
+					"dative": "akciniam",
+					"accusative": "akcinį",
+					"instrumental": "akciniu",
+					"locative": "akciniame",
+					"vocative": "akcinis"
+				},
+				"masculine.plural": {
+					"nominative": "akciniai",
+					"genitive": "akcinių",
+					"dative": "akciniams",
+					"accusative": "akcinius",
+					"instrumental": "akciniais",
+					"locative": "akciniuose",
+					"vocative": "akciniai"
+				},
+				"feminine.singular": {
+					"nominative": "akcinė",
+					"genitive": "akcinės",
+					"dative": "akcinei",
+					"accusative": "akcinę",
+					"instrumental": "akcine",
+					"locative": "akcinėje",
+					"vocative": "akcinė"
+				},
+				"feminine.plural": {
+					"nominative": "akcinės",
+					"genitive": "akcinių",
+					"dative": "akcinėms",
+					"accusative": "akcines",
+					"instrumental": "akcinėmis",
+					"locative": "akcinėse",
+					"vocative": "akcinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akcinysis",
+					"genitive": "akciniojo",
+					"dative": "akciniajam",
+					"accusative": "akcinįjį",
+					"instrumental": "akciniuoju",
+					"locative": "akciniajame",
+					"vocative": "akcinysis"
+				},
+				"masculine.plural": {
+					"nominative": "akcinieji",
+					"genitive": "akciniųjų",
+					"dative": "akciniesiems",
+					"accusative": "akciniuosius",
+					"instrumental": "akciniaisiais",
+					"locative": "akciniuosiuose",
+					"vocative": "akcinieji"
+				},
+				"feminine.singular": {
+					"nominative": "akcinioji",
+					"genitive": "akciniosios",
+					"dative": "akciniajai",
+					"accusative": "akciniąją",
+					"instrumental": "akciniąja",
+					"locative": "akciniojoje",
+					"vocative": "akcinioji"
+				},
+				"feminine.plural": {
+					"nominative": "akciniosios",
+					"genitive": "akciniųjų",
+					"dative": "akciniosioms",
+					"accusative": "akciniąsias",
+					"instrumental": "akciniosiomis",
+					"locative": "akciniosiose",
+					"vocative": "akciniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "akcinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akcinesnis",
+					"genitive": "akcinesnio",
+					"dative": "akcinesniam",
+					"accusative": "akcinesnį",
+					"instrumental": "akcinesniu",
+					"locative": "akcinesniame",
+					"vocative": "akcinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "akcinesni",
+					"genitive": "akcinesnių",
+					"dative": "akcinesniems",
+					"accusative": "akcinesnius",
+					"instrumental": "akcinesniais",
+					"locative": "akcinesniuose",
+					"vocative": "akcinesni"
+				},
+				"feminine.singular": {
+					"nominative": "akcinesnė",
+					"genitive": "akcinesnės",
+					"dative": "akcinesnei",
+					"accusative": "akcinesnę",
+					"instrumental": "akcinesne",
+					"locative": "akcinesnėje",
+					"vocative": "akcinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "akcinesnės",
+					"genitive": "akcinesnių",
+					"dative": "akcinesnėms",
+					"accusative": "akcinesnes",
+					"instrumental": "akcinesnėmis",
+					"locative": "akcinesnėse",
+					"vocative": "akcinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "akciniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akciniausias",
+					"genitive": "akciniausio",
+					"dative": "akciniausiam",
+					"accusative": "akciniausią",
+					"instrumental": "akciniausiu",
+					"locative": "akciniausiame",
+					"vocative": "akciniausias"
+				},
+				"masculine.plural": {
+					"nominative": "akciniausi",
+					"genitive": "akciniausių",
+					"dative": "akciniausiems",
+					"accusative": "akciniausius",
+					"instrumental": "akciniausiais",
+					"locative": "akciniausiuose",
+					"vocative": "akciniausi"
+				},
+				"feminine.singular": {
+					"nominative": "akciniausia",
+					"genitive": "akciniausios",
+					"dative": "akciniausiai",
+					"accusative": "akciniausią",
+					"instrumental": "akciniausia",
+					"locative": "akciniausioje",
+					"vocative": "akciniausia"
+				},
+				"feminine.plural": {
+					"nominative": "akciniausios",
+					"genitive": "akciniausių",
+					"dative": "akciniausioms",
+					"accusative": "akciniausias",
+					"instrumental": "akciniausiomis",
+					"locative": "akciniausiose",
+					"vocative": "akciniausios"
 				}
 			}
 		}

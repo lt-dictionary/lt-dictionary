@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "términas",
 	"plain": "terminas",
+	"stressedForms": [
+		"términas"
+	],
+	"plainForms": [
+		"terminas",
+		"terminai",
+		"termino",
+		"terminų",
+		"terminui",
+		"terminams",
+		"terminą",
+		"terminus",
+		"terminu",
+		"terminais",
+		"termine",
+		"terminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "términais",
 					"locative": "términuose",
 					"vocative": "términai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "terminas",
+					"genitive": "termino",
+					"dative": "terminui",
+					"accusative": "terminą",
+					"instrumental": "terminu",
+					"locative": "termine",
+					"vocative": "termine"
+				},
+				"plural": {
+					"nominative": "terminai",
+					"genitive": "terminų",
+					"dative": "terminams",
+					"accusative": "terminus",
+					"instrumental": "terminais",
+					"locative": "terminuose",
+					"vocative": "terminai"
 				}
 			}
 		}

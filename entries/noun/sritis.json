@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "srìtis",
 	"plain": "sritis",
+	"stressedForms": [
+		"srìtis"
+	],
+	"plainForms": [
+		"sritis",
+		"sritys",
+		"srities",
+		"sričių",
+		"sričiai",
+		"sritims",
+		"sritį",
+		"sritimi",
+		"sritimis",
+		"srityje",
+		"srityse",
+		"sritie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "srìtimis",
 					"locative": "srìtyse",
 					"vocative": "srìtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sritis",
+					"genitive": "srities",
+					"dative": "sričiai",
+					"accusative": "sritį",
+					"instrumental": "sritimi",
+					"locative": "srityje",
+					"vocative": "sritie"
+				},
+				"plural": {
+					"nominative": "sritys",
+					"genitive": "sričių",
+					"dative": "sritims",
+					"accusative": "sritis",
+					"instrumental": "sritimis",
+					"locative": "srityse",
+					"vocative": "sritys"
 				}
 			}
 		}

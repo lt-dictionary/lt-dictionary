@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ar̃timas",
 	"plain": "artimas",
+	"stressedForms": [
+		"ar̃timas"
+	],
+	"plainForms": [
+		"artimas",
+		"artimi",
+		"artima",
+		"artimos",
+		"artimo",
+		"artimų",
+		"artimam",
+		"artimiems",
+		"artimai",
+		"artimoms",
+		"artimą",
+		"artimus",
+		"artimu",
+		"artimais",
+		"artimomis",
+		"artimame",
+		"artimuose",
+		"artimoje",
+		"artimose",
+		"artimasis",
+		"artimieji",
+		"artimoji",
+		"artimosios",
+		"artimojo",
+		"artimųjų",
+		"artimajam",
+		"artimiesiems",
+		"artimajai",
+		"artimosioms",
+		"artimąjį",
+		"artimuosius",
+		"artimąją",
+		"artimąsias",
+		"artimuoju",
+		"artimaisiais",
+		"artimąja",
+		"artimosiomis",
+		"artimajame",
+		"artimuosiuose",
+		"artimojoje",
+		"artimosiose",
+		"artimesnis",
+		"artimesni",
+		"artimesnė",
+		"artimesnės",
+		"artimesnio",
+		"artimesnių",
+		"artimesniam",
+		"artimesniems",
+		"artimesnei",
+		"artimesnėms",
+		"artimesnį",
+		"artimesnius",
+		"artimesnę",
+		"artimesnes",
+		"artimesniu",
+		"artimesniais",
+		"artimesne",
+		"artimesnėmis",
+		"artimesniame",
+		"artimesniuose",
+		"artimesnėje",
+		"artimesnėse",
+		"artimiausias",
+		"artimiausi",
+		"artimiausia",
+		"artimiausios",
+		"artimiausio",
+		"artimiausių",
+		"artimiausiam",
+		"artimiausiems",
+		"artimiausiai",
+		"artimiausioms",
+		"artimiausią",
+		"artimiausius",
+		"artimiausiu",
+		"artimiausiais",
+		"artimiausiomis",
+		"artimiausiame",
+		"artimiausiuose",
+		"artimiausioje",
+		"artimiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "artimiáusiomis",
 					"locative": "artimiáusiose",
 					"vocative": "artimiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "artimas",
+					"genitive": "artimo",
+					"dative": "artimam",
+					"accusative": "artimą",
+					"instrumental": "artimu",
+					"locative": "artimame",
+					"vocative": "artimas"
+				},
+				"masculine.plural": {
+					"nominative": "artimi",
+					"genitive": "artimų",
+					"dative": "artimiems",
+					"accusative": "artimus",
+					"instrumental": "artimais",
+					"locative": "artimuose",
+					"vocative": "artimi"
+				},
+				"feminine.singular": {
+					"nominative": "artima",
+					"genitive": "artimos",
+					"dative": "artimai",
+					"accusative": "artimą",
+					"instrumental": "artima",
+					"locative": "artimoje",
+					"vocative": "artima"
+				},
+				"feminine.plural": {
+					"nominative": "artimos",
+					"genitive": "artimų",
+					"dative": "artimoms",
+					"accusative": "artimas",
+					"instrumental": "artimomis",
+					"locative": "artimose",
+					"vocative": "artimos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "artimasis",
+					"genitive": "artimojo",
+					"dative": "artimajam",
+					"accusative": "artimąjį",
+					"instrumental": "artimuoju",
+					"locative": "artimajame",
+					"vocative": "artimasis"
+				},
+				"masculine.plural": {
+					"nominative": "artimieji",
+					"genitive": "artimųjų",
+					"dative": "artimiesiems",
+					"accusative": "artimuosius",
+					"instrumental": "artimaisiais",
+					"locative": "artimuosiuose",
+					"vocative": "artimieji"
+				},
+				"feminine.singular": {
+					"nominative": "artimoji",
+					"genitive": "artimosios",
+					"dative": "artimajai",
+					"accusative": "artimąją",
+					"instrumental": "artimąja",
+					"locative": "artimojoje",
+					"vocative": "artimoji"
+				},
+				"feminine.plural": {
+					"nominative": "artimosios",
+					"genitive": "artimųjų",
+					"dative": "artimosioms",
+					"accusative": "artimąsias",
+					"instrumental": "artimosiomis",
+					"locative": "artimosiose",
+					"vocative": "artimosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "artimesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "artimesnis",
+					"genitive": "artimesnio",
+					"dative": "artimesniam",
+					"accusative": "artimesnį",
+					"instrumental": "artimesniu",
+					"locative": "artimesniame",
+					"vocative": "artimesnis"
+				},
+				"masculine.plural": {
+					"nominative": "artimesni",
+					"genitive": "artimesnių",
+					"dative": "artimesniems",
+					"accusative": "artimesnius",
+					"instrumental": "artimesniais",
+					"locative": "artimesniuose",
+					"vocative": "artimesni"
+				},
+				"feminine.singular": {
+					"nominative": "artimesnė",
+					"genitive": "artimesnės",
+					"dative": "artimesnei",
+					"accusative": "artimesnę",
+					"instrumental": "artimesne",
+					"locative": "artimesnėje",
+					"vocative": "artimesnė"
+				},
+				"feminine.plural": {
+					"nominative": "artimesnės",
+					"genitive": "artimesnių",
+					"dative": "artimesnėms",
+					"accusative": "artimesnes",
+					"instrumental": "artimesnėmis",
+					"locative": "artimesnėse",
+					"vocative": "artimesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "artimiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "artimiausias",
+					"genitive": "artimiausio",
+					"dative": "artimiausiam",
+					"accusative": "artimiausią",
+					"instrumental": "artimiausiu",
+					"locative": "artimiausiame",
+					"vocative": "artimiausias"
+				},
+				"masculine.plural": {
+					"nominative": "artimiausi",
+					"genitive": "artimiausių",
+					"dative": "artimiausiems",
+					"accusative": "artimiausius",
+					"instrumental": "artimiausiais",
+					"locative": "artimiausiuose",
+					"vocative": "artimiausi"
+				},
+				"feminine.singular": {
+					"nominative": "artimiausia",
+					"genitive": "artimiausios",
+					"dative": "artimiausiai",
+					"accusative": "artimiausią",
+					"instrumental": "artimiausia",
+					"locative": "artimiausioje",
+					"vocative": "artimiausia"
+				},
+				"feminine.plural": {
+					"nominative": "artimiausios",
+					"genitive": "artimiausių",
+					"dative": "artimiausioms",
+					"accusative": "artimiausias",
+					"instrumental": "artimiausiomis",
+					"locative": "artimiausiose",
+					"vocative": "artimiausios"
 				}
 			}
 		}

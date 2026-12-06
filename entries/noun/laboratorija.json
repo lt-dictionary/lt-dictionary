@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "laboratòrija",
 	"plain": "laboratorija",
+	"stressedForms": [
+		"laboratòrija"
+	],
+	"plainForms": [
+		"laboratorija",
+		"laboratorijos",
+		"laboratorijų",
+		"laboratorijai",
+		"laboratorijoms",
+		"laboratoriją",
+		"laboratorijas",
+		"laboratorijomis",
+		"laboratorijoje",
+		"laboratorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "laboratòrijomis",
 					"locative": "laboratòrijose",
 					"vocative": "laboratòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laboratorija",
+					"genitive": "laboratorijos",
+					"dative": "laboratorijai",
+					"accusative": "laboratoriją",
+					"instrumental": "laboratorija",
+					"locative": "laboratorijoje",
+					"vocative": "laboratorija"
+				},
+				"plural": {
+					"nominative": "laboratorijos",
+					"genitive": "laboratorijų",
+					"dative": "laboratorijoms",
+					"accusative": "laboratorijas",
+					"instrumental": "laboratorijomis",
+					"locative": "laboratorijose",
+					"vocative": "laboratorijos"
 				}
 			}
 		}

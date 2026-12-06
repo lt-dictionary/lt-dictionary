@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "blògas",
 	"plain": "blogas",
+	"stressedForms": [
+		"blògas"
+	],
+	"plainForms": [
+		"blogas",
+		"blogai",
+		"blogo",
+		"blogų",
+		"blogui",
+		"blogams",
+		"blogą",
+		"blogus",
+		"blogu",
+		"blogais",
+		"bloge",
+		"bloguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "blògais",
 					"locative": "blòguose",
 					"vocative": "blògai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "blogas",
+					"genitive": "blogo",
+					"dative": "blogui",
+					"accusative": "blogą",
+					"instrumental": "blogu",
+					"locative": "bloge",
+					"vocative": "bloge"
+				},
+				"plural": {
+					"nominative": "blogai",
+					"genitive": "blogų",
+					"dative": "blogams",
+					"accusative": "blogus",
+					"instrumental": "blogais",
+					"locative": "bloguose",
+					"vocative": "blogai"
 				}
 			}
 		}

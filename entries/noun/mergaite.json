@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "mergáitė",
 	"plain": "mergaitė",
+	"stressedForms": [
+		"mergáitė"
+	],
+	"plainForms": [
+		"mergaitė",
+		"mergaitės",
+		"mergaičių",
+		"mergaitei",
+		"mergaitėms",
+		"mergaitę",
+		"mergaites",
+		"mergaite",
+		"mergaitėmis",
+		"mergaitėje",
+		"mergaitėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "mergáitėmis",
 					"locative": "mergáitėse",
 					"vocative": "mergáitės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mergaitė",
+					"genitive": "mergaitės",
+					"dative": "mergaitei",
+					"accusative": "mergaitę",
+					"instrumental": "mergaite",
+					"locative": "mergaitėje",
+					"vocative": "mergaite"
+				},
+				"plural": {
+					"nominative": "mergaitės",
+					"genitive": "mergaičių",
+					"dative": "mergaitėms",
+					"accusative": "mergaites",
+					"instrumental": "mergaitėmis",
+					"locative": "mergaitėse",
+					"vocative": "mergaitės"
 				}
 			}
 		}

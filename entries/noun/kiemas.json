@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kíemas",
 	"plain": "kiemas",
+	"stressedForms": [
+		"kíemas"
+	],
+	"plainForms": [
+		"kiemas",
+		"kiemai",
+		"kiemo",
+		"kiemų",
+		"kiemui",
+		"kiemams",
+		"kiemą",
+		"kiemus",
+		"kiemu",
+		"kiemais",
+		"kieme",
+		"kiemuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kíemais",
 					"locative": "kíemuose",
 					"vocative": "kíemai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiemas",
+					"genitive": "kiemo",
+					"dative": "kiemui",
+					"accusative": "kiemą",
+					"instrumental": "kiemu",
+					"locative": "kieme",
+					"vocative": "kieme"
+				},
+				"plural": {
+					"nominative": "kiemai",
+					"genitive": "kiemų",
+					"dative": "kiemams",
+					"accusative": "kiemus",
+					"instrumental": "kiemais",
+					"locative": "kiemuose",
+					"vocative": "kiemai"
 				}
 			}
 		}

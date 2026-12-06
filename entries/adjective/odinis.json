@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "odìnis",
 	"plain": "odinis",
+	"stressedForms": [
+		"odìnis"
+	],
+	"plainForms": [
+		"odinis",
+		"odiniai",
+		"odinė",
+		"odinės",
+		"odinio",
+		"odinių",
+		"odiniam",
+		"odiniams",
+		"odinei",
+		"odinėms",
+		"odinį",
+		"odinius",
+		"odinę",
+		"odines",
+		"odiniu",
+		"odiniais",
+		"odine",
+		"odinėmis",
+		"odiniame",
+		"odiniuose",
+		"odinėje",
+		"odinėse",
+		"odinysis",
+		"odinieji",
+		"odinioji",
+		"odiniosios",
+		"odiniojo",
+		"odiniųjų",
+		"odiniajam",
+		"odiniesiems",
+		"odiniajai",
+		"odiniosioms",
+		"odinįjį",
+		"odiniuosius",
+		"odiniąją",
+		"odiniąsias",
+		"odiniuoju",
+		"odiniaisiais",
+		"odiniąja",
+		"odiniosiomis",
+		"odiniajame",
+		"odiniuosiuose",
+		"odiniojoje",
+		"odiniosiose",
+		"odinesnis",
+		"odinesni",
+		"odinesnė",
+		"odinesnės",
+		"odinesnio",
+		"odinesnių",
+		"odinesniam",
+		"odinesniems",
+		"odinesnei",
+		"odinesnėms",
+		"odinesnį",
+		"odinesnius",
+		"odinesnę",
+		"odinesnes",
+		"odinesniu",
+		"odinesniais",
+		"odinesne",
+		"odinesnėmis",
+		"odinesniame",
+		"odinesniuose",
+		"odinesnėje",
+		"odinesnėse",
+		"odiniausias",
+		"odiniausi",
+		"odiniausia",
+		"odiniausios",
+		"odiniausio",
+		"odiniausių",
+		"odiniausiam",
+		"odiniausiems",
+		"odiniausiai",
+		"odiniausioms",
+		"odiniausią",
+		"odiniausius",
+		"odiniausiu",
+		"odiniausiais",
+		"odiniausiomis",
+		"odiniausiame",
+		"odiniausiuose",
+		"odiniausioje",
+		"odiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "odiniáusiomis",
 					"locative": "odiniáusiose",
 					"vocative": "odiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "odinis",
+					"genitive": "odinio",
+					"dative": "odiniam",
+					"accusative": "odinį",
+					"instrumental": "odiniu",
+					"locative": "odiniame",
+					"vocative": "odinis"
+				},
+				"masculine.plural": {
+					"nominative": "odiniai",
+					"genitive": "odinių",
+					"dative": "odiniams",
+					"accusative": "odinius",
+					"instrumental": "odiniais",
+					"locative": "odiniuose",
+					"vocative": "odiniai"
+				},
+				"feminine.singular": {
+					"nominative": "odinė",
+					"genitive": "odinės",
+					"dative": "odinei",
+					"accusative": "odinę",
+					"instrumental": "odine",
+					"locative": "odinėje",
+					"vocative": "odinė"
+				},
+				"feminine.plural": {
+					"nominative": "odinės",
+					"genitive": "odinių",
+					"dative": "odinėms",
+					"accusative": "odines",
+					"instrumental": "odinėmis",
+					"locative": "odinėse",
+					"vocative": "odinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "odinysis",
+					"genitive": "odiniojo",
+					"dative": "odiniajam",
+					"accusative": "odinįjį",
+					"instrumental": "odiniuoju",
+					"locative": "odiniajame",
+					"vocative": "odinysis"
+				},
+				"masculine.plural": {
+					"nominative": "odinieji",
+					"genitive": "odiniųjų",
+					"dative": "odiniesiems",
+					"accusative": "odiniuosius",
+					"instrumental": "odiniaisiais",
+					"locative": "odiniuosiuose",
+					"vocative": "odinieji"
+				},
+				"feminine.singular": {
+					"nominative": "odinioji",
+					"genitive": "odiniosios",
+					"dative": "odiniajai",
+					"accusative": "odiniąją",
+					"instrumental": "odiniąja",
+					"locative": "odiniojoje",
+					"vocative": "odinioji"
+				},
+				"feminine.plural": {
+					"nominative": "odiniosios",
+					"genitive": "odiniųjų",
+					"dative": "odiniosioms",
+					"accusative": "odiniąsias",
+					"instrumental": "odiniosiomis",
+					"locative": "odiniosiose",
+					"vocative": "odiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "odinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "odinesnis",
+					"genitive": "odinesnio",
+					"dative": "odinesniam",
+					"accusative": "odinesnį",
+					"instrumental": "odinesniu",
+					"locative": "odinesniame",
+					"vocative": "odinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "odinesni",
+					"genitive": "odinesnių",
+					"dative": "odinesniems",
+					"accusative": "odinesnius",
+					"instrumental": "odinesniais",
+					"locative": "odinesniuose",
+					"vocative": "odinesni"
+				},
+				"feminine.singular": {
+					"nominative": "odinesnė",
+					"genitive": "odinesnės",
+					"dative": "odinesnei",
+					"accusative": "odinesnę",
+					"instrumental": "odinesne",
+					"locative": "odinesnėje",
+					"vocative": "odinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "odinesnės",
+					"genitive": "odinesnių",
+					"dative": "odinesnėms",
+					"accusative": "odinesnes",
+					"instrumental": "odinesnėmis",
+					"locative": "odinesnėse",
+					"vocative": "odinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "odiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "odiniausias",
+					"genitive": "odiniausio",
+					"dative": "odiniausiam",
+					"accusative": "odiniausią",
+					"instrumental": "odiniausiu",
+					"locative": "odiniausiame",
+					"vocative": "odiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "odiniausi",
+					"genitive": "odiniausių",
+					"dative": "odiniausiems",
+					"accusative": "odiniausius",
+					"instrumental": "odiniausiais",
+					"locative": "odiniausiuose",
+					"vocative": "odiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "odiniausia",
+					"genitive": "odiniausios",
+					"dative": "odiniausiai",
+					"accusative": "odiniausią",
+					"instrumental": "odiniausia",
+					"locative": "odiniausioje",
+					"vocative": "odiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "odiniausios",
+					"genitive": "odiniausių",
+					"dative": "odiniausioms",
+					"accusative": "odiniausias",
+					"instrumental": "odiniausiomis",
+					"locative": "odiniausiose",
+					"vocative": "odiniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ypatùmas",
 	"plain": "ypatumas",
+	"stressedForms": [
+		"ypatùmas"
+	],
+	"plainForms": [
+		"ypatumas",
+		"ypatumai",
+		"ypatumo",
+		"ypatumų",
+		"ypatumui",
+		"ypatumams",
+		"ypatumą",
+		"ypatumus",
+		"ypatumu",
+		"ypatumais",
+		"ypatume",
+		"ypatumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ypatùmais",
 					"locative": "ypatùmuose",
 					"vocative": "ypatùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ypatumas",
+					"genitive": "ypatumo",
+					"dative": "ypatumui",
+					"accusative": "ypatumą",
+					"instrumental": "ypatumu",
+					"locative": "ypatume",
+					"vocative": "ypatume"
+				},
+				"plural": {
+					"nominative": "ypatumai",
+					"genitive": "ypatumų",
+					"dative": "ypatumams",
+					"accusative": "ypatumus",
+					"instrumental": "ypatumais",
+					"locative": "ypatumuose",
+					"vocative": "ypatumai"
 				}
 			}
 		}

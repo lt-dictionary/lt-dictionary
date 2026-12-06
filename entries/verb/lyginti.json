@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lýginti",
 	"plain": "lyginti",
+	"stressedForms": [
+		"lýginti"
+	],
+	"plainForms": [
+		"lyginti",
+		"lyginu",
+		"lyginau",
+		"lygindavau",
+		"lyginsiu",
+		"lyginčiau",
+		"lygini",
+		"lyginai",
+		"lygindavai",
+		"lyginsi",
+		"lygintum",
+		"lygintumei",
+		"lygina",
+		"lygino",
+		"lygindavo",
+		"lygins",
+		"lygintų",
+		"lyginame",
+		"lyginam",
+		"lyginome",
+		"lyginom",
+		"lygindavome",
+		"lygindavom",
+		"lyginsime",
+		"lyginsim",
+		"lygintumėme",
+		"lygintumėm",
+		"lygintume",
+		"lyginate",
+		"lyginat",
+		"lyginote",
+		"lyginot",
+		"lygindavote",
+		"lygindavot",
+		"lyginsite",
+		"lyginsit",
+		"lygintumėte",
+		"lygintumėt",
+		"lygink",
+		"lyginki",
+		"lyginkime",
+		"lyginkim",
+		"lyginkite",
+		"lyginkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lýgink, lýginki",
 					"secondPlural": "lýginkite, lýginkit",
 					"firstPlural": "lýginkime, lýginkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lyginu",
+					"secondSingular": "lygini",
+					"thirdSingular": "lygina",
+					"firstPlural": "lyginame, lyginam",
+					"secondPlural": "lyginate, lyginat",
+					"thirdPlural": "lygina"
+				},
+				"past": {
+					"firstSingular": "lyginau",
+					"secondSingular": "lyginai",
+					"thirdSingular": "lygino",
+					"firstPlural": "lyginome, lyginom",
+					"secondPlural": "lyginote, lyginot",
+					"thirdPlural": "lygino"
+				},
+				"pastFrequent": {
+					"firstSingular": "lygindavau",
+					"secondSingular": "lygindavai",
+					"thirdSingular": "lygindavo",
+					"firstPlural": "lygindavome, lygindavom",
+					"secondPlural": "lygindavote, lygindavot",
+					"thirdPlural": "lygindavo"
+				},
+				"future": {
+					"firstSingular": "lyginsiu",
+					"secondSingular": "lyginsi",
+					"thirdSingular": "lygins",
+					"firstPlural": "lyginsime, lyginsim",
+					"secondPlural": "lyginsite, lyginsit",
+					"thirdPlural": "lygins"
+				},
+				"conditional": {
+					"firstSingular": "lyginčiau",
+					"secondSingular": "lygintum, lygintumei",
+					"thirdSingular": "lygintų",
+					"firstPlural": "lygintumėme, lygintumėm, lygintume",
+					"secondPlural": "lygintumėte, lygintumėt",
+					"thirdPlural": "lygintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lygink, lyginki",
+					"secondPlural": "lyginkite, lyginkit",
+					"firstPlural": "lyginkime, lyginkim"
 				}
 			}
 		}

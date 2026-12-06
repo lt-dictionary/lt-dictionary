@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "salýnas",
 	"plain": "salynas",
+	"stressedForms": [
+		"salýnas"
+	],
+	"plainForms": [
+		"salynas",
+		"salynai",
+		"salyno",
+		"salynų",
+		"salynui",
+		"salynams",
+		"salyną",
+		"salynus",
+		"salynu",
+		"salynais",
+		"salyne",
+		"salynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "salýnais",
 					"locative": "salýnuose",
 					"vocative": "salýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "salynas",
+					"genitive": "salyno",
+					"dative": "salynui",
+					"accusative": "salyną",
+					"instrumental": "salynu",
+					"locative": "salyne",
+					"vocative": "salyne"
+				},
+				"plural": {
+					"nominative": "salynai",
+					"genitive": "salynų",
+					"dative": "salynams",
+					"accusative": "salynus",
+					"instrumental": "salynais",
+					"locative": "salynuose",
+					"vocative": "salynai"
 				}
 			}
 		}

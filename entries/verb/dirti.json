@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dir̃ti",
 	"plain": "dirti",
+	"stressedForms": [
+		"dir̃ti"
+	],
+	"plainForms": [
+		"dirti",
+		"diriu",
+		"dyriau",
+		"dirdavau",
+		"dirsiu",
+		"dirčiau",
+		"diri",
+		"dyrei",
+		"dirdavai",
+		"dirsi",
+		"dirtum",
+		"dirtumei",
+		"diria",
+		"dyrė",
+		"dirdavo",
+		"dirs",
+		"dirtų",
+		"diriame",
+		"diriam",
+		"dyrėme",
+		"dyrėm",
+		"dirdavome",
+		"dirdavom",
+		"dirsime",
+		"dirsim",
+		"dirtumėme",
+		"dirtumėm",
+		"dirtume",
+		"diriate",
+		"diriat",
+		"dyrėte",
+		"dyrėt",
+		"dirdavote",
+		"dirdavot",
+		"dirsite",
+		"dirsit",
+		"dirtumėte",
+		"dirtumėt",
+		"dirk",
+		"dirki",
+		"dirkime",
+		"dirkim",
+		"dirkite",
+		"dirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dir̃k, dir̃ki",
 					"secondPlural": "dir̃kite, dir̃kit",
 					"firstPlural": "dir̃kime, dir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "diriu",
+					"secondSingular": "diri",
+					"thirdSingular": "diria",
+					"firstPlural": "diriame, diriam",
+					"secondPlural": "diriate, diriat",
+					"thirdPlural": "diria"
+				},
+				"past": {
+					"firstSingular": "dyriau",
+					"secondSingular": "dyrei",
+					"thirdSingular": "dyrė",
+					"firstPlural": "dyrėme, dyrėm",
+					"secondPlural": "dyrėte, dyrėt",
+					"thirdPlural": "dyrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dirdavau",
+					"secondSingular": "dirdavai",
+					"thirdSingular": "dirdavo",
+					"firstPlural": "dirdavome, dirdavom",
+					"secondPlural": "dirdavote, dirdavot",
+					"thirdPlural": "dirdavo"
+				},
+				"future": {
+					"firstSingular": "dirsiu",
+					"secondSingular": "dirsi",
+					"thirdSingular": "dirs",
+					"firstPlural": "dirsime, dirsim",
+					"secondPlural": "dirsite, dirsit",
+					"thirdPlural": "dirs"
+				},
+				"conditional": {
+					"firstSingular": "dirčiau",
+					"secondSingular": "dirtum, dirtumei",
+					"thirdSingular": "dirtų",
+					"firstPlural": "dirtumėme, dirtumėm, dirtume",
+					"secondPlural": "dirtumėte, dirtumėt",
+					"thirdPlural": "dirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dirk, dirki",
+					"secondPlural": "dirkite, dirkit",
+					"firstPlural": "dirkime, dirkim"
 				}
 			}
 		}

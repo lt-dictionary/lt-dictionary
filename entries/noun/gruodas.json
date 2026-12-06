@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gruõdas",
 	"plain": "gruodas",
+	"stressedForms": [
+		"gruõdas"
+	],
+	"plainForms": [
+		"gruodas",
+		"gruodai",
+		"gruodo",
+		"gruodų",
+		"gruodui",
+		"gruodams",
+		"gruodą",
+		"gruodus",
+		"gruodu",
+		"gruodais",
+		"gruode",
+		"gruoduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gruõdais",
 					"locative": "gruõduose",
 					"vocative": "gruõdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gruodas",
+					"genitive": "gruodo",
+					"dative": "gruodui",
+					"accusative": "gruodą",
+					"instrumental": "gruodu",
+					"locative": "gruode",
+					"vocative": "gruode"
+				},
+				"plural": {
+					"nominative": "gruodai",
+					"genitive": "gruodų",
+					"dative": "gruodams",
+					"accusative": "gruodus",
+					"instrumental": "gruodais",
+					"locative": "gruoduose",
+					"vocative": "gruodai"
 				}
 			}
 		}

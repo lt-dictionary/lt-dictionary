@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "leidýba",
 	"plain": "leidyba",
+	"stressedForms": [
+		"leidýba"
+	],
+	"plainForms": [
+		"leidyba",
+		"leidybos",
+		"leidybų",
+		"leidybai",
+		"leidyboms",
+		"leidybą",
+		"leidybas",
+		"leidybomis",
+		"leidyboje",
+		"leidybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "leidýbomis",
 					"locative": "leidýbose",
 					"vocative": "leidýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "leidyba",
+					"genitive": "leidybos",
+					"dative": "leidybai",
+					"accusative": "leidybą",
+					"instrumental": "leidyba",
+					"locative": "leidyboje",
+					"vocative": "leidyba"
+				},
+				"plural": {
+					"nominative": "leidybos",
+					"genitive": "leidybų",
+					"dative": "leidyboms",
+					"accusative": "leidybas",
+					"instrumental": "leidybomis",
+					"locative": "leidybose",
+					"vocative": "leidybos"
 				}
 			}
 		}

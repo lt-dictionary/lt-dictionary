@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lùstas",
 	"plain": "lustas",
+	"stressedForms": [
+		"lùstas"
+	],
+	"plainForms": [
+		"lustas",
+		"lustai",
+		"lusto",
+		"lustų",
+		"lustui",
+		"lustams",
+		"lustą",
+		"lustus",
+		"lustu",
+		"lustais",
+		"luste",
+		"lustuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lùstais",
 					"locative": "lùstuose",
 					"vocative": "lùstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lustas",
+					"genitive": "lusto",
+					"dative": "lustui",
+					"accusative": "lustą",
+					"instrumental": "lustu",
+					"locative": "luste",
+					"vocative": "luste"
+				},
+				"plural": {
+					"nominative": "lustai",
+					"genitive": "lustų",
+					"dative": "lustams",
+					"accusative": "lustus",
+					"instrumental": "lustais",
+					"locative": "lustuose",
+					"vocative": "lustai"
 				}
 			}
 		}

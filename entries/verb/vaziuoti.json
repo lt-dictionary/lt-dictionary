@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "važiúoti",
 	"plain": "važiuoti",
+	"stressedForms": [
+		"važiúoti"
+	],
+	"plainForms": [
+		"važiuoti",
+		"važiuoju",
+		"važiavau",
+		"važiuodavau",
+		"važiuosiu",
+		"važiuočiau",
+		"važiuoji",
+		"važiavai",
+		"važiuodavai",
+		"važiuosi",
+		"važiuotum",
+		"važiuotumei",
+		"važiuoja",
+		"važiavo",
+		"važiuodavo",
+		"važiuos",
+		"važiuotų",
+		"važiuojame",
+		"važiuojam",
+		"važiavome",
+		"važiavom",
+		"važiuodavome",
+		"važiuodavom",
+		"važiuosime",
+		"važiuosim",
+		"važiuotumėme",
+		"važiuotumėm",
+		"važiuotume",
+		"važiuojate",
+		"važiuojat",
+		"važiavote",
+		"važiavot",
+		"važiuodavote",
+		"važiuodavot",
+		"važiuosite",
+		"važiuosit",
+		"važiuotumėte",
+		"važiuotumėt",
+		"važiuok",
+		"važiuoki",
+		"važiuokime",
+		"važiuokim",
+		"važiuokite",
+		"važiuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "važiúok, važiúoki",
 					"secondPlural": "važiúokite, važiúokit",
 					"firstPlural": "važiúokime, važiúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "važiuoju",
+					"secondSingular": "važiuoji",
+					"thirdSingular": "važiuoja",
+					"firstPlural": "važiuojame, važiuojam",
+					"secondPlural": "važiuojate, važiuojat",
+					"thirdPlural": "važiuoja"
+				},
+				"past": {
+					"firstSingular": "važiavau",
+					"secondSingular": "važiavai",
+					"thirdSingular": "važiavo",
+					"firstPlural": "važiavome, važiavom",
+					"secondPlural": "važiavote, važiavot",
+					"thirdPlural": "važiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "važiuodavau",
+					"secondSingular": "važiuodavai",
+					"thirdSingular": "važiuodavo",
+					"firstPlural": "važiuodavome, važiuodavom",
+					"secondPlural": "važiuodavote, važiuodavot",
+					"thirdPlural": "važiuodavo"
+				},
+				"future": {
+					"firstSingular": "važiuosiu",
+					"secondSingular": "važiuosi",
+					"thirdSingular": "važiuos",
+					"firstPlural": "važiuosime, važiuosim",
+					"secondPlural": "važiuosite, važiuosit",
+					"thirdPlural": "važiuos"
+				},
+				"conditional": {
+					"firstSingular": "važiuočiau",
+					"secondSingular": "važiuotum, važiuotumei",
+					"thirdSingular": "važiuotų",
+					"firstPlural": "važiuotumėme, važiuotumėm, važiuotume",
+					"secondPlural": "važiuotumėte, važiuotumėt",
+					"thirdPlural": "važiuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "važiuok, važiuoki",
+					"secondPlural": "važiuokite, važiuokit",
+					"firstPlural": "važiuokime, važiuokim"
 				}
 			}
 		}

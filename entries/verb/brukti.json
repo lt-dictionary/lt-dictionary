@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "brùkti",
 	"plain": "brukti",
+	"stressedForms": [
+		"brùkti"
+	],
+	"plainForms": [
+		"brukti",
+		"bruku",
+		"brukau",
+		"brukdavau",
+		"bruksiu",
+		"brukčiau",
+		"bruki",
+		"brukai",
+		"brukdavai",
+		"bruksi",
+		"bruktum",
+		"bruktumei",
+		"bruka",
+		"bruko",
+		"brukdavo",
+		"bruks",
+		"bruktų",
+		"brukame",
+		"brukam",
+		"brukome",
+		"brukom",
+		"brukdavome",
+		"brukdavom",
+		"bruksime",
+		"bruksim",
+		"bruktumėme",
+		"bruktumėm",
+		"bruktume",
+		"brukate",
+		"brukat",
+		"brukote",
+		"brukot",
+		"brukdavote",
+		"brukdavot",
+		"bruksite",
+		"bruksit",
+		"bruktumėte",
+		"bruktumėt",
+		"bruk",
+		"brukime",
+		"brukim",
+		"brukite",
+		"brukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "brùk, brùki",
 					"secondPlural": "brùkite, brùkit",
 					"firstPlural": "brùkime, brùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bruku",
+					"secondSingular": "bruki",
+					"thirdSingular": "bruka",
+					"firstPlural": "brukame, brukam",
+					"secondPlural": "brukate, brukat",
+					"thirdPlural": "bruka"
+				},
+				"past": {
+					"firstSingular": "brukau",
+					"secondSingular": "brukai",
+					"thirdSingular": "bruko",
+					"firstPlural": "brukome, brukom",
+					"secondPlural": "brukote, brukot",
+					"thirdPlural": "bruko"
+				},
+				"pastFrequent": {
+					"firstSingular": "brukdavau",
+					"secondSingular": "brukdavai",
+					"thirdSingular": "brukdavo",
+					"firstPlural": "brukdavome, brukdavom",
+					"secondPlural": "brukdavote, brukdavot",
+					"thirdPlural": "brukdavo"
+				},
+				"future": {
+					"firstSingular": "bruksiu",
+					"secondSingular": "bruksi",
+					"thirdSingular": "bruks",
+					"firstPlural": "bruksime, bruksim",
+					"secondPlural": "bruksite, bruksit",
+					"thirdPlural": "bruks"
+				},
+				"conditional": {
+					"firstSingular": "brukčiau",
+					"secondSingular": "bruktum, bruktumei",
+					"thirdSingular": "bruktų",
+					"firstPlural": "bruktumėme, bruktumėm, bruktume",
+					"secondPlural": "bruktumėte, bruktumėt",
+					"thirdPlural": "bruktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bruk, bruki",
+					"secondPlural": "brukite, brukit",
+					"firstPlural": "brukime, brukim"
 				}
 			}
 		}

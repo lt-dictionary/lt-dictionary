@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žvejýba",
 	"plain": "žvejyba",
+	"stressedForms": [
+		"žvejýba"
+	],
+	"plainForms": [
+		"žvejyba",
+		"žvejybos",
+		"žvejybų",
+		"žvejybai",
+		"žvejyboms",
+		"žvejybą",
+		"žvejybas",
+		"žvejybomis",
+		"žvejyboje",
+		"žvejybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žvejýbomis",
 					"locative": "žvejýbose",
 					"vocative": "žvejýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvejyba",
+					"genitive": "žvejybos",
+					"dative": "žvejybai",
+					"accusative": "žvejybą",
+					"instrumental": "žvejyba",
+					"locative": "žvejyboje",
+					"vocative": "žvejyba"
+				},
+				"plural": {
+					"nominative": "žvejybos",
+					"genitive": "žvejybų",
+					"dative": "žvejyboms",
+					"accusative": "žvejybas",
+					"instrumental": "žvejybomis",
+					"locative": "žvejybose",
+					"vocative": "žvejybos"
 				}
 			}
 		}

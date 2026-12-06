@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vėlúoti",
 	"plain": "vėluoti",
+	"stressedForms": [
+		"vėlúoti"
+	],
+	"plainForms": [
+		"vėluoti",
+		"vėluoju",
+		"vėlavau",
+		"vėluodavau",
+		"vėluosiu",
+		"vėluočiau",
+		"vėluoji",
+		"vėlavai",
+		"vėluodavai",
+		"vėluosi",
+		"vėluotum",
+		"vėluotumei",
+		"vėluoja",
+		"vėlavo",
+		"vėluodavo",
+		"vėluos",
+		"vėluotų",
+		"vėluojame",
+		"vėluojam",
+		"vėlavome",
+		"vėlavom",
+		"vėluodavome",
+		"vėluodavom",
+		"vėluosime",
+		"vėluosim",
+		"vėluotumėme",
+		"vėluotumėm",
+		"vėluotume",
+		"vėluojate",
+		"vėluojat",
+		"vėlavote",
+		"vėlavot",
+		"vėluodavote",
+		"vėluodavot",
+		"vėluosite",
+		"vėluosit",
+		"vėluotumėte",
+		"vėluotumėt",
+		"vėluok",
+		"vėluoki",
+		"vėluokime",
+		"vėluokim",
+		"vėluokite",
+		"vėluokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vėlúok, vėlúoki",
 					"secondPlural": "vėlúokite, vėlúokit",
 					"firstPlural": "vėlúokime, vėlúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vėluoju",
+					"secondSingular": "vėluoji",
+					"thirdSingular": "vėluoja",
+					"firstPlural": "vėluojame, vėluojam",
+					"secondPlural": "vėluojate, vėluojat",
+					"thirdPlural": "vėluoja"
+				},
+				"past": {
+					"firstSingular": "vėlavau",
+					"secondSingular": "vėlavai",
+					"thirdSingular": "vėlavo",
+					"firstPlural": "vėlavome, vėlavom",
+					"secondPlural": "vėlavote, vėlavot",
+					"thirdPlural": "vėlavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vėluodavau",
+					"secondSingular": "vėluodavai",
+					"thirdSingular": "vėluodavo",
+					"firstPlural": "vėluodavome, vėluodavom",
+					"secondPlural": "vėluodavote, vėluodavot",
+					"thirdPlural": "vėluodavo"
+				},
+				"future": {
+					"firstSingular": "vėluosiu",
+					"secondSingular": "vėluosi",
+					"thirdSingular": "vėluos",
+					"firstPlural": "vėluosime, vėluosim",
+					"secondPlural": "vėluosite, vėluosit",
+					"thirdPlural": "vėluos"
+				},
+				"conditional": {
+					"firstSingular": "vėluočiau",
+					"secondSingular": "vėluotum, vėluotumei",
+					"thirdSingular": "vėluotų",
+					"firstPlural": "vėluotumėme, vėluotumėm, vėluotume",
+					"secondPlural": "vėluotumėte, vėluotumėt",
+					"thirdPlural": "vėluotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vėluok, vėluoki",
+					"secondPlural": "vėluokite, vėluokit",
+					"firstPlural": "vėluokime, vėluokim"
 				}
 			}
 		}

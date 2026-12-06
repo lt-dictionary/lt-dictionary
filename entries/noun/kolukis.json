@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kolū̃kis",
 	"plain": "kolūkis",
+	"stressedForms": [
+		"kolū̃kis"
+	],
+	"plainForms": [
+		"kolūkis",
+		"kolūkiai",
+		"kolūkio",
+		"kolūkių",
+		"kolūkiui",
+		"kolūkiams",
+		"kolūkį",
+		"kolūkius",
+		"kolūkiu",
+		"kolūkiais",
+		"kolūkyje",
+		"kolūkiuose",
+		"kolūki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kolū̃kiais",
 					"locative": "kolū̃kiuose",
 					"vocative": "kolū̃kiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kolūkis",
+					"genitive": "kolūkio",
+					"dative": "kolūkiui",
+					"accusative": "kolūkį",
+					"instrumental": "kolūkiu",
+					"locative": "kolūkyje",
+					"vocative": "kolūki"
+				},
+				"plural": {
+					"nominative": "kolūkiai",
+					"genitive": "kolūkių",
+					"dative": "kolūkiams",
+					"accusative": "kolūkius",
+					"instrumental": "kolūkiais",
+					"locative": "kolūkiuose",
+					"vocative": "kolūkiai"
 				}
 			}
 		}

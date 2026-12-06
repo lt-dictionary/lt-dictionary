@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "pradìnis",
 	"plain": "pradinis",
+	"stressedForms": [
+		"pradìnis"
+	],
+	"plainForms": [
+		"pradinis",
+		"pradiniai",
+		"pradinė",
+		"pradinės",
+		"pradinio",
+		"pradinių",
+		"pradiniam",
+		"pradiniams",
+		"pradinei",
+		"pradinėms",
+		"pradinį",
+		"pradinius",
+		"pradinę",
+		"pradines",
+		"pradiniu",
+		"pradiniais",
+		"pradine",
+		"pradinėmis",
+		"pradiniame",
+		"pradiniuose",
+		"pradinėje",
+		"pradinėse",
+		"pradinysis",
+		"pradinieji",
+		"pradinioji",
+		"pradiniosios",
+		"pradiniojo",
+		"pradiniųjų",
+		"pradiniajam",
+		"pradiniesiems",
+		"pradiniajai",
+		"pradiniosioms",
+		"pradinįjį",
+		"pradiniuosius",
+		"pradiniąją",
+		"pradiniąsias",
+		"pradiniuoju",
+		"pradiniaisiais",
+		"pradiniąja",
+		"pradiniosiomis",
+		"pradiniajame",
+		"pradiniuosiuose",
+		"pradiniojoje",
+		"pradiniosiose",
+		"pradinesnis",
+		"pradinesni",
+		"pradinesnė",
+		"pradinesnės",
+		"pradinesnio",
+		"pradinesnių",
+		"pradinesniam",
+		"pradinesniems",
+		"pradinesnei",
+		"pradinesnėms",
+		"pradinesnį",
+		"pradinesnius",
+		"pradinesnę",
+		"pradinesnes",
+		"pradinesniu",
+		"pradinesniais",
+		"pradinesne",
+		"pradinesnėmis",
+		"pradinesniame",
+		"pradinesniuose",
+		"pradinesnėje",
+		"pradinesnėse",
+		"pradiniausias",
+		"pradiniausi",
+		"pradiniausia",
+		"pradiniausios",
+		"pradiniausio",
+		"pradiniausių",
+		"pradiniausiam",
+		"pradiniausiems",
+		"pradiniausiai",
+		"pradiniausioms",
+		"pradiniausią",
+		"pradiniausius",
+		"pradiniausiu",
+		"pradiniausiais",
+		"pradiniausiomis",
+		"pradiniausiame",
+		"pradiniausiuose",
+		"pradiniausioje",
+		"pradiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "pradiniáusiomis",
 					"locative": "pradiniáusiose",
 					"vocative": "pradiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pradinis",
+					"genitive": "pradinio",
+					"dative": "pradiniam",
+					"accusative": "pradinį",
+					"instrumental": "pradiniu",
+					"locative": "pradiniame",
+					"vocative": "pradinis"
+				},
+				"masculine.plural": {
+					"nominative": "pradiniai",
+					"genitive": "pradinių",
+					"dative": "pradiniams",
+					"accusative": "pradinius",
+					"instrumental": "pradiniais",
+					"locative": "pradiniuose",
+					"vocative": "pradiniai"
+				},
+				"feminine.singular": {
+					"nominative": "pradinė",
+					"genitive": "pradinės",
+					"dative": "pradinei",
+					"accusative": "pradinę",
+					"instrumental": "pradine",
+					"locative": "pradinėje",
+					"vocative": "pradinė"
+				},
+				"feminine.plural": {
+					"nominative": "pradinės",
+					"genitive": "pradinių",
+					"dative": "pradinėms",
+					"accusative": "pradines",
+					"instrumental": "pradinėmis",
+					"locative": "pradinėse",
+					"vocative": "pradinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pradinysis",
+					"genitive": "pradiniojo",
+					"dative": "pradiniajam",
+					"accusative": "pradinįjį",
+					"instrumental": "pradiniuoju",
+					"locative": "pradiniajame",
+					"vocative": "pradinysis"
+				},
+				"masculine.plural": {
+					"nominative": "pradinieji",
+					"genitive": "pradiniųjų",
+					"dative": "pradiniesiems",
+					"accusative": "pradiniuosius",
+					"instrumental": "pradiniaisiais",
+					"locative": "pradiniuosiuose",
+					"vocative": "pradinieji"
+				},
+				"feminine.singular": {
+					"nominative": "pradinioji",
+					"genitive": "pradiniosios",
+					"dative": "pradiniajai",
+					"accusative": "pradiniąją",
+					"instrumental": "pradiniąja",
+					"locative": "pradiniojoje",
+					"vocative": "pradinioji"
+				},
+				"feminine.plural": {
+					"nominative": "pradiniosios",
+					"genitive": "pradiniųjų",
+					"dative": "pradiniosioms",
+					"accusative": "pradiniąsias",
+					"instrumental": "pradiniosiomis",
+					"locative": "pradiniosiose",
+					"vocative": "pradiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pradinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pradinesnis",
+					"genitive": "pradinesnio",
+					"dative": "pradinesniam",
+					"accusative": "pradinesnį",
+					"instrumental": "pradinesniu",
+					"locative": "pradinesniame",
+					"vocative": "pradinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pradinesni",
+					"genitive": "pradinesnių",
+					"dative": "pradinesniems",
+					"accusative": "pradinesnius",
+					"instrumental": "pradinesniais",
+					"locative": "pradinesniuose",
+					"vocative": "pradinesni"
+				},
+				"feminine.singular": {
+					"nominative": "pradinesnė",
+					"genitive": "pradinesnės",
+					"dative": "pradinesnei",
+					"accusative": "pradinesnę",
+					"instrumental": "pradinesne",
+					"locative": "pradinesnėje",
+					"vocative": "pradinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pradinesnės",
+					"genitive": "pradinesnių",
+					"dative": "pradinesnėms",
+					"accusative": "pradinesnes",
+					"instrumental": "pradinesnėmis",
+					"locative": "pradinesnėse",
+					"vocative": "pradinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pradiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pradiniausias",
+					"genitive": "pradiniausio",
+					"dative": "pradiniausiam",
+					"accusative": "pradiniausią",
+					"instrumental": "pradiniausiu",
+					"locative": "pradiniausiame",
+					"vocative": "pradiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "pradiniausi",
+					"genitive": "pradiniausių",
+					"dative": "pradiniausiems",
+					"accusative": "pradiniausius",
+					"instrumental": "pradiniausiais",
+					"locative": "pradiniausiuose",
+					"vocative": "pradiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "pradiniausia",
+					"genitive": "pradiniausios",
+					"dative": "pradiniausiai",
+					"accusative": "pradiniausią",
+					"instrumental": "pradiniausia",
+					"locative": "pradiniausioje",
+					"vocative": "pradiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "pradiniausios",
+					"genitive": "pradiniausių",
+					"dative": "pradiniausioms",
+					"accusative": "pradiniausias",
+					"instrumental": "pradiniausiomis",
+					"locative": "pradiniausiose",
+					"vocative": "pradiniausios"
 				}
 			}
 		}

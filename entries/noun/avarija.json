@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "avãrija",
 	"plain": "avarija",
+	"stressedForms": [
+		"avãrija"
+	],
+	"plainForms": [
+		"avarija",
+		"avarijos",
+		"avarijų",
+		"avarijai",
+		"avarijoms",
+		"avariją",
+		"avarijas",
+		"avarijomis",
+		"avarijoje",
+		"avarijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "avãrijomis",
 					"locative": "avãrijose",
 					"vocative": "avãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avarija",
+					"genitive": "avarijos",
+					"dative": "avarijai",
+					"accusative": "avariją",
+					"instrumental": "avarija",
+					"locative": "avarijoje",
+					"vocative": "avarija"
+				},
+				"plural": {
+					"nominative": "avarijos",
+					"genitive": "avarijų",
+					"dative": "avarijoms",
+					"accusative": "avarijas",
+					"instrumental": "avarijomis",
+					"locative": "avarijose",
+					"vocative": "avarijos"
 				}
 			}
 		}

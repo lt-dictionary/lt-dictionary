@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "visúomenė",
 	"plain": "visuomenė",
+	"stressedForms": [
+		"visúomenė"
+	],
+	"plainForms": [
+		"visuomenė",
+		"visuomenės",
+		"visuomenių",
+		"visuomenei",
+		"visuomenėms",
+		"visuomenę",
+		"visuomenes",
+		"visuomene",
+		"visuomenėmis",
+		"visuomenėje",
+		"visuomenėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "visúomenėmis",
 					"locative": "visúomenėse",
 					"vocative": "visúomenės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "visuomenė",
+					"genitive": "visuomenės",
+					"dative": "visuomenei",
+					"accusative": "visuomenę",
+					"instrumental": "visuomene",
+					"locative": "visuomenėje",
+					"vocative": "visuomene"
+				},
+				"plural": {
+					"nominative": "visuomenės",
+					"genitive": "visuomenių",
+					"dative": "visuomenėms",
+					"accusative": "visuomenes",
+					"instrumental": "visuomenėmis",
+					"locative": "visuomenėse",
+					"vocative": "visuomenės"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pagálba",
 	"plain": "pagalba",
+	"stressedForms": [
+		"pagálba"
+	],
+	"plainForms": [
+		"pagalba",
+		"pagalbos",
+		"pagalbų",
+		"pagalbai",
+		"pagalboms",
+		"pagalbą",
+		"pagalbas",
+		"pagalbomis",
+		"pagalboje",
+		"pagalbose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pagálbomis",
 					"locative": "pagálbose",
 					"vocative": "pagálbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pagalba",
+					"genitive": "pagalbos",
+					"dative": "pagalbai",
+					"accusative": "pagalbą",
+					"instrumental": "pagalba",
+					"locative": "pagalboje",
+					"vocative": "pagalba"
+				},
+				"plural": {
+					"nominative": "pagalbos",
+					"genitive": "pagalbų",
+					"dative": "pagalboms",
+					"accusative": "pagalbas",
+					"instrumental": "pagalbomis",
+					"locative": "pagalbose",
+					"vocative": "pagalbos"
 				}
 			}
 		}

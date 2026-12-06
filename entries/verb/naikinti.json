@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "naikiñti",
 	"plain": "naikinti",
+	"stressedForms": [
+		"naikiñti"
+	],
+	"plainForms": [
+		"naikinti",
+		"naikinu",
+		"naikinau",
+		"naikindavau",
+		"naikinsiu",
+		"naikinčiau",
+		"naikini",
+		"naikinai",
+		"naikindavai",
+		"naikinsi",
+		"naikintum",
+		"naikintumei",
+		"naikina",
+		"naikino",
+		"naikindavo",
+		"naikins",
+		"naikintų",
+		"naikiname",
+		"naikinam",
+		"naikinome",
+		"naikinom",
+		"naikindavome",
+		"naikindavom",
+		"naikinsime",
+		"naikinsim",
+		"naikintumėme",
+		"naikintumėm",
+		"naikintume",
+		"naikinate",
+		"naikinat",
+		"naikinote",
+		"naikinot",
+		"naikindavote",
+		"naikindavot",
+		"naikinsite",
+		"naikinsit",
+		"naikintumėte",
+		"naikintumėt",
+		"naikink",
+		"naikinki",
+		"naikinkime",
+		"naikinkim",
+		"naikinkite",
+		"naikinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "naikiñk, naikiñki",
 					"secondPlural": "naikiñkite, naikiñkit",
 					"firstPlural": "naikiñkime, naikiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "naikinu",
+					"secondSingular": "naikini",
+					"thirdSingular": "naikina",
+					"firstPlural": "naikiname, naikinam",
+					"secondPlural": "naikinate, naikinat",
+					"thirdPlural": "naikina"
+				},
+				"past": {
+					"firstSingular": "naikinau",
+					"secondSingular": "naikinai",
+					"thirdSingular": "naikino",
+					"firstPlural": "naikinome, naikinom",
+					"secondPlural": "naikinote, naikinot",
+					"thirdPlural": "naikino"
+				},
+				"pastFrequent": {
+					"firstSingular": "naikindavau",
+					"secondSingular": "naikindavai",
+					"thirdSingular": "naikindavo",
+					"firstPlural": "naikindavome, naikindavom",
+					"secondPlural": "naikindavote, naikindavot",
+					"thirdPlural": "naikindavo"
+				},
+				"future": {
+					"firstSingular": "naikinsiu",
+					"secondSingular": "naikinsi",
+					"thirdSingular": "naikins",
+					"firstPlural": "naikinsime, naikinsim",
+					"secondPlural": "naikinsite, naikinsit",
+					"thirdPlural": "naikins"
+				},
+				"conditional": {
+					"firstSingular": "naikinčiau",
+					"secondSingular": "naikintum, naikintumei",
+					"thirdSingular": "naikintų",
+					"firstPlural": "naikintumėme, naikintumėm, naikintume",
+					"secondPlural": "naikintumėte, naikintumėt",
+					"thirdPlural": "naikintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "naikink, naikinki",
+					"secondPlural": "naikinkite, naikinkit",
+					"firstPlural": "naikinkime, naikinkim"
 				}
 			}
 		}

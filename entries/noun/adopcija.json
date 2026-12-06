@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "adòpcija",
 	"plain": "adopcija",
+	"stressedForms": [
+		"adòpcija"
+	],
+	"plainForms": [
+		"adopcija",
+		"adopcijos",
+		"adopcijų",
+		"adopcijai",
+		"adopcijoms",
+		"adopciją",
+		"adopcijas",
+		"adopcijomis",
+		"adopcijoje",
+		"adopcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "adòpcijomis",
 					"locative": "adòpcijose",
 					"vocative": "adòpcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adopcija",
+					"genitive": "adopcijos",
+					"dative": "adopcijai",
+					"accusative": "adopciją",
+					"instrumental": "adopcija",
+					"locative": "adopcijoje",
+					"vocative": "adopcija"
+				},
+				"plural": {
+					"nominative": "adopcijos",
+					"genitive": "adopcijų",
+					"dative": "adopcijoms",
+					"accusative": "adopcijas",
+					"instrumental": "adopcijomis",
+					"locative": "adopcijose",
+					"vocative": "adopcijos"
 				}
 			}
 		}

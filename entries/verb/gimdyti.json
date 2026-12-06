@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gim̃dyti",
 	"plain": "gimdyti",
+	"stressedForms": [
+		"gim̃dyti"
+	],
+	"plainForms": [
+		"gimdyti",
+		"gimdau",
+		"gimdžiau",
+		"gimdydavau",
+		"gimdysiu",
+		"gimdyčiau",
+		"gimdai",
+		"gimdei",
+		"gimdydavai",
+		"gimdysi",
+		"gimdytum",
+		"gimdytumei",
+		"gimdo",
+		"gimdė",
+		"gimdydavo",
+		"gimdys",
+		"gimdytų",
+		"gimdome",
+		"gimdom",
+		"gimdėme",
+		"gimdėm",
+		"gimdydavome",
+		"gimdydavom",
+		"gimdysime",
+		"gimdysim",
+		"gimdytumėme",
+		"gimdytumėm",
+		"gimdytume",
+		"gimdote",
+		"gimdot",
+		"gimdėte",
+		"gimdėt",
+		"gimdydavote",
+		"gimdydavot",
+		"gimdysite",
+		"gimdysit",
+		"gimdytumėte",
+		"gimdytumėt",
+		"gimdyk",
+		"gimdyki",
+		"gimdykime",
+		"gimdykim",
+		"gimdykite",
+		"gimdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gim̃dyk, gim̃dyki",
 					"secondPlural": "gim̃dykite, gim̃dykit",
 					"firstPlural": "gim̃dykime, gim̃dykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gimdau",
+					"secondSingular": "gimdai",
+					"thirdSingular": "gimdo",
+					"firstPlural": "gimdome, gimdom",
+					"secondPlural": "gimdote, gimdot",
+					"thirdPlural": "gimdo"
+				},
+				"past": {
+					"firstSingular": "gimdžiau",
+					"secondSingular": "gimdei",
+					"thirdSingular": "gimdė",
+					"firstPlural": "gimdėme, gimdėm",
+					"secondPlural": "gimdėte, gimdėt",
+					"thirdPlural": "gimdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gimdydavau",
+					"secondSingular": "gimdydavai",
+					"thirdSingular": "gimdydavo",
+					"firstPlural": "gimdydavome, gimdydavom",
+					"secondPlural": "gimdydavote, gimdydavot",
+					"thirdPlural": "gimdydavo"
+				},
+				"future": {
+					"firstSingular": "gimdysiu",
+					"secondSingular": "gimdysi",
+					"thirdSingular": "gimdys",
+					"firstPlural": "gimdysime, gimdysim",
+					"secondPlural": "gimdysite, gimdysit",
+					"thirdPlural": "gimdys"
+				},
+				"conditional": {
+					"firstSingular": "gimdyčiau",
+					"secondSingular": "gimdytum, gimdytumei",
+					"thirdSingular": "gimdytų",
+					"firstPlural": "gimdytumėme, gimdytumėm, gimdytume",
+					"secondPlural": "gimdytumėte, gimdytumėt",
+					"thirdPlural": "gimdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gimdyk, gimdyki",
+					"secondPlural": "gimdykite, gimdykit",
+					"firstPlural": "gimdykime, gimdykim"
 				}
 			}
 		}

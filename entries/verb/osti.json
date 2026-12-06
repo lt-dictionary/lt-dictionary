@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "óšti",
 	"plain": "ošti",
+	"stressedForms": [
+		"óšti"
+	],
+	"plainForms": [
+		"ošti",
+		"ošiu",
+		"ošiau",
+		"ošdavau",
+		"oščiau",
+		"oši",
+		"ošei",
+		"ošdavai",
+		"oštum",
+		"oštumei",
+		"ošia",
+		"ošė",
+		"ošdavo",
+		"oš",
+		"oštų",
+		"ošiame",
+		"ošiam",
+		"ošėme",
+		"ošėm",
+		"ošdavome",
+		"ošdavom",
+		"ošime",
+		"ošim",
+		"oštumėme",
+		"oštumėm",
+		"oštume",
+		"ošiate",
+		"ošiat",
+		"ošėte",
+		"ošėt",
+		"ošdavote",
+		"ošdavot",
+		"ošite",
+		"ošit",
+		"oštumėte",
+		"oštumėt",
+		"ošk",
+		"oški",
+		"oškime",
+		"oškim",
+		"oškite",
+		"oškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "óšk, óški",
 					"secondPlural": "óškite, óškit",
 					"firstPlural": "óškime, óškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ošiu",
+					"secondSingular": "oši",
+					"thirdSingular": "ošia",
+					"firstPlural": "ošiame, ošiam",
+					"secondPlural": "ošiate, ošiat",
+					"thirdPlural": "ošia"
+				},
+				"past": {
+					"firstSingular": "ošiau",
+					"secondSingular": "ošei",
+					"thirdSingular": "ošė",
+					"firstPlural": "ošėme, ošėm",
+					"secondPlural": "ošėte, ošėt",
+					"thirdPlural": "ošė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ošdavau",
+					"secondSingular": "ošdavai",
+					"thirdSingular": "ošdavo",
+					"firstPlural": "ošdavome, ošdavom",
+					"secondPlural": "ošdavote, ošdavot",
+					"thirdPlural": "ošdavo"
+				},
+				"future": {
+					"firstSingular": "ošiu",
+					"secondSingular": "oši",
+					"thirdSingular": "oš",
+					"firstPlural": "ošime, ošim",
+					"secondPlural": "ošite, ošit",
+					"thirdPlural": "oš"
+				},
+				"conditional": {
+					"firstSingular": "oščiau",
+					"secondSingular": "oštum, oštumei",
+					"thirdSingular": "oštų",
+					"firstPlural": "oštumėme, oštumėm, oštume",
+					"secondPlural": "oštumėte, oštumėt",
+					"thirdPlural": "oštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ošk, oški",
+					"secondPlural": "oškite, oškit",
+					"firstPlural": "oškime, oškim"
 				}
 			}
 		}

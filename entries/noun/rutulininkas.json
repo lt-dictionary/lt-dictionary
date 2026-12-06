@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rùtulininkas",
 	"plain": "rutulininkas",
+	"stressedForms": [
+		"rùtulininkas"
+	],
+	"plainForms": [
+		"rutulininkas",
+		"rutulininkai",
+		"rutulininko",
+		"rutulininkų",
+		"rutulininkui",
+		"rutulininkams",
+		"rutulininką",
+		"rutulininkus",
+		"rutulininku",
+		"rutulininkais",
+		"rutulininke",
+		"rutulininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rùtulininkais",
 					"locative": "rùtulininkuose",
 					"vocative": "rùtulininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rutulininkas",
+					"genitive": "rutulininko",
+					"dative": "rutulininkui",
+					"accusative": "rutulininką",
+					"instrumental": "rutulininku",
+					"locative": "rutulininke",
+					"vocative": "rutulininke"
+				},
+				"plural": {
+					"nominative": "rutulininkai",
+					"genitive": "rutulininkų",
+					"dative": "rutulininkams",
+					"accusative": "rutulininkus",
+					"instrumental": "rutulininkais",
+					"locative": "rutulininkuose",
+					"vocative": "rutulininkai"
 				}
 			}
 		}

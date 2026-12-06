@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pláuti",
 	"plain": "plauti",
+	"stressedForms": [
+		"pláuti"
+	],
+	"plainForms": [
+		"plauti",
+		"plaunu",
+		"ploviau",
+		"plaudavau",
+		"plausiu",
+		"plaučiau",
+		"plauni",
+		"plovei",
+		"plaudavai",
+		"plausi",
+		"plautum",
+		"plautumei",
+		"plauna",
+		"plovė",
+		"plaudavo",
+		"plaus",
+		"plautų",
+		"plauname",
+		"plaunam",
+		"plovėme",
+		"plovėm",
+		"plaudavome",
+		"plaudavom",
+		"plausime",
+		"plausim",
+		"plautumėme",
+		"plautumėm",
+		"plautume",
+		"plaunate",
+		"plaunat",
+		"plovėte",
+		"plovėt",
+		"plaudavote",
+		"plaudavot",
+		"plausite",
+		"plausit",
+		"plautumėte",
+		"plautumėt",
+		"plauk",
+		"plauki",
+		"plaukime",
+		"plaukim",
+		"plaukite",
+		"plaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pláuk, pláuki",
 					"secondPlural": "pláukite, pláukit",
 					"firstPlural": "pláukime, pláukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "plaunu",
+					"secondSingular": "plauni",
+					"thirdSingular": "plauna",
+					"firstPlural": "plauname, plaunam",
+					"secondPlural": "plaunate, plaunat",
+					"thirdPlural": "plauna"
+				},
+				"past": {
+					"firstSingular": "ploviau",
+					"secondSingular": "plovei",
+					"thirdSingular": "plovė",
+					"firstPlural": "plovėme, plovėm",
+					"secondPlural": "plovėte, plovėt",
+					"thirdPlural": "plovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "plaudavau",
+					"secondSingular": "plaudavai",
+					"thirdSingular": "plaudavo",
+					"firstPlural": "plaudavome, plaudavom",
+					"secondPlural": "plaudavote, plaudavot",
+					"thirdPlural": "plaudavo"
+				},
+				"future": {
+					"firstSingular": "plausiu",
+					"secondSingular": "plausi",
+					"thirdSingular": "plaus",
+					"firstPlural": "plausime, plausim",
+					"secondPlural": "plausite, plausit",
+					"thirdPlural": "plaus"
+				},
+				"conditional": {
+					"firstSingular": "plaučiau",
+					"secondSingular": "plautum, plautumei",
+					"thirdSingular": "plautų",
+					"firstPlural": "plautumėme, plautumėm, plautume",
+					"secondPlural": "plautumėte, plautumėt",
+					"thirdPlural": "plautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "plauk, plauki",
+					"secondPlural": "plaukite, plaukit",
+					"firstPlural": "plaukime, plaukim"
 				}
 			}
 		}

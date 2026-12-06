@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "komitètas",
 	"plain": "komitetas",
+	"stressedForms": [
+		"komitètas"
+	],
+	"plainForms": [
+		"komitetas",
+		"komitetai",
+		"komiteto",
+		"komitetų",
+		"komitetui",
+		"komitetams",
+		"komitetą",
+		"komitetus",
+		"komitetu",
+		"komitetais",
+		"komitete",
+		"komitetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "komitètais",
 					"locative": "komitètuose",
 					"vocative": "komitètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komitetas",
+					"genitive": "komiteto",
+					"dative": "komitetui",
+					"accusative": "komitetą",
+					"instrumental": "komitetu",
+					"locative": "komitete",
+					"vocative": "komitete"
+				},
+				"plural": {
+					"nominative": "komitetai",
+					"genitive": "komitetų",
+					"dative": "komitetams",
+					"accusative": "komitetus",
+					"instrumental": "komitetais",
+					"locative": "komitetuose",
+					"vocative": "komitetai"
 				}
 			}
 		}

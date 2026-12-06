@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "dáinius",
 	"plain": "dainius",
+	"stressedForms": [
+		"dáinius"
+	],
+	"plainForms": [
+		"dainius",
+		"dainiai",
+		"dainiaus",
+		"dainių",
+		"dainiui",
+		"dainiams",
+		"dainiumi",
+		"dainiais",
+		"dainiuje",
+		"dainiuose",
+		"dainiau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "dáiniais",
 					"locative": "dáiniuose",
 					"vocative": "dáiniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dainius",
+					"genitive": "dainiaus",
+					"dative": "dainiui",
+					"accusative": "dainių",
+					"instrumental": "dainiumi",
+					"locative": "dainiuje",
+					"vocative": "dainiau"
+				},
+				"plural": {
+					"nominative": "dainiai",
+					"genitive": "dainių",
+					"dative": "dainiams",
+					"accusative": "dainius",
+					"instrumental": "dainiais",
+					"locative": "dainiuose",
+					"vocative": "dainiai"
 				}
 			}
 		}

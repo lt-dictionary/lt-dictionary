@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "drùskininkas",
 	"plain": "druskininkas",
+	"stressedForms": [
+		"drùskininkas"
+	],
+	"plainForms": [
+		"druskininkas",
+		"druskininkai",
+		"druskininko",
+		"druskininkų",
+		"druskininkui",
+		"druskininkams",
+		"druskininką",
+		"druskininkus",
+		"druskininku",
+		"druskininkais",
+		"druskininke",
+		"druskininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "drùskininkais",
 					"locative": "drùskininkuose",
 					"vocative": "drùskininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "druskininkas",
+					"genitive": "druskininko",
+					"dative": "druskininkui",
+					"accusative": "druskininką",
+					"instrumental": "druskininku",
+					"locative": "druskininke",
+					"vocative": "druskininke"
+				},
+				"plural": {
+					"nominative": "druskininkai",
+					"genitive": "druskininkų",
+					"dative": "druskininkams",
+					"accusative": "druskininkus",
+					"instrumental": "druskininkais",
+					"locative": "druskininkuose",
+					"vocative": "druskininkai"
 				}
 			}
 		}

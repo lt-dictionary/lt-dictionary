@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tìkti",
 	"plain": "tikti",
+	"stressedForms": [
+		"tìkti"
+	],
+	"plainForms": [
+		"tikti",
+		"tinku",
+		"tikau",
+		"tikdavau",
+		"tiksiu",
+		"tikčiau",
+		"tinki",
+		"tikai",
+		"tikdavai",
+		"tiksi",
+		"tiktum",
+		"tiktumei",
+		"tinka",
+		"tiko",
+		"tikdavo",
+		"tiks",
+		"tiktų",
+		"tinkame",
+		"tinkam",
+		"tikome",
+		"tikom",
+		"tikdavome",
+		"tikdavom",
+		"tiksime",
+		"tiksim",
+		"tiktumėme",
+		"tiktumėm",
+		"tiktume",
+		"tinkate",
+		"tinkat",
+		"tikote",
+		"tikot",
+		"tikdavote",
+		"tikdavot",
+		"tiksite",
+		"tiksit",
+		"tiktumėte",
+		"tiktumėt",
+		"tik",
+		"tiki",
+		"tikime",
+		"tikim",
+		"tikite",
+		"tikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tìk, tìki",
 					"secondPlural": "tìkite, tìkit",
 					"firstPlural": "tìkime, tìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tinku",
+					"secondSingular": "tinki",
+					"thirdSingular": "tinka",
+					"firstPlural": "tinkame, tinkam",
+					"secondPlural": "tinkate, tinkat",
+					"thirdPlural": "tinka"
+				},
+				"past": {
+					"firstSingular": "tikau",
+					"secondSingular": "tikai",
+					"thirdSingular": "tiko",
+					"firstPlural": "tikome, tikom",
+					"secondPlural": "tikote, tikot",
+					"thirdPlural": "tiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "tikdavau",
+					"secondSingular": "tikdavai",
+					"thirdSingular": "tikdavo",
+					"firstPlural": "tikdavome, tikdavom",
+					"secondPlural": "tikdavote, tikdavot",
+					"thirdPlural": "tikdavo"
+				},
+				"future": {
+					"firstSingular": "tiksiu",
+					"secondSingular": "tiksi",
+					"thirdSingular": "tiks",
+					"firstPlural": "tiksime, tiksim",
+					"secondPlural": "tiksite, tiksit",
+					"thirdPlural": "tiks"
+				},
+				"conditional": {
+					"firstSingular": "tikčiau",
+					"secondSingular": "tiktum, tiktumei",
+					"thirdSingular": "tiktų",
+					"firstPlural": "tiktumėme, tiktumėm, tiktume",
+					"secondPlural": "tiktumėte, tiktumėt",
+					"thirdPlural": "tiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tik, tiki",
+					"secondPlural": "tikite, tikit",
+					"firstPlural": "tikime, tikim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rū́dyti",
 	"plain": "rūdyti",
+	"stressedForms": [
+		"rū́dyti"
+	],
+	"plainForms": [
+		"rūdyti",
+		"rūdiju",
+		"rūdijau",
+		"rūdydavau",
+		"rūdysiu",
+		"rūdyčiau",
+		"rūdiji",
+		"rūdijai",
+		"rūdydavai",
+		"rūdysi",
+		"rūdytum",
+		"rūdytumei",
+		"rūdija",
+		"rūdijo",
+		"rūdydavo",
+		"rūdys",
+		"rūdytų",
+		"rūdijame",
+		"rūdijam",
+		"rūdijome",
+		"rūdijom",
+		"rūdydavome",
+		"rūdydavom",
+		"rūdysime",
+		"rūdysim",
+		"rūdytumėme",
+		"rūdytumėm",
+		"rūdytume",
+		"rūdijate",
+		"rūdijat",
+		"rūdijote",
+		"rūdijot",
+		"rūdydavote",
+		"rūdydavot",
+		"rūdysite",
+		"rūdysit",
+		"rūdytumėte",
+		"rūdytumėt",
+		"rūdyk",
+		"rūdyki",
+		"rūdykime",
+		"rūdykim",
+		"rūdykite",
+		"rūdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rū́dyk, rū́dyki",
 					"secondPlural": "rū́dykite, rū́dykit",
 					"firstPlural": "rū́dykime, rū́dykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rūdiju",
+					"secondSingular": "rūdiji",
+					"thirdSingular": "rūdija",
+					"firstPlural": "rūdijame, rūdijam",
+					"secondPlural": "rūdijate, rūdijat",
+					"thirdPlural": "rūdija"
+				},
+				"past": {
+					"firstSingular": "rūdijau",
+					"secondSingular": "rūdijai",
+					"thirdSingular": "rūdijo",
+					"firstPlural": "rūdijome, rūdijom",
+					"secondPlural": "rūdijote, rūdijot",
+					"thirdPlural": "rūdijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "rūdydavau",
+					"secondSingular": "rūdydavai",
+					"thirdSingular": "rūdydavo",
+					"firstPlural": "rūdydavome, rūdydavom",
+					"secondPlural": "rūdydavote, rūdydavot",
+					"thirdPlural": "rūdydavo"
+				},
+				"future": {
+					"firstSingular": "rūdysiu",
+					"secondSingular": "rūdysi",
+					"thirdSingular": "rūdys",
+					"firstPlural": "rūdysime, rūdysim",
+					"secondPlural": "rūdysite, rūdysit",
+					"thirdPlural": "rūdys"
+				},
+				"conditional": {
+					"firstSingular": "rūdyčiau",
+					"secondSingular": "rūdytum, rūdytumei",
+					"thirdSingular": "rūdytų",
+					"firstPlural": "rūdytumėme, rūdytumėm, rūdytume",
+					"secondPlural": "rūdytumėte, rūdytumėt",
+					"thirdPlural": "rūdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rūdyk, rūdyki",
+					"secondPlural": "rūdykite, rūdykit",
+					"firstPlural": "rūdykime, rūdykim"
 				}
 			}
 		}

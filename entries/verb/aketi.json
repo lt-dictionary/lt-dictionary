@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "akė́ti",
 	"plain": "akėti",
+	"stressedForms": [
+		"akė́ti"
+	],
+	"plainForms": [
+		"akėti",
+		"akėju",
+		"akėjau",
+		"akėdavau",
+		"akėsiu",
+		"akėčiau",
+		"akėji",
+		"akėjai",
+		"akėdavai",
+		"akėsi",
+		"akėtum",
+		"akėtumei",
+		"akėja",
+		"akėjo",
+		"akėdavo",
+		"akės",
+		"akėtų",
+		"akėjame",
+		"akėjam",
+		"akėjome",
+		"akėjom",
+		"akėdavome",
+		"akėdavom",
+		"akėsime",
+		"akėsim",
+		"akėtumėme",
+		"akėtumėm",
+		"akėtume",
+		"akėjate",
+		"akėjat",
+		"akėjote",
+		"akėjot",
+		"akėdavote",
+		"akėdavot",
+		"akėsite",
+		"akėsit",
+		"akėtumėte",
+		"akėtumėt",
+		"akėk",
+		"akėki",
+		"akėkime",
+		"akėkim",
+		"akėkite",
+		"akėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "akė́k, akė́ki",
 					"secondPlural": "akė́kite, akė́kit",
 					"firstPlural": "akė́kime, akė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "akėju",
+					"secondSingular": "akėji",
+					"thirdSingular": "akėja",
+					"firstPlural": "akėjame, akėjam",
+					"secondPlural": "akėjate, akėjat",
+					"thirdPlural": "akėja"
+				},
+				"past": {
+					"firstSingular": "akėjau",
+					"secondSingular": "akėjai",
+					"thirdSingular": "akėjo",
+					"firstPlural": "akėjome, akėjom",
+					"secondPlural": "akėjote, akėjot",
+					"thirdPlural": "akėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "akėdavau",
+					"secondSingular": "akėdavai",
+					"thirdSingular": "akėdavo",
+					"firstPlural": "akėdavome, akėdavom",
+					"secondPlural": "akėdavote, akėdavot",
+					"thirdPlural": "akėdavo"
+				},
+				"future": {
+					"firstSingular": "akėsiu",
+					"secondSingular": "akėsi",
+					"thirdSingular": "akės",
+					"firstPlural": "akėsime, akėsim",
+					"secondPlural": "akėsite, akėsit",
+					"thirdPlural": "akės"
+				},
+				"conditional": {
+					"firstSingular": "akėčiau",
+					"secondSingular": "akėtum, akėtumei",
+					"thirdSingular": "akėtų",
+					"firstPlural": "akėtumėme, akėtumėm, akėtume",
+					"secondPlural": "akėtumėte, akėtumėt",
+					"thirdPlural": "akėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "akėk, akėki",
+					"secondPlural": "akėkite, akėkit",
+					"firstPlural": "akėkime, akėkim"
 				}
 			}
 		}

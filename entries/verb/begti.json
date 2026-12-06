@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bė́gti",
 	"plain": "bėgti",
+	"stressedForms": [
+		"bė́gti"
+	],
+	"plainForms": [
+		"bėgti",
+		"bėgu",
+		"bėgau",
+		"bėgdavau",
+		"bėgsiu",
+		"bėgčiau",
+		"bėgi",
+		"bėgai",
+		"bėgdavai",
+		"bėgsi",
+		"bėgtum",
+		"bėgtumei",
+		"bėga",
+		"bėgo",
+		"bėgdavo",
+		"bėgs",
+		"bėgtų",
+		"bėgame",
+		"bėgam",
+		"bėgome",
+		"bėgom",
+		"bėgdavome",
+		"bėgdavom",
+		"bėgsime",
+		"bėgsim",
+		"bėgtumėme",
+		"bėgtumėm",
+		"bėgtume",
+		"bėgate",
+		"bėgat",
+		"bėgote",
+		"bėgot",
+		"bėgdavote",
+		"bėgdavot",
+		"bėgsite",
+		"bėgsit",
+		"bėgtumėte",
+		"bėgtumėt",
+		"bėk",
+		"bėki",
+		"bėkime",
+		"bėkim",
+		"bėkite",
+		"bėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bė́k, bė́ki",
 					"secondPlural": "bė́kite, bė́kit",
 					"firstPlural": "bė́kime, bė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bėgu",
+					"secondSingular": "bėgi",
+					"thirdSingular": "bėga",
+					"firstPlural": "bėgame, bėgam",
+					"secondPlural": "bėgate, bėgat",
+					"thirdPlural": "bėga"
+				},
+				"past": {
+					"firstSingular": "bėgau",
+					"secondSingular": "bėgai",
+					"thirdSingular": "bėgo",
+					"firstPlural": "bėgome, bėgom",
+					"secondPlural": "bėgote, bėgot",
+					"thirdPlural": "bėgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bėgdavau",
+					"secondSingular": "bėgdavai",
+					"thirdSingular": "bėgdavo",
+					"firstPlural": "bėgdavome, bėgdavom",
+					"secondPlural": "bėgdavote, bėgdavot",
+					"thirdPlural": "bėgdavo"
+				},
+				"future": {
+					"firstSingular": "bėgsiu",
+					"secondSingular": "bėgsi",
+					"thirdSingular": "bėgs",
+					"firstPlural": "bėgsime, bėgsim",
+					"secondPlural": "bėgsite, bėgsit",
+					"thirdPlural": "bėgs"
+				},
+				"conditional": {
+					"firstSingular": "bėgčiau",
+					"secondSingular": "bėgtum, bėgtumei",
+					"thirdSingular": "bėgtų",
+					"firstPlural": "bėgtumėme, bėgtumėm, bėgtume",
+					"secondPlural": "bėgtumėte, bėgtumėt",
+					"thirdPlural": "bėgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bėk, bėki",
+					"secondPlural": "bėkite, bėkit",
+					"firstPlural": "bėkime, bėkim"
 				}
 			}
 		}

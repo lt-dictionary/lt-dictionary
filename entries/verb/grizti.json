@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "grį̃žti",
 	"plain": "grįžti",
+	"stressedForms": [
+		"grį̃žti"
+	],
+	"plainForms": [
+		"grįžti",
+		"grįžtu",
+		"grįžau",
+		"grįždavau",
+		"grįšiu",
+		"grįžčiau",
+		"grįžai",
+		"grįždavai",
+		"grįši",
+		"grįžtum",
+		"grįžtumei",
+		"grįžta",
+		"grįžo",
+		"grįždavo",
+		"grįš",
+		"grįžtų",
+		"grįžtame",
+		"grįžtam",
+		"grįžome",
+		"grįžom",
+		"grįždavome",
+		"grįždavom",
+		"grįšime",
+		"grįšim",
+		"grįžtumėme",
+		"grįžtumėm",
+		"grįžtume",
+		"grįžtate",
+		"grįžtat",
+		"grįžote",
+		"grįžot",
+		"grįždavote",
+		"grįždavot",
+		"grįšite",
+		"grįšit",
+		"grįžtumėte",
+		"grįžtumėt",
+		"grįžk",
+		"grįžki",
+		"grįžkime",
+		"grįžkim",
+		"grįžkite",
+		"grįžkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "grį̃žk, grį̃žki",
 					"secondPlural": "grį̃žkite, grį̃žkit",
 					"firstPlural": "grį̃žkime, grį̃žkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "grįžtu",
+					"secondSingular": "grįžti",
+					"thirdSingular": "grįžta",
+					"firstPlural": "grįžtame, grįžtam",
+					"secondPlural": "grįžtate, grįžtat",
+					"thirdPlural": "grįžta"
+				},
+				"past": {
+					"firstSingular": "grįžau",
+					"secondSingular": "grįžai",
+					"thirdSingular": "grįžo",
+					"firstPlural": "grįžome, grįžom",
+					"secondPlural": "grįžote, grįžot",
+					"thirdPlural": "grįžo"
+				},
+				"pastFrequent": {
+					"firstSingular": "grįždavau",
+					"secondSingular": "grįždavai",
+					"thirdSingular": "grįždavo",
+					"firstPlural": "grįždavome, grįždavom",
+					"secondPlural": "grįždavote, grįždavot",
+					"thirdPlural": "grįždavo"
+				},
+				"future": {
+					"firstSingular": "grįšiu",
+					"secondSingular": "grįši",
+					"thirdSingular": "grįš",
+					"firstPlural": "grįšime, grįšim",
+					"secondPlural": "grįšite, grįšit",
+					"thirdPlural": "grįš"
+				},
+				"conditional": {
+					"firstSingular": "grįžčiau",
+					"secondSingular": "grįžtum, grįžtumei",
+					"thirdSingular": "grįžtų",
+					"firstPlural": "grįžtumėme, grįžtumėm, grįžtume",
+					"secondPlural": "grįžtumėte, grįžtumėt",
+					"thirdPlural": "grįžtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "grįžk, grįžki",
+					"secondPlural": "grįžkite, grįžkit",
+					"firstPlural": "grįžkime, grįžkim"
 				}
 			}
 		}

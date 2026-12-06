@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įrašýti",
 	"plain": "įrašyti",
+	"stressedForms": [
+		"įrašýti"
+	],
+	"plainForms": [
+		"įrašyti",
+		"įrašau",
+		"įrašiau",
+		"įrašydavau",
+		"įrašysiu",
+		"įrašyčiau",
+		"įrašai",
+		"įrašei",
+		"įrašydavai",
+		"įrašysi",
+		"įrašytum",
+		"įrašytumei",
+		"įrašo",
+		"įrašė",
+		"įrašydavo",
+		"įrašys",
+		"įrašytų",
+		"įrašome",
+		"įrašom",
+		"įrašėme",
+		"įrašėm",
+		"įrašydavome",
+		"įrašydavom",
+		"įrašysime",
+		"įrašysim",
+		"įrašytumėme",
+		"įrašytumėm",
+		"įrašytume",
+		"įrašote",
+		"įrašot",
+		"įrašėte",
+		"įrašėt",
+		"įrašydavote",
+		"įrašydavot",
+		"įrašysite",
+		"įrašysit",
+		"įrašytumėte",
+		"įrašytumėt",
+		"įrašyk",
+		"įrašyki",
+		"įrašykime",
+		"įrašykim",
+		"įrašykite",
+		"įrašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įrašýk, įrašýki",
 					"secondPlural": "įrašýkite, įrašýkit",
 					"firstPlural": "įrašýkime, įrašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įrašau",
+					"secondSingular": "įrašai",
+					"thirdSingular": "įrašo",
+					"firstPlural": "įrašome, įrašom",
+					"secondPlural": "įrašote, įrašot",
+					"thirdPlural": "įrašo"
+				},
+				"past": {
+					"firstSingular": "įrašiau",
+					"secondSingular": "įrašei",
+					"thirdSingular": "įrašė",
+					"firstPlural": "įrašėme, įrašėm",
+					"secondPlural": "įrašėte, įrašėt",
+					"thirdPlural": "įrašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įrašydavau",
+					"secondSingular": "įrašydavai",
+					"thirdSingular": "įrašydavo",
+					"firstPlural": "įrašydavome, įrašydavom",
+					"secondPlural": "įrašydavote, įrašydavot",
+					"thirdPlural": "įrašydavo"
+				},
+				"future": {
+					"firstSingular": "įrašysiu",
+					"secondSingular": "įrašysi",
+					"thirdSingular": "įrašys",
+					"firstPlural": "įrašysime, įrašysim",
+					"secondPlural": "įrašysite, įrašysit",
+					"thirdPlural": "įrašys"
+				},
+				"conditional": {
+					"firstSingular": "įrašyčiau",
+					"secondSingular": "įrašytum, įrašytumei",
+					"thirdSingular": "įrašytų",
+					"firstPlural": "įrašytumėme, įrašytumėm, įrašytume",
+					"secondPlural": "įrašytumėte, įrašytumėt",
+					"thirdPlural": "įrašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įrašyk, įrašyki",
+					"secondPlural": "įrašykite, įrašykit",
+					"firstPlural": "įrašykime, įrašykim"
 				}
 			}
 		}

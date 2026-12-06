@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tiñgti",
 	"plain": "tingti",
+	"stressedForms": [
+		"tiñgti"
+	],
+	"plainForms": [
+		"tingti",
+		"tingstu",
+		"tingau",
+		"tingdavau",
+		"tingsiu",
+		"tingčiau",
+		"tingsti",
+		"tingai",
+		"tingdavai",
+		"tingsi",
+		"tingtum",
+		"tingtumei",
+		"tingsta",
+		"tingo",
+		"tingdavo",
+		"tings",
+		"tingtų",
+		"tingstame",
+		"tingstam",
+		"tingome",
+		"tingom",
+		"tingdavome",
+		"tingdavom",
+		"tingsime",
+		"tingsim",
+		"tingtumėme",
+		"tingtumėm",
+		"tingtume",
+		"tingstate",
+		"tingstat",
+		"tingote",
+		"tingot",
+		"tingdavote",
+		"tingdavot",
+		"tingsite",
+		"tingsit",
+		"tingtumėte",
+		"tingtumėt",
+		"tink",
+		"tinki",
+		"tinkime",
+		"tinkim",
+		"tinkite",
+		"tinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tiñk, tiñki",
 					"secondPlural": "tiñkite, tiñkit",
 					"firstPlural": "tiñkime, tiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tingstu",
+					"secondSingular": "tingsti",
+					"thirdSingular": "tingsta",
+					"firstPlural": "tingstame, tingstam",
+					"secondPlural": "tingstate, tingstat",
+					"thirdPlural": "tingsta"
+				},
+				"past": {
+					"firstSingular": "tingau",
+					"secondSingular": "tingai",
+					"thirdSingular": "tingo",
+					"firstPlural": "tingome, tingom",
+					"secondPlural": "tingote, tingot",
+					"thirdPlural": "tingo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tingdavau",
+					"secondSingular": "tingdavai",
+					"thirdSingular": "tingdavo",
+					"firstPlural": "tingdavome, tingdavom",
+					"secondPlural": "tingdavote, tingdavot",
+					"thirdPlural": "tingdavo"
+				},
+				"future": {
+					"firstSingular": "tingsiu",
+					"secondSingular": "tingsi",
+					"thirdSingular": "tings",
+					"firstPlural": "tingsime, tingsim",
+					"secondPlural": "tingsite, tingsit",
+					"thirdPlural": "tings"
+				},
+				"conditional": {
+					"firstSingular": "tingčiau",
+					"secondSingular": "tingtum, tingtumei",
+					"thirdSingular": "tingtų",
+					"firstPlural": "tingtumėme, tingtumėm, tingtume",
+					"secondPlural": "tingtumėte, tingtumėt",
+					"thirdPlural": "tingtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tink, tinki",
+					"secondPlural": "tinkite, tinkit",
+					"firstPlural": "tinkime, tinkim"
 				}
 			}
 		}

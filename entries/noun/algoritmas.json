@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "algorìtmas",
 	"plain": "algoritmas",
+	"stressedForms": [
+		"algorìtmas"
+	],
+	"plainForms": [
+		"algoritmas",
+		"algoritmai",
+		"algoritmo",
+		"algoritmų",
+		"algoritmui",
+		"algoritmams",
+		"algoritmą",
+		"algoritmus",
+		"algoritmu",
+		"algoritmais",
+		"algoritme",
+		"algoritmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "algorìtmais",
 					"locative": "algorìtmuose",
 					"vocative": "algorìtmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "algoritmas",
+					"genitive": "algoritmo",
+					"dative": "algoritmui",
+					"accusative": "algoritmą",
+					"instrumental": "algoritmu",
+					"locative": "algoritme",
+					"vocative": "algoritme"
+				},
+				"plural": {
+					"nominative": "algoritmai",
+					"genitive": "algoritmų",
+					"dative": "algoritmams",
+					"accusative": "algoritmus",
+					"instrumental": "algoritmais",
+					"locative": "algoritmuose",
+					"vocative": "algoritmai"
 				}
 			}
 		}

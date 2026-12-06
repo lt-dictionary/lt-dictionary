@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "palìkti",
 	"plain": "palikti",
+	"stressedForms": [
+		"palìkti"
+	],
+	"plainForms": [
+		"palikti",
+		"palieku",
+		"palikau",
+		"palikdavau",
+		"paliksiu",
+		"palikčiau",
+		"palieki",
+		"palikai",
+		"palikdavai",
+		"paliksi",
+		"paliktum",
+		"paliktumei",
+		"palieka",
+		"paliko",
+		"palikdavo",
+		"paliks",
+		"paliktų",
+		"paliekame",
+		"paliekam",
+		"palikome",
+		"palikom",
+		"palikdavome",
+		"palikdavom",
+		"paliksime",
+		"paliksim",
+		"paliktumėme",
+		"paliktumėm",
+		"paliktume",
+		"paliekate",
+		"paliekat",
+		"palikote",
+		"palikot",
+		"palikdavote",
+		"palikdavot",
+		"paliksite",
+		"paliksit",
+		"paliktumėte",
+		"paliktumėt",
+		"palik",
+		"paliki",
+		"palikime",
+		"palikim",
+		"palikite",
+		"palikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "palìk, palìki",
 					"secondPlural": "palìkite, palìkit",
 					"firstPlural": "palìkime, palìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palieku",
+					"secondSingular": "palieki",
+					"thirdSingular": "palieka",
+					"firstPlural": "paliekame, paliekam",
+					"secondPlural": "paliekate, paliekat",
+					"thirdPlural": "palieka"
+				},
+				"past": {
+					"firstSingular": "palikau",
+					"secondSingular": "palikai",
+					"thirdSingular": "paliko",
+					"firstPlural": "palikome, palikom",
+					"secondPlural": "palikote, palikot",
+					"thirdPlural": "paliko"
+				},
+				"pastFrequent": {
+					"firstSingular": "palikdavau",
+					"secondSingular": "palikdavai",
+					"thirdSingular": "palikdavo",
+					"firstPlural": "palikdavome, palikdavom",
+					"secondPlural": "palikdavote, palikdavot",
+					"thirdPlural": "palikdavo"
+				},
+				"future": {
+					"firstSingular": "paliksiu",
+					"secondSingular": "paliksi",
+					"thirdSingular": "paliks",
+					"firstPlural": "paliksime, paliksim",
+					"secondPlural": "paliksite, paliksit",
+					"thirdPlural": "paliks"
+				},
+				"conditional": {
+					"firstSingular": "palikčiau",
+					"secondSingular": "paliktum, paliktumei",
+					"thirdSingular": "paliktų",
+					"firstPlural": "paliktumėme, paliktumėm, paliktume",
+					"secondPlural": "paliktumėte, paliktumėt",
+					"thirdPlural": "paliktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palik, paliki",
+					"secondPlural": "palikite, palikit",
+					"firstPlural": "palikime, palikim"
 				}
 			}
 		}

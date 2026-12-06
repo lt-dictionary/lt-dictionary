@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "čiáudėti",
 	"plain": "čiaudėti",
+	"stressedForms": [
+		"čiáudėti"
+	],
+	"plainForms": [
+		"čiaudėti",
+		"čiaudžiu",
+		"čiaudėjau",
+		"čiaudėdavau",
+		"čiaudėsiu",
+		"čiaudėčiau",
+		"čiaudi",
+		"čiaudėjai",
+		"čiaudėdavai",
+		"čiaudėsi",
+		"čiaudėtum",
+		"čiaudėtumei",
+		"čiaudėjo",
+		"čiaudėdavo",
+		"čiaudės",
+		"čiaudėtų",
+		"čiaudime",
+		"čiaudim",
+		"čiaudėjome",
+		"čiaudėjom",
+		"čiaudėdavome",
+		"čiaudėdavom",
+		"čiaudėsime",
+		"čiaudėsim",
+		"čiaudėtumėme",
+		"čiaudėtumėm",
+		"čiaudėtume",
+		"čiaudite",
+		"čiaudit",
+		"čiaudėjote",
+		"čiaudėjot",
+		"čiaudėdavote",
+		"čiaudėdavot",
+		"čiaudėsite",
+		"čiaudėsit",
+		"čiaudėtumėte",
+		"čiaudėtumėt",
+		"čiaudėk",
+		"čiaudėki",
+		"čiaudėkime",
+		"čiaudėkim",
+		"čiaudėkite",
+		"čiaudėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "čiáudėk, čiáudėki",
 					"secondPlural": "čiáudėkite, čiáudėkit",
 					"firstPlural": "čiáudėkime, čiáudėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "čiaudžiu",
+					"secondSingular": "čiaudi",
+					"thirdSingular": "čiaudi",
+					"firstPlural": "čiaudime, čiaudim",
+					"secondPlural": "čiaudite, čiaudit",
+					"thirdPlural": "čiaudi"
+				},
+				"past": {
+					"firstSingular": "čiaudėjau",
+					"secondSingular": "čiaudėjai",
+					"thirdSingular": "čiaudėjo",
+					"firstPlural": "čiaudėjome, čiaudėjom",
+					"secondPlural": "čiaudėjote, čiaudėjot",
+					"thirdPlural": "čiaudėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "čiaudėdavau",
+					"secondSingular": "čiaudėdavai",
+					"thirdSingular": "čiaudėdavo",
+					"firstPlural": "čiaudėdavome, čiaudėdavom",
+					"secondPlural": "čiaudėdavote, čiaudėdavot",
+					"thirdPlural": "čiaudėdavo"
+				},
+				"future": {
+					"firstSingular": "čiaudėsiu",
+					"secondSingular": "čiaudėsi",
+					"thirdSingular": "čiaudės",
+					"firstPlural": "čiaudėsime, čiaudėsim",
+					"secondPlural": "čiaudėsite, čiaudėsit",
+					"thirdPlural": "čiaudės"
+				},
+				"conditional": {
+					"firstSingular": "čiaudėčiau",
+					"secondSingular": "čiaudėtum, čiaudėtumei",
+					"thirdSingular": "čiaudėtų",
+					"firstPlural": "čiaudėtumėme, čiaudėtumėm, čiaudėtume",
+					"secondPlural": "čiaudėtumėte, čiaudėtumėt",
+					"thirdPlural": "čiaudėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "čiaudėk, čiaudėki",
+					"secondPlural": "čiaudėkite, čiaudėkit",
+					"firstPlural": "čiaudėkime, čiaudėkim"
 				}
 			}
 		}

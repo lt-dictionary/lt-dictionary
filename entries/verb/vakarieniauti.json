@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vakarieniáuti",
 	"plain": "vakarieniauti",
+	"stressedForms": [
+		"vakarieniáuti"
+	],
+	"plainForms": [
+		"vakarieniauti",
+		"vakarieniauju",
+		"vakarieniavau",
+		"vakarieniaudavau",
+		"vakarieniausiu",
+		"vakarieniaučiau",
+		"vakarieniauji",
+		"vakarieniavai",
+		"vakarieniaudavai",
+		"vakarieniausi",
+		"vakarieniautum",
+		"vakarieniautumei",
+		"vakarieniauja",
+		"vakarieniavo",
+		"vakarieniaudavo",
+		"vakarieniaus",
+		"vakarieniautų",
+		"vakarieniaujame",
+		"vakarieniaujam",
+		"vakarieniavome",
+		"vakarieniavom",
+		"vakarieniaudavome",
+		"vakarieniaudavom",
+		"vakarieniausime",
+		"vakarieniausim",
+		"vakarieniautumėme",
+		"vakarieniautumėm",
+		"vakarieniautume",
+		"vakarieniaujate",
+		"vakarieniaujat",
+		"vakarieniavote",
+		"vakarieniavot",
+		"vakarieniaudavote",
+		"vakarieniaudavot",
+		"vakarieniausite",
+		"vakarieniausit",
+		"vakarieniautumėte",
+		"vakarieniautumėt",
+		"vakarieniauk",
+		"vakarieniauki",
+		"vakarieniaukime",
+		"vakarieniaukim",
+		"vakarieniaukite",
+		"vakarieniaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vakarieniáuk, vakarieniáuki",
 					"secondPlural": "vakarieniáukite, vakarieniáukit",
 					"firstPlural": "vakarieniáukime, vakarieniáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vakarieniauju",
+					"secondSingular": "vakarieniauji",
+					"thirdSingular": "vakarieniauja",
+					"firstPlural": "vakarieniaujame, vakarieniaujam",
+					"secondPlural": "vakarieniaujate, vakarieniaujat",
+					"thirdPlural": "vakarieniauja"
+				},
+				"past": {
+					"firstSingular": "vakarieniavau",
+					"secondSingular": "vakarieniavai",
+					"thirdSingular": "vakarieniavo",
+					"firstPlural": "vakarieniavome, vakarieniavom",
+					"secondPlural": "vakarieniavote, vakarieniavot",
+					"thirdPlural": "vakarieniavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vakarieniaudavau",
+					"secondSingular": "vakarieniaudavai",
+					"thirdSingular": "vakarieniaudavo",
+					"firstPlural": "vakarieniaudavome, vakarieniaudavom",
+					"secondPlural": "vakarieniaudavote, vakarieniaudavot",
+					"thirdPlural": "vakarieniaudavo"
+				},
+				"future": {
+					"firstSingular": "vakarieniausiu",
+					"secondSingular": "vakarieniausi",
+					"thirdSingular": "vakarieniaus",
+					"firstPlural": "vakarieniausime, vakarieniausim",
+					"secondPlural": "vakarieniausite, vakarieniausit",
+					"thirdPlural": "vakarieniaus"
+				},
+				"conditional": {
+					"firstSingular": "vakarieniaučiau",
+					"secondSingular": "vakarieniautum, vakarieniautumei",
+					"thirdSingular": "vakarieniautų",
+					"firstPlural": "vakarieniautumėme, vakarieniautumėm, vakarieniautume",
+					"secondPlural": "vakarieniautumėte, vakarieniautumėt",
+					"thirdPlural": "vakarieniautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vakarieniauk, vakarieniauki",
+					"secondPlural": "vakarieniaukite, vakarieniaukit",
+					"firstPlural": "vakarieniaukime, vakarieniaukim"
 				}
 			}
 		}

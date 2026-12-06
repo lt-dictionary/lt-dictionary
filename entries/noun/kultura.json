@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kultūrà",
 	"plain": "kultūra",
+	"stressedForms": [
+		"kultūrà"
+	],
+	"plainForms": [
+		"kultūra",
+		"kultūros",
+		"kultūrų",
+		"kultūrai",
+		"kultūroms",
+		"kultūrą",
+		"kultūras",
+		"kultūromis",
+		"kultūroje",
+		"kultūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kultū̃romis",
 					"locative": "kultū̃rose",
 					"vocative": "kultū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kultūra",
+					"genitive": "kultūros",
+					"dative": "kultūrai",
+					"accusative": "kultūrą",
+					"instrumental": "kultūra",
+					"locative": "kultūroje",
+					"vocative": "kultūra"
+				},
+				"plural": {
+					"nominative": "kultūros",
+					"genitive": "kultūrų",
+					"dative": "kultūroms",
+					"accusative": "kultūras",
+					"instrumental": "kultūromis",
+					"locative": "kultūrose",
+					"vocative": "kultūros"
 				}
 			}
 		}

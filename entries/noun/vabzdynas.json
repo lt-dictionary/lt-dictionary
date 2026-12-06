@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vabzdýnas",
 	"plain": "vabzdynas",
+	"stressedForms": [
+		"vabzdýnas"
+	],
+	"plainForms": [
+		"vabzdynas",
+		"vabzdynai",
+		"vabzdyno",
+		"vabzdynų",
+		"vabzdynui",
+		"vabzdynams",
+		"vabzdyną",
+		"vabzdynus",
+		"vabzdynu",
+		"vabzdynais",
+		"vabzdyne",
+		"vabzdynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vabzdýnais",
 					"locative": "vabzdýnuose",
 					"vocative": "vabzdýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vabzdynas",
+					"genitive": "vabzdyno",
+					"dative": "vabzdynui",
+					"accusative": "vabzdyną",
+					"instrumental": "vabzdynu",
+					"locative": "vabzdyne",
+					"vocative": "vabzdyne"
+				},
+				"plural": {
+					"nominative": "vabzdynai",
+					"genitive": "vabzdynų",
+					"dative": "vabzdynams",
+					"accusative": "vabzdynus",
+					"instrumental": "vabzdynais",
+					"locative": "vabzdynuose",
+					"vocative": "vabzdynai"
 				}
 			}
 		}

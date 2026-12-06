@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "grafà",
 	"plain": "grafa",
+	"stressedForms": [
+		"grafà"
+	],
+	"plainForms": [
+		"grafa",
+		"grafos",
+		"grafų",
+		"grafai",
+		"grafoms",
+		"grafą",
+		"grafas",
+		"grafomis",
+		"grafoje",
+		"grafose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "grãfomis",
 					"locative": "grãfose",
 					"vocative": "grãfos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "grafa",
+					"genitive": "grafos",
+					"dative": "grafai",
+					"accusative": "grafą",
+					"instrumental": "grafa",
+					"locative": "grafoje",
+					"vocative": "grafa"
+				},
+				"plural": {
+					"nominative": "grafos",
+					"genitive": "grafų",
+					"dative": "grafoms",
+					"accusative": "grafas",
+					"instrumental": "grafomis",
+					"locative": "grafose",
+					"vocative": "grafos"
 				}
 			}
 		}

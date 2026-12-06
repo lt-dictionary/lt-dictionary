@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bókštas",
 	"plain": "bokštas",
+	"stressedForms": [
+		"bókštas"
+	],
+	"plainForms": [
+		"bokštas",
+		"bokštai",
+		"bokšto",
+		"bokštų",
+		"bokštui",
+		"bokštams",
+		"bokštą",
+		"bokštus",
+		"bokštu",
+		"bokštais",
+		"bokšte",
+		"bokštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bókštais",
 					"locative": "bókštuose",
 					"vocative": "bókštai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bokštas",
+					"genitive": "bokšto",
+					"dative": "bokštui",
+					"accusative": "bokštą",
+					"instrumental": "bokštu",
+					"locative": "bokšte",
+					"vocative": "bokšte"
+				},
+				"plural": {
+					"nominative": "bokštai",
+					"genitive": "bokštų",
+					"dative": "bokštams",
+					"accusative": "bokštus",
+					"instrumental": "bokštais",
+					"locative": "bokštuose",
+					"vocative": "bokštai"
 				}
 			}
 		}

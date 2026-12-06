@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "audìmas",
 	"plain": "audimas",
+	"stressedForms": [
+		"audìmas"
+	],
+	"plainForms": [
+		"audimas",
+		"audimai",
+		"audimo",
+		"audimų",
+		"audimui",
+		"audimams",
+		"audimą",
+		"audimus",
+		"audimu",
+		"audimais",
+		"audime",
+		"audimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "audìmais",
 					"locative": "audìmuose",
 					"vocative": "audìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "audimas",
+					"genitive": "audimo",
+					"dative": "audimui",
+					"accusative": "audimą",
+					"instrumental": "audimu",
+					"locative": "audime",
+					"vocative": "audime"
+				},
+				"plural": {
+					"nominative": "audimai",
+					"genitive": "audimų",
+					"dative": "audimams",
+					"accusative": "audimus",
+					"instrumental": "audimais",
+					"locative": "audimuose",
+					"vocative": "audimai"
 				}
 			}
 		}

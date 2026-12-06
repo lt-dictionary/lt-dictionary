@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "viẽšbutis",
 	"plain": "viešbutis",
+	"stressedForms": [
+		"viẽšbutis"
+	],
+	"plainForms": [
+		"viešbutis",
+		"viešbučiai",
+		"viešbučio",
+		"viešbučių",
+		"viešbučiui",
+		"viešbučiams",
+		"viešbutį",
+		"viešbučius",
+		"viešbučiu",
+		"viešbučiais",
+		"viešbutyje",
+		"viešbučiuose",
+		"viešbuti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "viẽšbučiais",
 					"locative": "viẽšbučiuose",
 					"vocative": "viẽšbučiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "viešbutis",
+					"genitive": "viešbučio",
+					"dative": "viešbučiui",
+					"accusative": "viešbutį",
+					"instrumental": "viešbučiu",
+					"locative": "viešbutyje",
+					"vocative": "viešbuti"
+				},
+				"plural": {
+					"nominative": "viešbučiai",
+					"genitive": "viešbučių",
+					"dative": "viešbučiams",
+					"accusative": "viešbučius",
+					"instrumental": "viešbučiais",
+					"locative": "viešbučiuose",
+					"vocative": "viešbučiai"
 				}
 			}
 		}

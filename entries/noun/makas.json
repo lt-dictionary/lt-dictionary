@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mãkas",
 	"plain": "makas",
+	"stressedForms": [
+		"mãkas"
+	],
+	"plainForms": [
+		"makas",
+		"makai",
+		"mako",
+		"makų",
+		"makui",
+		"makams",
+		"maką",
+		"makus",
+		"maku",
+		"makais",
+		"make",
+		"makuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mãkais",
 					"locative": "mãkuose",
 					"vocative": "mãkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "makas",
+					"genitive": "mako",
+					"dative": "makui",
+					"accusative": "maką",
+					"instrumental": "maku",
+					"locative": "make",
+					"vocative": "make"
+				},
+				"plural": {
+					"nominative": "makai",
+					"genitive": "makų",
+					"dative": "makams",
+					"accusative": "makus",
+					"instrumental": "makais",
+					"locative": "makuose",
+					"vocative": "makai"
 				}
 			}
 		}

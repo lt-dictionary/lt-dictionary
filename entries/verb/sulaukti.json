@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "sulaũkti",
 	"plain": "sulaukti",
+	"stressedForms": [
+		"sulaũkti"
+	],
+	"plainForms": [
+		"sulaukti",
+		"sulaukiu",
+		"sulaukiau",
+		"sulaukdavau",
+		"sulauksiu",
+		"sulaukčiau",
+		"sulauki",
+		"sulaukei",
+		"sulaukdavai",
+		"sulauksi",
+		"sulauktum",
+		"sulauktumei",
+		"sulaukia",
+		"sulaukė",
+		"sulaukdavo",
+		"sulauks",
+		"sulauktų",
+		"sulaukiame",
+		"sulaukiam",
+		"sulaukėme",
+		"sulaukėm",
+		"sulaukdavome",
+		"sulaukdavom",
+		"sulauksime",
+		"sulauksim",
+		"sulauktumėme",
+		"sulauktumėm",
+		"sulauktume",
+		"sulaukiate",
+		"sulaukiat",
+		"sulaukėte",
+		"sulaukėt",
+		"sulaukdavote",
+		"sulaukdavot",
+		"sulauksite",
+		"sulauksit",
+		"sulauktumėte",
+		"sulauktumėt",
+		"sulauk",
+		"sulaukime",
+		"sulaukim",
+		"sulaukite",
+		"sulaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "sulaũk, sulaũki",
 					"secondPlural": "sulaũkite, sulaũkit",
 					"firstPlural": "sulaũkime, sulaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sulaukiu",
+					"secondSingular": "sulauki",
+					"thirdSingular": "sulaukia",
+					"firstPlural": "sulaukiame, sulaukiam",
+					"secondPlural": "sulaukiate, sulaukiat",
+					"thirdPlural": "sulaukia"
+				},
+				"past": {
+					"firstSingular": "sulaukiau",
+					"secondSingular": "sulaukei",
+					"thirdSingular": "sulaukė",
+					"firstPlural": "sulaukėme, sulaukėm",
+					"secondPlural": "sulaukėte, sulaukėt",
+					"thirdPlural": "sulaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sulaukdavau",
+					"secondSingular": "sulaukdavai",
+					"thirdSingular": "sulaukdavo",
+					"firstPlural": "sulaukdavome, sulaukdavom",
+					"secondPlural": "sulaukdavote, sulaukdavot",
+					"thirdPlural": "sulaukdavo"
+				},
+				"future": {
+					"firstSingular": "sulauksiu",
+					"secondSingular": "sulauksi",
+					"thirdSingular": "sulauks",
+					"firstPlural": "sulauksime, sulauksim",
+					"secondPlural": "sulauksite, sulauksit",
+					"thirdPlural": "sulauks"
+				},
+				"conditional": {
+					"firstSingular": "sulaukčiau",
+					"secondSingular": "sulauktum, sulauktumei",
+					"thirdSingular": "sulauktų",
+					"firstPlural": "sulauktumėme, sulauktumėm, sulauktume",
+					"secondPlural": "sulauktumėte, sulauktumėt",
+					"thirdPlural": "sulauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sulauk, sulauki",
+					"secondPlural": "sulaukite, sulaukit",
+					"firstPlural": "sulaukime, sulaukim"
 				}
 			}
 		}

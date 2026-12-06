@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "artìkelis",
 	"plain": "artikelis",
+	"stressedForms": [
+		"artìkelis"
+	],
+	"plainForms": [
+		"artikelis",
+		"artikeliai",
+		"artikelio",
+		"artikelių",
+		"artikeliui",
+		"artikeliams",
+		"artikelį",
+		"artikelius",
+		"artikeliu",
+		"artikeliais",
+		"artikelyje",
+		"artikeliuose",
+		"artikeli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "artìkeliais",
 					"locative": "artìkeliuose",
 					"vocative": "artìkeliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "artikelis",
+					"genitive": "artikelio",
+					"dative": "artikeliui",
+					"accusative": "artikelį",
+					"instrumental": "artikeliu",
+					"locative": "artikelyje",
+					"vocative": "artikeli"
+				},
+				"plural": {
+					"nominative": "artikeliai",
+					"genitive": "artikelių",
+					"dative": "artikeliams",
+					"accusative": "artikelius",
+					"instrumental": "artikeliais",
+					"locative": "artikeliuose",
+					"vocative": "artikeliai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šaldytùvas",
 	"plain": "šaldytuvas",
+	"stressedForms": [
+		"šaldytùvas"
+	],
+	"plainForms": [
+		"šaldytuvas",
+		"šaldytuvai",
+		"šaldytuvo",
+		"šaldytuvų",
+		"šaldytuvui",
+		"šaldytuvams",
+		"šaldytuvą",
+		"šaldytuvus",
+		"šaldytuvu",
+		"šaldytuvais",
+		"šaldytuve",
+		"šaldytuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šaldytùvais",
 					"locative": "šaldytùvuose",
 					"vocative": "šaldytùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šaldytuvas",
+					"genitive": "šaldytuvo",
+					"dative": "šaldytuvui",
+					"accusative": "šaldytuvą",
+					"instrumental": "šaldytuvu",
+					"locative": "šaldytuve",
+					"vocative": "šaldytuve"
+				},
+				"plural": {
+					"nominative": "šaldytuvai",
+					"genitive": "šaldytuvų",
+					"dative": "šaldytuvams",
+					"accusative": "šaldytuvus",
+					"instrumental": "šaldytuvais",
+					"locative": "šaldytuvuose",
+					"vocative": "šaldytuvai"
 				}
 			}
 		}

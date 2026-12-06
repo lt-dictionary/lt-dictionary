@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kul̃tas",
 	"plain": "kultas",
+	"stressedForms": [
+		"kul̃tas"
+	],
+	"plainForms": [
+		"kultas",
+		"kultai",
+		"kulto",
+		"kultų",
+		"kultui",
+		"kultams",
+		"kultą",
+		"kultus",
+		"kultu",
+		"kultais",
+		"kulte",
+		"kultuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kul̃tais",
 					"locative": "kul̃tuose",
 					"vocative": "kul̃tai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kultas",
+					"genitive": "kulto",
+					"dative": "kultui",
+					"accusative": "kultą",
+					"instrumental": "kultu",
+					"locative": "kulte",
+					"vocative": "kulte"
+				},
+				"plural": {
+					"nominative": "kultai",
+					"genitive": "kultų",
+					"dative": "kultams",
+					"accusative": "kultus",
+					"instrumental": "kultais",
+					"locative": "kultuose",
+					"vocative": "kultai"
 				}
 			}
 		}

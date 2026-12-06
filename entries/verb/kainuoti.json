@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kainúoti",
 	"plain": "kainuoti",
+	"stressedForms": [
+		"kainúoti"
+	],
+	"plainForms": [
+		"kainuoti",
+		"kainuoju",
+		"kainavau",
+		"kainuodavau",
+		"kainuosiu",
+		"kainuočiau",
+		"kainuoji",
+		"kainavai",
+		"kainuodavai",
+		"kainuosi",
+		"kainuotum",
+		"kainuotumei",
+		"kainuoja",
+		"kainavo",
+		"kainuodavo",
+		"kainuos",
+		"kainuotų",
+		"kainuojame",
+		"kainuojam",
+		"kainavome",
+		"kainavom",
+		"kainuodavome",
+		"kainuodavom",
+		"kainuosime",
+		"kainuosim",
+		"kainuotumėme",
+		"kainuotumėm",
+		"kainuotume",
+		"kainuojate",
+		"kainuojat",
+		"kainavote",
+		"kainavot",
+		"kainuodavote",
+		"kainuodavot",
+		"kainuosite",
+		"kainuosit",
+		"kainuotumėte",
+		"kainuotumėt",
+		"kainuok",
+		"kainuoki",
+		"kainuokime",
+		"kainuokim",
+		"kainuokite",
+		"kainuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kainúok, kainúoki",
 					"secondPlural": "kainúokite, kainúokit",
 					"firstPlural": "kainúokime, kainúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kainuoju",
+					"secondSingular": "kainuoji",
+					"thirdSingular": "kainuoja",
+					"firstPlural": "kainuojame, kainuojam",
+					"secondPlural": "kainuojate, kainuojat",
+					"thirdPlural": "kainuoja"
+				},
+				"past": {
+					"firstSingular": "kainavau",
+					"secondSingular": "kainavai",
+					"thirdSingular": "kainavo",
+					"firstPlural": "kainavome, kainavom",
+					"secondPlural": "kainavote, kainavot",
+					"thirdPlural": "kainavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kainuodavau",
+					"secondSingular": "kainuodavai",
+					"thirdSingular": "kainuodavo",
+					"firstPlural": "kainuodavome, kainuodavom",
+					"secondPlural": "kainuodavote, kainuodavot",
+					"thirdPlural": "kainuodavo"
+				},
+				"future": {
+					"firstSingular": "kainuosiu",
+					"secondSingular": "kainuosi",
+					"thirdSingular": "kainuos",
+					"firstPlural": "kainuosime, kainuosim",
+					"secondPlural": "kainuosite, kainuosit",
+					"thirdPlural": "kainuos"
+				},
+				"conditional": {
+					"firstSingular": "kainuočiau",
+					"secondSingular": "kainuotum, kainuotumei",
+					"thirdSingular": "kainuotų",
+					"firstPlural": "kainuotumėme, kainuotumėm, kainuotume",
+					"secondPlural": "kainuotumėte, kainuotumėt",
+					"thirdPlural": "kainuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kainuok, kainuoki",
+					"secondPlural": "kainuokite, kainuokit",
+					"firstPlural": "kainuokime, kainuokim"
 				}
 			}
 		}

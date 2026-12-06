@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gamyklà",
 	"plain": "gamykla",
+	"stressedForms": [
+		"gamyklà"
+	],
+	"plainForms": [
+		"gamykla",
+		"gamyklos",
+		"gamyklų",
+		"gamyklai",
+		"gamykloms",
+		"gamyklą",
+		"gamyklas",
+		"gamyklomis",
+		"gamykloje",
+		"gamyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gamỹklomis",
 					"locative": "gamỹklose",
 					"vocative": "gamỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gamykla",
+					"genitive": "gamyklos",
+					"dative": "gamyklai",
+					"accusative": "gamyklą",
+					"instrumental": "gamykla",
+					"locative": "gamykloje",
+					"vocative": "gamykla"
+				},
+				"plural": {
+					"nominative": "gamyklos",
+					"genitive": "gamyklų",
+					"dative": "gamykloms",
+					"accusative": "gamyklas",
+					"instrumental": "gamyklomis",
+					"locative": "gamyklose",
+					"vocative": "gamyklos"
 				}
 			}
 		}

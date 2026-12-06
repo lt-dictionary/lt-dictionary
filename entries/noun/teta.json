@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tetà",
 	"plain": "teta",
+	"stressedForms": [
+		"tetà"
+	],
+	"plainForms": [
+		"teta",
+		"tetos",
+		"tetų",
+		"tetai",
+		"tetoms",
+		"tetą",
+		"tetas",
+		"tetomis",
+		"tetoje",
+		"tetose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tẽtomis",
 					"locative": "tẽtose",
 					"vocative": "tẽtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teta",
+					"genitive": "tetos",
+					"dative": "tetai",
+					"accusative": "tetą",
+					"instrumental": "teta",
+					"locative": "tetoje",
+					"vocative": "teta"
+				},
+				"plural": {
+					"nominative": "tetos",
+					"genitive": "tetų",
+					"dative": "tetoms",
+					"accusative": "tetas",
+					"instrumental": "tetomis",
+					"locative": "tetose",
+					"vocative": "tetos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sulìpti",
 	"plain": "sulipti",
+	"stressedForms": [
+		"sulìpti"
+	],
+	"plainForms": [
+		"sulipti",
+		"sulimpu",
+		"sulipau",
+		"sulipdavau",
+		"sulipsiu",
+		"sulipčiau",
+		"sulimpi",
+		"sulipai",
+		"sulipdavai",
+		"sulipsi",
+		"suliptum",
+		"suliptumei",
+		"sulimpa",
+		"sulipo",
+		"sulipdavo",
+		"sulips",
+		"suliptų",
+		"sulimpame",
+		"sulimpam",
+		"sulipome",
+		"sulipom",
+		"sulipdavome",
+		"sulipdavom",
+		"sulipsime",
+		"sulipsim",
+		"suliptumėme",
+		"suliptumėm",
+		"suliptume",
+		"sulimpate",
+		"sulimpat",
+		"sulipote",
+		"sulipot",
+		"sulipdavote",
+		"sulipdavot",
+		"sulipsite",
+		"sulipsit",
+		"suliptumėte",
+		"suliptumėt",
+		"sulipk",
+		"sulipki",
+		"sulipkime",
+		"sulipkim",
+		"sulipkite",
+		"sulipkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sulìpk, sulìpki",
 					"secondPlural": "sulìpkite, sulìpkit",
 					"firstPlural": "sulìpkime, sulìpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sulimpu",
+					"secondSingular": "sulimpi",
+					"thirdSingular": "sulimpa",
+					"firstPlural": "sulimpame, sulimpam",
+					"secondPlural": "sulimpate, sulimpat",
+					"thirdPlural": "sulimpa"
+				},
+				"past": {
+					"firstSingular": "sulipau",
+					"secondSingular": "sulipai",
+					"thirdSingular": "sulipo",
+					"firstPlural": "sulipome, sulipom",
+					"secondPlural": "sulipote, sulipot",
+					"thirdPlural": "sulipo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sulipdavau",
+					"secondSingular": "sulipdavai",
+					"thirdSingular": "sulipdavo",
+					"firstPlural": "sulipdavome, sulipdavom",
+					"secondPlural": "sulipdavote, sulipdavot",
+					"thirdPlural": "sulipdavo"
+				},
+				"future": {
+					"firstSingular": "sulipsiu",
+					"secondSingular": "sulipsi",
+					"thirdSingular": "sulips",
+					"firstPlural": "sulipsime, sulipsim",
+					"secondPlural": "sulipsite, sulipsit",
+					"thirdPlural": "sulips"
+				},
+				"conditional": {
+					"firstSingular": "sulipčiau",
+					"secondSingular": "suliptum, suliptumei",
+					"thirdSingular": "suliptų",
+					"firstPlural": "suliptumėme, suliptumėm, suliptume",
+					"secondPlural": "suliptumėte, suliptumėt",
+					"thirdPlural": "suliptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sulipk, sulipki",
+					"secondPlural": "sulipkite, sulipkit",
+					"firstPlural": "sulipkime, sulipkim"
 				}
 			}
 		}

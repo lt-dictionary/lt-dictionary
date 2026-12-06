@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "pil̃kas",
 	"plain": "pilkas",
+	"stressedForms": [
+		"pil̃kas"
+	],
+	"plainForms": [
+		"pilkas",
+		"pilki",
+		"pilka",
+		"pilkos",
+		"pilko",
+		"pilkų",
+		"pilkam",
+		"pilkiems",
+		"pilkai",
+		"pilkoms",
+		"pilką",
+		"pilkus",
+		"pilku",
+		"pilkais",
+		"pilkomis",
+		"pilkame",
+		"pilkuose",
+		"pilkoje",
+		"pilkose",
+		"pilkasis",
+		"pilkieji",
+		"pilkoji",
+		"pilkosios",
+		"pilkojo",
+		"pilkųjų",
+		"pilkajam",
+		"pilkiesiems",
+		"pilkajai",
+		"pilkosioms",
+		"pilkąjį",
+		"pilkuosius",
+		"pilkąją",
+		"pilkąsias",
+		"pilkuoju",
+		"pilkaisiais",
+		"pilkąja",
+		"pilkosiomis",
+		"pilkajame",
+		"pilkuosiuose",
+		"pilkojoje",
+		"pilkosiose",
+		"pilkesnis",
+		"pilkesni",
+		"pilkesnė",
+		"pilkesnės",
+		"pilkesnio",
+		"pilkesnių",
+		"pilkesniam",
+		"pilkesniems",
+		"pilkesnei",
+		"pilkesnėms",
+		"pilkesnį",
+		"pilkesnius",
+		"pilkesnę",
+		"pilkesnes",
+		"pilkesniu",
+		"pilkesniais",
+		"pilkesne",
+		"pilkesnėmis",
+		"pilkesniame",
+		"pilkesniuose",
+		"pilkesnėje",
+		"pilkesnėse",
+		"pilkiausias",
+		"pilkiausi",
+		"pilkiausia",
+		"pilkiausios",
+		"pilkiausio",
+		"pilkiausių",
+		"pilkiausiam",
+		"pilkiausiems",
+		"pilkiausiai",
+		"pilkiausioms",
+		"pilkiausią",
+		"pilkiausius",
+		"pilkiausiu",
+		"pilkiausiais",
+		"pilkiausiomis",
+		"pilkiausiame",
+		"pilkiausiuose",
+		"pilkiausioje",
+		"pilkiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "pilkiáusiomis",
 					"locative": "pilkiáusiose",
 					"vocative": "pilkiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pilkas",
+					"genitive": "pilko",
+					"dative": "pilkam",
+					"accusative": "pilką",
+					"instrumental": "pilku",
+					"locative": "pilkame",
+					"vocative": "pilkas"
+				},
+				"masculine.plural": {
+					"nominative": "pilki",
+					"genitive": "pilkų",
+					"dative": "pilkiems",
+					"accusative": "pilkus",
+					"instrumental": "pilkais",
+					"locative": "pilkuose",
+					"vocative": "pilki"
+				},
+				"feminine.singular": {
+					"nominative": "pilka",
+					"genitive": "pilkos",
+					"dative": "pilkai",
+					"accusative": "pilką",
+					"instrumental": "pilka",
+					"locative": "pilkoje",
+					"vocative": "pilka"
+				},
+				"feminine.plural": {
+					"nominative": "pilkos",
+					"genitive": "pilkų",
+					"dative": "pilkoms",
+					"accusative": "pilkas",
+					"instrumental": "pilkomis",
+					"locative": "pilkose",
+					"vocative": "pilkos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pilkasis",
+					"genitive": "pilkojo",
+					"dative": "pilkajam",
+					"accusative": "pilkąjį",
+					"instrumental": "pilkuoju",
+					"locative": "pilkajame",
+					"vocative": "pilkasis"
+				},
+				"masculine.plural": {
+					"nominative": "pilkieji",
+					"genitive": "pilkųjų",
+					"dative": "pilkiesiems",
+					"accusative": "pilkuosius",
+					"instrumental": "pilkaisiais",
+					"locative": "pilkuosiuose",
+					"vocative": "pilkieji"
+				},
+				"feminine.singular": {
+					"nominative": "pilkoji",
+					"genitive": "pilkosios",
+					"dative": "pilkajai",
+					"accusative": "pilkąją",
+					"instrumental": "pilkąja",
+					"locative": "pilkojoje",
+					"vocative": "pilkoji"
+				},
+				"feminine.plural": {
+					"nominative": "pilkosios",
+					"genitive": "pilkųjų",
+					"dative": "pilkosioms",
+					"accusative": "pilkąsias",
+					"instrumental": "pilkosiomis",
+					"locative": "pilkosiose",
+					"vocative": "pilkosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pilkesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pilkesnis",
+					"genitive": "pilkesnio",
+					"dative": "pilkesniam",
+					"accusative": "pilkesnį",
+					"instrumental": "pilkesniu",
+					"locative": "pilkesniame",
+					"vocative": "pilkesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pilkesni",
+					"genitive": "pilkesnių",
+					"dative": "pilkesniems",
+					"accusative": "pilkesnius",
+					"instrumental": "pilkesniais",
+					"locative": "pilkesniuose",
+					"vocative": "pilkesni"
+				},
+				"feminine.singular": {
+					"nominative": "pilkesnė",
+					"genitive": "pilkesnės",
+					"dative": "pilkesnei",
+					"accusative": "pilkesnę",
+					"instrumental": "pilkesne",
+					"locative": "pilkesnėje",
+					"vocative": "pilkesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pilkesnės",
+					"genitive": "pilkesnių",
+					"dative": "pilkesnėms",
+					"accusative": "pilkesnes",
+					"instrumental": "pilkesnėmis",
+					"locative": "pilkesnėse",
+					"vocative": "pilkesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pilkiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pilkiausias",
+					"genitive": "pilkiausio",
+					"dative": "pilkiausiam",
+					"accusative": "pilkiausią",
+					"instrumental": "pilkiausiu",
+					"locative": "pilkiausiame",
+					"vocative": "pilkiausias"
+				},
+				"masculine.plural": {
+					"nominative": "pilkiausi",
+					"genitive": "pilkiausių",
+					"dative": "pilkiausiems",
+					"accusative": "pilkiausius",
+					"instrumental": "pilkiausiais",
+					"locative": "pilkiausiuose",
+					"vocative": "pilkiausi"
+				},
+				"feminine.singular": {
+					"nominative": "pilkiausia",
+					"genitive": "pilkiausios",
+					"dative": "pilkiausiai",
+					"accusative": "pilkiausią",
+					"instrumental": "pilkiausia",
+					"locative": "pilkiausioje",
+					"vocative": "pilkiausia"
+				},
+				"feminine.plural": {
+					"nominative": "pilkiausios",
+					"genitive": "pilkiausių",
+					"dative": "pilkiausioms",
+					"accusative": "pilkiausias",
+					"instrumental": "pilkiausiomis",
+					"locative": "pilkiausiose",
+					"vocative": "pilkiausios"
 				}
 			}
 		}

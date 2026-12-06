@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "aristokrãtija",
 	"plain": "aristokratija",
+	"stressedForms": [
+		"aristokrãtija"
+	],
+	"plainForms": [
+		"aristokratija",
+		"aristokratijos",
+		"aristokratijų",
+		"aristokratijai",
+		"aristokratijoms",
+		"aristokratiją",
+		"aristokratijas",
+		"aristokratijomis",
+		"aristokratijoje",
+		"aristokratijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "aristokrãtijomis",
 					"locative": "aristokrãtijose",
 					"vocative": "aristokrãtijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aristokratija",
+					"genitive": "aristokratijos",
+					"dative": "aristokratijai",
+					"accusative": "aristokratiją",
+					"instrumental": "aristokratija",
+					"locative": "aristokratijoje",
+					"vocative": "aristokratija"
+				},
+				"plural": {
+					"nominative": "aristokratijos",
+					"genitive": "aristokratijų",
+					"dative": "aristokratijoms",
+					"accusative": "aristokratijas",
+					"instrumental": "aristokratijomis",
+					"locative": "aristokratijose",
+					"vocative": "aristokratijos"
 				}
 			}
 		}

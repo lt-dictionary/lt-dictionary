@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "tupė́ti",
 	"plain": "tupėti",
+	"stressedForms": [
+		"tupė́ti"
+	],
+	"plainForms": [
+		"tupėti",
+		"tupiu",
+		"tupėjau",
+		"tupėdavau",
+		"tupėsiu",
+		"tupėčiau",
+		"tupi",
+		"tupėjai",
+		"tupėdavai",
+		"tupėsi",
+		"tupėtum",
+		"tupėtumei",
+		"tupėjo",
+		"tupėdavo",
+		"tupės",
+		"tupėtų",
+		"tupime",
+		"tupim",
+		"tupėjome",
+		"tupėjom",
+		"tupėdavome",
+		"tupėdavom",
+		"tupėsime",
+		"tupėsim",
+		"tupėtumėme",
+		"tupėtumėm",
+		"tupėtume",
+		"tupite",
+		"tupit",
+		"tupėjote",
+		"tupėjot",
+		"tupėdavote",
+		"tupėdavot",
+		"tupėsite",
+		"tupėsit",
+		"tupėtumėte",
+		"tupėtumėt",
+		"tupėk",
+		"tupėki",
+		"tupėkime",
+		"tupėkim",
+		"tupėkite",
+		"tupėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "tupė́k, tupė́ki",
 					"secondPlural": "tupė́kite, tupė́kit",
 					"firstPlural": "tupė́kime, tupė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tupiu",
+					"secondSingular": "tupi",
+					"thirdSingular": "tupi",
+					"firstPlural": "tupime, tupim",
+					"secondPlural": "tupite, tupit",
+					"thirdPlural": "tupi"
+				},
+				"past": {
+					"firstSingular": "tupėjau",
+					"secondSingular": "tupėjai",
+					"thirdSingular": "tupėjo",
+					"firstPlural": "tupėjome, tupėjom",
+					"secondPlural": "tupėjote, tupėjot",
+					"thirdPlural": "tupėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tupėdavau",
+					"secondSingular": "tupėdavai",
+					"thirdSingular": "tupėdavo",
+					"firstPlural": "tupėdavome, tupėdavom",
+					"secondPlural": "tupėdavote, tupėdavot",
+					"thirdPlural": "tupėdavo"
+				},
+				"future": {
+					"firstSingular": "tupėsiu",
+					"secondSingular": "tupėsi",
+					"thirdSingular": "tupės",
+					"firstPlural": "tupėsime, tupėsim",
+					"secondPlural": "tupėsite, tupėsit",
+					"thirdPlural": "tupės"
+				},
+				"conditional": {
+					"firstSingular": "tupėčiau",
+					"secondSingular": "tupėtum, tupėtumei",
+					"thirdSingular": "tupėtų",
+					"firstPlural": "tupėtumėme, tupėtumėm, tupėtume",
+					"secondPlural": "tupėtumėte, tupėtumėt",
+					"thirdPlural": "tupėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tupėk, tupėki",
+					"secondPlural": "tupėkite, tupėkit",
+					"firstPlural": "tupėkime, tupėkim"
 				}
 			}
 		}

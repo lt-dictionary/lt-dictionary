@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "báltas",
 	"plain": "baltas",
+	"stressedForms": [
+		"báltas"
+	],
+	"plainForms": [
+		"baltas",
+		"balti",
+		"balta",
+		"baltos",
+		"balto",
+		"baltų",
+		"baltam",
+		"baltiems",
+		"baltai",
+		"baltoms",
+		"baltą",
+		"baltus",
+		"baltu",
+		"baltais",
+		"baltomis",
+		"baltame",
+		"baltuose",
+		"baltoje",
+		"baltose",
+		"baltasis",
+		"baltieji",
+		"baltoji",
+		"baltosios",
+		"baltojo",
+		"baltųjų",
+		"baltajam",
+		"baltiesiems",
+		"baltajai",
+		"baltosioms",
+		"baltąjį",
+		"baltuosius",
+		"baltąją",
+		"baltąsias",
+		"baltuoju",
+		"baltaisiais",
+		"baltąja",
+		"baltosiomis",
+		"baltajame",
+		"baltuosiuose",
+		"baltojoje",
+		"baltosiose",
+		"baltesnis",
+		"baltesni",
+		"baltesnė",
+		"baltesnės",
+		"baltesnio",
+		"baltesnių",
+		"baltesniam",
+		"baltesniems",
+		"baltesnei",
+		"baltesnėms",
+		"baltesnį",
+		"baltesnius",
+		"baltesnę",
+		"baltesnes",
+		"baltesniu",
+		"baltesniais",
+		"baltesne",
+		"baltesnėmis",
+		"baltesniame",
+		"baltesniuose",
+		"baltesnėje",
+		"baltesnėse",
+		"balčiausias",
+		"balčiausi",
+		"balčiausia",
+		"balčiausios",
+		"balčiausio",
+		"balčiausių",
+		"balčiausiam",
+		"balčiausiems",
+		"balčiausiai",
+		"balčiausioms",
+		"balčiausią",
+		"balčiausius",
+		"balčiausiu",
+		"balčiausiais",
+		"balčiausiomis",
+		"balčiausiame",
+		"balčiausiuose",
+		"balčiausioje",
+		"balčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "balčiáusiomis",
 					"locative": "balčiáusiose",
 					"vocative": "balčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baltas",
+					"genitive": "balto",
+					"dative": "baltam",
+					"accusative": "baltą",
+					"instrumental": "baltu",
+					"locative": "baltame",
+					"vocative": "baltas"
+				},
+				"masculine.plural": {
+					"nominative": "balti",
+					"genitive": "baltų",
+					"dative": "baltiems",
+					"accusative": "baltus",
+					"instrumental": "baltais",
+					"locative": "baltuose",
+					"vocative": "balti"
+				},
+				"feminine.singular": {
+					"nominative": "balta",
+					"genitive": "baltos",
+					"dative": "baltai",
+					"accusative": "baltą",
+					"instrumental": "balta",
+					"locative": "baltoje",
+					"vocative": "balta"
+				},
+				"feminine.plural": {
+					"nominative": "baltos",
+					"genitive": "baltų",
+					"dative": "baltoms",
+					"accusative": "baltas",
+					"instrumental": "baltomis",
+					"locative": "baltose",
+					"vocative": "baltos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baltasis",
+					"genitive": "baltojo",
+					"dative": "baltajam",
+					"accusative": "baltąjį",
+					"instrumental": "baltuoju",
+					"locative": "baltajame",
+					"vocative": "baltasis"
+				},
+				"masculine.plural": {
+					"nominative": "baltieji",
+					"genitive": "baltųjų",
+					"dative": "baltiesiems",
+					"accusative": "baltuosius",
+					"instrumental": "baltaisiais",
+					"locative": "baltuosiuose",
+					"vocative": "baltieji"
+				},
+				"feminine.singular": {
+					"nominative": "baltoji",
+					"genitive": "baltosios",
+					"dative": "baltajai",
+					"accusative": "baltąją",
+					"instrumental": "baltąja",
+					"locative": "baltojoje",
+					"vocative": "baltoji"
+				},
+				"feminine.plural": {
+					"nominative": "baltosios",
+					"genitive": "baltųjų",
+					"dative": "baltosioms",
+					"accusative": "baltąsias",
+					"instrumental": "baltosiomis",
+					"locative": "baltosiose",
+					"vocative": "baltosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "baltesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baltesnis",
+					"genitive": "baltesnio",
+					"dative": "baltesniam",
+					"accusative": "baltesnį",
+					"instrumental": "baltesniu",
+					"locative": "baltesniame",
+					"vocative": "baltesnis"
+				},
+				"masculine.plural": {
+					"nominative": "baltesni",
+					"genitive": "baltesnių",
+					"dative": "baltesniems",
+					"accusative": "baltesnius",
+					"instrumental": "baltesniais",
+					"locative": "baltesniuose",
+					"vocative": "baltesni"
+				},
+				"feminine.singular": {
+					"nominative": "baltesnė",
+					"genitive": "baltesnės",
+					"dative": "baltesnei",
+					"accusative": "baltesnę",
+					"instrumental": "baltesne",
+					"locative": "baltesnėje",
+					"vocative": "baltesnė"
+				},
+				"feminine.plural": {
+					"nominative": "baltesnės",
+					"genitive": "baltesnių",
+					"dative": "baltesnėms",
+					"accusative": "baltesnes",
+					"instrumental": "baltesnėmis",
+					"locative": "baltesnėse",
+					"vocative": "baltesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "balčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "balčiausias",
+					"genitive": "balčiausio",
+					"dative": "balčiausiam",
+					"accusative": "balčiausią",
+					"instrumental": "balčiausiu",
+					"locative": "balčiausiame",
+					"vocative": "balčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "balčiausi",
+					"genitive": "balčiausių",
+					"dative": "balčiausiems",
+					"accusative": "balčiausius",
+					"instrumental": "balčiausiais",
+					"locative": "balčiausiuose",
+					"vocative": "balčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "balčiausia",
+					"genitive": "balčiausios",
+					"dative": "balčiausiai",
+					"accusative": "balčiausią",
+					"instrumental": "balčiausia",
+					"locative": "balčiausioje",
+					"vocative": "balčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "balčiausios",
+					"genitive": "balčiausių",
+					"dative": "balčiausioms",
+					"accusative": "balčiausias",
+					"instrumental": "balčiausiomis",
+					"locative": "balčiausiose",
+					"vocative": "balčiausios"
 				}
 			}
 		}

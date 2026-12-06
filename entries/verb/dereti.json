@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "derė́ti",
 	"plain": "derėti",
+	"stressedForms": [
+		"derė́ti"
+	],
+	"plainForms": [
+		"derėti",
+		"deru",
+		"derėjau",
+		"derėdavau",
+		"derėsiu",
+		"derėčiau",
+		"deri",
+		"derėjai",
+		"derėdavai",
+		"derėsi",
+		"derėtum",
+		"derėtumei",
+		"dera",
+		"derėjo",
+		"derėdavo",
+		"derės",
+		"derėtų",
+		"derame",
+		"deram",
+		"derėjome",
+		"derėjom",
+		"derėdavome",
+		"derėdavom",
+		"derėsime",
+		"derėsim",
+		"derėtumėme",
+		"derėtumėm",
+		"derėtume",
+		"derate",
+		"derat",
+		"derėjote",
+		"derėjot",
+		"derėdavote",
+		"derėdavot",
+		"derėsite",
+		"derėsit",
+		"derėtumėte",
+		"derėtumėt",
+		"derėk",
+		"derėki",
+		"derėkime",
+		"derėkim",
+		"derėkite",
+		"derėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "derė́k, derė́ki",
 					"secondPlural": "derė́kite, derė́kit",
 					"firstPlural": "derė́kime, derė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "deru",
+					"secondSingular": "deri",
+					"thirdSingular": "dera",
+					"firstPlural": "derame, deram",
+					"secondPlural": "derate, derat",
+					"thirdPlural": "dera"
+				},
+				"past": {
+					"firstSingular": "derėjau",
+					"secondSingular": "derėjai",
+					"thirdSingular": "derėjo",
+					"firstPlural": "derėjome, derėjom",
+					"secondPlural": "derėjote, derėjot",
+					"thirdPlural": "derėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "derėdavau",
+					"secondSingular": "derėdavai",
+					"thirdSingular": "derėdavo",
+					"firstPlural": "derėdavome, derėdavom",
+					"secondPlural": "derėdavote, derėdavot",
+					"thirdPlural": "derėdavo"
+				},
+				"future": {
+					"firstSingular": "derėsiu",
+					"secondSingular": "derėsi",
+					"thirdSingular": "derės",
+					"firstPlural": "derėsime, derėsim",
+					"secondPlural": "derėsite, derėsit",
+					"thirdPlural": "derės"
+				},
+				"conditional": {
+					"firstSingular": "derėčiau",
+					"secondSingular": "derėtum, derėtumei",
+					"thirdSingular": "derėtų",
+					"firstPlural": "derėtumėme, derėtumėm, derėtume",
+					"secondPlural": "derėtumėte, derėtumėt",
+					"thirdPlural": "derėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "derėk, derėki",
+					"secondPlural": "derėkite, derėkit",
+					"firstPlural": "derėkime, derėkim"
 				}
 			}
 		}

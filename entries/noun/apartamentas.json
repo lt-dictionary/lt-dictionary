@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "apartameñtas",
 	"plain": "apartamentas",
+	"stressedForms": [
+		"apartameñtas"
+	],
+	"plainForms": [
+		"apartamentas",
+		"apartamentai",
+		"apartamento",
+		"apartamentų",
+		"apartamentui",
+		"apartamentams",
+		"apartamentą",
+		"apartamentus",
+		"apartamentu",
+		"apartamentais",
+		"apartamente",
+		"apartamentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apartameñtais",
 					"locative": "apartameñtuose",
 					"vocative": "apartameñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apartamentas",
+					"genitive": "apartamento",
+					"dative": "apartamentui",
+					"accusative": "apartamentą",
+					"instrumental": "apartamentu",
+					"locative": "apartamente",
+					"vocative": "apartamente"
+				},
+				"plural": {
+					"nominative": "apartamentai",
+					"genitive": "apartamentų",
+					"dative": "apartamentams",
+					"accusative": "apartamentus",
+					"instrumental": "apartamentais",
+					"locative": "apartamentuose",
+					"vocative": "apartamentai"
 				}
 			}
 		}

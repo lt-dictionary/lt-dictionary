@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dìskininkas",
 	"plain": "diskininkas",
+	"stressedForms": [
+		"dìskininkas"
+	],
+	"plainForms": [
+		"diskininkas",
+		"diskininkai",
+		"diskininko",
+		"diskininkų",
+		"diskininkui",
+		"diskininkams",
+		"diskininką",
+		"diskininkus",
+		"diskininku",
+		"diskininkais",
+		"diskininke",
+		"diskininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dìskininkais",
 					"locative": "dìskininkuose",
 					"vocative": "dìskininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "diskininkas",
+					"genitive": "diskininko",
+					"dative": "diskininkui",
+					"accusative": "diskininką",
+					"instrumental": "diskininku",
+					"locative": "diskininke",
+					"vocative": "diskininke"
+				},
+				"plural": {
+					"nominative": "diskininkai",
+					"genitive": "diskininkų",
+					"dative": "diskininkams",
+					"accusative": "diskininkus",
+					"instrumental": "diskininkais",
+					"locative": "diskininkuose",
+					"vocative": "diskininkai"
 				}
 			}
 		}

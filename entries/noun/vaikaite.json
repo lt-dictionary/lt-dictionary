@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vaikáitė",
 	"plain": "vaikaitė",
+	"stressedForms": [
+		"vaikáitė"
+	],
+	"plainForms": [
+		"vaikaitė",
+		"vaikaitės",
+		"vaikaičių",
+		"vaikaitei",
+		"vaikaitėms",
+		"vaikaitę",
+		"vaikaites",
+		"vaikaite",
+		"vaikaitėmis",
+		"vaikaitėje",
+		"vaikaitėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vaikáitėmis",
 					"locative": "vaikáitėse",
 					"vocative": "vaikáitės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaikaitė",
+					"genitive": "vaikaitės",
+					"dative": "vaikaitei",
+					"accusative": "vaikaitę",
+					"instrumental": "vaikaite",
+					"locative": "vaikaitėje",
+					"vocative": "vaikaite"
+				},
+				"plural": {
+					"nominative": "vaikaitės",
+					"genitive": "vaikaičių",
+					"dative": "vaikaitėms",
+					"accusative": "vaikaites",
+					"instrumental": "vaikaitėmis",
+					"locative": "vaikaitėse",
+					"vocative": "vaikaitės"
 				}
 			}
 		}

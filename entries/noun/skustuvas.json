@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skustùvas",
 	"plain": "skustuvas",
+	"stressedForms": [
+		"skustùvas"
+	],
+	"plainForms": [
+		"skustuvas",
+		"skustuvai",
+		"skustuvo",
+		"skustuvų",
+		"skustuvui",
+		"skustuvams",
+		"skustuvą",
+		"skustuvus",
+		"skustuvu",
+		"skustuvais",
+		"skustuve",
+		"skustuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skustùvais",
 					"locative": "skustùvuose",
 					"vocative": "skustùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skustuvas",
+					"genitive": "skustuvo",
+					"dative": "skustuvui",
+					"accusative": "skustuvą",
+					"instrumental": "skustuvu",
+					"locative": "skustuve",
+					"vocative": "skustuve"
+				},
+				"plural": {
+					"nominative": "skustuvai",
+					"genitive": "skustuvų",
+					"dative": "skustuvams",
+					"accusative": "skustuvus",
+					"instrumental": "skustuvais",
+					"locative": "skustuvuose",
+					"vocative": "skustuvai"
 				}
 			}
 		}

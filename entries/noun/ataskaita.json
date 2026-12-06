@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãtaskaita",
 	"plain": "ataskaita",
+	"stressedForms": [
+		"ãtaskaita"
+	],
+	"plainForms": [
+		"ataskaita",
+		"ataskaitos",
+		"ataskaitų",
+		"ataskaitai",
+		"ataskaitoms",
+		"ataskaitą",
+		"ataskaitas",
+		"ataskaitomis",
+		"ataskaitoje",
+		"ataskaitose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãtaskaitomis",
 					"locative": "ãtaskaitose",
 					"vocative": "ãtaskaitos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ataskaita",
+					"genitive": "ataskaitos",
+					"dative": "ataskaitai",
+					"accusative": "ataskaitą",
+					"instrumental": "ataskaita",
+					"locative": "ataskaitoje",
+					"vocative": "ataskaita"
+				},
+				"plural": {
+					"nominative": "ataskaitos",
+					"genitive": "ataskaitų",
+					"dative": "ataskaitoms",
+					"accusative": "ataskaitas",
+					"instrumental": "ataskaitomis",
+					"locative": "ataskaitose",
+					"vocative": "ataskaitos"
 				}
 			}
 		}

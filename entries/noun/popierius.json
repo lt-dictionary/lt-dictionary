@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "popíerius",
 	"plain": "popierius",
+	"stressedForms": [
+		"popíerius"
+	],
+	"plainForms": [
+		"popierius",
+		"popieriai",
+		"popieriaus",
+		"popierių",
+		"popieriui",
+		"popieriams",
+		"popieriumi",
+		"popieriais",
+		"popieriuje",
+		"popieriuose",
+		"popieriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "popíeriais",
 					"locative": "popíeriuose",
 					"vocative": "popíeriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "popierius",
+					"genitive": "popieriaus",
+					"dative": "popieriui",
+					"accusative": "popierių",
+					"instrumental": "popieriumi",
+					"locative": "popieriuje",
+					"vocative": "popieriau"
+				},
+				"plural": {
+					"nominative": "popieriai",
+					"genitive": "popierių",
+					"dative": "popieriams",
+					"accusative": "popierius",
+					"instrumental": "popieriais",
+					"locative": "popieriuose",
+					"vocative": "popieriai"
 				}
 			}
 		}

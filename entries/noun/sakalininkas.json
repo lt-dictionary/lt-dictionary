@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sãkalininkas",
 	"plain": "sakalininkas",
+	"stressedForms": [
+		"sãkalininkas"
+	],
+	"plainForms": [
+		"sakalininkas",
+		"sakalininkai",
+		"sakalininko",
+		"sakalininkų",
+		"sakalininkui",
+		"sakalininkams",
+		"sakalininką",
+		"sakalininkus",
+		"sakalininku",
+		"sakalininkais",
+		"sakalininke",
+		"sakalininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sãkalininkais",
 					"locative": "sãkalininkuose",
 					"vocative": "sãkalininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sakalininkas",
+					"genitive": "sakalininko",
+					"dative": "sakalininkui",
+					"accusative": "sakalininką",
+					"instrumental": "sakalininku",
+					"locative": "sakalininke",
+					"vocative": "sakalininke"
+				},
+				"plural": {
+					"nominative": "sakalininkai",
+					"genitive": "sakalininkų",
+					"dative": "sakalininkams",
+					"accusative": "sakalininkus",
+					"instrumental": "sakalininkais",
+					"locative": "sakalininkuose",
+					"vocative": "sakalininkai"
 				}
 			}
 		}

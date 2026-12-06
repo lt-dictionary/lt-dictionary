@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "raumuõ",
 	"plain": "raumuo",
+	"stressedForms": [
+		"raumuõ"
+	],
+	"plainForms": [
+		"raumuo",
+		"raumenys",
+		"raumens",
+		"raumenų",
+		"raumeniui",
+		"raumenims",
+		"raumenį",
+		"raumenis",
+		"raumeniu",
+		"raumenimis",
+		"raumenyje",
+		"raumenyse",
+		"raumenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "raumenimìs",
 					"locative": "raumenysè",
 					"vocative": "raũmenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "raumuo",
+					"genitive": "raumens",
+					"dative": "raumeniui",
+					"accusative": "raumenį",
+					"instrumental": "raumeniu",
+					"locative": "raumenyje",
+					"vocative": "raumenie"
+				},
+				"plural": {
+					"nominative": "raumenys",
+					"genitive": "raumenų",
+					"dative": "raumenims",
+					"accusative": "raumenis",
+					"instrumental": "raumenimis",
+					"locative": "raumenyse",
+					"vocative": "raumenys"
 				}
 			}
 		}

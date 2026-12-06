@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laivýnas",
 	"plain": "laivynas",
+	"stressedForms": [
+		"laivýnas"
+	],
+	"plainForms": [
+		"laivynas",
+		"laivynai",
+		"laivyno",
+		"laivynų",
+		"laivynui",
+		"laivynams",
+		"laivyną",
+		"laivynus",
+		"laivynu",
+		"laivynais",
+		"laivyne",
+		"laivynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laivýnais",
 					"locative": "laivýnuose",
 					"vocative": "laivýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laivynas",
+					"genitive": "laivyno",
+					"dative": "laivynui",
+					"accusative": "laivyną",
+					"instrumental": "laivynu",
+					"locative": "laivyne",
+					"vocative": "laivyne"
+				},
+				"plural": {
+					"nominative": "laivynai",
+					"genitive": "laivynų",
+					"dative": "laivynams",
+					"accusative": "laivynus",
+					"instrumental": "laivynais",
+					"locative": "laivynuose",
+					"vocative": "laivynai"
 				}
 			}
 		}

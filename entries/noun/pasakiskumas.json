@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pasakiškùmas",
 	"plain": "pasakiškumas",
+	"stressedForms": [
+		"pasakiškùmas"
+	],
+	"plainForms": [
+		"pasakiškumas",
+		"pasakiškumai",
+		"pasakiškumo",
+		"pasakiškumų",
+		"pasakiškumui",
+		"pasakiškumams",
+		"pasakiškumą",
+		"pasakiškumus",
+		"pasakiškumu",
+		"pasakiškumais",
+		"pasakiškume",
+		"pasakiškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pasakiškùmais",
 					"locative": "pasakiškùmuose",
 					"vocative": "pasakiškùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pasakiškumas",
+					"genitive": "pasakiškumo",
+					"dative": "pasakiškumui",
+					"accusative": "pasakiškumą",
+					"instrumental": "pasakiškumu",
+					"locative": "pasakiškume",
+					"vocative": "pasakiškume"
+				},
+				"plural": {
+					"nominative": "pasakiškumai",
+					"genitive": "pasakiškumų",
+					"dative": "pasakiškumams",
+					"accusative": "pasakiškumus",
+					"instrumental": "pasakiškumais",
+					"locative": "pasakiškumuose",
+					"vocative": "pasakiškumai"
 				}
 			}
 		}

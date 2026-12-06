@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "analògija",
 	"plain": "analogija",
+	"stressedForms": [
+		"analògija"
+	],
+	"plainForms": [
+		"analogija",
+		"analogijos",
+		"analogijų",
+		"analogijai",
+		"analogijoms",
+		"analogiją",
+		"analogijas",
+		"analogijomis",
+		"analogijoje",
+		"analogijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "analògijomis",
 					"locative": "analògijose",
 					"vocative": "analògijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "analogija",
+					"genitive": "analogijos",
+					"dative": "analogijai",
+					"accusative": "analogiją",
+					"instrumental": "analogija",
+					"locative": "analogijoje",
+					"vocative": "analogija"
+				},
+				"plural": {
+					"nominative": "analogijos",
+					"genitive": "analogijų",
+					"dative": "analogijoms",
+					"accusative": "analogijas",
+					"instrumental": "analogijomis",
+					"locative": "analogijose",
+					"vocative": "analogijos"
 				}
 			}
 		}

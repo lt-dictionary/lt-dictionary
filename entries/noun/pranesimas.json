@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pranešìmas",
 	"plain": "pranešimas",
+	"stressedForms": [
+		"pranešìmas"
+	],
+	"plainForms": [
+		"pranešimas",
+		"pranešimai",
+		"pranešimo",
+		"pranešimų",
+		"pranešimui",
+		"pranešimams",
+		"pranešimą",
+		"pranešimus",
+		"pranešimu",
+		"pranešimais",
+		"pranešime",
+		"pranešimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pranešìmais",
 					"locative": "pranešìmuose",
 					"vocative": "pranešìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pranešimas",
+					"genitive": "pranešimo",
+					"dative": "pranešimui",
+					"accusative": "pranešimą",
+					"instrumental": "pranešimu",
+					"locative": "pranešime",
+					"vocative": "pranešime"
+				},
+				"plural": {
+					"nominative": "pranešimai",
+					"genitive": "pranešimų",
+					"dative": "pranešimams",
+					"accusative": "pranešimus",
+					"instrumental": "pranešimais",
+					"locative": "pranešimuose",
+					"vocative": "pranešimai"
 				}
 			}
 		}

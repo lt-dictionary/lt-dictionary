@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kãpas",
 	"plain": "kapas",
+	"stressedForms": [
+		"kãpas"
+	],
+	"plainForms": [
+		"kapas",
+		"kapai",
+		"kapo",
+		"kapų",
+		"kapui",
+		"kapams",
+		"kapą",
+		"kapus",
+		"kapu",
+		"kapais",
+		"kape",
+		"kapuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kapaĩs",
 					"locative": "kapuosè",
 					"vocative": "kapaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kapas",
+					"genitive": "kapo",
+					"dative": "kapui",
+					"accusative": "kapą",
+					"instrumental": "kapu",
+					"locative": "kape",
+					"vocative": "kape"
+				},
+				"plural": {
+					"nominative": "kapai",
+					"genitive": "kapų",
+					"dative": "kapams",
+					"accusative": "kapus",
+					"instrumental": "kapais",
+					"locative": "kapuose",
+					"vocative": "kapai"
 				}
 			}
 		}

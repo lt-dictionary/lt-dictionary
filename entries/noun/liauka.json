@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "liaukà",
 	"plain": "liauka",
+	"stressedForms": [
+		"liaukà"
+	],
+	"plainForms": [
+		"liauka",
+		"liaukos",
+		"liaukų",
+		"liaukai",
+		"liaukoms",
+		"liauką",
+		"liaukas",
+		"liaukomis",
+		"liaukoje",
+		"liaukose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "liaukomìs",
 					"locative": "liaukosè",
 					"vocative": "liaũkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liauka",
+					"genitive": "liaukos",
+					"dative": "liaukai",
+					"accusative": "liauką",
+					"instrumental": "liauka",
+					"locative": "liaukoje",
+					"vocative": "liauka"
+				},
+				"plural": {
+					"nominative": "liaukos",
+					"genitive": "liaukų",
+					"dative": "liaukoms",
+					"accusative": "liaukas",
+					"instrumental": "liaukomis",
+					"locative": "liaukose",
+					"vocative": "liaukos"
 				}
 			}
 		}

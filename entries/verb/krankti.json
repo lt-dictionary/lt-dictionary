@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "krañkti",
 	"plain": "krankti",
+	"stressedForms": [
+		"krañkti"
+	],
+	"plainForms": [
+		"krankti",
+		"krankiu",
+		"krankiau",
+		"krankdavau",
+		"kranksiu",
+		"krankčiau",
+		"kranki",
+		"krankei",
+		"krankdavai",
+		"kranksi",
+		"kranktum",
+		"kranktumei",
+		"krankia",
+		"krankė",
+		"krankdavo",
+		"kranks",
+		"kranktų",
+		"krankiame",
+		"krankiam",
+		"krankėme",
+		"krankėm",
+		"krankdavome",
+		"krankdavom",
+		"kranksime",
+		"kranksim",
+		"kranktumėme",
+		"kranktumėm",
+		"kranktume",
+		"krankiate",
+		"krankiat",
+		"krankėte",
+		"krankėt",
+		"krankdavote",
+		"krankdavot",
+		"kranksite",
+		"kranksit",
+		"kranktumėte",
+		"kranktumėt",
+		"krank",
+		"krankime",
+		"krankim",
+		"krankite",
+		"krankit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "krañk, krañki",
 					"secondPlural": "krañkite, krañkit",
 					"firstPlural": "krañkime, krañkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krankiu",
+					"secondSingular": "kranki",
+					"thirdSingular": "krankia",
+					"firstPlural": "krankiame, krankiam",
+					"secondPlural": "krankiate, krankiat",
+					"thirdPlural": "krankia"
+				},
+				"past": {
+					"firstSingular": "krankiau",
+					"secondSingular": "krankei",
+					"thirdSingular": "krankė",
+					"firstPlural": "krankėme, krankėm",
+					"secondPlural": "krankėte, krankėt",
+					"thirdPlural": "krankė"
+				},
+				"pastFrequent": {
+					"firstSingular": "krankdavau",
+					"secondSingular": "krankdavai",
+					"thirdSingular": "krankdavo",
+					"firstPlural": "krankdavome, krankdavom",
+					"secondPlural": "krankdavote, krankdavot",
+					"thirdPlural": "krankdavo"
+				},
+				"future": {
+					"firstSingular": "kranksiu",
+					"secondSingular": "kranksi",
+					"thirdSingular": "kranks",
+					"firstPlural": "kranksime, kranksim",
+					"secondPlural": "kranksite, kranksit",
+					"thirdPlural": "kranks"
+				},
+				"conditional": {
+					"firstSingular": "krankčiau",
+					"secondSingular": "kranktum, kranktumei",
+					"thirdSingular": "kranktų",
+					"firstPlural": "kranktumėme, kranktumėm, kranktume",
+					"secondPlural": "kranktumėte, kranktumėt",
+					"thirdPlural": "kranktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krank, kranki",
+					"secondPlural": "krankite, krankit",
+					"firstPlural": "krankime, krankim"
 				}
 			}
 		}

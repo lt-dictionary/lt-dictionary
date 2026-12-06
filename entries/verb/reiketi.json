@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "reikė́ti",
 	"plain": "reikėti",
+	"stressedForms": [
+		"reikė́ti"
+	],
+	"plainForms": [
+		"reikėti",
+		"reikiu",
+		"reikėjau",
+		"reikėdavau",
+		"reikėsiu",
+		"reikėčiau",
+		"reiki",
+		"reikėjai",
+		"reikėdavai",
+		"reikėsi",
+		"reikėtum",
+		"reikėtumei",
+		"reikia",
+		"reikėjo",
+		"reikėdavo",
+		"reikės",
+		"reikėtų",
+		"reikiame",
+		"reikiam",
+		"reikėjome",
+		"reikėjom",
+		"reikėdavome",
+		"reikėdavom",
+		"reikėsime",
+		"reikėsim",
+		"reikėtumėme",
+		"reikėtumėm",
+		"reikėtume",
+		"reikiate",
+		"reikiat",
+		"reikėjote",
+		"reikėjot",
+		"reikėdavote",
+		"reikėdavot",
+		"reikėsite",
+		"reikėsit",
+		"reikėtumėte",
+		"reikėtumėt",
+		"reikėk",
+		"reikėki",
+		"reikėkime",
+		"reikėkim",
+		"reikėkite",
+		"reikėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "reikė́k, reikė́ki",
 					"secondPlural": "reikė́kite, reikė́kit",
 					"firstPlural": "reikė́kime, reikė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "reikiu",
+					"secondSingular": "reiki",
+					"thirdSingular": "reikia",
+					"firstPlural": "reikiame, reikiam",
+					"secondPlural": "reikiate, reikiat",
+					"thirdPlural": "reikia"
+				},
+				"past": {
+					"firstSingular": "reikėjau",
+					"secondSingular": "reikėjai",
+					"thirdSingular": "reikėjo",
+					"firstPlural": "reikėjome, reikėjom",
+					"secondPlural": "reikėjote, reikėjot",
+					"thirdPlural": "reikėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "reikėdavau",
+					"secondSingular": "reikėdavai",
+					"thirdSingular": "reikėdavo",
+					"firstPlural": "reikėdavome, reikėdavom",
+					"secondPlural": "reikėdavote, reikėdavot",
+					"thirdPlural": "reikėdavo"
+				},
+				"future": {
+					"firstSingular": "reikėsiu",
+					"secondSingular": "reikėsi",
+					"thirdSingular": "reikės",
+					"firstPlural": "reikėsime, reikėsim",
+					"secondPlural": "reikėsite, reikėsit",
+					"thirdPlural": "reikės"
+				},
+				"conditional": {
+					"firstSingular": "reikėčiau",
+					"secondSingular": "reikėtum, reikėtumei",
+					"thirdSingular": "reikėtų",
+					"firstPlural": "reikėtumėme, reikėtumėm, reikėtume",
+					"secondPlural": "reikėtumėte, reikėtumėt",
+					"thirdPlural": "reikėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "reikėk, reikėki",
+					"secondPlural": "reikėkite, reikėkit",
+					"firstPlural": "reikėkime, reikėkim"
 				}
 			}
 		}

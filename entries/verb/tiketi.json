@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "tikė́ti",
 	"plain": "tikėti",
+	"stressedForms": [
+		"tikė́ti"
+	],
+	"plainForms": [
+		"tikėti",
+		"tikiu",
+		"tikėjau",
+		"tikėdavau",
+		"tikėsiu",
+		"tikėčiau",
+		"tiki",
+		"tikėjai",
+		"tikėdavai",
+		"tikėsi",
+		"tikėtum",
+		"tikėtumei",
+		"tikėjo",
+		"tikėdavo",
+		"tikės",
+		"tikėtų",
+		"tikime",
+		"tikim",
+		"tikėjome",
+		"tikėjom",
+		"tikėdavome",
+		"tikėdavom",
+		"tikėsime",
+		"tikėsim",
+		"tikėtumėme",
+		"tikėtumėm",
+		"tikėtume",
+		"tikite",
+		"tikit",
+		"tikėjote",
+		"tikėjot",
+		"tikėdavote",
+		"tikėdavot",
+		"tikėsite",
+		"tikėsit",
+		"tikėtumėte",
+		"tikėtumėt",
+		"tikėk",
+		"tikėki",
+		"tikėkime",
+		"tikėkim",
+		"tikėkite",
+		"tikėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "tikė́k, tikė́ki",
 					"secondPlural": "tikė́kite, tikė́kit",
 					"firstPlural": "tikė́kime, tikė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tikiu",
+					"secondSingular": "tiki",
+					"thirdSingular": "tiki",
+					"firstPlural": "tikime, tikim",
+					"secondPlural": "tikite, tikit",
+					"thirdPlural": "tiki"
+				},
+				"past": {
+					"firstSingular": "tikėjau",
+					"secondSingular": "tikėjai",
+					"thirdSingular": "tikėjo",
+					"firstPlural": "tikėjome, tikėjom",
+					"secondPlural": "tikėjote, tikėjot",
+					"thirdPlural": "tikėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tikėdavau",
+					"secondSingular": "tikėdavai",
+					"thirdSingular": "tikėdavo",
+					"firstPlural": "tikėdavome, tikėdavom",
+					"secondPlural": "tikėdavote, tikėdavot",
+					"thirdPlural": "tikėdavo"
+				},
+				"future": {
+					"firstSingular": "tikėsiu",
+					"secondSingular": "tikėsi",
+					"thirdSingular": "tikės",
+					"firstPlural": "tikėsime, tikėsim",
+					"secondPlural": "tikėsite, tikėsit",
+					"thirdPlural": "tikės"
+				},
+				"conditional": {
+					"firstSingular": "tikėčiau",
+					"secondSingular": "tikėtum, tikėtumei",
+					"thirdSingular": "tikėtų",
+					"firstPlural": "tikėtumėme, tikėtumėm, tikėtume",
+					"secondPlural": "tikėtumėte, tikėtumėt",
+					"thirdPlural": "tikėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tikėk, tikėki",
+					"secondPlural": "tikėkite, tikėkit",
+					"firstPlural": "tikėkime, tikėkim"
 				}
 			}
 		}

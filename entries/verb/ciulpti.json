@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "čiul̃pti",
 	"plain": "čiulpti",
+	"stressedForms": [
+		"čiul̃pti"
+	],
+	"plainForms": [
+		"čiulpti",
+		"čiulpiu",
+		"čiulpiau",
+		"čiulpdavau",
+		"čiulpsiu",
+		"čiulpčiau",
+		"čiulpi",
+		"čiulpei",
+		"čiulpdavai",
+		"čiulpsi",
+		"čiulptum",
+		"čiulptumei",
+		"čiulpia",
+		"čiulpė",
+		"čiulpdavo",
+		"čiulps",
+		"čiulptų",
+		"čiulpiame",
+		"čiulpiam",
+		"čiulpėme",
+		"čiulpėm",
+		"čiulpdavome",
+		"čiulpdavom",
+		"čiulpsime",
+		"čiulpsim",
+		"čiulptumėme",
+		"čiulptumėm",
+		"čiulptume",
+		"čiulpiate",
+		"čiulpiat",
+		"čiulpėte",
+		"čiulpėt",
+		"čiulpdavote",
+		"čiulpdavot",
+		"čiulpsite",
+		"čiulpsit",
+		"čiulptumėte",
+		"čiulptumėt",
+		"čiulpk",
+		"čiulpki",
+		"čiulpkime",
+		"čiulpkim",
+		"čiulpkite",
+		"čiulpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "čiul̃pk, čiul̃pki",
 					"secondPlural": "čiul̃pkite, čiul̃pkit",
 					"firstPlural": "čiul̃pkime, čiul̃pkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "čiulpiu",
+					"secondSingular": "čiulpi",
+					"thirdSingular": "čiulpia",
+					"firstPlural": "čiulpiame, čiulpiam",
+					"secondPlural": "čiulpiate, čiulpiat",
+					"thirdPlural": "čiulpia"
+				},
+				"past": {
+					"firstSingular": "čiulpiau",
+					"secondSingular": "čiulpei",
+					"thirdSingular": "čiulpė",
+					"firstPlural": "čiulpėme, čiulpėm",
+					"secondPlural": "čiulpėte, čiulpėt",
+					"thirdPlural": "čiulpė"
+				},
+				"pastFrequent": {
+					"firstSingular": "čiulpdavau",
+					"secondSingular": "čiulpdavai",
+					"thirdSingular": "čiulpdavo",
+					"firstPlural": "čiulpdavome, čiulpdavom",
+					"secondPlural": "čiulpdavote, čiulpdavot",
+					"thirdPlural": "čiulpdavo"
+				},
+				"future": {
+					"firstSingular": "čiulpsiu",
+					"secondSingular": "čiulpsi",
+					"thirdSingular": "čiulps",
+					"firstPlural": "čiulpsime, čiulpsim",
+					"secondPlural": "čiulpsite, čiulpsit",
+					"thirdPlural": "čiulps"
+				},
+				"conditional": {
+					"firstSingular": "čiulpčiau",
+					"secondSingular": "čiulptum, čiulptumei",
+					"thirdSingular": "čiulptų",
+					"firstPlural": "čiulptumėme, čiulptumėm, čiulptume",
+					"secondPlural": "čiulptumėte, čiulptumėt",
+					"thirdPlural": "čiulptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "čiulpk, čiulpki",
+					"secondPlural": "čiulpkite, čiulpkit",
+					"firstPlural": "čiulpkime, čiulpkim"
 				}
 			}
 		}

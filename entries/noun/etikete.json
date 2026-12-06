@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "etikètė",
 	"plain": "etiketė",
+	"stressedForms": [
+		"etikètė"
+	],
+	"plainForms": [
+		"etiketė",
+		"etiketės",
+		"etikečių",
+		"etiketei",
+		"etiketėms",
+		"etiketę",
+		"etiketes",
+		"etikete",
+		"etiketėmis",
+		"etiketėje",
+		"etiketėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "etikètėmis",
 					"locative": "etikètėse",
 					"vocative": "etikètės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "etiketė",
+					"genitive": "etiketės",
+					"dative": "etiketei",
+					"accusative": "etiketę",
+					"instrumental": "etikete",
+					"locative": "etiketėje",
+					"vocative": "etikete"
+				},
+				"plural": {
+					"nominative": "etiketės",
+					"genitive": "etikečių",
+					"dative": "etiketėms",
+					"accusative": "etiketes",
+					"instrumental": "etiketėmis",
+					"locative": "etiketėse",
+					"vocative": "etiketės"
 				}
 			}
 		}

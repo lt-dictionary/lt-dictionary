@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sopė́ti",
 	"plain": "sopėti",
+	"stressedForms": [
+		"sopė́ti"
+	],
+	"plainForms": [
+		"sopėti",
+		"sopu",
+		"sopėjau",
+		"sopėdavau",
+		"sopėsiu",
+		"sopėčiau",
+		"sopi",
+		"sopėjai",
+		"sopėdavai",
+		"sopėsi",
+		"sopėtum",
+		"sopėtumei",
+		"sopa",
+		"sopėjo",
+		"sopėdavo",
+		"sopės",
+		"sopėtų",
+		"sopame",
+		"sopam",
+		"sopėjome",
+		"sopėjom",
+		"sopėdavome",
+		"sopėdavom",
+		"sopėsime",
+		"sopėsim",
+		"sopėtumėme",
+		"sopėtumėm",
+		"sopėtume",
+		"sopate",
+		"sopat",
+		"sopėjote",
+		"sopėjot",
+		"sopėdavote",
+		"sopėdavot",
+		"sopėsite",
+		"sopėsit",
+		"sopėtumėte",
+		"sopėtumėt",
+		"sopėk",
+		"sopėki",
+		"sopėkime",
+		"sopėkim",
+		"sopėkite",
+		"sopėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sopė́k, sopė́ki",
 					"secondPlural": "sopė́kite, sopė́kit",
 					"firstPlural": "sopė́kime, sopė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sopu",
+					"secondSingular": "sopi",
+					"thirdSingular": "sopa",
+					"firstPlural": "sopame, sopam",
+					"secondPlural": "sopate, sopat",
+					"thirdPlural": "sopa"
+				},
+				"past": {
+					"firstSingular": "sopėjau",
+					"secondSingular": "sopėjai",
+					"thirdSingular": "sopėjo",
+					"firstPlural": "sopėjome, sopėjom",
+					"secondPlural": "sopėjote, sopėjot",
+					"thirdPlural": "sopėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sopėdavau",
+					"secondSingular": "sopėdavai",
+					"thirdSingular": "sopėdavo",
+					"firstPlural": "sopėdavome, sopėdavom",
+					"secondPlural": "sopėdavote, sopėdavot",
+					"thirdPlural": "sopėdavo"
+				},
+				"future": {
+					"firstSingular": "sopėsiu",
+					"secondSingular": "sopėsi",
+					"thirdSingular": "sopės",
+					"firstPlural": "sopėsime, sopėsim",
+					"secondPlural": "sopėsite, sopėsit",
+					"thirdPlural": "sopės"
+				},
+				"conditional": {
+					"firstSingular": "sopėčiau",
+					"secondSingular": "sopėtum, sopėtumei",
+					"thirdSingular": "sopėtų",
+					"firstPlural": "sopėtumėme, sopėtumėm, sopėtume",
+					"secondPlural": "sopėtumėte, sopėtumėt",
+					"thirdPlural": "sopėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sopėk, sopėki",
+					"secondPlural": "sopėkite, sopėkit",
+					"firstPlural": "sopėkime, sopėkim"
 				}
 			}
 		}

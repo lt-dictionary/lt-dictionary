@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lagamìnas",
 	"plain": "lagaminas",
+	"stressedForms": [
+		"lagamìnas"
+	],
+	"plainForms": [
+		"lagaminas",
+		"lagaminai",
+		"lagamino",
+		"lagaminų",
+		"lagaminui",
+		"lagaminams",
+		"lagaminą",
+		"lagaminus",
+		"lagaminu",
+		"lagaminais",
+		"lagamine",
+		"lagaminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lagamìnais",
 					"locative": "lagamìnuose",
 					"vocative": "lagamìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lagaminas",
+					"genitive": "lagamino",
+					"dative": "lagaminui",
+					"accusative": "lagaminą",
+					"instrumental": "lagaminu",
+					"locative": "lagamine",
+					"vocative": "lagamine"
+				},
+				"plural": {
+					"nominative": "lagaminai",
+					"genitive": "lagaminų",
+					"dative": "lagaminams",
+					"accusative": "lagaminus",
+					"instrumental": "lagaminais",
+					"locative": "lagaminuose",
+					"vocative": "lagaminai"
 				}
 			}
 		}

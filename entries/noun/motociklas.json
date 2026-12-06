@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "motocìklas",
 	"plain": "motociklas",
+	"stressedForms": [
+		"motocìklas"
+	],
+	"plainForms": [
+		"motociklas",
+		"motociklai",
+		"motociklo",
+		"motociklų",
+		"motociklui",
+		"motociklams",
+		"motociklą",
+		"motociklus",
+		"motociklu",
+		"motociklais",
+		"motocikle",
+		"motocikluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "motocìklais",
 					"locative": "motocìkluose",
 					"vocative": "motocìklai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "motociklas",
+					"genitive": "motociklo",
+					"dative": "motociklui",
+					"accusative": "motociklą",
+					"instrumental": "motociklu",
+					"locative": "motocikle",
+					"vocative": "motocikle"
+				},
+				"plural": {
+					"nominative": "motociklai",
+					"genitive": "motociklų",
+					"dative": "motociklams",
+					"accusative": "motociklus",
+					"instrumental": "motociklais",
+					"locative": "motocikluose",
+					"vocative": "motociklai"
 				}
 			}
 		}

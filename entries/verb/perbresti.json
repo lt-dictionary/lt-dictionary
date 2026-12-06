@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "perbrę̃sti",
 	"plain": "perbręsti",
+	"stressedForms": [
+		"perbrę̃sti"
+	],
+	"plainForms": [
+		"perbręsti",
+		"perbręstu",
+		"perbrendau",
+		"perbręsdavau",
+		"perbręsiu",
+		"perbręsčiau",
+		"perbrendai",
+		"perbręsdavai",
+		"perbręsi",
+		"perbręstum",
+		"perbręstumei",
+		"perbręsta",
+		"perbrendo",
+		"perbręsdavo",
+		"perbręs",
+		"perbręstų",
+		"perbręstame",
+		"perbręstam",
+		"perbrendome",
+		"perbrendom",
+		"perbręsdavome",
+		"perbręsdavom",
+		"perbręsime",
+		"perbręsim",
+		"perbręstumėme",
+		"perbręstumėm",
+		"perbręstume",
+		"perbręstate",
+		"perbręstat",
+		"perbrendote",
+		"perbrendot",
+		"perbręsdavote",
+		"perbręsdavot",
+		"perbręsite",
+		"perbręsit",
+		"perbręstumėte",
+		"perbręstumėt",
+		"perbręsk",
+		"perbręski",
+		"perbręskime",
+		"perbręskim",
+		"perbręskite",
+		"perbręskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "perbrę̃sk, perbrę̃ski",
 					"secondPlural": "perbrę̃skite, perbrę̃skit",
 					"firstPlural": "perbrę̃skime, perbrę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perbręstu",
+					"secondSingular": "perbręsti",
+					"thirdSingular": "perbręsta",
+					"firstPlural": "perbręstame, perbręstam",
+					"secondPlural": "perbręstate, perbręstat",
+					"thirdPlural": "perbręsta"
+				},
+				"past": {
+					"firstSingular": "perbrendau",
+					"secondSingular": "perbrendai",
+					"thirdSingular": "perbrendo",
+					"firstPlural": "perbrendome, perbrendom",
+					"secondPlural": "perbrendote, perbrendot",
+					"thirdPlural": "perbrendo"
+				},
+				"pastFrequent": {
+					"firstSingular": "perbręsdavau",
+					"secondSingular": "perbręsdavai",
+					"thirdSingular": "perbręsdavo",
+					"firstPlural": "perbręsdavome, perbręsdavom",
+					"secondPlural": "perbręsdavote, perbręsdavot",
+					"thirdPlural": "perbręsdavo"
+				},
+				"future": {
+					"firstSingular": "perbręsiu",
+					"secondSingular": "perbręsi",
+					"thirdSingular": "perbręs",
+					"firstPlural": "perbręsime, perbręsim",
+					"secondPlural": "perbręsite, perbręsit",
+					"thirdPlural": "perbręs"
+				},
+				"conditional": {
+					"firstSingular": "perbręsčiau",
+					"secondSingular": "perbręstum, perbręstumei",
+					"thirdSingular": "perbręstų",
+					"firstPlural": "perbręstumėme, perbręstumėm, perbręstume",
+					"secondPlural": "perbręstumėte, perbręstumėt",
+					"thirdPlural": "perbręstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perbręsk, perbręski",
+					"secondPlural": "perbręskite, perbręskit",
+					"firstPlural": "perbręskime, perbręskim"
 				}
 			}
 		}

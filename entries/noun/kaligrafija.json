@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kaligrãfija",
 	"plain": "kaligrafija",
+	"stressedForms": [
+		"kaligrãfija"
+	],
+	"plainForms": [
+		"kaligrafija",
+		"kaligrafijos",
+		"kaligrafijų",
+		"kaligrafijai",
+		"kaligrafijoms",
+		"kaligrafiją",
+		"kaligrafijas",
+		"kaligrafijomis",
+		"kaligrafijoje",
+		"kaligrafijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kaligrãfijomis",
 					"locative": "kaligrãfijose",
 					"vocative": "kaligrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaligrafija",
+					"genitive": "kaligrafijos",
+					"dative": "kaligrafijai",
+					"accusative": "kaligrafiją",
+					"instrumental": "kaligrafija",
+					"locative": "kaligrafijoje",
+					"vocative": "kaligrafija"
+				},
+				"plural": {
+					"nominative": "kaligrafijos",
+					"genitive": "kaligrafijų",
+					"dative": "kaligrafijoms",
+					"accusative": "kaligrafijas",
+					"instrumental": "kaligrafijomis",
+					"locative": "kaligrafijose",
+					"vocative": "kaligrafijos"
 				}
 			}
 		}

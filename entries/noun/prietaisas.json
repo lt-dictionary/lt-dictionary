@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "príetaisas",
 	"plain": "prietaisas",
+	"stressedForms": [
+		"príetaisas"
+	],
+	"plainForms": [
+		"prietaisas",
+		"prietaisai",
+		"prietaiso",
+		"prietaisų",
+		"prietaisui",
+		"prietaisams",
+		"prietaisą",
+		"prietaisus",
+		"prietaisu",
+		"prietaisais",
+		"prietaise",
+		"prietaisuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "príetaisais",
 					"locative": "príetaisuose",
 					"vocative": "príetaisai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prietaisas",
+					"genitive": "prietaiso",
+					"dative": "prietaisui",
+					"accusative": "prietaisą",
+					"instrumental": "prietaisu",
+					"locative": "prietaise",
+					"vocative": "prietaise"
+				},
+				"plural": {
+					"nominative": "prietaisai",
+					"genitive": "prietaisų",
+					"dative": "prietaisams",
+					"accusative": "prietaisus",
+					"instrumental": "prietaisais",
+					"locative": "prietaisuose",
+					"vocative": "prietaisai"
 				}
 			}
 		}

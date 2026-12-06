@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "specialìstas",
 	"plain": "specialistas",
+	"stressedForms": [
+		"specialìstas"
+	],
+	"plainForms": [
+		"specialistas",
+		"specialistai",
+		"specialisto",
+		"specialistų",
+		"specialistui",
+		"specialistams",
+		"specialistą",
+		"specialistus",
+		"specialistu",
+		"specialistais",
+		"specialiste",
+		"specialistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "specialìstais",
 					"locative": "specialìstuose",
 					"vocative": "specialìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "specialistas",
+					"genitive": "specialisto",
+					"dative": "specialistui",
+					"accusative": "specialistą",
+					"instrumental": "specialistu",
+					"locative": "specialiste",
+					"vocative": "specialiste"
+				},
+				"plural": {
+					"nominative": "specialistai",
+					"genitive": "specialistų",
+					"dative": "specialistams",
+					"accusative": "specialistus",
+					"instrumental": "specialistais",
+					"locative": "specialistuose",
+					"vocative": "specialistai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "deklarúoti",
 	"plain": "deklaruoti",
+	"stressedForms": [
+		"deklarúoti"
+	],
+	"plainForms": [
+		"deklaruoti",
+		"deklaruoju",
+		"deklaravau",
+		"deklaruodavau",
+		"deklaruosiu",
+		"deklaruočiau",
+		"deklaruoji",
+		"deklaravai",
+		"deklaruodavai",
+		"deklaruosi",
+		"deklaruotum",
+		"deklaruotumei",
+		"deklaruoja",
+		"deklaravo",
+		"deklaruodavo",
+		"deklaruos",
+		"deklaruotų",
+		"deklaruojame",
+		"deklaruojam",
+		"deklaravome",
+		"deklaravom",
+		"deklaruodavome",
+		"deklaruodavom",
+		"deklaruosime",
+		"deklaruosim",
+		"deklaruotumėme",
+		"deklaruotumėm",
+		"deklaruotume",
+		"deklaruojate",
+		"deklaruojat",
+		"deklaravote",
+		"deklaravot",
+		"deklaruodavote",
+		"deklaruodavot",
+		"deklaruosite",
+		"deklaruosit",
+		"deklaruotumėte",
+		"deklaruotumėt",
+		"deklaruok",
+		"deklaruoki",
+		"deklaruokime",
+		"deklaruokim",
+		"deklaruokite",
+		"deklaruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "deklarúok, deklarúoki",
 					"secondPlural": "deklarúokite, deklarúokit",
 					"firstPlural": "deklarúokime, deklarúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "deklaruoju",
+					"secondSingular": "deklaruoji",
+					"thirdSingular": "deklaruoja",
+					"firstPlural": "deklaruojame, deklaruojam",
+					"secondPlural": "deklaruojate, deklaruojat",
+					"thirdPlural": "deklaruoja"
+				},
+				"past": {
+					"firstSingular": "deklaravau",
+					"secondSingular": "deklaravai",
+					"thirdSingular": "deklaravo",
+					"firstPlural": "deklaravome, deklaravom",
+					"secondPlural": "deklaravote, deklaravot",
+					"thirdPlural": "deklaravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "deklaruodavau",
+					"secondSingular": "deklaruodavai",
+					"thirdSingular": "deklaruodavo",
+					"firstPlural": "deklaruodavome, deklaruodavom",
+					"secondPlural": "deklaruodavote, deklaruodavot",
+					"thirdPlural": "deklaruodavo"
+				},
+				"future": {
+					"firstSingular": "deklaruosiu",
+					"secondSingular": "deklaruosi",
+					"thirdSingular": "deklaruos",
+					"firstPlural": "deklaruosime, deklaruosim",
+					"secondPlural": "deklaruosite, deklaruosit",
+					"thirdPlural": "deklaruos"
+				},
+				"conditional": {
+					"firstSingular": "deklaruočiau",
+					"secondSingular": "deklaruotum, deklaruotumei",
+					"thirdSingular": "deklaruotų",
+					"firstPlural": "deklaruotumėme, deklaruotumėm, deklaruotume",
+					"secondPlural": "deklaruotumėte, deklaruotumėt",
+					"thirdPlural": "deklaruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "deklaruok, deklaruoki",
+					"secondPlural": "deklaruokite, deklaruokit",
+					"firstPlural": "deklaruokime, deklaruokim"
 				}
 			}
 		}

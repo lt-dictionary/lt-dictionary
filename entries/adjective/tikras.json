@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "tìkras",
 	"plain": "tikras",
+	"stressedForms": [
+		"tìkras"
+	],
+	"plainForms": [
+		"tikras",
+		"tikri",
+		"tikra",
+		"tikros",
+		"tikro",
+		"tikrų",
+		"tikram",
+		"tikriems",
+		"tikrai",
+		"tikroms",
+		"tikrą",
+		"tikrus",
+		"tikru",
+		"tikrais",
+		"tikromis",
+		"tikrame",
+		"tikruose",
+		"tikroje",
+		"tikrose",
+		"tikrasis",
+		"tikrieji",
+		"tikroji",
+		"tikrosios",
+		"tikrojo",
+		"tikrųjų",
+		"tikrajam",
+		"tikriesiems",
+		"tikrajai",
+		"tikrosioms",
+		"tikrąjį",
+		"tikruosius",
+		"tikrąją",
+		"tikrąsias",
+		"tikruoju",
+		"tikraisiais",
+		"tikrąja",
+		"tikrosiomis",
+		"tikrajame",
+		"tikruosiuose",
+		"tikrojoje",
+		"tikrosiose",
+		"tikresnis",
+		"tikresni",
+		"tikresnė",
+		"tikresnės",
+		"tikresnio",
+		"tikresnių",
+		"tikresniam",
+		"tikresniems",
+		"tikresnei",
+		"tikresnėms",
+		"tikresnį",
+		"tikresnius",
+		"tikresnę",
+		"tikresnes",
+		"tikresniu",
+		"tikresniais",
+		"tikresne",
+		"tikresnėmis",
+		"tikresniame",
+		"tikresniuose",
+		"tikresnėje",
+		"tikresnėse",
+		"tikriausias",
+		"tikriausi",
+		"tikriausia",
+		"tikriausios",
+		"tikriausio",
+		"tikriausių",
+		"tikriausiam",
+		"tikriausiems",
+		"tikriausiai",
+		"tikriausioms",
+		"tikriausią",
+		"tikriausius",
+		"tikriausiu",
+		"tikriausiais",
+		"tikriausiomis",
+		"tikriausiame",
+		"tikriausiuose",
+		"tikriausioje",
+		"tikriausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "tikriáusiomis",
 					"locative": "tikriáusiose",
 					"vocative": "tikriáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tikras",
+					"genitive": "tikro",
+					"dative": "tikram",
+					"accusative": "tikrą",
+					"instrumental": "tikru",
+					"locative": "tikrame",
+					"vocative": "tikras"
+				},
+				"masculine.plural": {
+					"nominative": "tikri",
+					"genitive": "tikrų",
+					"dative": "tikriems",
+					"accusative": "tikrus",
+					"instrumental": "tikrais",
+					"locative": "tikruose",
+					"vocative": "tikri"
+				},
+				"feminine.singular": {
+					"nominative": "tikra",
+					"genitive": "tikros",
+					"dative": "tikrai",
+					"accusative": "tikrą",
+					"instrumental": "tikra",
+					"locative": "tikroje",
+					"vocative": "tikra"
+				},
+				"feminine.plural": {
+					"nominative": "tikros",
+					"genitive": "tikrų",
+					"dative": "tikroms",
+					"accusative": "tikras",
+					"instrumental": "tikromis",
+					"locative": "tikrose",
+					"vocative": "tikros"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tikrasis",
+					"genitive": "tikrojo",
+					"dative": "tikrajam",
+					"accusative": "tikrąjį",
+					"instrumental": "tikruoju",
+					"locative": "tikrajame",
+					"vocative": "tikrasis"
+				},
+				"masculine.plural": {
+					"nominative": "tikrieji",
+					"genitive": "tikrųjų",
+					"dative": "tikriesiems",
+					"accusative": "tikruosius",
+					"instrumental": "tikraisiais",
+					"locative": "tikruosiuose",
+					"vocative": "tikrieji"
+				},
+				"feminine.singular": {
+					"nominative": "tikroji",
+					"genitive": "tikrosios",
+					"dative": "tikrajai",
+					"accusative": "tikrąją",
+					"instrumental": "tikrąja",
+					"locative": "tikrojoje",
+					"vocative": "tikroji"
+				},
+				"feminine.plural": {
+					"nominative": "tikrosios",
+					"genitive": "tikrųjų",
+					"dative": "tikrosioms",
+					"accusative": "tikrąsias",
+					"instrumental": "tikrosiomis",
+					"locative": "tikrosiose",
+					"vocative": "tikrosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tikresnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tikresnis",
+					"genitive": "tikresnio",
+					"dative": "tikresniam",
+					"accusative": "tikresnį",
+					"instrumental": "tikresniu",
+					"locative": "tikresniame",
+					"vocative": "tikresnis"
+				},
+				"masculine.plural": {
+					"nominative": "tikresni",
+					"genitive": "tikresnių",
+					"dative": "tikresniems",
+					"accusative": "tikresnius",
+					"instrumental": "tikresniais",
+					"locative": "tikresniuose",
+					"vocative": "tikresni"
+				},
+				"feminine.singular": {
+					"nominative": "tikresnė",
+					"genitive": "tikresnės",
+					"dative": "tikresnei",
+					"accusative": "tikresnę",
+					"instrumental": "tikresne",
+					"locative": "tikresnėje",
+					"vocative": "tikresnė"
+				},
+				"feminine.plural": {
+					"nominative": "tikresnės",
+					"genitive": "tikresnių",
+					"dative": "tikresnėms",
+					"accusative": "tikresnes",
+					"instrumental": "tikresnėmis",
+					"locative": "tikresnėse",
+					"vocative": "tikresnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tikriausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tikriausias",
+					"genitive": "tikriausio",
+					"dative": "tikriausiam",
+					"accusative": "tikriausią",
+					"instrumental": "tikriausiu",
+					"locative": "tikriausiame",
+					"vocative": "tikriausias"
+				},
+				"masculine.plural": {
+					"nominative": "tikriausi",
+					"genitive": "tikriausių",
+					"dative": "tikriausiems",
+					"accusative": "tikriausius",
+					"instrumental": "tikriausiais",
+					"locative": "tikriausiuose",
+					"vocative": "tikriausi"
+				},
+				"feminine.singular": {
+					"nominative": "tikriausia",
+					"genitive": "tikriausios",
+					"dative": "tikriausiai",
+					"accusative": "tikriausią",
+					"instrumental": "tikriausia",
+					"locative": "tikriausioje",
+					"vocative": "tikriausia"
+				},
+				"feminine.plural": {
+					"nominative": "tikriausios",
+					"genitive": "tikriausių",
+					"dative": "tikriausioms",
+					"accusative": "tikriausias",
+					"instrumental": "tikriausiomis",
+					"locative": "tikriausiose",
+					"vocative": "tikriausios"
 				}
 			}
 		}

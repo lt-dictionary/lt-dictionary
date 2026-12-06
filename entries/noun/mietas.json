@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "miẽtas",
 	"plain": "mietas",
+	"stressedForms": [
+		"miẽtas"
+	],
+	"plainForms": [
+		"mietas",
+		"mietai",
+		"mieto",
+		"mietų",
+		"mietui",
+		"mietams",
+		"mietą",
+		"mietus",
+		"mietu",
+		"mietais",
+		"miete",
+		"mietuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "miẽtais",
 					"locative": "miẽtuose",
 					"vocative": "miẽtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mietas",
+					"genitive": "mieto",
+					"dative": "mietui",
+					"accusative": "mietą",
+					"instrumental": "mietu",
+					"locative": "miete",
+					"vocative": "miete"
+				},
+				"plural": {
+					"nominative": "mietai",
+					"genitive": "mietų",
+					"dative": "mietams",
+					"accusative": "mietus",
+					"instrumental": "mietais",
+					"locative": "mietuose",
+					"vocative": "mietai"
 				}
 			}
 		}

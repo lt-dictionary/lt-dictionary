@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "tvarkýtojas",
 	"plain": "tvarkytojas",
+	"stressedForms": [
+		"tvarkýtojas"
+	],
+	"plainForms": [
+		"tvarkytojas",
+		"tvarkytojai",
+		"tvarkytojo",
+		"tvarkytojų",
+		"tvarkytojui",
+		"tvarkytojams",
+		"tvarkytoją",
+		"tvarkytojus",
+		"tvarkytoju",
+		"tvarkytojais",
+		"tvarkytojuje",
+		"tvarkytojuose",
+		"tvarkytojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "tvarkýtojais",
 					"locative": "tvarkýtojuose",
 					"vocative": "tvarkýtojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tvarkytojas",
+					"genitive": "tvarkytojo",
+					"dative": "tvarkytojui",
+					"accusative": "tvarkytoją",
+					"instrumental": "tvarkytoju",
+					"locative": "tvarkytojuje",
+					"vocative": "tvarkytojau"
+				},
+				"plural": {
+					"nominative": "tvarkytojai",
+					"genitive": "tvarkytojų",
+					"dative": "tvarkytojams",
+					"accusative": "tvarkytojus",
+					"instrumental": "tvarkytojais",
+					"locative": "tvarkytojuose",
+					"vocative": "tvarkytojai"
 				}
 			}
 		}

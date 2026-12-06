@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žalà",
 	"plain": "žala",
+	"stressedForms": [
+		"žalà"
+	],
+	"plainForms": [
+		"žala",
+		"žalos",
+		"žalų",
+		"žalai",
+		"žaloms",
+		"žalą",
+		"žalas",
+		"žalomis",
+		"žaloje",
+		"žalose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žalomìs",
 					"locative": "žalosè",
 					"vocative": "žãlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žala",
+					"genitive": "žalos",
+					"dative": "žalai",
+					"accusative": "žalą",
+					"instrumental": "žala",
+					"locative": "žaloje",
+					"vocative": "žala"
+				},
+				"plural": {
+					"nominative": "žalos",
+					"genitive": "žalų",
+					"dative": "žaloms",
+					"accusative": "žalas",
+					"instrumental": "žalomis",
+					"locative": "žalose",
+					"vocative": "žalos"
 				}
 			}
 		}

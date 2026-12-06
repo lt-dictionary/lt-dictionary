@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "klimatològija",
 	"plain": "klimatologija",
+	"stressedForms": [
+		"klimatològija"
+	],
+	"plainForms": [
+		"klimatologija",
+		"klimatologijos",
+		"klimatologijų",
+		"klimatologijai",
+		"klimatologijoms",
+		"klimatologiją",
+		"klimatologijas",
+		"klimatologijomis",
+		"klimatologijoje",
+		"klimatologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "klimatològijomis",
 					"locative": "klimatològijose",
 					"vocative": "klimatològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klimatologija",
+					"genitive": "klimatologijos",
+					"dative": "klimatologijai",
+					"accusative": "klimatologiją",
+					"instrumental": "klimatologija",
+					"locative": "klimatologijoje",
+					"vocative": "klimatologija"
+				},
+				"plural": {
+					"nominative": "klimatologijos",
+					"genitive": "klimatologijų",
+					"dative": "klimatologijoms",
+					"accusative": "klimatologijas",
+					"instrumental": "klimatologijomis",
+					"locative": "klimatologijose",
+					"vocative": "klimatologijos"
 				}
 			}
 		}

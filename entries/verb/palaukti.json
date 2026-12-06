@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "paláukti",
 	"plain": "palaukti",
+	"stressedForms": [
+		"paláukti"
+	],
+	"plainForms": [
+		"palaukti",
+		"palaukiu",
+		"palaukiau",
+		"palaukdavau",
+		"palauksiu",
+		"palaukčiau",
+		"palauki",
+		"palaukei",
+		"palaukdavai",
+		"palauksi",
+		"palauktum",
+		"palauktumei",
+		"palaukia",
+		"palaukė",
+		"palaukdavo",
+		"palauks",
+		"palauktų",
+		"palaukiame",
+		"palaukiam",
+		"palaukėme",
+		"palaukėm",
+		"palaukdavome",
+		"palaukdavom",
+		"palauksime",
+		"palauksim",
+		"palauktumėme",
+		"palauktumėm",
+		"palauktume",
+		"palaukiate",
+		"palaukiat",
+		"palaukėte",
+		"palaukėt",
+		"palaukdavote",
+		"palaukdavot",
+		"palauksite",
+		"palauksit",
+		"palauktumėte",
+		"palauktumėt",
+		"palauk",
+		"palaukime",
+		"palaukim",
+		"palaukite",
+		"palaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "paláuk, paláuki",
 					"secondPlural": "paláukite, paláukit",
 					"firstPlural": "paláukime, paláukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palaukiu",
+					"secondSingular": "palauki",
+					"thirdSingular": "palaukia",
+					"firstPlural": "palaukiame, palaukiam",
+					"secondPlural": "palaukiate, palaukiat",
+					"thirdPlural": "palaukia"
+				},
+				"past": {
+					"firstSingular": "palaukiau",
+					"secondSingular": "palaukei",
+					"thirdSingular": "palaukė",
+					"firstPlural": "palaukėme, palaukėm",
+					"secondPlural": "palaukėte, palaukėt",
+					"thirdPlural": "palaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "palaukdavau",
+					"secondSingular": "palaukdavai",
+					"thirdSingular": "palaukdavo",
+					"firstPlural": "palaukdavome, palaukdavom",
+					"secondPlural": "palaukdavote, palaukdavot",
+					"thirdPlural": "palaukdavo"
+				},
+				"future": {
+					"firstSingular": "palauksiu",
+					"secondSingular": "palauksi",
+					"thirdSingular": "palauks",
+					"firstPlural": "palauksime, palauksim",
+					"secondPlural": "palauksite, palauksit",
+					"thirdPlural": "palauks"
+				},
+				"conditional": {
+					"firstSingular": "palaukčiau",
+					"secondSingular": "palauktum, palauktumei",
+					"thirdSingular": "palauktų",
+					"firstPlural": "palauktumėme, palauktumėm, palauktume",
+					"secondPlural": "palauktumėte, palauktumėt",
+					"thirdPlural": "palauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palauk, palauki",
+					"secondPlural": "palaukite, palaukit",
+					"firstPlural": "palaukime, palaukim"
 				}
 			}
 		}

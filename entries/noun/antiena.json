@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "antíena",
 	"plain": "antiena",
+	"stressedForms": [
+		"antíena"
+	],
+	"plainForms": [
+		"antiena",
+		"antienos",
+		"antienų",
+		"antienai",
+		"antienoms",
+		"antieną",
+		"antienas",
+		"antienomis",
+		"antienoje",
+		"antienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "antíenomis",
 					"locative": "antíenose",
 					"vocative": "antíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "antiena",
+					"genitive": "antienos",
+					"dative": "antienai",
+					"accusative": "antieną",
+					"instrumental": "antiena",
+					"locative": "antienoje",
+					"vocative": "antiena"
+				},
+				"plural": {
+					"nominative": "antienos",
+					"genitive": "antienų",
+					"dative": "antienoms",
+					"accusative": "antienas",
+					"instrumental": "antienomis",
+					"locative": "antienose",
+					"vocative": "antienos"
 				}
 			}
 		}

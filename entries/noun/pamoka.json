@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pamokà",
 	"plain": "pamoka",
+	"stressedForms": [
+		"pamokà"
+	],
+	"plainForms": [
+		"pamoka",
+		"pamokos",
+		"pamokų",
+		"pamokai",
+		"pamokoms",
+		"pamoką",
+		"pamokas",
+		"pamokomis",
+		"pamokoje",
+		"pamokose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pamokomìs",
 					"locative": "pamokosè",
 					"vocative": "pãmokos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pamoka",
+					"genitive": "pamokos",
+					"dative": "pamokai",
+					"accusative": "pamoką",
+					"instrumental": "pamoka",
+					"locative": "pamokoje",
+					"vocative": "pamoka"
+				},
+				"plural": {
+					"nominative": "pamokos",
+					"genitive": "pamokų",
+					"dative": "pamokoms",
+					"accusative": "pamokas",
+					"instrumental": "pamokomis",
+					"locative": "pamokose",
+					"vocative": "pamokos"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ãdvernas",
 	"plain": "advernas",
+	"stressedForms": [
+		"ãdvernas"
+	],
+	"plainForms": [
+		"advernas",
+		"adverni",
+		"adverna",
+		"advernos",
+		"adverno",
+		"advernų",
+		"advernam",
+		"adverniems",
+		"advernai",
+		"advernoms",
+		"adverną",
+		"advernus",
+		"advernu",
+		"advernais",
+		"advernomis",
+		"advername",
+		"advernuose",
+		"advernoje",
+		"advernose",
+		"advernasis",
+		"advernieji",
+		"advernoji",
+		"advernosios",
+		"advernojo",
+		"advernųjų",
+		"advernajam",
+		"adverniesiems",
+		"advernajai",
+		"advernosioms",
+		"advernąjį",
+		"advernuosius",
+		"advernąją",
+		"advernąsias",
+		"advernuoju",
+		"advernaisiais",
+		"advernąja",
+		"advernosiomis",
+		"advernajame",
+		"advernuosiuose",
+		"advernojoje",
+		"advernosiose",
+		"advernesnis",
+		"advernesni",
+		"advernesnė",
+		"advernesnės",
+		"advernesnio",
+		"advernesnių",
+		"advernesniam",
+		"advernesniems",
+		"advernesnei",
+		"advernesnėms",
+		"advernesnį",
+		"advernesnius",
+		"advernesnę",
+		"advernesnes",
+		"advernesniu",
+		"advernesniais",
+		"advernesne",
+		"advernesnėmis",
+		"advernesniame",
+		"advernesniuose",
+		"advernesnėje",
+		"advernesnėse",
+		"adverniausias",
+		"adverniausi",
+		"adverniausia",
+		"adverniausios",
+		"adverniausio",
+		"adverniausių",
+		"adverniausiam",
+		"adverniausiems",
+		"adverniausiai",
+		"adverniausioms",
+		"adverniausią",
+		"adverniausius",
+		"adverniausiu",
+		"adverniausiais",
+		"adverniausiomis",
+		"adverniausiame",
+		"adverniausiuose",
+		"adverniausioje",
+		"adverniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "adverniáusiomis",
 					"locative": "adverniáusiose",
 					"vocative": "adverniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "advernas",
+					"genitive": "adverno",
+					"dative": "advernam",
+					"accusative": "adverną",
+					"instrumental": "advernu",
+					"locative": "advername",
+					"vocative": "advernas"
+				},
+				"masculine.plural": {
+					"nominative": "adverni",
+					"genitive": "advernų",
+					"dative": "adverniems",
+					"accusative": "advernus",
+					"instrumental": "advernais",
+					"locative": "advernuose",
+					"vocative": "adverni"
+				},
+				"feminine.singular": {
+					"nominative": "adverna",
+					"genitive": "advernos",
+					"dative": "advernai",
+					"accusative": "adverną",
+					"instrumental": "adverna",
+					"locative": "advernoje",
+					"vocative": "adverna"
+				},
+				"feminine.plural": {
+					"nominative": "advernos",
+					"genitive": "advernų",
+					"dative": "advernoms",
+					"accusative": "advernas",
+					"instrumental": "advernomis",
+					"locative": "advernose",
+					"vocative": "advernos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "advernasis",
+					"genitive": "advernojo",
+					"dative": "advernajam",
+					"accusative": "advernąjį",
+					"instrumental": "advernuoju",
+					"locative": "advernajame",
+					"vocative": "advernasis"
+				},
+				"masculine.plural": {
+					"nominative": "advernieji",
+					"genitive": "advernųjų",
+					"dative": "adverniesiems",
+					"accusative": "advernuosius",
+					"instrumental": "advernaisiais",
+					"locative": "advernuosiuose",
+					"vocative": "advernieji"
+				},
+				"feminine.singular": {
+					"nominative": "advernoji",
+					"genitive": "advernosios",
+					"dative": "advernajai",
+					"accusative": "advernąją",
+					"instrumental": "advernąja",
+					"locative": "advernojoje",
+					"vocative": "advernoji"
+				},
+				"feminine.plural": {
+					"nominative": "advernosios",
+					"genitive": "advernųjų",
+					"dative": "advernosioms",
+					"accusative": "advernąsias",
+					"instrumental": "advernosiomis",
+					"locative": "advernosiose",
+					"vocative": "advernosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "advernesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "advernesnis",
+					"genitive": "advernesnio",
+					"dative": "advernesniam",
+					"accusative": "advernesnį",
+					"instrumental": "advernesniu",
+					"locative": "advernesniame",
+					"vocative": "advernesnis"
+				},
+				"masculine.plural": {
+					"nominative": "advernesni",
+					"genitive": "advernesnių",
+					"dative": "advernesniems",
+					"accusative": "advernesnius",
+					"instrumental": "advernesniais",
+					"locative": "advernesniuose",
+					"vocative": "advernesni"
+				},
+				"feminine.singular": {
+					"nominative": "advernesnė",
+					"genitive": "advernesnės",
+					"dative": "advernesnei",
+					"accusative": "advernesnę",
+					"instrumental": "advernesne",
+					"locative": "advernesnėje",
+					"vocative": "advernesnė"
+				},
+				"feminine.plural": {
+					"nominative": "advernesnės",
+					"genitive": "advernesnių",
+					"dative": "advernesnėms",
+					"accusative": "advernesnes",
+					"instrumental": "advernesnėmis",
+					"locative": "advernesnėse",
+					"vocative": "advernesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "adverniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "adverniausias",
+					"genitive": "adverniausio",
+					"dative": "adverniausiam",
+					"accusative": "adverniausią",
+					"instrumental": "adverniausiu",
+					"locative": "adverniausiame",
+					"vocative": "adverniausias"
+				},
+				"masculine.plural": {
+					"nominative": "adverniausi",
+					"genitive": "adverniausių",
+					"dative": "adverniausiems",
+					"accusative": "adverniausius",
+					"instrumental": "adverniausiais",
+					"locative": "adverniausiuose",
+					"vocative": "adverniausi"
+				},
+				"feminine.singular": {
+					"nominative": "adverniausia",
+					"genitive": "adverniausios",
+					"dative": "adverniausiai",
+					"accusative": "adverniausią",
+					"instrumental": "adverniausia",
+					"locative": "adverniausioje",
+					"vocative": "adverniausia"
+				},
+				"feminine.plural": {
+					"nominative": "adverniausios",
+					"genitive": "adverniausių",
+					"dative": "adverniausioms",
+					"accusative": "adverniausias",
+					"instrumental": "adverniausiomis",
+					"locative": "adverniausiose",
+					"vocative": "adverniausios"
 				}
 			}
 		}

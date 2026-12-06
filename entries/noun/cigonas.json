@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "čigõnas",
 	"plain": "čigonas",
+	"stressedForms": [
+		"čigõnas"
+	],
+	"plainForms": [
+		"čigonas",
+		"čigonai",
+		"čigono",
+		"čigonų",
+		"čigonui",
+		"čigonams",
+		"čigoną",
+		"čigonus",
+		"čigonu",
+		"čigonais",
+		"čigone",
+		"čigonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "čigõnais",
 					"locative": "čigõnuose",
 					"vocative": "čigõnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "čigonas",
+					"genitive": "čigono",
+					"dative": "čigonui",
+					"accusative": "čigoną",
+					"instrumental": "čigonu",
+					"locative": "čigone",
+					"vocative": "čigone"
+				},
+				"plural": {
+					"nominative": "čigonai",
+					"genitive": "čigonų",
+					"dative": "čigonams",
+					"accusative": "čigonus",
+					"instrumental": "čigonais",
+					"locative": "čigonuose",
+					"vocative": "čigonai"
 				}
 			}
 		}

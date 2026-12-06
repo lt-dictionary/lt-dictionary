@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "luñkas",
 	"plain": "lunkas",
+	"stressedForms": [
+		"luñkas"
+	],
+	"plainForms": [
+		"lunkas",
+		"lunkai",
+		"lunko",
+		"lunkų",
+		"lunkui",
+		"lunkams",
+		"lunką",
+		"lunkus",
+		"lunku",
+		"lunkais",
+		"lunke",
+		"lunkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "luñkais",
 					"locative": "luñkuose",
 					"vocative": "luñkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lunkas",
+					"genitive": "lunko",
+					"dative": "lunkui",
+					"accusative": "lunką",
+					"instrumental": "lunku",
+					"locative": "lunke",
+					"vocative": "lunke"
+				},
+				"plural": {
+					"nominative": "lunkai",
+					"genitive": "lunkų",
+					"dative": "lunkams",
+					"accusative": "lunkus",
+					"instrumental": "lunkais",
+					"locative": "lunkuose",
+					"vocative": "lunkai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pardúoti",
 	"plain": "parduoti",
+	"stressedForms": [
+		"pardúoti"
+	],
+	"plainForms": [
+		"parduoti",
+		"parduodu",
+		"pardaviau",
+		"parduodavau",
+		"parduosiu",
+		"parduočiau",
+		"parduodi",
+		"pardavei",
+		"parduodavai",
+		"parduosi",
+		"parduotum",
+		"parduotumei",
+		"parduoda",
+		"pardavė",
+		"parduodavo",
+		"parduos",
+		"parduotų",
+		"parduodame",
+		"parduodam",
+		"pardavėme",
+		"pardavėm",
+		"parduodavome",
+		"parduodavom",
+		"parduosime",
+		"parduosim",
+		"parduotumėme",
+		"parduotumėm",
+		"parduotume",
+		"parduodate",
+		"parduodat",
+		"pardavėte",
+		"pardavėt",
+		"parduodavote",
+		"parduodavot",
+		"parduosite",
+		"parduosit",
+		"parduotumėte",
+		"parduotumėt",
+		"parduok",
+		"parduoki",
+		"parduokime",
+		"parduokim",
+		"parduokite",
+		"parduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pardúok, pardúoki",
 					"secondPlural": "pardúokite, pardúokit",
 					"firstPlural": "pardúokime, pardúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "parduodu",
+					"secondSingular": "parduodi",
+					"thirdSingular": "parduoda",
+					"firstPlural": "parduodame, parduodam",
+					"secondPlural": "parduodate, parduodat",
+					"thirdPlural": "parduoda"
+				},
+				"past": {
+					"firstSingular": "pardaviau",
+					"secondSingular": "pardavei",
+					"thirdSingular": "pardavė",
+					"firstPlural": "pardavėme, pardavėm",
+					"secondPlural": "pardavėte, pardavėt",
+					"thirdPlural": "pardavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "parduodavau",
+					"secondSingular": "parduodavai",
+					"thirdSingular": "parduodavo",
+					"firstPlural": "parduodavome, parduodavom",
+					"secondPlural": "parduodavote, parduodavot",
+					"thirdPlural": "parduodavo"
+				},
+				"future": {
+					"firstSingular": "parduosiu",
+					"secondSingular": "parduosi",
+					"thirdSingular": "parduos",
+					"firstPlural": "parduosime, parduosim",
+					"secondPlural": "parduosite, parduosit",
+					"thirdPlural": "parduos"
+				},
+				"conditional": {
+					"firstSingular": "parduočiau",
+					"secondSingular": "parduotum, parduotumei",
+					"thirdSingular": "parduotų",
+					"firstPlural": "parduotumėme, parduotumėm, parduotume",
+					"secondPlural": "parduotumėte, parduotumėt",
+					"thirdPlural": "parduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "parduok, parduoki",
+					"secondPlural": "parduokite, parduokit",
+					"firstPlural": "parduokime, parduokim"
 				}
 			}
 		}

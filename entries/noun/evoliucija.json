@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "evoliùcija",
 	"plain": "evoliucija",
+	"stressedForms": [
+		"evoliùcija"
+	],
+	"plainForms": [
+		"evoliucija",
+		"evoliucijos",
+		"evoliucijų",
+		"evoliucijai",
+		"evoliucijoms",
+		"evoliuciją",
+		"evoliucijas",
+		"evoliucijomis",
+		"evoliucijoje",
+		"evoliucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "evoliùcijomis",
 					"locative": "evoliùcijose",
 					"vocative": "evoliùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "evoliucija",
+					"genitive": "evoliucijos",
+					"dative": "evoliucijai",
+					"accusative": "evoliuciją",
+					"instrumental": "evoliucija",
+					"locative": "evoliucijoje",
+					"vocative": "evoliucija"
+				},
+				"plural": {
+					"nominative": "evoliucijos",
+					"genitive": "evoliucijų",
+					"dative": "evoliucijoms",
+					"accusative": "evoliucijas",
+					"instrumental": "evoliucijomis",
+					"locative": "evoliucijose",
+					"vocative": "evoliucijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sem̃ti",
 	"plain": "semti",
+	"stressedForms": [
+		"sem̃ti"
+	],
+	"plainForms": [
+		"semti",
+		"semiu",
+		"sėmiau",
+		"semdavau",
+		"semsiu",
+		"semčiau",
+		"semi",
+		"sėmei",
+		"semdavai",
+		"semsi",
+		"semtum",
+		"semtumei",
+		"semia",
+		"sėmė",
+		"semdavo",
+		"sems",
+		"semtų",
+		"semiame",
+		"semiam",
+		"sėmėme",
+		"sėmėm",
+		"semdavome",
+		"semdavom",
+		"semsime",
+		"semsim",
+		"semtumėme",
+		"semtumėm",
+		"semtume",
+		"semiate",
+		"semiat",
+		"sėmėte",
+		"sėmėt",
+		"semdavote",
+		"semdavot",
+		"semsite",
+		"semsit",
+		"semtumėte",
+		"semtumėt",
+		"semk",
+		"semki",
+		"semkime",
+		"semkim",
+		"semkite",
+		"semkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sem̃k, sem̃ki",
 					"secondPlural": "sem̃kite, sem̃kit",
 					"firstPlural": "sem̃kime, sem̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "semiu",
+					"secondSingular": "semi",
+					"thirdSingular": "semia",
+					"firstPlural": "semiame, semiam",
+					"secondPlural": "semiate, semiat",
+					"thirdPlural": "semia"
+				},
+				"past": {
+					"firstSingular": "sėmiau",
+					"secondSingular": "sėmei",
+					"thirdSingular": "sėmė",
+					"firstPlural": "sėmėme, sėmėm",
+					"secondPlural": "sėmėte, sėmėt",
+					"thirdPlural": "sėmė"
+				},
+				"pastFrequent": {
+					"firstSingular": "semdavau",
+					"secondSingular": "semdavai",
+					"thirdSingular": "semdavo",
+					"firstPlural": "semdavome, semdavom",
+					"secondPlural": "semdavote, semdavot",
+					"thirdPlural": "semdavo"
+				},
+				"future": {
+					"firstSingular": "semsiu",
+					"secondSingular": "semsi",
+					"thirdSingular": "sems",
+					"firstPlural": "semsime, semsim",
+					"secondPlural": "semsite, semsit",
+					"thirdPlural": "sems"
+				},
+				"conditional": {
+					"firstSingular": "semčiau",
+					"secondSingular": "semtum, semtumei",
+					"thirdSingular": "semtų",
+					"firstPlural": "semtumėme, semtumėm, semtume",
+					"secondPlural": "semtumėte, semtumėt",
+					"thirdPlural": "semtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "semk, semki",
+					"secondPlural": "semkite, semkit",
+					"firstPlural": "semkime, semkim"
 				}
 			}
 		}

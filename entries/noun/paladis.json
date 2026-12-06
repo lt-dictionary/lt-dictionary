@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "palãdis",
 	"plain": "paladis",
+	"stressedForms": [
+		"palãdis"
+	],
+	"plainForms": [
+		"paladis",
+		"paladžiai",
+		"paladžio",
+		"paladžių",
+		"paladžiui",
+		"paladžiams",
+		"paladį",
+		"paladžius",
+		"paladžiu",
+		"paladžiais",
+		"paladyje",
+		"paladžiuose",
+		"paladi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "palãdžiais",
 					"locative": "palãdžiuose",
 					"vocative": "palãdžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paladis",
+					"genitive": "paladžio",
+					"dative": "paladžiui",
+					"accusative": "paladį",
+					"instrumental": "paladžiu",
+					"locative": "paladyje",
+					"vocative": "paladi"
+				},
+				"plural": {
+					"nominative": "paladžiai",
+					"genitive": "paladžių",
+					"dative": "paladžiams",
+					"accusative": "paladžius",
+					"instrumental": "paladžiais",
+					"locative": "paladžiuose",
+					"vocative": "paladžiai"
 				}
 			}
 		}

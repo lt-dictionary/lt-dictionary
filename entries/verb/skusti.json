@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skùsti",
 	"plain": "skusti",
+	"stressedForms": [
+		"skùsti"
+	],
+	"plainForms": [
+		"skusti",
+		"skutu",
+		"skutau",
+		"skusdavau",
+		"skusiu",
+		"skusčiau",
+		"skuti",
+		"skutai",
+		"skusdavai",
+		"skusi",
+		"skustum",
+		"skustumei",
+		"skuta",
+		"skuto",
+		"skusdavo",
+		"skus",
+		"skustų",
+		"skutame",
+		"skutam",
+		"skutome",
+		"skutom",
+		"skusdavome",
+		"skusdavom",
+		"skusime",
+		"skusim",
+		"skustumėme",
+		"skustumėm",
+		"skustume",
+		"skutate",
+		"skutat",
+		"skutote",
+		"skutot",
+		"skusdavote",
+		"skusdavot",
+		"skusite",
+		"skusit",
+		"skustumėte",
+		"skustumėt",
+		"skusk",
+		"skuski",
+		"skuskime",
+		"skuskim",
+		"skuskite",
+		"skuskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skùsk, skùski",
 					"secondPlural": "skùskite, skùskit",
 					"firstPlural": "skùskime, skùskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skutu",
+					"secondSingular": "skuti",
+					"thirdSingular": "skuta",
+					"firstPlural": "skutame, skutam",
+					"secondPlural": "skutate, skutat",
+					"thirdPlural": "skuta"
+				},
+				"past": {
+					"firstSingular": "skutau",
+					"secondSingular": "skutai",
+					"thirdSingular": "skuto",
+					"firstPlural": "skutome, skutom",
+					"secondPlural": "skutote, skutot",
+					"thirdPlural": "skuto"
+				},
+				"pastFrequent": {
+					"firstSingular": "skusdavau",
+					"secondSingular": "skusdavai",
+					"thirdSingular": "skusdavo",
+					"firstPlural": "skusdavome, skusdavom",
+					"secondPlural": "skusdavote, skusdavot",
+					"thirdPlural": "skusdavo"
+				},
+				"future": {
+					"firstSingular": "skusiu",
+					"secondSingular": "skusi",
+					"thirdSingular": "skus",
+					"firstPlural": "skusime, skusim",
+					"secondPlural": "skusite, skusit",
+					"thirdPlural": "skus"
+				},
+				"conditional": {
+					"firstSingular": "skusčiau",
+					"secondSingular": "skustum, skustumei",
+					"thirdSingular": "skustų",
+					"firstPlural": "skustumėme, skustumėm, skustume",
+					"secondPlural": "skustumėte, skustumėt",
+					"thirdPlural": "skustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skusk, skuski",
+					"secondPlural": "skuskite, skuskit",
+					"firstPlural": "skuskime, skuskim"
 				}
 			}
 		}

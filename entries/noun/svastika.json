@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "svãstika",
 	"plain": "svastika",
+	"stressedForms": [
+		"svãstika"
+	],
+	"plainForms": [
+		"svastika",
+		"svastikos",
+		"svastikų",
+		"svastikai",
+		"svastikoms",
+		"svastiką",
+		"svastikas",
+		"svastikomis",
+		"svastikoje",
+		"svastikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "svãstikomis",
 					"locative": "svãstikose",
 					"vocative": "svãstikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svastika",
+					"genitive": "svastikos",
+					"dative": "svastikai",
+					"accusative": "svastiką",
+					"instrumental": "svastika",
+					"locative": "svastikoje",
+					"vocative": "svastika"
+				},
+				"plural": {
+					"nominative": "svastikos",
+					"genitive": "svastikų",
+					"dative": "svastikoms",
+					"accusative": "svastikas",
+					"instrumental": "svastikomis",
+					"locative": "svastikose",
+					"vocative": "svastikos"
 				}
 			}
 		}

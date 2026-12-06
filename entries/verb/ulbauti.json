@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ulbáuti",
 	"plain": "ulbauti",
+	"stressedForms": [
+		"ulbáuti"
+	],
+	"plainForms": [
+		"ulbauti",
+		"ulbauju",
+		"ulbavau",
+		"ulbaudavau",
+		"ulbausiu",
+		"ulbaučiau",
+		"ulbauji",
+		"ulbavai",
+		"ulbaudavai",
+		"ulbausi",
+		"ulbautum",
+		"ulbautumei",
+		"ulbauja",
+		"ulbavo",
+		"ulbaudavo",
+		"ulbaus",
+		"ulbautų",
+		"ulbaujame",
+		"ulbaujam",
+		"ulbavome",
+		"ulbavom",
+		"ulbaudavome",
+		"ulbaudavom",
+		"ulbausime",
+		"ulbausim",
+		"ulbautumėme",
+		"ulbautumėm",
+		"ulbautume",
+		"ulbaujate",
+		"ulbaujat",
+		"ulbavote",
+		"ulbavot",
+		"ulbaudavote",
+		"ulbaudavot",
+		"ulbausite",
+		"ulbausit",
+		"ulbautumėte",
+		"ulbautumėt",
+		"ulbauk",
+		"ulbauki",
+		"ulbaukime",
+		"ulbaukim",
+		"ulbaukite",
+		"ulbaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ulbáuk, ulbáuki",
 					"secondPlural": "ulbáukite, ulbáukit",
 					"firstPlural": "ulbáukime, ulbáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ulbauju",
+					"secondSingular": "ulbauji",
+					"thirdSingular": "ulbauja",
+					"firstPlural": "ulbaujame, ulbaujam",
+					"secondPlural": "ulbaujate, ulbaujat",
+					"thirdPlural": "ulbauja"
+				},
+				"past": {
+					"firstSingular": "ulbavau",
+					"secondSingular": "ulbavai",
+					"thirdSingular": "ulbavo",
+					"firstPlural": "ulbavome, ulbavom",
+					"secondPlural": "ulbavote, ulbavot",
+					"thirdPlural": "ulbavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ulbaudavau",
+					"secondSingular": "ulbaudavai",
+					"thirdSingular": "ulbaudavo",
+					"firstPlural": "ulbaudavome, ulbaudavom",
+					"secondPlural": "ulbaudavote, ulbaudavot",
+					"thirdPlural": "ulbaudavo"
+				},
+				"future": {
+					"firstSingular": "ulbausiu",
+					"secondSingular": "ulbausi",
+					"thirdSingular": "ulbaus",
+					"firstPlural": "ulbausime, ulbausim",
+					"secondPlural": "ulbausite, ulbausit",
+					"thirdPlural": "ulbaus"
+				},
+				"conditional": {
+					"firstSingular": "ulbaučiau",
+					"secondSingular": "ulbautum, ulbautumei",
+					"thirdSingular": "ulbautų",
+					"firstPlural": "ulbautumėme, ulbautumėm, ulbautume",
+					"secondPlural": "ulbautumėte, ulbautumėt",
+					"thirdPlural": "ulbautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ulbauk, ulbauki",
+					"secondPlural": "ulbaukite, ulbaukit",
+					"firstPlural": "ulbaukime, ulbaukim"
 				}
 			}
 		}

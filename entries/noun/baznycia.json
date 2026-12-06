@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "bažnýčia",
 	"plain": "bažnyčia",
+	"stressedForms": [
+		"bažnýčia"
+	],
+	"plainForms": [
+		"bažnyčia",
+		"bažnyčios",
+		"bažnyčių",
+		"bažnyčiai",
+		"bažnyčioms",
+		"bažnyčią",
+		"bažnyčias",
+		"bažnyčiomis",
+		"bažnyčioje",
+		"bažnyčiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "bažnýčiomis",
 					"locative": "bažnýčiose",
 					"vocative": "bažnýčios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bažnyčia",
+					"genitive": "bažnyčios",
+					"dative": "bažnyčiai",
+					"accusative": "bažnyčią",
+					"instrumental": "bažnyčia",
+					"locative": "bažnyčioje",
+					"vocative": "bažnyčia"
+				},
+				"plural": {
+					"nominative": "bažnyčios",
+					"genitive": "bažnyčių",
+					"dative": "bažnyčioms",
+					"accusative": "bažnyčias",
+					"instrumental": "bažnyčiomis",
+					"locative": "bažnyčiose",
+					"vocative": "bažnyčios"
 				}
 			}
 		}

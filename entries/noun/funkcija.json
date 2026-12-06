@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fùnkcija",
 	"plain": "funkcija",
+	"stressedForms": [
+		"fùnkcija"
+	],
+	"plainForms": [
+		"funkcija",
+		"funkcijos",
+		"funkcijų",
+		"funkcijai",
+		"funkcijoms",
+		"funkciją",
+		"funkcijas",
+		"funkcijomis",
+		"funkcijoje",
+		"funkcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fùnkcijomis",
 					"locative": "fùnkcijose",
 					"vocative": "fùnkcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "funkcija",
+					"genitive": "funkcijos",
+					"dative": "funkcijai",
+					"accusative": "funkciją",
+					"instrumental": "funkcija",
+					"locative": "funkcijoje",
+					"vocative": "funkcija"
+				},
+				"plural": {
+					"nominative": "funkcijos",
+					"genitive": "funkcijų",
+					"dative": "funkcijoms",
+					"accusative": "funkcijas",
+					"instrumental": "funkcijomis",
+					"locative": "funkcijose",
+					"vocative": "funkcijos"
 				}
 			}
 		}

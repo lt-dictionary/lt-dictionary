@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "odà",
 	"plain": "oda",
+	"stressedForms": [
+		"odà"
+	],
+	"plainForms": [
+		"oda",
+		"odos",
+		"odų",
+		"odai",
+		"odoms",
+		"odą",
+		"odas",
+		"odomis",
+		"odoje",
+		"odose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "odomìs",
 					"locative": "odosè",
 					"vocative": "õdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "oda",
+					"genitive": "odos",
+					"dative": "odai",
+					"accusative": "odą",
+					"instrumental": "oda",
+					"locative": "odoje",
+					"vocative": "oda"
+				},
+				"plural": {
+					"nominative": "odos",
+					"genitive": "odų",
+					"dative": "odoms",
+					"accusative": "odas",
+					"instrumental": "odomis",
+					"locative": "odose",
+					"vocative": "odos"
 				}
 			}
 		}

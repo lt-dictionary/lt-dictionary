@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "výnuogininkas",
 	"plain": "vynuogininkas",
+	"stressedForms": [
+		"výnuogininkas"
+	],
+	"plainForms": [
+		"vynuogininkas",
+		"vynuogininkai",
+		"vynuogininko",
+		"vynuogininkų",
+		"vynuogininkui",
+		"vynuogininkams",
+		"vynuogininką",
+		"vynuogininkus",
+		"vynuogininku",
+		"vynuogininkais",
+		"vynuogininke",
+		"vynuogininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "výnuogininkais",
 					"locative": "výnuogininkuose",
 					"vocative": "výnuogininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vynuogininkas",
+					"genitive": "vynuogininko",
+					"dative": "vynuogininkui",
+					"accusative": "vynuogininką",
+					"instrumental": "vynuogininku",
+					"locative": "vynuogininke",
+					"vocative": "vynuogininke"
+				},
+				"plural": {
+					"nominative": "vynuogininkai",
+					"genitive": "vynuogininkų",
+					"dative": "vynuogininkams",
+					"accusative": "vynuogininkus",
+					"instrumental": "vynuogininkais",
+					"locative": "vynuogininkuose",
+					"vocative": "vynuogininkai"
 				}
 			}
 		}

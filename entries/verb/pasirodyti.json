@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasiródyti",
 	"plain": "pasirodyti",
+	"stressedForms": [
+		"pasiródyti"
+	],
+	"plainForms": [
+		"pasirodyti",
+		"pasirodau",
+		"pasirodžiau",
+		"pasirodydavau",
+		"pasirodysiu",
+		"pasirodyčiau",
+		"pasirodai",
+		"pasirodei",
+		"pasirodydavai",
+		"pasirodysi",
+		"pasirodytum",
+		"pasirodytumei",
+		"pasirodo",
+		"pasirodė",
+		"pasirodydavo",
+		"pasirodys",
+		"pasirodytų",
+		"pasirodome",
+		"pasirodom",
+		"pasirodėme",
+		"pasirodėm",
+		"pasirodydavome",
+		"pasirodydavom",
+		"pasirodysime",
+		"pasirodysim",
+		"pasirodytumėme",
+		"pasirodytumėm",
+		"pasirodytume",
+		"pasirodote",
+		"pasirodot",
+		"pasirodėte",
+		"pasirodėt",
+		"pasirodydavote",
+		"pasirodydavot",
+		"pasirodysite",
+		"pasirodysit",
+		"pasirodytumėte",
+		"pasirodytumėt",
+		"pasirodyk",
+		"pasirodyki",
+		"pasirodykime",
+		"pasirodykim",
+		"pasirodykite",
+		"pasirodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasiródyk, pasiródyki",
 					"secondPlural": "pasiródykite, pasiródykit",
 					"firstPlural": "pasiródykime, pasiródykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasirodau",
+					"secondSingular": "pasirodai",
+					"thirdSingular": "pasirodo",
+					"firstPlural": "pasirodome, pasirodom",
+					"secondPlural": "pasirodote, pasirodot",
+					"thirdPlural": "pasirodo"
+				},
+				"past": {
+					"firstSingular": "pasirodžiau",
+					"secondSingular": "pasirodei",
+					"thirdSingular": "pasirodė",
+					"firstPlural": "pasirodėme, pasirodėm",
+					"secondPlural": "pasirodėte, pasirodėt",
+					"thirdPlural": "pasirodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasirodydavau",
+					"secondSingular": "pasirodydavai",
+					"thirdSingular": "pasirodydavo",
+					"firstPlural": "pasirodydavome, pasirodydavom",
+					"secondPlural": "pasirodydavote, pasirodydavot",
+					"thirdPlural": "pasirodydavo"
+				},
+				"future": {
+					"firstSingular": "pasirodysiu",
+					"secondSingular": "pasirodysi",
+					"thirdSingular": "pasirodys",
+					"firstPlural": "pasirodysime, pasirodysim",
+					"secondPlural": "pasirodysite, pasirodysit",
+					"thirdPlural": "pasirodys"
+				},
+				"conditional": {
+					"firstSingular": "pasirodyčiau",
+					"secondSingular": "pasirodytum, pasirodytumei",
+					"thirdSingular": "pasirodytų",
+					"firstPlural": "pasirodytumėme, pasirodytumėm, pasirodytume",
+					"secondPlural": "pasirodytumėte, pasirodytumėt",
+					"thirdPlural": "pasirodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasirodyk, pasirodyki",
+					"secondPlural": "pasirodykite, pasirodykit",
+					"firstPlural": "pasirodykime, pasirodykim"
 				}
 			}
 		}

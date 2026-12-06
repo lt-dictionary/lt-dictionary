@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kèksas",
 	"plain": "keksas",
+	"stressedForms": [
+		"kèksas"
+	],
+	"plainForms": [
+		"keksas",
+		"keksai",
+		"kekso",
+		"keksų",
+		"keksui",
+		"keksams",
+		"keksą",
+		"keksus",
+		"keksu",
+		"keksais",
+		"kekse",
+		"keksuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kèksais",
 					"locative": "kèksuose",
 					"vocative": "kèksai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "keksas",
+					"genitive": "kekso",
+					"dative": "keksui",
+					"accusative": "keksą",
+					"instrumental": "keksu",
+					"locative": "kekse",
+					"vocative": "kekse"
+				},
+				"plural": {
+					"nominative": "keksai",
+					"genitive": "keksų",
+					"dative": "keksams",
+					"accusative": "keksus",
+					"instrumental": "keksais",
+					"locative": "keksuose",
+					"vocative": "keksai"
 				}
 			}
 		}

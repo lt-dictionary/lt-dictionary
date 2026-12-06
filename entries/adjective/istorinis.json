@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "istòrinis",
 	"plain": "istorinis",
+	"stressedForms": [
+		"istòrinis"
+	],
+	"plainForms": [
+		"istorinis",
+		"istoriniai",
+		"istorinė",
+		"istorinės",
+		"istorinio",
+		"istorinių",
+		"istoriniam",
+		"istoriniams",
+		"istorinei",
+		"istorinėms",
+		"istorinį",
+		"istorinius",
+		"istorinę",
+		"istorines",
+		"istoriniu",
+		"istoriniais",
+		"istorine",
+		"istorinėmis",
+		"istoriniame",
+		"istoriniuose",
+		"istorinėje",
+		"istorinėse",
+		"istorinysis",
+		"istorinieji",
+		"istorinioji",
+		"istoriniosios",
+		"istoriniojo",
+		"istoriniųjų",
+		"istoriniajam",
+		"istoriniesiems",
+		"istoriniajai",
+		"istoriniosioms",
+		"istorinįjį",
+		"istoriniuosius",
+		"istoriniąją",
+		"istoriniąsias",
+		"istoriniuoju",
+		"istoriniaisiais",
+		"istoriniąja",
+		"istoriniosiomis",
+		"istoriniajame",
+		"istoriniuosiuose",
+		"istoriniojoje",
+		"istoriniosiose",
+		"istorinesnis",
+		"istorinesni",
+		"istorinesnė",
+		"istorinesnės",
+		"istorinesnio",
+		"istorinesnių",
+		"istorinesniam",
+		"istorinesniems",
+		"istorinesnei",
+		"istorinesnėms",
+		"istorinesnį",
+		"istorinesnius",
+		"istorinesnę",
+		"istorinesnes",
+		"istorinesniu",
+		"istorinesniais",
+		"istorinesne",
+		"istorinesnėmis",
+		"istorinesniame",
+		"istorinesniuose",
+		"istorinesnėje",
+		"istorinesnėse",
+		"istoriniausias",
+		"istoriniausi",
+		"istoriniausia",
+		"istoriniausios",
+		"istoriniausio",
+		"istoriniausių",
+		"istoriniausiam",
+		"istoriniausiems",
+		"istoriniausiai",
+		"istoriniausioms",
+		"istoriniausią",
+		"istoriniausius",
+		"istoriniausiu",
+		"istoriniausiais",
+		"istoriniausiomis",
+		"istoriniausiame",
+		"istoriniausiuose",
+		"istoriniausioje",
+		"istoriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "istoriniáusiomis",
 					"locative": "istoriniáusiose",
 					"vocative": "istoriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "istorinis",
+					"genitive": "istorinio",
+					"dative": "istoriniam",
+					"accusative": "istorinį",
+					"instrumental": "istoriniu",
+					"locative": "istoriniame",
+					"vocative": "istorinis"
+				},
+				"masculine.plural": {
+					"nominative": "istoriniai",
+					"genitive": "istorinių",
+					"dative": "istoriniams",
+					"accusative": "istorinius",
+					"instrumental": "istoriniais",
+					"locative": "istoriniuose",
+					"vocative": "istoriniai"
+				},
+				"feminine.singular": {
+					"nominative": "istorinė",
+					"genitive": "istorinės",
+					"dative": "istorinei",
+					"accusative": "istorinę",
+					"instrumental": "istorine",
+					"locative": "istorinėje",
+					"vocative": "istorinė"
+				},
+				"feminine.plural": {
+					"nominative": "istorinės",
+					"genitive": "istorinių",
+					"dative": "istorinėms",
+					"accusative": "istorines",
+					"instrumental": "istorinėmis",
+					"locative": "istorinėse",
+					"vocative": "istorinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "istorinysis",
+					"genitive": "istoriniojo",
+					"dative": "istoriniajam",
+					"accusative": "istorinįjį",
+					"instrumental": "istoriniuoju",
+					"locative": "istoriniajame",
+					"vocative": "istorinysis"
+				},
+				"masculine.plural": {
+					"nominative": "istorinieji",
+					"genitive": "istoriniųjų",
+					"dative": "istoriniesiems",
+					"accusative": "istoriniuosius",
+					"instrumental": "istoriniaisiais",
+					"locative": "istoriniuosiuose",
+					"vocative": "istorinieji"
+				},
+				"feminine.singular": {
+					"nominative": "istorinioji",
+					"genitive": "istoriniosios",
+					"dative": "istoriniajai",
+					"accusative": "istoriniąją",
+					"instrumental": "istoriniąja",
+					"locative": "istoriniojoje",
+					"vocative": "istorinioji"
+				},
+				"feminine.plural": {
+					"nominative": "istoriniosios",
+					"genitive": "istoriniųjų",
+					"dative": "istoriniosioms",
+					"accusative": "istoriniąsias",
+					"instrumental": "istoriniosiomis",
+					"locative": "istoriniosiose",
+					"vocative": "istoriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "istorinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "istorinesnis",
+					"genitive": "istorinesnio",
+					"dative": "istorinesniam",
+					"accusative": "istorinesnį",
+					"instrumental": "istorinesniu",
+					"locative": "istorinesniame",
+					"vocative": "istorinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "istorinesni",
+					"genitive": "istorinesnių",
+					"dative": "istorinesniems",
+					"accusative": "istorinesnius",
+					"instrumental": "istorinesniais",
+					"locative": "istorinesniuose",
+					"vocative": "istorinesni"
+				},
+				"feminine.singular": {
+					"nominative": "istorinesnė",
+					"genitive": "istorinesnės",
+					"dative": "istorinesnei",
+					"accusative": "istorinesnę",
+					"instrumental": "istorinesne",
+					"locative": "istorinesnėje",
+					"vocative": "istorinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "istorinesnės",
+					"genitive": "istorinesnių",
+					"dative": "istorinesnėms",
+					"accusative": "istorinesnes",
+					"instrumental": "istorinesnėmis",
+					"locative": "istorinesnėse",
+					"vocative": "istorinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "istoriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "istoriniausias",
+					"genitive": "istoriniausio",
+					"dative": "istoriniausiam",
+					"accusative": "istoriniausią",
+					"instrumental": "istoriniausiu",
+					"locative": "istoriniausiame",
+					"vocative": "istoriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "istoriniausi",
+					"genitive": "istoriniausių",
+					"dative": "istoriniausiems",
+					"accusative": "istoriniausius",
+					"instrumental": "istoriniausiais",
+					"locative": "istoriniausiuose",
+					"vocative": "istoriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "istoriniausia",
+					"genitive": "istoriniausios",
+					"dative": "istoriniausiai",
+					"accusative": "istoriniausią",
+					"instrumental": "istoriniausia",
+					"locative": "istoriniausioje",
+					"vocative": "istoriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "istoriniausios",
+					"genitive": "istoriniausių",
+					"dative": "istoriniausioms",
+					"accusative": "istoriniausias",
+					"instrumental": "istoriniausiomis",
+					"locative": "istoriniausiose",
+					"vocative": "istoriniausios"
 				}
 			}
 		}

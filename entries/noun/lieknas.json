@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "liẽknas",
 	"plain": "lieknas",
+	"stressedForms": [
+		"liẽknas"
+	],
+	"plainForms": [
+		"lieknas",
+		"lieknai",
+		"liekno",
+		"lieknų",
+		"lieknui",
+		"lieknams",
+		"liekną",
+		"lieknus",
+		"lieknu",
+		"lieknais",
+		"liekne",
+		"lieknuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lieknaĩs",
 					"locative": "lieknuosè",
 					"vocative": "lieknaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lieknas",
+					"genitive": "liekno",
+					"dative": "lieknui",
+					"accusative": "liekną",
+					"instrumental": "lieknu",
+					"locative": "liekne",
+					"vocative": "liekne"
+				},
+				"plural": {
+					"nominative": "lieknai",
+					"genitive": "lieknų",
+					"dative": "lieknams",
+					"accusative": "lieknus",
+					"instrumental": "lieknais",
+					"locative": "lieknuose",
+					"vocative": "lieknai"
 				}
 			}
 		}

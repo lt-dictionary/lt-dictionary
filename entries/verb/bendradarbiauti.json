@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bendradarbiáuti",
 	"plain": "bendradarbiauti",
+	"stressedForms": [
+		"bendradarbiáuti"
+	],
+	"plainForms": [
+		"bendradarbiauti",
+		"bendradarbiauju",
+		"bendradarbiavau",
+		"bendradarbiaudavau",
+		"bendradarbiausiu",
+		"bendradarbiaučiau",
+		"bendradarbiauji",
+		"bendradarbiavai",
+		"bendradarbiaudavai",
+		"bendradarbiausi",
+		"bendradarbiautum",
+		"bendradarbiautumei",
+		"bendradarbiauja",
+		"bendradarbiavo",
+		"bendradarbiaudavo",
+		"bendradarbiaus",
+		"bendradarbiautų",
+		"bendradarbiaujame",
+		"bendradarbiaujam",
+		"bendradarbiavome",
+		"bendradarbiavom",
+		"bendradarbiaudavome",
+		"bendradarbiaudavom",
+		"bendradarbiausime",
+		"bendradarbiausim",
+		"bendradarbiautumėme",
+		"bendradarbiautumėm",
+		"bendradarbiautume",
+		"bendradarbiaujate",
+		"bendradarbiaujat",
+		"bendradarbiavote",
+		"bendradarbiavot",
+		"bendradarbiaudavote",
+		"bendradarbiaudavot",
+		"bendradarbiausite",
+		"bendradarbiausit",
+		"bendradarbiautumėte",
+		"bendradarbiautumėt",
+		"bendradarbiauk",
+		"bendradarbiauki",
+		"bendradarbiaukime",
+		"bendradarbiaukim",
+		"bendradarbiaukite",
+		"bendradarbiaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bendradarbiáuk, bendradarbiáuki",
 					"secondPlural": "bendradarbiáukite, bendradarbiáukit",
 					"firstPlural": "bendradarbiáukime, bendradarbiáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bendradarbiauju",
+					"secondSingular": "bendradarbiauji",
+					"thirdSingular": "bendradarbiauja",
+					"firstPlural": "bendradarbiaujame, bendradarbiaujam",
+					"secondPlural": "bendradarbiaujate, bendradarbiaujat",
+					"thirdPlural": "bendradarbiauja"
+				},
+				"past": {
+					"firstSingular": "bendradarbiavau",
+					"secondSingular": "bendradarbiavai",
+					"thirdSingular": "bendradarbiavo",
+					"firstPlural": "bendradarbiavome, bendradarbiavom",
+					"secondPlural": "bendradarbiavote, bendradarbiavot",
+					"thirdPlural": "bendradarbiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bendradarbiaudavau",
+					"secondSingular": "bendradarbiaudavai",
+					"thirdSingular": "bendradarbiaudavo",
+					"firstPlural": "bendradarbiaudavome, bendradarbiaudavom",
+					"secondPlural": "bendradarbiaudavote, bendradarbiaudavot",
+					"thirdPlural": "bendradarbiaudavo"
+				},
+				"future": {
+					"firstSingular": "bendradarbiausiu",
+					"secondSingular": "bendradarbiausi",
+					"thirdSingular": "bendradarbiaus",
+					"firstPlural": "bendradarbiausime, bendradarbiausim",
+					"secondPlural": "bendradarbiausite, bendradarbiausit",
+					"thirdPlural": "bendradarbiaus"
+				},
+				"conditional": {
+					"firstSingular": "bendradarbiaučiau",
+					"secondSingular": "bendradarbiautum, bendradarbiautumei",
+					"thirdSingular": "bendradarbiautų",
+					"firstPlural": "bendradarbiautumėme, bendradarbiautumėm, bendradarbiautume",
+					"secondPlural": "bendradarbiautumėte, bendradarbiautumėt",
+					"thirdPlural": "bendradarbiautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bendradarbiauk, bendradarbiauki",
+					"secondPlural": "bendradarbiaukite, bendradarbiaukit",
+					"firstPlural": "bendradarbiaukime, bendradarbiaukim"
 				}
 			}
 		}

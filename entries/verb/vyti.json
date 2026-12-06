@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "výti",
 	"plain": "vyti",
+	"stressedForms": [
+		"výti"
+	],
+	"plainForms": [
+		"vyti",
+		"veju",
+		"vijau",
+		"vydavau",
+		"vysiu",
+		"vyčiau",
+		"veji",
+		"vijai",
+		"vydavai",
+		"vysi",
+		"vytum",
+		"vytumei",
+		"veja",
+		"vijo",
+		"vydavo",
+		"vys",
+		"vytų",
+		"vejame",
+		"vejam",
+		"vijome",
+		"vijom",
+		"vydavome",
+		"vydavom",
+		"vysime",
+		"vysim",
+		"vytumėme",
+		"vytumėm",
+		"vytume",
+		"vejate",
+		"vejat",
+		"vijote",
+		"vijot",
+		"vydavote",
+		"vydavot",
+		"vysite",
+		"vysit",
+		"vytumėte",
+		"vytumėt",
+		"vyk",
+		"vyki",
+		"vykime",
+		"vykim",
+		"vykite",
+		"vykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "výk, výki",
 					"secondPlural": "výkite, výkit",
 					"firstPlural": "výkime, výkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veju",
+					"secondSingular": "veji",
+					"thirdSingular": "veja",
+					"firstPlural": "vejame, vejam",
+					"secondPlural": "vejate, vejat",
+					"thirdPlural": "veja"
+				},
+				"past": {
+					"firstSingular": "vijau",
+					"secondSingular": "vijai",
+					"thirdSingular": "vijo",
+					"firstPlural": "vijome, vijom",
+					"secondPlural": "vijote, vijot",
+					"thirdPlural": "vijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vydavau",
+					"secondSingular": "vydavai",
+					"thirdSingular": "vydavo",
+					"firstPlural": "vydavome, vydavom",
+					"secondPlural": "vydavote, vydavot",
+					"thirdPlural": "vydavo"
+				},
+				"future": {
+					"firstSingular": "vysiu",
+					"secondSingular": "vysi",
+					"thirdSingular": "vys",
+					"firstPlural": "vysime, vysim",
+					"secondPlural": "vysite, vysit",
+					"thirdPlural": "vys"
+				},
+				"conditional": {
+					"firstSingular": "vyčiau",
+					"secondSingular": "vytum, vytumei",
+					"thirdSingular": "vytų",
+					"firstPlural": "vytumėme, vytumėm, vytume",
+					"secondPlural": "vytumėte, vytumėt",
+					"thirdPlural": "vytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vyk, vyki",
+					"secondPlural": "vykite, vykit",
+					"firstPlural": "vykime, vykim"
 				}
 			}
 		}

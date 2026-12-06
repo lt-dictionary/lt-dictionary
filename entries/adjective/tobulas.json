@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "tóbulas",
 	"plain": "tobulas",
+	"stressedForms": [
+		"tóbulas"
+	],
+	"plainForms": [
+		"tobulas",
+		"tobuli",
+		"tobula",
+		"tobulos",
+		"tobulo",
+		"tobulų",
+		"tobulam",
+		"tobuliems",
+		"tobulai",
+		"tobuloms",
+		"tobulą",
+		"tobulus",
+		"tobulu",
+		"tobulais",
+		"tobulomis",
+		"tobulame",
+		"tobuluose",
+		"tobuloje",
+		"tobulose",
+		"tobulasis",
+		"tobulieji",
+		"tobuloji",
+		"tobulosios",
+		"tobulojo",
+		"tobulųjų",
+		"tobulajam",
+		"tobuliesiems",
+		"tobulajai",
+		"tobulosioms",
+		"tobuląjį",
+		"tobuluosius",
+		"tobuląją",
+		"tobuląsias",
+		"tobuluoju",
+		"tobulaisiais",
+		"tobuląja",
+		"tobulosiomis",
+		"tobulajame",
+		"tobuluosiuose",
+		"tobulojoje",
+		"tobulosiose",
+		"tobulesnis",
+		"tobulesni",
+		"tobulesnė",
+		"tobulesnės",
+		"tobulesnio",
+		"tobulesnių",
+		"tobulesniam",
+		"tobulesniems",
+		"tobulesnei",
+		"tobulesnėms",
+		"tobulesnį",
+		"tobulesnius",
+		"tobulesnę",
+		"tobulesnes",
+		"tobulesniu",
+		"tobulesniais",
+		"tobulesne",
+		"tobulesnėmis",
+		"tobulesniame",
+		"tobulesniuose",
+		"tobulesnėje",
+		"tobulesnėse",
+		"tobuliausias",
+		"tobuliausi",
+		"tobuliausia",
+		"tobuliausios",
+		"tobuliausio",
+		"tobuliausių",
+		"tobuliausiam",
+		"tobuliausiems",
+		"tobuliausiai",
+		"tobuliausioms",
+		"tobuliausią",
+		"tobuliausius",
+		"tobuliausiu",
+		"tobuliausiais",
+		"tobuliausiomis",
+		"tobuliausiame",
+		"tobuliausiuose",
+		"tobuliausioje",
+		"tobuliausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "tobuliáusiomis",
 					"locative": "tobuliáusiose",
 					"vocative": "tobuliáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tobulas",
+					"genitive": "tobulo",
+					"dative": "tobulam",
+					"accusative": "tobulą",
+					"instrumental": "tobulu",
+					"locative": "tobulame",
+					"vocative": "tobulas"
+				},
+				"masculine.plural": {
+					"nominative": "tobuli",
+					"genitive": "tobulų",
+					"dative": "tobuliems",
+					"accusative": "tobulus",
+					"instrumental": "tobulais",
+					"locative": "tobuluose",
+					"vocative": "tobuli"
+				},
+				"feminine.singular": {
+					"nominative": "tobula",
+					"genitive": "tobulos",
+					"dative": "tobulai",
+					"accusative": "tobulą",
+					"instrumental": "tobula",
+					"locative": "tobuloje",
+					"vocative": "tobula"
+				},
+				"feminine.plural": {
+					"nominative": "tobulos",
+					"genitive": "tobulų",
+					"dative": "tobuloms",
+					"accusative": "tobulas",
+					"instrumental": "tobulomis",
+					"locative": "tobulose",
+					"vocative": "tobulos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tobulasis",
+					"genitive": "tobulojo",
+					"dative": "tobulajam",
+					"accusative": "tobuląjį",
+					"instrumental": "tobuluoju",
+					"locative": "tobulajame",
+					"vocative": "tobulasis"
+				},
+				"masculine.plural": {
+					"nominative": "tobulieji",
+					"genitive": "tobulųjų",
+					"dative": "tobuliesiems",
+					"accusative": "tobuluosius",
+					"instrumental": "tobulaisiais",
+					"locative": "tobuluosiuose",
+					"vocative": "tobulieji"
+				},
+				"feminine.singular": {
+					"nominative": "tobuloji",
+					"genitive": "tobulosios",
+					"dative": "tobulajai",
+					"accusative": "tobuląją",
+					"instrumental": "tobuląja",
+					"locative": "tobulojoje",
+					"vocative": "tobuloji"
+				},
+				"feminine.plural": {
+					"nominative": "tobulosios",
+					"genitive": "tobulųjų",
+					"dative": "tobulosioms",
+					"accusative": "tobuląsias",
+					"instrumental": "tobulosiomis",
+					"locative": "tobulosiose",
+					"vocative": "tobulosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tobulesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tobulesnis",
+					"genitive": "tobulesnio",
+					"dative": "tobulesniam",
+					"accusative": "tobulesnį",
+					"instrumental": "tobulesniu",
+					"locative": "tobulesniame",
+					"vocative": "tobulesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tobulesni",
+					"genitive": "tobulesnių",
+					"dative": "tobulesniems",
+					"accusative": "tobulesnius",
+					"instrumental": "tobulesniais",
+					"locative": "tobulesniuose",
+					"vocative": "tobulesni"
+				},
+				"feminine.singular": {
+					"nominative": "tobulesnė",
+					"genitive": "tobulesnės",
+					"dative": "tobulesnei",
+					"accusative": "tobulesnę",
+					"instrumental": "tobulesne",
+					"locative": "tobulesnėje",
+					"vocative": "tobulesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tobulesnės",
+					"genitive": "tobulesnių",
+					"dative": "tobulesnėms",
+					"accusative": "tobulesnes",
+					"instrumental": "tobulesnėmis",
+					"locative": "tobulesnėse",
+					"vocative": "tobulesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tobuliausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tobuliausias",
+					"genitive": "tobuliausio",
+					"dative": "tobuliausiam",
+					"accusative": "tobuliausią",
+					"instrumental": "tobuliausiu",
+					"locative": "tobuliausiame",
+					"vocative": "tobuliausias"
+				},
+				"masculine.plural": {
+					"nominative": "tobuliausi",
+					"genitive": "tobuliausių",
+					"dative": "tobuliausiems",
+					"accusative": "tobuliausius",
+					"instrumental": "tobuliausiais",
+					"locative": "tobuliausiuose",
+					"vocative": "tobuliausi"
+				},
+				"feminine.singular": {
+					"nominative": "tobuliausia",
+					"genitive": "tobuliausios",
+					"dative": "tobuliausiai",
+					"accusative": "tobuliausią",
+					"instrumental": "tobuliausia",
+					"locative": "tobuliausioje",
+					"vocative": "tobuliausia"
+				},
+				"feminine.plural": {
+					"nominative": "tobuliausios",
+					"genitive": "tobuliausių",
+					"dative": "tobuliausioms",
+					"accusative": "tobuliausias",
+					"instrumental": "tobuliausiomis",
+					"locative": "tobuliausiose",
+					"vocative": "tobuliausios"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "laĩsvė",
 	"plain": "laisvė",
+	"stressedForms": [
+		"laĩsvė"
+	],
+	"plainForms": [
+		"laisvė",
+		"laisvės",
+		"laisvių",
+		"laisvei",
+		"laisvėms",
+		"laisvę",
+		"laisves",
+		"laisve",
+		"laisvėmis",
+		"laisvėje",
+		"laisvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "laĩsvėmis",
 					"locative": "laĩsvėse",
 					"vocative": "laĩsvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laisvė",
+					"genitive": "laisvės",
+					"dative": "laisvei",
+					"accusative": "laisvę",
+					"instrumental": "laisve",
+					"locative": "laisvėje",
+					"vocative": "laisve"
+				},
+				"plural": {
+					"nominative": "laisvės",
+					"genitive": "laisvių",
+					"dative": "laisvėms",
+					"accusative": "laisves",
+					"instrumental": "laisvėmis",
+					"locative": "laisvėse",
+					"vocative": "laisvės"
 				}
 			}
 		}

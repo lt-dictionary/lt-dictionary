@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "prekýba",
 	"plain": "prekyba",
+	"stressedForms": [
+		"prekýba"
+	],
+	"plainForms": [
+		"prekyba",
+		"prekybos",
+		"prekybų",
+		"prekybai",
+		"prekyboms",
+		"prekybą",
+		"prekybas",
+		"prekybomis",
+		"prekyboje",
+		"prekybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "prekýbomis",
 					"locative": "prekýbose",
 					"vocative": "prekýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prekyba",
+					"genitive": "prekybos",
+					"dative": "prekybai",
+					"accusative": "prekybą",
+					"instrumental": "prekyba",
+					"locative": "prekyboje",
+					"vocative": "prekyba"
+				},
+				"plural": {
+					"nominative": "prekybos",
+					"genitive": "prekybų",
+					"dative": "prekyboms",
+					"accusative": "prekybas",
+					"instrumental": "prekybomis",
+					"locative": "prekybose",
+					"vocative": "prekybos"
 				}
 			}
 		}

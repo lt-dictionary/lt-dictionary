@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ankštìras",
 	"plain": "ankštiras",
+	"stressedForms": [
+		"ankštìras"
+	],
+	"plainForms": [
+		"ankštiras",
+		"ankštirai",
+		"ankštiro",
+		"ankštirų",
+		"ankštirui",
+		"ankštirams",
+		"ankštirą",
+		"ankštirus",
+		"ankštiru",
+		"ankštirais",
+		"ankštire",
+		"ankštiruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ankštìrais",
 					"locative": "ankštìruose",
 					"vocative": "ankštìrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ankštiras",
+					"genitive": "ankštiro",
+					"dative": "ankštirui",
+					"accusative": "ankštirą",
+					"instrumental": "ankštiru",
+					"locative": "ankštire",
+					"vocative": "ankštire"
+				},
+				"plural": {
+					"nominative": "ankštirai",
+					"genitive": "ankštirų",
+					"dative": "ankštirams",
+					"accusative": "ankštirus",
+					"instrumental": "ankštirais",
+					"locative": "ankštiruose",
+					"vocative": "ankštirai"
 				}
 			}
 		}

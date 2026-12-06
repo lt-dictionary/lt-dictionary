@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "juñkti",
 	"plain": "junkti",
+	"stressedForms": [
+		"juñkti"
+	],
+	"plainForms": [
+		"junkti",
+		"junkstu",
+		"junkau",
+		"junkdavau",
+		"junksiu",
+		"junkčiau",
+		"junksti",
+		"junkai",
+		"junkdavai",
+		"junksi",
+		"junktum",
+		"junktumei",
+		"junksta",
+		"junko",
+		"junkdavo",
+		"junks",
+		"junktų",
+		"junkstame",
+		"junkstam",
+		"junkome",
+		"junkom",
+		"junkdavome",
+		"junkdavom",
+		"junksime",
+		"junksim",
+		"junktumėme",
+		"junktumėm",
+		"junktume",
+		"junkstate",
+		"junkstat",
+		"junkote",
+		"junkot",
+		"junkdavote",
+		"junkdavot",
+		"junksite",
+		"junksit",
+		"junktumėte",
+		"junktumėt",
+		"junk",
+		"junki",
+		"junkime",
+		"junkim",
+		"junkite",
+		"junkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "juñk, juñki",
 					"secondPlural": "juñkite, juñkit",
 					"firstPlural": "juñkime, juñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "junkstu",
+					"secondSingular": "junksti",
+					"thirdSingular": "junksta",
+					"firstPlural": "junkstame, junkstam",
+					"secondPlural": "junkstate, junkstat",
+					"thirdPlural": "junksta"
+				},
+				"past": {
+					"firstSingular": "junkau",
+					"secondSingular": "junkai",
+					"thirdSingular": "junko",
+					"firstPlural": "junkome, junkom",
+					"secondPlural": "junkote, junkot",
+					"thirdPlural": "junko"
+				},
+				"pastFrequent": {
+					"firstSingular": "junkdavau",
+					"secondSingular": "junkdavai",
+					"thirdSingular": "junkdavo",
+					"firstPlural": "junkdavome, junkdavom",
+					"secondPlural": "junkdavote, junkdavot",
+					"thirdPlural": "junkdavo"
+				},
+				"future": {
+					"firstSingular": "junksiu",
+					"secondSingular": "junksi",
+					"thirdSingular": "junks",
+					"firstPlural": "junksime, junksim",
+					"secondPlural": "junksite, junksit",
+					"thirdPlural": "junks"
+				},
+				"conditional": {
+					"firstSingular": "junkčiau",
+					"secondSingular": "junktum, junktumei",
+					"thirdSingular": "junktų",
+					"firstPlural": "junktumėme, junktumėm, junktume",
+					"secondPlural": "junktumėte, junktumėt",
+					"thirdPlural": "junktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "junk, junki",
+					"secondPlural": "junkite, junkit",
+					"firstPlural": "junkime, junkim"
 				}
 			}
 		}

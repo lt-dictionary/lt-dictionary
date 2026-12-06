@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃tininkas",
 	"plain": "vartininkas",
+	"stressedForms": [
+		"var̃tininkas"
+	],
+	"plainForms": [
+		"vartininkas",
+		"vartininkai",
+		"vartininko",
+		"vartininkų",
+		"vartininkui",
+		"vartininkams",
+		"vartininką",
+		"vartininkus",
+		"vartininku",
+		"vartininkais",
+		"vartininke",
+		"vartininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "var̃tininkais",
 					"locative": "var̃tininkuose",
 					"vocative": "var̃tininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vartininkas",
+					"genitive": "vartininko",
+					"dative": "vartininkui",
+					"accusative": "vartininką",
+					"instrumental": "vartininku",
+					"locative": "vartininke",
+					"vocative": "vartininke"
+				},
+				"plural": {
+					"nominative": "vartininkai",
+					"genitive": "vartininkų",
+					"dative": "vartininkams",
+					"accusative": "vartininkus",
+					"instrumental": "vartininkais",
+					"locative": "vartininkuose",
+					"vocative": "vartininkai"
 				}
 			}
 		}

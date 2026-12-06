@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kaũpas",
 	"plain": "kaupas",
+	"stressedForms": [
+		"kaũpas"
+	],
+	"plainForms": [
+		"kaupas",
+		"kaupai",
+		"kaupo",
+		"kaupų",
+		"kaupui",
+		"kaupams",
+		"kaupą",
+		"kaupus",
+		"kaupu",
+		"kaupais",
+		"kaupe",
+		"kaupuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaupaĩs",
 					"locative": "kaupuosè",
 					"vocative": "kaupaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaupas",
+					"genitive": "kaupo",
+					"dative": "kaupui",
+					"accusative": "kaupą",
+					"instrumental": "kaupu",
+					"locative": "kaupe",
+					"vocative": "kaupe"
+				},
+				"plural": {
+					"nominative": "kaupai",
+					"genitive": "kaupų",
+					"dative": "kaupams",
+					"accusative": "kaupus",
+					"instrumental": "kaupais",
+					"locative": "kaupuose",
+					"vocative": "kaupai"
 				}
 			}
 		}

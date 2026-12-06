@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "piliẽtė",
 	"plain": "pilietė",
+	"stressedForms": [
+		"piliẽtė"
+	],
+	"plainForms": [
+		"pilietė",
+		"pilietės",
+		"piliečių",
+		"pilietei",
+		"pilietėms",
+		"pilietę",
+		"pilietes",
+		"piliete",
+		"pilietėmis",
+		"pilietėje",
+		"pilietėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "piliẽtėmis",
 					"locative": "piliẽtėse",
 					"vocative": "piliẽtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pilietė",
+					"genitive": "pilietės",
+					"dative": "pilietei",
+					"accusative": "pilietę",
+					"instrumental": "piliete",
+					"locative": "pilietėje",
+					"vocative": "piliete"
+				},
+				"plural": {
+					"nominative": "pilietės",
+					"genitive": "piliečių",
+					"dative": "pilietėms",
+					"accusative": "pilietes",
+					"instrumental": "pilietėmis",
+					"locative": "pilietėse",
+					"vocative": "pilietės"
 				}
 			}
 		}

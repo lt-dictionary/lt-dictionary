@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vir̃šininkas",
 	"plain": "viršininkas",
+	"stressedForms": [
+		"vir̃šininkas"
+	],
+	"plainForms": [
+		"viršininkas",
+		"viršininkai",
+		"viršininko",
+		"viršininkų",
+		"viršininkui",
+		"viršininkams",
+		"viršininką",
+		"viršininkus",
+		"viršininku",
+		"viršininkais",
+		"viršininke",
+		"viršininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vir̃šininkais",
 					"locative": "vir̃šininkuose",
 					"vocative": "vir̃šininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "viršininkas",
+					"genitive": "viršininko",
+					"dative": "viršininkui",
+					"accusative": "viršininką",
+					"instrumental": "viršininku",
+					"locative": "viršininke",
+					"vocative": "viršininke"
+				},
+				"plural": {
+					"nominative": "viršininkai",
+					"genitive": "viršininkų",
+					"dative": "viršininkams",
+					"accusative": "viršininkus",
+					"instrumental": "viršininkais",
+					"locative": "viršininkuose",
+					"vocative": "viršininkai"
 				}
 			}
 		}

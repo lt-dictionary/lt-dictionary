@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žvakùtė",
 	"plain": "žvakutė",
+	"stressedForms": [
+		"žvakùtė"
+	],
+	"plainForms": [
+		"žvakutė",
+		"žvakutės",
+		"žvakučių",
+		"žvakutei",
+		"žvakutėms",
+		"žvakutę",
+		"žvakutes",
+		"žvakute",
+		"žvakutėmis",
+		"žvakutėje",
+		"žvakutėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "žvakùtėmis",
 					"locative": "žvakùtėse",
 					"vocative": "žvakùtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvakutė",
+					"genitive": "žvakutės",
+					"dative": "žvakutei",
+					"accusative": "žvakutę",
+					"instrumental": "žvakute",
+					"locative": "žvakutėje",
+					"vocative": "žvakute"
+				},
+				"plural": {
+					"nominative": "žvakutės",
+					"genitive": "žvakučių",
+					"dative": "žvakutėms",
+					"accusative": "žvakutes",
+					"instrumental": "žvakutėmis",
+					"locative": "žvakutėse",
+					"vocative": "žvakutės"
 				}
 			}
 		}

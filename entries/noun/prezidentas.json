@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prezideñtas",
 	"plain": "prezidentas",
+	"stressedForms": [
+		"prezideñtas"
+	],
+	"plainForms": [
+		"prezidentas",
+		"prezidentai",
+		"prezidento",
+		"prezidentų",
+		"prezidentui",
+		"prezidentams",
+		"prezidentą",
+		"prezidentus",
+		"prezidentu",
+		"prezidentais",
+		"prezidente",
+		"prezidentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prezideñtais",
 					"locative": "prezideñtuose",
 					"vocative": "prezideñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prezidentas",
+					"genitive": "prezidento",
+					"dative": "prezidentui",
+					"accusative": "prezidentą",
+					"instrumental": "prezidentu",
+					"locative": "prezidente",
+					"vocative": "prezidente"
+				},
+				"plural": {
+					"nominative": "prezidentai",
+					"genitive": "prezidentų",
+					"dative": "prezidentams",
+					"accusative": "prezidentus",
+					"instrumental": "prezidentais",
+					"locative": "prezidentuose",
+					"vocative": "prezidentai"
 				}
 			}
 		}

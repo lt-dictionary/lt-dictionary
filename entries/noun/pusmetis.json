@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "pùsmetis",
 	"plain": "pusmetis",
+	"stressedForms": [
+		"pùsmetis"
+	],
+	"plainForms": [
+		"pusmetis",
+		"pusmečiai",
+		"pusmečio",
+		"pusmečių",
+		"pusmečiui",
+		"pusmečiams",
+		"pusmetį",
+		"pusmečius",
+		"pusmečiu",
+		"pusmečiais",
+		"pusmetyje",
+		"pusmečiuose",
+		"pusmeti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "pùsmečiais",
 					"locative": "pùsmečiuose",
 					"vocative": "pùsmečiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pusmetis",
+					"genitive": "pusmečio",
+					"dative": "pusmečiui",
+					"accusative": "pusmetį",
+					"instrumental": "pusmečiu",
+					"locative": "pusmetyje",
+					"vocative": "pusmeti"
+				},
+				"plural": {
+					"nominative": "pusmečiai",
+					"genitive": "pusmečių",
+					"dative": "pusmečiams",
+					"accusative": "pusmečius",
+					"instrumental": "pusmečiais",
+					"locative": "pusmečiuose",
+					"vocative": "pusmečiai"
 				}
 			}
 		}

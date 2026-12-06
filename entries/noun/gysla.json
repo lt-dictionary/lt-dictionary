@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gýsla",
 	"plain": "gysla",
+	"stressedForms": [
+		"gýsla"
+	],
+	"plainForms": [
+		"gysla",
+		"gyslos",
+		"gyslų",
+		"gyslai",
+		"gysloms",
+		"gyslą",
+		"gyslas",
+		"gyslomis",
+		"gysloje",
+		"gyslose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gýslomis",
 					"locative": "gýslose",
 					"vocative": "gýslos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gysla",
+					"genitive": "gyslos",
+					"dative": "gyslai",
+					"accusative": "gyslą",
+					"instrumental": "gysla",
+					"locative": "gysloje",
+					"vocative": "gysla"
+				},
+				"plural": {
+					"nominative": "gyslos",
+					"genitive": "gyslų",
+					"dative": "gysloms",
+					"accusative": "gyslas",
+					"instrumental": "gyslomis",
+					"locative": "gyslose",
+					"vocative": "gyslos"
 				}
 			}
 		}

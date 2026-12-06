@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pul̃ti",
 	"plain": "pulti",
+	"stressedForms": [
+		"pul̃ti"
+	],
+	"plainForms": [
+		"pulti",
+		"puolu",
+		"puoliau",
+		"puldavau",
+		"pulsiu",
+		"pulčiau",
+		"puoli",
+		"puolei",
+		"puldavai",
+		"pulsi",
+		"pultum",
+		"pultumei",
+		"puola",
+		"puolė",
+		"puldavo",
+		"puls",
+		"pultų",
+		"puolame",
+		"puolam",
+		"puolėme",
+		"puolėm",
+		"puldavome",
+		"puldavom",
+		"pulsime",
+		"pulsim",
+		"pultumėme",
+		"pultumėm",
+		"pultume",
+		"puolate",
+		"puolat",
+		"puolėte",
+		"puolėt",
+		"puldavote",
+		"puldavot",
+		"pulsite",
+		"pulsit",
+		"pultumėte",
+		"pultumėt",
+		"pulk",
+		"pulki",
+		"pulkime",
+		"pulkim",
+		"pulkite",
+		"pulkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pul̃k, pul̃ki",
 					"secondPlural": "pul̃kite, pul̃kit",
 					"firstPlural": "pul̃kime, pul̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "puolu",
+					"secondSingular": "puoli",
+					"thirdSingular": "puola",
+					"firstPlural": "puolame, puolam",
+					"secondPlural": "puolate, puolat",
+					"thirdPlural": "puola"
+				},
+				"past": {
+					"firstSingular": "puoliau",
+					"secondSingular": "puolei",
+					"thirdSingular": "puolė",
+					"firstPlural": "puolėme, puolėm",
+					"secondPlural": "puolėte, puolėt",
+					"thirdPlural": "puolė"
+				},
+				"pastFrequent": {
+					"firstSingular": "puldavau",
+					"secondSingular": "puldavai",
+					"thirdSingular": "puldavo",
+					"firstPlural": "puldavome, puldavom",
+					"secondPlural": "puldavote, puldavot",
+					"thirdPlural": "puldavo"
+				},
+				"future": {
+					"firstSingular": "pulsiu",
+					"secondSingular": "pulsi",
+					"thirdSingular": "puls",
+					"firstPlural": "pulsime, pulsim",
+					"secondPlural": "pulsite, pulsit",
+					"thirdPlural": "puls"
+				},
+				"conditional": {
+					"firstSingular": "pulčiau",
+					"secondSingular": "pultum, pultumei",
+					"thirdSingular": "pultų",
+					"firstPlural": "pultumėme, pultumėm, pultume",
+					"secondPlural": "pultumėte, pultumėt",
+					"thirdPlural": "pultų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pulk, pulki",
+					"secondPlural": "pulkite, pulkit",
+					"firstPlural": "pulkime, pulkim"
 				}
 			}
 		}

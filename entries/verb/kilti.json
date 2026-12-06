@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kil̃ti",
 	"plain": "kilti",
+	"stressedForms": [
+		"kil̃ti"
+	],
+	"plainForms": [
+		"kilti",
+		"kylu",
+		"kilau",
+		"kildavau",
+		"kilsiu",
+		"kilčiau",
+		"kyli",
+		"kilai",
+		"kildavai",
+		"kilsi",
+		"kiltum",
+		"kiltumei",
+		"kyla",
+		"kilo",
+		"kildavo",
+		"kils",
+		"kiltų",
+		"kylame",
+		"kylam",
+		"kilome",
+		"kilom",
+		"kildavome",
+		"kildavom",
+		"kilsime",
+		"kilsim",
+		"kiltumėme",
+		"kiltumėm",
+		"kiltume",
+		"kylate",
+		"kylat",
+		"kilote",
+		"kilot",
+		"kildavote",
+		"kildavot",
+		"kilsite",
+		"kilsit",
+		"kiltumėte",
+		"kiltumėt",
+		"kilk",
+		"kilki",
+		"kilkime",
+		"kilkim",
+		"kilkite",
+		"kilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kil̃k, kil̃ki",
 					"secondPlural": "kil̃kite, kil̃kit",
 					"firstPlural": "kil̃kime, kil̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kylu",
+					"secondSingular": "kyli",
+					"thirdSingular": "kyla",
+					"firstPlural": "kylame, kylam",
+					"secondPlural": "kylate, kylat",
+					"thirdPlural": "kyla"
+				},
+				"past": {
+					"firstSingular": "kilau",
+					"secondSingular": "kilai",
+					"thirdSingular": "kilo",
+					"firstPlural": "kilome, kilom",
+					"secondPlural": "kilote, kilot",
+					"thirdPlural": "kilo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kildavau",
+					"secondSingular": "kildavai",
+					"thirdSingular": "kildavo",
+					"firstPlural": "kildavome, kildavom",
+					"secondPlural": "kildavote, kildavot",
+					"thirdPlural": "kildavo"
+				},
+				"future": {
+					"firstSingular": "kilsiu",
+					"secondSingular": "kilsi",
+					"thirdSingular": "kils",
+					"firstPlural": "kilsime, kilsim",
+					"secondPlural": "kilsite, kilsit",
+					"thirdPlural": "kils"
+				},
+				"conditional": {
+					"firstSingular": "kilčiau",
+					"secondSingular": "kiltum, kiltumei",
+					"thirdSingular": "kiltų",
+					"firstPlural": "kiltumėme, kiltumėm, kiltume",
+					"secondPlural": "kiltumėte, kiltumėt",
+					"thirdPlural": "kiltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kilk, kilki",
+					"secondPlural": "kilkite, kilkit",
+					"firstPlural": "kilkime, kilkim"
 				}
 			}
 		}

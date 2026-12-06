@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "kalendõrinis",
 	"plain": "kalendorinis",
+	"stressedForms": [
+		"kalendõrinis"
+	],
+	"plainForms": [
+		"kalendorinis",
+		"kalendoriniai",
+		"kalendorinė",
+		"kalendorinės",
+		"kalendorinio",
+		"kalendorinių",
+		"kalendoriniam",
+		"kalendoriniams",
+		"kalendorinei",
+		"kalendorinėms",
+		"kalendorinį",
+		"kalendorinius",
+		"kalendorinę",
+		"kalendorines",
+		"kalendoriniu",
+		"kalendoriniais",
+		"kalendorine",
+		"kalendorinėmis",
+		"kalendoriniame",
+		"kalendoriniuose",
+		"kalendorinėje",
+		"kalendorinėse",
+		"kalendorinysis",
+		"kalendorinieji",
+		"kalendorinioji",
+		"kalendoriniosios",
+		"kalendoriniojo",
+		"kalendoriniųjų",
+		"kalendoriniajam",
+		"kalendoriniesiems",
+		"kalendoriniajai",
+		"kalendoriniosioms",
+		"kalendorinįjį",
+		"kalendoriniuosius",
+		"kalendoriniąją",
+		"kalendoriniąsias",
+		"kalendoriniuoju",
+		"kalendoriniaisiais",
+		"kalendoriniąja",
+		"kalendoriniosiomis",
+		"kalendoriniajame",
+		"kalendoriniuosiuose",
+		"kalendoriniojoje",
+		"kalendoriniosiose",
+		"kalendorinesnis",
+		"kalendorinesni",
+		"kalendorinesnė",
+		"kalendorinesnės",
+		"kalendorinesnio",
+		"kalendorinesnių",
+		"kalendorinesniam",
+		"kalendorinesniems",
+		"kalendorinesnei",
+		"kalendorinesnėms",
+		"kalendorinesnį",
+		"kalendorinesnius",
+		"kalendorinesnę",
+		"kalendorinesnes",
+		"kalendorinesniu",
+		"kalendorinesniais",
+		"kalendorinesne",
+		"kalendorinesnėmis",
+		"kalendorinesniame",
+		"kalendorinesniuose",
+		"kalendorinesnėje",
+		"kalendorinesnėse",
+		"kalendoriniausias",
+		"kalendoriniausi",
+		"kalendoriniausia",
+		"kalendoriniausios",
+		"kalendoriniausio",
+		"kalendoriniausių",
+		"kalendoriniausiam",
+		"kalendoriniausiems",
+		"kalendoriniausiai",
+		"kalendoriniausioms",
+		"kalendoriniausią",
+		"kalendoriniausius",
+		"kalendoriniausiu",
+		"kalendoriniausiais",
+		"kalendoriniausiomis",
+		"kalendoriniausiame",
+		"kalendoriniausiuose",
+		"kalendoriniausioje",
+		"kalendoriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "kalendoriniáusiomis",
 					"locative": "kalendoriniáusiose",
 					"vocative": "kalendoriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kalendorinis",
+					"genitive": "kalendorinio",
+					"dative": "kalendoriniam",
+					"accusative": "kalendorinį",
+					"instrumental": "kalendoriniu",
+					"locative": "kalendoriniame",
+					"vocative": "kalendorinis"
+				},
+				"masculine.plural": {
+					"nominative": "kalendoriniai",
+					"genitive": "kalendorinių",
+					"dative": "kalendoriniams",
+					"accusative": "kalendorinius",
+					"instrumental": "kalendoriniais",
+					"locative": "kalendoriniuose",
+					"vocative": "kalendoriniai"
+				},
+				"feminine.singular": {
+					"nominative": "kalendorinė",
+					"genitive": "kalendorinės",
+					"dative": "kalendorinei",
+					"accusative": "kalendorinę",
+					"instrumental": "kalendorine",
+					"locative": "kalendorinėje",
+					"vocative": "kalendorinė"
+				},
+				"feminine.plural": {
+					"nominative": "kalendorinės",
+					"genitive": "kalendorinių",
+					"dative": "kalendorinėms",
+					"accusative": "kalendorines",
+					"instrumental": "kalendorinėmis",
+					"locative": "kalendorinėse",
+					"vocative": "kalendorinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kalendorinysis",
+					"genitive": "kalendoriniojo",
+					"dative": "kalendoriniajam",
+					"accusative": "kalendorinįjį",
+					"instrumental": "kalendoriniuoju",
+					"locative": "kalendoriniajame",
+					"vocative": "kalendorinysis"
+				},
+				"masculine.plural": {
+					"nominative": "kalendorinieji",
+					"genitive": "kalendoriniųjų",
+					"dative": "kalendoriniesiems",
+					"accusative": "kalendoriniuosius",
+					"instrumental": "kalendoriniaisiais",
+					"locative": "kalendoriniuosiuose",
+					"vocative": "kalendorinieji"
+				},
+				"feminine.singular": {
+					"nominative": "kalendorinioji",
+					"genitive": "kalendoriniosios",
+					"dative": "kalendoriniajai",
+					"accusative": "kalendoriniąją",
+					"instrumental": "kalendoriniąja",
+					"locative": "kalendoriniojoje",
+					"vocative": "kalendorinioji"
+				},
+				"feminine.plural": {
+					"nominative": "kalendoriniosios",
+					"genitive": "kalendoriniųjų",
+					"dative": "kalendoriniosioms",
+					"accusative": "kalendoriniąsias",
+					"instrumental": "kalendoriniosiomis",
+					"locative": "kalendoriniosiose",
+					"vocative": "kalendoriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kalendorinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kalendorinesnis",
+					"genitive": "kalendorinesnio",
+					"dative": "kalendorinesniam",
+					"accusative": "kalendorinesnį",
+					"instrumental": "kalendorinesniu",
+					"locative": "kalendorinesniame",
+					"vocative": "kalendorinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "kalendorinesni",
+					"genitive": "kalendorinesnių",
+					"dative": "kalendorinesniems",
+					"accusative": "kalendorinesnius",
+					"instrumental": "kalendorinesniais",
+					"locative": "kalendorinesniuose",
+					"vocative": "kalendorinesni"
+				},
+				"feminine.singular": {
+					"nominative": "kalendorinesnė",
+					"genitive": "kalendorinesnės",
+					"dative": "kalendorinesnei",
+					"accusative": "kalendorinesnę",
+					"instrumental": "kalendorinesne",
+					"locative": "kalendorinesnėje",
+					"vocative": "kalendorinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "kalendorinesnės",
+					"genitive": "kalendorinesnių",
+					"dative": "kalendorinesnėms",
+					"accusative": "kalendorinesnes",
+					"instrumental": "kalendorinesnėmis",
+					"locative": "kalendorinesnėse",
+					"vocative": "kalendorinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kalendoriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kalendoriniausias",
+					"genitive": "kalendoriniausio",
+					"dative": "kalendoriniausiam",
+					"accusative": "kalendoriniausią",
+					"instrumental": "kalendoriniausiu",
+					"locative": "kalendoriniausiame",
+					"vocative": "kalendoriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "kalendoriniausi",
+					"genitive": "kalendoriniausių",
+					"dative": "kalendoriniausiems",
+					"accusative": "kalendoriniausius",
+					"instrumental": "kalendoriniausiais",
+					"locative": "kalendoriniausiuose",
+					"vocative": "kalendoriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "kalendoriniausia",
+					"genitive": "kalendoriniausios",
+					"dative": "kalendoriniausiai",
+					"accusative": "kalendoriniausią",
+					"instrumental": "kalendoriniausia",
+					"locative": "kalendoriniausioje",
+					"vocative": "kalendoriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "kalendoriniausios",
+					"genitive": "kalendoriniausių",
+					"dative": "kalendoriniausioms",
+					"accusative": "kalendoriniausias",
+					"instrumental": "kalendoriniausiomis",
+					"locative": "kalendoriniausiose",
+					"vocative": "kalendoriniausios"
 				}
 			}
 		}

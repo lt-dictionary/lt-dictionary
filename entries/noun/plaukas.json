@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "plaũkas",
 	"plain": "plaukas",
+	"stressedForms": [
+		"plaũkas"
+	],
+	"plainForms": [
+		"plaukas",
+		"plaukai",
+		"plauko",
+		"plaukų",
+		"plaukui",
+		"plaukams",
+		"plauką",
+		"plaukus",
+		"plauku",
+		"plaukais",
+		"plauke",
+		"plaukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "plaukaĩs",
 					"locative": "plaukuosè",
 					"vocative": "plaukaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plaukas",
+					"genitive": "plauko",
+					"dative": "plaukui",
+					"accusative": "plauką",
+					"instrumental": "plauku",
+					"locative": "plauke",
+					"vocative": "plauke"
+				},
+				"plural": {
+					"nominative": "plaukai",
+					"genitive": "plaukų",
+					"dative": "plaukams",
+					"accusative": "plaukus",
+					"instrumental": "plaukais",
+					"locative": "plaukuose",
+					"vocative": "plaukai"
 				}
 			}
 		}

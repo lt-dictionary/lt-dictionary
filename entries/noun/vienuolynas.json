@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vienuolýnas",
 	"plain": "vienuolynas",
+	"stressedForms": [
+		"vienuolýnas"
+	],
+	"plainForms": [
+		"vienuolynas",
+		"vienuolynai",
+		"vienuolyno",
+		"vienuolynų",
+		"vienuolynui",
+		"vienuolynams",
+		"vienuolyną",
+		"vienuolynus",
+		"vienuolynu",
+		"vienuolynais",
+		"vienuolyne",
+		"vienuolynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vienuolýnais",
 					"locative": "vienuolýnuose",
 					"vocative": "vienuolýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vienuolynas",
+					"genitive": "vienuolyno",
+					"dative": "vienuolynui",
+					"accusative": "vienuolyną",
+					"instrumental": "vienuolynu",
+					"locative": "vienuolyne",
+					"vocative": "vienuolyne"
+				},
+				"plural": {
+					"nominative": "vienuolynai",
+					"genitive": "vienuolynų",
+					"dative": "vienuolynams",
+					"accusative": "vienuolynus",
+					"instrumental": "vienuolynais",
+					"locative": "vienuolynuose",
+					"vocative": "vienuolynai"
 				}
 			}
 		}

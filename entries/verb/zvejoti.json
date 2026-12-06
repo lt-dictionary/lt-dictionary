@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žvejóti",
 	"plain": "žvejoti",
+	"stressedForms": [
+		"žvejóti"
+	],
+	"plainForms": [
+		"žvejoti",
+		"žvejoju",
+		"žvejojau",
+		"žvejodavau",
+		"žvejosiu",
+		"žvejočiau",
+		"žvejoji",
+		"žvejojai",
+		"žvejodavai",
+		"žvejosi",
+		"žvejotum",
+		"žvejotumei",
+		"žvejoja",
+		"žvejojo",
+		"žvejodavo",
+		"žvejos",
+		"žvejotų",
+		"žvejojame",
+		"žvejojam",
+		"žvejojome",
+		"žvejojom",
+		"žvejodavome",
+		"žvejodavom",
+		"žvejosime",
+		"žvejosim",
+		"žvejotumėme",
+		"žvejotumėm",
+		"žvejotume",
+		"žvejojate",
+		"žvejojat",
+		"žvejojote",
+		"žvejojot",
+		"žvejodavote",
+		"žvejodavot",
+		"žvejosite",
+		"žvejosit",
+		"žvejotumėte",
+		"žvejotumėt",
+		"žvejok",
+		"žvejoki",
+		"žvejokime",
+		"žvejokim",
+		"žvejokite",
+		"žvejokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žvejók, žvejóki",
 					"secondPlural": "žvejókite, žvejókit",
 					"firstPlural": "žvejókime, žvejókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žvejoju",
+					"secondSingular": "žvejoji",
+					"thirdSingular": "žvejoja",
+					"firstPlural": "žvejojame, žvejojam",
+					"secondPlural": "žvejojate, žvejojat",
+					"thirdPlural": "žvejoja"
+				},
+				"past": {
+					"firstSingular": "žvejojau",
+					"secondSingular": "žvejojai",
+					"thirdSingular": "žvejojo",
+					"firstPlural": "žvejojome, žvejojom",
+					"secondPlural": "žvejojote, žvejojot",
+					"thirdPlural": "žvejojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žvejodavau",
+					"secondSingular": "žvejodavai",
+					"thirdSingular": "žvejodavo",
+					"firstPlural": "žvejodavome, žvejodavom",
+					"secondPlural": "žvejodavote, žvejodavot",
+					"thirdPlural": "žvejodavo"
+				},
+				"future": {
+					"firstSingular": "žvejosiu",
+					"secondSingular": "žvejosi",
+					"thirdSingular": "žvejos",
+					"firstPlural": "žvejosime, žvejosim",
+					"secondPlural": "žvejosite, žvejosit",
+					"thirdPlural": "žvejos"
+				},
+				"conditional": {
+					"firstSingular": "žvejočiau",
+					"secondSingular": "žvejotum, žvejotumei",
+					"thirdSingular": "žvejotų",
+					"firstPlural": "žvejotumėme, žvejotumėm, žvejotume",
+					"secondPlural": "žvejotumėte, žvejotumėt",
+					"thirdPlural": "žvejotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žvejok, žvejoki",
+					"secondPlural": "žvejokite, žvejokit",
+					"firstPlural": "žvejokime, žvejokim"
 				}
 			}
 		}

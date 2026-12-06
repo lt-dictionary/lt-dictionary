@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "mė́nuo",
 	"plain": "mėnuo",
+	"stressedForms": [
+		"mė́nuo"
+	],
+	"plainForms": [
+		"mėnuo",
+		"mėnenys",
+		"mėnens",
+		"mėnenų",
+		"mėneniui",
+		"mėnenims",
+		"mėnenį",
+		"mėnenis",
+		"mėneniu",
+		"mėnenimis",
+		"mėnenyje",
+		"mėnenyse",
+		"mėnenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "mė́nenimis",
 					"locative": "mė́nenyse",
 					"vocative": "mė́nenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mėnuo",
+					"genitive": "mėnens",
+					"dative": "mėneniui",
+					"accusative": "mėnenį",
+					"instrumental": "mėneniu",
+					"locative": "mėnenyje",
+					"vocative": "mėnenie"
+				},
+				"plural": {
+					"nominative": "mėnenys",
+					"genitive": "mėnenų",
+					"dative": "mėnenims",
+					"accusative": "mėnenis",
+					"instrumental": "mėnenimis",
+					"locative": "mėnenyse",
+					"vocative": "mėnenys"
 				}
 			}
 		}

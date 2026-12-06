@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "arbalètas",
 	"plain": "arbaletas",
+	"stressedForms": [
+		"arbalètas"
+	],
+	"plainForms": [
+		"arbaletas",
+		"arbaletai",
+		"arbaleto",
+		"arbaletų",
+		"arbaletui",
+		"arbaletams",
+		"arbaletą",
+		"arbaletus",
+		"arbaletu",
+		"arbaletais",
+		"arbalete",
+		"arbaletuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "arbalètais",
 					"locative": "arbalètuose",
 					"vocative": "arbalètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arbaletas",
+					"genitive": "arbaleto",
+					"dative": "arbaletui",
+					"accusative": "arbaletą",
+					"instrumental": "arbaletu",
+					"locative": "arbalete",
+					"vocative": "arbalete"
+				},
+				"plural": {
+					"nominative": "arbaletai",
+					"genitive": "arbaletų",
+					"dative": "arbaletams",
+					"accusative": "arbaletus",
+					"instrumental": "arbaletais",
+					"locative": "arbaletuose",
+					"vocative": "arbaletai"
 				}
 			}
 		}

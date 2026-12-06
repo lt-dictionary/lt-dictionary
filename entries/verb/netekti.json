@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "netèkti",
 	"plain": "netekti",
+	"stressedForms": [
+		"netèkti"
+	],
+	"plainForms": [
+		"netekti",
+		"netenku",
+		"netekau",
+		"netekdavau",
+		"neteksiu",
+		"netekčiau",
+		"netenki",
+		"netekai",
+		"netekdavai",
+		"neteksi",
+		"netektum",
+		"netektumei",
+		"netenka",
+		"neteko",
+		"netekdavo",
+		"neteks",
+		"netektų",
+		"netenkame",
+		"netenkam",
+		"netekome",
+		"netekom",
+		"netekdavome",
+		"netekdavom",
+		"neteksime",
+		"neteksim",
+		"netektumėme",
+		"netektumėm",
+		"netektume",
+		"netenkate",
+		"netenkat",
+		"netekote",
+		"netekot",
+		"netekdavote",
+		"netekdavot",
+		"neteksite",
+		"neteksit",
+		"netektumėte",
+		"netektumėt",
+		"netek",
+		"neteki",
+		"netekime",
+		"netekim",
+		"netekite",
+		"netekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "netèk, netèki",
 					"secondPlural": "netèkite, netèkit",
 					"firstPlural": "netèkime, netèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "netenku",
+					"secondSingular": "netenki",
+					"thirdSingular": "netenka",
+					"firstPlural": "netenkame, netenkam",
+					"secondPlural": "netenkate, netenkat",
+					"thirdPlural": "netenka"
+				},
+				"past": {
+					"firstSingular": "netekau",
+					"secondSingular": "netekai",
+					"thirdSingular": "neteko",
+					"firstPlural": "netekome, netekom",
+					"secondPlural": "netekote, netekot",
+					"thirdPlural": "neteko"
+				},
+				"pastFrequent": {
+					"firstSingular": "netekdavau",
+					"secondSingular": "netekdavai",
+					"thirdSingular": "netekdavo",
+					"firstPlural": "netekdavome, netekdavom",
+					"secondPlural": "netekdavote, netekdavot",
+					"thirdPlural": "netekdavo"
+				},
+				"future": {
+					"firstSingular": "neteksiu",
+					"secondSingular": "neteksi",
+					"thirdSingular": "neteks",
+					"firstPlural": "neteksime, neteksim",
+					"secondPlural": "neteksite, neteksit",
+					"thirdPlural": "neteks"
+				},
+				"conditional": {
+					"firstSingular": "netekčiau",
+					"secondSingular": "netektum, netektumei",
+					"thirdSingular": "netektų",
+					"firstPlural": "netektumėme, netektumėm, netektume",
+					"secondPlural": "netektumėte, netektumėt",
+					"thirdPlural": "netektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "netek, neteki",
+					"secondPlural": "netekite, netekit",
+					"firstPlural": "netekime, netekim"
 				}
 			}
 		}

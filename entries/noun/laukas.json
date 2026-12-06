@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laũkas",
 	"plain": "laukas",
+	"stressedForms": [
+		"laũkas"
+	],
+	"plainForms": [
+		"laukas",
+		"laukai",
+		"lauko",
+		"laukų",
+		"laukui",
+		"laukams",
+		"lauką",
+		"laukus",
+		"lauku",
+		"laukais",
+		"lauke",
+		"laukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laukaĩs",
 					"locative": "laukuosè",
 					"vocative": "laukaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laukas",
+					"genitive": "lauko",
+					"dative": "laukui",
+					"accusative": "lauką",
+					"instrumental": "lauku",
+					"locative": "lauke",
+					"vocative": "lauke"
+				},
+				"plural": {
+					"nominative": "laukai",
+					"genitive": "laukų",
+					"dative": "laukams",
+					"accusative": "laukus",
+					"instrumental": "laukais",
+					"locative": "laukuose",
+					"vocative": "laukai"
 				}
 			}
 		}

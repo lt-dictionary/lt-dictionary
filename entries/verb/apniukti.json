@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apniùkti",
 	"plain": "apniukti",
+	"stressedForms": [
+		"apniùkti"
+	],
+	"plainForms": [
+		"apniukti",
+		"apniukstu",
+		"apniukau",
+		"apniukdavau",
+		"apniuksiu",
+		"apniukčiau",
+		"apniuksti",
+		"apniukai",
+		"apniukdavai",
+		"apniuksi",
+		"apniuktum",
+		"apniuktumei",
+		"apniuksta",
+		"apniuko",
+		"apniukdavo",
+		"apniuks",
+		"apniuktų",
+		"apniukstame",
+		"apniukstam",
+		"apniukome",
+		"apniukom",
+		"apniukdavome",
+		"apniukdavom",
+		"apniuksime",
+		"apniuksim",
+		"apniuktumėme",
+		"apniuktumėm",
+		"apniuktume",
+		"apniukstate",
+		"apniukstat",
+		"apniukote",
+		"apniukot",
+		"apniukdavote",
+		"apniukdavot",
+		"apniuksite",
+		"apniuksit",
+		"apniuktumėte",
+		"apniuktumėt",
+		"apniuk",
+		"apniuki",
+		"apniukime",
+		"apniukim",
+		"apniukite",
+		"apniukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apniùk, apniùki",
 					"secondPlural": "apniùkite, apniùkit",
 					"firstPlural": "apniùkime, apniùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apniukstu",
+					"secondSingular": "apniuksti",
+					"thirdSingular": "apniuksta",
+					"firstPlural": "apniukstame, apniukstam",
+					"secondPlural": "apniukstate, apniukstat",
+					"thirdPlural": "apniuksta"
+				},
+				"past": {
+					"firstSingular": "apniukau",
+					"secondSingular": "apniukai",
+					"thirdSingular": "apniuko",
+					"firstPlural": "apniukome, apniukom",
+					"secondPlural": "apniukote, apniukot",
+					"thirdPlural": "apniuko"
+				},
+				"pastFrequent": {
+					"firstSingular": "apniukdavau",
+					"secondSingular": "apniukdavai",
+					"thirdSingular": "apniukdavo",
+					"firstPlural": "apniukdavome, apniukdavom",
+					"secondPlural": "apniukdavote, apniukdavot",
+					"thirdPlural": "apniukdavo"
+				},
+				"future": {
+					"firstSingular": "apniuksiu",
+					"secondSingular": "apniuksi",
+					"thirdSingular": "apniuks",
+					"firstPlural": "apniuksime, apniuksim",
+					"secondPlural": "apniuksite, apniuksit",
+					"thirdPlural": "apniuks"
+				},
+				"conditional": {
+					"firstSingular": "apniukčiau",
+					"secondSingular": "apniuktum, apniuktumei",
+					"thirdSingular": "apniuktų",
+					"firstPlural": "apniuktumėme, apniuktumėm, apniuktume",
+					"secondPlural": "apniuktumėte, apniuktumėt",
+					"thirdPlural": "apniuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apniuk, apniuki",
+					"secondPlural": "apniukite, apniukit",
+					"firstPlural": "apniukime, apniukim"
 				}
 			}
 		}

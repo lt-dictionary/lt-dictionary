@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "krỹkšti",
 	"plain": "krykšti",
+	"stressedForms": [
+		"krỹkšti"
+	],
+	"plainForms": [
+		"krykšti",
+		"krykščiu",
+		"krykščiau",
+		"krykšdavau",
+		"krykšiu",
+		"krykštei",
+		"krykšdavai",
+		"krykši",
+		"krykštum",
+		"krykštumei",
+		"krykščia",
+		"krykštė",
+		"krykšdavo",
+		"krykš",
+		"krykštų",
+		"krykščiame",
+		"krykščiam",
+		"krykštėme",
+		"krykštėm",
+		"krykšdavome",
+		"krykšdavom",
+		"krykšime",
+		"krykšim",
+		"krykštumėme",
+		"krykštumėm",
+		"krykštume",
+		"krykščiate",
+		"krykščiat",
+		"krykštėte",
+		"krykštėt",
+		"krykšdavote",
+		"krykšdavot",
+		"krykšite",
+		"krykšit",
+		"krykštumėte",
+		"krykštumėt",
+		"krykšk",
+		"krykški",
+		"krykškime",
+		"krykškim",
+		"krykškite",
+		"krykškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "krỹkšk, krỹkški",
 					"secondPlural": "krỹkškite, krỹkškit",
 					"firstPlural": "krỹkškime, krỹkškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krykščiu",
+					"secondSingular": "krykšti",
+					"thirdSingular": "krykščia",
+					"firstPlural": "krykščiame, krykščiam",
+					"secondPlural": "krykščiate, krykščiat",
+					"thirdPlural": "krykščia"
+				},
+				"past": {
+					"firstSingular": "krykščiau",
+					"secondSingular": "krykštei",
+					"thirdSingular": "krykštė",
+					"firstPlural": "krykštėme, krykštėm",
+					"secondPlural": "krykštėte, krykštėt",
+					"thirdPlural": "krykštė"
+				},
+				"pastFrequent": {
+					"firstSingular": "krykšdavau",
+					"secondSingular": "krykšdavai",
+					"thirdSingular": "krykšdavo",
+					"firstPlural": "krykšdavome, krykšdavom",
+					"secondPlural": "krykšdavote, krykšdavot",
+					"thirdPlural": "krykšdavo"
+				},
+				"future": {
+					"firstSingular": "krykšiu",
+					"secondSingular": "krykši",
+					"thirdSingular": "krykš",
+					"firstPlural": "krykšime, krykšim",
+					"secondPlural": "krykšite, krykšit",
+					"thirdPlural": "krykš"
+				},
+				"conditional": {
+					"firstSingular": "krykščiau",
+					"secondSingular": "krykštum, krykštumei",
+					"thirdSingular": "krykštų",
+					"firstPlural": "krykštumėme, krykštumėm, krykštume",
+					"secondPlural": "krykštumėte, krykštumėt",
+					"thirdPlural": "krykštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krykšk, krykški",
+					"secondPlural": "krykškite, krykškit",
+					"firstPlural": "krykškime, krykškim"
 				}
 			}
 		}

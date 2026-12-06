@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bučiúoti",
 	"plain": "bučiuoti",
+	"stressedForms": [
+		"bučiúoti"
+	],
+	"plainForms": [
+		"bučiuoti",
+		"bučiuoju",
+		"bučiavau",
+		"bučiuodavau",
+		"bučiuosiu",
+		"bučiuočiau",
+		"bučiuoji",
+		"bučiavai",
+		"bučiuodavai",
+		"bučiuosi",
+		"bučiuotum",
+		"bučiuotumei",
+		"bučiuoja",
+		"bučiavo",
+		"bučiuodavo",
+		"bučiuos",
+		"bučiuotų",
+		"bučiuojame",
+		"bučiuojam",
+		"bučiavome",
+		"bučiavom",
+		"bučiuodavome",
+		"bučiuodavom",
+		"bučiuosime",
+		"bučiuosim",
+		"bučiuotumėme",
+		"bučiuotumėm",
+		"bučiuotume",
+		"bučiuojate",
+		"bučiuojat",
+		"bučiavote",
+		"bučiavot",
+		"bučiuodavote",
+		"bučiuodavot",
+		"bučiuosite",
+		"bučiuosit",
+		"bučiuotumėte",
+		"bučiuotumėt",
+		"bučiuok",
+		"bučiuoki",
+		"bučiuokime",
+		"bučiuokim",
+		"bučiuokite",
+		"bučiuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bučiúok, bučiúoki",
 					"secondPlural": "bučiúokite, bučiúokit",
 					"firstPlural": "bučiúokime, bučiúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bučiuoju",
+					"secondSingular": "bučiuoji",
+					"thirdSingular": "bučiuoja",
+					"firstPlural": "bučiuojame, bučiuojam",
+					"secondPlural": "bučiuojate, bučiuojat",
+					"thirdPlural": "bučiuoja"
+				},
+				"past": {
+					"firstSingular": "bučiavau",
+					"secondSingular": "bučiavai",
+					"thirdSingular": "bučiavo",
+					"firstPlural": "bučiavome, bučiavom",
+					"secondPlural": "bučiavote, bučiavot",
+					"thirdPlural": "bučiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bučiuodavau",
+					"secondSingular": "bučiuodavai",
+					"thirdSingular": "bučiuodavo",
+					"firstPlural": "bučiuodavome, bučiuodavom",
+					"secondPlural": "bučiuodavote, bučiuodavot",
+					"thirdPlural": "bučiuodavo"
+				},
+				"future": {
+					"firstSingular": "bučiuosiu",
+					"secondSingular": "bučiuosi",
+					"thirdSingular": "bučiuos",
+					"firstPlural": "bučiuosime, bučiuosim",
+					"secondPlural": "bučiuosite, bučiuosit",
+					"thirdPlural": "bučiuos"
+				},
+				"conditional": {
+					"firstSingular": "bučiuočiau",
+					"secondSingular": "bučiuotum, bučiuotumei",
+					"thirdSingular": "bučiuotų",
+					"firstPlural": "bučiuotumėme, bučiuotumėm, bučiuotume",
+					"secondPlural": "bučiuotumėte, bučiuotumėt",
+					"thirdPlural": "bučiuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bučiuok, bučiuoki",
+					"secondPlural": "bučiuokite, bučiuokit",
+					"firstPlural": "bučiuokime, bučiuokim"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "šaũkti",
 	"plain": "šaukti",
+	"stressedForms": [
+		"šaũkti"
+	],
+	"plainForms": [
+		"šaukti",
+		"šaukiu",
+		"šaukiau",
+		"šaukdavau",
+		"šauksiu",
+		"šaukčiau",
+		"šauki",
+		"šaukei",
+		"šaukdavai",
+		"šauksi",
+		"šauktum",
+		"šauktumei",
+		"šaukia",
+		"šaukė",
+		"šaukdavo",
+		"šauks",
+		"šauktų",
+		"šaukiame",
+		"šaukiam",
+		"šaukėme",
+		"šaukėm",
+		"šaukdavome",
+		"šaukdavom",
+		"šauksime",
+		"šauksim",
+		"šauktumėme",
+		"šauktumėm",
+		"šauktume",
+		"šaukiate",
+		"šaukiat",
+		"šaukėte",
+		"šaukėt",
+		"šaukdavote",
+		"šaukdavot",
+		"šauksite",
+		"šauksit",
+		"šauktumėte",
+		"šauktumėt",
+		"šauk",
+		"šaukime",
+		"šaukim",
+		"šaukite",
+		"šaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "šaũk, šaũki",
 					"secondPlural": "šaũkite, šaũkit",
 					"firstPlural": "šaũkime, šaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šaukiu",
+					"secondSingular": "šauki",
+					"thirdSingular": "šaukia",
+					"firstPlural": "šaukiame, šaukiam",
+					"secondPlural": "šaukiate, šaukiat",
+					"thirdPlural": "šaukia"
+				},
+				"past": {
+					"firstSingular": "šaukiau",
+					"secondSingular": "šaukei",
+					"thirdSingular": "šaukė",
+					"firstPlural": "šaukėme, šaukėm",
+					"secondPlural": "šaukėte, šaukėt",
+					"thirdPlural": "šaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "šaukdavau",
+					"secondSingular": "šaukdavai",
+					"thirdSingular": "šaukdavo",
+					"firstPlural": "šaukdavome, šaukdavom",
+					"secondPlural": "šaukdavote, šaukdavot",
+					"thirdPlural": "šaukdavo"
+				},
+				"future": {
+					"firstSingular": "šauksiu",
+					"secondSingular": "šauksi",
+					"thirdSingular": "šauks",
+					"firstPlural": "šauksime, šauksim",
+					"secondPlural": "šauksite, šauksit",
+					"thirdPlural": "šauks"
+				},
+				"conditional": {
+					"firstSingular": "šaukčiau",
+					"secondSingular": "šauktum, šauktumei",
+					"thirdSingular": "šauktų",
+					"firstPlural": "šauktumėme, šauktumėm, šauktume",
+					"secondPlural": "šauktumėte, šauktumėt",
+					"thirdPlural": "šauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šauk, šauki",
+					"secondPlural": "šaukite, šaukit",
+					"firstPlural": "šaukime, šaukim"
 				}
 			}
 		}

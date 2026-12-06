@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pradė́ti",
 	"plain": "pradėti",
+	"stressedForms": [
+		"pradė́ti"
+	],
+	"plainForms": [
+		"pradėti",
+		"pradedu",
+		"pradėjau",
+		"pradėdavau",
+		"pradėsiu",
+		"pradėčiau",
+		"pradedi",
+		"pradėjai",
+		"pradėdavai",
+		"pradėsi",
+		"pradėtum",
+		"pradėtumei",
+		"pradeda",
+		"pradėjo",
+		"pradėdavo",
+		"pradės",
+		"pradėtų",
+		"pradedame",
+		"pradedam",
+		"pradėjome",
+		"pradėjom",
+		"pradėdavome",
+		"pradėdavom",
+		"pradėsime",
+		"pradėsim",
+		"pradėtumėme",
+		"pradėtumėm",
+		"pradėtume",
+		"pradedate",
+		"pradedat",
+		"pradėjote",
+		"pradėjot",
+		"pradėdavote",
+		"pradėdavot",
+		"pradėsite",
+		"pradėsit",
+		"pradėtumėte",
+		"pradėtumėt",
+		"pradėk",
+		"pradėki",
+		"pradėkime",
+		"pradėkim",
+		"pradėkite",
+		"pradėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pradė́k, pradė́ki",
 					"secondPlural": "pradė́kite, pradė́kit",
 					"firstPlural": "pradė́kime, pradė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pradedu",
+					"secondSingular": "pradedi",
+					"thirdSingular": "pradeda",
+					"firstPlural": "pradedame, pradedam",
+					"secondPlural": "pradedate, pradedat",
+					"thirdPlural": "pradeda"
+				},
+				"past": {
+					"firstSingular": "pradėjau",
+					"secondSingular": "pradėjai",
+					"thirdSingular": "pradėjo",
+					"firstPlural": "pradėjome, pradėjom",
+					"secondPlural": "pradėjote, pradėjot",
+					"thirdPlural": "pradėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pradėdavau",
+					"secondSingular": "pradėdavai",
+					"thirdSingular": "pradėdavo",
+					"firstPlural": "pradėdavome, pradėdavom",
+					"secondPlural": "pradėdavote, pradėdavot",
+					"thirdPlural": "pradėdavo"
+				},
+				"future": {
+					"firstSingular": "pradėsiu",
+					"secondSingular": "pradėsi",
+					"thirdSingular": "pradės",
+					"firstPlural": "pradėsime, pradėsim",
+					"secondPlural": "pradėsite, pradėsit",
+					"thirdPlural": "pradės"
+				},
+				"conditional": {
+					"firstSingular": "pradėčiau",
+					"secondSingular": "pradėtum, pradėtumei",
+					"thirdSingular": "pradėtų",
+					"firstPlural": "pradėtumėme, pradėtumėm, pradėtume",
+					"secondPlural": "pradėtumėte, pradėtumėt",
+					"thirdPlural": "pradėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pradėk, pradėki",
+					"secondPlural": "pradėkite, pradėkit",
+					"firstPlural": "pradėkime, pradėkim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Rùsija",
 	"plain": "Rusija",
+	"stressedForms": [
+		"Rùsija"
+	],
+	"plainForms": [
+		"Rusija",
+		"Rusijos",
+		"Rusijų",
+		"Rusijai",
+		"Rusijoms",
+		"Rusiją",
+		"Rusijas",
+		"Rusijomis",
+		"Rusijoje",
+		"Rusijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Rùsijomis",
 					"locative": "Rùsijose",
 					"vocative": "Rùsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Rusija",
+					"genitive": "Rusijos",
+					"dative": "Rusijai",
+					"accusative": "Rusiją",
+					"instrumental": "Rusija",
+					"locative": "Rusijoje",
+					"vocative": "Rusija"
+				},
+				"plural": {
+					"nominative": "Rusijos",
+					"genitive": "Rusijų",
+					"dative": "Rusijoms",
+					"accusative": "Rusijas",
+					"instrumental": "Rusijomis",
+					"locative": "Rusijose",
+					"vocative": "Rusijos"
 				}
 			}
 		}

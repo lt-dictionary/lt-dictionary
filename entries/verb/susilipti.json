@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "susilìpti",
 	"plain": "susilipti",
+	"stressedForms": [
+		"susilìpti"
+	],
+	"plainForms": [
+		"susilipti",
+		"susilimpu",
+		"susilipau",
+		"susilipdavau",
+		"susilipsiu",
+		"susilipčiau",
+		"susilimpi",
+		"susilipai",
+		"susilipdavai",
+		"susilipsi",
+		"susiliptum",
+		"susiliptumei",
+		"susilimpa",
+		"susilipo",
+		"susilipdavo",
+		"susilips",
+		"susiliptų",
+		"susilimpame",
+		"susilimpam",
+		"susilipome",
+		"susilipom",
+		"susilipdavome",
+		"susilipdavom",
+		"susilipsime",
+		"susilipsim",
+		"susiliptumėme",
+		"susiliptumėm",
+		"susiliptume",
+		"susilimpate",
+		"susilimpat",
+		"susilipote",
+		"susilipot",
+		"susilipdavote",
+		"susilipdavot",
+		"susilipsite",
+		"susilipsit",
+		"susiliptumėte",
+		"susiliptumėt",
+		"susilipk",
+		"susilipki",
+		"susilipkime",
+		"susilipkim",
+		"susilipkite",
+		"susilipkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "susilìpk, susilìpki",
 					"secondPlural": "susilìpkite, susilìpkit",
 					"firstPlural": "susilìpkime, susilìpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "susilimpu",
+					"secondSingular": "susilimpi",
+					"thirdSingular": "susilimpa",
+					"firstPlural": "susilimpame, susilimpam",
+					"secondPlural": "susilimpate, susilimpat",
+					"thirdPlural": "susilimpa"
+				},
+				"past": {
+					"firstSingular": "susilipau",
+					"secondSingular": "susilipai",
+					"thirdSingular": "susilipo",
+					"firstPlural": "susilipome, susilipom",
+					"secondPlural": "susilipote, susilipot",
+					"thirdPlural": "susilipo"
+				},
+				"pastFrequent": {
+					"firstSingular": "susilipdavau",
+					"secondSingular": "susilipdavai",
+					"thirdSingular": "susilipdavo",
+					"firstPlural": "susilipdavome, susilipdavom",
+					"secondPlural": "susilipdavote, susilipdavot",
+					"thirdPlural": "susilipdavo"
+				},
+				"future": {
+					"firstSingular": "susilipsiu",
+					"secondSingular": "susilipsi",
+					"thirdSingular": "susilips",
+					"firstPlural": "susilipsime, susilipsim",
+					"secondPlural": "susilipsite, susilipsit",
+					"thirdPlural": "susilips"
+				},
+				"conditional": {
+					"firstSingular": "susilipčiau",
+					"secondSingular": "susiliptum, susiliptumei",
+					"thirdSingular": "susiliptų",
+					"firstPlural": "susiliptumėme, susiliptumėm, susiliptume",
+					"secondPlural": "susiliptumėte, susiliptumėt",
+					"thirdPlural": "susiliptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "susilipk, susilipki",
+					"secondPlural": "susilipkite, susilipkit",
+					"firstPlural": "susilipkime, susilipkim"
 				}
 			}
 		}

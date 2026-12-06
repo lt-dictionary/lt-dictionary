@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bankomãtas",
 	"plain": "bankomatas",
+	"stressedForms": [
+		"bankomãtas"
+	],
+	"plainForms": [
+		"bankomatas",
+		"bankomatai",
+		"bankomato",
+		"bankomatų",
+		"bankomatui",
+		"bankomatams",
+		"bankomatą",
+		"bankomatus",
+		"bankomatu",
+		"bankomatais",
+		"bankomate",
+		"bankomatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bankomãtais",
 					"locative": "bankomãtuose",
 					"vocative": "bankomãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bankomatas",
+					"genitive": "bankomato",
+					"dative": "bankomatui",
+					"accusative": "bankomatą",
+					"instrumental": "bankomatu",
+					"locative": "bankomate",
+					"vocative": "bankomate"
+				},
+				"plural": {
+					"nominative": "bankomatai",
+					"genitive": "bankomatų",
+					"dative": "bankomatams",
+					"accusative": "bankomatus",
+					"instrumental": "bankomatais",
+					"locative": "bankomatuose",
+					"vocative": "bankomatai"
 				}
 			}
 		}

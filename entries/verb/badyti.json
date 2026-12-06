@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "badýti",
 	"plain": "badyti",
+	"stressedForms": [
+		"badýti"
+	],
+	"plainForms": [
+		"badyti",
+		"badau",
+		"badžiau",
+		"badydavau",
+		"badysiu",
+		"badyčiau",
+		"badai",
+		"badei",
+		"badydavai",
+		"badysi",
+		"badytum",
+		"badytumei",
+		"bado",
+		"badė",
+		"badydavo",
+		"badys",
+		"badytų",
+		"badome",
+		"badom",
+		"badėme",
+		"badėm",
+		"badydavome",
+		"badydavom",
+		"badysime",
+		"badysim",
+		"badytumėme",
+		"badytumėm",
+		"badytume",
+		"badote",
+		"badot",
+		"badėte",
+		"badėt",
+		"badydavote",
+		"badydavot",
+		"badysite",
+		"badysit",
+		"badytumėte",
+		"badytumėt",
+		"badyk",
+		"badyki",
+		"badykime",
+		"badykim",
+		"badykite",
+		"badykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "badýk, badýki",
 					"secondPlural": "badýkite, badýkit",
 					"firstPlural": "badýkime, badýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "badau",
+					"secondSingular": "badai",
+					"thirdSingular": "bado",
+					"firstPlural": "badome, badom",
+					"secondPlural": "badote, badot",
+					"thirdPlural": "bado"
+				},
+				"past": {
+					"firstSingular": "badžiau",
+					"secondSingular": "badei",
+					"thirdSingular": "badė",
+					"firstPlural": "badėme, badėm",
+					"secondPlural": "badėte, badėt",
+					"thirdPlural": "badė"
+				},
+				"pastFrequent": {
+					"firstSingular": "badydavau",
+					"secondSingular": "badydavai",
+					"thirdSingular": "badydavo",
+					"firstPlural": "badydavome, badydavom",
+					"secondPlural": "badydavote, badydavot",
+					"thirdPlural": "badydavo"
+				},
+				"future": {
+					"firstSingular": "badysiu",
+					"secondSingular": "badysi",
+					"thirdSingular": "badys",
+					"firstPlural": "badysime, badysim",
+					"secondPlural": "badysite, badysit",
+					"thirdPlural": "badys"
+				},
+				"conditional": {
+					"firstSingular": "badyčiau",
+					"secondSingular": "badytum, badytumei",
+					"thirdSingular": "badytų",
+					"firstPlural": "badytumėme, badytumėm, badytume",
+					"secondPlural": "badytumėte, badytumėt",
+					"thirdPlural": "badytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "badyk, badyki",
+					"secondPlural": "badykite, badykit",
+					"firstPlural": "badykime, badykim"
 				}
 			}
 		}

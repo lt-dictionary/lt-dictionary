@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ketvir̃tas",
 	"plain": "ketvirtas",
+	"stressedForms": [
+		"ketvir̃tas"
+	],
+	"plainForms": [
+		"ketvirtas",
+		"ketvirti",
+		"ketvirta",
+		"ketvirtos",
+		"ketvirto",
+		"ketvirtų",
+		"ketvirtam",
+		"ketvirtiems",
+		"ketvirtai",
+		"ketvirtoms",
+		"ketvirtą",
+		"ketvirtus",
+		"ketvirtu",
+		"ketvirtais",
+		"ketvirtomis",
+		"ketvirtame",
+		"ketvirtuose",
+		"ketvirtoje",
+		"ketvirtose",
+		"ketvirtasis",
+		"ketvirtieji",
+		"ketvirtoji",
+		"ketvirtosios",
+		"ketvirtojo",
+		"ketvirtųjų",
+		"ketvirtajam",
+		"ketvirtiesiems",
+		"ketvirtajai",
+		"ketvirtosioms",
+		"ketvirtąjį",
+		"ketvirtuosius",
+		"ketvirtąją",
+		"ketvirtąsias",
+		"ketvirtuoju",
+		"ketvirtaisiais",
+		"ketvirtąja",
+		"ketvirtosiomis",
+		"ketvirtajame",
+		"ketvirtuosiuose",
+		"ketvirtojoje",
+		"ketvirtosiose",
+		"ketvirtesnis",
+		"ketvirtesni",
+		"ketvirtesnė",
+		"ketvirtesnės",
+		"ketvirtesnio",
+		"ketvirtesnių",
+		"ketvirtesniam",
+		"ketvirtesniems",
+		"ketvirtesnei",
+		"ketvirtesnėms",
+		"ketvirtesnį",
+		"ketvirtesnius",
+		"ketvirtesnę",
+		"ketvirtesnes",
+		"ketvirtesniu",
+		"ketvirtesniais",
+		"ketvirtesne",
+		"ketvirtesnėmis",
+		"ketvirtesniame",
+		"ketvirtesniuose",
+		"ketvirtesnėje",
+		"ketvirtesnėse",
+		"ketvirčiausias",
+		"ketvirčiausi",
+		"ketvirčiausia",
+		"ketvirčiausios",
+		"ketvirčiausio",
+		"ketvirčiausių",
+		"ketvirčiausiam",
+		"ketvirčiausiems",
+		"ketvirčiausiai",
+		"ketvirčiausioms",
+		"ketvirčiausią",
+		"ketvirčiausius",
+		"ketvirčiausiu",
+		"ketvirčiausiais",
+		"ketvirčiausiomis",
+		"ketvirčiausiame",
+		"ketvirčiausiuose",
+		"ketvirčiausioje",
+		"ketvirčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "ketvirčiáusiomis",
 					"locative": "ketvirčiáusiose",
 					"vocative": "ketvirčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ketvirtas",
+					"genitive": "ketvirto",
+					"dative": "ketvirtam",
+					"accusative": "ketvirtą",
+					"instrumental": "ketvirtu",
+					"locative": "ketvirtame",
+					"vocative": "ketvirtas"
+				},
+				"masculine.plural": {
+					"nominative": "ketvirti",
+					"genitive": "ketvirtų",
+					"dative": "ketvirtiems",
+					"accusative": "ketvirtus",
+					"instrumental": "ketvirtais",
+					"locative": "ketvirtuose",
+					"vocative": "ketvirti"
+				},
+				"feminine.singular": {
+					"nominative": "ketvirta",
+					"genitive": "ketvirtos",
+					"dative": "ketvirtai",
+					"accusative": "ketvirtą",
+					"instrumental": "ketvirta",
+					"locative": "ketvirtoje",
+					"vocative": "ketvirta"
+				},
+				"feminine.plural": {
+					"nominative": "ketvirtos",
+					"genitive": "ketvirtų",
+					"dative": "ketvirtoms",
+					"accusative": "ketvirtas",
+					"instrumental": "ketvirtomis",
+					"locative": "ketvirtose",
+					"vocative": "ketvirtos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ketvirtasis",
+					"genitive": "ketvirtojo",
+					"dative": "ketvirtajam",
+					"accusative": "ketvirtąjį",
+					"instrumental": "ketvirtuoju",
+					"locative": "ketvirtajame",
+					"vocative": "ketvirtasis"
+				},
+				"masculine.plural": {
+					"nominative": "ketvirtieji",
+					"genitive": "ketvirtųjų",
+					"dative": "ketvirtiesiems",
+					"accusative": "ketvirtuosius",
+					"instrumental": "ketvirtaisiais",
+					"locative": "ketvirtuosiuose",
+					"vocative": "ketvirtieji"
+				},
+				"feminine.singular": {
+					"nominative": "ketvirtoji",
+					"genitive": "ketvirtosios",
+					"dative": "ketvirtajai",
+					"accusative": "ketvirtąją",
+					"instrumental": "ketvirtąja",
+					"locative": "ketvirtojoje",
+					"vocative": "ketvirtoji"
+				},
+				"feminine.plural": {
+					"nominative": "ketvirtosios",
+					"genitive": "ketvirtųjų",
+					"dative": "ketvirtosioms",
+					"accusative": "ketvirtąsias",
+					"instrumental": "ketvirtosiomis",
+					"locative": "ketvirtosiose",
+					"vocative": "ketvirtosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ketvirtesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ketvirtesnis",
+					"genitive": "ketvirtesnio",
+					"dative": "ketvirtesniam",
+					"accusative": "ketvirtesnį",
+					"instrumental": "ketvirtesniu",
+					"locative": "ketvirtesniame",
+					"vocative": "ketvirtesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ketvirtesni",
+					"genitive": "ketvirtesnių",
+					"dative": "ketvirtesniems",
+					"accusative": "ketvirtesnius",
+					"instrumental": "ketvirtesniais",
+					"locative": "ketvirtesniuose",
+					"vocative": "ketvirtesni"
+				},
+				"feminine.singular": {
+					"nominative": "ketvirtesnė",
+					"genitive": "ketvirtesnės",
+					"dative": "ketvirtesnei",
+					"accusative": "ketvirtesnę",
+					"instrumental": "ketvirtesne",
+					"locative": "ketvirtesnėje",
+					"vocative": "ketvirtesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ketvirtesnės",
+					"genitive": "ketvirtesnių",
+					"dative": "ketvirtesnėms",
+					"accusative": "ketvirtesnes",
+					"instrumental": "ketvirtesnėmis",
+					"locative": "ketvirtesnėse",
+					"vocative": "ketvirtesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ketvirčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ketvirčiausias",
+					"genitive": "ketvirčiausio",
+					"dative": "ketvirčiausiam",
+					"accusative": "ketvirčiausią",
+					"instrumental": "ketvirčiausiu",
+					"locative": "ketvirčiausiame",
+					"vocative": "ketvirčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ketvirčiausi",
+					"genitive": "ketvirčiausių",
+					"dative": "ketvirčiausiems",
+					"accusative": "ketvirčiausius",
+					"instrumental": "ketvirčiausiais",
+					"locative": "ketvirčiausiuose",
+					"vocative": "ketvirčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ketvirčiausia",
+					"genitive": "ketvirčiausios",
+					"dative": "ketvirčiausiai",
+					"accusative": "ketvirčiausią",
+					"instrumental": "ketvirčiausia",
+					"locative": "ketvirčiausioje",
+					"vocative": "ketvirčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ketvirčiausios",
+					"genitive": "ketvirčiausių",
+					"dative": "ketvirčiausioms",
+					"accusative": "ketvirčiausias",
+					"instrumental": "ketvirčiausiomis",
+					"locative": "ketvirčiausiose",
+					"vocative": "ketvirčiausios"
 				}
 			}
 		}

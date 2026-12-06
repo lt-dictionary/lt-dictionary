@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lìtras",
 	"plain": "litras",
+	"stressedForms": [
+		"lìtras"
+	],
+	"plainForms": [
+		"litras",
+		"litrai",
+		"litro",
+		"litrų",
+		"litrui",
+		"litrams",
+		"litrą",
+		"litrus",
+		"litru",
+		"litrais",
+		"litre",
+		"litruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lìtrais",
 					"locative": "lìtruose",
 					"vocative": "lìtrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "litras",
+					"genitive": "litro",
+					"dative": "litrui",
+					"accusative": "litrą",
+					"instrumental": "litru",
+					"locative": "litre",
+					"vocative": "litre"
+				},
+				"plural": {
+					"nominative": "litrai",
+					"genitive": "litrų",
+					"dative": "litrams",
+					"accusative": "litrus",
+					"instrumental": "litrais",
+					"locative": "litruose",
+					"vocative": "litrai"
 				}
 			}
 		}

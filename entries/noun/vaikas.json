@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vaĩkas",
 	"plain": "vaikas",
+	"stressedForms": [
+		"vaĩkas"
+	],
+	"plainForms": [
+		"vaikas",
+		"vaikai",
+		"vaiko",
+		"vaikų",
+		"vaikui",
+		"vaikams",
+		"vaiką",
+		"vaikus",
+		"vaiku",
+		"vaikais",
+		"vaike",
+		"vaikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaikaĩs",
 					"locative": "vaikuosè",
 					"vocative": "vaikaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaikas",
+					"genitive": "vaiko",
+					"dative": "vaikui",
+					"accusative": "vaiką",
+					"instrumental": "vaiku",
+					"locative": "vaike",
+					"vocative": "vaike"
+				},
+				"plural": {
+					"nominative": "vaikai",
+					"genitive": "vaikų",
+					"dative": "vaikams",
+					"accusative": "vaikus",
+					"instrumental": "vaikais",
+					"locative": "vaikuose",
+					"vocative": "vaikai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pal̃tas",
 	"plain": "paltas",
+	"stressedForms": [
+		"pal̃tas"
+	],
+	"plainForms": [
+		"paltas",
+		"paltai",
+		"palto",
+		"paltų",
+		"paltui",
+		"paltams",
+		"paltą",
+		"paltus",
+		"paltu",
+		"paltais",
+		"palte",
+		"paltuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pal̃tais",
 					"locative": "pal̃tuose",
 					"vocative": "pal̃tai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paltas",
+					"genitive": "palto",
+					"dative": "paltui",
+					"accusative": "paltą",
+					"instrumental": "paltu",
+					"locative": "palte",
+					"vocative": "palte"
+				},
+				"plural": {
+					"nominative": "paltai",
+					"genitive": "paltų",
+					"dative": "paltams",
+					"accusative": "paltus",
+					"instrumental": "paltais",
+					"locative": "paltuose",
+					"vocative": "paltai"
 				}
 			}
 		}

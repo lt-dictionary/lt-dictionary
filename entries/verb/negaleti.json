@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "negalė́ti",
 	"plain": "negalėti",
+	"stressedForms": [
+		"negalė́ti"
+	],
+	"plainForms": [
+		"negalėti",
+		"negaliu",
+		"negalėjau",
+		"negalėdavau",
+		"negalėsiu",
+		"negalėčiau",
+		"negali",
+		"negalėjai",
+		"negalėdavai",
+		"negalėsi",
+		"negalėtum",
+		"negalėtumei",
+		"negalėjo",
+		"negalėdavo",
+		"negalės",
+		"negalėtų",
+		"negalime",
+		"negalim",
+		"negalėjome",
+		"negalėjom",
+		"negalėdavome",
+		"negalėdavom",
+		"negalėsime",
+		"negalėsim",
+		"negalėtumėme",
+		"negalėtumėm",
+		"negalėtume",
+		"negalite",
+		"negalit",
+		"negalėjote",
+		"negalėjot",
+		"negalėdavote",
+		"negalėdavot",
+		"negalėsite",
+		"negalėsit",
+		"negalėtumėte",
+		"negalėtumėt",
+		"negalėk",
+		"negalėki",
+		"negalėkime",
+		"negalėkim",
+		"negalėkite",
+		"negalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "negalė́k, negalė́ki",
 					"secondPlural": "negalė́kite, negalė́kit",
 					"firstPlural": "negalė́kime, negalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "negaliu",
+					"secondSingular": "negali",
+					"thirdSingular": "negali",
+					"firstPlural": "negalime, negalim",
+					"secondPlural": "negalite, negalit",
+					"thirdPlural": "negali"
+				},
+				"past": {
+					"firstSingular": "negalėjau",
+					"secondSingular": "negalėjai",
+					"thirdSingular": "negalėjo",
+					"firstPlural": "negalėjome, negalėjom",
+					"secondPlural": "negalėjote, negalėjot",
+					"thirdPlural": "negalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "negalėdavau",
+					"secondSingular": "negalėdavai",
+					"thirdSingular": "negalėdavo",
+					"firstPlural": "negalėdavome, negalėdavom",
+					"secondPlural": "negalėdavote, negalėdavot",
+					"thirdPlural": "negalėdavo"
+				},
+				"future": {
+					"firstSingular": "negalėsiu",
+					"secondSingular": "negalėsi",
+					"thirdSingular": "negalės",
+					"firstPlural": "negalėsime, negalėsim",
+					"secondPlural": "negalėsite, negalėsit",
+					"thirdPlural": "negalės"
+				},
+				"conditional": {
+					"firstSingular": "negalėčiau",
+					"secondSingular": "negalėtum, negalėtumei",
+					"thirdSingular": "negalėtų",
+					"firstPlural": "negalėtumėme, negalėtumėm, negalėtume",
+					"secondPlural": "negalėtumėte, negalėtumėt",
+					"thirdPlural": "negalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "negalėk, negalėki",
+					"secondPlural": "negalėkite, negalėkit",
+					"firstPlural": "negalėkime, negalėkim"
 				}
 			}
 		}

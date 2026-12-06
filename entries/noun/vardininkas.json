@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃dininkas",
 	"plain": "vardininkas",
+	"stressedForms": [
+		"var̃dininkas"
+	],
+	"plainForms": [
+		"vardininkas",
+		"vardininkai",
+		"vardininko",
+		"vardininkų",
+		"vardininkui",
+		"vardininkams",
+		"vardininką",
+		"vardininkus",
+		"vardininku",
+		"vardininkais",
+		"vardininke",
+		"vardininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "var̃dininkais",
 					"locative": "var̃dininkuose",
 					"vocative": "var̃dininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vardininkas",
+					"genitive": "vardininko",
+					"dative": "vardininkui",
+					"accusative": "vardininką",
+					"instrumental": "vardininku",
+					"locative": "vardininke",
+					"vocative": "vardininke"
+				},
+				"plural": {
+					"nominative": "vardininkai",
+					"genitive": "vardininkų",
+					"dative": "vardininkams",
+					"accusative": "vardininkus",
+					"instrumental": "vardininkais",
+					"locative": "vardininkuose",
+					"vocative": "vardininkai"
 				}
 			}
 		}

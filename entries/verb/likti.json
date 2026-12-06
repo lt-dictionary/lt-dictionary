@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lìkti",
 	"plain": "likti",
+	"stressedForms": [
+		"lìkti"
+	],
+	"plainForms": [
+		"likti",
+		"lieku",
+		"likau",
+		"likdavau",
+		"liksiu",
+		"likčiau",
+		"lieki",
+		"likai",
+		"likdavai",
+		"liksi",
+		"liktum",
+		"liktumei",
+		"lieka",
+		"liko",
+		"likdavo",
+		"liks",
+		"liktų",
+		"liekame",
+		"liekam",
+		"likome",
+		"likom",
+		"likdavome",
+		"likdavom",
+		"liksime",
+		"liksim",
+		"liktumėme",
+		"liktumėm",
+		"liktume",
+		"liekate",
+		"liekat",
+		"likote",
+		"likot",
+		"likdavote",
+		"likdavot",
+		"liksite",
+		"liksit",
+		"liktumėte",
+		"liktumėt",
+		"lik",
+		"liki",
+		"likime",
+		"likim",
+		"likite",
+		"likit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lìk, lìki",
 					"secondPlural": "lìkite, lìkit",
 					"firstPlural": "lìkime, lìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lieku",
+					"secondSingular": "lieki",
+					"thirdSingular": "lieka",
+					"firstPlural": "liekame, liekam",
+					"secondPlural": "liekate, liekat",
+					"thirdPlural": "lieka"
+				},
+				"past": {
+					"firstSingular": "likau",
+					"secondSingular": "likai",
+					"thirdSingular": "liko",
+					"firstPlural": "likome, likom",
+					"secondPlural": "likote, likot",
+					"thirdPlural": "liko"
+				},
+				"pastFrequent": {
+					"firstSingular": "likdavau",
+					"secondSingular": "likdavai",
+					"thirdSingular": "likdavo",
+					"firstPlural": "likdavome, likdavom",
+					"secondPlural": "likdavote, likdavot",
+					"thirdPlural": "likdavo"
+				},
+				"future": {
+					"firstSingular": "liksiu",
+					"secondSingular": "liksi",
+					"thirdSingular": "liks",
+					"firstPlural": "liksime, liksim",
+					"secondPlural": "liksite, liksit",
+					"thirdPlural": "liks"
+				},
+				"conditional": {
+					"firstSingular": "likčiau",
+					"secondSingular": "liktum, liktumei",
+					"thirdSingular": "liktų",
+					"firstPlural": "liktumėme, liktumėm, liktume",
+					"secondPlural": "liktumėte, liktumėt",
+					"thirdPlural": "liktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lik, liki",
+					"secondPlural": "likite, likit",
+					"firstPlural": "likime, likim"
 				}
 			}
 		}

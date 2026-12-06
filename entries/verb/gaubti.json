@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gaũbti",
 	"plain": "gaubti",
+	"stressedForms": [
+		"gaũbti"
+	],
+	"plainForms": [
+		"gaubti",
+		"gaubiu",
+		"gaubiau",
+		"gaubdavau",
+		"gaubsiu",
+		"gaubčiau",
+		"gaubi",
+		"gaubei",
+		"gaubdavai",
+		"gaubsi",
+		"gaubtum",
+		"gaubtumei",
+		"gaubia",
+		"gaubė",
+		"gaubdavo",
+		"gaubs",
+		"gaubtų",
+		"gaubiame",
+		"gaubiam",
+		"gaubėme",
+		"gaubėm",
+		"gaubdavome",
+		"gaubdavom",
+		"gaubsime",
+		"gaubsim",
+		"gaubtumėme",
+		"gaubtumėm",
+		"gaubtume",
+		"gaubiate",
+		"gaubiat",
+		"gaubėte",
+		"gaubėt",
+		"gaubdavote",
+		"gaubdavot",
+		"gaubsite",
+		"gaubsit",
+		"gaubtumėte",
+		"gaubtumėt",
+		"gaubk",
+		"gaubki",
+		"gaubkime",
+		"gaubkim",
+		"gaubkite",
+		"gaubkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gaũbk, gaũbki",
 					"secondPlural": "gaũbkite, gaũbkit",
 					"firstPlural": "gaũbkime, gaũbkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gaubiu",
+					"secondSingular": "gaubi",
+					"thirdSingular": "gaubia",
+					"firstPlural": "gaubiame, gaubiam",
+					"secondPlural": "gaubiate, gaubiat",
+					"thirdPlural": "gaubia"
+				},
+				"past": {
+					"firstSingular": "gaubiau",
+					"secondSingular": "gaubei",
+					"thirdSingular": "gaubė",
+					"firstPlural": "gaubėme, gaubėm",
+					"secondPlural": "gaubėte, gaubėt",
+					"thirdPlural": "gaubė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gaubdavau",
+					"secondSingular": "gaubdavai",
+					"thirdSingular": "gaubdavo",
+					"firstPlural": "gaubdavome, gaubdavom",
+					"secondPlural": "gaubdavote, gaubdavot",
+					"thirdPlural": "gaubdavo"
+				},
+				"future": {
+					"firstSingular": "gaubsiu",
+					"secondSingular": "gaubsi",
+					"thirdSingular": "gaubs",
+					"firstPlural": "gaubsime, gaubsim",
+					"secondPlural": "gaubsite, gaubsit",
+					"thirdPlural": "gaubs"
+				},
+				"conditional": {
+					"firstSingular": "gaubčiau",
+					"secondSingular": "gaubtum, gaubtumei",
+					"thirdSingular": "gaubtų",
+					"firstPlural": "gaubtumėme, gaubtumėm, gaubtume",
+					"secondPlural": "gaubtumėte, gaubtumėt",
+					"thirdPlural": "gaubtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gaubk, gaubki",
+					"secondPlural": "gaubkite, gaubkit",
+					"firstPlural": "gaubkime, gaubkim"
 				}
 			}
 		}

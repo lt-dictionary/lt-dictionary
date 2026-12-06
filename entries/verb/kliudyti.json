@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kliudýti",
 	"plain": "kliudyti",
+	"stressedForms": [
+		"kliudýti"
+	],
+	"plainForms": [
+		"kliudyti",
+		"kliudau",
+		"kliudžiau",
+		"kliudydavau",
+		"kliudysiu",
+		"kliudyčiau",
+		"kliudai",
+		"kliudei",
+		"kliudydavai",
+		"kliudysi",
+		"kliudytum",
+		"kliudytumei",
+		"kliudo",
+		"kliudė",
+		"kliudydavo",
+		"kliudys",
+		"kliudytų",
+		"kliudome",
+		"kliudom",
+		"kliudėme",
+		"kliudėm",
+		"kliudydavome",
+		"kliudydavom",
+		"kliudysime",
+		"kliudysim",
+		"kliudytumėme",
+		"kliudytumėm",
+		"kliudytume",
+		"kliudote",
+		"kliudot",
+		"kliudėte",
+		"kliudėt",
+		"kliudydavote",
+		"kliudydavot",
+		"kliudysite",
+		"kliudysit",
+		"kliudytumėte",
+		"kliudytumėt",
+		"kliudyk",
+		"kliudyki",
+		"kliudykime",
+		"kliudykim",
+		"kliudykite",
+		"kliudykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kliudýk, kliudýki",
 					"secondPlural": "kliudýkite, kliudýkit",
 					"firstPlural": "kliudýkime, kliudýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kliudau",
+					"secondSingular": "kliudai",
+					"thirdSingular": "kliudo",
+					"firstPlural": "kliudome, kliudom",
+					"secondPlural": "kliudote, kliudot",
+					"thirdPlural": "kliudo"
+				},
+				"past": {
+					"firstSingular": "kliudžiau",
+					"secondSingular": "kliudei",
+					"thirdSingular": "kliudė",
+					"firstPlural": "kliudėme, kliudėm",
+					"secondPlural": "kliudėte, kliudėt",
+					"thirdPlural": "kliudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kliudydavau",
+					"secondSingular": "kliudydavai",
+					"thirdSingular": "kliudydavo",
+					"firstPlural": "kliudydavome, kliudydavom",
+					"secondPlural": "kliudydavote, kliudydavot",
+					"thirdPlural": "kliudydavo"
+				},
+				"future": {
+					"firstSingular": "kliudysiu",
+					"secondSingular": "kliudysi",
+					"thirdSingular": "kliudys",
+					"firstPlural": "kliudysime, kliudysim",
+					"secondPlural": "kliudysite, kliudysit",
+					"thirdPlural": "kliudys"
+				},
+				"conditional": {
+					"firstSingular": "kliudyčiau",
+					"secondSingular": "kliudytum, kliudytumei",
+					"thirdSingular": "kliudytų",
+					"firstPlural": "kliudytumėme, kliudytumėm, kliudytume",
+					"secondPlural": "kliudytumėte, kliudytumėt",
+					"thirdPlural": "kliudytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kliudyk, kliudyki",
+					"secondPlural": "kliudykite, kliudykit",
+					"firstPlural": "kliudykime, kliudykim"
 				}
 			}
 		}

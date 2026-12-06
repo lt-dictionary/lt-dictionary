@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "grim̃zti",
 	"plain": "grimzti",
+	"stressedForms": [
+		"grim̃zti"
+	],
+	"plainForms": [
+		"grimzti",
+		"grimztu",
+		"grimzdau",
+		"grimzdavau",
+		"grimsiu",
+		"grimzčiau",
+		"grimzdai",
+		"grimzdavai",
+		"grimsi",
+		"grimztum",
+		"grimztumei",
+		"grimzta",
+		"grimzdo",
+		"grimzdavo",
+		"grims",
+		"grimztų",
+		"grimztame",
+		"grimztam",
+		"grimzdome",
+		"grimzdom",
+		"grimzdavome",
+		"grimzdavom",
+		"grimsime",
+		"grimsim",
+		"grimztumėme",
+		"grimztumėm",
+		"grimztume",
+		"grimztate",
+		"grimztat",
+		"grimzdote",
+		"grimzdot",
+		"grimzdavote",
+		"grimzdavot",
+		"grimsite",
+		"grimsit",
+		"grimztumėte",
+		"grimztumėt",
+		"grimzk",
+		"grimzki",
+		"grimzkime",
+		"grimzkim",
+		"grimzkite",
+		"grimzkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "grim̃zk, grim̃zki",
 					"secondPlural": "grim̃zkite, grim̃zkit",
 					"firstPlural": "grim̃zkime, grim̃zkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "grimztu",
+					"secondSingular": "grimzti",
+					"thirdSingular": "grimzta",
+					"firstPlural": "grimztame, grimztam",
+					"secondPlural": "grimztate, grimztat",
+					"thirdPlural": "grimzta"
+				},
+				"past": {
+					"firstSingular": "grimzdau",
+					"secondSingular": "grimzdai",
+					"thirdSingular": "grimzdo",
+					"firstPlural": "grimzdome, grimzdom",
+					"secondPlural": "grimzdote, grimzdot",
+					"thirdPlural": "grimzdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "grimzdavau",
+					"secondSingular": "grimzdavai",
+					"thirdSingular": "grimzdavo",
+					"firstPlural": "grimzdavome, grimzdavom",
+					"secondPlural": "grimzdavote, grimzdavot",
+					"thirdPlural": "grimzdavo"
+				},
+				"future": {
+					"firstSingular": "grimsiu",
+					"secondSingular": "grimsi",
+					"thirdSingular": "grims",
+					"firstPlural": "grimsime, grimsim",
+					"secondPlural": "grimsite, grimsit",
+					"thirdPlural": "grims"
+				},
+				"conditional": {
+					"firstSingular": "grimzčiau",
+					"secondSingular": "grimztum, grimztumei",
+					"thirdSingular": "grimztų",
+					"firstPlural": "grimztumėme, grimztumėm, grimztume",
+					"secondPlural": "grimztumėte, grimztumėt",
+					"thirdPlural": "grimztų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "grimzk, grimzki",
+					"secondPlural": "grimzkite, grimzkit",
+					"firstPlural": "grimzkime, grimzkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kãlinti",
 	"plain": "kalinti",
+	"stressedForms": [
+		"kãlinti"
+	],
+	"plainForms": [
+		"kalinti",
+		"kalinu",
+		"kalinau",
+		"kalindavau",
+		"kalinsiu",
+		"kalinčiau",
+		"kalini",
+		"kalinai",
+		"kalindavai",
+		"kalinsi",
+		"kalintum",
+		"kalintumei",
+		"kalina",
+		"kalino",
+		"kalindavo",
+		"kalins",
+		"kalintų",
+		"kaliname",
+		"kalinam",
+		"kalinome",
+		"kalinom",
+		"kalindavome",
+		"kalindavom",
+		"kalinsime",
+		"kalinsim",
+		"kalintumėme",
+		"kalintumėm",
+		"kalintume",
+		"kalinate",
+		"kalinat",
+		"kalinote",
+		"kalinot",
+		"kalindavote",
+		"kalindavot",
+		"kalinsite",
+		"kalinsit",
+		"kalintumėte",
+		"kalintumėt",
+		"kalink",
+		"kalinki",
+		"kalinkime",
+		"kalinkim",
+		"kalinkite",
+		"kalinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kãlink, kãlinki",
 					"secondPlural": "kãlinkite, kãlinkit",
 					"firstPlural": "kãlinkime, kãlinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kalinu",
+					"secondSingular": "kalini",
+					"thirdSingular": "kalina",
+					"firstPlural": "kaliname, kalinam",
+					"secondPlural": "kalinate, kalinat",
+					"thirdPlural": "kalina"
+				},
+				"past": {
+					"firstSingular": "kalinau",
+					"secondSingular": "kalinai",
+					"thirdSingular": "kalino",
+					"firstPlural": "kalinome, kalinom",
+					"secondPlural": "kalinote, kalinot",
+					"thirdPlural": "kalino"
+				},
+				"pastFrequent": {
+					"firstSingular": "kalindavau",
+					"secondSingular": "kalindavai",
+					"thirdSingular": "kalindavo",
+					"firstPlural": "kalindavome, kalindavom",
+					"secondPlural": "kalindavote, kalindavot",
+					"thirdPlural": "kalindavo"
+				},
+				"future": {
+					"firstSingular": "kalinsiu",
+					"secondSingular": "kalinsi",
+					"thirdSingular": "kalins",
+					"firstPlural": "kalinsime, kalinsim",
+					"secondPlural": "kalinsite, kalinsit",
+					"thirdPlural": "kalins"
+				},
+				"conditional": {
+					"firstSingular": "kalinčiau",
+					"secondSingular": "kalintum, kalintumei",
+					"thirdSingular": "kalintų",
+					"firstPlural": "kalintumėme, kalintumėm, kalintume",
+					"secondPlural": "kalintumėte, kalintumėt",
+					"thirdPlural": "kalintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kalink, kalinki",
+					"secondPlural": "kalinkite, kalinkit",
+					"firstPlural": "kalinkime, kalinkim"
 				}
 			}
 		}

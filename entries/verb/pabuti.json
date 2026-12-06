@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pabū́ti",
 	"plain": "pabūti",
+	"stressedForms": [
+		"pabū́ti"
+	],
+	"plainForms": [
+		"pabūti",
+		"pabūnu",
+		"pabuvau",
+		"pabūdavau",
+		"pabūsiu",
+		"pabūčiau",
+		"pabūni",
+		"pabuvai",
+		"pabūdavai",
+		"pabūsi",
+		"pabūtum",
+		"pabūtumei",
+		"pabūna",
+		"pabuvo",
+		"pabūdavo",
+		"pabūs",
+		"pabūtų",
+		"pabūname",
+		"pabūnam",
+		"pabuvome",
+		"pabuvom",
+		"pabūdavome",
+		"pabūdavom",
+		"pabūsime",
+		"pabūsim",
+		"pabūtumėme",
+		"pabūtumėm",
+		"pabūtume",
+		"pabūnate",
+		"pabūnat",
+		"pabuvote",
+		"pabuvot",
+		"pabūdavote",
+		"pabūdavot",
+		"pabūsite",
+		"pabūsit",
+		"pabūtumėte",
+		"pabūtumėt",
+		"pabūk",
+		"pabūki",
+		"pabūkime",
+		"pabūkim",
+		"pabūkite",
+		"pabūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pabū́k, pabū́ki",
 					"secondPlural": "pabū́kite, pabū́kit",
 					"firstPlural": "pabū́kime, pabū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pabūnu",
+					"secondSingular": "pabūni",
+					"thirdSingular": "pabūna",
+					"firstPlural": "pabūname, pabūnam",
+					"secondPlural": "pabūnate, pabūnat",
+					"thirdPlural": "pabūna"
+				},
+				"past": {
+					"firstSingular": "pabuvau",
+					"secondSingular": "pabuvai",
+					"thirdSingular": "pabuvo",
+					"firstPlural": "pabuvome, pabuvom",
+					"secondPlural": "pabuvote, pabuvot",
+					"thirdPlural": "pabuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pabūdavau",
+					"secondSingular": "pabūdavai",
+					"thirdSingular": "pabūdavo",
+					"firstPlural": "pabūdavome, pabūdavom",
+					"secondPlural": "pabūdavote, pabūdavot",
+					"thirdPlural": "pabūdavo"
+				},
+				"future": {
+					"firstSingular": "pabūsiu",
+					"secondSingular": "pabūsi",
+					"thirdSingular": "pabūs",
+					"firstPlural": "pabūsime, pabūsim",
+					"secondPlural": "pabūsite, pabūsit",
+					"thirdPlural": "pabūs"
+				},
+				"conditional": {
+					"firstSingular": "pabūčiau",
+					"secondSingular": "pabūtum, pabūtumei",
+					"thirdSingular": "pabūtų",
+					"firstPlural": "pabūtumėme, pabūtumėm, pabūtume",
+					"secondPlural": "pabūtumėte, pabūtumėt",
+					"thirdPlural": "pabūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pabūk, pabūki",
+					"secondPlural": "pabūkite, pabūkit",
+					"firstPlural": "pabūkime, pabūkim"
 				}
 			}
 		}

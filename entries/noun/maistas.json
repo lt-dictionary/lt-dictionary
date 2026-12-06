@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "maĩstas",
 	"plain": "maistas",
+	"stressedForms": [
+		"maĩstas"
+	],
+	"plainForms": [
+		"maistas",
+		"maistai",
+		"maisto",
+		"maistų",
+		"maistui",
+		"maistams",
+		"maistą",
+		"maistus",
+		"maistu",
+		"maistais",
+		"maiste",
+		"maistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "maĩstais",
 					"locative": "maĩstuose",
 					"vocative": "maĩstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "maistas",
+					"genitive": "maisto",
+					"dative": "maistui",
+					"accusative": "maistą",
+					"instrumental": "maistu",
+					"locative": "maiste",
+					"vocative": "maiste"
+				},
+				"plural": {
+					"nominative": "maistai",
+					"genitive": "maistų",
+					"dative": "maistams",
+					"accusative": "maistus",
+					"instrumental": "maistais",
+					"locative": "maistuose",
+					"vocative": "maistai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rašýtoja",
 	"plain": "rašytoja",
+	"stressedForms": [
+		"rašýtoja"
+	],
+	"plainForms": [
+		"rašytoja",
+		"rašytojos",
+		"rašytojų",
+		"rašytojai",
+		"rašytojoms",
+		"rašytoją",
+		"rašytojas",
+		"rašytojomis",
+		"rašytojoje",
+		"rašytojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rašýtojomis",
 					"locative": "rašýtojose",
 					"vocative": "rašýtojos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rašytoja",
+					"genitive": "rašytojos",
+					"dative": "rašytojai",
+					"accusative": "rašytoją",
+					"instrumental": "rašytoja",
+					"locative": "rašytojoje",
+					"vocative": "rašytoja"
+				},
+				"plural": {
+					"nominative": "rašytojos",
+					"genitive": "rašytojų",
+					"dative": "rašytojoms",
+					"accusative": "rašytojas",
+					"instrumental": "rašytojomis",
+					"locative": "rašytojose",
+					"vocative": "rašytojos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sumà",
 	"plain": "suma",
+	"stressedForms": [
+		"sumà"
+	],
+	"plainForms": [
+		"suma",
+		"sumos",
+		"sumų",
+		"sumai",
+		"sumoms",
+		"sumą",
+		"sumas",
+		"sumomis",
+		"sumoje",
+		"sumose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sùmomis",
 					"locative": "sùmose",
 					"vocative": "sùmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "suma",
+					"genitive": "sumos",
+					"dative": "sumai",
+					"accusative": "sumą",
+					"instrumental": "suma",
+					"locative": "sumoje",
+					"vocative": "suma"
+				},
+				"plural": {
+					"nominative": "sumos",
+					"genitive": "sumų",
+					"dative": "sumoms",
+					"accusative": "sumas",
+					"instrumental": "sumomis",
+					"locative": "sumose",
+					"vocative": "sumos"
 				}
 			}
 		}

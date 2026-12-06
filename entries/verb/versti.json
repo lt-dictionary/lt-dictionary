@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ver̃sti",
 	"plain": "versti",
+	"stressedForms": [
+		"ver̃sti"
+	],
+	"plainForms": [
+		"versti",
+		"verčiu",
+		"verčiau",
+		"versdavau",
+		"versiu",
+		"versčiau",
+		"verti",
+		"vertei",
+		"versdavai",
+		"versi",
+		"verstum",
+		"verstumei",
+		"verčia",
+		"vertė",
+		"versdavo",
+		"vers",
+		"verstų",
+		"verčiame",
+		"verčiam",
+		"vertėme",
+		"vertėm",
+		"versdavome",
+		"versdavom",
+		"versime",
+		"versim",
+		"verstumėme",
+		"verstumėm",
+		"verstume",
+		"verčiate",
+		"verčiat",
+		"vertėte",
+		"vertėt",
+		"versdavote",
+		"versdavot",
+		"versite",
+		"versit",
+		"verstumėte",
+		"verstumėt",
+		"versk",
+		"verski",
+		"verskime",
+		"verskim",
+		"verskite",
+		"verskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ver̃sk, ver̃ski",
 					"secondPlural": "ver̃skite, ver̃skit",
 					"firstPlural": "ver̃skime, ver̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "verčiu",
+					"secondSingular": "verti",
+					"thirdSingular": "verčia",
+					"firstPlural": "verčiame, verčiam",
+					"secondPlural": "verčiate, verčiat",
+					"thirdPlural": "verčia"
+				},
+				"past": {
+					"firstSingular": "verčiau",
+					"secondSingular": "vertei",
+					"thirdSingular": "vertė",
+					"firstPlural": "vertėme, vertėm",
+					"secondPlural": "vertėte, vertėt",
+					"thirdPlural": "vertė"
+				},
+				"pastFrequent": {
+					"firstSingular": "versdavau",
+					"secondSingular": "versdavai",
+					"thirdSingular": "versdavo",
+					"firstPlural": "versdavome, versdavom",
+					"secondPlural": "versdavote, versdavot",
+					"thirdPlural": "versdavo"
+				},
+				"future": {
+					"firstSingular": "versiu",
+					"secondSingular": "versi",
+					"thirdSingular": "vers",
+					"firstPlural": "versime, versim",
+					"secondPlural": "versite, versit",
+					"thirdPlural": "vers"
+				},
+				"conditional": {
+					"firstSingular": "versčiau",
+					"secondSingular": "verstum, verstumei",
+					"thirdSingular": "verstų",
+					"firstPlural": "verstumėme, verstumėm, verstume",
+					"secondPlural": "verstumėte, verstumėt",
+					"thirdPlural": "verstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "versk, verski",
+					"secondPlural": "verskite, verskit",
+					"firstPlural": "verskime, verskim"
 				}
 			}
 		}

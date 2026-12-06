@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "generãcija",
 	"plain": "generacija",
+	"stressedForms": [
+		"generãcija"
+	],
+	"plainForms": [
+		"generacija",
+		"generacijos",
+		"generacijų",
+		"generacijai",
+		"generacijoms",
+		"generaciją",
+		"generacijas",
+		"generacijomis",
+		"generacijoje",
+		"generacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "generãcijomis",
 					"locative": "generãcijose",
 					"vocative": "generãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "generacija",
+					"genitive": "generacijos",
+					"dative": "generacijai",
+					"accusative": "generaciją",
+					"instrumental": "generacija",
+					"locative": "generacijoje",
+					"vocative": "generacija"
+				},
+				"plural": {
+					"nominative": "generacijos",
+					"genitive": "generacijų",
+					"dative": "generacijoms",
+					"accusative": "generacijas",
+					"instrumental": "generacijomis",
+					"locative": "generacijose",
+					"vocative": "generacijos"
 				}
 			}
 		}

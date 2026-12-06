@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "nugalė́ti",
 	"plain": "nugalėti",
+	"stressedForms": [
+		"nugalė́ti"
+	],
+	"plainForms": [
+		"nugalėti",
+		"nugaliu",
+		"nugalėjau",
+		"nugalėdavau",
+		"nugalėsiu",
+		"nugalėčiau",
+		"nugali",
+		"nugalėjai",
+		"nugalėdavai",
+		"nugalėsi",
+		"nugalėtum",
+		"nugalėtumei",
+		"nugalėjo",
+		"nugalėdavo",
+		"nugalės",
+		"nugalėtų",
+		"nugalime",
+		"nugalim",
+		"nugalėjome",
+		"nugalėjom",
+		"nugalėdavome",
+		"nugalėdavom",
+		"nugalėsime",
+		"nugalėsim",
+		"nugalėtumėme",
+		"nugalėtumėm",
+		"nugalėtume",
+		"nugalite",
+		"nugalit",
+		"nugalėjote",
+		"nugalėjot",
+		"nugalėdavote",
+		"nugalėdavot",
+		"nugalėsite",
+		"nugalėsit",
+		"nugalėtumėte",
+		"nugalėtumėt",
+		"nugalėk",
+		"nugalėki",
+		"nugalėkime",
+		"nugalėkim",
+		"nugalėkite",
+		"nugalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "nugalė́k, nugalė́ki",
 					"secondPlural": "nugalė́kite, nugalė́kit",
 					"firstPlural": "nugalė́kime, nugalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nugaliu",
+					"secondSingular": "nugali",
+					"thirdSingular": "nugali",
+					"firstPlural": "nugalime, nugalim",
+					"secondPlural": "nugalite, nugalit",
+					"thirdPlural": "nugali"
+				},
+				"past": {
+					"firstSingular": "nugalėjau",
+					"secondSingular": "nugalėjai",
+					"thirdSingular": "nugalėjo",
+					"firstPlural": "nugalėjome, nugalėjom",
+					"secondPlural": "nugalėjote, nugalėjot",
+					"thirdPlural": "nugalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nugalėdavau",
+					"secondSingular": "nugalėdavai",
+					"thirdSingular": "nugalėdavo",
+					"firstPlural": "nugalėdavome, nugalėdavom",
+					"secondPlural": "nugalėdavote, nugalėdavot",
+					"thirdPlural": "nugalėdavo"
+				},
+				"future": {
+					"firstSingular": "nugalėsiu",
+					"secondSingular": "nugalėsi",
+					"thirdSingular": "nugalės",
+					"firstPlural": "nugalėsime, nugalėsim",
+					"secondPlural": "nugalėsite, nugalėsit",
+					"thirdPlural": "nugalės"
+				},
+				"conditional": {
+					"firstSingular": "nugalėčiau",
+					"secondSingular": "nugalėtum, nugalėtumei",
+					"thirdSingular": "nugalėtų",
+					"firstPlural": "nugalėtumėme, nugalėtumėm, nugalėtume",
+					"secondPlural": "nugalėtumėte, nugalėtumėt",
+					"thirdPlural": "nugalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nugalėk, nugalėki",
+					"secondPlural": "nugalėkite, nugalėkit",
+					"firstPlural": "nugalėkime, nugalėkim"
 				}
 			}
 		}

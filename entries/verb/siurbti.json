@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "siur̃bti",
 	"plain": "siurbti",
+	"stressedForms": [
+		"siur̃bti"
+	],
+	"plainForms": [
+		"siurbti",
+		"siurbiu",
+		"siurbiau",
+		"siurbdavau",
+		"siurbsiu",
+		"siurbčiau",
+		"siurbi",
+		"siurbei",
+		"siurbdavai",
+		"siurbsi",
+		"siurbtum",
+		"siurbtumei",
+		"siurbia",
+		"siurbė",
+		"siurbdavo",
+		"siurbs",
+		"siurbtų",
+		"siurbiame",
+		"siurbiam",
+		"siurbėme",
+		"siurbėm",
+		"siurbdavome",
+		"siurbdavom",
+		"siurbsime",
+		"siurbsim",
+		"siurbtumėme",
+		"siurbtumėm",
+		"siurbtume",
+		"siurbiate",
+		"siurbiat",
+		"siurbėte",
+		"siurbėt",
+		"siurbdavote",
+		"siurbdavot",
+		"siurbsite",
+		"siurbsit",
+		"siurbtumėte",
+		"siurbtumėt",
+		"siurbk",
+		"siurbki",
+		"siurbkime",
+		"siurbkim",
+		"siurbkite",
+		"siurbkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "siur̃bk, siur̃bki",
 					"secondPlural": "siur̃bkite, siur̃bkit",
 					"firstPlural": "siur̃bkime, siur̃bkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "siurbiu",
+					"secondSingular": "siurbi",
+					"thirdSingular": "siurbia",
+					"firstPlural": "siurbiame, siurbiam",
+					"secondPlural": "siurbiate, siurbiat",
+					"thirdPlural": "siurbia"
+				},
+				"past": {
+					"firstSingular": "siurbiau",
+					"secondSingular": "siurbei",
+					"thirdSingular": "siurbė",
+					"firstPlural": "siurbėme, siurbėm",
+					"secondPlural": "siurbėte, siurbėt",
+					"thirdPlural": "siurbė"
+				},
+				"pastFrequent": {
+					"firstSingular": "siurbdavau",
+					"secondSingular": "siurbdavai",
+					"thirdSingular": "siurbdavo",
+					"firstPlural": "siurbdavome, siurbdavom",
+					"secondPlural": "siurbdavote, siurbdavot",
+					"thirdPlural": "siurbdavo"
+				},
+				"future": {
+					"firstSingular": "siurbsiu",
+					"secondSingular": "siurbsi",
+					"thirdSingular": "siurbs",
+					"firstPlural": "siurbsime, siurbsim",
+					"secondPlural": "siurbsite, siurbsit",
+					"thirdPlural": "siurbs"
+				},
+				"conditional": {
+					"firstSingular": "siurbčiau",
+					"secondSingular": "siurbtum, siurbtumei",
+					"thirdSingular": "siurbtų",
+					"firstPlural": "siurbtumėme, siurbtumėm, siurbtume",
+					"secondPlural": "siurbtumėte, siurbtumėt",
+					"thirdPlural": "siurbtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "siurbk, siurbki",
+					"secondPlural": "siurbkite, siurbkit",
+					"firstPlural": "siurbkime, siurbkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "redagúoti",
 	"plain": "redaguoti",
+	"stressedForms": [
+		"redagúoti"
+	],
+	"plainForms": [
+		"redaguoti",
+		"redaguoju",
+		"redagavau",
+		"redaguodavau",
+		"redaguosiu",
+		"redaguočiau",
+		"redaguoji",
+		"redagavai",
+		"redaguodavai",
+		"redaguosi",
+		"redaguotum",
+		"redaguotumei",
+		"redaguoja",
+		"redagavo",
+		"redaguodavo",
+		"redaguos",
+		"redaguotų",
+		"redaguojame",
+		"redaguojam",
+		"redagavome",
+		"redagavom",
+		"redaguodavome",
+		"redaguodavom",
+		"redaguosime",
+		"redaguosim",
+		"redaguotumėme",
+		"redaguotumėm",
+		"redaguotume",
+		"redaguojate",
+		"redaguojat",
+		"redagavote",
+		"redagavot",
+		"redaguodavote",
+		"redaguodavot",
+		"redaguosite",
+		"redaguosit",
+		"redaguotumėte",
+		"redaguotumėt",
+		"redaguok",
+		"redaguoki",
+		"redaguokime",
+		"redaguokim",
+		"redaguokite",
+		"redaguokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "redagúok, redagúoki",
 					"secondPlural": "redagúokite, redagúokit",
 					"firstPlural": "redagúokime, redagúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "redaguoju",
+					"secondSingular": "redaguoji",
+					"thirdSingular": "redaguoja",
+					"firstPlural": "redaguojame, redaguojam",
+					"secondPlural": "redaguojate, redaguojat",
+					"thirdPlural": "redaguoja"
+				},
+				"past": {
+					"firstSingular": "redagavau",
+					"secondSingular": "redagavai",
+					"thirdSingular": "redagavo",
+					"firstPlural": "redagavome, redagavom",
+					"secondPlural": "redagavote, redagavot",
+					"thirdPlural": "redagavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "redaguodavau",
+					"secondSingular": "redaguodavai",
+					"thirdSingular": "redaguodavo",
+					"firstPlural": "redaguodavome, redaguodavom",
+					"secondPlural": "redaguodavote, redaguodavot",
+					"thirdPlural": "redaguodavo"
+				},
+				"future": {
+					"firstSingular": "redaguosiu",
+					"secondSingular": "redaguosi",
+					"thirdSingular": "redaguos",
+					"firstPlural": "redaguosime, redaguosim",
+					"secondPlural": "redaguosite, redaguosit",
+					"thirdPlural": "redaguos"
+				},
+				"conditional": {
+					"firstSingular": "redaguočiau",
+					"secondSingular": "redaguotum, redaguotumei",
+					"thirdSingular": "redaguotų",
+					"firstPlural": "redaguotumėme, redaguotumėm, redaguotume",
+					"secondPlural": "redaguotumėte, redaguotumėt",
+					"thirdPlural": "redaguotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "redaguok, redaguoki",
+					"secondPlural": "redaguokite, redaguokit",
+					"firstPlural": "redaguokime, redaguokim"
 				}
 			}
 		}

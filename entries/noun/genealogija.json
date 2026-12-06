@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "genealògija",
 	"plain": "genealogija",
+	"stressedForms": [
+		"genealògija"
+	],
+	"plainForms": [
+		"genealogija",
+		"genealogijos",
+		"genealogijų",
+		"genealogijai",
+		"genealogijoms",
+		"genealogiją",
+		"genealogijas",
+		"genealogijomis",
+		"genealogijoje",
+		"genealogijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "genealògijomis",
 					"locative": "genealògijose",
 					"vocative": "genealògijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "genealogija",
+					"genitive": "genealogijos",
+					"dative": "genealogijai",
+					"accusative": "genealogiją",
+					"instrumental": "genealogija",
+					"locative": "genealogijoje",
+					"vocative": "genealogija"
+				},
+				"plural": {
+					"nominative": "genealogijos",
+					"genitive": "genealogijų",
+					"dative": "genealogijoms",
+					"accusative": "genealogijas",
+					"instrumental": "genealogijomis",
+					"locative": "genealogijose",
+					"vocative": "genealogijos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãrija",
 	"plain": "arija",
+	"stressedForms": [
+		"ãrija"
+	],
+	"plainForms": [
+		"arija",
+		"arijos",
+		"arijų",
+		"arijai",
+		"arijoms",
+		"ariją",
+		"arijas",
+		"arijomis",
+		"arijoje",
+		"arijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãrijomis",
 					"locative": "ãrijose",
 					"vocative": "ãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arija",
+					"genitive": "arijos",
+					"dative": "arijai",
+					"accusative": "ariją",
+					"instrumental": "arija",
+					"locative": "arijoje",
+					"vocative": "arija"
+				},
+				"plural": {
+					"nominative": "arijos",
+					"genitive": "arijų",
+					"dative": "arijoms",
+					"accusative": "arijas",
+					"instrumental": "arijomis",
+					"locative": "arijose",
+					"vocative": "arijos"
 				}
 			}
 		}

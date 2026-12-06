@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "burbė́ti",
 	"plain": "burbėti",
+	"stressedForms": [
+		"burbė́ti"
+	],
+	"plainForms": [
+		"burbėti",
+		"burbu",
+		"burbėjau",
+		"burbėdavau",
+		"burbėsiu",
+		"burbėčiau",
+		"burbi",
+		"burbėjai",
+		"burbėdavai",
+		"burbėsi",
+		"burbėtum",
+		"burbėtumei",
+		"burba",
+		"burbėjo",
+		"burbėdavo",
+		"burbės",
+		"burbėtų",
+		"burbame",
+		"burbam",
+		"burbėjome",
+		"burbėjom",
+		"burbėdavome",
+		"burbėdavom",
+		"burbėsime",
+		"burbėsim",
+		"burbėtumėme",
+		"burbėtumėm",
+		"burbėtume",
+		"burbate",
+		"burbat",
+		"burbėjote",
+		"burbėjot",
+		"burbėdavote",
+		"burbėdavot",
+		"burbėsite",
+		"burbėsit",
+		"burbėtumėte",
+		"burbėtumėt",
+		"burbėk",
+		"burbėki",
+		"burbėkime",
+		"burbėkim",
+		"burbėkite",
+		"burbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "burbė́k, burbė́ki",
 					"secondPlural": "burbė́kite, burbė́kit",
 					"firstPlural": "burbė́kime, burbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "burbu",
+					"secondSingular": "burbi",
+					"thirdSingular": "burba",
+					"firstPlural": "burbame, burbam",
+					"secondPlural": "burbate, burbat",
+					"thirdPlural": "burba"
+				},
+				"past": {
+					"firstSingular": "burbėjau",
+					"secondSingular": "burbėjai",
+					"thirdSingular": "burbėjo",
+					"firstPlural": "burbėjome, burbėjom",
+					"secondPlural": "burbėjote, burbėjot",
+					"thirdPlural": "burbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "burbėdavau",
+					"secondSingular": "burbėdavai",
+					"thirdSingular": "burbėdavo",
+					"firstPlural": "burbėdavome, burbėdavom",
+					"secondPlural": "burbėdavote, burbėdavot",
+					"thirdPlural": "burbėdavo"
+				},
+				"future": {
+					"firstSingular": "burbėsiu",
+					"secondSingular": "burbėsi",
+					"thirdSingular": "burbės",
+					"firstPlural": "burbėsime, burbėsim",
+					"secondPlural": "burbėsite, burbėsit",
+					"thirdPlural": "burbės"
+				},
+				"conditional": {
+					"firstSingular": "burbėčiau",
+					"secondSingular": "burbėtum, burbėtumei",
+					"thirdSingular": "burbėtų",
+					"firstPlural": "burbėtumėme, burbėtumėm, burbėtume",
+					"secondPlural": "burbėtumėte, burbėtumėt",
+					"thirdPlural": "burbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "burbėk, burbėki",
+					"secondPlural": "burbėkite, burbėkit",
+					"firstPlural": "burbėkime, burbėkim"
 				}
 			}
 		}

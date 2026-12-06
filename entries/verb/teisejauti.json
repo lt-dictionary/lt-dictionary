@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "teisė́jauti",
 	"plain": "teisėjauti",
+	"stressedForms": [
+		"teisė́jauti"
+	],
+	"plainForms": [
+		"teisėjauti",
+		"teisėjauju",
+		"teisėjavau",
+		"teisėjaudavau",
+		"teisėjausiu",
+		"teisėjaučiau",
+		"teisėjauji",
+		"teisėjavai",
+		"teisėjaudavai",
+		"teisėjausi",
+		"teisėjautum",
+		"teisėjautumei",
+		"teisėjauja",
+		"teisėjavo",
+		"teisėjaudavo",
+		"teisėjaus",
+		"teisėjautų",
+		"teisėjaujame",
+		"teisėjaujam",
+		"teisėjavome",
+		"teisėjavom",
+		"teisėjaudavome",
+		"teisėjaudavom",
+		"teisėjausime",
+		"teisėjausim",
+		"teisėjautumėme",
+		"teisėjautumėm",
+		"teisėjautume",
+		"teisėjaujate",
+		"teisėjaujat",
+		"teisėjavote",
+		"teisėjavot",
+		"teisėjaudavote",
+		"teisėjaudavot",
+		"teisėjausite",
+		"teisėjausit",
+		"teisėjautumėte",
+		"teisėjautumėt",
+		"teisėjauk",
+		"teisėjauki",
+		"teisėjaukime",
+		"teisėjaukim",
+		"teisėjaukite",
+		"teisėjaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "teisė́jauk, teisė́jauki",
 					"secondPlural": "teisė́jaukite, teisė́jaukit",
 					"firstPlural": "teisė́jaukime, teisė́jaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teisėjauju",
+					"secondSingular": "teisėjauji",
+					"thirdSingular": "teisėjauja",
+					"firstPlural": "teisėjaujame, teisėjaujam",
+					"secondPlural": "teisėjaujate, teisėjaujat",
+					"thirdPlural": "teisėjauja"
+				},
+				"past": {
+					"firstSingular": "teisėjavau",
+					"secondSingular": "teisėjavai",
+					"thirdSingular": "teisėjavo",
+					"firstPlural": "teisėjavome, teisėjavom",
+					"secondPlural": "teisėjavote, teisėjavot",
+					"thirdPlural": "teisėjavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "teisėjaudavau",
+					"secondSingular": "teisėjaudavai",
+					"thirdSingular": "teisėjaudavo",
+					"firstPlural": "teisėjaudavome, teisėjaudavom",
+					"secondPlural": "teisėjaudavote, teisėjaudavot",
+					"thirdPlural": "teisėjaudavo"
+				},
+				"future": {
+					"firstSingular": "teisėjausiu",
+					"secondSingular": "teisėjausi",
+					"thirdSingular": "teisėjaus",
+					"firstPlural": "teisėjausime, teisėjausim",
+					"secondPlural": "teisėjausite, teisėjausit",
+					"thirdPlural": "teisėjaus"
+				},
+				"conditional": {
+					"firstSingular": "teisėjaučiau",
+					"secondSingular": "teisėjautum, teisėjautumei",
+					"thirdSingular": "teisėjautų",
+					"firstPlural": "teisėjautumėme, teisėjautumėm, teisėjautume",
+					"secondPlural": "teisėjautumėte, teisėjautumėt",
+					"thirdPlural": "teisėjautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teisėjauk, teisėjauki",
+					"secondPlural": "teisėjaukite, teisėjaukit",
+					"firstPlural": "teisėjaukime, teisėjaukim"
 				}
 			}
 		}

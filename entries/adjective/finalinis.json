@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "finãlinis",
 	"plain": "finalinis",
+	"stressedForms": [
+		"finãlinis"
+	],
+	"plainForms": [
+		"finalinis",
+		"finaliniai",
+		"finalinė",
+		"finalinės",
+		"finalinio",
+		"finalinių",
+		"finaliniam",
+		"finaliniams",
+		"finalinei",
+		"finalinėms",
+		"finalinį",
+		"finalinius",
+		"finalinę",
+		"finalines",
+		"finaliniu",
+		"finaliniais",
+		"finaline",
+		"finalinėmis",
+		"finaliniame",
+		"finaliniuose",
+		"finalinėje",
+		"finalinėse",
+		"finalinysis",
+		"finalinieji",
+		"finalinioji",
+		"finaliniosios",
+		"finaliniojo",
+		"finaliniųjų",
+		"finaliniajam",
+		"finaliniesiems",
+		"finaliniajai",
+		"finaliniosioms",
+		"finalinįjį",
+		"finaliniuosius",
+		"finaliniąją",
+		"finaliniąsias",
+		"finaliniuoju",
+		"finaliniaisiais",
+		"finaliniąja",
+		"finaliniosiomis",
+		"finaliniajame",
+		"finaliniuosiuose",
+		"finaliniojoje",
+		"finaliniosiose",
+		"finalinesnis",
+		"finalinesni",
+		"finalinesnė",
+		"finalinesnės",
+		"finalinesnio",
+		"finalinesnių",
+		"finalinesniam",
+		"finalinesniems",
+		"finalinesnei",
+		"finalinesnėms",
+		"finalinesnį",
+		"finalinesnius",
+		"finalinesnę",
+		"finalinesnes",
+		"finalinesniu",
+		"finalinesniais",
+		"finalinesne",
+		"finalinesnėmis",
+		"finalinesniame",
+		"finalinesniuose",
+		"finalinesnėje",
+		"finalinesnėse",
+		"finaliniausias",
+		"finaliniausi",
+		"finaliniausia",
+		"finaliniausios",
+		"finaliniausio",
+		"finaliniausių",
+		"finaliniausiam",
+		"finaliniausiems",
+		"finaliniausiai",
+		"finaliniausioms",
+		"finaliniausią",
+		"finaliniausius",
+		"finaliniausiu",
+		"finaliniausiais",
+		"finaliniausiomis",
+		"finaliniausiame",
+		"finaliniausiuose",
+		"finaliniausioje",
+		"finaliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "finaliniáusiomis",
 					"locative": "finaliniáusiose",
 					"vocative": "finaliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "finalinis",
+					"genitive": "finalinio",
+					"dative": "finaliniam",
+					"accusative": "finalinį",
+					"instrumental": "finaliniu",
+					"locative": "finaliniame",
+					"vocative": "finalinis"
+				},
+				"masculine.plural": {
+					"nominative": "finaliniai",
+					"genitive": "finalinių",
+					"dative": "finaliniams",
+					"accusative": "finalinius",
+					"instrumental": "finaliniais",
+					"locative": "finaliniuose",
+					"vocative": "finaliniai"
+				},
+				"feminine.singular": {
+					"nominative": "finalinė",
+					"genitive": "finalinės",
+					"dative": "finalinei",
+					"accusative": "finalinę",
+					"instrumental": "finaline",
+					"locative": "finalinėje",
+					"vocative": "finalinė"
+				},
+				"feminine.plural": {
+					"nominative": "finalinės",
+					"genitive": "finalinių",
+					"dative": "finalinėms",
+					"accusative": "finalines",
+					"instrumental": "finalinėmis",
+					"locative": "finalinėse",
+					"vocative": "finalinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "finalinysis",
+					"genitive": "finaliniojo",
+					"dative": "finaliniajam",
+					"accusative": "finalinįjį",
+					"instrumental": "finaliniuoju",
+					"locative": "finaliniajame",
+					"vocative": "finalinysis"
+				},
+				"masculine.plural": {
+					"nominative": "finalinieji",
+					"genitive": "finaliniųjų",
+					"dative": "finaliniesiems",
+					"accusative": "finaliniuosius",
+					"instrumental": "finaliniaisiais",
+					"locative": "finaliniuosiuose",
+					"vocative": "finalinieji"
+				},
+				"feminine.singular": {
+					"nominative": "finalinioji",
+					"genitive": "finaliniosios",
+					"dative": "finaliniajai",
+					"accusative": "finaliniąją",
+					"instrumental": "finaliniąja",
+					"locative": "finaliniojoje",
+					"vocative": "finalinioji"
+				},
+				"feminine.plural": {
+					"nominative": "finaliniosios",
+					"genitive": "finaliniųjų",
+					"dative": "finaliniosioms",
+					"accusative": "finaliniąsias",
+					"instrumental": "finaliniosiomis",
+					"locative": "finaliniosiose",
+					"vocative": "finaliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "finalinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "finalinesnis",
+					"genitive": "finalinesnio",
+					"dative": "finalinesniam",
+					"accusative": "finalinesnį",
+					"instrumental": "finalinesniu",
+					"locative": "finalinesniame",
+					"vocative": "finalinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "finalinesni",
+					"genitive": "finalinesnių",
+					"dative": "finalinesniems",
+					"accusative": "finalinesnius",
+					"instrumental": "finalinesniais",
+					"locative": "finalinesniuose",
+					"vocative": "finalinesni"
+				},
+				"feminine.singular": {
+					"nominative": "finalinesnė",
+					"genitive": "finalinesnės",
+					"dative": "finalinesnei",
+					"accusative": "finalinesnę",
+					"instrumental": "finalinesne",
+					"locative": "finalinesnėje",
+					"vocative": "finalinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "finalinesnės",
+					"genitive": "finalinesnių",
+					"dative": "finalinesnėms",
+					"accusative": "finalinesnes",
+					"instrumental": "finalinesnėmis",
+					"locative": "finalinesnėse",
+					"vocative": "finalinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "finaliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "finaliniausias",
+					"genitive": "finaliniausio",
+					"dative": "finaliniausiam",
+					"accusative": "finaliniausią",
+					"instrumental": "finaliniausiu",
+					"locative": "finaliniausiame",
+					"vocative": "finaliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "finaliniausi",
+					"genitive": "finaliniausių",
+					"dative": "finaliniausiems",
+					"accusative": "finaliniausius",
+					"instrumental": "finaliniausiais",
+					"locative": "finaliniausiuose",
+					"vocative": "finaliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "finaliniausia",
+					"genitive": "finaliniausios",
+					"dative": "finaliniausiai",
+					"accusative": "finaliniausią",
+					"instrumental": "finaliniausia",
+					"locative": "finaliniausioje",
+					"vocative": "finaliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "finaliniausios",
+					"genitive": "finaliniausių",
+					"dative": "finaliniausioms",
+					"accusative": "finaliniausias",
+					"instrumental": "finaliniausiomis",
+					"locative": "finaliniausiose",
+					"vocative": "finaliniausios"
 				}
 			}
 		}

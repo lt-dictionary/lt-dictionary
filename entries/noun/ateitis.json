@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ateitìs",
 	"plain": "ateitis",
+	"stressedForms": [
+		"ateitìs"
+	],
+	"plainForms": [
+		"ateitis",
+		"ateitys",
+		"ateities",
+		"ateičių",
+		"ateičiai",
+		"ateitims",
+		"ateitį",
+		"ateitimi",
+		"ateitimis",
+		"ateityje",
+		"ateityse",
+		"ateitie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "ateitimìs",
 					"locative": "ateitysè",
 					"vocative": "ãteitys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ateitis",
+					"genitive": "ateities",
+					"dative": "ateičiai",
+					"accusative": "ateitį",
+					"instrumental": "ateitimi",
+					"locative": "ateityje",
+					"vocative": "ateitie"
+				},
+				"plural": {
+					"nominative": "ateitys",
+					"genitive": "ateičių",
+					"dative": "ateitims",
+					"accusative": "ateitis",
+					"instrumental": "ateitimis",
+					"locative": "ateityse",
+					"vocative": "ateitys"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kiẽkis",
 	"plain": "kiekis",
+	"stressedForms": [
+		"kiẽkis"
+	],
+	"plainForms": [
+		"kiekis",
+		"kiekiai",
+		"kiekio",
+		"kiekių",
+		"kiekiui",
+		"kiekiams",
+		"kiekį",
+		"kiekius",
+		"kiekiu",
+		"kiekiais",
+		"kiekyje",
+		"kiekiuose",
+		"kieki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kiẽkiais",
 					"locative": "kiẽkiuose",
 					"vocative": "kiẽkiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiekis",
+					"genitive": "kiekio",
+					"dative": "kiekiui",
+					"accusative": "kiekį",
+					"instrumental": "kiekiu",
+					"locative": "kiekyje",
+					"vocative": "kieki"
+				},
+				"plural": {
+					"nominative": "kiekiai",
+					"genitive": "kiekių",
+					"dative": "kiekiams",
+					"accusative": "kiekius",
+					"instrumental": "kiekiais",
+					"locative": "kiekiuose",
+					"vocative": "kiekiai"
 				}
 			}
 		}

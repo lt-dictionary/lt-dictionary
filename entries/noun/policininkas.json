@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "polìcininkas",
 	"plain": "policininkas",
+	"stressedForms": [
+		"polìcininkas"
+	],
+	"plainForms": [
+		"policininkas",
+		"policininkai",
+		"policininko",
+		"policininkų",
+		"policininkui",
+		"policininkams",
+		"policininką",
+		"policininkus",
+		"policininku",
+		"policininkais",
+		"policininke",
+		"policininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "polìcininkais",
 					"locative": "polìcininkuose",
 					"vocative": "polìcininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "policininkas",
+					"genitive": "policininko",
+					"dative": "policininkui",
+					"accusative": "policininką",
+					"instrumental": "policininku",
+					"locative": "policininke",
+					"vocative": "policininke"
+				},
+				"plural": {
+					"nominative": "policininkai",
+					"genitive": "policininkų",
+					"dative": "policininkams",
+					"accusative": "policininkus",
+					"instrumental": "policininkais",
+					"locative": "policininkuose",
+					"vocative": "policininkai"
 				}
 			}
 		}

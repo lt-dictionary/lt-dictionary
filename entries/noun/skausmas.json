@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skaũsmas",
 	"plain": "skausmas",
+	"stressedForms": [
+		"skaũsmas"
+	],
+	"plainForms": [
+		"skausmas",
+		"skausmai",
+		"skausmo",
+		"skausmų",
+		"skausmui",
+		"skausmams",
+		"skausmą",
+		"skausmus",
+		"skausmu",
+		"skausmais",
+		"skausme",
+		"skausmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skausmaĩs",
 					"locative": "skausmuosè",
 					"vocative": "skausmaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skausmas",
+					"genitive": "skausmo",
+					"dative": "skausmui",
+					"accusative": "skausmą",
+					"instrumental": "skausmu",
+					"locative": "skausme",
+					"vocative": "skausme"
+				},
+				"plural": {
+					"nominative": "skausmai",
+					"genitive": "skausmų",
+					"dative": "skausmams",
+					"accusative": "skausmus",
+					"instrumental": "skausmais",
+					"locative": "skausmuose",
+					"vocative": "skausmai"
 				}
 			}
 		}

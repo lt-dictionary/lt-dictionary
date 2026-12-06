@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prašãlinti",
 	"plain": "prašalinti",
+	"stressedForms": [
+		"prašãlinti"
+	],
+	"plainForms": [
+		"prašalinti",
+		"prašalinu",
+		"prašalinau",
+		"prašalindavau",
+		"prašalinsiu",
+		"prašalinčiau",
+		"prašalini",
+		"prašalinai",
+		"prašalindavai",
+		"prašalinsi",
+		"prašalintum",
+		"prašalintumei",
+		"prašalina",
+		"prašalino",
+		"prašalindavo",
+		"prašalins",
+		"prašalintų",
+		"prašaliname",
+		"prašalinam",
+		"prašalinome",
+		"prašalinom",
+		"prašalindavome",
+		"prašalindavom",
+		"prašalinsime",
+		"prašalinsim",
+		"prašalintumėme",
+		"prašalintumėm",
+		"prašalintume",
+		"prašalinate",
+		"prašalinat",
+		"prašalinote",
+		"prašalinot",
+		"prašalindavote",
+		"prašalindavot",
+		"prašalinsite",
+		"prašalinsit",
+		"prašalintumėte",
+		"prašalintumėt",
+		"prašalink",
+		"prašalinki",
+		"prašalinkime",
+		"prašalinkim",
+		"prašalinkite",
+		"prašalinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prašãlink, prašãlinki",
 					"secondPlural": "prašãlinkite, prašãlinkit",
 					"firstPlural": "prašãlinkime, prašãlinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prašalinu",
+					"secondSingular": "prašalini",
+					"thirdSingular": "prašalina",
+					"firstPlural": "prašaliname, prašalinam",
+					"secondPlural": "prašalinate, prašalinat",
+					"thirdPlural": "prašalina"
+				},
+				"past": {
+					"firstSingular": "prašalinau",
+					"secondSingular": "prašalinai",
+					"thirdSingular": "prašalino",
+					"firstPlural": "prašalinome, prašalinom",
+					"secondPlural": "prašalinote, prašalinot",
+					"thirdPlural": "prašalino"
+				},
+				"pastFrequent": {
+					"firstSingular": "prašalindavau",
+					"secondSingular": "prašalindavai",
+					"thirdSingular": "prašalindavo",
+					"firstPlural": "prašalindavome, prašalindavom",
+					"secondPlural": "prašalindavote, prašalindavot",
+					"thirdPlural": "prašalindavo"
+				},
+				"future": {
+					"firstSingular": "prašalinsiu",
+					"secondSingular": "prašalinsi",
+					"thirdSingular": "prašalins",
+					"firstPlural": "prašalinsime, prašalinsim",
+					"secondPlural": "prašalinsite, prašalinsit",
+					"thirdPlural": "prašalins"
+				},
+				"conditional": {
+					"firstSingular": "prašalinčiau",
+					"secondSingular": "prašalintum, prašalintumei",
+					"thirdSingular": "prašalintų",
+					"firstPlural": "prašalintumėme, prašalintumėm, prašalintume",
+					"secondPlural": "prašalintumėte, prašalintumėt",
+					"thirdPlural": "prašalintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prašalink, prašalinki",
+					"secondPlural": "prašalinkite, prašalinkit",
+					"firstPlural": "prašalinkime, prašalinkim"
 				}
 			}
 		}

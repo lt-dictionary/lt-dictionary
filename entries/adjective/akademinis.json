@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "akadèminis",
 	"plain": "akademinis",
+	"stressedForms": [
+		"akadèminis"
+	],
+	"plainForms": [
+		"akademinis",
+		"akademiniai",
+		"akademinė",
+		"akademinės",
+		"akademinio",
+		"akademinių",
+		"akademiniam",
+		"akademiniams",
+		"akademinei",
+		"akademinėms",
+		"akademinį",
+		"akademinius",
+		"akademinę",
+		"akademines",
+		"akademiniu",
+		"akademiniais",
+		"akademine",
+		"akademinėmis",
+		"akademiniame",
+		"akademiniuose",
+		"akademinėje",
+		"akademinėse",
+		"akademinysis",
+		"akademinieji",
+		"akademinioji",
+		"akademiniosios",
+		"akademiniojo",
+		"akademiniųjų",
+		"akademiniajam",
+		"akademiniesiems",
+		"akademiniajai",
+		"akademiniosioms",
+		"akademinįjį",
+		"akademiniuosius",
+		"akademiniąją",
+		"akademiniąsias",
+		"akademiniuoju",
+		"akademiniaisiais",
+		"akademiniąja",
+		"akademiniosiomis",
+		"akademiniajame",
+		"akademiniuosiuose",
+		"akademiniojoje",
+		"akademiniosiose",
+		"akademinesnis",
+		"akademinesni",
+		"akademinesnė",
+		"akademinesnės",
+		"akademinesnio",
+		"akademinesnių",
+		"akademinesniam",
+		"akademinesniems",
+		"akademinesnei",
+		"akademinesnėms",
+		"akademinesnį",
+		"akademinesnius",
+		"akademinesnę",
+		"akademinesnes",
+		"akademinesniu",
+		"akademinesniais",
+		"akademinesne",
+		"akademinesnėmis",
+		"akademinesniame",
+		"akademinesniuose",
+		"akademinesnėje",
+		"akademinesnėse",
+		"akademiniausias",
+		"akademiniausi",
+		"akademiniausia",
+		"akademiniausios",
+		"akademiniausio",
+		"akademiniausių",
+		"akademiniausiam",
+		"akademiniausiems",
+		"akademiniausiai",
+		"akademiniausioms",
+		"akademiniausią",
+		"akademiniausius",
+		"akademiniausiu",
+		"akademiniausiais",
+		"akademiniausiomis",
+		"akademiniausiame",
+		"akademiniausiuose",
+		"akademiniausioje",
+		"akademiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "akademiniáusiomis",
 					"locative": "akademiniáusiose",
 					"vocative": "akademiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akademinis",
+					"genitive": "akademinio",
+					"dative": "akademiniam",
+					"accusative": "akademinį",
+					"instrumental": "akademiniu",
+					"locative": "akademiniame",
+					"vocative": "akademinis"
+				},
+				"masculine.plural": {
+					"nominative": "akademiniai",
+					"genitive": "akademinių",
+					"dative": "akademiniams",
+					"accusative": "akademinius",
+					"instrumental": "akademiniais",
+					"locative": "akademiniuose",
+					"vocative": "akademiniai"
+				},
+				"feminine.singular": {
+					"nominative": "akademinė",
+					"genitive": "akademinės",
+					"dative": "akademinei",
+					"accusative": "akademinę",
+					"instrumental": "akademine",
+					"locative": "akademinėje",
+					"vocative": "akademinė"
+				},
+				"feminine.plural": {
+					"nominative": "akademinės",
+					"genitive": "akademinių",
+					"dative": "akademinėms",
+					"accusative": "akademines",
+					"instrumental": "akademinėmis",
+					"locative": "akademinėse",
+					"vocative": "akademinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akademinysis",
+					"genitive": "akademiniojo",
+					"dative": "akademiniajam",
+					"accusative": "akademinįjį",
+					"instrumental": "akademiniuoju",
+					"locative": "akademiniajame",
+					"vocative": "akademinysis"
+				},
+				"masculine.plural": {
+					"nominative": "akademinieji",
+					"genitive": "akademiniųjų",
+					"dative": "akademiniesiems",
+					"accusative": "akademiniuosius",
+					"instrumental": "akademiniaisiais",
+					"locative": "akademiniuosiuose",
+					"vocative": "akademinieji"
+				},
+				"feminine.singular": {
+					"nominative": "akademinioji",
+					"genitive": "akademiniosios",
+					"dative": "akademiniajai",
+					"accusative": "akademiniąją",
+					"instrumental": "akademiniąja",
+					"locative": "akademiniojoje",
+					"vocative": "akademinioji"
+				},
+				"feminine.plural": {
+					"nominative": "akademiniosios",
+					"genitive": "akademiniųjų",
+					"dative": "akademiniosioms",
+					"accusative": "akademiniąsias",
+					"instrumental": "akademiniosiomis",
+					"locative": "akademiniosiose",
+					"vocative": "akademiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "akademinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akademinesnis",
+					"genitive": "akademinesnio",
+					"dative": "akademinesniam",
+					"accusative": "akademinesnį",
+					"instrumental": "akademinesniu",
+					"locative": "akademinesniame",
+					"vocative": "akademinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "akademinesni",
+					"genitive": "akademinesnių",
+					"dative": "akademinesniems",
+					"accusative": "akademinesnius",
+					"instrumental": "akademinesniais",
+					"locative": "akademinesniuose",
+					"vocative": "akademinesni"
+				},
+				"feminine.singular": {
+					"nominative": "akademinesnė",
+					"genitive": "akademinesnės",
+					"dative": "akademinesnei",
+					"accusative": "akademinesnę",
+					"instrumental": "akademinesne",
+					"locative": "akademinesnėje",
+					"vocative": "akademinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "akademinesnės",
+					"genitive": "akademinesnių",
+					"dative": "akademinesnėms",
+					"accusative": "akademinesnes",
+					"instrumental": "akademinesnėmis",
+					"locative": "akademinesnėse",
+					"vocative": "akademinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "akademiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "akademiniausias",
+					"genitive": "akademiniausio",
+					"dative": "akademiniausiam",
+					"accusative": "akademiniausią",
+					"instrumental": "akademiniausiu",
+					"locative": "akademiniausiame",
+					"vocative": "akademiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "akademiniausi",
+					"genitive": "akademiniausių",
+					"dative": "akademiniausiems",
+					"accusative": "akademiniausius",
+					"instrumental": "akademiniausiais",
+					"locative": "akademiniausiuose",
+					"vocative": "akademiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "akademiniausia",
+					"genitive": "akademiniausios",
+					"dative": "akademiniausiai",
+					"accusative": "akademiniausią",
+					"instrumental": "akademiniausia",
+					"locative": "akademiniausioje",
+					"vocative": "akademiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "akademiniausios",
+					"genitive": "akademiniausių",
+					"dative": "akademiniausioms",
+					"accusative": "akademiniausias",
+					"instrumental": "akademiniausiomis",
+					"locative": "akademiniausiose",
+					"vocative": "akademiniausios"
 				}
 			}
 		}

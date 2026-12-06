@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tiñklas",
 	"plain": "tinklas",
+	"stressedForms": [
+		"tiñklas"
+	],
+	"plainForms": [
+		"tinklas",
+		"tinklai",
+		"tinklo",
+		"tinklų",
+		"tinklui",
+		"tinklams",
+		"tinklą",
+		"tinklus",
+		"tinklu",
+		"tinklais",
+		"tinkle",
+		"tinkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tinklaĩs",
 					"locative": "tinkluosè",
 					"vocative": "tinklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tinklas",
+					"genitive": "tinklo",
+					"dative": "tinklui",
+					"accusative": "tinklą",
+					"instrumental": "tinklu",
+					"locative": "tinkle",
+					"vocative": "tinkle"
+				},
+				"plural": {
+					"nominative": "tinklai",
+					"genitive": "tinklų",
+					"dative": "tinklams",
+					"accusative": "tinklus",
+					"instrumental": "tinklais",
+					"locative": "tinkluose",
+					"vocative": "tinklai"
 				}
 			}
 		}

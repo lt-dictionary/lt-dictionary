@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kalavìjas",
 	"plain": "kalavijas",
+	"stressedForms": [
+		"kalavìjas"
+	],
+	"plainForms": [
+		"kalavijas",
+		"kalavijai",
+		"kalavijo",
+		"kalavijų",
+		"kalavijui",
+		"kalavijams",
+		"kalaviją",
+		"kalavijus",
+		"kalaviju",
+		"kalavijais",
+		"kalavijuje",
+		"kalavijuose",
+		"kalavijau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kalavìjais",
 					"locative": "kalavìjuose",
 					"vocative": "kalavìjai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalavijas",
+					"genitive": "kalavijo",
+					"dative": "kalavijui",
+					"accusative": "kalaviją",
+					"instrumental": "kalaviju",
+					"locative": "kalavijuje",
+					"vocative": "kalavijau"
+				},
+				"plural": {
+					"nominative": "kalavijai",
+					"genitive": "kalavijų",
+					"dative": "kalavijams",
+					"accusative": "kalavijus",
+					"instrumental": "kalavijais",
+					"locative": "kalavijuose",
+					"vocative": "kalavijai"
 				}
 			}
 		}

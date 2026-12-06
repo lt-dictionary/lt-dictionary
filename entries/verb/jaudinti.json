@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "jáudinti",
 	"plain": "jaudinti",
+	"stressedForms": [
+		"jáudinti"
+	],
+	"plainForms": [
+		"jaudinti",
+		"jaudinu",
+		"jaudinau",
+		"jaudindavau",
+		"jaudinsiu",
+		"jaudinčiau",
+		"jaudini",
+		"jaudinai",
+		"jaudindavai",
+		"jaudinsi",
+		"jaudintum",
+		"jaudintumei",
+		"jaudina",
+		"jaudino",
+		"jaudindavo",
+		"jaudins",
+		"jaudintų",
+		"jaudiname",
+		"jaudinam",
+		"jaudinome",
+		"jaudinom",
+		"jaudindavome",
+		"jaudindavom",
+		"jaudinsime",
+		"jaudinsim",
+		"jaudintumėme",
+		"jaudintumėm",
+		"jaudintume",
+		"jaudinate",
+		"jaudinat",
+		"jaudinote",
+		"jaudinot",
+		"jaudindavote",
+		"jaudindavot",
+		"jaudinsite",
+		"jaudinsit",
+		"jaudintumėte",
+		"jaudintumėt",
+		"jaudink",
+		"jaudinki",
+		"jaudinkime",
+		"jaudinkim",
+		"jaudinkite",
+		"jaudinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "jáudink, jáudinki",
 					"secondPlural": "jáudinkite, jáudinkit",
 					"firstPlural": "jáudinkime, jáudinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jaudinu",
+					"secondSingular": "jaudini",
+					"thirdSingular": "jaudina",
+					"firstPlural": "jaudiname, jaudinam",
+					"secondPlural": "jaudinate, jaudinat",
+					"thirdPlural": "jaudina"
+				},
+				"past": {
+					"firstSingular": "jaudinau",
+					"secondSingular": "jaudinai",
+					"thirdSingular": "jaudino",
+					"firstPlural": "jaudinome, jaudinom",
+					"secondPlural": "jaudinote, jaudinot",
+					"thirdPlural": "jaudino"
+				},
+				"pastFrequent": {
+					"firstSingular": "jaudindavau",
+					"secondSingular": "jaudindavai",
+					"thirdSingular": "jaudindavo",
+					"firstPlural": "jaudindavome, jaudindavom",
+					"secondPlural": "jaudindavote, jaudindavot",
+					"thirdPlural": "jaudindavo"
+				},
+				"future": {
+					"firstSingular": "jaudinsiu",
+					"secondSingular": "jaudinsi",
+					"thirdSingular": "jaudins",
+					"firstPlural": "jaudinsime, jaudinsim",
+					"secondPlural": "jaudinsite, jaudinsit",
+					"thirdPlural": "jaudins"
+				},
+				"conditional": {
+					"firstSingular": "jaudinčiau",
+					"secondSingular": "jaudintum, jaudintumei",
+					"thirdSingular": "jaudintų",
+					"firstPlural": "jaudintumėme, jaudintumėm, jaudintume",
+					"secondPlural": "jaudintumėte, jaudintumėt",
+					"thirdPlural": "jaudintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jaudink, jaudinki",
+					"secondPlural": "jaudinkite, jaudinkit",
+					"firstPlural": "jaudinkime, jaudinkim"
 				}
 			}
 		}

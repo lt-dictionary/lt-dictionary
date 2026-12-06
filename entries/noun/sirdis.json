@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "širdìs",
 	"plain": "širdis",
+	"stressedForms": [
+		"širdìs"
+	],
+	"plainForms": [
+		"širdis",
+		"širdys",
+		"širdies",
+		"širdžių",
+		"širdžiai",
+		"širdims",
+		"širdį",
+		"širdimi",
+		"širdimis",
+		"širdyje",
+		"širdyse",
+		"širdie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "širdimìs",
 					"locative": "širdysè",
 					"vocative": "šìrdys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "širdis",
+					"genitive": "širdies",
+					"dative": "širdžiai",
+					"accusative": "širdį",
+					"instrumental": "širdimi",
+					"locative": "širdyje",
+					"vocative": "širdie"
+				},
+				"plural": {
+					"nominative": "širdys",
+					"genitive": "širdžių",
+					"dative": "širdims",
+					"accusative": "širdis",
+					"instrumental": "širdimis",
+					"locative": "širdyse",
+					"vocative": "širdys"
 				}
 			}
 		}

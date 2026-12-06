@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "matýti",
 	"plain": "matyti",
+	"stressedForms": [
+		"matýti"
+	],
+	"plainForms": [
+		"matyti",
+		"matau",
+		"mačiau",
+		"matydavau",
+		"matysiu",
+		"matyčiau",
+		"matai",
+		"matei",
+		"matydavai",
+		"matysi",
+		"matytum",
+		"matytumei",
+		"mato",
+		"matė",
+		"matydavo",
+		"matys",
+		"matytų",
+		"matome",
+		"matom",
+		"matėme",
+		"matėm",
+		"matydavome",
+		"matydavom",
+		"matysime",
+		"matysim",
+		"matytumėme",
+		"matytumėm",
+		"matytume",
+		"matote",
+		"matot",
+		"matėte",
+		"matėt",
+		"matydavote",
+		"matydavot",
+		"matysite",
+		"matysit",
+		"matytumėte",
+		"matytumėt",
+		"matyk",
+		"matyki",
+		"matykime",
+		"matykim",
+		"matykite",
+		"matykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "matýk, matýki",
 					"secondPlural": "matýkite, matýkit",
 					"firstPlural": "matýkime, matýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "matau",
+					"secondSingular": "matai",
+					"thirdSingular": "mato",
+					"firstPlural": "matome, matom",
+					"secondPlural": "matote, matot",
+					"thirdPlural": "mato"
+				},
+				"past": {
+					"firstSingular": "mačiau",
+					"secondSingular": "matei",
+					"thirdSingular": "matė",
+					"firstPlural": "matėme, matėm",
+					"secondPlural": "matėte, matėt",
+					"thirdPlural": "matė"
+				},
+				"pastFrequent": {
+					"firstSingular": "matydavau",
+					"secondSingular": "matydavai",
+					"thirdSingular": "matydavo",
+					"firstPlural": "matydavome, matydavom",
+					"secondPlural": "matydavote, matydavot",
+					"thirdPlural": "matydavo"
+				},
+				"future": {
+					"firstSingular": "matysiu",
+					"secondSingular": "matysi",
+					"thirdSingular": "matys",
+					"firstPlural": "matysime, matysim",
+					"secondPlural": "matysite, matysit",
+					"thirdPlural": "matys"
+				},
+				"conditional": {
+					"firstSingular": "matyčiau",
+					"secondSingular": "matytum, matytumei",
+					"thirdSingular": "matytų",
+					"firstPlural": "matytumėme, matytumėm, matytume",
+					"secondPlural": "matytumėte, matytumėt",
+					"thirdPlural": "matytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "matyk, matyki",
+					"secondPlural": "matykite, matykit",
+					"firstPlural": "matykime, matykim"
 				}
 			}
 		}

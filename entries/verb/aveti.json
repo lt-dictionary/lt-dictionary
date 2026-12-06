@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "avė́ti",
 	"plain": "avėti",
+	"stressedForms": [
+		"avė́ti"
+	],
+	"plainForms": [
+		"avėti",
+		"aviu",
+		"avėjau",
+		"avėdavau",
+		"avėsiu",
+		"avėčiau",
+		"avi",
+		"avėjai",
+		"avėdavai",
+		"avėsi",
+		"avėtum",
+		"avėtumei",
+		"avėjo",
+		"avėdavo",
+		"avės",
+		"avėtų",
+		"avime",
+		"avim",
+		"avėjome",
+		"avėjom",
+		"avėdavome",
+		"avėdavom",
+		"avėsime",
+		"avėsim",
+		"avėtumėme",
+		"avėtumėm",
+		"avėtume",
+		"avite",
+		"avit",
+		"avėjote",
+		"avėjot",
+		"avėdavote",
+		"avėdavot",
+		"avėsite",
+		"avėsit",
+		"avėtumėte",
+		"avėtumėt",
+		"avėk",
+		"avėki",
+		"avėkime",
+		"avėkim",
+		"avėkite",
+		"avėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "avė́k, avė́ki",
 					"secondPlural": "avė́kite, avė́kit",
 					"firstPlural": "avė́kime, avė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aviu",
+					"secondSingular": "avi",
+					"thirdSingular": "avi",
+					"firstPlural": "avime, avim",
+					"secondPlural": "avite, avit",
+					"thirdPlural": "avi"
+				},
+				"past": {
+					"firstSingular": "avėjau",
+					"secondSingular": "avėjai",
+					"thirdSingular": "avėjo",
+					"firstPlural": "avėjome, avėjom",
+					"secondPlural": "avėjote, avėjot",
+					"thirdPlural": "avėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "avėdavau",
+					"secondSingular": "avėdavai",
+					"thirdSingular": "avėdavo",
+					"firstPlural": "avėdavome, avėdavom",
+					"secondPlural": "avėdavote, avėdavot",
+					"thirdPlural": "avėdavo"
+				},
+				"future": {
+					"firstSingular": "avėsiu",
+					"secondSingular": "avėsi",
+					"thirdSingular": "avės",
+					"firstPlural": "avėsime, avėsim",
+					"secondPlural": "avėsite, avėsit",
+					"thirdPlural": "avės"
+				},
+				"conditional": {
+					"firstSingular": "avėčiau",
+					"secondSingular": "avėtum, avėtumei",
+					"thirdSingular": "avėtų",
+					"firstPlural": "avėtumėme, avėtumėm, avėtume",
+					"secondPlural": "avėtumėte, avėtumėt",
+					"thirdPlural": "avėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "avėk, avėki",
+					"secondPlural": "avėkite, avėkit",
+					"firstPlural": "avėkime, avėkim"
 				}
 			}
 		}

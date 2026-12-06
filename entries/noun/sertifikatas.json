@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sertifikãtas",
 	"plain": "sertifikatas",
+	"stressedForms": [
+		"sertifikãtas"
+	],
+	"plainForms": [
+		"sertifikatas",
+		"sertifikatai",
+		"sertifikato",
+		"sertifikatų",
+		"sertifikatui",
+		"sertifikatams",
+		"sertifikatą",
+		"sertifikatus",
+		"sertifikatu",
+		"sertifikatais",
+		"sertifikate",
+		"sertifikatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sertifikãtais",
 					"locative": "sertifikãtuose",
 					"vocative": "sertifikãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sertifikatas",
+					"genitive": "sertifikato",
+					"dative": "sertifikatui",
+					"accusative": "sertifikatą",
+					"instrumental": "sertifikatu",
+					"locative": "sertifikate",
+					"vocative": "sertifikate"
+				},
+				"plural": {
+					"nominative": "sertifikatai",
+					"genitive": "sertifikatų",
+					"dative": "sertifikatams",
+					"accusative": "sertifikatus",
+					"instrumental": "sertifikatais",
+					"locative": "sertifikatuose",
+					"vocative": "sertifikatai"
 				}
 			}
 		}

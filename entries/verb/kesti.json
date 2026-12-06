@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kę̃sti",
 	"plain": "kęsti",
+	"stressedForms": [
+		"kę̃sti"
+	],
+	"plainForms": [
+		"kęsti",
+		"kenčiu",
+		"kenčiau",
+		"kęsdavau",
+		"kęsiu",
+		"kęsčiau",
+		"kenti",
+		"kentei",
+		"kęsdavai",
+		"kęsi",
+		"kęstum",
+		"kęstumei",
+		"kenčia",
+		"kentė",
+		"kęsdavo",
+		"kęs",
+		"kęstų",
+		"kenčiame",
+		"kenčiam",
+		"kentėme",
+		"kentėm",
+		"kęsdavome",
+		"kęsdavom",
+		"kęsime",
+		"kęsim",
+		"kęstumėme",
+		"kęstumėm",
+		"kęstume",
+		"kenčiate",
+		"kenčiat",
+		"kentėte",
+		"kentėt",
+		"kęsdavote",
+		"kęsdavot",
+		"kęsite",
+		"kęsit",
+		"kęstumėte",
+		"kęstumėt",
+		"kęsk",
+		"kęski",
+		"kęskime",
+		"kęskim",
+		"kęskite",
+		"kęskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kę̃sk, kę̃ski",
 					"secondPlural": "kę̃skite, kę̃skit",
 					"firstPlural": "kę̃skime, kę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kenčiu",
+					"secondSingular": "kenti",
+					"thirdSingular": "kenčia",
+					"firstPlural": "kenčiame, kenčiam",
+					"secondPlural": "kenčiate, kenčiat",
+					"thirdPlural": "kenčia"
+				},
+				"past": {
+					"firstSingular": "kenčiau",
+					"secondSingular": "kentei",
+					"thirdSingular": "kentė",
+					"firstPlural": "kentėme, kentėm",
+					"secondPlural": "kentėte, kentėt",
+					"thirdPlural": "kentė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kęsdavau",
+					"secondSingular": "kęsdavai",
+					"thirdSingular": "kęsdavo",
+					"firstPlural": "kęsdavome, kęsdavom",
+					"secondPlural": "kęsdavote, kęsdavot",
+					"thirdPlural": "kęsdavo"
+				},
+				"future": {
+					"firstSingular": "kęsiu",
+					"secondSingular": "kęsi",
+					"thirdSingular": "kęs",
+					"firstPlural": "kęsime, kęsim",
+					"secondPlural": "kęsite, kęsit",
+					"thirdPlural": "kęs"
+				},
+				"conditional": {
+					"firstSingular": "kęsčiau",
+					"secondSingular": "kęstum, kęstumei",
+					"thirdSingular": "kęstų",
+					"firstPlural": "kęstumėme, kęstumėm, kęstume",
+					"secondPlural": "kęstumėte, kęstumėt",
+					"thirdPlural": "kęstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kęsk, kęski",
+					"secondPlural": "kęskite, kęskit",
+					"firstPlural": "kęskime, kęskim"
 				}
 			}
 		}

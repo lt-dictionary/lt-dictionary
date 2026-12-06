@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "aguonà",
 	"plain": "aguona",
+	"stressedForms": [
+		"aguonà"
+	],
+	"plainForms": [
+		"aguona",
+		"aguonos",
+		"aguonų",
+		"aguonai",
+		"aguonoms",
+		"aguoną",
+		"aguonas",
+		"aguonomis",
+		"aguonoje",
+		"aguonose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "aguonomìs",
 					"locative": "aguonosè",
 					"vocative": "ãguonos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aguona",
+					"genitive": "aguonos",
+					"dative": "aguonai",
+					"accusative": "aguoną",
+					"instrumental": "aguona",
+					"locative": "aguonoje",
+					"vocative": "aguona"
+				},
+				"plural": {
+					"nominative": "aguonos",
+					"genitive": "aguonų",
+					"dative": "aguonoms",
+					"accusative": "aguonas",
+					"instrumental": "aguonomis",
+					"locative": "aguonose",
+					"vocative": "aguonos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kandidatūrà",
 	"plain": "kandidatūra",
+	"stressedForms": [
+		"kandidatūrà"
+	],
+	"plainForms": [
+		"kandidatūra",
+		"kandidatūros",
+		"kandidatūrų",
+		"kandidatūrai",
+		"kandidatūroms",
+		"kandidatūrą",
+		"kandidatūras",
+		"kandidatūromis",
+		"kandidatūroje",
+		"kandidatūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kandidatū̃romis",
 					"locative": "kandidatū̃rose",
 					"vocative": "kandidatū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kandidatūra",
+					"genitive": "kandidatūros",
+					"dative": "kandidatūrai",
+					"accusative": "kandidatūrą",
+					"instrumental": "kandidatūra",
+					"locative": "kandidatūroje",
+					"vocative": "kandidatūra"
+				},
+				"plural": {
+					"nominative": "kandidatūros",
+					"genitive": "kandidatūrų",
+					"dative": "kandidatūroms",
+					"accusative": "kandidatūras",
+					"instrumental": "kandidatūromis",
+					"locative": "kandidatūrose",
+					"vocative": "kandidatūros"
 				}
 			}
 		}

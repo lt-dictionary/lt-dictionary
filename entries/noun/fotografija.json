@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fotogrãfija",
 	"plain": "fotografija",
+	"stressedForms": [
+		"fotogrãfija"
+	],
+	"plainForms": [
+		"fotografija",
+		"fotografijos",
+		"fotografijų",
+		"fotografijai",
+		"fotografijoms",
+		"fotografiją",
+		"fotografijas",
+		"fotografijomis",
+		"fotografijoje",
+		"fotografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fotogrãfijomis",
 					"locative": "fotogrãfijose",
 					"vocative": "fotogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fotografija",
+					"genitive": "fotografijos",
+					"dative": "fotografijai",
+					"accusative": "fotografiją",
+					"instrumental": "fotografija",
+					"locative": "fotografijoje",
+					"vocative": "fotografija"
+				},
+				"plural": {
+					"nominative": "fotografijos",
+					"genitive": "fotografijų",
+					"dative": "fotografijoms",
+					"accusative": "fotografijas",
+					"instrumental": "fotografijomis",
+					"locative": "fotografijose",
+					"vocative": "fotografijos"
 				}
 			}
 		}

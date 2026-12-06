@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kadãstras",
 	"plain": "kadastras",
+	"stressedForms": [
+		"kadãstras"
+	],
+	"plainForms": [
+		"kadastras",
+		"kadastrai",
+		"kadastro",
+		"kadastrų",
+		"kadastrui",
+		"kadastrams",
+		"kadastrą",
+		"kadastrus",
+		"kadastru",
+		"kadastrais",
+		"kadastre",
+		"kadastruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kadãstrais",
 					"locative": "kadãstruose",
 					"vocative": "kadãstrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kadastras",
+					"genitive": "kadastro",
+					"dative": "kadastrui",
+					"accusative": "kadastrą",
+					"instrumental": "kadastru",
+					"locative": "kadastre",
+					"vocative": "kadastre"
+				},
+				"plural": {
+					"nominative": "kadastrai",
+					"genitive": "kadastrų",
+					"dative": "kadastrams",
+					"accusative": "kadastrus",
+					"instrumental": "kadastrais",
+					"locative": "kadastruose",
+					"vocative": "kadastrai"
 				}
 			}
 		}

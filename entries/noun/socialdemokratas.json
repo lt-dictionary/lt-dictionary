@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "socialdemokrãtas",
 	"plain": "socialdemokratas",
+	"stressedForms": [
+		"socialdemokrãtas"
+	],
+	"plainForms": [
+		"socialdemokratas",
+		"socialdemokratai",
+		"socialdemokrato",
+		"socialdemokratų",
+		"socialdemokratui",
+		"socialdemokratams",
+		"socialdemokratą",
+		"socialdemokratus",
+		"socialdemokratu",
+		"socialdemokratais",
+		"socialdemokrate",
+		"socialdemokratuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "socialdemokrãtais",
 					"locative": "socialdemokrãtuose",
 					"vocative": "socialdemokrãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "socialdemokratas",
+					"genitive": "socialdemokrato",
+					"dative": "socialdemokratui",
+					"accusative": "socialdemokratą",
+					"instrumental": "socialdemokratu",
+					"locative": "socialdemokrate",
+					"vocative": "socialdemokrate"
+				},
+				"plural": {
+					"nominative": "socialdemokratai",
+					"genitive": "socialdemokratų",
+					"dative": "socialdemokratams",
+					"accusative": "socialdemokratus",
+					"instrumental": "socialdemokratais",
+					"locative": "socialdemokratuose",
+					"vocative": "socialdemokratai"
 				}
 			}
 		}

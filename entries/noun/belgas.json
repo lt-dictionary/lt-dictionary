@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bel̃gas",
 	"plain": "belgas",
+	"stressedForms": [
+		"bel̃gas"
+	],
+	"plainForms": [
+		"belgas",
+		"belgai",
+		"belgo",
+		"belgų",
+		"belgui",
+		"belgams",
+		"belgą",
+		"belgus",
+		"belgu",
+		"belgais",
+		"belge",
+		"belguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bel̃gais",
 					"locative": "bel̃guose",
 					"vocative": "bel̃gai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "belgas",
+					"genitive": "belgo",
+					"dative": "belgui",
+					"accusative": "belgą",
+					"instrumental": "belgu",
+					"locative": "belge",
+					"vocative": "belge"
+				},
+				"plural": {
+					"nominative": "belgai",
+					"genitive": "belgų",
+					"dative": "belgams",
+					"accusative": "belgus",
+					"instrumental": "belgais",
+					"locative": "belguose",
+					"vocative": "belgai"
 				}
 			}
 		}

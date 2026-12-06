@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perrašýti",
 	"plain": "perrašyti",
+	"stressedForms": [
+		"perrašýti"
+	],
+	"plainForms": [
+		"perrašyti",
+		"perrašau",
+		"perrašiau",
+		"perrašydavau",
+		"perrašysiu",
+		"perrašyčiau",
+		"perrašai",
+		"perrašei",
+		"perrašydavai",
+		"perrašysi",
+		"perrašytum",
+		"perrašytumei",
+		"perrašo",
+		"perrašė",
+		"perrašydavo",
+		"perrašys",
+		"perrašytų",
+		"perrašome",
+		"perrašom",
+		"perrašėme",
+		"perrašėm",
+		"perrašydavome",
+		"perrašydavom",
+		"perrašysime",
+		"perrašysim",
+		"perrašytumėme",
+		"perrašytumėm",
+		"perrašytume",
+		"perrašote",
+		"perrašot",
+		"perrašėte",
+		"perrašėt",
+		"perrašydavote",
+		"perrašydavot",
+		"perrašysite",
+		"perrašysit",
+		"perrašytumėte",
+		"perrašytumėt",
+		"perrašyk",
+		"perrašyki",
+		"perrašykime",
+		"perrašykim",
+		"perrašykite",
+		"perrašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perrašýk, perrašýki",
 					"secondPlural": "perrašýkite, perrašýkit",
 					"firstPlural": "perrašýkime, perrašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perrašau",
+					"secondSingular": "perrašai",
+					"thirdSingular": "perrašo",
+					"firstPlural": "perrašome, perrašom",
+					"secondPlural": "perrašote, perrašot",
+					"thirdPlural": "perrašo"
+				},
+				"past": {
+					"firstSingular": "perrašiau",
+					"secondSingular": "perrašei",
+					"thirdSingular": "perrašė",
+					"firstPlural": "perrašėme, perrašėm",
+					"secondPlural": "perrašėte, perrašėt",
+					"thirdPlural": "perrašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perrašydavau",
+					"secondSingular": "perrašydavai",
+					"thirdSingular": "perrašydavo",
+					"firstPlural": "perrašydavome, perrašydavom",
+					"secondPlural": "perrašydavote, perrašydavot",
+					"thirdPlural": "perrašydavo"
+				},
+				"future": {
+					"firstSingular": "perrašysiu",
+					"secondSingular": "perrašysi",
+					"thirdSingular": "perrašys",
+					"firstPlural": "perrašysime, perrašysim",
+					"secondPlural": "perrašysite, perrašysit",
+					"thirdPlural": "perrašys"
+				},
+				"conditional": {
+					"firstSingular": "perrašyčiau",
+					"secondSingular": "perrašytum, perrašytumei",
+					"thirdSingular": "perrašytų",
+					"firstPlural": "perrašytumėme, perrašytumėm, perrašytume",
+					"secondPlural": "perrašytumėte, perrašytumėt",
+					"thirdPlural": "perrašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perrašyk, perrašyki",
+					"secondPlural": "perrašykite, perrašykit",
+					"firstPlural": "perrašykime, perrašykim"
 				}
 			}
 		}

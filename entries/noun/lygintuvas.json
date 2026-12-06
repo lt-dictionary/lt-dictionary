@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lygintùvas",
 	"plain": "lygintuvas",
+	"stressedForms": [
+		"lygintùvas"
+	],
+	"plainForms": [
+		"lygintuvas",
+		"lygintuvai",
+		"lygintuvo",
+		"lygintuvų",
+		"lygintuvui",
+		"lygintuvams",
+		"lygintuvą",
+		"lygintuvus",
+		"lygintuvu",
+		"lygintuvais",
+		"lygintuve",
+		"lygintuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lygintùvais",
 					"locative": "lygintùvuose",
 					"vocative": "lygintùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lygintuvas",
+					"genitive": "lygintuvo",
+					"dative": "lygintuvui",
+					"accusative": "lygintuvą",
+					"instrumental": "lygintuvu",
+					"locative": "lygintuve",
+					"vocative": "lygintuve"
+				},
+				"plural": {
+					"nominative": "lygintuvai",
+					"genitive": "lygintuvų",
+					"dative": "lygintuvams",
+					"accusative": "lygintuvus",
+					"instrumental": "lygintuvais",
+					"locative": "lygintuvuose",
+					"vocative": "lygintuvai"
 				}
 			}
 		}

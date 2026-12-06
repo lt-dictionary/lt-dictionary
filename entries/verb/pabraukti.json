@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pabráukti",
 	"plain": "pabraukti",
+	"stressedForms": [
+		"pabráukti"
+	],
+	"plainForms": [
+		"pabraukti",
+		"pabraukiu",
+		"pabraukiau",
+		"pabraukdavau",
+		"pabrauksiu",
+		"pabraukčiau",
+		"pabrauki",
+		"pabraukei",
+		"pabraukdavai",
+		"pabrauksi",
+		"pabrauktum",
+		"pabrauktumei",
+		"pabraukia",
+		"pabraukė",
+		"pabraukdavo",
+		"pabrauks",
+		"pabrauktų",
+		"pabraukiame",
+		"pabraukiam",
+		"pabraukėme",
+		"pabraukėm",
+		"pabraukdavome",
+		"pabraukdavom",
+		"pabrauksime",
+		"pabrauksim",
+		"pabrauktumėme",
+		"pabrauktumėm",
+		"pabrauktume",
+		"pabraukiate",
+		"pabraukiat",
+		"pabraukėte",
+		"pabraukėt",
+		"pabraukdavote",
+		"pabraukdavot",
+		"pabrauksite",
+		"pabrauksit",
+		"pabrauktumėte",
+		"pabrauktumėt",
+		"pabrauk",
+		"pabraukime",
+		"pabraukim",
+		"pabraukite",
+		"pabraukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pabráuk, pabráuki",
 					"secondPlural": "pabráukite, pabráukit",
 					"firstPlural": "pabráukime, pabráukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pabraukiu",
+					"secondSingular": "pabrauki",
+					"thirdSingular": "pabraukia",
+					"firstPlural": "pabraukiame, pabraukiam",
+					"secondPlural": "pabraukiate, pabraukiat",
+					"thirdPlural": "pabraukia"
+				},
+				"past": {
+					"firstSingular": "pabraukiau",
+					"secondSingular": "pabraukei",
+					"thirdSingular": "pabraukė",
+					"firstPlural": "pabraukėme, pabraukėm",
+					"secondPlural": "pabraukėte, pabraukėt",
+					"thirdPlural": "pabraukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pabraukdavau",
+					"secondSingular": "pabraukdavai",
+					"thirdSingular": "pabraukdavo",
+					"firstPlural": "pabraukdavome, pabraukdavom",
+					"secondPlural": "pabraukdavote, pabraukdavot",
+					"thirdPlural": "pabraukdavo"
+				},
+				"future": {
+					"firstSingular": "pabrauksiu",
+					"secondSingular": "pabrauksi",
+					"thirdSingular": "pabrauks",
+					"firstPlural": "pabrauksime, pabrauksim",
+					"secondPlural": "pabrauksite, pabrauksit",
+					"thirdPlural": "pabrauks"
+				},
+				"conditional": {
+					"firstSingular": "pabraukčiau",
+					"secondSingular": "pabrauktum, pabrauktumei",
+					"thirdSingular": "pabrauktų",
+					"firstPlural": "pabrauktumėme, pabrauktumėm, pabrauktume",
+					"secondPlural": "pabrauktumėte, pabrauktumėt",
+					"thirdPlural": "pabrauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pabrauk, pabrauki",
+					"secondPlural": "pabraukite, pabraukit",
+					"firstPlural": "pabraukime, pabraukim"
 				}
 			}
 		}

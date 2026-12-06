@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "nuõlaida",
 	"plain": "nuolaida",
+	"stressedForms": [
+		"nuõlaida"
+	],
+	"plainForms": [
+		"nuolaida",
+		"nuolaidos",
+		"nuolaidų",
+		"nuolaidai",
+		"nuolaidoms",
+		"nuolaidą",
+		"nuolaidas",
+		"nuolaidomis",
+		"nuolaidoje",
+		"nuolaidose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "nuõlaidomis",
 					"locative": "nuõlaidose",
 					"vocative": "nuõlaidos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nuolaida",
+					"genitive": "nuolaidos",
+					"dative": "nuolaidai",
+					"accusative": "nuolaidą",
+					"instrumental": "nuolaida",
+					"locative": "nuolaidoje",
+					"vocative": "nuolaida"
+				},
+				"plural": {
+					"nominative": "nuolaidos",
+					"genitive": "nuolaidų",
+					"dative": "nuolaidoms",
+					"accusative": "nuolaidas",
+					"instrumental": "nuolaidomis",
+					"locative": "nuolaidose",
+					"vocative": "nuolaidos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prezervatývas",
 	"plain": "prezervatyvas",
+	"stressedForms": [
+		"prezervatývas"
+	],
+	"plainForms": [
+		"prezervatyvas",
+		"prezervatyvai",
+		"prezervatyvo",
+		"prezervatyvų",
+		"prezervatyvui",
+		"prezervatyvams",
+		"prezervatyvą",
+		"prezervatyvus",
+		"prezervatyvu",
+		"prezervatyvais",
+		"prezervatyve",
+		"prezervatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prezervatývais",
 					"locative": "prezervatývuose",
 					"vocative": "prezervatývai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prezervatyvas",
+					"genitive": "prezervatyvo",
+					"dative": "prezervatyvui",
+					"accusative": "prezervatyvą",
+					"instrumental": "prezervatyvu",
+					"locative": "prezervatyve",
+					"vocative": "prezervatyve"
+				},
+				"plural": {
+					"nominative": "prezervatyvai",
+					"genitive": "prezervatyvų",
+					"dative": "prezervatyvams",
+					"accusative": "prezervatyvus",
+					"instrumental": "prezervatyvais",
+					"locative": "prezervatyvuose",
+					"vocative": "prezervatyvai"
 				}
 			}
 		}

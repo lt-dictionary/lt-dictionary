@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skvèras",
 	"plain": "skveras",
+	"stressedForms": [
+		"skvèras"
+	],
+	"plainForms": [
+		"skveras",
+		"skverai",
+		"skvero",
+		"skverų",
+		"skverui",
+		"skverams",
+		"skverą",
+		"skverus",
+		"skveru",
+		"skverais",
+		"skvere",
+		"skveruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skvèrais",
 					"locative": "skvèruose",
 					"vocative": "skvèrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skveras",
+					"genitive": "skvero",
+					"dative": "skverui",
+					"accusative": "skverą",
+					"instrumental": "skveru",
+					"locative": "skvere",
+					"vocative": "skvere"
+				},
+				"plural": {
+					"nominative": "skverai",
+					"genitive": "skverų",
+					"dative": "skverams",
+					"accusative": "skverus",
+					"instrumental": "skverais",
+					"locative": "skveruose",
+					"vocative": "skverai"
 				}
 			}
 		}

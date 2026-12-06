@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "skaĩčius",
 	"plain": "skaičius",
+	"stressedForms": [
+		"skaĩčius"
+	],
+	"plainForms": [
+		"skaičius",
+		"skaičiai",
+		"skaičiaus",
+		"skaičių",
+		"skaičiui",
+		"skaičiams",
+		"skaičiumi",
+		"skaičiais",
+		"skaičiuje",
+		"skaičiuose",
+		"skaičiau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "skaĩčiais",
 					"locative": "skaĩčiuose",
 					"vocative": "skaĩčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skaičius",
+					"genitive": "skaičiaus",
+					"dative": "skaičiui",
+					"accusative": "skaičių",
+					"instrumental": "skaičiumi",
+					"locative": "skaičiuje",
+					"vocative": "skaičiau"
+				},
+				"plural": {
+					"nominative": "skaičiai",
+					"genitive": "skaičių",
+					"dative": "skaičiams",
+					"accusative": "skaičius",
+					"instrumental": "skaičiais",
+					"locative": "skaičiuose",
+					"vocative": "skaičiai"
 				}
 			}
 		}

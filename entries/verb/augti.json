@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "áugti",
 	"plain": "augti",
+	"stressedForms": [
+		"áugti"
+	],
+	"plainForms": [
+		"augti",
+		"augu",
+		"augau",
+		"augdavau",
+		"augsiu",
+		"augčiau",
+		"augi",
+		"augai",
+		"augdavai",
+		"augsi",
+		"augtum",
+		"augtumei",
+		"auga",
+		"augo",
+		"augdavo",
+		"augs",
+		"augtų",
+		"augame",
+		"augam",
+		"augome",
+		"augom",
+		"augdavome",
+		"augdavom",
+		"augsime",
+		"augsim",
+		"augtumėme",
+		"augtumėm",
+		"augtume",
+		"augate",
+		"augat",
+		"augote",
+		"augot",
+		"augdavote",
+		"augdavot",
+		"augsite",
+		"augsit",
+		"augtumėte",
+		"augtumėt",
+		"auk",
+		"auki",
+		"aukime",
+		"aukim",
+		"aukite",
+		"aukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "áuk, áuki",
 					"secondPlural": "áukite, áukit",
 					"firstPlural": "áukime, áukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "augu",
+					"secondSingular": "augi",
+					"thirdSingular": "auga",
+					"firstPlural": "augame, augam",
+					"secondPlural": "augate, augat",
+					"thirdPlural": "auga"
+				},
+				"past": {
+					"firstSingular": "augau",
+					"secondSingular": "augai",
+					"thirdSingular": "augo",
+					"firstPlural": "augome, augom",
+					"secondPlural": "augote, augot",
+					"thirdPlural": "augo"
+				},
+				"pastFrequent": {
+					"firstSingular": "augdavau",
+					"secondSingular": "augdavai",
+					"thirdSingular": "augdavo",
+					"firstPlural": "augdavome, augdavom",
+					"secondPlural": "augdavote, augdavot",
+					"thirdPlural": "augdavo"
+				},
+				"future": {
+					"firstSingular": "augsiu",
+					"secondSingular": "augsi",
+					"thirdSingular": "augs",
+					"firstPlural": "augsime, augsim",
+					"secondPlural": "augsite, augsit",
+					"thirdPlural": "augs"
+				},
+				"conditional": {
+					"firstSingular": "augčiau",
+					"secondSingular": "augtum, augtumei",
+					"thirdSingular": "augtų",
+					"firstPlural": "augtumėme, augtumėm, augtume",
+					"secondPlural": "augtumėte, augtumėt",
+					"thirdPlural": "augtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "auk, auki",
+					"secondPlural": "aukite, aukit",
+					"firstPlural": "aukime, aukim"
 				}
 			}
 		}

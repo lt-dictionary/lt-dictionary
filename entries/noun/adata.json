@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãdata",
 	"plain": "adata",
+	"stressedForms": [
+		"ãdata"
+	],
+	"plainForms": [
+		"adata",
+		"adatos",
+		"adatų",
+		"adatai",
+		"adatoms",
+		"adatą",
+		"adatas",
+		"adatomis",
+		"adatoje",
+		"adatose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãdatomis",
 					"locative": "ãdatose",
 					"vocative": "ãdatos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adata",
+					"genitive": "adatos",
+					"dative": "adatai",
+					"accusative": "adatą",
+					"instrumental": "adata",
+					"locative": "adatoje",
+					"vocative": "adata"
+				},
+				"plural": {
+					"nominative": "adatos",
+					"genitive": "adatų",
+					"dative": "adatoms",
+					"accusative": "adatas",
+					"instrumental": "adatomis",
+					"locative": "adatose",
+					"vocative": "adatos"
 				}
 			}
 		}

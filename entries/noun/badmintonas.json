@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "badmintònas",
 	"plain": "badmintonas",
+	"stressedForms": [
+		"badmintònas"
+	],
+	"plainForms": [
+		"badmintonas",
+		"badmintonai",
+		"badmintono",
+		"badmintonų",
+		"badmintonui",
+		"badmintonams",
+		"badmintoną",
+		"badmintonus",
+		"badmintonu",
+		"badmintonais",
+		"badmintone",
+		"badmintonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "badmintònais",
 					"locative": "badmintònuose",
 					"vocative": "badmintònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "badmintonas",
+					"genitive": "badmintono",
+					"dative": "badmintonui",
+					"accusative": "badmintoną",
+					"instrumental": "badmintonu",
+					"locative": "badmintone",
+					"vocative": "badmintone"
+				},
+				"plural": {
+					"nominative": "badmintonai",
+					"genitive": "badmintonų",
+					"dative": "badmintonams",
+					"accusative": "badmintonus",
+					"instrumental": "badmintonais",
+					"locative": "badmintonuose",
+					"vocative": "badmintonai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "óras",
 	"plain": "oras",
+	"stressedForms": [
+		"óras"
+	],
+	"plainForms": [
+		"oras",
+		"orai",
+		"oro",
+		"orų",
+		"orui",
+		"orams",
+		"orą",
+		"orus",
+		"oru",
+		"orais",
+		"ore",
+		"oruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "oraĩs",
 					"locative": "oruosè",
 					"vocative": "oraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "oras",
+					"genitive": "oro",
+					"dative": "orui",
+					"accusative": "orą",
+					"instrumental": "oru",
+					"locative": "ore",
+					"vocative": "ore"
+				},
+				"plural": {
+					"nominative": "orai",
+					"genitive": "orų",
+					"dative": "orams",
+					"accusative": "orus",
+					"instrumental": "orais",
+					"locative": "oruose",
+					"vocative": "orai"
 				}
 			}
 		}

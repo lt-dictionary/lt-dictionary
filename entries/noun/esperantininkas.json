@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "esperántininkas",
 	"plain": "esperantininkas",
+	"stressedForms": [
+		"esperántininkas"
+	],
+	"plainForms": [
+		"esperantininkas",
+		"esperantininkai",
+		"esperantininko",
+		"esperantininkų",
+		"esperantininkui",
+		"esperantininkams",
+		"esperantininką",
+		"esperantininkus",
+		"esperantininku",
+		"esperantininkais",
+		"esperantininke",
+		"esperantininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "esperántininkais",
 					"locative": "esperántininkuose",
 					"vocative": "esperántininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "esperantininkas",
+					"genitive": "esperantininko",
+					"dative": "esperantininkui",
+					"accusative": "esperantininką",
+					"instrumental": "esperantininku",
+					"locative": "esperantininke",
+					"vocative": "esperantininke"
+				},
+				"plural": {
+					"nominative": "esperantininkai",
+					"genitive": "esperantininkų",
+					"dative": "esperantininkams",
+					"accusative": "esperantininkus",
+					"instrumental": "esperantininkais",
+					"locative": "esperantininkuose",
+					"vocative": "esperantininkai"
 				}
 			}
 		}

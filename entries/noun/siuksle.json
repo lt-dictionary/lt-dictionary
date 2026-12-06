@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "šiùkšlė",
 	"plain": "šiukšlė",
+	"stressedForms": [
+		"šiùkšlė"
+	],
+	"plainForms": [
+		"šiukšlė",
+		"šiukšlės",
+		"šiukšlių",
+		"šiukšlei",
+		"šiukšlėms",
+		"šiukšlę",
+		"šiukšles",
+		"šiukšle",
+		"šiukšlėmis",
+		"šiukšlėje",
+		"šiukšlėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "šiùkšlėmis",
 					"locative": "šiùkšlėse",
 					"vocative": "šiùkšlės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiukšlė",
+					"genitive": "šiukšlės",
+					"dative": "šiukšlei",
+					"accusative": "šiukšlę",
+					"instrumental": "šiukšle",
+					"locative": "šiukšlėje",
+					"vocative": "šiukšle"
+				},
+				"plural": {
+					"nominative": "šiukšlės",
+					"genitive": "šiukšlių",
+					"dative": "šiukšlėms",
+					"accusative": "šiukšles",
+					"instrumental": "šiukšlėmis",
+					"locative": "šiukšlėse",
+					"vocative": "šiukšlės"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "menstruãcija",
 	"plain": "menstruacija",
+	"stressedForms": [
+		"menstruãcija"
+	],
+	"plainForms": [
+		"menstruacija",
+		"menstruacijos",
+		"menstruacijų",
+		"menstruacijai",
+		"menstruacijoms",
+		"menstruaciją",
+		"menstruacijas",
+		"menstruacijomis",
+		"menstruacijoje",
+		"menstruacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "menstruãcijomis",
 					"locative": "menstruãcijose",
 					"vocative": "menstruãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "menstruacija",
+					"genitive": "menstruacijos",
+					"dative": "menstruacijai",
+					"accusative": "menstruaciją",
+					"instrumental": "menstruacija",
+					"locative": "menstruacijoje",
+					"vocative": "menstruacija"
+				},
+				"plural": {
+					"nominative": "menstruacijos",
+					"genitive": "menstruacijų",
+					"dative": "menstruacijoms",
+					"accusative": "menstruacijas",
+					"instrumental": "menstruacijomis",
+					"locative": "menstruacijose",
+					"vocative": "menstruacijos"
 				}
 			}
 		}

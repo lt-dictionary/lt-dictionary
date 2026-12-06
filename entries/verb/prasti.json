@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pràsti",
 	"plain": "prasti",
+	"stressedForms": [
+		"pràsti"
+	],
+	"plainForms": [
+		"prasti",
+		"prantu",
+		"pratau",
+		"prasdavau",
+		"prasiu",
+		"prasčiau",
+		"pranti",
+		"pratai",
+		"prasdavai",
+		"prasi",
+		"prastum",
+		"prastumei",
+		"pranta",
+		"prato",
+		"prasdavo",
+		"pras",
+		"prastų",
+		"prantame",
+		"prantam",
+		"pratome",
+		"pratom",
+		"prasdavome",
+		"prasdavom",
+		"prasime",
+		"prasim",
+		"prastumėme",
+		"prastumėm",
+		"prastume",
+		"prantate",
+		"prantat",
+		"pratote",
+		"pratot",
+		"prasdavote",
+		"prasdavot",
+		"prasite",
+		"prasit",
+		"prastumėte",
+		"prastumėt",
+		"prask",
+		"praski",
+		"praskime",
+		"praskim",
+		"praskite",
+		"praskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pràsk, pràski",
 					"secondPlural": "pràskite, pràskit",
 					"firstPlural": "pràskime, pràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prantu",
+					"secondSingular": "pranti",
+					"thirdSingular": "pranta",
+					"firstPlural": "prantame, prantam",
+					"secondPlural": "prantate, prantat",
+					"thirdPlural": "pranta"
+				},
+				"past": {
+					"firstSingular": "pratau",
+					"secondSingular": "pratai",
+					"thirdSingular": "prato",
+					"firstPlural": "pratome, pratom",
+					"secondPlural": "pratote, pratot",
+					"thirdPlural": "prato"
+				},
+				"pastFrequent": {
+					"firstSingular": "prasdavau",
+					"secondSingular": "prasdavai",
+					"thirdSingular": "prasdavo",
+					"firstPlural": "prasdavome, prasdavom",
+					"secondPlural": "prasdavote, prasdavot",
+					"thirdPlural": "prasdavo"
+				},
+				"future": {
+					"firstSingular": "prasiu",
+					"secondSingular": "prasi",
+					"thirdSingular": "pras",
+					"firstPlural": "prasime, prasim",
+					"secondPlural": "prasite, prasit",
+					"thirdPlural": "pras"
+				},
+				"conditional": {
+					"firstSingular": "prasčiau",
+					"secondSingular": "prastum, prastumei",
+					"thirdSingular": "prastų",
+					"firstPlural": "prastumėme, prastumėm, prastume",
+					"secondPlural": "prastumėte, prastumėt",
+					"thirdPlural": "prastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prask, praski",
+					"secondPlural": "praskite, praskit",
+					"firstPlural": "praskime, praskim"
 				}
 			}
 		}

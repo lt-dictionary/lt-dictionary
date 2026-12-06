@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baškìras",
 	"plain": "baškiras",
+	"stressedForms": [
+		"baškìras"
+	],
+	"plainForms": [
+		"baškiras",
+		"baškirai",
+		"baškiro",
+		"baškirų",
+		"baškirui",
+		"baškirams",
+		"baškirą",
+		"baškirus",
+		"baškiru",
+		"baškirais",
+		"baškire",
+		"baškiruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baškìrais",
 					"locative": "baškìruose",
 					"vocative": "baškìrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baškiras",
+					"genitive": "baškiro",
+					"dative": "baškirui",
+					"accusative": "baškirą",
+					"instrumental": "baškiru",
+					"locative": "baškire",
+					"vocative": "baškire"
+				},
+				"plural": {
+					"nominative": "baškirai",
+					"genitive": "baškirų",
+					"dative": "baškirams",
+					"accusative": "baškirus",
+					"instrumental": "baškirais",
+					"locative": "baškiruose",
+					"vocative": "baškirai"
 				}
 			}
 		}

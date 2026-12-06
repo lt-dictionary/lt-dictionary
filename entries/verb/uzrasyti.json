@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užrašýti",
 	"plain": "užrašyti",
+	"stressedForms": [
+		"užrašýti"
+	],
+	"plainForms": [
+		"užrašyti",
+		"užrašau",
+		"užrašiau",
+		"užrašydavau",
+		"užrašysiu",
+		"užrašyčiau",
+		"užrašai",
+		"užrašei",
+		"užrašydavai",
+		"užrašysi",
+		"užrašytum",
+		"užrašytumei",
+		"užrašo",
+		"užrašė",
+		"užrašydavo",
+		"užrašys",
+		"užrašytų",
+		"užrašome",
+		"užrašom",
+		"užrašėme",
+		"užrašėm",
+		"užrašydavome",
+		"užrašydavom",
+		"užrašysime",
+		"užrašysim",
+		"užrašytumėme",
+		"užrašytumėm",
+		"užrašytume",
+		"užrašote",
+		"užrašot",
+		"užrašėte",
+		"užrašėt",
+		"užrašydavote",
+		"užrašydavot",
+		"užrašysite",
+		"užrašysit",
+		"užrašytumėte",
+		"užrašytumėt",
+		"užrašyk",
+		"užrašyki",
+		"užrašykime",
+		"užrašykim",
+		"užrašykite",
+		"užrašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užrašýk, užrašýki",
 					"secondPlural": "užrašýkite, užrašýkit",
 					"firstPlural": "užrašýkime, užrašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užrašau",
+					"secondSingular": "užrašai",
+					"thirdSingular": "užrašo",
+					"firstPlural": "užrašome, užrašom",
+					"secondPlural": "užrašote, užrašot",
+					"thirdPlural": "užrašo"
+				},
+				"past": {
+					"firstSingular": "užrašiau",
+					"secondSingular": "užrašei",
+					"thirdSingular": "užrašė",
+					"firstPlural": "užrašėme, užrašėm",
+					"secondPlural": "užrašėte, užrašėt",
+					"thirdPlural": "užrašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užrašydavau",
+					"secondSingular": "užrašydavai",
+					"thirdSingular": "užrašydavo",
+					"firstPlural": "užrašydavome, užrašydavom",
+					"secondPlural": "užrašydavote, užrašydavot",
+					"thirdPlural": "užrašydavo"
+				},
+				"future": {
+					"firstSingular": "užrašysiu",
+					"secondSingular": "užrašysi",
+					"thirdSingular": "užrašys",
+					"firstPlural": "užrašysime, užrašysim",
+					"secondPlural": "užrašysite, užrašysit",
+					"thirdPlural": "užrašys"
+				},
+				"conditional": {
+					"firstSingular": "užrašyčiau",
+					"secondSingular": "užrašytum, užrašytumei",
+					"thirdSingular": "užrašytų",
+					"firstPlural": "užrašytumėme, užrašytumėm, užrašytume",
+					"secondPlural": "užrašytumėte, užrašytumėt",
+					"thirdPlural": "užrašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užrašyk, užrašyki",
+					"secondPlural": "užrašykite, užrašykit",
+					"firstPlural": "užrašykime, užrašykim"
 				}
 			}
 		}

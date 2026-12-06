@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pjáuti",
 	"plain": "pjauti",
+	"stressedForms": [
+		"pjáuti"
+	],
+	"plainForms": [
+		"pjauti",
+		"pjaunu",
+		"pjoviau",
+		"pjaudavau",
+		"pjausiu",
+		"pjaučiau",
+		"pjauni",
+		"pjovei",
+		"pjaudavai",
+		"pjausi",
+		"pjautum",
+		"pjautumei",
+		"pjauna",
+		"pjovė",
+		"pjaudavo",
+		"pjaus",
+		"pjautų",
+		"pjauname",
+		"pjaunam",
+		"pjovėme",
+		"pjovėm",
+		"pjaudavome",
+		"pjaudavom",
+		"pjausime",
+		"pjausim",
+		"pjautumėme",
+		"pjautumėm",
+		"pjautume",
+		"pjaunate",
+		"pjaunat",
+		"pjovėte",
+		"pjovėt",
+		"pjaudavote",
+		"pjaudavot",
+		"pjausite",
+		"pjausit",
+		"pjautumėte",
+		"pjautumėt",
+		"pjauk",
+		"pjauki",
+		"pjaukime",
+		"pjaukim",
+		"pjaukite",
+		"pjaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pjáuk, pjáuki",
 					"secondPlural": "pjáukite, pjáukit",
 					"firstPlural": "pjáukime, pjáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pjaunu",
+					"secondSingular": "pjauni",
+					"thirdSingular": "pjauna",
+					"firstPlural": "pjauname, pjaunam",
+					"secondPlural": "pjaunate, pjaunat",
+					"thirdPlural": "pjauna"
+				},
+				"past": {
+					"firstSingular": "pjoviau",
+					"secondSingular": "pjovei",
+					"thirdSingular": "pjovė",
+					"firstPlural": "pjovėme, pjovėm",
+					"secondPlural": "pjovėte, pjovėt",
+					"thirdPlural": "pjovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pjaudavau",
+					"secondSingular": "pjaudavai",
+					"thirdSingular": "pjaudavo",
+					"firstPlural": "pjaudavome, pjaudavom",
+					"secondPlural": "pjaudavote, pjaudavot",
+					"thirdPlural": "pjaudavo"
+				},
+				"future": {
+					"firstSingular": "pjausiu",
+					"secondSingular": "pjausi",
+					"thirdSingular": "pjaus",
+					"firstPlural": "pjausime, pjausim",
+					"secondPlural": "pjausite, pjausit",
+					"thirdPlural": "pjaus"
+				},
+				"conditional": {
+					"firstSingular": "pjaučiau",
+					"secondSingular": "pjautum, pjautumei",
+					"thirdSingular": "pjautų",
+					"firstPlural": "pjautumėme, pjautumėm, pjautume",
+					"secondPlural": "pjautumėte, pjautumėt",
+					"thirdPlural": "pjautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pjauk, pjauki",
+					"secondPlural": "pjaukite, pjaukit",
+					"firstPlural": "pjaukime, pjaukim"
 				}
 			}
 		}

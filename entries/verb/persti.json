@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pérsti",
 	"plain": "persti",
+	"stressedForms": [
+		"pérsti"
+	],
+	"plainForms": [
+		"persti",
+		"perdu",
+		"perdžiau",
+		"persdavau",
+		"persiu",
+		"persčiau",
+		"perdi",
+		"perdei",
+		"persdavai",
+		"persi",
+		"perstum",
+		"perstumei",
+		"perda",
+		"perdė",
+		"persdavo",
+		"pers",
+		"perstų",
+		"perdame",
+		"perdam",
+		"perdėme",
+		"perdėm",
+		"persdavome",
+		"persdavom",
+		"persime",
+		"persim",
+		"perstumėme",
+		"perstumėm",
+		"perstume",
+		"perdate",
+		"perdat",
+		"perdėte",
+		"perdėt",
+		"persdavote",
+		"persdavot",
+		"persite",
+		"persit",
+		"perstumėte",
+		"perstumėt",
+		"persk",
+		"perski",
+		"perskime",
+		"perskim",
+		"perskite",
+		"perskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pérsk, pérski",
 					"secondPlural": "pérskite, pérskit",
 					"firstPlural": "pérskime, pérskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perdu",
+					"secondSingular": "perdi",
+					"thirdSingular": "perda",
+					"firstPlural": "perdame, perdam",
+					"secondPlural": "perdate, perdat",
+					"thirdPlural": "perda"
+				},
+				"past": {
+					"firstSingular": "perdžiau",
+					"secondSingular": "perdei",
+					"thirdSingular": "perdė",
+					"firstPlural": "perdėme, perdėm",
+					"secondPlural": "perdėte, perdėt",
+					"thirdPlural": "perdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "persdavau",
+					"secondSingular": "persdavai",
+					"thirdSingular": "persdavo",
+					"firstPlural": "persdavome, persdavom",
+					"secondPlural": "persdavote, persdavot",
+					"thirdPlural": "persdavo"
+				},
+				"future": {
+					"firstSingular": "persiu",
+					"secondSingular": "persi",
+					"thirdSingular": "pers",
+					"firstPlural": "persime, persim",
+					"secondPlural": "persite, persit",
+					"thirdPlural": "pers"
+				},
+				"conditional": {
+					"firstSingular": "persčiau",
+					"secondSingular": "perstum, perstumei",
+					"thirdSingular": "perstų",
+					"firstPlural": "perstumėme, perstumėm, perstume",
+					"secondPlural": "perstumėte, perstumėt",
+					"thirdPlural": "perstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "persk, perski",
+					"secondPlural": "perskite, perskit",
+					"firstPlural": "perskime, perskim"
 				}
 			}
 		}

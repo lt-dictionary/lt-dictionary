@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "abýda",
 	"plain": "abyda",
+	"stressedForms": [
+		"abýda"
+	],
+	"plainForms": [
+		"abyda",
+		"abydos",
+		"abydų",
+		"abydai",
+		"abydoms",
+		"abydą",
+		"abydas",
+		"abydomis",
+		"abydoje",
+		"abydose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "abýdomis",
 					"locative": "abýdose",
 					"vocative": "abýdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abyda",
+					"genitive": "abydos",
+					"dative": "abydai",
+					"accusative": "abydą",
+					"instrumental": "abyda",
+					"locative": "abydoje",
+					"vocative": "abyda"
+				},
+				"plural": {
+					"nominative": "abydos",
+					"genitive": "abydų",
+					"dative": "abydoms",
+					"accusative": "abydas",
+					"instrumental": "abydomis",
+					"locative": "abydose",
+					"vocative": "abydos"
 				}
 			}
 		}

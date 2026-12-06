@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "brę́sti",
 	"plain": "bręsti",
+	"stressedForms": [
+		"brę́sti"
+	],
+	"plainForms": [
+		"bręsti",
+		"bręstu",
+		"brendau",
+		"bręsdavau",
+		"bręsiu",
+		"bręsčiau",
+		"brendai",
+		"bręsdavai",
+		"bręsi",
+		"bręstum",
+		"bręstumei",
+		"bręsta",
+		"brendo",
+		"bręsdavo",
+		"bręs",
+		"bręstų",
+		"bręstame",
+		"bręstam",
+		"brendome",
+		"brendom",
+		"bręsdavome",
+		"bręsdavom",
+		"bręsime",
+		"bręsim",
+		"bręstumėme",
+		"bręstumėm",
+		"bręstume",
+		"bręstate",
+		"bręstat",
+		"brendote",
+		"brendot",
+		"bręsdavote",
+		"bręsdavot",
+		"bręsite",
+		"bręsit",
+		"bręstumėte",
+		"bręstumėt",
+		"bręsk",
+		"bręski",
+		"bręskime",
+		"bręskim",
+		"bręskite",
+		"bręskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "brę́sk, brę́ski",
 					"secondPlural": "brę́skite, brę́skit",
 					"firstPlural": "brę́skime, brę́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bręstu",
+					"secondSingular": "bręsti",
+					"thirdSingular": "bręsta",
+					"firstPlural": "bręstame, bręstam",
+					"secondPlural": "bręstate, bręstat",
+					"thirdPlural": "bręsta"
+				},
+				"past": {
+					"firstSingular": "brendau",
+					"secondSingular": "brendai",
+					"thirdSingular": "brendo",
+					"firstPlural": "brendome, brendom",
+					"secondPlural": "brendote, brendot",
+					"thirdPlural": "brendo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bręsdavau",
+					"secondSingular": "bręsdavai",
+					"thirdSingular": "bręsdavo",
+					"firstPlural": "bręsdavome, bręsdavom",
+					"secondPlural": "bręsdavote, bręsdavot",
+					"thirdPlural": "bręsdavo"
+				},
+				"future": {
+					"firstSingular": "bręsiu",
+					"secondSingular": "bręsi",
+					"thirdSingular": "bręs",
+					"firstPlural": "bręsime, bręsim",
+					"secondPlural": "bręsite, bręsit",
+					"thirdPlural": "bręs"
+				},
+				"conditional": {
+					"firstSingular": "bręsčiau",
+					"secondSingular": "bręstum, bręstumei",
+					"thirdSingular": "bręstų",
+					"firstPlural": "bręstumėme, bręstumėm, bręstume",
+					"secondPlural": "bręstumėte, bręstumėt",
+					"thirdPlural": "bręstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bręsk, bręski",
+					"secondPlural": "bręskite, bręskit",
+					"firstPlural": "bręskime, bręskim"
 				}
 			}
 		}

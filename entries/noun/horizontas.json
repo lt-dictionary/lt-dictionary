@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "horizòntas",
 	"plain": "horizontas",
+	"stressedForms": [
+		"horizòntas"
+	],
+	"plainForms": [
+		"horizontas",
+		"horizontai",
+		"horizonto",
+		"horizontų",
+		"horizontui",
+		"horizontams",
+		"horizontą",
+		"horizontus",
+		"horizontu",
+		"horizontais",
+		"horizonte",
+		"horizontuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "horizòntais",
 					"locative": "horizòntuose",
 					"vocative": "horizòntai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "horizontas",
+					"genitive": "horizonto",
+					"dative": "horizontui",
+					"accusative": "horizontą",
+					"instrumental": "horizontu",
+					"locative": "horizonte",
+					"vocative": "horizonte"
+				},
+				"plural": {
+					"nominative": "horizontai",
+					"genitive": "horizontų",
+					"dative": "horizontams",
+					"accusative": "horizontus",
+					"instrumental": "horizontais",
+					"locative": "horizontuose",
+					"vocative": "horizontai"
 				}
 			}
 		}

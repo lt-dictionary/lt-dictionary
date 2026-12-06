@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "bendróvė",
 	"plain": "bendrovė",
+	"stressedForms": [
+		"bendróvė"
+	],
+	"plainForms": [
+		"bendrovė",
+		"bendrovės",
+		"bendrovių",
+		"bendrovei",
+		"bendrovėms",
+		"bendrovę",
+		"bendroves",
+		"bendrove",
+		"bendrovėmis",
+		"bendrovėje",
+		"bendrovėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "bendróvėmis",
 					"locative": "bendróvėse",
 					"vocative": "bendróvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bendrovė",
+					"genitive": "bendrovės",
+					"dative": "bendrovei",
+					"accusative": "bendrovę",
+					"instrumental": "bendrove",
+					"locative": "bendrovėje",
+					"vocative": "bendrove"
+				},
+				"plural": {
+					"nominative": "bendrovės",
+					"genitive": "bendrovių",
+					"dative": "bendrovėms",
+					"accusative": "bendroves",
+					"instrumental": "bendrovėmis",
+					"locative": "bendrovėse",
+					"vocative": "bendrovės"
 				}
 			}
 		}

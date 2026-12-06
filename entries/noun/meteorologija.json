@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "meteorològija",
 	"plain": "meteorologija",
+	"stressedForms": [
+		"meteorològija"
+	],
+	"plainForms": [
+		"meteorologija",
+		"meteorologijos",
+		"meteorologijų",
+		"meteorologijai",
+		"meteorologijoms",
+		"meteorologiją",
+		"meteorologijas",
+		"meteorologijomis",
+		"meteorologijoje",
+		"meteorologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "meteorològijomis",
 					"locative": "meteorològijose",
 					"vocative": "meteorològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "meteorologija",
+					"genitive": "meteorologijos",
+					"dative": "meteorologijai",
+					"accusative": "meteorologiją",
+					"instrumental": "meteorologija",
+					"locative": "meteorologijoje",
+					"vocative": "meteorologija"
+				},
+				"plural": {
+					"nominative": "meteorologijos",
+					"genitive": "meteorologijų",
+					"dative": "meteorologijoms",
+					"accusative": "meteorologijas",
+					"instrumental": "meteorologijomis",
+					"locative": "meteorologijose",
+					"vocative": "meteorologijos"
 				}
 			}
 		}

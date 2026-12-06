@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bagãžas",
 	"plain": "bagažas",
+	"stressedForms": [
+		"bagãžas"
+	],
+	"plainForms": [
+		"bagažas",
+		"bagažai",
+		"bagažo",
+		"bagažų",
+		"bagažui",
+		"bagažams",
+		"bagažą",
+		"bagažus",
+		"bagažu",
+		"bagažais",
+		"bagaže",
+		"bagažuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bagãžais",
 					"locative": "bagãžuose",
 					"vocative": "bagãžai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bagažas",
+					"genitive": "bagažo",
+					"dative": "bagažui",
+					"accusative": "bagažą",
+					"instrumental": "bagažu",
+					"locative": "bagaže",
+					"vocative": "bagaže"
+				},
+				"plural": {
+					"nominative": "bagažai",
+					"genitive": "bagažų",
+					"dative": "bagažams",
+					"accusative": "bagažus",
+					"instrumental": "bagažais",
+					"locative": "bagažuose",
+					"vocative": "bagažai"
 				}
 			}
 		}

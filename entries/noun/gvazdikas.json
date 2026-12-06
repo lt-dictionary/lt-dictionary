@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gvazdìkas",
 	"plain": "gvazdikas",
+	"stressedForms": [
+		"gvazdìkas"
+	],
+	"plainForms": [
+		"gvazdikas",
+		"gvazdikai",
+		"gvazdiko",
+		"gvazdikų",
+		"gvazdikui",
+		"gvazdikams",
+		"gvazdiką",
+		"gvazdikus",
+		"gvazdiku",
+		"gvazdikais",
+		"gvazdike",
+		"gvazdikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gvazdìkais",
 					"locative": "gvazdìkuose",
 					"vocative": "gvazdìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gvazdikas",
+					"genitive": "gvazdiko",
+					"dative": "gvazdikui",
+					"accusative": "gvazdiką",
+					"instrumental": "gvazdiku",
+					"locative": "gvazdike",
+					"vocative": "gvazdike"
+				},
+				"plural": {
+					"nominative": "gvazdikai",
+					"genitive": "gvazdikų",
+					"dative": "gvazdikams",
+					"accusative": "gvazdikus",
+					"instrumental": "gvazdikais",
+					"locative": "gvazdikuose",
+					"vocative": "gvazdikai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išlìkti",
 	"plain": "išlikti",
+	"stressedForms": [
+		"išlìkti"
+	],
+	"plainForms": [
+		"išlikti",
+		"išlieku",
+		"išlikau",
+		"išlikdavau",
+		"išliksiu",
+		"išlikčiau",
+		"išlieki",
+		"išlikai",
+		"išlikdavai",
+		"išliksi",
+		"išliktum",
+		"išliktumei",
+		"išlieka",
+		"išliko",
+		"išlikdavo",
+		"išliks",
+		"išliktų",
+		"išliekame",
+		"išliekam",
+		"išlikome",
+		"išlikom",
+		"išlikdavome",
+		"išlikdavom",
+		"išliksime",
+		"išliksim",
+		"išliktumėme",
+		"išliktumėm",
+		"išliktume",
+		"išliekate",
+		"išliekat",
+		"išlikote",
+		"išlikot",
+		"išlikdavote",
+		"išlikdavot",
+		"išliksite",
+		"išliksit",
+		"išliktumėte",
+		"išliktumėt",
+		"išlik",
+		"išliki",
+		"išlikime",
+		"išlikim",
+		"išlikite",
+		"išlikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išlìk, išlìki",
 					"secondPlural": "išlìkite, išlìkit",
 					"firstPlural": "išlìkime, išlìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išlieku",
+					"secondSingular": "išlieki",
+					"thirdSingular": "išlieka",
+					"firstPlural": "išliekame, išliekam",
+					"secondPlural": "išliekate, išliekat",
+					"thirdPlural": "išlieka"
+				},
+				"past": {
+					"firstSingular": "išlikau",
+					"secondSingular": "išlikai",
+					"thirdSingular": "išliko",
+					"firstPlural": "išlikome, išlikom",
+					"secondPlural": "išlikote, išlikot",
+					"thirdPlural": "išliko"
+				},
+				"pastFrequent": {
+					"firstSingular": "išlikdavau",
+					"secondSingular": "išlikdavai",
+					"thirdSingular": "išlikdavo",
+					"firstPlural": "išlikdavome, išlikdavom",
+					"secondPlural": "išlikdavote, išlikdavot",
+					"thirdPlural": "išlikdavo"
+				},
+				"future": {
+					"firstSingular": "išliksiu",
+					"secondSingular": "išliksi",
+					"thirdSingular": "išliks",
+					"firstPlural": "išliksime, išliksim",
+					"secondPlural": "išliksite, išliksit",
+					"thirdPlural": "išliks"
+				},
+				"conditional": {
+					"firstSingular": "išlikčiau",
+					"secondSingular": "išliktum, išliktumei",
+					"thirdSingular": "išliktų",
+					"firstPlural": "išliktumėme, išliktumėm, išliktume",
+					"secondPlural": "išliktumėte, išliktumėt",
+					"thirdPlural": "išliktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išlik, išliki",
+					"secondPlural": "išlikite, išlikit",
+					"firstPlural": "išlikime, išlikim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Graĩkija",
 	"plain": "Graikija",
+	"stressedForms": [
+		"Graĩkija"
+	],
+	"plainForms": [
+		"Graikija",
+		"Graikijos",
+		"Graikijų",
+		"Graikijai",
+		"Graikijoms",
+		"Graikiją",
+		"Graikijas",
+		"Graikijomis",
+		"Graikijoje",
+		"Graikijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Graĩkijomis",
 					"locative": "Graĩkijose",
 					"vocative": "Graĩkijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Graikija",
+					"genitive": "Graikijos",
+					"dative": "Graikijai",
+					"accusative": "Graikiją",
+					"instrumental": "Graikija",
+					"locative": "Graikijoje",
+					"vocative": "Graikija"
+				},
+				"plural": {
+					"nominative": "Graikijos",
+					"genitive": "Graikijų",
+					"dative": "Graikijoms",
+					"accusative": "Graikijas",
+					"instrumental": "Graikijomis",
+					"locative": "Graikijose",
+					"vocative": "Graikijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skùbinti",
 	"plain": "skubinti",
+	"stressedForms": [
+		"skùbinti"
+	],
+	"plainForms": [
+		"skubinti",
+		"skubinu",
+		"skubinau",
+		"skubindavau",
+		"skubinsiu",
+		"skubinčiau",
+		"skubini",
+		"skubinai",
+		"skubindavai",
+		"skubinsi",
+		"skubintum",
+		"skubintumei",
+		"skubina",
+		"skubino",
+		"skubindavo",
+		"skubins",
+		"skubintų",
+		"skubiname",
+		"skubinam",
+		"skubinome",
+		"skubinom",
+		"skubindavome",
+		"skubindavom",
+		"skubinsime",
+		"skubinsim",
+		"skubintumėme",
+		"skubintumėm",
+		"skubintume",
+		"skubinate",
+		"skubinat",
+		"skubinote",
+		"skubinot",
+		"skubindavote",
+		"skubindavot",
+		"skubinsite",
+		"skubinsit",
+		"skubintumėte",
+		"skubintumėt",
+		"skubink",
+		"skubinki",
+		"skubinkime",
+		"skubinkim",
+		"skubinkite",
+		"skubinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skùbink, skùbinki",
 					"secondPlural": "skùbinkite, skùbinkit",
 					"firstPlural": "skùbinkime, skùbinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skubinu",
+					"secondSingular": "skubini",
+					"thirdSingular": "skubina",
+					"firstPlural": "skubiname, skubinam",
+					"secondPlural": "skubinate, skubinat",
+					"thirdPlural": "skubina"
+				},
+				"past": {
+					"firstSingular": "skubinau",
+					"secondSingular": "skubinai",
+					"thirdSingular": "skubino",
+					"firstPlural": "skubinome, skubinom",
+					"secondPlural": "skubinote, skubinot",
+					"thirdPlural": "skubino"
+				},
+				"pastFrequent": {
+					"firstSingular": "skubindavau",
+					"secondSingular": "skubindavai",
+					"thirdSingular": "skubindavo",
+					"firstPlural": "skubindavome, skubindavom",
+					"secondPlural": "skubindavote, skubindavot",
+					"thirdPlural": "skubindavo"
+				},
+				"future": {
+					"firstSingular": "skubinsiu",
+					"secondSingular": "skubinsi",
+					"thirdSingular": "skubins",
+					"firstPlural": "skubinsime, skubinsim",
+					"secondPlural": "skubinsite, skubinsit",
+					"thirdPlural": "skubins"
+				},
+				"conditional": {
+					"firstSingular": "skubinčiau",
+					"secondSingular": "skubintum, skubintumei",
+					"thirdSingular": "skubintų",
+					"firstPlural": "skubintumėme, skubintumėm, skubintume",
+					"secondPlural": "skubintumėte, skubintumėt",
+					"thirdPlural": "skubintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skubink, skubinki",
+					"secondPlural": "skubinkite, skubinkit",
+					"firstPlural": "skubinkime, skubinkim"
 				}
 			}
 		}

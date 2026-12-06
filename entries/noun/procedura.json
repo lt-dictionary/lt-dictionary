@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "procedūrà",
 	"plain": "procedūra",
+	"stressedForms": [
+		"procedūrà"
+	],
+	"plainForms": [
+		"procedūra",
+		"procedūros",
+		"procedūrų",
+		"procedūrai",
+		"procedūroms",
+		"procedūrą",
+		"procedūras",
+		"procedūromis",
+		"procedūroje",
+		"procedūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "procedū̃romis",
 					"locative": "procedū̃rose",
 					"vocative": "procedū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "procedūra",
+					"genitive": "procedūros",
+					"dative": "procedūrai",
+					"accusative": "procedūrą",
+					"instrumental": "procedūra",
+					"locative": "procedūroje",
+					"vocative": "procedūra"
+				},
+				"plural": {
+					"nominative": "procedūros",
+					"genitive": "procedūrų",
+					"dative": "procedūroms",
+					"accusative": "procedūras",
+					"instrumental": "procedūromis",
+					"locative": "procedūrose",
+					"vocative": "procedūros"
 				}
 			}
 		}

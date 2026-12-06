@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perpardúoti",
 	"plain": "perparduoti",
+	"stressedForms": [
+		"perpardúoti"
+	],
+	"plainForms": [
+		"perparduoti",
+		"perparduodu",
+		"perpardaviau",
+		"perparduodavau",
+		"perparduosiu",
+		"perparduočiau",
+		"perparduodi",
+		"perpardavei",
+		"perparduodavai",
+		"perparduosi",
+		"perparduotum",
+		"perparduotumei",
+		"perparduoda",
+		"perpardavė",
+		"perparduodavo",
+		"perparduos",
+		"perparduotų",
+		"perparduodame",
+		"perparduodam",
+		"perpardavėme",
+		"perpardavėm",
+		"perparduodavome",
+		"perparduodavom",
+		"perparduosime",
+		"perparduosim",
+		"perparduotumėme",
+		"perparduotumėm",
+		"perparduotume",
+		"perparduodate",
+		"perparduodat",
+		"perpardavėte",
+		"perpardavėt",
+		"perparduodavote",
+		"perparduodavot",
+		"perparduosite",
+		"perparduosit",
+		"perparduotumėte",
+		"perparduotumėt",
+		"perparduok",
+		"perparduoki",
+		"perparduokime",
+		"perparduokim",
+		"perparduokite",
+		"perparduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perpardúok, perpardúoki",
 					"secondPlural": "perpardúokite, perpardúokit",
 					"firstPlural": "perpardúokime, perpardúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perparduodu",
+					"secondSingular": "perparduodi",
+					"thirdSingular": "perparduoda",
+					"firstPlural": "perparduodame, perparduodam",
+					"secondPlural": "perparduodate, perparduodat",
+					"thirdPlural": "perparduoda"
+				},
+				"past": {
+					"firstSingular": "perpardaviau",
+					"secondSingular": "perpardavei",
+					"thirdSingular": "perpardavė",
+					"firstPlural": "perpardavėme, perpardavėm",
+					"secondPlural": "perpardavėte, perpardavėt",
+					"thirdPlural": "perpardavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perparduodavau",
+					"secondSingular": "perparduodavai",
+					"thirdSingular": "perparduodavo",
+					"firstPlural": "perparduodavome, perparduodavom",
+					"secondPlural": "perparduodavote, perparduodavot",
+					"thirdPlural": "perparduodavo"
+				},
+				"future": {
+					"firstSingular": "perparduosiu",
+					"secondSingular": "perparduosi",
+					"thirdSingular": "perparduos",
+					"firstPlural": "perparduosime, perparduosim",
+					"secondPlural": "perparduosite, perparduosit",
+					"thirdPlural": "perparduos"
+				},
+				"conditional": {
+					"firstSingular": "perparduočiau",
+					"secondSingular": "perparduotum, perparduotumei",
+					"thirdSingular": "perparduotų",
+					"firstPlural": "perparduotumėme, perparduotumėm, perparduotume",
+					"secondPlural": "perparduotumėte, perparduotumėt",
+					"thirdPlural": "perparduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perparduok, perparduoki",
+					"secondPlural": "perparduokite, perparduokit",
+					"firstPlural": "perparduokime, perparduokim"
 				}
 			}
 		}

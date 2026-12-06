@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "keliáutojas",
 	"plain": "keliautojas",
+	"stressedForms": [
+		"keliáutojas"
+	],
+	"plainForms": [
+		"keliautojas",
+		"keliautojai",
+		"keliautojo",
+		"keliautojų",
+		"keliautojui",
+		"keliautojams",
+		"keliautoją",
+		"keliautojus",
+		"keliautoju",
+		"keliautojais",
+		"keliautojuje",
+		"keliautojuose",
+		"keliautojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "keliáutojais",
 					"locative": "keliáutojuose",
 					"vocative": "keliáutojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "keliautojas",
+					"genitive": "keliautojo",
+					"dative": "keliautojui",
+					"accusative": "keliautoją",
+					"instrumental": "keliautoju",
+					"locative": "keliautojuje",
+					"vocative": "keliautojau"
+				},
+				"plural": {
+					"nominative": "keliautojai",
+					"genitive": "keliautojų",
+					"dative": "keliautojams",
+					"accusative": "keliautojus",
+					"instrumental": "keliautojais",
+					"locative": "keliautojuose",
+					"vocative": "keliautojai"
 				}
 			}
 		}

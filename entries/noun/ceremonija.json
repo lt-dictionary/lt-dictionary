@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ceremònija",
 	"plain": "ceremonija",
+	"stressedForms": [
+		"ceremònija"
+	],
+	"plainForms": [
+		"ceremonija",
+		"ceremonijos",
+		"ceremonijų",
+		"ceremonijai",
+		"ceremonijoms",
+		"ceremoniją",
+		"ceremonijas",
+		"ceremonijomis",
+		"ceremonijoje",
+		"ceremonijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ceremònijomis",
 					"locative": "ceremònijose",
 					"vocative": "ceremònijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ceremonija",
+					"genitive": "ceremonijos",
+					"dative": "ceremonijai",
+					"accusative": "ceremoniją",
+					"instrumental": "ceremonija",
+					"locative": "ceremonijoje",
+					"vocative": "ceremonija"
+				},
+				"plural": {
+					"nominative": "ceremonijos",
+					"genitive": "ceremonijų",
+					"dative": "ceremonijoms",
+					"accusative": "ceremonijas",
+					"instrumental": "ceremonijomis",
+					"locative": "ceremonijose",
+					"vocative": "ceremonijos"
 				}
 			}
 		}

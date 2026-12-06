@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įródyti",
 	"plain": "įrodyti",
+	"stressedForms": [
+		"įródyti"
+	],
+	"plainForms": [
+		"įrodyti",
+		"įrodau",
+		"įrodžiau",
+		"įrodydavau",
+		"įrodysiu",
+		"įrodyčiau",
+		"įrodai",
+		"įrodei",
+		"įrodydavai",
+		"įrodysi",
+		"įrodytum",
+		"įrodytumei",
+		"įrodo",
+		"įrodė",
+		"įrodydavo",
+		"įrodys",
+		"įrodytų",
+		"įrodome",
+		"įrodom",
+		"įrodėme",
+		"įrodėm",
+		"įrodydavome",
+		"įrodydavom",
+		"įrodysime",
+		"įrodysim",
+		"įrodytumėme",
+		"įrodytumėm",
+		"įrodytume",
+		"įrodote",
+		"įrodot",
+		"įrodėte",
+		"įrodėt",
+		"įrodydavote",
+		"įrodydavot",
+		"įrodysite",
+		"įrodysit",
+		"įrodytumėte",
+		"įrodytumėt",
+		"įrodyk",
+		"įrodyki",
+		"įrodykime",
+		"įrodykim",
+		"įrodykite",
+		"įrodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įródyk, įródyki",
 					"secondPlural": "įródykite, įródykit",
 					"firstPlural": "įródykime, įródykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įrodau",
+					"secondSingular": "įrodai",
+					"thirdSingular": "įrodo",
+					"firstPlural": "įrodome, įrodom",
+					"secondPlural": "įrodote, įrodot",
+					"thirdPlural": "įrodo"
+				},
+				"past": {
+					"firstSingular": "įrodžiau",
+					"secondSingular": "įrodei",
+					"thirdSingular": "įrodė",
+					"firstPlural": "įrodėme, įrodėm",
+					"secondPlural": "įrodėte, įrodėt",
+					"thirdPlural": "įrodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įrodydavau",
+					"secondSingular": "įrodydavai",
+					"thirdSingular": "įrodydavo",
+					"firstPlural": "įrodydavome, įrodydavom",
+					"secondPlural": "įrodydavote, įrodydavot",
+					"thirdPlural": "įrodydavo"
+				},
+				"future": {
+					"firstSingular": "įrodysiu",
+					"secondSingular": "įrodysi",
+					"thirdSingular": "įrodys",
+					"firstPlural": "įrodysime, įrodysim",
+					"secondPlural": "įrodysite, įrodysit",
+					"thirdPlural": "įrodys"
+				},
+				"conditional": {
+					"firstSingular": "įrodyčiau",
+					"secondSingular": "įrodytum, įrodytumei",
+					"thirdSingular": "įrodytų",
+					"firstPlural": "įrodytumėme, įrodytumėm, įrodytume",
+					"secondPlural": "įrodytumėte, įrodytumėt",
+					"thirdPlural": "įrodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įrodyk, įrodyki",
+					"secondPlural": "įrodykite, įrodykit",
+					"firstPlural": "įrodykime, įrodykim"
 				}
 			}
 		}

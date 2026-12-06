@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skandãlas",
 	"plain": "skandalas",
+	"stressedForms": [
+		"skandãlas"
+	],
+	"plainForms": [
+		"skandalas",
+		"skandalai",
+		"skandalo",
+		"skandalų",
+		"skandalui",
+		"skandalams",
+		"skandalą",
+		"skandalus",
+		"skandalu",
+		"skandalais",
+		"skandale",
+		"skandaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skandãlais",
 					"locative": "skandãluose",
 					"vocative": "skandãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skandalas",
+					"genitive": "skandalo",
+					"dative": "skandalui",
+					"accusative": "skandalą",
+					"instrumental": "skandalu",
+					"locative": "skandale",
+					"vocative": "skandale"
+				},
+				"plural": {
+					"nominative": "skandalai",
+					"genitive": "skandalų",
+					"dative": "skandalams",
+					"accusative": "skandalus",
+					"instrumental": "skandalais",
+					"locative": "skandaluose",
+					"vocative": "skandalai"
 				}
 			}
 		}

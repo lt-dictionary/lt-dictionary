@@ -9,6 +9,18 @@
 		"pos": { "enum": ["noun", "verb", "adjective", "adverb", "participle", "pronoun", "preposition", "conjunction", "particle", "interjection"] },
 		"baseForm": { "type": "string", "minLength": 1, "description": "The dictionary form with stress marks." },
 		"plain": { "type": "string", "minLength": 1, "description": "The base form without stress marks, letter case kept." },
+		"stressedForms": {
+			"type": "array",
+			"minItems": 1,
+			"description": "Every form of the base cell with stress marks, the main form first: two when the word has two accepted stresses there. The first is baseForm.",
+			"items": { "type": "string", "minLength": 1 }
+		},
+		"plainForms": {
+			"type": "array",
+			"minItems": 1,
+			"description": "Every form of the base cell and of the tables without stress marks, letter case kept, each text once, in the order the base cell and then the tables give them, row by row.",
+			"items": { "type": "string", "minLength": 1 }
+		},
 		"facts": {
 			"type": "array",
 			"description": "Grammatical facts in display order. `key` names the fact: a gender, a participle type, reflexive, derivedFrom, an aspect, a pronoun type or governs.",
@@ -27,22 +39,12 @@
 		"tables": {
 			"type": "array",
 			"description": "Paradigm tables in display order.",
-			"items": {
-				"type": "object",
-				"properties": {
-					"title": { "type": "string", "minLength": 1, "description": "declension, pronominal, comparative, superlative, conjugation or imperative." },
-					"titleText": { "type": ["string", "null"], "description": "The entry's own word that belongs in the title, such as a comparative's base form." },
-					"rows": { "type": "array", "items": { "type": "string" } },
-					"columns": { "type": "array", "items": { "type": "string" } },
-					"cells": {
-						"type": "object",
-						"description": "column -> row -> form. Several forms of one cell are separated by a comma, the main form first.",
-						"additionalProperties": { "type": "object", "additionalProperties": { "type": "string" } }
-					}
-				},
-				"required": ["title", "titleText", "rows", "columns", "cells"],
-				"additionalProperties": false
-			}
+			"items": { "$ref": "#/$defs/table" }
+		},
+		"plainTables": {
+			"type": "array",
+			"description": "The tables again, in the same order, with every form and titleText without stress marks, letter case kept.",
+			"items": { "$ref": "#/$defs/table" }
 		},
 		"participles": {
 			"type": "array",
@@ -121,9 +123,25 @@
 			}
 		}
 	},
-	"required": ["key", "id", "pos", "baseForm", "plain", "facts", "tables", "participles", "idioms", "categories"],
+	"required": ["key", "id", "pos", "baseForm", "plain", "stressedForms", "plainForms", "facts", "tables", "plainTables", "participles", "idioms", "categories"],
 	"additionalProperties": false,
 	"$defs": {
+		"table": {
+			"type": "object",
+			"properties": {
+				"title": { "type": "string", "minLength": 1, "description": "declension, pronominal, comparative, superlative, conjugation or imperative." },
+				"titleText": { "type": ["string", "null"], "description": "The entry's own word that belongs in the title, such as a comparative's base form." },
+				"rows": { "type": "array", "items": { "type": "string" } },
+				"columns": { "type": "array", "items": { "type": "string" } },
+				"cells": {
+					"type": "object",
+					"description": "column -> row -> form. Several forms of one cell are separated by a comma, the main form first.",
+					"additionalProperties": { "type": "object", "additionalProperties": { "type": "string" } }
+				}
+		},
+		"required": ["title", "titleText", "rows", "columns", "cells"],
+		"additionalProperties": false
+		},
 		"entryKey": { "type": "string", "pattern": "^[a-z]+/[a-z0-9-]+$" },
 		"translationLists": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
 		"translationTexts": { "type": "object", "additionalProperties": { "type": "string" } },

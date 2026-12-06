@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "uogáuti",
 	"plain": "uogauti",
+	"stressedForms": [
+		"uogáuti"
+	],
+	"plainForms": [
+		"uogauti",
+		"uogauju",
+		"uogavau",
+		"uogaudavau",
+		"uogausiu",
+		"uogaučiau",
+		"uogauji",
+		"uogavai",
+		"uogaudavai",
+		"uogausi",
+		"uogautum",
+		"uogautumei",
+		"uogauja",
+		"uogavo",
+		"uogaudavo",
+		"uogaus",
+		"uogautų",
+		"uogaujame",
+		"uogaujam",
+		"uogavome",
+		"uogavom",
+		"uogaudavome",
+		"uogaudavom",
+		"uogausime",
+		"uogausim",
+		"uogautumėme",
+		"uogautumėm",
+		"uogautume",
+		"uogaujate",
+		"uogaujat",
+		"uogavote",
+		"uogavot",
+		"uogaudavote",
+		"uogaudavot",
+		"uogausite",
+		"uogausit",
+		"uogautumėte",
+		"uogautumėt",
+		"uogauk",
+		"uogauki",
+		"uogaukime",
+		"uogaukim",
+		"uogaukite",
+		"uogaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "uogáuk, uogáuki",
 					"secondPlural": "uogáukite, uogáukit",
 					"firstPlural": "uogáukime, uogáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "uogauju",
+					"secondSingular": "uogauji",
+					"thirdSingular": "uogauja",
+					"firstPlural": "uogaujame, uogaujam",
+					"secondPlural": "uogaujate, uogaujat",
+					"thirdPlural": "uogauja"
+				},
+				"past": {
+					"firstSingular": "uogavau",
+					"secondSingular": "uogavai",
+					"thirdSingular": "uogavo",
+					"firstPlural": "uogavome, uogavom",
+					"secondPlural": "uogavote, uogavot",
+					"thirdPlural": "uogavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "uogaudavau",
+					"secondSingular": "uogaudavai",
+					"thirdSingular": "uogaudavo",
+					"firstPlural": "uogaudavome, uogaudavom",
+					"secondPlural": "uogaudavote, uogaudavot",
+					"thirdPlural": "uogaudavo"
+				},
+				"future": {
+					"firstSingular": "uogausiu",
+					"secondSingular": "uogausi",
+					"thirdSingular": "uogaus",
+					"firstPlural": "uogausime, uogausim",
+					"secondPlural": "uogausite, uogausit",
+					"thirdPlural": "uogaus"
+				},
+				"conditional": {
+					"firstSingular": "uogaučiau",
+					"secondSingular": "uogautum, uogautumei",
+					"thirdSingular": "uogautų",
+					"firstPlural": "uogautumėme, uogautumėm, uogautume",
+					"secondPlural": "uogautumėte, uogautumėt",
+					"thirdPlural": "uogautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "uogauk, uogauki",
+					"secondPlural": "uogaukite, uogaukit",
+					"firstPlural": "uogaukime, uogaukim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "valdžià",
 	"plain": "valdžia",
+	"stressedForms": [
+		"valdžià"
+	],
+	"plainForms": [
+		"valdžia",
+		"valdžios",
+		"valdžių",
+		"valdžiai",
+		"valdžioms",
+		"valdžią",
+		"valdžias",
+		"valdžiomis",
+		"valdžioje",
+		"valdžiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "valdžiomìs",
 					"locative": "valdžiosè",
 					"vocative": "val̃džios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdžia",
+					"genitive": "valdžios",
+					"dative": "valdžiai",
+					"accusative": "valdžią",
+					"instrumental": "valdžia",
+					"locative": "valdžioje",
+					"vocative": "valdžia"
+				},
+				"plural": {
+					"nominative": "valdžios",
+					"genitive": "valdžių",
+					"dative": "valdžioms",
+					"accusative": "valdžias",
+					"instrumental": "valdžiomis",
+					"locative": "valdžiose",
+					"vocative": "valdžios"
 				}
 			}
 		}

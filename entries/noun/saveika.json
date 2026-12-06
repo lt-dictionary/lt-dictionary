@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "są́veika",
 	"plain": "sąveika",
+	"stressedForms": [
+		"są́veika"
+	],
+	"plainForms": [
+		"sąveika",
+		"sąveikos",
+		"sąveikų",
+		"sąveikai",
+		"sąveikoms",
+		"sąveiką",
+		"sąveikas",
+		"sąveikomis",
+		"sąveikoje",
+		"sąveikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "są́veikomis",
 					"locative": "są́veikose",
 					"vocative": "są́veikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sąveika",
+					"genitive": "sąveikos",
+					"dative": "sąveikai",
+					"accusative": "sąveiką",
+					"instrumental": "sąveika",
+					"locative": "sąveikoje",
+					"vocative": "sąveika"
+				},
+				"plural": {
+					"nominative": "sąveikos",
+					"genitive": "sąveikų",
+					"dative": "sąveikoms",
+					"accusative": "sąveikas",
+					"instrumental": "sąveikomis",
+					"locative": "sąveikose",
+					"vocative": "sąveikos"
 				}
 			}
 		}

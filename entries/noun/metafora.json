@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "metafòra",
 	"plain": "metafora",
+	"stressedForms": [
+		"metafòra"
+	],
+	"plainForms": [
+		"metafora",
+		"metaforos",
+		"metaforų",
+		"metaforai",
+		"metaforoms",
+		"metaforą",
+		"metaforas",
+		"metaforomis",
+		"metaforoje",
+		"metaforose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "metafòromis",
 					"locative": "metafòrose",
 					"vocative": "metafòros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "metafora",
+					"genitive": "metaforos",
+					"dative": "metaforai",
+					"accusative": "metaforą",
+					"instrumental": "metafora",
+					"locative": "metaforoje",
+					"vocative": "metafora"
+				},
+				"plural": {
+					"nominative": "metaforos",
+					"genitive": "metaforų",
+					"dative": "metaforoms",
+					"accusative": "metaforas",
+					"instrumental": "metaforomis",
+					"locative": "metaforose",
+					"vocative": "metaforos"
 				}
 			}
 		}

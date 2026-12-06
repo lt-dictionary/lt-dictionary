@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "oligar̃chija",
 	"plain": "oligarchija",
+	"stressedForms": [
+		"oligar̃chija"
+	],
+	"plainForms": [
+		"oligarchija",
+		"oligarchijos",
+		"oligarchijų",
+		"oligarchijai",
+		"oligarchijoms",
+		"oligarchiją",
+		"oligarchijas",
+		"oligarchijomis",
+		"oligarchijoje",
+		"oligarchijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "oligar̃chijomis",
 					"locative": "oligar̃chijose",
 					"vocative": "oligar̃chijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "oligarchija",
+					"genitive": "oligarchijos",
+					"dative": "oligarchijai",
+					"accusative": "oligarchiją",
+					"instrumental": "oligarchija",
+					"locative": "oligarchijoje",
+					"vocative": "oligarchija"
+				},
+				"plural": {
+					"nominative": "oligarchijos",
+					"genitive": "oligarchijų",
+					"dative": "oligarchijoms",
+					"accusative": "oligarchijas",
+					"instrumental": "oligarchijomis",
+					"locative": "oligarchijose",
+					"vocative": "oligarchijos"
 				}
 			}
 		}

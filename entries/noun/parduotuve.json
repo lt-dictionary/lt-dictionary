@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "parduotùvė",
 	"plain": "parduotuvė",
+	"stressedForms": [
+		"parduotùvė"
+	],
+	"plainForms": [
+		"parduotuvė",
+		"parduotuvės",
+		"parduotuvių",
+		"parduotuvei",
+		"parduotuvėms",
+		"parduotuvę",
+		"parduotuves",
+		"parduotuve",
+		"parduotuvėmis",
+		"parduotuvėje",
+		"parduotuvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "parduotùvėmis",
 					"locative": "parduotùvėse",
 					"vocative": "parduotùvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "parduotuvė",
+					"genitive": "parduotuvės",
+					"dative": "parduotuvei",
+					"accusative": "parduotuvę",
+					"instrumental": "parduotuve",
+					"locative": "parduotuvėje",
+					"vocative": "parduotuve"
+				},
+				"plural": {
+					"nominative": "parduotuvės",
+					"genitive": "parduotuvių",
+					"dative": "parduotuvėms",
+					"accusative": "parduotuves",
+					"instrumental": "parduotuvėmis",
+					"locative": "parduotuvėse",
+					"vocative": "parduotuvės"
 				}
 			}
 		}

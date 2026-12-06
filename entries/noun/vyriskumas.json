@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "výriškumas",
 	"plain": "vyriškumas",
+	"stressedForms": [
+		"výriškumas"
+	],
+	"plainForms": [
+		"vyriškumas",
+		"vyriškumai",
+		"vyriškumo",
+		"vyriškumų",
+		"vyriškumui",
+		"vyriškumams",
+		"vyriškumą",
+		"vyriškumus",
+		"vyriškumu",
+		"vyriškumais",
+		"vyriškume",
+		"vyriškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "výriškumais",
 					"locative": "výriškumuose",
 					"vocative": "výriškumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vyriškumas",
+					"genitive": "vyriškumo",
+					"dative": "vyriškumui",
+					"accusative": "vyriškumą",
+					"instrumental": "vyriškumu",
+					"locative": "vyriškume",
+					"vocative": "vyriškume"
+				},
+				"plural": {
+					"nominative": "vyriškumai",
+					"genitive": "vyriškumų",
+					"dative": "vyriškumams",
+					"accusative": "vyriškumus",
+					"instrumental": "vyriškumais",
+					"locative": "vyriškumuose",
+					"vocative": "vyriškumai"
 				}
 			}
 		}

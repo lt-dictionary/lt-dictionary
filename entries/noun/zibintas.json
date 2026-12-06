@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žibiñtas",
 	"plain": "žibintas",
+	"stressedForms": [
+		"žibiñtas"
+	],
+	"plainForms": [
+		"žibintas",
+		"žibintai",
+		"žibinto",
+		"žibintų",
+		"žibintui",
+		"žibintams",
+		"žibintą",
+		"žibintus",
+		"žibintu",
+		"žibintais",
+		"žibinte",
+		"žibintuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žibiñtais",
 					"locative": "žibiñtuose",
 					"vocative": "žibiñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žibintas",
+					"genitive": "žibinto",
+					"dative": "žibintui",
+					"accusative": "žibintą",
+					"instrumental": "žibintu",
+					"locative": "žibinte",
+					"vocative": "žibinte"
+				},
+				"plural": {
+					"nominative": "žibintai",
+					"genitive": "žibintų",
+					"dative": "žibintams",
+					"accusative": "žibintus",
+					"instrumental": "žibintais",
+					"locative": "žibintuose",
+					"vocative": "žibintai"
 				}
 			}
 		}

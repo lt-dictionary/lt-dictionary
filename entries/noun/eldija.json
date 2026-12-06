@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "eldijà",
 	"plain": "eldija",
+	"stressedForms": [
+		"eldijà"
+	],
+	"plainForms": [
+		"eldija",
+		"eldijos",
+		"eldijų",
+		"eldijai",
+		"eldijoms",
+		"eldiją",
+		"eldijas",
+		"eldijomis",
+		"eldijoje",
+		"eldijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "eldìjomis",
 					"locative": "eldìjose",
 					"vocative": "eldìjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "eldija",
+					"genitive": "eldijos",
+					"dative": "eldijai",
+					"accusative": "eldiją",
+					"instrumental": "eldija",
+					"locative": "eldijoje",
+					"vocative": "eldija"
+				},
+				"plural": {
+					"nominative": "eldijos",
+					"genitive": "eldijų",
+					"dative": "eldijoms",
+					"accusative": "eldijas",
+					"instrumental": "eldijomis",
+					"locative": "eldijose",
+					"vocative": "eldijos"
 				}
 			}
 		}

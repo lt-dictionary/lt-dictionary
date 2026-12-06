@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bánkas",
 	"plain": "bankas",
+	"stressedForms": [
+		"bánkas"
+	],
+	"plainForms": [
+		"bankas",
+		"bankai",
+		"banko",
+		"bankų",
+		"bankui",
+		"bankams",
+		"banką",
+		"bankus",
+		"banku",
+		"bankais",
+		"banke",
+		"bankuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bánkais",
 					"locative": "bánkuose",
 					"vocative": "bánkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bankas",
+					"genitive": "banko",
+					"dative": "bankui",
+					"accusative": "banką",
+					"instrumental": "banku",
+					"locative": "banke",
+					"vocative": "banke"
+				},
+				"plural": {
+					"nominative": "bankai",
+					"genitive": "bankų",
+					"dative": "bankams",
+					"accusative": "bankus",
+					"instrumental": "bankais",
+					"locative": "bankuose",
+					"vocative": "bankai"
 				}
 			}
 		}

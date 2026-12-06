@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "pagrindìnis",
 	"plain": "pagrindinis",
+	"stressedForms": [
+		"pagrindìnis"
+	],
+	"plainForms": [
+		"pagrindinis",
+		"pagrindiniai",
+		"pagrindinė",
+		"pagrindinės",
+		"pagrindinio",
+		"pagrindinių",
+		"pagrindiniam",
+		"pagrindiniams",
+		"pagrindinei",
+		"pagrindinėms",
+		"pagrindinį",
+		"pagrindinius",
+		"pagrindinę",
+		"pagrindines",
+		"pagrindiniu",
+		"pagrindiniais",
+		"pagrindine",
+		"pagrindinėmis",
+		"pagrindiniame",
+		"pagrindiniuose",
+		"pagrindinėje",
+		"pagrindinėse",
+		"pagrindinysis",
+		"pagrindinieji",
+		"pagrindinioji",
+		"pagrindiniosios",
+		"pagrindiniojo",
+		"pagrindiniųjų",
+		"pagrindiniajam",
+		"pagrindiniesiems",
+		"pagrindiniajai",
+		"pagrindiniosioms",
+		"pagrindinįjį",
+		"pagrindiniuosius",
+		"pagrindiniąją",
+		"pagrindiniąsias",
+		"pagrindiniuoju",
+		"pagrindiniaisiais",
+		"pagrindiniąja",
+		"pagrindiniosiomis",
+		"pagrindiniajame",
+		"pagrindiniuosiuose",
+		"pagrindiniojoje",
+		"pagrindiniosiose",
+		"pagrindinesnis",
+		"pagrindinesni",
+		"pagrindinesnė",
+		"pagrindinesnės",
+		"pagrindinesnio",
+		"pagrindinesnių",
+		"pagrindinesniam",
+		"pagrindinesniems",
+		"pagrindinesnei",
+		"pagrindinesnėms",
+		"pagrindinesnį",
+		"pagrindinesnius",
+		"pagrindinesnę",
+		"pagrindinesnes",
+		"pagrindinesniu",
+		"pagrindinesniais",
+		"pagrindinesne",
+		"pagrindinesnėmis",
+		"pagrindinesniame",
+		"pagrindinesniuose",
+		"pagrindinesnėje",
+		"pagrindinesnėse",
+		"pagrindiniausias",
+		"pagrindiniausi",
+		"pagrindiniausia",
+		"pagrindiniausios",
+		"pagrindiniausio",
+		"pagrindiniausių",
+		"pagrindiniausiam",
+		"pagrindiniausiems",
+		"pagrindiniausiai",
+		"pagrindiniausioms",
+		"pagrindiniausią",
+		"pagrindiniausius",
+		"pagrindiniausiu",
+		"pagrindiniausiais",
+		"pagrindiniausiomis",
+		"pagrindiniausiame",
+		"pagrindiniausiuose",
+		"pagrindiniausioje",
+		"pagrindiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "pagrindiniáusiomis",
 					"locative": "pagrindiniáusiose",
 					"vocative": "pagrindiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pagrindinis",
+					"genitive": "pagrindinio",
+					"dative": "pagrindiniam",
+					"accusative": "pagrindinį",
+					"instrumental": "pagrindiniu",
+					"locative": "pagrindiniame",
+					"vocative": "pagrindinis"
+				},
+				"masculine.plural": {
+					"nominative": "pagrindiniai",
+					"genitive": "pagrindinių",
+					"dative": "pagrindiniams",
+					"accusative": "pagrindinius",
+					"instrumental": "pagrindiniais",
+					"locative": "pagrindiniuose",
+					"vocative": "pagrindiniai"
+				},
+				"feminine.singular": {
+					"nominative": "pagrindinė",
+					"genitive": "pagrindinės",
+					"dative": "pagrindinei",
+					"accusative": "pagrindinę",
+					"instrumental": "pagrindine",
+					"locative": "pagrindinėje",
+					"vocative": "pagrindinė"
+				},
+				"feminine.plural": {
+					"nominative": "pagrindinės",
+					"genitive": "pagrindinių",
+					"dative": "pagrindinėms",
+					"accusative": "pagrindines",
+					"instrumental": "pagrindinėmis",
+					"locative": "pagrindinėse",
+					"vocative": "pagrindinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pagrindinysis",
+					"genitive": "pagrindiniojo",
+					"dative": "pagrindiniajam",
+					"accusative": "pagrindinįjį",
+					"instrumental": "pagrindiniuoju",
+					"locative": "pagrindiniajame",
+					"vocative": "pagrindinysis"
+				},
+				"masculine.plural": {
+					"nominative": "pagrindinieji",
+					"genitive": "pagrindiniųjų",
+					"dative": "pagrindiniesiems",
+					"accusative": "pagrindiniuosius",
+					"instrumental": "pagrindiniaisiais",
+					"locative": "pagrindiniuosiuose",
+					"vocative": "pagrindinieji"
+				},
+				"feminine.singular": {
+					"nominative": "pagrindinioji",
+					"genitive": "pagrindiniosios",
+					"dative": "pagrindiniajai",
+					"accusative": "pagrindiniąją",
+					"instrumental": "pagrindiniąja",
+					"locative": "pagrindiniojoje",
+					"vocative": "pagrindinioji"
+				},
+				"feminine.plural": {
+					"nominative": "pagrindiniosios",
+					"genitive": "pagrindiniųjų",
+					"dative": "pagrindiniosioms",
+					"accusative": "pagrindiniąsias",
+					"instrumental": "pagrindiniosiomis",
+					"locative": "pagrindiniosiose",
+					"vocative": "pagrindiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pagrindinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pagrindinesnis",
+					"genitive": "pagrindinesnio",
+					"dative": "pagrindinesniam",
+					"accusative": "pagrindinesnį",
+					"instrumental": "pagrindinesniu",
+					"locative": "pagrindinesniame",
+					"vocative": "pagrindinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pagrindinesni",
+					"genitive": "pagrindinesnių",
+					"dative": "pagrindinesniems",
+					"accusative": "pagrindinesnius",
+					"instrumental": "pagrindinesniais",
+					"locative": "pagrindinesniuose",
+					"vocative": "pagrindinesni"
+				},
+				"feminine.singular": {
+					"nominative": "pagrindinesnė",
+					"genitive": "pagrindinesnės",
+					"dative": "pagrindinesnei",
+					"accusative": "pagrindinesnę",
+					"instrumental": "pagrindinesne",
+					"locative": "pagrindinesnėje",
+					"vocative": "pagrindinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pagrindinesnės",
+					"genitive": "pagrindinesnių",
+					"dative": "pagrindinesnėms",
+					"accusative": "pagrindinesnes",
+					"instrumental": "pagrindinesnėmis",
+					"locative": "pagrindinesnėse",
+					"vocative": "pagrindinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pagrindiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pagrindiniausias",
+					"genitive": "pagrindiniausio",
+					"dative": "pagrindiniausiam",
+					"accusative": "pagrindiniausią",
+					"instrumental": "pagrindiniausiu",
+					"locative": "pagrindiniausiame",
+					"vocative": "pagrindiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "pagrindiniausi",
+					"genitive": "pagrindiniausių",
+					"dative": "pagrindiniausiems",
+					"accusative": "pagrindiniausius",
+					"instrumental": "pagrindiniausiais",
+					"locative": "pagrindiniausiuose",
+					"vocative": "pagrindiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "pagrindiniausia",
+					"genitive": "pagrindiniausios",
+					"dative": "pagrindiniausiai",
+					"accusative": "pagrindiniausią",
+					"instrumental": "pagrindiniausia",
+					"locative": "pagrindiniausioje",
+					"vocative": "pagrindiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "pagrindiniausios",
+					"genitive": "pagrindiniausių",
+					"dative": "pagrindiniausioms",
+					"accusative": "pagrindiniausias",
+					"instrumental": "pagrindiniausiomis",
+					"locative": "pagrindiniausiose",
+					"vocative": "pagrindiniausios"
 				}
 			}
 		}

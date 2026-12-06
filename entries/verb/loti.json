@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lóti",
 	"plain": "loti",
+	"stressedForms": [
+		"lóti"
+	],
+	"plainForms": [
+		"loti",
+		"loju",
+		"lojau",
+		"lodavau",
+		"losiu",
+		"ločiau",
+		"loji",
+		"lojai",
+		"lodavai",
+		"losi",
+		"lotum",
+		"lotumei",
+		"loja",
+		"lojo",
+		"lodavo",
+		"los",
+		"lotų",
+		"lojame",
+		"lojam",
+		"lojome",
+		"lojom",
+		"lodavome",
+		"lodavom",
+		"losime",
+		"losim",
+		"lotumėme",
+		"lotumėm",
+		"lotume",
+		"lojate",
+		"lojat",
+		"lojote",
+		"lojot",
+		"lodavote",
+		"lodavot",
+		"losite",
+		"losit",
+		"lotumėte",
+		"lotumėt",
+		"lok",
+		"loki",
+		"lokime",
+		"lokim",
+		"lokite",
+		"lokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lók, lóki",
 					"secondPlural": "lókite, lókit",
 					"firstPlural": "lókime, lókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "loju",
+					"secondSingular": "loji",
+					"thirdSingular": "loja",
+					"firstPlural": "lojame, lojam",
+					"secondPlural": "lojate, lojat",
+					"thirdPlural": "loja"
+				},
+				"past": {
+					"firstSingular": "lojau",
+					"secondSingular": "lojai",
+					"thirdSingular": "lojo",
+					"firstPlural": "lojome, lojom",
+					"secondPlural": "lojote, lojot",
+					"thirdPlural": "lojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lodavau",
+					"secondSingular": "lodavai",
+					"thirdSingular": "lodavo",
+					"firstPlural": "lodavome, lodavom",
+					"secondPlural": "lodavote, lodavot",
+					"thirdPlural": "lodavo"
+				},
+				"future": {
+					"firstSingular": "losiu",
+					"secondSingular": "losi",
+					"thirdSingular": "los",
+					"firstPlural": "losime, losim",
+					"secondPlural": "losite, losit",
+					"thirdPlural": "los"
+				},
+				"conditional": {
+					"firstSingular": "ločiau",
+					"secondSingular": "lotum, lotumei",
+					"thirdSingular": "lotų",
+					"firstPlural": "lotumėme, lotumėm, lotume",
+					"secondPlural": "lotumėte, lotumėt",
+					"thirdPlural": "lotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lok, loki",
+					"secondPlural": "lokite, lokit",
+					"firstPlural": "lokime, lokim"
 				}
 			}
 		}

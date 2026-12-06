@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áutas",
 	"plain": "autas",
+	"stressedForms": [
+		"áutas"
+	],
+	"plainForms": [
+		"autas",
+		"autai",
+		"auto",
+		"autų",
+		"autui",
+		"autams",
+		"autą",
+		"autus",
+		"autu",
+		"autais",
+		"aute",
+		"autuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "áutais",
 					"locative": "áutuose",
 					"vocative": "áutai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "autas",
+					"genitive": "auto",
+					"dative": "autui",
+					"accusative": "autą",
+					"instrumental": "autu",
+					"locative": "aute",
+					"vocative": "aute"
+				},
+				"plural": {
+					"nominative": "autai",
+					"genitive": "autų",
+					"dative": "autams",
+					"accusative": "autus",
+					"instrumental": "autais",
+					"locative": "autuose",
+					"vocative": "autai"
 				}
 			}
 		}

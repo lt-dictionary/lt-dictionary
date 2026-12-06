@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "gárlaivis",
 	"plain": "garlaivis",
+	"stressedForms": [
+		"gárlaivis"
+	],
+	"plainForms": [
+		"garlaivis",
+		"garlaiviai",
+		"garlaivio",
+		"garlaivių",
+		"garlaiviui",
+		"garlaiviams",
+		"garlaivį",
+		"garlaivius",
+		"garlaiviu",
+		"garlaiviais",
+		"garlaivyje",
+		"garlaiviuose",
+		"garlaivi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "gárlaiviais",
 					"locative": "gárlaiviuose",
 					"vocative": "gárlaiviai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "garlaivis",
+					"genitive": "garlaivio",
+					"dative": "garlaiviui",
+					"accusative": "garlaivį",
+					"instrumental": "garlaiviu",
+					"locative": "garlaivyje",
+					"vocative": "garlaivi"
+				},
+				"plural": {
+					"nominative": "garlaiviai",
+					"genitive": "garlaivių",
+					"dative": "garlaiviams",
+					"accusative": "garlaivius",
+					"instrumental": "garlaiviais",
+					"locative": "garlaiviuose",
+					"vocative": "garlaiviai"
 				}
 			}
 		}

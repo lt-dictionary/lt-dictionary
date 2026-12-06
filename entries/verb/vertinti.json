@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ver̃tinti",
 	"plain": "vertinti",
+	"stressedForms": [
+		"ver̃tinti"
+	],
+	"plainForms": [
+		"vertinti",
+		"vertinu",
+		"vertinau",
+		"vertindavau",
+		"vertinsiu",
+		"vertinčiau",
+		"vertini",
+		"vertinai",
+		"vertindavai",
+		"vertinsi",
+		"vertintum",
+		"vertintumei",
+		"vertina",
+		"vertino",
+		"vertindavo",
+		"vertins",
+		"vertintų",
+		"vertiname",
+		"vertinam",
+		"vertinome",
+		"vertinom",
+		"vertindavome",
+		"vertindavom",
+		"vertinsime",
+		"vertinsim",
+		"vertintumėme",
+		"vertintumėm",
+		"vertintume",
+		"vertinate",
+		"vertinat",
+		"vertinote",
+		"vertinot",
+		"vertindavote",
+		"vertindavot",
+		"vertinsite",
+		"vertinsit",
+		"vertintumėte",
+		"vertintumėt",
+		"vertink",
+		"vertinki",
+		"vertinkime",
+		"vertinkim",
+		"vertinkite",
+		"vertinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ver̃tink, ver̃tinki",
 					"secondPlural": "ver̃tinkite, ver̃tinkit",
 					"firstPlural": "ver̃tinkime, ver̃tinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vertinu",
+					"secondSingular": "vertini",
+					"thirdSingular": "vertina",
+					"firstPlural": "vertiname, vertinam",
+					"secondPlural": "vertinate, vertinat",
+					"thirdPlural": "vertina"
+				},
+				"past": {
+					"firstSingular": "vertinau",
+					"secondSingular": "vertinai",
+					"thirdSingular": "vertino",
+					"firstPlural": "vertinome, vertinom",
+					"secondPlural": "vertinote, vertinot",
+					"thirdPlural": "vertino"
+				},
+				"pastFrequent": {
+					"firstSingular": "vertindavau",
+					"secondSingular": "vertindavai",
+					"thirdSingular": "vertindavo",
+					"firstPlural": "vertindavome, vertindavom",
+					"secondPlural": "vertindavote, vertindavot",
+					"thirdPlural": "vertindavo"
+				},
+				"future": {
+					"firstSingular": "vertinsiu",
+					"secondSingular": "vertinsi",
+					"thirdSingular": "vertins",
+					"firstPlural": "vertinsime, vertinsim",
+					"secondPlural": "vertinsite, vertinsit",
+					"thirdPlural": "vertins"
+				},
+				"conditional": {
+					"firstSingular": "vertinčiau",
+					"secondSingular": "vertintum, vertintumei",
+					"thirdSingular": "vertintų",
+					"firstPlural": "vertintumėme, vertintumėm, vertintume",
+					"secondPlural": "vertintumėte, vertintumėt",
+					"thirdPlural": "vertintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vertink, vertinki",
+					"secondPlural": "vertinkite, vertinkit",
+					"firstPlural": "vertinkime, vertinkim"
 				}
 			}
 		}

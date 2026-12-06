@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rezultãtas",
 	"plain": "rezultatas",
+	"stressedForms": [
+		"rezultãtas"
+	],
+	"plainForms": [
+		"rezultatas",
+		"rezultatai",
+		"rezultato",
+		"rezultatų",
+		"rezultatui",
+		"rezultatams",
+		"rezultatą",
+		"rezultatus",
+		"rezultatu",
+		"rezultatais",
+		"rezultate",
+		"rezultatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rezultãtais",
 					"locative": "rezultãtuose",
 					"vocative": "rezultãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rezultatas",
+					"genitive": "rezultato",
+					"dative": "rezultatui",
+					"accusative": "rezultatą",
+					"instrumental": "rezultatu",
+					"locative": "rezultate",
+					"vocative": "rezultate"
+				},
+				"plural": {
+					"nominative": "rezultatai",
+					"genitive": "rezultatų",
+					"dative": "rezultatams",
+					"accusative": "rezultatus",
+					"instrumental": "rezultatais",
+					"locative": "rezultatuose",
+					"vocative": "rezultatai"
 				}
 			}
 		}

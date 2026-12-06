@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "veiksnỹs",
 	"plain": "veiksnys",
+	"stressedForms": [
+		"veiksnỹs"
+	],
+	"plainForms": [
+		"veiksnys",
+		"veiksniai",
+		"veiksnio",
+		"veiksnių",
+		"veiksniui",
+		"veiksniams",
+		"veiksnį",
+		"veiksnius",
+		"veiksniu",
+		"veiksniais",
+		"veiksnyje",
+		"veiksniuose",
+		"veiksny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "veiksniaĩs",
 					"locative": "veiksniuosè",
 					"vocative": "veiksniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veiksnys",
+					"genitive": "veiksnio",
+					"dative": "veiksniui",
+					"accusative": "veiksnį",
+					"instrumental": "veiksniu",
+					"locative": "veiksnyje",
+					"vocative": "veiksny"
+				},
+				"plural": {
+					"nominative": "veiksniai",
+					"genitive": "veiksnių",
+					"dative": "veiksniams",
+					"accusative": "veiksnius",
+					"instrumental": "veiksniais",
+					"locative": "veiksniuose",
+					"vocative": "veiksniai"
 				}
 			}
 		}

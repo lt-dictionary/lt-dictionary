@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kir̃sti",
 	"plain": "kirsti",
+	"stressedForms": [
+		"kir̃sti"
+	],
+	"plainForms": [
+		"kirsti",
+		"kertu",
+		"kirtau",
+		"kirsdavau",
+		"kirsiu",
+		"kirsčiau",
+		"kerti",
+		"kirtai",
+		"kirsdavai",
+		"kirsi",
+		"kirstum",
+		"kirstumei",
+		"kerta",
+		"kirto",
+		"kirsdavo",
+		"kirs",
+		"kirstų",
+		"kertame",
+		"kertam",
+		"kirtome",
+		"kirtom",
+		"kirsdavome",
+		"kirsdavom",
+		"kirsime",
+		"kirsim",
+		"kirstumėme",
+		"kirstumėm",
+		"kirstume",
+		"kertate",
+		"kertat",
+		"kirtote",
+		"kirtot",
+		"kirsdavote",
+		"kirsdavot",
+		"kirsite",
+		"kirsit",
+		"kirstumėte",
+		"kirstumėt",
+		"kirsk",
+		"kirski",
+		"kirskime",
+		"kirskim",
+		"kirskite",
+		"kirskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kir̃sk, kir̃ski",
 					"secondPlural": "kir̃skite, kir̃skit",
 					"firstPlural": "kir̃skime, kir̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kertu",
+					"secondSingular": "kerti",
+					"thirdSingular": "kerta",
+					"firstPlural": "kertame, kertam",
+					"secondPlural": "kertate, kertat",
+					"thirdPlural": "kerta"
+				},
+				"past": {
+					"firstSingular": "kirtau",
+					"secondSingular": "kirtai",
+					"thirdSingular": "kirto",
+					"firstPlural": "kirtome, kirtom",
+					"secondPlural": "kirtote, kirtot",
+					"thirdPlural": "kirto"
+				},
+				"pastFrequent": {
+					"firstSingular": "kirsdavau",
+					"secondSingular": "kirsdavai",
+					"thirdSingular": "kirsdavo",
+					"firstPlural": "kirsdavome, kirsdavom",
+					"secondPlural": "kirsdavote, kirsdavot",
+					"thirdPlural": "kirsdavo"
+				},
+				"future": {
+					"firstSingular": "kirsiu",
+					"secondSingular": "kirsi",
+					"thirdSingular": "kirs",
+					"firstPlural": "kirsime, kirsim",
+					"secondPlural": "kirsite, kirsit",
+					"thirdPlural": "kirs"
+				},
+				"conditional": {
+					"firstSingular": "kirsčiau",
+					"secondSingular": "kirstum, kirstumei",
+					"thirdSingular": "kirstų",
+					"firstPlural": "kirstumėme, kirstumėm, kirstume",
+					"secondPlural": "kirstumėte, kirstumėt",
+					"thirdPlural": "kirstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kirsk, kirski",
+					"secondPlural": "kirskite, kirskit",
+					"firstPlural": "kirskime, kirskim"
 				}
 			}
 		}

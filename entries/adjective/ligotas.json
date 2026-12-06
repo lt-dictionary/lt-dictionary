@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ligótas",
 	"plain": "ligotas",
+	"stressedForms": [
+		"ligótas"
+	],
+	"plainForms": [
+		"ligotas",
+		"ligoti",
+		"ligota",
+		"ligotos",
+		"ligoto",
+		"ligotų",
+		"ligotam",
+		"ligotiems",
+		"ligotai",
+		"ligotoms",
+		"ligotą",
+		"ligotus",
+		"ligotu",
+		"ligotais",
+		"ligotomis",
+		"ligotame",
+		"ligotuose",
+		"ligotoje",
+		"ligotose",
+		"ligotasis",
+		"ligotieji",
+		"ligotoji",
+		"ligotosios",
+		"ligotojo",
+		"ligotųjų",
+		"ligotajam",
+		"ligotiesiems",
+		"ligotajai",
+		"ligotosioms",
+		"ligotąjį",
+		"ligotuosius",
+		"ligotąją",
+		"ligotąsias",
+		"ligotuoju",
+		"ligotaisiais",
+		"ligotąja",
+		"ligotosiomis",
+		"ligotajame",
+		"ligotuosiuose",
+		"ligotojoje",
+		"ligotosiose",
+		"ligotesnis",
+		"ligotesni",
+		"ligotesnė",
+		"ligotesnės",
+		"ligotesnio",
+		"ligotesnių",
+		"ligotesniam",
+		"ligotesniems",
+		"ligotesnei",
+		"ligotesnėms",
+		"ligotesnį",
+		"ligotesnius",
+		"ligotesnę",
+		"ligotesnes",
+		"ligotesniu",
+		"ligotesniais",
+		"ligotesne",
+		"ligotesnėmis",
+		"ligotesniame",
+		"ligotesniuose",
+		"ligotesnėje",
+		"ligotesnėse",
+		"ligočiausias",
+		"ligočiausi",
+		"ligočiausia",
+		"ligočiausios",
+		"ligočiausio",
+		"ligočiausių",
+		"ligočiausiam",
+		"ligočiausiems",
+		"ligočiausiai",
+		"ligočiausioms",
+		"ligočiausią",
+		"ligočiausius",
+		"ligočiausiu",
+		"ligočiausiais",
+		"ligočiausiomis",
+		"ligočiausiame",
+		"ligočiausiuose",
+		"ligočiausioje",
+		"ligočiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "ligočiáusiomis",
 					"locative": "ligočiáusiose",
 					"vocative": "ligočiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ligotas",
+					"genitive": "ligoto",
+					"dative": "ligotam",
+					"accusative": "ligotą",
+					"instrumental": "ligotu",
+					"locative": "ligotame",
+					"vocative": "ligotas"
+				},
+				"masculine.plural": {
+					"nominative": "ligoti",
+					"genitive": "ligotų",
+					"dative": "ligotiems",
+					"accusative": "ligotus",
+					"instrumental": "ligotais",
+					"locative": "ligotuose",
+					"vocative": "ligoti"
+				},
+				"feminine.singular": {
+					"nominative": "ligota",
+					"genitive": "ligotos",
+					"dative": "ligotai",
+					"accusative": "ligotą",
+					"instrumental": "ligota",
+					"locative": "ligotoje",
+					"vocative": "ligota"
+				},
+				"feminine.plural": {
+					"nominative": "ligotos",
+					"genitive": "ligotų",
+					"dative": "ligotoms",
+					"accusative": "ligotas",
+					"instrumental": "ligotomis",
+					"locative": "ligotose",
+					"vocative": "ligotos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ligotasis",
+					"genitive": "ligotojo",
+					"dative": "ligotajam",
+					"accusative": "ligotąjį",
+					"instrumental": "ligotuoju",
+					"locative": "ligotajame",
+					"vocative": "ligotasis"
+				},
+				"masculine.plural": {
+					"nominative": "ligotieji",
+					"genitive": "ligotųjų",
+					"dative": "ligotiesiems",
+					"accusative": "ligotuosius",
+					"instrumental": "ligotaisiais",
+					"locative": "ligotuosiuose",
+					"vocative": "ligotieji"
+				},
+				"feminine.singular": {
+					"nominative": "ligotoji",
+					"genitive": "ligotosios",
+					"dative": "ligotajai",
+					"accusative": "ligotąją",
+					"instrumental": "ligotąja",
+					"locative": "ligotojoje",
+					"vocative": "ligotoji"
+				},
+				"feminine.plural": {
+					"nominative": "ligotosios",
+					"genitive": "ligotųjų",
+					"dative": "ligotosioms",
+					"accusative": "ligotąsias",
+					"instrumental": "ligotosiomis",
+					"locative": "ligotosiose",
+					"vocative": "ligotosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ligotesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ligotesnis",
+					"genitive": "ligotesnio",
+					"dative": "ligotesniam",
+					"accusative": "ligotesnį",
+					"instrumental": "ligotesniu",
+					"locative": "ligotesniame",
+					"vocative": "ligotesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ligotesni",
+					"genitive": "ligotesnių",
+					"dative": "ligotesniems",
+					"accusative": "ligotesnius",
+					"instrumental": "ligotesniais",
+					"locative": "ligotesniuose",
+					"vocative": "ligotesni"
+				},
+				"feminine.singular": {
+					"nominative": "ligotesnė",
+					"genitive": "ligotesnės",
+					"dative": "ligotesnei",
+					"accusative": "ligotesnę",
+					"instrumental": "ligotesne",
+					"locative": "ligotesnėje",
+					"vocative": "ligotesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ligotesnės",
+					"genitive": "ligotesnių",
+					"dative": "ligotesnėms",
+					"accusative": "ligotesnes",
+					"instrumental": "ligotesnėmis",
+					"locative": "ligotesnėse",
+					"vocative": "ligotesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ligočiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ligočiausias",
+					"genitive": "ligočiausio",
+					"dative": "ligočiausiam",
+					"accusative": "ligočiausią",
+					"instrumental": "ligočiausiu",
+					"locative": "ligočiausiame",
+					"vocative": "ligočiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ligočiausi",
+					"genitive": "ligočiausių",
+					"dative": "ligočiausiems",
+					"accusative": "ligočiausius",
+					"instrumental": "ligočiausiais",
+					"locative": "ligočiausiuose",
+					"vocative": "ligočiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ligočiausia",
+					"genitive": "ligočiausios",
+					"dative": "ligočiausiai",
+					"accusative": "ligočiausią",
+					"instrumental": "ligočiausia",
+					"locative": "ligočiausioje",
+					"vocative": "ligočiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ligočiausios",
+					"genitive": "ligočiausių",
+					"dative": "ligočiausioms",
+					"accusative": "ligočiausias",
+					"instrumental": "ligočiausiomis",
+					"locative": "ligočiausiose",
+					"vocative": "ligočiausios"
 				}
 			}
 		}

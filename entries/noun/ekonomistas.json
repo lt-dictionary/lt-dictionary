@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ekonomìstas",
 	"plain": "ekonomistas",
+	"stressedForms": [
+		"ekonomìstas"
+	],
+	"plainForms": [
+		"ekonomistas",
+		"ekonomistai",
+		"ekonomisto",
+		"ekonomistų",
+		"ekonomistui",
+		"ekonomistams",
+		"ekonomistą",
+		"ekonomistus",
+		"ekonomistu",
+		"ekonomistais",
+		"ekonomiste",
+		"ekonomistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ekonomìstais",
 					"locative": "ekonomìstuose",
 					"vocative": "ekonomìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ekonomistas",
+					"genitive": "ekonomisto",
+					"dative": "ekonomistui",
+					"accusative": "ekonomistą",
+					"instrumental": "ekonomistu",
+					"locative": "ekonomiste",
+					"vocative": "ekonomiste"
+				},
+				"plural": {
+					"nominative": "ekonomistai",
+					"genitive": "ekonomistų",
+					"dative": "ekonomistams",
+					"accusative": "ekonomistus",
+					"instrumental": "ekonomistais",
+					"locative": "ekonomistuose",
+					"vocative": "ekonomistai"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "dalìnis",
 	"plain": "dalinis",
+	"stressedForms": [
+		"dalìnis"
+	],
+	"plainForms": [
+		"dalinis",
+		"daliniai",
+		"dalinė",
+		"dalinės",
+		"dalinio",
+		"dalinių",
+		"daliniam",
+		"daliniams",
+		"dalinei",
+		"dalinėms",
+		"dalinį",
+		"dalinius",
+		"dalinę",
+		"dalines",
+		"daliniu",
+		"daliniais",
+		"daline",
+		"dalinėmis",
+		"daliniame",
+		"daliniuose",
+		"dalinėje",
+		"dalinėse",
+		"dalinysis",
+		"dalinieji",
+		"dalinioji",
+		"daliniosios",
+		"daliniojo",
+		"daliniųjų",
+		"daliniajam",
+		"daliniesiems",
+		"daliniajai",
+		"daliniosioms",
+		"dalinįjį",
+		"daliniuosius",
+		"daliniąją",
+		"daliniąsias",
+		"daliniuoju",
+		"daliniaisiais",
+		"daliniąja",
+		"daliniosiomis",
+		"daliniajame",
+		"daliniuosiuose",
+		"daliniojoje",
+		"daliniosiose",
+		"dalinesnis",
+		"dalinesni",
+		"dalinesnė",
+		"dalinesnės",
+		"dalinesnio",
+		"dalinesnių",
+		"dalinesniam",
+		"dalinesniems",
+		"dalinesnei",
+		"dalinesnėms",
+		"dalinesnį",
+		"dalinesnius",
+		"dalinesnę",
+		"dalinesnes",
+		"dalinesniu",
+		"dalinesniais",
+		"dalinesne",
+		"dalinesnėmis",
+		"dalinesniame",
+		"dalinesniuose",
+		"dalinesnėje",
+		"dalinesnėse",
+		"daliniausias",
+		"daliniausi",
+		"daliniausia",
+		"daliniausios",
+		"daliniausio",
+		"daliniausių",
+		"daliniausiam",
+		"daliniausiems",
+		"daliniausiai",
+		"daliniausioms",
+		"daliniausią",
+		"daliniausius",
+		"daliniausiu",
+		"daliniausiais",
+		"daliniausiomis",
+		"daliniausiame",
+		"daliniausiuose",
+		"daliniausioje",
+		"daliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "daliniáusiomis",
 					"locative": "daliniáusiose",
 					"vocative": "daliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dalinis",
+					"genitive": "dalinio",
+					"dative": "daliniam",
+					"accusative": "dalinį",
+					"instrumental": "daliniu",
+					"locative": "daliniame",
+					"vocative": "dalinis"
+				},
+				"masculine.plural": {
+					"nominative": "daliniai",
+					"genitive": "dalinių",
+					"dative": "daliniams",
+					"accusative": "dalinius",
+					"instrumental": "daliniais",
+					"locative": "daliniuose",
+					"vocative": "daliniai"
+				},
+				"feminine.singular": {
+					"nominative": "dalinė",
+					"genitive": "dalinės",
+					"dative": "dalinei",
+					"accusative": "dalinę",
+					"instrumental": "daline",
+					"locative": "dalinėje",
+					"vocative": "dalinė"
+				},
+				"feminine.plural": {
+					"nominative": "dalinės",
+					"genitive": "dalinių",
+					"dative": "dalinėms",
+					"accusative": "dalines",
+					"instrumental": "dalinėmis",
+					"locative": "dalinėse",
+					"vocative": "dalinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dalinysis",
+					"genitive": "daliniojo",
+					"dative": "daliniajam",
+					"accusative": "dalinįjį",
+					"instrumental": "daliniuoju",
+					"locative": "daliniajame",
+					"vocative": "dalinysis"
+				},
+				"masculine.plural": {
+					"nominative": "dalinieji",
+					"genitive": "daliniųjų",
+					"dative": "daliniesiems",
+					"accusative": "daliniuosius",
+					"instrumental": "daliniaisiais",
+					"locative": "daliniuosiuose",
+					"vocative": "dalinieji"
+				},
+				"feminine.singular": {
+					"nominative": "dalinioji",
+					"genitive": "daliniosios",
+					"dative": "daliniajai",
+					"accusative": "daliniąją",
+					"instrumental": "daliniąja",
+					"locative": "daliniojoje",
+					"vocative": "dalinioji"
+				},
+				"feminine.plural": {
+					"nominative": "daliniosios",
+					"genitive": "daliniųjų",
+					"dative": "daliniosioms",
+					"accusative": "daliniąsias",
+					"instrumental": "daliniosiomis",
+					"locative": "daliniosiose",
+					"vocative": "daliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "dalinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dalinesnis",
+					"genitive": "dalinesnio",
+					"dative": "dalinesniam",
+					"accusative": "dalinesnį",
+					"instrumental": "dalinesniu",
+					"locative": "dalinesniame",
+					"vocative": "dalinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "dalinesni",
+					"genitive": "dalinesnių",
+					"dative": "dalinesniems",
+					"accusative": "dalinesnius",
+					"instrumental": "dalinesniais",
+					"locative": "dalinesniuose",
+					"vocative": "dalinesni"
+				},
+				"feminine.singular": {
+					"nominative": "dalinesnė",
+					"genitive": "dalinesnės",
+					"dative": "dalinesnei",
+					"accusative": "dalinesnę",
+					"instrumental": "dalinesne",
+					"locative": "dalinesnėje",
+					"vocative": "dalinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "dalinesnės",
+					"genitive": "dalinesnių",
+					"dative": "dalinesnėms",
+					"accusative": "dalinesnes",
+					"instrumental": "dalinesnėmis",
+					"locative": "dalinesnėse",
+					"vocative": "dalinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "daliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "daliniausias",
+					"genitive": "daliniausio",
+					"dative": "daliniausiam",
+					"accusative": "daliniausią",
+					"instrumental": "daliniausiu",
+					"locative": "daliniausiame",
+					"vocative": "daliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "daliniausi",
+					"genitive": "daliniausių",
+					"dative": "daliniausiems",
+					"accusative": "daliniausius",
+					"instrumental": "daliniausiais",
+					"locative": "daliniausiuose",
+					"vocative": "daliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "daliniausia",
+					"genitive": "daliniausios",
+					"dative": "daliniausiai",
+					"accusative": "daliniausią",
+					"instrumental": "daliniausia",
+					"locative": "daliniausioje",
+					"vocative": "daliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "daliniausios",
+					"genitive": "daliniausių",
+					"dative": "daliniausioms",
+					"accusative": "daliniausias",
+					"instrumental": "daliniausiomis",
+					"locative": "daliniausiose",
+					"vocative": "daliniausios"
 				}
 			}
 		}

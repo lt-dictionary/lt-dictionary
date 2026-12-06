@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žẽmė",
 	"plain": "žemė",
+	"stressedForms": [
+		"žẽmė"
+	],
+	"plainForms": [
+		"žemė",
+		"žemės",
+		"žemių",
+		"žemei",
+		"žemėms",
+		"žemę",
+		"žemes",
+		"žeme",
+		"žemėmis",
+		"žemėje",
+		"žemėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "žẽmėmis",
 					"locative": "žẽmėse",
 					"vocative": "žẽmės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemė",
+					"genitive": "žemės",
+					"dative": "žemei",
+					"accusative": "žemę",
+					"instrumental": "žeme",
+					"locative": "žemėje",
+					"vocative": "žeme"
+				},
+				"plural": {
+					"nominative": "žemės",
+					"genitive": "žemių",
+					"dative": "žemėms",
+					"accusative": "žemes",
+					"instrumental": "žemėmis",
+					"locative": "žemėse",
+					"vocative": "žemės"
 				}
 			}
 		}

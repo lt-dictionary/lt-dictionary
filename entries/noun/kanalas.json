@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kanãlas",
 	"plain": "kanalas",
+	"stressedForms": [
+		"kanãlas"
+	],
+	"plainForms": [
+		"kanalas",
+		"kanalai",
+		"kanalo",
+		"kanalų",
+		"kanalui",
+		"kanalams",
+		"kanalą",
+		"kanalus",
+		"kanalu",
+		"kanalais",
+		"kanale",
+		"kanaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kanãlais",
 					"locative": "kanãluose",
 					"vocative": "kanãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kanalas",
+					"genitive": "kanalo",
+					"dative": "kanalui",
+					"accusative": "kanalą",
+					"instrumental": "kanalu",
+					"locative": "kanale",
+					"vocative": "kanale"
+				},
+				"plural": {
+					"nominative": "kanalai",
+					"genitive": "kanalų",
+					"dative": "kanalams",
+					"accusative": "kanalus",
+					"instrumental": "kanalais",
+					"locative": "kanaluose",
+					"vocative": "kanalai"
 				}
 			}
 		}

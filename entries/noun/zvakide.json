@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žvakìdė",
 	"plain": "žvakidė",
+	"stressedForms": [
+		"žvakìdė"
+	],
+	"plainForms": [
+		"žvakidė",
+		"žvakidės",
+		"žvakidžių",
+		"žvakidei",
+		"žvakidėms",
+		"žvakidę",
+		"žvakides",
+		"žvakide",
+		"žvakidėmis",
+		"žvakidėje",
+		"žvakidėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "žvakìdėmis",
 					"locative": "žvakìdėse",
 					"vocative": "žvakìdės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvakidė",
+					"genitive": "žvakidės",
+					"dative": "žvakidei",
+					"accusative": "žvakidę",
+					"instrumental": "žvakide",
+					"locative": "žvakidėje",
+					"vocative": "žvakide"
+				},
+				"plural": {
+					"nominative": "žvakidės",
+					"genitive": "žvakidžių",
+					"dative": "žvakidėms",
+					"accusative": "žvakides",
+					"instrumental": "žvakidėmis",
+					"locative": "žvakidėse",
+					"vocative": "žvakidės"
 				}
 			}
 		}

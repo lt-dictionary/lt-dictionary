@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvartètas",
 	"plain": "kvartetas",
+	"stressedForms": [
+		"kvartètas"
+	],
+	"plainForms": [
+		"kvartetas",
+		"kvartetai",
+		"kvarteto",
+		"kvartetų",
+		"kvartetui",
+		"kvartetams",
+		"kvartetą",
+		"kvartetus",
+		"kvartetu",
+		"kvartetais",
+		"kvartete",
+		"kvartetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvartètais",
 					"locative": "kvartètuose",
 					"vocative": "kvartètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvartetas",
+					"genitive": "kvarteto",
+					"dative": "kvartetui",
+					"accusative": "kvartetą",
+					"instrumental": "kvartetu",
+					"locative": "kvartete",
+					"vocative": "kvartete"
+				},
+				"plural": {
+					"nominative": "kvartetai",
+					"genitive": "kvartetų",
+					"dative": "kvartetams",
+					"accusative": "kvartetus",
+					"instrumental": "kvartetais",
+					"locative": "kvartetuose",
+					"vocative": "kvartetai"
 				}
 			}
 		}

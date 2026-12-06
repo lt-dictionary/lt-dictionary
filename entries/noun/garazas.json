@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "garãžas",
 	"plain": "garažas",
+	"stressedForms": [
+		"garãžas"
+	],
+	"plainForms": [
+		"garažas",
+		"garažai",
+		"garažo",
+		"garažų",
+		"garažui",
+		"garažams",
+		"garažą",
+		"garažus",
+		"garažu",
+		"garažais",
+		"garaže",
+		"garažuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "garãžais",
 					"locative": "garãžuose",
 					"vocative": "garãžai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "garažas",
+					"genitive": "garažo",
+					"dative": "garažui",
+					"accusative": "garažą",
+					"instrumental": "garažu",
+					"locative": "garaže",
+					"vocative": "garaže"
+				},
+				"plural": {
+					"nominative": "garažai",
+					"genitive": "garažų",
+					"dative": "garažams",
+					"accusative": "garažus",
+					"instrumental": "garažais",
+					"locative": "garažuose",
+					"vocative": "garažai"
 				}
 			}
 		}

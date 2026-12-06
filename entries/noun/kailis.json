@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "káilis",
 	"plain": "kailis",
+	"stressedForms": [
+		"káilis"
+	],
+	"plainForms": [
+		"kailis",
+		"kailiai",
+		"kailio",
+		"kailių",
+		"kailiui",
+		"kailiams",
+		"kailį",
+		"kailius",
+		"kailiu",
+		"kailiais",
+		"kailyje",
+		"kailiuose",
+		"kaili"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "káiliais",
 					"locative": "káiliuose",
 					"vocative": "káiliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kailis",
+					"genitive": "kailio",
+					"dative": "kailiui",
+					"accusative": "kailį",
+					"instrumental": "kailiu",
+					"locative": "kailyje",
+					"vocative": "kaili"
+				},
+				"plural": {
+					"nominative": "kailiai",
+					"genitive": "kailių",
+					"dative": "kailiams",
+					"accusative": "kailius",
+					"instrumental": "kailiais",
+					"locative": "kailiuose",
+					"vocative": "kailiai"
 				}
 			}
 		}

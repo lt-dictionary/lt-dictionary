@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "patvir̃tinti",
 	"plain": "patvirtinti",
+	"stressedForms": [
+		"patvir̃tinti"
+	],
+	"plainForms": [
+		"patvirtinti",
+		"patvirtinu",
+		"patvirtinau",
+		"patvirtindavau",
+		"patvirtinsiu",
+		"patvirtinčiau",
+		"patvirtini",
+		"patvirtinai",
+		"patvirtindavai",
+		"patvirtinsi",
+		"patvirtintum",
+		"patvirtintumei",
+		"patvirtina",
+		"patvirtino",
+		"patvirtindavo",
+		"patvirtins",
+		"patvirtintų",
+		"patvirtiname",
+		"patvirtinam",
+		"patvirtinome",
+		"patvirtinom",
+		"patvirtindavome",
+		"patvirtindavom",
+		"patvirtinsime",
+		"patvirtinsim",
+		"patvirtintumėme",
+		"patvirtintumėm",
+		"patvirtintume",
+		"patvirtinate",
+		"patvirtinat",
+		"patvirtinote",
+		"patvirtinot",
+		"patvirtindavote",
+		"patvirtindavot",
+		"patvirtinsite",
+		"patvirtinsit",
+		"patvirtintumėte",
+		"patvirtintumėt",
+		"patvirtink",
+		"patvirtinki",
+		"patvirtinkime",
+		"patvirtinkim",
+		"patvirtinkite",
+		"patvirtinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "patvir̃tink, patvir̃tinki",
 					"secondPlural": "patvir̃tinkite, patvir̃tinkit",
 					"firstPlural": "patvir̃tinkime, patvir̃tinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patvirtinu",
+					"secondSingular": "patvirtini",
+					"thirdSingular": "patvirtina",
+					"firstPlural": "patvirtiname, patvirtinam",
+					"secondPlural": "patvirtinate, patvirtinat",
+					"thirdPlural": "patvirtina"
+				},
+				"past": {
+					"firstSingular": "patvirtinau",
+					"secondSingular": "patvirtinai",
+					"thirdSingular": "patvirtino",
+					"firstPlural": "patvirtinome, patvirtinom",
+					"secondPlural": "patvirtinote, patvirtinot",
+					"thirdPlural": "patvirtino"
+				},
+				"pastFrequent": {
+					"firstSingular": "patvirtindavau",
+					"secondSingular": "patvirtindavai",
+					"thirdSingular": "patvirtindavo",
+					"firstPlural": "patvirtindavome, patvirtindavom",
+					"secondPlural": "patvirtindavote, patvirtindavot",
+					"thirdPlural": "patvirtindavo"
+				},
+				"future": {
+					"firstSingular": "patvirtinsiu",
+					"secondSingular": "patvirtinsi",
+					"thirdSingular": "patvirtins",
+					"firstPlural": "patvirtinsime, patvirtinsim",
+					"secondPlural": "patvirtinsite, patvirtinsit",
+					"thirdPlural": "patvirtins"
+				},
+				"conditional": {
+					"firstSingular": "patvirtinčiau",
+					"secondSingular": "patvirtintum, patvirtintumei",
+					"thirdSingular": "patvirtintų",
+					"firstPlural": "patvirtintumėme, patvirtintumėm, patvirtintume",
+					"secondPlural": "patvirtintumėte, patvirtintumėt",
+					"thirdPlural": "patvirtintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patvirtink, patvirtinki",
+					"secondPlural": "patvirtinkite, patvirtinkit",
+					"firstPlural": "patvirtinkime, patvirtinkim"
 				}
 			}
 		}

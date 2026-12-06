@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lydekà",
 	"plain": "lydeka",
+	"stressedForms": [
+		"lydekà"
+	],
+	"plainForms": [
+		"lydeka",
+		"lydekos",
+		"lydekų",
+		"lydekai",
+		"lydekoms",
+		"lydeką",
+		"lydekas",
+		"lydekomis",
+		"lydekoje",
+		"lydekose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lydekomìs",
 					"locative": "lydekosè",
 					"vocative": "lỹdekos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lydeka",
+					"genitive": "lydekos",
+					"dative": "lydekai",
+					"accusative": "lydeką",
+					"instrumental": "lydeka",
+					"locative": "lydekoje",
+					"vocative": "lydeka"
+				},
+				"plural": {
+					"nominative": "lydekos",
+					"genitive": "lydekų",
+					"dative": "lydekoms",
+					"accusative": "lydekas",
+					"instrumental": "lydekomis",
+					"locative": "lydekose",
+					"vocative": "lydekos"
 				}
 			}
 		}

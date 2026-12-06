@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "ė́glis",
 	"plain": "ėglis",
+	"stressedForms": [
+		"ė́glis"
+	],
+	"plainForms": [
+		"ėglis",
+		"ėgliai",
+		"ėglio",
+		"ėglių",
+		"ėgliui",
+		"ėgliams",
+		"ėglį",
+		"ėglius",
+		"ėgliu",
+		"ėgliais",
+		"ėglyje",
+		"ėgliuose",
+		"ėgli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "ė́gliais",
 					"locative": "ė́gliuose",
 					"vocative": "ė́gliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ėglis",
+					"genitive": "ėglio",
+					"dative": "ėgliui",
+					"accusative": "ėglį",
+					"instrumental": "ėgliu",
+					"locative": "ėglyje",
+					"vocative": "ėgli"
+				},
+				"plural": {
+					"nominative": "ėgliai",
+					"genitive": "ėglių",
+					"dative": "ėgliams",
+					"accusative": "ėglius",
+					"instrumental": "ėgliais",
+					"locative": "ėgliuose",
+					"vocative": "ėgliai"
 				}
 			}
 		}

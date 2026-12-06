@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pagražiñti",
 	"plain": "pagražinti",
+	"stressedForms": [
+		"pagražiñti"
+	],
+	"plainForms": [
+		"pagražinti",
+		"pagražinu",
+		"pagražinau",
+		"pagražindavau",
+		"pagražinsiu",
+		"pagražinčiau",
+		"pagražini",
+		"pagražinai",
+		"pagražindavai",
+		"pagražinsi",
+		"pagražintum",
+		"pagražintumei",
+		"pagražina",
+		"pagražino",
+		"pagražindavo",
+		"pagražins",
+		"pagražintų",
+		"pagražiname",
+		"pagražinam",
+		"pagražinome",
+		"pagražinom",
+		"pagražindavome",
+		"pagražindavom",
+		"pagražinsime",
+		"pagražinsim",
+		"pagražintumėme",
+		"pagražintumėm",
+		"pagražintume",
+		"pagražinate",
+		"pagražinat",
+		"pagražinote",
+		"pagražinot",
+		"pagražindavote",
+		"pagražindavot",
+		"pagražinsite",
+		"pagražinsit",
+		"pagražintumėte",
+		"pagražintumėt",
+		"pagražink",
+		"pagražinki",
+		"pagražinkime",
+		"pagražinkim",
+		"pagražinkite",
+		"pagražinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pagražiñk, pagražiñki",
 					"secondPlural": "pagražiñkite, pagražiñkit",
 					"firstPlural": "pagražiñkime, pagražiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pagražinu",
+					"secondSingular": "pagražini",
+					"thirdSingular": "pagražina",
+					"firstPlural": "pagražiname, pagražinam",
+					"secondPlural": "pagražinate, pagražinat",
+					"thirdPlural": "pagražina"
+				},
+				"past": {
+					"firstSingular": "pagražinau",
+					"secondSingular": "pagražinai",
+					"thirdSingular": "pagražino",
+					"firstPlural": "pagražinome, pagražinom",
+					"secondPlural": "pagražinote, pagražinot",
+					"thirdPlural": "pagražino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pagražindavau",
+					"secondSingular": "pagražindavai",
+					"thirdSingular": "pagražindavo",
+					"firstPlural": "pagražindavome, pagražindavom",
+					"secondPlural": "pagražindavote, pagražindavot",
+					"thirdPlural": "pagražindavo"
+				},
+				"future": {
+					"firstSingular": "pagražinsiu",
+					"secondSingular": "pagražinsi",
+					"thirdSingular": "pagražins",
+					"firstPlural": "pagražinsime, pagražinsim",
+					"secondPlural": "pagražinsite, pagražinsit",
+					"thirdPlural": "pagražins"
+				},
+				"conditional": {
+					"firstSingular": "pagražinčiau",
+					"secondSingular": "pagražintum, pagražintumei",
+					"thirdSingular": "pagražintų",
+					"firstPlural": "pagražintumėme, pagražintumėm, pagražintume",
+					"secondPlural": "pagražintumėte, pagražintumėt",
+					"thirdPlural": "pagražintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pagražink, pagražinki",
+					"secondPlural": "pagražinkite, pagražinkit",
+					"firstPlural": "pagražinkime, pagražinkim"
 				}
 			}
 		}

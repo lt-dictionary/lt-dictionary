@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trenirúoti",
 	"plain": "treniruoti",
+	"stressedForms": [
+		"trenirúoti"
+	],
+	"plainForms": [
+		"treniruoti",
+		"treniruoju",
+		"treniravau",
+		"treniruodavau",
+		"treniruosiu",
+		"treniruočiau",
+		"treniruoji",
+		"treniravai",
+		"treniruodavai",
+		"treniruosi",
+		"treniruotum",
+		"treniruotumei",
+		"treniruoja",
+		"treniravo",
+		"treniruodavo",
+		"treniruos",
+		"treniruotų",
+		"treniruojame",
+		"treniruojam",
+		"treniravome",
+		"treniravom",
+		"treniruodavome",
+		"treniruodavom",
+		"treniruosime",
+		"treniruosim",
+		"treniruotumėme",
+		"treniruotumėm",
+		"treniruotume",
+		"treniruojate",
+		"treniruojat",
+		"treniravote",
+		"treniravot",
+		"treniruodavote",
+		"treniruodavot",
+		"treniruosite",
+		"treniruosit",
+		"treniruotumėte",
+		"treniruotumėt",
+		"treniruok",
+		"treniruoki",
+		"treniruokime",
+		"treniruokim",
+		"treniruokite",
+		"treniruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trenirúok, trenirúoki",
 					"secondPlural": "trenirúokite, trenirúokit",
 					"firstPlural": "trenirúokime, trenirúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "treniruoju",
+					"secondSingular": "treniruoji",
+					"thirdSingular": "treniruoja",
+					"firstPlural": "treniruojame, treniruojam",
+					"secondPlural": "treniruojate, treniruojat",
+					"thirdPlural": "treniruoja"
+				},
+				"past": {
+					"firstSingular": "treniravau",
+					"secondSingular": "treniravai",
+					"thirdSingular": "treniravo",
+					"firstPlural": "treniravome, treniravom",
+					"secondPlural": "treniravote, treniravot",
+					"thirdPlural": "treniravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "treniruodavau",
+					"secondSingular": "treniruodavai",
+					"thirdSingular": "treniruodavo",
+					"firstPlural": "treniruodavome, treniruodavom",
+					"secondPlural": "treniruodavote, treniruodavot",
+					"thirdPlural": "treniruodavo"
+				},
+				"future": {
+					"firstSingular": "treniruosiu",
+					"secondSingular": "treniruosi",
+					"thirdSingular": "treniruos",
+					"firstPlural": "treniruosime, treniruosim",
+					"secondPlural": "treniruosite, treniruosit",
+					"thirdPlural": "treniruos"
+				},
+				"conditional": {
+					"firstSingular": "treniruočiau",
+					"secondSingular": "treniruotum, treniruotumei",
+					"thirdSingular": "treniruotų",
+					"firstPlural": "treniruotumėme, treniruotumėm, treniruotume",
+					"secondPlural": "treniruotumėte, treniruotumėt",
+					"thirdPlural": "treniruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "treniruok, treniruoki",
+					"secondPlural": "treniruokite, treniruokit",
+					"firstPlural": "treniruokime, treniruokim"
 				}
 			}
 		}

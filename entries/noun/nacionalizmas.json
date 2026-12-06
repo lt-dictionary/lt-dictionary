@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nacionalìzmas",
 	"plain": "nacionalizmas",
+	"stressedForms": [
+		"nacionalìzmas"
+	],
+	"plainForms": [
+		"nacionalizmas",
+		"nacionalizmai",
+		"nacionalizmo",
+		"nacionalizmų",
+		"nacionalizmui",
+		"nacionalizmams",
+		"nacionalizmą",
+		"nacionalizmus",
+		"nacionalizmu",
+		"nacionalizmais",
+		"nacionalizme",
+		"nacionalizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nacionalìzmais",
 					"locative": "nacionalìzmuose",
 					"vocative": "nacionalìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nacionalizmas",
+					"genitive": "nacionalizmo",
+					"dative": "nacionalizmui",
+					"accusative": "nacionalizmą",
+					"instrumental": "nacionalizmu",
+					"locative": "nacionalizme",
+					"vocative": "nacionalizme"
+				},
+				"plural": {
+					"nominative": "nacionalizmai",
+					"genitive": "nacionalizmų",
+					"dative": "nacionalizmams",
+					"accusative": "nacionalizmus",
+					"instrumental": "nacionalizmais",
+					"locative": "nacionalizmuose",
+					"vocative": "nacionalizmai"
 				}
 			}
 		}

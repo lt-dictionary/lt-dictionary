@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mir̃ksėti",
 	"plain": "mirksėti",
+	"stressedForms": [
+		"mir̃ksėti"
+	],
+	"plainForms": [
+		"mirksėti",
+		"mirksiu",
+		"mirksėjau",
+		"mirksėdavau",
+		"mirksėsiu",
+		"mirksėčiau",
+		"mirksi",
+		"mirksėjai",
+		"mirksėdavai",
+		"mirksėsi",
+		"mirksėtum",
+		"mirksėtumei",
+		"mirksėjo",
+		"mirksėdavo",
+		"mirksės",
+		"mirksėtų",
+		"mirksime",
+		"mirksim",
+		"mirksėjome",
+		"mirksėjom",
+		"mirksėdavome",
+		"mirksėdavom",
+		"mirksėsime",
+		"mirksėsim",
+		"mirksėtumėme",
+		"mirksėtumėm",
+		"mirksėtume",
+		"mirksite",
+		"mirksit",
+		"mirksėjote",
+		"mirksėjot",
+		"mirksėdavote",
+		"mirksėdavot",
+		"mirksėsite",
+		"mirksėsit",
+		"mirksėtumėte",
+		"mirksėtumėt",
+		"mirksėk",
+		"mirksėki",
+		"mirksėkime",
+		"mirksėkim",
+		"mirksėkite",
+		"mirksėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mir̃ksėk, mir̃ksėki",
 					"secondPlural": "mir̃ksėkite, mir̃ksėkit",
 					"firstPlural": "mir̃ksėkime, mir̃ksėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mirksiu",
+					"secondSingular": "mirksi",
+					"thirdSingular": "mirksi",
+					"firstPlural": "mirksime, mirksim",
+					"secondPlural": "mirksite, mirksit",
+					"thirdPlural": "mirksi"
+				},
+				"past": {
+					"firstSingular": "mirksėjau",
+					"secondSingular": "mirksėjai",
+					"thirdSingular": "mirksėjo",
+					"firstPlural": "mirksėjome, mirksėjom",
+					"secondPlural": "mirksėjote, mirksėjot",
+					"thirdPlural": "mirksėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mirksėdavau",
+					"secondSingular": "mirksėdavai",
+					"thirdSingular": "mirksėdavo",
+					"firstPlural": "mirksėdavome, mirksėdavom",
+					"secondPlural": "mirksėdavote, mirksėdavot",
+					"thirdPlural": "mirksėdavo"
+				},
+				"future": {
+					"firstSingular": "mirksėsiu",
+					"secondSingular": "mirksėsi",
+					"thirdSingular": "mirksės",
+					"firstPlural": "mirksėsime, mirksėsim",
+					"secondPlural": "mirksėsite, mirksėsit",
+					"thirdPlural": "mirksės"
+				},
+				"conditional": {
+					"firstSingular": "mirksėčiau",
+					"secondSingular": "mirksėtum, mirksėtumei",
+					"thirdSingular": "mirksėtų",
+					"firstPlural": "mirksėtumėme, mirksėtumėm, mirksėtume",
+					"secondPlural": "mirksėtumėte, mirksėtumėt",
+					"thirdPlural": "mirksėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mirksėk, mirksėki",
+					"secondPlural": "mirksėkite, mirksėkit",
+					"firstPlural": "mirksėkime, mirksėkim"
 				}
 			}
 		}

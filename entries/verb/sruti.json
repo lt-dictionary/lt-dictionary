@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "srū́ti",
 	"plain": "srūti",
+	"stressedForms": [
+		"srū́ti"
+	],
+	"plainForms": [
+		"srūti",
+		"srūvu",
+		"sruvau",
+		"srūdavau",
+		"srūsiu",
+		"srūčiau",
+		"srūvi",
+		"sruvai",
+		"srūdavai",
+		"srūsi",
+		"srūtum",
+		"srūtumei",
+		"srūva",
+		"sruvo",
+		"srūdavo",
+		"srūs",
+		"srūtų",
+		"srūvame",
+		"srūvam",
+		"sruvome",
+		"sruvom",
+		"srūdavome",
+		"srūdavom",
+		"srūsime",
+		"srūsim",
+		"srūtumėme",
+		"srūtumėm",
+		"srūtume",
+		"srūvate",
+		"srūvat",
+		"sruvote",
+		"sruvot",
+		"srūdavote",
+		"srūdavot",
+		"srūsite",
+		"srūsit",
+		"srūtumėte",
+		"srūtumėt",
+		"srūk",
+		"srūki",
+		"srūkime",
+		"srūkim",
+		"srūkite",
+		"srūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "srū́k, srū́ki",
 					"secondPlural": "srū́kite, srū́kit",
 					"firstPlural": "srū́kime, srū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "srūvu",
+					"secondSingular": "srūvi",
+					"thirdSingular": "srūva",
+					"firstPlural": "srūvame, srūvam",
+					"secondPlural": "srūvate, srūvat",
+					"thirdPlural": "srūva"
+				},
+				"past": {
+					"firstSingular": "sruvau",
+					"secondSingular": "sruvai",
+					"thirdSingular": "sruvo",
+					"firstPlural": "sruvome, sruvom",
+					"secondPlural": "sruvote, sruvot",
+					"thirdPlural": "sruvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "srūdavau",
+					"secondSingular": "srūdavai",
+					"thirdSingular": "srūdavo",
+					"firstPlural": "srūdavome, srūdavom",
+					"secondPlural": "srūdavote, srūdavot",
+					"thirdPlural": "srūdavo"
+				},
+				"future": {
+					"firstSingular": "srūsiu",
+					"secondSingular": "srūsi",
+					"thirdSingular": "srūs",
+					"firstPlural": "srūsime, srūsim",
+					"secondPlural": "srūsite, srūsit",
+					"thirdPlural": "srūs"
+				},
+				"conditional": {
+					"firstSingular": "srūčiau",
+					"secondSingular": "srūtum, srūtumei",
+					"thirdSingular": "srūtų",
+					"firstPlural": "srūtumėme, srūtumėm, srūtume",
+					"secondPlural": "srūtumėte, srūtumėt",
+					"thirdPlural": "srūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "srūk, srūki",
+					"secondPlural": "srūkite, srūkit",
+					"firstPlural": "srūkime, srūkim"
 				}
 			}
 		}

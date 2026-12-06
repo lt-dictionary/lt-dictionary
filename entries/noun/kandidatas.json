@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kandidãtas",
 	"plain": "kandidatas",
+	"stressedForms": [
+		"kandidãtas"
+	],
+	"plainForms": [
+		"kandidatas",
+		"kandidatai",
+		"kandidato",
+		"kandidatų",
+		"kandidatui",
+		"kandidatams",
+		"kandidatą",
+		"kandidatus",
+		"kandidatu",
+		"kandidatais",
+		"kandidate",
+		"kandidatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kandidãtais",
 					"locative": "kandidãtuose",
 					"vocative": "kandidãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kandidatas",
+					"genitive": "kandidato",
+					"dative": "kandidatui",
+					"accusative": "kandidatą",
+					"instrumental": "kandidatu",
+					"locative": "kandidate",
+					"vocative": "kandidate"
+				},
+				"plural": {
+					"nominative": "kandidatai",
+					"genitive": "kandidatų",
+					"dative": "kandidatams",
+					"accusative": "kandidatus",
+					"instrumental": "kandidatais",
+					"locative": "kandidatuose",
+					"vocative": "kandidatai"
 				}
 			}
 		}

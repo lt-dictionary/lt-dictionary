@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lìpdyti",
 	"plain": "lipdyti",
+	"stressedForms": [
+		"lìpdyti"
+	],
+	"plainForms": [
+		"lipdyti",
+		"lipdau",
+		"lipdžiau",
+		"lipdydavau",
+		"lipdysiu",
+		"lipdyčiau",
+		"lipdai",
+		"lipdei",
+		"lipdydavai",
+		"lipdysi",
+		"lipdytum",
+		"lipdytumei",
+		"lipdo",
+		"lipdė",
+		"lipdydavo",
+		"lipdys",
+		"lipdytų",
+		"lipdome",
+		"lipdom",
+		"lipdėme",
+		"lipdėm",
+		"lipdydavome",
+		"lipdydavom",
+		"lipdysime",
+		"lipdysim",
+		"lipdytumėme",
+		"lipdytumėm",
+		"lipdytume",
+		"lipdote",
+		"lipdot",
+		"lipdėte",
+		"lipdėt",
+		"lipdydavote",
+		"lipdydavot",
+		"lipdysite",
+		"lipdysit",
+		"lipdytumėte",
+		"lipdytumėt",
+		"lipdyk",
+		"lipdyki",
+		"lipdykime",
+		"lipdykim",
+		"lipdykite",
+		"lipdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lìpdyk, lìpdyki",
 					"secondPlural": "lìpdykite, lìpdykit",
 					"firstPlural": "lìpdykime, lìpdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lipdau",
+					"secondSingular": "lipdai",
+					"thirdSingular": "lipdo",
+					"firstPlural": "lipdome, lipdom",
+					"secondPlural": "lipdote, lipdot",
+					"thirdPlural": "lipdo"
+				},
+				"past": {
+					"firstSingular": "lipdžiau",
+					"secondSingular": "lipdei",
+					"thirdSingular": "lipdė",
+					"firstPlural": "lipdėme, lipdėm",
+					"secondPlural": "lipdėte, lipdėt",
+					"thirdPlural": "lipdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "lipdydavau",
+					"secondSingular": "lipdydavai",
+					"thirdSingular": "lipdydavo",
+					"firstPlural": "lipdydavome, lipdydavom",
+					"secondPlural": "lipdydavote, lipdydavot",
+					"thirdPlural": "lipdydavo"
+				},
+				"future": {
+					"firstSingular": "lipdysiu",
+					"secondSingular": "lipdysi",
+					"thirdSingular": "lipdys",
+					"firstPlural": "lipdysime, lipdysim",
+					"secondPlural": "lipdysite, lipdysit",
+					"thirdPlural": "lipdys"
+				},
+				"conditional": {
+					"firstSingular": "lipdyčiau",
+					"secondSingular": "lipdytum, lipdytumei",
+					"thirdSingular": "lipdytų",
+					"firstPlural": "lipdytumėme, lipdytumėm, lipdytume",
+					"secondPlural": "lipdytumėte, lipdytumėt",
+					"thirdPlural": "lipdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lipdyk, lipdyki",
+					"secondPlural": "lipdykite, lipdykit",
+					"firstPlural": "lipdykime, lipdykim"
 				}
 			}
 		}

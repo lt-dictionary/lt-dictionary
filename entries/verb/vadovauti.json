@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vadováuti",
 	"plain": "vadovauti",
+	"stressedForms": [
+		"vadováuti"
+	],
+	"plainForms": [
+		"vadovauti",
+		"vadovauju",
+		"vadovavau",
+		"vadovaudavau",
+		"vadovausiu",
+		"vadovaučiau",
+		"vadovauji",
+		"vadovavai",
+		"vadovaudavai",
+		"vadovausi",
+		"vadovautum",
+		"vadovautumei",
+		"vadovauja",
+		"vadovavo",
+		"vadovaudavo",
+		"vadovaus",
+		"vadovautų",
+		"vadovaujame",
+		"vadovaujam",
+		"vadovavome",
+		"vadovavom",
+		"vadovaudavome",
+		"vadovaudavom",
+		"vadovausime",
+		"vadovausim",
+		"vadovautumėme",
+		"vadovautumėm",
+		"vadovautume",
+		"vadovaujate",
+		"vadovaujat",
+		"vadovavote",
+		"vadovavot",
+		"vadovaudavote",
+		"vadovaudavot",
+		"vadovausite",
+		"vadovausit",
+		"vadovautumėte",
+		"vadovautumėt",
+		"vadovauk",
+		"vadovauki",
+		"vadovaukime",
+		"vadovaukim",
+		"vadovaukite",
+		"vadovaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vadováuk, vadováuki",
 					"secondPlural": "vadováukite, vadováukit",
 					"firstPlural": "vadováukime, vadováukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vadovauju",
+					"secondSingular": "vadovauji",
+					"thirdSingular": "vadovauja",
+					"firstPlural": "vadovaujame, vadovaujam",
+					"secondPlural": "vadovaujate, vadovaujat",
+					"thirdPlural": "vadovauja"
+				},
+				"past": {
+					"firstSingular": "vadovavau",
+					"secondSingular": "vadovavai",
+					"thirdSingular": "vadovavo",
+					"firstPlural": "vadovavome, vadovavom",
+					"secondPlural": "vadovavote, vadovavot",
+					"thirdPlural": "vadovavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vadovaudavau",
+					"secondSingular": "vadovaudavai",
+					"thirdSingular": "vadovaudavo",
+					"firstPlural": "vadovaudavome, vadovaudavom",
+					"secondPlural": "vadovaudavote, vadovaudavot",
+					"thirdPlural": "vadovaudavo"
+				},
+				"future": {
+					"firstSingular": "vadovausiu",
+					"secondSingular": "vadovausi",
+					"thirdSingular": "vadovaus",
+					"firstPlural": "vadovausime, vadovausim",
+					"secondPlural": "vadovausite, vadovausit",
+					"thirdPlural": "vadovaus"
+				},
+				"conditional": {
+					"firstSingular": "vadovaučiau",
+					"secondSingular": "vadovautum, vadovautumei",
+					"thirdSingular": "vadovautų",
+					"firstPlural": "vadovautumėme, vadovautumėm, vadovautume",
+					"secondPlural": "vadovautumėte, vadovautumėt",
+					"thirdPlural": "vadovautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vadovauk, vadovauki",
+					"secondPlural": "vadovaukite, vadovaukit",
+					"firstPlural": "vadovaukime, vadovaukim"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "diẽviškas",
 	"plain": "dieviškas",
+	"stressedForms": [
+		"diẽviškas"
+	],
+	"plainForms": [
+		"dieviškas",
+		"dieviški",
+		"dieviška",
+		"dieviškos",
+		"dieviško",
+		"dieviškų",
+		"dieviškam",
+		"dieviškiems",
+		"dieviškai",
+		"dieviškoms",
+		"dievišką",
+		"dieviškus",
+		"dievišku",
+		"dieviškais",
+		"dieviškomis",
+		"dieviškame",
+		"dieviškuose",
+		"dieviškoje",
+		"dieviškose",
+		"dieviškasis",
+		"dieviškieji",
+		"dieviškoji",
+		"dieviškosios",
+		"dieviškojo",
+		"dieviškųjų",
+		"dieviškajam",
+		"dieviškiesiems",
+		"dieviškajai",
+		"dieviškosioms",
+		"dieviškąjį",
+		"dieviškuosius",
+		"dieviškąją",
+		"dieviškąsias",
+		"dieviškuoju",
+		"dieviškaisiais",
+		"dieviškąja",
+		"dieviškosiomis",
+		"dieviškajame",
+		"dieviškuosiuose",
+		"dieviškojoje",
+		"dieviškosiose",
+		"dieviškesnis",
+		"dieviškesni",
+		"dieviškesnė",
+		"dieviškesnės",
+		"dieviškesnio",
+		"dieviškesnių",
+		"dieviškesniam",
+		"dieviškesniems",
+		"dieviškesnei",
+		"dieviškesnėms",
+		"dieviškesnį",
+		"dieviškesnius",
+		"dieviškesnę",
+		"dieviškesnes",
+		"dieviškesniu",
+		"dieviškesniais",
+		"dieviškesne",
+		"dieviškesnėmis",
+		"dieviškesniame",
+		"dieviškesniuose",
+		"dieviškesnėje",
+		"dieviškesnėse",
+		"dieviškiausias",
+		"dieviškiausi",
+		"dieviškiausia",
+		"dieviškiausios",
+		"dieviškiausio",
+		"dieviškiausių",
+		"dieviškiausiam",
+		"dieviškiausiems",
+		"dieviškiausiai",
+		"dieviškiausioms",
+		"dieviškiausią",
+		"dieviškiausius",
+		"dieviškiausiu",
+		"dieviškiausiais",
+		"dieviškiausiomis",
+		"dieviškiausiame",
+		"dieviškiausiuose",
+		"dieviškiausioje",
+		"dieviškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "dieviškiáusiomis",
 					"locative": "dieviškiáusiose",
 					"vocative": "dieviškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dieviškas",
+					"genitive": "dieviško",
+					"dative": "dieviškam",
+					"accusative": "dievišką",
+					"instrumental": "dievišku",
+					"locative": "dieviškame",
+					"vocative": "dieviškas"
+				},
+				"masculine.plural": {
+					"nominative": "dieviški",
+					"genitive": "dieviškų",
+					"dative": "dieviškiems",
+					"accusative": "dieviškus",
+					"instrumental": "dieviškais",
+					"locative": "dieviškuose",
+					"vocative": "dieviški"
+				},
+				"feminine.singular": {
+					"nominative": "dieviška",
+					"genitive": "dieviškos",
+					"dative": "dieviškai",
+					"accusative": "dievišką",
+					"instrumental": "dieviška",
+					"locative": "dieviškoje",
+					"vocative": "dieviška"
+				},
+				"feminine.plural": {
+					"nominative": "dieviškos",
+					"genitive": "dieviškų",
+					"dative": "dieviškoms",
+					"accusative": "dieviškas",
+					"instrumental": "dieviškomis",
+					"locative": "dieviškose",
+					"vocative": "dieviškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dieviškasis",
+					"genitive": "dieviškojo",
+					"dative": "dieviškajam",
+					"accusative": "dieviškąjį",
+					"instrumental": "dieviškuoju",
+					"locative": "dieviškajame",
+					"vocative": "dieviškasis"
+				},
+				"masculine.plural": {
+					"nominative": "dieviškieji",
+					"genitive": "dieviškųjų",
+					"dative": "dieviškiesiems",
+					"accusative": "dieviškuosius",
+					"instrumental": "dieviškaisiais",
+					"locative": "dieviškuosiuose",
+					"vocative": "dieviškieji"
+				},
+				"feminine.singular": {
+					"nominative": "dieviškoji",
+					"genitive": "dieviškosios",
+					"dative": "dieviškajai",
+					"accusative": "dieviškąją",
+					"instrumental": "dieviškąja",
+					"locative": "dieviškojoje",
+					"vocative": "dieviškoji"
+				},
+				"feminine.plural": {
+					"nominative": "dieviškosios",
+					"genitive": "dieviškųjų",
+					"dative": "dieviškosioms",
+					"accusative": "dieviškąsias",
+					"instrumental": "dieviškosiomis",
+					"locative": "dieviškosiose",
+					"vocative": "dieviškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "dieviškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dieviškesnis",
+					"genitive": "dieviškesnio",
+					"dative": "dieviškesniam",
+					"accusative": "dieviškesnį",
+					"instrumental": "dieviškesniu",
+					"locative": "dieviškesniame",
+					"vocative": "dieviškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "dieviškesni",
+					"genitive": "dieviškesnių",
+					"dative": "dieviškesniems",
+					"accusative": "dieviškesnius",
+					"instrumental": "dieviškesniais",
+					"locative": "dieviškesniuose",
+					"vocative": "dieviškesni"
+				},
+				"feminine.singular": {
+					"nominative": "dieviškesnė",
+					"genitive": "dieviškesnės",
+					"dative": "dieviškesnei",
+					"accusative": "dieviškesnę",
+					"instrumental": "dieviškesne",
+					"locative": "dieviškesnėje",
+					"vocative": "dieviškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "dieviškesnės",
+					"genitive": "dieviškesnių",
+					"dative": "dieviškesnėms",
+					"accusative": "dieviškesnes",
+					"instrumental": "dieviškesnėmis",
+					"locative": "dieviškesnėse",
+					"vocative": "dieviškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "dieviškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dieviškiausias",
+					"genitive": "dieviškiausio",
+					"dative": "dieviškiausiam",
+					"accusative": "dieviškiausią",
+					"instrumental": "dieviškiausiu",
+					"locative": "dieviškiausiame",
+					"vocative": "dieviškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "dieviškiausi",
+					"genitive": "dieviškiausių",
+					"dative": "dieviškiausiems",
+					"accusative": "dieviškiausius",
+					"instrumental": "dieviškiausiais",
+					"locative": "dieviškiausiuose",
+					"vocative": "dieviškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "dieviškiausia",
+					"genitive": "dieviškiausios",
+					"dative": "dieviškiausiai",
+					"accusative": "dieviškiausią",
+					"instrumental": "dieviškiausia",
+					"locative": "dieviškiausioje",
+					"vocative": "dieviškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "dieviškiausios",
+					"genitive": "dieviškiausių",
+					"dative": "dieviškiausioms",
+					"accusative": "dieviškiausias",
+					"instrumental": "dieviškiausiomis",
+					"locative": "dieviškiausiose",
+					"vocative": "dieviškiausios"
 				}
 			}
 		}

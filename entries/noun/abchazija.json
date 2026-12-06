@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Abchãzija",
 	"plain": "Abchazija",
+	"stressedForms": [
+		"Abchãzija"
+	],
+	"plainForms": [
+		"Abchazija",
+		"Abchazijos",
+		"Abchazijų",
+		"Abchazijai",
+		"Abchazijoms",
+		"Abchaziją",
+		"Abchazijas",
+		"Abchazijomis",
+		"Abchazijoje",
+		"Abchazijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Abchãzijomis",
 					"locative": "Abchãzijose",
 					"vocative": "Abchãzijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Abchazija",
+					"genitive": "Abchazijos",
+					"dative": "Abchazijai",
+					"accusative": "Abchaziją",
+					"instrumental": "Abchazija",
+					"locative": "Abchazijoje",
+					"vocative": "Abchazija"
+				},
+				"plural": {
+					"nominative": "Abchazijos",
+					"genitive": "Abchazijų",
+					"dative": "Abchazijoms",
+					"accusative": "Abchazijas",
+					"instrumental": "Abchazijomis",
+					"locative": "Abchazijose",
+					"vocative": "Abchazijos"
 				}
 			}
 		}

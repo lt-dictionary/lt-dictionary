@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mỹžti",
 	"plain": "myžti",
+	"stressedForms": [
+		"mỹžti"
+	],
+	"plainForms": [
+		"myžti",
+		"myžiu",
+		"myžiau",
+		"myždavau",
+		"myšiu",
+		"myžčiau",
+		"myži",
+		"myžei",
+		"myždavai",
+		"myši",
+		"myžtum",
+		"myžtumei",
+		"myžia",
+		"myžė",
+		"myždavo",
+		"myš",
+		"myžtų",
+		"myžiame",
+		"myžiam",
+		"myžėme",
+		"myžėm",
+		"myždavome",
+		"myždavom",
+		"myšime",
+		"myšim",
+		"myžtumėme",
+		"myžtumėm",
+		"myžtume",
+		"myžiate",
+		"myžiat",
+		"myžėte",
+		"myžėt",
+		"myždavote",
+		"myždavot",
+		"myšite",
+		"myšit",
+		"myžtumėte",
+		"myžtumėt",
+		"myžk",
+		"myžki",
+		"myžkime",
+		"myžkim",
+		"myžkite",
+		"myžkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mỹžk, mỹžki",
 					"secondPlural": "mỹžkite, mỹžkit",
 					"firstPlural": "mỹžkime, mỹžkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "myžiu",
+					"secondSingular": "myži",
+					"thirdSingular": "myžia",
+					"firstPlural": "myžiame, myžiam",
+					"secondPlural": "myžiate, myžiat",
+					"thirdPlural": "myžia"
+				},
+				"past": {
+					"firstSingular": "myžiau",
+					"secondSingular": "myžei",
+					"thirdSingular": "myžė",
+					"firstPlural": "myžėme, myžėm",
+					"secondPlural": "myžėte, myžėt",
+					"thirdPlural": "myžė"
+				},
+				"pastFrequent": {
+					"firstSingular": "myždavau",
+					"secondSingular": "myždavai",
+					"thirdSingular": "myždavo",
+					"firstPlural": "myždavome, myždavom",
+					"secondPlural": "myždavote, myždavot",
+					"thirdPlural": "myždavo"
+				},
+				"future": {
+					"firstSingular": "myšiu",
+					"secondSingular": "myši",
+					"thirdSingular": "myš",
+					"firstPlural": "myšime, myšim",
+					"secondPlural": "myšite, myšit",
+					"thirdPlural": "myš"
+				},
+				"conditional": {
+					"firstSingular": "myžčiau",
+					"secondSingular": "myžtum, myžtumei",
+					"thirdSingular": "myžtų",
+					"firstPlural": "myžtumėme, myžtumėm, myžtume",
+					"secondPlural": "myžtumėte, myžtumėt",
+					"thirdPlural": "myžtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "myžk, myžki",
+					"secondPlural": "myžkite, myžkit",
+					"firstPlural": "myžkime, myžkim"
 				}
 			}
 		}

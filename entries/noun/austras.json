@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áustras",
 	"plain": "austras",
+	"stressedForms": [
+		"áustras"
+	],
+	"plainForms": [
+		"austras",
+		"austrai",
+		"austro",
+		"austrų",
+		"austrui",
+		"austrams",
+		"austrą",
+		"austrus",
+		"austru",
+		"austrais",
+		"austre",
+		"austruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "áustrais",
 					"locative": "áustruose",
 					"vocative": "áustrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "austras",
+					"genitive": "austro",
+					"dative": "austrui",
+					"accusative": "austrą",
+					"instrumental": "austru",
+					"locative": "austre",
+					"vocative": "austre"
+				},
+				"plural": {
+					"nominative": "austrai",
+					"genitive": "austrų",
+					"dative": "austrams",
+					"accusative": "austrus",
+					"instrumental": "austrais",
+					"locative": "austruose",
+					"vocative": "austrai"
 				}
 			}
 		}

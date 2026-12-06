@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "atlýginimas",
 	"plain": "atlyginimas",
+	"stressedForms": [
+		"atlýginimas"
+	],
+	"plainForms": [
+		"atlyginimas",
+		"atlyginimai",
+		"atlyginimo",
+		"atlyginimų",
+		"atlyginimui",
+		"atlyginimams",
+		"atlyginimą",
+		"atlyginimus",
+		"atlyginimu",
+		"atlyginimais",
+		"atlyginime",
+		"atlyginimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atlýginimais",
 					"locative": "atlýginimuose",
 					"vocative": "atlýginimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atlyginimas",
+					"genitive": "atlyginimo",
+					"dative": "atlyginimui",
+					"accusative": "atlyginimą",
+					"instrumental": "atlyginimu",
+					"locative": "atlyginime",
+					"vocative": "atlyginime"
+				},
+				"plural": {
+					"nominative": "atlyginimai",
+					"genitive": "atlyginimų",
+					"dative": "atlyginimams",
+					"accusative": "atlyginimus",
+					"instrumental": "atlyginimais",
+					"locative": "atlyginimuose",
+					"vocative": "atlyginimai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "alegòrija",
 	"plain": "alegorija",
+	"stressedForms": [
+		"alegòrija"
+	],
+	"plainForms": [
+		"alegorija",
+		"alegorijos",
+		"alegorijų",
+		"alegorijai",
+		"alegorijoms",
+		"alegoriją",
+		"alegorijas",
+		"alegorijomis",
+		"alegorijoje",
+		"alegorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "alegòrijomis",
 					"locative": "alegòrijose",
 					"vocative": "alegòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "alegorija",
+					"genitive": "alegorijos",
+					"dative": "alegorijai",
+					"accusative": "alegoriją",
+					"instrumental": "alegorija",
+					"locative": "alegorijoje",
+					"vocative": "alegorija"
+				},
+				"plural": {
+					"nominative": "alegorijos",
+					"genitive": "alegorijų",
+					"dative": "alegorijoms",
+					"accusative": "alegorijas",
+					"instrumental": "alegorijomis",
+					"locative": "alegorijose",
+					"vocative": "alegorijos"
 				}
 			}
 		}

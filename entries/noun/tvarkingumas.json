@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tvarkingùmas",
 	"plain": "tvarkingumas",
+	"stressedForms": [
+		"tvarkingùmas"
+	],
+	"plainForms": [
+		"tvarkingumas",
+		"tvarkingumai",
+		"tvarkingumo",
+		"tvarkingumų",
+		"tvarkingumui",
+		"tvarkingumams",
+		"tvarkingumą",
+		"tvarkingumus",
+		"tvarkingumu",
+		"tvarkingumais",
+		"tvarkingume",
+		"tvarkingumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tvarkingùmais",
 					"locative": "tvarkingùmuose",
 					"vocative": "tvarkingùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tvarkingumas",
+					"genitive": "tvarkingumo",
+					"dative": "tvarkingumui",
+					"accusative": "tvarkingumą",
+					"instrumental": "tvarkingumu",
+					"locative": "tvarkingume",
+					"vocative": "tvarkingume"
+				},
+				"plural": {
+					"nominative": "tvarkingumai",
+					"genitive": "tvarkingumų",
+					"dative": "tvarkingumams",
+					"accusative": "tvarkingumus",
+					"instrumental": "tvarkingumais",
+					"locative": "tvarkingumuose",
+					"vocative": "tvarkingumai"
 				}
 			}
 		}

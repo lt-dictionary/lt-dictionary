@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áuksas",
 	"plain": "auksas",
+	"stressedForms": [
+		"áuksas"
+	],
+	"plainForms": [
+		"auksas",
+		"auksai",
+		"aukso",
+		"auksų",
+		"auksui",
+		"auksams",
+		"auksą",
+		"auksus",
+		"auksu",
+		"auksais",
+		"aukse",
+		"auksuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "auksaĩs",
 					"locative": "auksuosè",
 					"vocative": "auksaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "auksas",
+					"genitive": "aukso",
+					"dative": "auksui",
+					"accusative": "auksą",
+					"instrumental": "auksu",
+					"locative": "aukse",
+					"vocative": "aukse"
+				},
+				"plural": {
+					"nominative": "auksai",
+					"genitive": "auksų",
+					"dative": "auksams",
+					"accusative": "auksus",
+					"instrumental": "auksais",
+					"locative": "auksuose",
+					"vocative": "auksai"
 				}
 			}
 		}

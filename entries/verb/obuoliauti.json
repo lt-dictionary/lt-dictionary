@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "obuoliáuti",
 	"plain": "obuoliauti",
+	"stressedForms": [
+		"obuoliáuti"
+	],
+	"plainForms": [
+		"obuoliauti",
+		"obuoliauju",
+		"obuoliavau",
+		"obuoliaudavau",
+		"obuoliausiu",
+		"obuoliaučiau",
+		"obuoliauji",
+		"obuoliavai",
+		"obuoliaudavai",
+		"obuoliausi",
+		"obuoliautum",
+		"obuoliautumei",
+		"obuoliauja",
+		"obuoliavo",
+		"obuoliaudavo",
+		"obuoliaus",
+		"obuoliautų",
+		"obuoliaujame",
+		"obuoliaujam",
+		"obuoliavome",
+		"obuoliavom",
+		"obuoliaudavome",
+		"obuoliaudavom",
+		"obuoliausime",
+		"obuoliausim",
+		"obuoliautumėme",
+		"obuoliautumėm",
+		"obuoliautume",
+		"obuoliaujate",
+		"obuoliaujat",
+		"obuoliavote",
+		"obuoliavot",
+		"obuoliaudavote",
+		"obuoliaudavot",
+		"obuoliausite",
+		"obuoliausit",
+		"obuoliautumėte",
+		"obuoliautumėt",
+		"obuoliauk",
+		"obuoliauki",
+		"obuoliaukime",
+		"obuoliaukim",
+		"obuoliaukite",
+		"obuoliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "obuoliáuk, obuoliáuki",
 					"secondPlural": "obuoliáukite, obuoliáukit",
 					"firstPlural": "obuoliáukime, obuoliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "obuoliauju",
+					"secondSingular": "obuoliauji",
+					"thirdSingular": "obuoliauja",
+					"firstPlural": "obuoliaujame, obuoliaujam",
+					"secondPlural": "obuoliaujate, obuoliaujat",
+					"thirdPlural": "obuoliauja"
+				},
+				"past": {
+					"firstSingular": "obuoliavau",
+					"secondSingular": "obuoliavai",
+					"thirdSingular": "obuoliavo",
+					"firstPlural": "obuoliavome, obuoliavom",
+					"secondPlural": "obuoliavote, obuoliavot",
+					"thirdPlural": "obuoliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "obuoliaudavau",
+					"secondSingular": "obuoliaudavai",
+					"thirdSingular": "obuoliaudavo",
+					"firstPlural": "obuoliaudavome, obuoliaudavom",
+					"secondPlural": "obuoliaudavote, obuoliaudavot",
+					"thirdPlural": "obuoliaudavo"
+				},
+				"future": {
+					"firstSingular": "obuoliausiu",
+					"secondSingular": "obuoliausi",
+					"thirdSingular": "obuoliaus",
+					"firstPlural": "obuoliausime, obuoliausim",
+					"secondPlural": "obuoliausite, obuoliausit",
+					"thirdPlural": "obuoliaus"
+				},
+				"conditional": {
+					"firstSingular": "obuoliaučiau",
+					"secondSingular": "obuoliautum, obuoliautumei",
+					"thirdSingular": "obuoliautų",
+					"firstPlural": "obuoliautumėme, obuoliautumėm, obuoliautume",
+					"secondPlural": "obuoliautumėte, obuoliautumėt",
+					"thirdPlural": "obuoliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "obuoliauk, obuoliauki",
+					"secondPlural": "obuoliaukite, obuoliaukit",
+					"firstPlural": "obuoliaukime, obuoliaukim"
 				}
 			}
 		}

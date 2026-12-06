@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pražū́ti",
 	"plain": "pražūti",
+	"stressedForms": [
+		"pražū́ti"
+	],
+	"plainForms": [
+		"pražūti",
+		"pražūvu",
+		"pražuvau",
+		"pražūdavau",
+		"pražūsiu",
+		"pražūčiau",
+		"pražūvi",
+		"pražuvai",
+		"pražūdavai",
+		"pražūsi",
+		"pražūtum",
+		"pražūtumei",
+		"pražūva",
+		"pražuvo",
+		"pražūdavo",
+		"pražūs",
+		"pražūtų",
+		"pražūvame",
+		"pražūvam",
+		"pražuvome",
+		"pražuvom",
+		"pražūdavome",
+		"pražūdavom",
+		"pražūsime",
+		"pražūsim",
+		"pražūtumėme",
+		"pražūtumėm",
+		"pražūtume",
+		"pražūvate",
+		"pražūvat",
+		"pražuvote",
+		"pražuvot",
+		"pražūdavote",
+		"pražūdavot",
+		"pražūsite",
+		"pražūsit",
+		"pražūtumėte",
+		"pražūtumėt",
+		"pražūk",
+		"pražūki",
+		"pražūkime",
+		"pražūkim",
+		"pražūkite",
+		"pražūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pražū́k, pražū́ki",
 					"secondPlural": "pražū́kite, pražū́kit",
 					"firstPlural": "pražū́kime, pražū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pražūvu",
+					"secondSingular": "pražūvi",
+					"thirdSingular": "pražūva",
+					"firstPlural": "pražūvame, pražūvam",
+					"secondPlural": "pražūvate, pražūvat",
+					"thirdPlural": "pražūva"
+				},
+				"past": {
+					"firstSingular": "pražuvau",
+					"secondSingular": "pražuvai",
+					"thirdSingular": "pražuvo",
+					"firstPlural": "pražuvome, pražuvom",
+					"secondPlural": "pražuvote, pražuvot",
+					"thirdPlural": "pražuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pražūdavau",
+					"secondSingular": "pražūdavai",
+					"thirdSingular": "pražūdavo",
+					"firstPlural": "pražūdavome, pražūdavom",
+					"secondPlural": "pražūdavote, pražūdavot",
+					"thirdPlural": "pražūdavo"
+				},
+				"future": {
+					"firstSingular": "pražūsiu",
+					"secondSingular": "pražūsi",
+					"thirdSingular": "pražūs",
+					"firstPlural": "pražūsime, pražūsim",
+					"secondPlural": "pražūsite, pražūsit",
+					"thirdPlural": "pražūs"
+				},
+				"conditional": {
+					"firstSingular": "pražūčiau",
+					"secondSingular": "pražūtum, pražūtumei",
+					"thirdSingular": "pražūtų",
+					"firstPlural": "pražūtumėme, pražūtumėm, pražūtume",
+					"secondPlural": "pražūtumėte, pražūtumėt",
+					"thirdPlural": "pražūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pražūk, pražūki",
+					"secondPlural": "pražūkite, pražūkit",
+					"firstPlural": "pražūkime, pražūkim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ekipà",
 	"plain": "ekipa",
+	"stressedForms": [
+		"ekipà"
+	],
+	"plainForms": [
+		"ekipa",
+		"ekipos",
+		"ekipų",
+		"ekipai",
+		"ekipoms",
+		"ekipą",
+		"ekipas",
+		"ekipomis",
+		"ekipoje",
+		"ekipose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ekìpomis",
 					"locative": "ekìpose",
 					"vocative": "ekìpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ekipa",
+					"genitive": "ekipos",
+					"dative": "ekipai",
+					"accusative": "ekipą",
+					"instrumental": "ekipa",
+					"locative": "ekipoje",
+					"vocative": "ekipa"
+				},
+				"plural": {
+					"nominative": "ekipos",
+					"genitive": "ekipų",
+					"dative": "ekipoms",
+					"accusative": "ekipas",
+					"instrumental": "ekipomis",
+					"locative": "ekipose",
+					"vocative": "ekipos"
 				}
 			}
 		}

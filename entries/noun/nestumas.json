@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nėštùmas",
 	"plain": "nėštumas",
+	"stressedForms": [
+		"nėštùmas"
+	],
+	"plainForms": [
+		"nėštumas",
+		"nėštumai",
+		"nėštumo",
+		"nėštumų",
+		"nėštumui",
+		"nėštumams",
+		"nėštumą",
+		"nėštumus",
+		"nėštumu",
+		"nėštumais",
+		"nėštume",
+		"nėštumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nėštùmais",
 					"locative": "nėštùmuose",
 					"vocative": "nėštùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nėštumas",
+					"genitive": "nėštumo",
+					"dative": "nėštumui",
+					"accusative": "nėštumą",
+					"instrumental": "nėštumu",
+					"locative": "nėštume",
+					"vocative": "nėštume"
+				},
+				"plural": {
+					"nominative": "nėštumai",
+					"genitive": "nėštumų",
+					"dative": "nėštumams",
+					"accusative": "nėštumus",
+					"instrumental": "nėštumais",
+					"locative": "nėštumuose",
+					"vocative": "nėštumai"
 				}
 			}
 		}

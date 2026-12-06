@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasidúoti",
 	"plain": "pasiduoti",
+	"stressedForms": [
+		"pasidúoti"
+	],
+	"plainForms": [
+		"pasiduoti",
+		"pasiduodu",
+		"pasidaviau",
+		"pasiduodavau",
+		"pasiduosiu",
+		"pasiduočiau",
+		"pasiduodi",
+		"pasidavei",
+		"pasiduodavai",
+		"pasiduosi",
+		"pasiduotum",
+		"pasiduotumei",
+		"pasiduoda",
+		"pasidavė",
+		"pasiduodavo",
+		"pasiduos",
+		"pasiduotų",
+		"pasiduodame",
+		"pasiduodam",
+		"pasidavėme",
+		"pasidavėm",
+		"pasiduodavome",
+		"pasiduodavom",
+		"pasiduosime",
+		"pasiduosim",
+		"pasiduotumėme",
+		"pasiduotumėm",
+		"pasiduotume",
+		"pasiduodate",
+		"pasiduodat",
+		"pasidavėte",
+		"pasidavėt",
+		"pasiduodavote",
+		"pasiduodavot",
+		"pasiduosite",
+		"pasiduosit",
+		"pasiduotumėte",
+		"pasiduotumėt",
+		"pasiduok",
+		"pasiduoki",
+		"pasiduokime",
+		"pasiduokim",
+		"pasiduokite",
+		"pasiduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasidúok, pasidúoki",
 					"secondPlural": "pasidúokite, pasidúokit",
 					"firstPlural": "pasidúokime, pasidúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasiduodu",
+					"secondSingular": "pasiduodi",
+					"thirdSingular": "pasiduoda",
+					"firstPlural": "pasiduodame, pasiduodam",
+					"secondPlural": "pasiduodate, pasiduodat",
+					"thirdPlural": "pasiduoda"
+				},
+				"past": {
+					"firstSingular": "pasidaviau",
+					"secondSingular": "pasidavei",
+					"thirdSingular": "pasidavė",
+					"firstPlural": "pasidavėme, pasidavėm",
+					"secondPlural": "pasidavėte, pasidavėt",
+					"thirdPlural": "pasidavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasiduodavau",
+					"secondSingular": "pasiduodavai",
+					"thirdSingular": "pasiduodavo",
+					"firstPlural": "pasiduodavome, pasiduodavom",
+					"secondPlural": "pasiduodavote, pasiduodavot",
+					"thirdPlural": "pasiduodavo"
+				},
+				"future": {
+					"firstSingular": "pasiduosiu",
+					"secondSingular": "pasiduosi",
+					"thirdSingular": "pasiduos",
+					"firstPlural": "pasiduosime, pasiduosim",
+					"secondPlural": "pasiduosite, pasiduosit",
+					"thirdPlural": "pasiduos"
+				},
+				"conditional": {
+					"firstSingular": "pasiduočiau",
+					"secondSingular": "pasiduotum, pasiduotumei",
+					"thirdSingular": "pasiduotų",
+					"firstPlural": "pasiduotumėme, pasiduotumėm, pasiduotume",
+					"secondPlural": "pasiduotumėte, pasiduotumėt",
+					"thirdPlural": "pasiduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasiduok, pasiduoki",
+					"secondPlural": "pasiduokite, pasiduokit",
+					"firstPlural": "pasiduokime, pasiduokim"
 				}
 			}
 		}

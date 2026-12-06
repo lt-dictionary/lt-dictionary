@@ -4,6 +4,48 @@
 	"pos": "verb",
 	"baseForm": "krim̃sti",
 	"plain": "krimsti",
+	"stressedForms": [
+		"krim̃sti"
+	],
+	"plainForms": [
+		"krimsti",
+		"krimtau",
+		"krimsdavau",
+		"krimsiu",
+		"krimsčiau",
+		"krimtai",
+		"krimsdavai",
+		"krimsi",
+		"krimstum",
+		"krimstumei",
+		"krimto",
+		"krimsdavo",
+		"krims",
+		"krimstų",
+		"krimtome",
+		"krimtom",
+		"krimsdavome",
+		"krimsdavom",
+		"krimsime",
+		"krimsim",
+		"krimstumėme",
+		"krimstumėm",
+		"krimstume",
+		"krimtote",
+		"krimtot",
+		"krimsdavote",
+		"krimsdavot",
+		"krimsite",
+		"krimsit",
+		"krimstumėte",
+		"krimstumėt",
+		"krimsk",
+		"krimski",
+		"krimskime",
+		"krimskim",
+		"krimskite",
+		"krimskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +125,88 @@
 					"secondSingular": "krim̃sk, krim̃ski",
 					"secondPlural": "krim̃skite, krim̃skit",
 					"firstPlural": "krim̃skime, krim̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krimtau",
+					"secondSingular": "krimtai",
+					"thirdSingular": "krimto",
+					"firstPlural": "krimtome, krimtom",
+					"secondPlural": "krimtote, krimtot",
+					"thirdPlural": "krimto"
+				},
+				"past": {
+					"firstSingular": "krimtau",
+					"secondSingular": "krimtai",
+					"thirdSingular": "krimto",
+					"firstPlural": "krimtome, krimtom",
+					"secondPlural": "krimtote, krimtot",
+					"thirdPlural": "krimto"
+				},
+				"pastFrequent": {
+					"firstSingular": "krimsdavau",
+					"secondSingular": "krimsdavai",
+					"thirdSingular": "krimsdavo",
+					"firstPlural": "krimsdavome, krimsdavom",
+					"secondPlural": "krimsdavote, krimsdavot",
+					"thirdPlural": "krimsdavo"
+				},
+				"future": {
+					"firstSingular": "krimsiu",
+					"secondSingular": "krimsi",
+					"thirdSingular": "krims",
+					"firstPlural": "krimsime, krimsim",
+					"secondPlural": "krimsite, krimsit",
+					"thirdPlural": "krims"
+				},
+				"conditional": {
+					"firstSingular": "krimsčiau",
+					"secondSingular": "krimstum, krimstumei",
+					"thirdSingular": "krimstų",
+					"firstPlural": "krimstumėme, krimstumėm, krimstume",
+					"secondPlural": "krimstumėte, krimstumėt",
+					"thirdPlural": "krimstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krimsk, krimski",
+					"secondPlural": "krimskite, krimskit",
+					"firstPlural": "krimskime, krimskim"
 				}
 			}
 		}

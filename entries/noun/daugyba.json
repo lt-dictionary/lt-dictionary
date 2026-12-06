@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "daugýba",
 	"plain": "daugyba",
+	"stressedForms": [
+		"daugýba"
+	],
+	"plainForms": [
+		"daugyba",
+		"daugybos",
+		"daugybų",
+		"daugybai",
+		"daugyboms",
+		"daugybą",
+		"daugybas",
+		"daugybomis",
+		"daugyboje",
+		"daugybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "daugýbomis",
 					"locative": "daugýbose",
 					"vocative": "daugýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "daugyba",
+					"genitive": "daugybos",
+					"dative": "daugybai",
+					"accusative": "daugybą",
+					"instrumental": "daugyba",
+					"locative": "daugyboje",
+					"vocative": "daugyba"
+				},
+				"plural": {
+					"nominative": "daugybos",
+					"genitive": "daugybų",
+					"dative": "daugyboms",
+					"accusative": "daugybas",
+					"instrumental": "daugybomis",
+					"locative": "daugybose",
+					"vocative": "daugybos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "upýnas",
 	"plain": "upynas",
+	"stressedForms": [
+		"upýnas"
+	],
+	"plainForms": [
+		"upynas",
+		"upynai",
+		"upyno",
+		"upynų",
+		"upynui",
+		"upynams",
+		"upyną",
+		"upynus",
+		"upynu",
+		"upynais",
+		"upyne",
+		"upynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "upýnais",
 					"locative": "upýnuose",
 					"vocative": "upýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "upynas",
+					"genitive": "upyno",
+					"dative": "upynui",
+					"accusative": "upyną",
+					"instrumental": "upynu",
+					"locative": "upyne",
+					"vocative": "upyne"
+				},
+				"plural": {
+					"nominative": "upynai",
+					"genitive": "upynų",
+					"dative": "upynams",
+					"accusative": "upynus",
+					"instrumental": "upynais",
+					"locative": "upynuose",
+					"vocative": "upynai"
 				}
 			}
 		}

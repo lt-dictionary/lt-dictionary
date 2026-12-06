@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vyriausýbė",
 	"plain": "vyriausybė",
+	"stressedForms": [
+		"vyriausýbė"
+	],
+	"plainForms": [
+		"vyriausybė",
+		"vyriausybės",
+		"vyriausybių",
+		"vyriausybei",
+		"vyriausybėms",
+		"vyriausybę",
+		"vyriausybes",
+		"vyriausybe",
+		"vyriausybėmis",
+		"vyriausybėje",
+		"vyriausybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vyriausýbėmis",
 					"locative": "vyriausýbėse",
 					"vocative": "vyriausýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vyriausybė",
+					"genitive": "vyriausybės",
+					"dative": "vyriausybei",
+					"accusative": "vyriausybę",
+					"instrumental": "vyriausybe",
+					"locative": "vyriausybėje",
+					"vocative": "vyriausybe"
+				},
+				"plural": {
+					"nominative": "vyriausybės",
+					"genitive": "vyriausybių",
+					"dative": "vyriausybėms",
+					"accusative": "vyriausybes",
+					"instrumental": "vyriausybėmis",
+					"locative": "vyriausybėse",
+					"vocative": "vyriausybės"
 				}
 			}
 		}

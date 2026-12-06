@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "transliãcija",
 	"plain": "transliacija",
+	"stressedForms": [
+		"transliãcija"
+	],
+	"plainForms": [
+		"transliacija",
+		"transliacijos",
+		"transliacijų",
+		"transliacijai",
+		"transliacijoms",
+		"transliaciją",
+		"transliacijas",
+		"transliacijomis",
+		"transliacijoje",
+		"transliacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "transliãcijomis",
 					"locative": "transliãcijose",
 					"vocative": "transliãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "transliacija",
+					"genitive": "transliacijos",
+					"dative": "transliacijai",
+					"accusative": "transliaciją",
+					"instrumental": "transliacija",
+					"locative": "transliacijoje",
+					"vocative": "transliacija"
+				},
+				"plural": {
+					"nominative": "transliacijos",
+					"genitive": "transliacijų",
+					"dative": "transliacijoms",
+					"accusative": "transliacijas",
+					"instrumental": "transliacijomis",
+					"locative": "transliacijose",
+					"vocative": "transliacijos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žuvìs",
 	"plain": "žuvis",
+	"stressedForms": [
+		"žuvìs"
+	],
+	"plainForms": [
+		"žuvis",
+		"žuvys",
+		"žuvies",
+		"žuvių",
+		"žuviai",
+		"žuvims",
+		"žuvį",
+		"žuvimi",
+		"žuvimis",
+		"žuvyje",
+		"žuvyse",
+		"žuvie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "žuvimìs",
 					"locative": "žuvysè",
 					"vocative": "žùvys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žuvis",
+					"genitive": "žuvies",
+					"dative": "žuviai",
+					"accusative": "žuvį",
+					"instrumental": "žuvimi",
+					"locative": "žuvyje",
+					"vocative": "žuvie"
+				},
+				"plural": {
+					"nominative": "žuvys",
+					"genitive": "žuvių",
+					"dative": "žuvims",
+					"accusative": "žuvis",
+					"instrumental": "žuvimis",
+					"locative": "žuvyse",
+					"vocative": "žuvys"
 				}
 			}
 		}

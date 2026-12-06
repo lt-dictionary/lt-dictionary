@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pérsikas",
 	"plain": "persikas",
+	"stressedForms": [
+		"pérsikas"
+	],
+	"plainForms": [
+		"persikas",
+		"persikai",
+		"persiko",
+		"persikų",
+		"persikui",
+		"persikams",
+		"persiką",
+		"persikus",
+		"persiku",
+		"persikais",
+		"persike",
+		"persikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pérsikais",
 					"locative": "pérsikuose",
 					"vocative": "pérsikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "persikas",
+					"genitive": "persiko",
+					"dative": "persikui",
+					"accusative": "persiką",
+					"instrumental": "persiku",
+					"locative": "persike",
+					"vocative": "persike"
+				},
+				"plural": {
+					"nominative": "persikai",
+					"genitive": "persikų",
+					"dative": "persikams",
+					"accusative": "persikus",
+					"instrumental": "persikais",
+					"locative": "persikuose",
+					"vocative": "persikai"
 				}
 			}
 		}

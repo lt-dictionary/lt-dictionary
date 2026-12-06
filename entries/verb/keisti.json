@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "keĩsti",
 	"plain": "keisti",
+	"stressedForms": [
+		"keĩsti"
+	],
+	"plainForms": [
+		"keisti",
+		"keičiu",
+		"keičiau",
+		"keisdavau",
+		"keisiu",
+		"keisčiau",
+		"keiti",
+		"keitei",
+		"keisdavai",
+		"keisi",
+		"keistum",
+		"keistumei",
+		"keičia",
+		"keitė",
+		"keisdavo",
+		"keis",
+		"keistų",
+		"keičiame",
+		"keičiam",
+		"keitėme",
+		"keitėm",
+		"keisdavome",
+		"keisdavom",
+		"keisime",
+		"keisim",
+		"keistumėme",
+		"keistumėm",
+		"keistume",
+		"keičiate",
+		"keičiat",
+		"keitėte",
+		"keitėt",
+		"keisdavote",
+		"keisdavot",
+		"keisite",
+		"keisit",
+		"keistumėte",
+		"keistumėt",
+		"keisk",
+		"keiski",
+		"keiskime",
+		"keiskim",
+		"keiskite",
+		"keiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "keĩsk, keĩski",
 					"secondPlural": "keĩskite, keĩskit",
 					"firstPlural": "keĩskime, keĩskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keičiu",
+					"secondSingular": "keiti",
+					"thirdSingular": "keičia",
+					"firstPlural": "keičiame, keičiam",
+					"secondPlural": "keičiate, keičiat",
+					"thirdPlural": "keičia"
+				},
+				"past": {
+					"firstSingular": "keičiau",
+					"secondSingular": "keitei",
+					"thirdSingular": "keitė",
+					"firstPlural": "keitėme, keitėm",
+					"secondPlural": "keitėte, keitėt",
+					"thirdPlural": "keitė"
+				},
+				"pastFrequent": {
+					"firstSingular": "keisdavau",
+					"secondSingular": "keisdavai",
+					"thirdSingular": "keisdavo",
+					"firstPlural": "keisdavome, keisdavom",
+					"secondPlural": "keisdavote, keisdavot",
+					"thirdPlural": "keisdavo"
+				},
+				"future": {
+					"firstSingular": "keisiu",
+					"secondSingular": "keisi",
+					"thirdSingular": "keis",
+					"firstPlural": "keisime, keisim",
+					"secondPlural": "keisite, keisit",
+					"thirdPlural": "keis"
+				},
+				"conditional": {
+					"firstSingular": "keisčiau",
+					"secondSingular": "keistum, keistumei",
+					"thirdSingular": "keistų",
+					"firstPlural": "keistumėme, keistumėm, keistume",
+					"secondPlural": "keistumėte, keistumėt",
+					"thirdPlural": "keistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "keisk, keiski",
+					"secondPlural": "keiskite, keiskit",
+					"firstPlural": "keiskime, keiskim"
 				}
 			}
 		}

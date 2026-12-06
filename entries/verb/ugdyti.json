@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ugdýti",
 	"plain": "ugdyti",
+	"stressedForms": [
+		"ugdýti"
+	],
+	"plainForms": [
+		"ugdyti",
+		"ugdau",
+		"ugdžiau",
+		"ugdydavau",
+		"ugdysiu",
+		"ugdyčiau",
+		"ugdai",
+		"ugdei",
+		"ugdydavai",
+		"ugdysi",
+		"ugdytum",
+		"ugdytumei",
+		"ugdo",
+		"ugdė",
+		"ugdydavo",
+		"ugdys",
+		"ugdytų",
+		"ugdome",
+		"ugdom",
+		"ugdėme",
+		"ugdėm",
+		"ugdydavome",
+		"ugdydavom",
+		"ugdysime",
+		"ugdysim",
+		"ugdytumėme",
+		"ugdytumėm",
+		"ugdytume",
+		"ugdote",
+		"ugdot",
+		"ugdėte",
+		"ugdėt",
+		"ugdydavote",
+		"ugdydavot",
+		"ugdysite",
+		"ugdysit",
+		"ugdytumėte",
+		"ugdytumėt",
+		"ugdyk",
+		"ugdyki",
+		"ugdykime",
+		"ugdykim",
+		"ugdykite",
+		"ugdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ugdýk, ugdýki",
 					"secondPlural": "ugdýkite, ugdýkit",
 					"firstPlural": "ugdýkime, ugdýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ugdau",
+					"secondSingular": "ugdai",
+					"thirdSingular": "ugdo",
+					"firstPlural": "ugdome, ugdom",
+					"secondPlural": "ugdote, ugdot",
+					"thirdPlural": "ugdo"
+				},
+				"past": {
+					"firstSingular": "ugdžiau",
+					"secondSingular": "ugdei",
+					"thirdSingular": "ugdė",
+					"firstPlural": "ugdėme, ugdėm",
+					"secondPlural": "ugdėte, ugdėt",
+					"thirdPlural": "ugdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ugdydavau",
+					"secondSingular": "ugdydavai",
+					"thirdSingular": "ugdydavo",
+					"firstPlural": "ugdydavome, ugdydavom",
+					"secondPlural": "ugdydavote, ugdydavot",
+					"thirdPlural": "ugdydavo"
+				},
+				"future": {
+					"firstSingular": "ugdysiu",
+					"secondSingular": "ugdysi",
+					"thirdSingular": "ugdys",
+					"firstPlural": "ugdysime, ugdysim",
+					"secondPlural": "ugdysite, ugdysit",
+					"thirdPlural": "ugdys"
+				},
+				"conditional": {
+					"firstSingular": "ugdyčiau",
+					"secondSingular": "ugdytum, ugdytumei",
+					"thirdSingular": "ugdytų",
+					"firstPlural": "ugdytumėme, ugdytumėm, ugdytume",
+					"secondPlural": "ugdytumėte, ugdytumėt",
+					"thirdPlural": "ugdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ugdyk, ugdyki",
+					"secondPlural": "ugdykite, ugdykit",
+					"firstPlural": "ugdykime, ugdykim"
 				}
 			}
 		}

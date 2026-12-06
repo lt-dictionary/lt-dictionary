@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "cãras",
 	"plain": "caras",
+	"stressedForms": [
+		"cãras"
+	],
+	"plainForms": [
+		"caras",
+		"carai",
+		"caro",
+		"carų",
+		"carui",
+		"carams",
+		"carą",
+		"carus",
+		"caru",
+		"carais",
+		"care",
+		"caruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "cãrais",
 					"locative": "cãruose",
 					"vocative": "cãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "caras",
+					"genitive": "caro",
+					"dative": "carui",
+					"accusative": "carą",
+					"instrumental": "caru",
+					"locative": "care",
+					"vocative": "care"
+				},
+				"plural": {
+					"nominative": "carai",
+					"genitive": "carų",
+					"dative": "carams",
+					"accusative": "carus",
+					"instrumental": "carais",
+					"locative": "caruose",
+					"vocative": "carai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skelètas",
 	"plain": "skeletas",
+	"stressedForms": [
+		"skelètas"
+	],
+	"plainForms": [
+		"skeletas",
+		"skeletai",
+		"skeleto",
+		"skeletų",
+		"skeletui",
+		"skeletams",
+		"skeletą",
+		"skeletus",
+		"skeletu",
+		"skeletais",
+		"skelete",
+		"skeletuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skelètais",
 					"locative": "skelètuose",
 					"vocative": "skelètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skeletas",
+					"genitive": "skeleto",
+					"dative": "skeletui",
+					"accusative": "skeletą",
+					"instrumental": "skeletu",
+					"locative": "skelete",
+					"vocative": "skelete"
+				},
+				"plural": {
+					"nominative": "skeletai",
+					"genitive": "skeletų",
+					"dative": "skeletams",
+					"accusative": "skeletus",
+					"instrumental": "skeletais",
+					"locative": "skeletuose",
+					"vocative": "skeletai"
 				}
 			}
 		}

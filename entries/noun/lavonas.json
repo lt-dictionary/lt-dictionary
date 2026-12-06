@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lavónas",
 	"plain": "lavonas",
+	"stressedForms": [
+		"lavónas"
+	],
+	"plainForms": [
+		"lavonas",
+		"lavonai",
+		"lavono",
+		"lavonų",
+		"lavonui",
+		"lavonams",
+		"lavoną",
+		"lavonus",
+		"lavonu",
+		"lavonais",
+		"lavone",
+		"lavonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lavónais",
 					"locative": "lavónuose",
 					"vocative": "lavónai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lavonas",
+					"genitive": "lavono",
+					"dative": "lavonui",
+					"accusative": "lavoną",
+					"instrumental": "lavonu",
+					"locative": "lavone",
+					"vocative": "lavone"
+				},
+				"plural": {
+					"nominative": "lavonai",
+					"genitive": "lavonų",
+					"dative": "lavonams",
+					"accusative": "lavonus",
+					"instrumental": "lavonais",
+					"locative": "lavonuose",
+					"vocative": "lavonai"
 				}
 			}
 		}

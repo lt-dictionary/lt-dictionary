@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "sapnúotojas",
 	"plain": "sapnuotojas",
+	"stressedForms": [
+		"sapnúotojas"
+	],
+	"plainForms": [
+		"sapnuotojas",
+		"sapnuotojai",
+		"sapnuotojo",
+		"sapnuotojų",
+		"sapnuotojui",
+		"sapnuotojams",
+		"sapnuotoją",
+		"sapnuotojus",
+		"sapnuotoju",
+		"sapnuotojais",
+		"sapnuotojuje",
+		"sapnuotojuose",
+		"sapnuotojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "sapnúotojais",
 					"locative": "sapnúotojuose",
 					"vocative": "sapnúotojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sapnuotojas",
+					"genitive": "sapnuotojo",
+					"dative": "sapnuotojui",
+					"accusative": "sapnuotoją",
+					"instrumental": "sapnuotoju",
+					"locative": "sapnuotojuje",
+					"vocative": "sapnuotojau"
+				},
+				"plural": {
+					"nominative": "sapnuotojai",
+					"genitive": "sapnuotojų",
+					"dative": "sapnuotojams",
+					"accusative": "sapnuotojus",
+					"instrumental": "sapnuotojais",
+					"locative": "sapnuotojuose",
+					"vocative": "sapnuotojai"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "kairỹs",
 	"plain": "kairys",
+	"stressedForms": [
+		"kairỹs"
+	],
+	"plainForms": [
+		"kairys",
+		"kairi",
+		"kairė",
+		"kairės",
+		"kairio",
+		"kairių",
+		"kairiam",
+		"kairiems",
+		"kairei",
+		"kairėms",
+		"kairį",
+		"kairius",
+		"kairę",
+		"kaires",
+		"kairiu",
+		"kairiais",
+		"kaire",
+		"kairėmis",
+		"kairiame",
+		"kairiuose",
+		"kairėje",
+		"kairėse",
+		"kairysis",
+		"kairieji",
+		"kairioji",
+		"kairiosios",
+		"kairiojo",
+		"kairiųjų",
+		"kairiajam",
+		"kairiesiems",
+		"kairiajai",
+		"kairiosioms",
+		"kairįjį",
+		"kairiuosius",
+		"kairiąją",
+		"kairiąsias",
+		"kairiuoju",
+		"kairiaisiais",
+		"kairiąja",
+		"kairiosiomis",
+		"kairiajame",
+		"kairiuosiuose",
+		"kairiojoje",
+		"kairiosiose",
+		"kairesnis",
+		"kairesni",
+		"kairesnė",
+		"kairesnės",
+		"kairesnio",
+		"kairesnių",
+		"kairesniam",
+		"kairesniems",
+		"kairesnei",
+		"kairesnėms",
+		"kairesnį",
+		"kairesnius",
+		"kairesnę",
+		"kairesnes",
+		"kairesniu",
+		"kairesniais",
+		"kairesne",
+		"kairesnėmis",
+		"kairesniame",
+		"kairesniuose",
+		"kairesnėje",
+		"kairesnėse",
+		"kairiausias",
+		"kairiausi",
+		"kairiausia",
+		"kairiausios",
+		"kairiausio",
+		"kairiausių",
+		"kairiausiam",
+		"kairiausiems",
+		"kairiausiai",
+		"kairiausioms",
+		"kairiausią",
+		"kairiausius",
+		"kairiausiu",
+		"kairiausiais",
+		"kairiausiomis",
+		"kairiausiame",
+		"kairiausiuose",
+		"kairiausioje",
+		"kairiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "kairiáusiomis",
 					"locative": "kairiáusiose",
 					"vocative": "kairiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kairys",
+					"genitive": "kairio",
+					"dative": "kairiam",
+					"accusative": "kairį",
+					"instrumental": "kairiu",
+					"locative": "kairiame",
+					"vocative": "kairys"
+				},
+				"masculine.plural": {
+					"nominative": "kairi",
+					"genitive": "kairių",
+					"dative": "kairiems",
+					"accusative": "kairius",
+					"instrumental": "kairiais",
+					"locative": "kairiuose",
+					"vocative": "kairi"
+				},
+				"feminine.singular": {
+					"nominative": "kairė",
+					"genitive": "kairės",
+					"dative": "kairei",
+					"accusative": "kairę",
+					"instrumental": "kaire",
+					"locative": "kairėje",
+					"vocative": "kairė"
+				},
+				"feminine.plural": {
+					"nominative": "kairės",
+					"genitive": "kairių",
+					"dative": "kairėms",
+					"accusative": "kaires",
+					"instrumental": "kairėmis",
+					"locative": "kairėse",
+					"vocative": "kairės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kairysis",
+					"genitive": "kairiojo",
+					"dative": "kairiajam",
+					"accusative": "kairįjį",
+					"instrumental": "kairiuoju",
+					"locative": "kairiajame",
+					"vocative": "kairysis"
+				},
+				"masculine.plural": {
+					"nominative": "kairieji",
+					"genitive": "kairiųjų",
+					"dative": "kairiesiems",
+					"accusative": "kairiuosius",
+					"instrumental": "kairiaisiais",
+					"locative": "kairiuosiuose",
+					"vocative": "kairieji"
+				},
+				"feminine.singular": {
+					"nominative": "kairioji",
+					"genitive": "kairiosios",
+					"dative": "kairiajai",
+					"accusative": "kairiąją",
+					"instrumental": "kairiąja",
+					"locative": "kairiojoje",
+					"vocative": "kairioji"
+				},
+				"feminine.plural": {
+					"nominative": "kairiosios",
+					"genitive": "kairiųjų",
+					"dative": "kairiosioms",
+					"accusative": "kairiąsias",
+					"instrumental": "kairiosiomis",
+					"locative": "kairiosiose",
+					"vocative": "kairiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kairesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kairesnis",
+					"genitive": "kairesnio",
+					"dative": "kairesniam",
+					"accusative": "kairesnį",
+					"instrumental": "kairesniu",
+					"locative": "kairesniame",
+					"vocative": "kairesnis"
+				},
+				"masculine.plural": {
+					"nominative": "kairesni",
+					"genitive": "kairesnių",
+					"dative": "kairesniems",
+					"accusative": "kairesnius",
+					"instrumental": "kairesniais",
+					"locative": "kairesniuose",
+					"vocative": "kairesni"
+				},
+				"feminine.singular": {
+					"nominative": "kairesnė",
+					"genitive": "kairesnės",
+					"dative": "kairesnei",
+					"accusative": "kairesnę",
+					"instrumental": "kairesne",
+					"locative": "kairesnėje",
+					"vocative": "kairesnė"
+				},
+				"feminine.plural": {
+					"nominative": "kairesnės",
+					"genitive": "kairesnių",
+					"dative": "kairesnėms",
+					"accusative": "kairesnes",
+					"instrumental": "kairesnėmis",
+					"locative": "kairesnėse",
+					"vocative": "kairesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kairiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kairiausias",
+					"genitive": "kairiausio",
+					"dative": "kairiausiam",
+					"accusative": "kairiausią",
+					"instrumental": "kairiausiu",
+					"locative": "kairiausiame",
+					"vocative": "kairiausias"
+				},
+				"masculine.plural": {
+					"nominative": "kairiausi",
+					"genitive": "kairiausių",
+					"dative": "kairiausiems",
+					"accusative": "kairiausius",
+					"instrumental": "kairiausiais",
+					"locative": "kairiausiuose",
+					"vocative": "kairiausi"
+				},
+				"feminine.singular": {
+					"nominative": "kairiausia",
+					"genitive": "kairiausios",
+					"dative": "kairiausiai",
+					"accusative": "kairiausią",
+					"instrumental": "kairiausia",
+					"locative": "kairiausioje",
+					"vocative": "kairiausia"
+				},
+				"feminine.plural": {
+					"nominative": "kairiausios",
+					"genitive": "kairiausių",
+					"dative": "kairiausioms",
+					"accusative": "kairiausias",
+					"instrumental": "kairiausiomis",
+					"locative": "kairiausiose",
+					"vocative": "kairiausios"
 				}
 			}
 		}

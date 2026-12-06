@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kalbė́tojas",
 	"plain": "kalbėtojas",
+	"stressedForms": [
+		"kalbė́tojas"
+	],
+	"plainForms": [
+		"kalbėtojas",
+		"kalbėtojai",
+		"kalbėtojo",
+		"kalbėtojų",
+		"kalbėtojui",
+		"kalbėtojams",
+		"kalbėtoją",
+		"kalbėtojus",
+		"kalbėtoju",
+		"kalbėtojais",
+		"kalbėtojuje",
+		"kalbėtojuose",
+		"kalbėtojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kalbė́tojais",
 					"locative": "kalbė́tojuose",
 					"vocative": "kalbė́tojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalbėtojas",
+					"genitive": "kalbėtojo",
+					"dative": "kalbėtojui",
+					"accusative": "kalbėtoją",
+					"instrumental": "kalbėtoju",
+					"locative": "kalbėtojuje",
+					"vocative": "kalbėtojau"
+				},
+				"plural": {
+					"nominative": "kalbėtojai",
+					"genitive": "kalbėtojų",
+					"dative": "kalbėtojams",
+					"accusative": "kalbėtojus",
+					"instrumental": "kalbėtojais",
+					"locative": "kalbėtojuose",
+					"vocative": "kalbėtojai"
 				}
 			}
 		}

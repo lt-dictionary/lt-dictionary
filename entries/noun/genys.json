@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "genỹs",
 	"plain": "genys",
+	"stressedForms": [
+		"genỹs"
+	],
+	"plainForms": [
+		"genys",
+		"geniai",
+		"genio",
+		"genių",
+		"geniui",
+		"geniams",
+		"genį",
+		"genius",
+		"geniu",
+		"geniais",
+		"genyje",
+		"geniuose",
+		"geny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "geniaĩs",
 					"locative": "geniuosè",
 					"vocative": "geniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "genys",
+					"genitive": "genio",
+					"dative": "geniui",
+					"accusative": "genį",
+					"instrumental": "geniu",
+					"locative": "genyje",
+					"vocative": "geny"
+				},
+				"plural": {
+					"nominative": "geniai",
+					"genitive": "genių",
+					"dative": "geniams",
+					"accusative": "genius",
+					"instrumental": "geniais",
+					"locative": "geniuose",
+					"vocative": "geniai"
 				}
 			}
 		}

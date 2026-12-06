@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ser̃gti",
 	"plain": "sergti",
+	"stressedForms": [
+		"ser̃gti"
+	],
+	"plainForms": [
+		"sergti",
+		"sergiu",
+		"sergiau",
+		"sergdavau",
+		"sergsiu",
+		"sergčiau",
+		"sergi",
+		"sergei",
+		"sergdavai",
+		"sergsi",
+		"sergtum",
+		"sergtumei",
+		"sergia",
+		"sergė",
+		"sergdavo",
+		"sergs",
+		"sergtų",
+		"sergiame",
+		"sergiam",
+		"sergėme",
+		"sergėm",
+		"sergdavome",
+		"sergdavom",
+		"sergsime",
+		"sergsim",
+		"sergtumėme",
+		"sergtumėm",
+		"sergtume",
+		"sergiate",
+		"sergiat",
+		"sergėte",
+		"sergėt",
+		"sergdavote",
+		"sergdavot",
+		"sergsite",
+		"sergsit",
+		"sergtumėte",
+		"sergtumėt",
+		"serk",
+		"serki",
+		"serkime",
+		"serkim",
+		"serkite",
+		"serkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ser̃k, ser̃ki",
 					"secondPlural": "ser̃kite, ser̃kit",
 					"firstPlural": "ser̃kime, ser̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sergiu",
+					"secondSingular": "sergi",
+					"thirdSingular": "sergia",
+					"firstPlural": "sergiame, sergiam",
+					"secondPlural": "sergiate, sergiat",
+					"thirdPlural": "sergia"
+				},
+				"past": {
+					"firstSingular": "sergiau",
+					"secondSingular": "sergei",
+					"thirdSingular": "sergė",
+					"firstPlural": "sergėme, sergėm",
+					"secondPlural": "sergėte, sergėt",
+					"thirdPlural": "sergė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sergdavau",
+					"secondSingular": "sergdavai",
+					"thirdSingular": "sergdavo",
+					"firstPlural": "sergdavome, sergdavom",
+					"secondPlural": "sergdavote, sergdavot",
+					"thirdPlural": "sergdavo"
+				},
+				"future": {
+					"firstSingular": "sergsiu",
+					"secondSingular": "sergsi",
+					"thirdSingular": "sergs",
+					"firstPlural": "sergsime, sergsim",
+					"secondPlural": "sergsite, sergsit",
+					"thirdPlural": "sergs"
+				},
+				"conditional": {
+					"firstSingular": "sergčiau",
+					"secondSingular": "sergtum, sergtumei",
+					"thirdSingular": "sergtų",
+					"firstPlural": "sergtumėme, sergtumėm, sergtume",
+					"secondPlural": "sergtumėte, sergtumėt",
+					"thirdPlural": "sergtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "serk, serki",
+					"secondPlural": "serkite, serkit",
+					"firstPlural": "serkime, serkim"
 				}
 			}
 		}

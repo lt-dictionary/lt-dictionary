@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sker̃sti",
 	"plain": "skersti",
+	"stressedForms": [
+		"sker̃sti"
+	],
+	"plainForms": [
+		"skersti",
+		"skerdžiu",
+		"skerdžiau",
+		"skersdavau",
+		"skersiu",
+		"skersčiau",
+		"skerdi",
+		"skerdei",
+		"skersdavai",
+		"skersi",
+		"skerstum",
+		"skerstumei",
+		"skerdžia",
+		"skerdė",
+		"skersdavo",
+		"skers",
+		"skerstų",
+		"skerdžiame",
+		"skerdžiam",
+		"skerdėme",
+		"skerdėm",
+		"skersdavome",
+		"skersdavom",
+		"skersime",
+		"skersim",
+		"skerstumėme",
+		"skerstumėm",
+		"skerstume",
+		"skerdžiate",
+		"skerdžiat",
+		"skerdėte",
+		"skerdėt",
+		"skersdavote",
+		"skersdavot",
+		"skersite",
+		"skersit",
+		"skerstumėte",
+		"skerstumėt",
+		"skersk",
+		"skerski",
+		"skerskime",
+		"skerskim",
+		"skerskite",
+		"skerskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sker̃sk, sker̃ski",
 					"secondPlural": "sker̃skite, sker̃skit",
 					"firstPlural": "sker̃skime, sker̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skerdžiu",
+					"secondSingular": "skerdi",
+					"thirdSingular": "skerdžia",
+					"firstPlural": "skerdžiame, skerdžiam",
+					"secondPlural": "skerdžiate, skerdžiat",
+					"thirdPlural": "skerdžia"
+				},
+				"past": {
+					"firstSingular": "skerdžiau",
+					"secondSingular": "skerdei",
+					"thirdSingular": "skerdė",
+					"firstPlural": "skerdėme, skerdėm",
+					"secondPlural": "skerdėte, skerdėt",
+					"thirdPlural": "skerdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skersdavau",
+					"secondSingular": "skersdavai",
+					"thirdSingular": "skersdavo",
+					"firstPlural": "skersdavome, skersdavom",
+					"secondPlural": "skersdavote, skersdavot",
+					"thirdPlural": "skersdavo"
+				},
+				"future": {
+					"firstSingular": "skersiu",
+					"secondSingular": "skersi",
+					"thirdSingular": "skers",
+					"firstPlural": "skersime, skersim",
+					"secondPlural": "skersite, skersit",
+					"thirdPlural": "skers"
+				},
+				"conditional": {
+					"firstSingular": "skersčiau",
+					"secondSingular": "skerstum, skerstumei",
+					"thirdSingular": "skerstų",
+					"firstPlural": "skerstumėme, skerstumėm, skerstume",
+					"secondPlural": "skerstumėte, skerstumėt",
+					"thirdPlural": "skerstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skersk, skerski",
+					"secondPlural": "skerskite, skerskit",
+					"firstPlural": "skerskime, skerskim"
 				}
 			}
 		}

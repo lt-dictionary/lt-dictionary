@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "etikètas",
 	"plain": "etiketas",
+	"stressedForms": [
+		"etikètas"
+	],
+	"plainForms": [
+		"etiketas",
+		"etiketai",
+		"etiketo",
+		"etiketų",
+		"etiketui",
+		"etiketams",
+		"etiketą",
+		"etiketus",
+		"etiketu",
+		"etiketais",
+		"etikete",
+		"etiketuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "etikètais",
 					"locative": "etikètuose",
 					"vocative": "etikètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "etiketas",
+					"genitive": "etiketo",
+					"dative": "etiketui",
+					"accusative": "etiketą",
+					"instrumental": "etiketu",
+					"locative": "etikete",
+					"vocative": "etikete"
+				},
+				"plural": {
+					"nominative": "etiketai",
+					"genitive": "etiketų",
+					"dative": "etiketams",
+					"accusative": "etiketus",
+					"instrumental": "etiketais",
+					"locative": "etiketuose",
+					"vocative": "etiketai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "persišáldyti",
 	"plain": "persišaldyti",
+	"stressedForms": [
+		"persišáldyti"
+	],
+	"plainForms": [
+		"persišaldyti",
+		"persišaldau",
+		"persišaldžiau",
+		"persišaldydavau",
+		"persišaldysiu",
+		"persišaldyčiau",
+		"persišaldai",
+		"persišaldei",
+		"persišaldydavai",
+		"persišaldysi",
+		"persišaldytum",
+		"persišaldytumei",
+		"persišaldo",
+		"persišaldė",
+		"persišaldydavo",
+		"persišaldys",
+		"persišaldytų",
+		"persišaldome",
+		"persišaldom",
+		"persišaldėme",
+		"persišaldėm",
+		"persišaldydavome",
+		"persišaldydavom",
+		"persišaldysime",
+		"persišaldysim",
+		"persišaldytumėme",
+		"persišaldytumėm",
+		"persišaldytume",
+		"persišaldote",
+		"persišaldot",
+		"persišaldėte",
+		"persišaldėt",
+		"persišaldydavote",
+		"persišaldydavot",
+		"persišaldysite",
+		"persišaldysit",
+		"persišaldytumėte",
+		"persišaldytumėt",
+		"persišaldyk",
+		"persišaldyki",
+		"persišaldykime",
+		"persišaldykim",
+		"persišaldykite",
+		"persišaldykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "persišáldyk, persišáldyki",
 					"secondPlural": "persišáldykite, persišáldykit",
 					"firstPlural": "persišáldykime, persišáldykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "persišaldau",
+					"secondSingular": "persišaldai",
+					"thirdSingular": "persišaldo",
+					"firstPlural": "persišaldome, persišaldom",
+					"secondPlural": "persišaldote, persišaldot",
+					"thirdPlural": "persišaldo"
+				},
+				"past": {
+					"firstSingular": "persišaldžiau",
+					"secondSingular": "persišaldei",
+					"thirdSingular": "persišaldė",
+					"firstPlural": "persišaldėme, persišaldėm",
+					"secondPlural": "persišaldėte, persišaldėt",
+					"thirdPlural": "persišaldė"
+				},
+				"pastFrequent": {
+					"firstSingular": "persišaldydavau",
+					"secondSingular": "persišaldydavai",
+					"thirdSingular": "persišaldydavo",
+					"firstPlural": "persišaldydavome, persišaldydavom",
+					"secondPlural": "persišaldydavote, persišaldydavot",
+					"thirdPlural": "persišaldydavo"
+				},
+				"future": {
+					"firstSingular": "persišaldysiu",
+					"secondSingular": "persišaldysi",
+					"thirdSingular": "persišaldys",
+					"firstPlural": "persišaldysime, persišaldysim",
+					"secondPlural": "persišaldysite, persišaldysit",
+					"thirdPlural": "persišaldys"
+				},
+				"conditional": {
+					"firstSingular": "persišaldyčiau",
+					"secondSingular": "persišaldytum, persišaldytumei",
+					"thirdSingular": "persišaldytų",
+					"firstPlural": "persišaldytumėme, persišaldytumėm, persišaldytume",
+					"secondPlural": "persišaldytumėte, persišaldytumėt",
+					"thirdPlural": "persišaldytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "persišaldyk, persišaldyki",
+					"secondPlural": "persišaldykite, persišaldykit",
+					"firstPlural": "persišaldykime, persišaldykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žýdas",
 	"plain": "žydas",
+	"stressedForms": [
+		"žýdas"
+	],
+	"plainForms": [
+		"žydas",
+		"žydai",
+		"žydo",
+		"žydų",
+		"žydui",
+		"žydams",
+		"žydą",
+		"žydus",
+		"žydu",
+		"žydais",
+		"žyde",
+		"žyduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žýdais",
 					"locative": "žýduose",
 					"vocative": "žýdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žydas",
+					"genitive": "žydo",
+					"dative": "žydui",
+					"accusative": "žydą",
+					"instrumental": "žydu",
+					"locative": "žyde",
+					"vocative": "žyde"
+				},
+				"plural": {
+					"nominative": "žydai",
+					"genitive": "žydų",
+					"dative": "žydams",
+					"accusative": "žydus",
+					"instrumental": "žydais",
+					"locative": "žyduose",
+					"vocative": "žydai"
 				}
 			}
 		}

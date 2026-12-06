@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užvaldýti",
 	"plain": "užvaldyti",
+	"stressedForms": [
+		"užvaldýti"
+	],
+	"plainForms": [
+		"užvaldyti",
+		"užvaldau",
+		"užvaldžiau",
+		"užvaldydavau",
+		"užvaldysiu",
+		"užvaldyčiau",
+		"užvaldai",
+		"užvaldei",
+		"užvaldydavai",
+		"užvaldysi",
+		"užvaldytum",
+		"užvaldytumei",
+		"užvaldo",
+		"užvaldė",
+		"užvaldydavo",
+		"užvaldys",
+		"užvaldytų",
+		"užvaldome",
+		"užvaldom",
+		"užvaldėme",
+		"užvaldėm",
+		"užvaldydavome",
+		"užvaldydavom",
+		"užvaldysime",
+		"užvaldysim",
+		"užvaldytumėme",
+		"užvaldytumėm",
+		"užvaldytume",
+		"užvaldote",
+		"užvaldot",
+		"užvaldėte",
+		"užvaldėt",
+		"užvaldydavote",
+		"užvaldydavot",
+		"užvaldysite",
+		"užvaldysit",
+		"užvaldytumėte",
+		"užvaldytumėt",
+		"užvaldyk",
+		"užvaldyki",
+		"užvaldykime",
+		"užvaldykim",
+		"užvaldykite",
+		"užvaldykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užvaldýk, užvaldýki",
 					"secondPlural": "užvaldýkite, užvaldýkit",
 					"firstPlural": "užvaldýkime, užvaldýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užvaldau",
+					"secondSingular": "užvaldai",
+					"thirdSingular": "užvaldo",
+					"firstPlural": "užvaldome, užvaldom",
+					"secondPlural": "užvaldote, užvaldot",
+					"thirdPlural": "užvaldo"
+				},
+				"past": {
+					"firstSingular": "užvaldžiau",
+					"secondSingular": "užvaldei",
+					"thirdSingular": "užvaldė",
+					"firstPlural": "užvaldėme, užvaldėm",
+					"secondPlural": "užvaldėte, užvaldėt",
+					"thirdPlural": "užvaldė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užvaldydavau",
+					"secondSingular": "užvaldydavai",
+					"thirdSingular": "užvaldydavo",
+					"firstPlural": "užvaldydavome, užvaldydavom",
+					"secondPlural": "užvaldydavote, užvaldydavot",
+					"thirdPlural": "užvaldydavo"
+				},
+				"future": {
+					"firstSingular": "užvaldysiu",
+					"secondSingular": "užvaldysi",
+					"thirdSingular": "užvaldys",
+					"firstPlural": "užvaldysime, užvaldysim",
+					"secondPlural": "užvaldysite, užvaldysit",
+					"thirdPlural": "užvaldys"
+				},
+				"conditional": {
+					"firstSingular": "užvaldyčiau",
+					"secondSingular": "užvaldytum, užvaldytumei",
+					"thirdSingular": "užvaldytų",
+					"firstPlural": "užvaldytumėme, užvaldytumėm, užvaldytume",
+					"secondPlural": "užvaldytumėte, užvaldytumėt",
+					"thirdPlural": "užvaldytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užvaldyk, užvaldyki",
+					"secondPlural": "užvaldykite, užvaldykit",
+					"firstPlural": "užvaldykime, užvaldykim"
 				}
 			}
 		}

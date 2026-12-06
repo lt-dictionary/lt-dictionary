@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "fòrmulė",
 	"plain": "formulė",
+	"stressedForms": [
+		"fòrmulė"
+	],
+	"plainForms": [
+		"formulė",
+		"formulės",
+		"formulių",
+		"formulei",
+		"formulėms",
+		"formulę",
+		"formules",
+		"formule",
+		"formulėmis",
+		"formulėje",
+		"formulėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "fòrmulėmis",
 					"locative": "fòrmulėse",
 					"vocative": "fòrmulės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "formulė",
+					"genitive": "formulės",
+					"dative": "formulei",
+					"accusative": "formulę",
+					"instrumental": "formule",
+					"locative": "formulėje",
+					"vocative": "formule"
+				},
+				"plural": {
+					"nominative": "formulės",
+					"genitive": "formulių",
+					"dative": "formulėms",
+					"accusative": "formules",
+					"instrumental": "formulėmis",
+					"locative": "formulėse",
+					"vocative": "formulės"
 				}
 			}
 		}

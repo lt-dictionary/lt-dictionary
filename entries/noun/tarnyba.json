@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tarnýba",
 	"plain": "tarnyba",
+	"stressedForms": [
+		"tarnýba"
+	],
+	"plainForms": [
+		"tarnyba",
+		"tarnybos",
+		"tarnybų",
+		"tarnybai",
+		"tarnyboms",
+		"tarnybą",
+		"tarnybas",
+		"tarnybomis",
+		"tarnyboje",
+		"tarnybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tarnýbomis",
 					"locative": "tarnýbose",
 					"vocative": "tarnýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tarnyba",
+					"genitive": "tarnybos",
+					"dative": "tarnybai",
+					"accusative": "tarnybą",
+					"instrumental": "tarnyba",
+					"locative": "tarnyboje",
+					"vocative": "tarnyba"
+				},
+				"plural": {
+					"nominative": "tarnybos",
+					"genitive": "tarnybų",
+					"dative": "tarnyboms",
+					"accusative": "tarnybas",
+					"instrumental": "tarnybomis",
+					"locative": "tarnybose",
+					"vocative": "tarnybos"
 				}
 			}
 		}

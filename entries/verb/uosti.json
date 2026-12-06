@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "úosti",
 	"plain": "uosti",
+	"stressedForms": [
+		"úosti"
+	],
+	"plainForms": [
+		"uosti",
+		"uodžiu",
+		"uodžiau",
+		"uosdavau",
+		"uosiu",
+		"uosčiau",
+		"uodi",
+		"uodei",
+		"uosdavai",
+		"uosi",
+		"uostum",
+		"uostumei",
+		"uodžia",
+		"uodė",
+		"uosdavo",
+		"uos",
+		"uostų",
+		"uodžiame",
+		"uodžiam",
+		"uodėme",
+		"uodėm",
+		"uosdavome",
+		"uosdavom",
+		"uosime",
+		"uosim",
+		"uostumėme",
+		"uostumėm",
+		"uostume",
+		"uodžiate",
+		"uodžiat",
+		"uodėte",
+		"uodėt",
+		"uosdavote",
+		"uosdavot",
+		"uosite",
+		"uosit",
+		"uostumėte",
+		"uostumėt",
+		"uosk",
+		"uoski",
+		"uoskime",
+		"uoskim",
+		"uoskite",
+		"uoskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "úosk, úoski",
 					"secondPlural": "úoskite, úoskit",
 					"firstPlural": "úoskime, úoskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "uodžiu",
+					"secondSingular": "uodi",
+					"thirdSingular": "uodžia",
+					"firstPlural": "uodžiame, uodžiam",
+					"secondPlural": "uodžiate, uodžiat",
+					"thirdPlural": "uodžia"
+				},
+				"past": {
+					"firstSingular": "uodžiau",
+					"secondSingular": "uodei",
+					"thirdSingular": "uodė",
+					"firstPlural": "uodėme, uodėm",
+					"secondPlural": "uodėte, uodėt",
+					"thirdPlural": "uodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "uosdavau",
+					"secondSingular": "uosdavai",
+					"thirdSingular": "uosdavo",
+					"firstPlural": "uosdavome, uosdavom",
+					"secondPlural": "uosdavote, uosdavot",
+					"thirdPlural": "uosdavo"
+				},
+				"future": {
+					"firstSingular": "uosiu",
+					"secondSingular": "uosi",
+					"thirdSingular": "uos",
+					"firstPlural": "uosime, uosim",
+					"secondPlural": "uosite, uosit",
+					"thirdPlural": "uos"
+				},
+				"conditional": {
+					"firstSingular": "uosčiau",
+					"secondSingular": "uostum, uostumei",
+					"thirdSingular": "uostų",
+					"firstPlural": "uostumėme, uostumėm, uostume",
+					"secondPlural": "uostumėte, uostumėt",
+					"thirdPlural": "uostų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "uosk, uoski",
+					"secondPlural": "uoskite, uoskit",
+					"firstPlural": "uoskime, uoskim"
 				}
 			}
 		}

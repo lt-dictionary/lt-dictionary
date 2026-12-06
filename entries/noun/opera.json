@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "òpera",
 	"plain": "opera",
+	"stressedForms": [
+		"òpera"
+	],
+	"plainForms": [
+		"opera",
+		"operos",
+		"operų",
+		"operai",
+		"operoms",
+		"operą",
+		"operas",
+		"operomis",
+		"operoje",
+		"operose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "òperomis",
 					"locative": "òperose",
 					"vocative": "òperos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "opera",
+					"genitive": "operos",
+					"dative": "operai",
+					"accusative": "operą",
+					"instrumental": "opera",
+					"locative": "operoje",
+					"vocative": "opera"
+				},
+				"plural": {
+					"nominative": "operos",
+					"genitive": "operų",
+					"dative": "operoms",
+					"accusative": "operas",
+					"instrumental": "operomis",
+					"locative": "operose",
+					"vocative": "operos"
 				}
 			}
 		}

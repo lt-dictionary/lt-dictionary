@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "draũgė",
 	"plain": "draugė",
+	"stressedForms": [
+		"draũgė"
+	],
+	"plainForms": [
+		"draugė",
+		"draugės",
+		"draugių",
+		"draugei",
+		"draugėms",
+		"draugę",
+		"drauges",
+		"drauge",
+		"draugėmis",
+		"draugėje",
+		"draugėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "draũgėmis",
 					"locative": "draũgėse",
 					"vocative": "draũgės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "draugė",
+					"genitive": "draugės",
+					"dative": "draugei",
+					"accusative": "draugę",
+					"instrumental": "drauge",
+					"locative": "draugėje",
+					"vocative": "drauge"
+				},
+				"plural": {
+					"nominative": "draugės",
+					"genitive": "draugių",
+					"dative": "draugėms",
+					"accusative": "drauges",
+					"instrumental": "draugėmis",
+					"locative": "draugėse",
+					"vocative": "draugės"
 				}
 			}
 		}

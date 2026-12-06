@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "katèdra",
 	"plain": "katedra",
+	"stressedForms": [
+		"katèdra"
+	],
+	"plainForms": [
+		"katedra",
+		"katedros",
+		"katedrų",
+		"katedrai",
+		"katedroms",
+		"katedrą",
+		"katedras",
+		"katedromis",
+		"katedroje",
+		"katedrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "katèdromis",
 					"locative": "katèdrose",
 					"vocative": "katèdros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "katedra",
+					"genitive": "katedros",
+					"dative": "katedrai",
+					"accusative": "katedrą",
+					"instrumental": "katedra",
+					"locative": "katedroje",
+					"vocative": "katedra"
+				},
+				"plural": {
+					"nominative": "katedros",
+					"genitive": "katedrų",
+					"dative": "katedroms",
+					"accusative": "katedras",
+					"instrumental": "katedromis",
+					"locative": "katedrose",
+					"vocative": "katedros"
 				}
 			}
 		}

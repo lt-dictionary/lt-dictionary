@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "gą̃sti",
 	"plain": "gąsti",
+	"stressedForms": [
+		"gą̃sti"
+	],
+	"plainForms": [
+		"gąsti",
+		"gąstu",
+		"gąsau",
+		"gąsdavau",
+		"gąsiu",
+		"gąsčiau",
+		"gąsai",
+		"gąsdavai",
+		"gąsi",
+		"gąstum",
+		"gąstumei",
+		"gąsta",
+		"gąso",
+		"gąsdavo",
+		"gąs",
+		"gąstų",
+		"gąstame",
+		"gąstam",
+		"gąsome",
+		"gąsom",
+		"gąsdavome",
+		"gąsdavom",
+		"gąsime",
+		"gąsim",
+		"gąstumėme",
+		"gąstumėm",
+		"gąstume",
+		"gąstate",
+		"gąstat",
+		"gąsote",
+		"gąsot",
+		"gąsdavote",
+		"gąsdavot",
+		"gąsite",
+		"gąsit",
+		"gąstumėte",
+		"gąstumėt",
+		"gąsk",
+		"gąski",
+		"gąskime",
+		"gąskim",
+		"gąskite",
+		"gąskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "gą̃sk, gą̃ski",
 					"secondPlural": "gą̃skite, gą̃skit",
 					"firstPlural": "gą̃skime, gą̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gąstu",
+					"secondSingular": "gąsti",
+					"thirdSingular": "gąsta",
+					"firstPlural": "gąstame, gąstam",
+					"secondPlural": "gąstate, gąstat",
+					"thirdPlural": "gąsta"
+				},
+				"past": {
+					"firstSingular": "gąsau",
+					"secondSingular": "gąsai",
+					"thirdSingular": "gąso",
+					"firstPlural": "gąsome, gąsom",
+					"secondPlural": "gąsote, gąsot",
+					"thirdPlural": "gąso"
+				},
+				"pastFrequent": {
+					"firstSingular": "gąsdavau",
+					"secondSingular": "gąsdavai",
+					"thirdSingular": "gąsdavo",
+					"firstPlural": "gąsdavome, gąsdavom",
+					"secondPlural": "gąsdavote, gąsdavot",
+					"thirdPlural": "gąsdavo"
+				},
+				"future": {
+					"firstSingular": "gąsiu",
+					"secondSingular": "gąsi",
+					"thirdSingular": "gąs",
+					"firstPlural": "gąsime, gąsim",
+					"secondPlural": "gąsite, gąsit",
+					"thirdPlural": "gąs"
+				},
+				"conditional": {
+					"firstSingular": "gąsčiau",
+					"secondSingular": "gąstum, gąstumei",
+					"thirdSingular": "gąstų",
+					"firstPlural": "gąstumėme, gąstumėm, gąstume",
+					"secondPlural": "gąstumėte, gąstumėt",
+					"thirdPlural": "gąstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gąsk, gąski",
+					"secondPlural": "gąskite, gąskit",
+					"firstPlural": "gąskime, gąskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "internãtas",
 	"plain": "internatas",
+	"stressedForms": [
+		"internãtas"
+	],
+	"plainForms": [
+		"internatas",
+		"internatai",
+		"internato",
+		"internatų",
+		"internatui",
+		"internatams",
+		"internatą",
+		"internatus",
+		"internatu",
+		"internatais",
+		"internate",
+		"internatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "internãtais",
 					"locative": "internãtuose",
 					"vocative": "internãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "internatas",
+					"genitive": "internato",
+					"dative": "internatui",
+					"accusative": "internatą",
+					"instrumental": "internatu",
+					"locative": "internate",
+					"vocative": "internate"
+				},
+				"plural": {
+					"nominative": "internatai",
+					"genitive": "internatų",
+					"dative": "internatams",
+					"accusative": "internatus",
+					"instrumental": "internatais",
+					"locative": "internatuose",
+					"vocative": "internatai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nedárbas",
 	"plain": "nedarbas",
+	"stressedForms": [
+		"nedárbas"
+	],
+	"plainForms": [
+		"nedarbas",
+		"nedarbai",
+		"nedarbo",
+		"nedarbų",
+		"nedarbui",
+		"nedarbams",
+		"nedarbą",
+		"nedarbus",
+		"nedarbu",
+		"nedarbais",
+		"nedarbe",
+		"nedarbuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nedárbais",
 					"locative": "nedárbuose",
 					"vocative": "nedárbai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nedarbas",
+					"genitive": "nedarbo",
+					"dative": "nedarbui",
+					"accusative": "nedarbą",
+					"instrumental": "nedarbu",
+					"locative": "nedarbe",
+					"vocative": "nedarbe"
+				},
+				"plural": {
+					"nominative": "nedarbai",
+					"genitive": "nedarbų",
+					"dative": "nedarbams",
+					"accusative": "nedarbus",
+					"instrumental": "nedarbais",
+					"locative": "nedarbuose",
+					"vocative": "nedarbai"
 				}
 			}
 		}

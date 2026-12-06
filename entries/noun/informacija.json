@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "informãcija",
 	"plain": "informacija",
+	"stressedForms": [
+		"informãcija"
+	],
+	"plainForms": [
+		"informacija",
+		"informacijos",
+		"informacijų",
+		"informacijai",
+		"informacijoms",
+		"informaciją",
+		"informacijas",
+		"informacijomis",
+		"informacijoje",
+		"informacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "informãcijomis",
 					"locative": "informãcijose",
 					"vocative": "informãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "informacija",
+					"genitive": "informacijos",
+					"dative": "informacijai",
+					"accusative": "informaciją",
+					"instrumental": "informacija",
+					"locative": "informacijoje",
+					"vocative": "informacija"
+				},
+				"plural": {
+					"nominative": "informacijos",
+					"genitive": "informacijų",
+					"dative": "informacijoms",
+					"accusative": "informacijas",
+					"instrumental": "informacijomis",
+					"locative": "informacijose",
+					"vocative": "informacijos"
 				}
 			}
 		}

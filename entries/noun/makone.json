@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "makõnė",
 	"plain": "makonė",
+	"stressedForms": [
+		"makõnė"
+	],
+	"plainForms": [
+		"makonė",
+		"makonės",
+		"makonių",
+		"makonei",
+		"makonėms",
+		"makonę",
+		"makones",
+		"makone",
+		"makonėmis",
+		"makonėje",
+		"makonėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "makõnėmis",
 					"locative": "makõnėse",
 					"vocative": "makõnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "makonė",
+					"genitive": "makonės",
+					"dative": "makonei",
+					"accusative": "makonę",
+					"instrumental": "makone",
+					"locative": "makonėje",
+					"vocative": "makone"
+				},
+				"plural": {
+					"nominative": "makonės",
+					"genitive": "makonių",
+					"dative": "makonėms",
+					"accusative": "makones",
+					"instrumental": "makonėmis",
+					"locative": "makonėse",
+					"vocative": "makonės"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kategòrija",
 	"plain": "kategorija",
+	"stressedForms": [
+		"kategòrija"
+	],
+	"plainForms": [
+		"kategorija",
+		"kategorijos",
+		"kategorijų",
+		"kategorijai",
+		"kategorijoms",
+		"kategoriją",
+		"kategorijas",
+		"kategorijomis",
+		"kategorijoje",
+		"kategorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kategòrijomis",
 					"locative": "kategòrijose",
 					"vocative": "kategòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kategorija",
+					"genitive": "kategorijos",
+					"dative": "kategorijai",
+					"accusative": "kategoriją",
+					"instrumental": "kategorija",
+					"locative": "kategorijoje",
+					"vocative": "kategorija"
+				},
+				"plural": {
+					"nominative": "kategorijos",
+					"genitive": "kategorijų",
+					"dative": "kategorijoms",
+					"accusative": "kategorijas",
+					"instrumental": "kategorijomis",
+					"locative": "kategorijose",
+					"vocative": "kategorijos"
 				}
 			}
 		}

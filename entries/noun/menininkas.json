@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mẽnininkas",
 	"plain": "menininkas",
+	"stressedForms": [
+		"mẽnininkas"
+	],
+	"plainForms": [
+		"menininkas",
+		"menininkai",
+		"menininko",
+		"menininkų",
+		"menininkui",
+		"menininkams",
+		"menininką",
+		"menininkus",
+		"menininku",
+		"menininkais",
+		"menininke",
+		"menininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mẽnininkais",
 					"locative": "mẽnininkuose",
 					"vocative": "mẽnininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "menininkas",
+					"genitive": "menininko",
+					"dative": "menininkui",
+					"accusative": "menininką",
+					"instrumental": "menininku",
+					"locative": "menininke",
+					"vocative": "menininke"
+				},
+				"plural": {
+					"nominative": "menininkai",
+					"genitive": "menininkų",
+					"dative": "menininkams",
+					"accusative": "menininkus",
+					"instrumental": "menininkais",
+					"locative": "menininkuose",
+					"vocative": "menininkai"
 				}
 			}
 		}

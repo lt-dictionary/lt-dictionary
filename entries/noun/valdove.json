@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "valdõvė",
 	"plain": "valdovė",
+	"stressedForms": [
+		"valdõvė"
+	],
+	"plainForms": [
+		"valdovė",
+		"valdovės",
+		"valdovių",
+		"valdovei",
+		"valdovėms",
+		"valdovę",
+		"valdoves",
+		"valdove",
+		"valdovėmis",
+		"valdovėje",
+		"valdovėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "valdõvėmis",
 					"locative": "valdõvėse",
 					"vocative": "valdõvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdovė",
+					"genitive": "valdovės",
+					"dative": "valdovei",
+					"accusative": "valdovę",
+					"instrumental": "valdove",
+					"locative": "valdovėje",
+					"vocative": "valdove"
+				},
+				"plural": {
+					"nominative": "valdovės",
+					"genitive": "valdovių",
+					"dative": "valdovėms",
+					"accusative": "valdoves",
+					"instrumental": "valdovėmis",
+					"locative": "valdovėse",
+					"vocative": "valdovės"
 				}
 			}
 		}

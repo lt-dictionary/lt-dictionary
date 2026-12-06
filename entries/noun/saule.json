@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "sáulė",
 	"plain": "saulė",
+	"stressedForms": [
+		"sáulė"
+	],
+	"plainForms": [
+		"saulė",
+		"saulės",
+		"saulių",
+		"saulei",
+		"saulėms",
+		"saulę",
+		"saules",
+		"saule",
+		"saulėmis",
+		"saulėje",
+		"saulėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "sáulėmis",
 					"locative": "sáulėse",
 					"vocative": "sáulės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "saulė",
+					"genitive": "saulės",
+					"dative": "saulei",
+					"accusative": "saulę",
+					"instrumental": "saule",
+					"locative": "saulėje",
+					"vocative": "saule"
+				},
+				"plural": {
+					"nominative": "saulės",
+					"genitive": "saulių",
+					"dative": "saulėms",
+					"accusative": "saules",
+					"instrumental": "saulėmis",
+					"locative": "saulėse",
+					"vocative": "saulės"
 				}
 			}
 		}

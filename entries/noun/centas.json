@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ceñtas",
 	"plain": "centas",
+	"stressedForms": [
+		"ceñtas"
+	],
+	"plainForms": [
+		"centas",
+		"centai",
+		"cento",
+		"centų",
+		"centui",
+		"centams",
+		"centą",
+		"centus",
+		"centu",
+		"centais",
+		"cente",
+		"centuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ceñtais",
 					"locative": "ceñtuose",
 					"vocative": "ceñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "centas",
+					"genitive": "cento",
+					"dative": "centui",
+					"accusative": "centą",
+					"instrumental": "centu",
+					"locative": "cente",
+					"vocative": "cente"
+				},
+				"plural": {
+					"nominative": "centai",
+					"genitive": "centų",
+					"dative": "centams",
+					"accusative": "centus",
+					"instrumental": "centais",
+					"locative": "centuose",
+					"vocative": "centai"
 				}
 			}
 		}

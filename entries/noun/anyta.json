@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "anýta",
 	"plain": "anyta",
+	"stressedForms": [
+		"anýta"
+	],
+	"plainForms": [
+		"anyta",
+		"anytos",
+		"anytų",
+		"anytai",
+		"anytoms",
+		"anytą",
+		"anytas",
+		"anytomis",
+		"anytoje",
+		"anytose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "anýtomis",
 					"locative": "anýtose",
 					"vocative": "anýtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "anyta",
+					"genitive": "anytos",
+					"dative": "anytai",
+					"accusative": "anytą",
+					"instrumental": "anyta",
+					"locative": "anytoje",
+					"vocative": "anyta"
+				},
+				"plural": {
+					"nominative": "anytos",
+					"genitive": "anytų",
+					"dative": "anytoms",
+					"accusative": "anytas",
+					"instrumental": "anytomis",
+					"locative": "anytose",
+					"vocative": "anytos"
 				}
 			}
 		}

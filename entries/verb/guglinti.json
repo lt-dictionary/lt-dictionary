@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gū́glinti",
 	"plain": "gūglinti",
+	"stressedForms": [
+		"gū́glinti"
+	],
+	"plainForms": [
+		"gūglinti",
+		"gūglinu",
+		"gūglinau",
+		"gūglindavau",
+		"gūglinsiu",
+		"gūglinčiau",
+		"gūglini",
+		"gūglinai",
+		"gūglindavai",
+		"gūglinsi",
+		"gūglintum",
+		"gūglintumei",
+		"gūglina",
+		"gūglino",
+		"gūglindavo",
+		"gūglins",
+		"gūglintų",
+		"gūgliname",
+		"gūglinam",
+		"gūglinome",
+		"gūglinom",
+		"gūglindavome",
+		"gūglindavom",
+		"gūglinsime",
+		"gūglinsim",
+		"gūglintumėme",
+		"gūglintumėm",
+		"gūglintume",
+		"gūglinate",
+		"gūglinat",
+		"gūglinote",
+		"gūglinot",
+		"gūglindavote",
+		"gūglindavot",
+		"gūglinsite",
+		"gūglinsit",
+		"gūglintumėte",
+		"gūglintumėt",
+		"gūglink",
+		"gūglinki",
+		"gūglinkime",
+		"gūglinkim",
+		"gūglinkite",
+		"gūglinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gū́glink, gū́glinki",
 					"secondPlural": "gū́glinkite, gū́glinkit",
 					"firstPlural": "gū́glinkime, gū́glinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gūglinu",
+					"secondSingular": "gūglini",
+					"thirdSingular": "gūglina",
+					"firstPlural": "gūgliname, gūglinam",
+					"secondPlural": "gūglinate, gūglinat",
+					"thirdPlural": "gūglina"
+				},
+				"past": {
+					"firstSingular": "gūglinau",
+					"secondSingular": "gūglinai",
+					"thirdSingular": "gūglino",
+					"firstPlural": "gūglinome, gūglinom",
+					"secondPlural": "gūglinote, gūglinot",
+					"thirdPlural": "gūglino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gūglindavau",
+					"secondSingular": "gūglindavai",
+					"thirdSingular": "gūglindavo",
+					"firstPlural": "gūglindavome, gūglindavom",
+					"secondPlural": "gūglindavote, gūglindavot",
+					"thirdPlural": "gūglindavo"
+				},
+				"future": {
+					"firstSingular": "gūglinsiu",
+					"secondSingular": "gūglinsi",
+					"thirdSingular": "gūglins",
+					"firstPlural": "gūglinsime, gūglinsim",
+					"secondPlural": "gūglinsite, gūglinsit",
+					"thirdPlural": "gūglins"
+				},
+				"conditional": {
+					"firstSingular": "gūglinčiau",
+					"secondSingular": "gūglintum, gūglintumei",
+					"thirdSingular": "gūglintų",
+					"firstPlural": "gūglintumėme, gūglintumėm, gūglintume",
+					"secondPlural": "gūglintumėte, gūglintumėt",
+					"thirdPlural": "gūglintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gūglink, gūglinki",
+					"secondPlural": "gūglinkite, gūglinkit",
+					"firstPlural": "gūglinkime, gūglinkim"
 				}
 			}
 		}

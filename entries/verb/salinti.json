@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šãlinti",
 	"plain": "šalinti",
+	"stressedForms": [
+		"šãlinti"
+	],
+	"plainForms": [
+		"šalinti",
+		"šalinu",
+		"šalinau",
+		"šalindavau",
+		"šalinsiu",
+		"šalinčiau",
+		"šalini",
+		"šalinai",
+		"šalindavai",
+		"šalinsi",
+		"šalintum",
+		"šalintumei",
+		"šalina",
+		"šalino",
+		"šalindavo",
+		"šalins",
+		"šalintų",
+		"šaliname",
+		"šalinam",
+		"šalinome",
+		"šalinom",
+		"šalindavome",
+		"šalindavom",
+		"šalinsime",
+		"šalinsim",
+		"šalintumėme",
+		"šalintumėm",
+		"šalintume",
+		"šalinate",
+		"šalinat",
+		"šalinote",
+		"šalinot",
+		"šalindavote",
+		"šalindavot",
+		"šalinsite",
+		"šalinsit",
+		"šalintumėte",
+		"šalintumėt",
+		"šalink",
+		"šalinki",
+		"šalinkime",
+		"šalinkim",
+		"šalinkite",
+		"šalinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šãlink, šãlinki",
 					"secondPlural": "šãlinkite, šãlinkit",
 					"firstPlural": "šãlinkime, šãlinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šalinu",
+					"secondSingular": "šalini",
+					"thirdSingular": "šalina",
+					"firstPlural": "šaliname, šalinam",
+					"secondPlural": "šalinate, šalinat",
+					"thirdPlural": "šalina"
+				},
+				"past": {
+					"firstSingular": "šalinau",
+					"secondSingular": "šalinai",
+					"thirdSingular": "šalino",
+					"firstPlural": "šalinome, šalinom",
+					"secondPlural": "šalinote, šalinot",
+					"thirdPlural": "šalino"
+				},
+				"pastFrequent": {
+					"firstSingular": "šalindavau",
+					"secondSingular": "šalindavai",
+					"thirdSingular": "šalindavo",
+					"firstPlural": "šalindavome, šalindavom",
+					"secondPlural": "šalindavote, šalindavot",
+					"thirdPlural": "šalindavo"
+				},
+				"future": {
+					"firstSingular": "šalinsiu",
+					"secondSingular": "šalinsi",
+					"thirdSingular": "šalins",
+					"firstPlural": "šalinsime, šalinsim",
+					"secondPlural": "šalinsite, šalinsit",
+					"thirdPlural": "šalins"
+				},
+				"conditional": {
+					"firstSingular": "šalinčiau",
+					"secondSingular": "šalintum, šalintumei",
+					"thirdSingular": "šalintų",
+					"firstPlural": "šalintumėme, šalintumėm, šalintume",
+					"secondPlural": "šalintumėte, šalintumėt",
+					"thirdPlural": "šalintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šalink, šalinki",
+					"secondPlural": "šalinkite, šalinkit",
+					"firstPlural": "šalinkime, šalinkim"
 				}
 			}
 		}

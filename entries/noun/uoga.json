@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "úoga",
 	"plain": "uoga",
+	"stressedForms": [
+		"úoga"
+	],
+	"plainForms": [
+		"uoga",
+		"uogos",
+		"uogų",
+		"uogai",
+		"uogoms",
+		"uogą",
+		"uogas",
+		"uogomis",
+		"uogoje",
+		"uogose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "úogomis",
 					"locative": "úogose",
 					"vocative": "úogos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "uoga",
+					"genitive": "uogos",
+					"dative": "uogai",
+					"accusative": "uogą",
+					"instrumental": "uoga",
+					"locative": "uogoje",
+					"vocative": "uoga"
+				},
+				"plural": {
+					"nominative": "uogos",
+					"genitive": "uogų",
+					"dative": "uogoms",
+					"accusative": "uogas",
+					"instrumental": "uogomis",
+					"locative": "uogose",
+					"vocative": "uogos"
 				}
 			}
 		}

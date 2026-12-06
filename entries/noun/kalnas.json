@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kálnas",
 	"plain": "kalnas",
+	"stressedForms": [
+		"kálnas"
+	],
+	"plainForms": [
+		"kalnas",
+		"kalnai",
+		"kalno",
+		"kalnų",
+		"kalnui",
+		"kalnams",
+		"kalną",
+		"kalnus",
+		"kalnu",
+		"kalnais",
+		"kalne",
+		"kalnuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kalnaĩs",
 					"locative": "kalnuosè",
 					"vocative": "kalnaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalnas",
+					"genitive": "kalno",
+					"dative": "kalnui",
+					"accusative": "kalną",
+					"instrumental": "kalnu",
+					"locative": "kalne",
+					"vocative": "kalne"
+				},
+				"plural": {
+					"nominative": "kalnai",
+					"genitive": "kalnų",
+					"dative": "kalnams",
+					"accusative": "kalnus",
+					"instrumental": "kalnais",
+					"locative": "kalnuose",
+					"vocative": "kalnai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "liẽkana",
 	"plain": "liekana",
+	"stressedForms": [
+		"liẽkana"
+	],
+	"plainForms": [
+		"liekana",
+		"liekanos",
+		"liekanų",
+		"liekanai",
+		"liekanoms",
+		"liekaną",
+		"liekanas",
+		"liekanomis",
+		"liekanoje",
+		"liekanose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "liẽkanomis",
 					"locative": "liẽkanose",
 					"vocative": "liẽkanos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liekana",
+					"genitive": "liekanos",
+					"dative": "liekanai",
+					"accusative": "liekaną",
+					"instrumental": "liekana",
+					"locative": "liekanoje",
+					"vocative": "liekana"
+				},
+				"plural": {
+					"nominative": "liekanos",
+					"genitive": "liekanų",
+					"dative": "liekanoms",
+					"accusative": "liekanas",
+					"instrumental": "liekanomis",
+					"locative": "liekanose",
+					"vocative": "liekanos"
 				}
 			}
 		}

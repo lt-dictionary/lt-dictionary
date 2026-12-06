@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sudarýti",
 	"plain": "sudaryti",
+	"stressedForms": [
+		"sudarýti"
+	],
+	"plainForms": [
+		"sudaryti",
+		"sudarau",
+		"sudariau",
+		"sudarydavau",
+		"sudarysiu",
+		"sudaryčiau",
+		"sudarai",
+		"sudarei",
+		"sudarydavai",
+		"sudarysi",
+		"sudarytum",
+		"sudarytumei",
+		"sudaro",
+		"sudarė",
+		"sudarydavo",
+		"sudarys",
+		"sudarytų",
+		"sudarome",
+		"sudarom",
+		"sudarėme",
+		"sudarėm",
+		"sudarydavome",
+		"sudarydavom",
+		"sudarysime",
+		"sudarysim",
+		"sudarytumėme",
+		"sudarytumėm",
+		"sudarytume",
+		"sudarote",
+		"sudarot",
+		"sudarėte",
+		"sudarėt",
+		"sudarydavote",
+		"sudarydavot",
+		"sudarysite",
+		"sudarysit",
+		"sudarytumėte",
+		"sudarytumėt",
+		"sudaryk",
+		"sudaryki",
+		"sudarykime",
+		"sudarykim",
+		"sudarykite",
+		"sudarykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sudarýk, sudarýki",
 					"secondPlural": "sudarýkite, sudarýkit",
 					"firstPlural": "sudarýkime, sudarýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sudarau",
+					"secondSingular": "sudarai",
+					"thirdSingular": "sudaro",
+					"firstPlural": "sudarome, sudarom",
+					"secondPlural": "sudarote, sudarot",
+					"thirdPlural": "sudaro"
+				},
+				"past": {
+					"firstSingular": "sudariau",
+					"secondSingular": "sudarei",
+					"thirdSingular": "sudarė",
+					"firstPlural": "sudarėme, sudarėm",
+					"secondPlural": "sudarėte, sudarėt",
+					"thirdPlural": "sudarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sudarydavau",
+					"secondSingular": "sudarydavai",
+					"thirdSingular": "sudarydavo",
+					"firstPlural": "sudarydavome, sudarydavom",
+					"secondPlural": "sudarydavote, sudarydavot",
+					"thirdPlural": "sudarydavo"
+				},
+				"future": {
+					"firstSingular": "sudarysiu",
+					"secondSingular": "sudarysi",
+					"thirdSingular": "sudarys",
+					"firstPlural": "sudarysime, sudarysim",
+					"secondPlural": "sudarysite, sudarysit",
+					"thirdPlural": "sudarys"
+				},
+				"conditional": {
+					"firstSingular": "sudaryčiau",
+					"secondSingular": "sudarytum, sudarytumei",
+					"thirdSingular": "sudarytų",
+					"firstPlural": "sudarytumėme, sudarytumėm, sudarytume",
+					"secondPlural": "sudarytumėte, sudarytumėt",
+					"thirdPlural": "sudarytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sudaryk, sudaryki",
+					"secondPlural": "sudarykite, sudarykit",
+					"firstPlural": "sudarykime, sudarykim"
 				}
 			}
 		}

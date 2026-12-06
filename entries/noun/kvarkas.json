@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvárkas",
 	"plain": "kvarkas",
+	"stressedForms": [
+		"kvárkas"
+	],
+	"plainForms": [
+		"kvarkas",
+		"kvarkai",
+		"kvarko",
+		"kvarkų",
+		"kvarkui",
+		"kvarkams",
+		"kvarką",
+		"kvarkus",
+		"kvarku",
+		"kvarkais",
+		"kvarke",
+		"kvarkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvárkais",
 					"locative": "kvárkuose",
 					"vocative": "kvárkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvarkas",
+					"genitive": "kvarko",
+					"dative": "kvarkui",
+					"accusative": "kvarką",
+					"instrumental": "kvarku",
+					"locative": "kvarke",
+					"vocative": "kvarke"
+				},
+				"plural": {
+					"nominative": "kvarkai",
+					"genitive": "kvarkų",
+					"dative": "kvarkams",
+					"accusative": "kvarkus",
+					"instrumental": "kvarkais",
+					"locative": "kvarkuose",
+					"vocative": "kvarkai"
 				}
 			}
 		}

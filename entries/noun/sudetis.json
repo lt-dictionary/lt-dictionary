@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sùdėtis",
 	"plain": "sudėtis",
+	"stressedForms": [
+		"sùdėtis"
+	],
+	"plainForms": [
+		"sudėtis",
+		"sudėtys",
+		"sudėties",
+		"sudėčių",
+		"sudėčiai",
+		"sudėtims",
+		"sudėtį",
+		"sudėtimi",
+		"sudėtimis",
+		"sudėtyje",
+		"sudėtyse",
+		"sudėtie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "sùdėtimis",
 					"locative": "sùdėtyse",
 					"vocative": "sùdėtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sudėtis",
+					"genitive": "sudėties",
+					"dative": "sudėčiai",
+					"accusative": "sudėtį",
+					"instrumental": "sudėtimi",
+					"locative": "sudėtyje",
+					"vocative": "sudėtie"
+				},
+				"plural": {
+					"nominative": "sudėtys",
+					"genitive": "sudėčių",
+					"dative": "sudėtims",
+					"accusative": "sudėtis",
+					"instrumental": "sudėtimis",
+					"locative": "sudėtyse",
+					"vocative": "sudėtys"
 				}
 			}
 		}

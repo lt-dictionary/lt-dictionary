@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "šeštãdienis",
 	"plain": "šeštadienis",
+	"stressedForms": [
+		"šeštãdienis"
+	],
+	"plainForms": [
+		"šeštadienis",
+		"šeštadieniai",
+		"šeštadienio",
+		"šeštadienių",
+		"šeštadieniui",
+		"šeštadieniams",
+		"šeštadienį",
+		"šeštadienius",
+		"šeštadieniu",
+		"šeštadieniais",
+		"šeštadienyje",
+		"šeštadieniuose",
+		"šeštadieni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "šeštãdieniais",
 					"locative": "šeštãdieniuose",
 					"vocative": "šeštãdieniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šeštadienis",
+					"genitive": "šeštadienio",
+					"dative": "šeštadieniui",
+					"accusative": "šeštadienį",
+					"instrumental": "šeštadieniu",
+					"locative": "šeštadienyje",
+					"vocative": "šeštadieni"
+				},
+				"plural": {
+					"nominative": "šeštadieniai",
+					"genitive": "šeštadienių",
+					"dative": "šeštadieniams",
+					"accusative": "šeštadienius",
+					"instrumental": "šeštadieniais",
+					"locative": "šeštadieniuose",
+					"vocative": "šeštadieniai"
 				}
 			}
 		}

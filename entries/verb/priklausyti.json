@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "priklausýti",
 	"plain": "priklausyti",
+	"stressedForms": [
+		"priklausýti"
+	],
+	"plainForms": [
+		"priklausyti",
+		"priklausau",
+		"priklausiau",
+		"priklausydavau",
+		"priklausysiu",
+		"priklausyčiau",
+		"priklausai",
+		"priklausei",
+		"priklausydavai",
+		"priklausysi",
+		"priklausytum",
+		"priklausytumei",
+		"priklauso",
+		"priklausė",
+		"priklausydavo",
+		"priklausys",
+		"priklausytų",
+		"priklausome",
+		"priklausom",
+		"priklausėme",
+		"priklausėm",
+		"priklausydavome",
+		"priklausydavom",
+		"priklausysime",
+		"priklausysim",
+		"priklausytumėme",
+		"priklausytumėm",
+		"priklausytume",
+		"priklausote",
+		"priklausot",
+		"priklausėte",
+		"priklausėt",
+		"priklausydavote",
+		"priklausydavot",
+		"priklausysite",
+		"priklausysit",
+		"priklausytumėte",
+		"priklausytumėt",
+		"priklausyk",
+		"priklausyki",
+		"priklausykime",
+		"priklausykim",
+		"priklausykite",
+		"priklausykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "priklausýk, priklausýki",
 					"secondPlural": "priklausýkite, priklausýkit",
 					"firstPlural": "priklausýkime, priklausýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "priklausau",
+					"secondSingular": "priklausai",
+					"thirdSingular": "priklauso",
+					"firstPlural": "priklausome, priklausom",
+					"secondPlural": "priklausote, priklausot",
+					"thirdPlural": "priklauso"
+				},
+				"past": {
+					"firstSingular": "priklausiau",
+					"secondSingular": "priklausei",
+					"thirdSingular": "priklausė",
+					"firstPlural": "priklausėme, priklausėm",
+					"secondPlural": "priklausėte, priklausėt",
+					"thirdPlural": "priklausė"
+				},
+				"pastFrequent": {
+					"firstSingular": "priklausydavau",
+					"secondSingular": "priklausydavai",
+					"thirdSingular": "priklausydavo",
+					"firstPlural": "priklausydavome, priklausydavom",
+					"secondPlural": "priklausydavote, priklausydavot",
+					"thirdPlural": "priklausydavo"
+				},
+				"future": {
+					"firstSingular": "priklausysiu",
+					"secondSingular": "priklausysi",
+					"thirdSingular": "priklausys",
+					"firstPlural": "priklausysime, priklausysim",
+					"secondPlural": "priklausysite, priklausysit",
+					"thirdPlural": "priklausys"
+				},
+				"conditional": {
+					"firstSingular": "priklausyčiau",
+					"secondSingular": "priklausytum, priklausytumei",
+					"thirdSingular": "priklausytų",
+					"firstPlural": "priklausytumėme, priklausytumėm, priklausytume",
+					"secondPlural": "priklausytumėte, priklausytumėt",
+					"thirdPlural": "priklausytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "priklausyk, priklausyki",
+					"secondPlural": "priklausykite, priklausykit",
+					"firstPlural": "priklausykime, priklausykim"
 				}
 			}
 		}

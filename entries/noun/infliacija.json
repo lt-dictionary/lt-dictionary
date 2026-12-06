@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "infliãcija",
 	"plain": "infliacija",
+	"stressedForms": [
+		"infliãcija"
+	],
+	"plainForms": [
+		"infliacija",
+		"infliacijos",
+		"infliacijų",
+		"infliacijai",
+		"infliacijoms",
+		"infliaciją",
+		"infliacijas",
+		"infliacijomis",
+		"infliacijoje",
+		"infliacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "infliãcijomis",
 					"locative": "infliãcijose",
 					"vocative": "infliãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "infliacija",
+					"genitive": "infliacijos",
+					"dative": "infliacijai",
+					"accusative": "infliaciją",
+					"instrumental": "infliacija",
+					"locative": "infliacijoje",
+					"vocative": "infliacija"
+				},
+				"plural": {
+					"nominative": "infliacijos",
+					"genitive": "infliacijų",
+					"dative": "infliacijoms",
+					"accusative": "infliacijas",
+					"instrumental": "infliacijomis",
+					"locative": "infliacijose",
+					"vocative": "infliacijos"
 				}
 			}
 		}

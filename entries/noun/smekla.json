@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šmė́kla",
 	"plain": "šmėkla",
+	"stressedForms": [
+		"šmė́kla"
+	],
+	"plainForms": [
+		"šmėkla",
+		"šmėklos",
+		"šmėklų",
+		"šmėklai",
+		"šmėkloms",
+		"šmėklą",
+		"šmėklas",
+		"šmėklomis",
+		"šmėkloje",
+		"šmėklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šmė́klomis",
 					"locative": "šmė́klose",
 					"vocative": "šmė́klos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šmėkla",
+					"genitive": "šmėklos",
+					"dative": "šmėklai",
+					"accusative": "šmėklą",
+					"instrumental": "šmėkla",
+					"locative": "šmėkloje",
+					"vocative": "šmėkla"
+				},
+				"plural": {
+					"nominative": "šmėklos",
+					"genitive": "šmėklų",
+					"dative": "šmėkloms",
+					"accusative": "šmėklas",
+					"instrumental": "šmėklomis",
+					"locative": "šmėklose",
+					"vocative": "šmėklos"
 				}
 			}
 		}

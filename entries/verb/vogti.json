@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "võgti",
 	"plain": "vogti",
+	"stressedForms": [
+		"võgti"
+	],
+	"plainForms": [
+		"vogti",
+		"vagiu",
+		"vogiau",
+		"vogdavau",
+		"vogsiu",
+		"vogčiau",
+		"vagi",
+		"vogei",
+		"vogdavai",
+		"vogsi",
+		"vogtum",
+		"vogtumei",
+		"vagia",
+		"vogė",
+		"vogdavo",
+		"vogs",
+		"vogtų",
+		"vagiame",
+		"vagiam",
+		"vogėme",
+		"vogėm",
+		"vogdavome",
+		"vogdavom",
+		"vogsime",
+		"vogsim",
+		"vogtumėme",
+		"vogtumėm",
+		"vogtume",
+		"vagiate",
+		"vagiat",
+		"vogėte",
+		"vogėt",
+		"vogdavote",
+		"vogdavot",
+		"vogsite",
+		"vogsit",
+		"vogtumėte",
+		"vogtumėt",
+		"vok",
+		"voki",
+		"vokime",
+		"vokim",
+		"vokite",
+		"vokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "võk, võki",
 					"secondPlural": "võkite, võkit",
 					"firstPlural": "võkime, võkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vagiu",
+					"secondSingular": "vagi",
+					"thirdSingular": "vagia",
+					"firstPlural": "vagiame, vagiam",
+					"secondPlural": "vagiate, vagiat",
+					"thirdPlural": "vagia"
+				},
+				"past": {
+					"firstSingular": "vogiau",
+					"secondSingular": "vogei",
+					"thirdSingular": "vogė",
+					"firstPlural": "vogėme, vogėm",
+					"secondPlural": "vogėte, vogėt",
+					"thirdPlural": "vogė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vogdavau",
+					"secondSingular": "vogdavai",
+					"thirdSingular": "vogdavo",
+					"firstPlural": "vogdavome, vogdavom",
+					"secondPlural": "vogdavote, vogdavot",
+					"thirdPlural": "vogdavo"
+				},
+				"future": {
+					"firstSingular": "vogsiu",
+					"secondSingular": "vogsi",
+					"thirdSingular": "vogs",
+					"firstPlural": "vogsime, vogsim",
+					"secondPlural": "vogsite, vogsit",
+					"thirdPlural": "vogs"
+				},
+				"conditional": {
+					"firstSingular": "vogčiau",
+					"secondSingular": "vogtum, vogtumei",
+					"thirdSingular": "vogtų",
+					"firstPlural": "vogtumėme, vogtumėm, vogtume",
+					"secondPlural": "vogtumėte, vogtumėt",
+					"thirdPlural": "vogtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vok, voki",
+					"secondPlural": "vokite, vokit",
+					"firstPlural": "vokime, vokim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "juõkas",
 	"plain": "juokas",
+	"stressedForms": [
+		"juõkas"
+	],
+	"plainForms": [
+		"juokas",
+		"juokai",
+		"juoko",
+		"juokų",
+		"juokui",
+		"juokams",
+		"juoką",
+		"juokus",
+		"juoku",
+		"juokais",
+		"juoke",
+		"juokuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "juõkais",
 					"locative": "juõkuose",
 					"vocative": "juõkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "juokas",
+					"genitive": "juoko",
+					"dative": "juokui",
+					"accusative": "juoką",
+					"instrumental": "juoku",
+					"locative": "juoke",
+					"vocative": "juoke"
+				},
+				"plural": {
+					"nominative": "juokai",
+					"genitive": "juokų",
+					"dative": "juokams",
+					"accusative": "juokus",
+					"instrumental": "juokais",
+					"locative": "juokuose",
+					"vocative": "juokai"
 				}
 			}
 		}

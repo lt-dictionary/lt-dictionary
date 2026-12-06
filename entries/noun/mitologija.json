@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mitològija",
 	"plain": "mitologija",
+	"stressedForms": [
+		"mitològija"
+	],
+	"plainForms": [
+		"mitologija",
+		"mitologijos",
+		"mitologijų",
+		"mitologijai",
+		"mitologijoms",
+		"mitologiją",
+		"mitologijas",
+		"mitologijomis",
+		"mitologijoje",
+		"mitologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mitològijomis",
 					"locative": "mitològijose",
 					"vocative": "mitològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mitologija",
+					"genitive": "mitologijos",
+					"dative": "mitologijai",
+					"accusative": "mitologiją",
+					"instrumental": "mitologija",
+					"locative": "mitologijoje",
+					"vocative": "mitologija"
+				},
+				"plural": {
+					"nominative": "mitologijos",
+					"genitive": "mitologijų",
+					"dative": "mitologijoms",
+					"accusative": "mitologijas",
+					"instrumental": "mitologijomis",
+					"locative": "mitologijose",
+					"vocative": "mitologijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gel̃ti",
 	"plain": "gelti",
+	"stressedForms": [
+		"gel̃ti"
+	],
+	"plainForms": [
+		"gelti",
+		"geliu",
+		"gėliau",
+		"geldavau",
+		"gelsiu",
+		"gelčiau",
+		"geli",
+		"gėlei",
+		"geldavai",
+		"gelsi",
+		"geltum",
+		"geltumei",
+		"gelia",
+		"gėlė",
+		"geldavo",
+		"gels",
+		"geltų",
+		"geliame",
+		"geliam",
+		"gėlėme",
+		"gėlėm",
+		"geldavome",
+		"geldavom",
+		"gelsime",
+		"gelsim",
+		"geltumėme",
+		"geltumėm",
+		"geltume",
+		"geliate",
+		"geliat",
+		"gėlėte",
+		"gėlėt",
+		"geldavote",
+		"geldavot",
+		"gelsite",
+		"gelsit",
+		"geltumėte",
+		"geltumėt",
+		"gelk",
+		"gelki",
+		"gelkime",
+		"gelkim",
+		"gelkite",
+		"gelkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gel̃k, gel̃ki",
 					"secondPlural": "gel̃kite, gel̃kit",
 					"firstPlural": "gel̃kime, gel̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "geliu",
+					"secondSingular": "geli",
+					"thirdSingular": "gelia",
+					"firstPlural": "geliame, geliam",
+					"secondPlural": "geliate, geliat",
+					"thirdPlural": "gelia"
+				},
+				"past": {
+					"firstSingular": "gėliau",
+					"secondSingular": "gėlei",
+					"thirdSingular": "gėlė",
+					"firstPlural": "gėlėme, gėlėm",
+					"secondPlural": "gėlėte, gėlėt",
+					"thirdPlural": "gėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "geldavau",
+					"secondSingular": "geldavai",
+					"thirdSingular": "geldavo",
+					"firstPlural": "geldavome, geldavom",
+					"secondPlural": "geldavote, geldavot",
+					"thirdPlural": "geldavo"
+				},
+				"future": {
+					"firstSingular": "gelsiu",
+					"secondSingular": "gelsi",
+					"thirdSingular": "gels",
+					"firstPlural": "gelsime, gelsim",
+					"secondPlural": "gelsite, gelsit",
+					"thirdPlural": "gels"
+				},
+				"conditional": {
+					"firstSingular": "gelčiau",
+					"secondSingular": "geltum, geltumei",
+					"thirdSingular": "geltų",
+					"firstPlural": "geltumėme, geltumėm, geltume",
+					"secondPlural": "geltumėte, geltumėt",
+					"thirdPlural": "geltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gelk, gelki",
+					"secondPlural": "gelkite, gelkit",
+					"firstPlural": "gelkime, gelkim"
 				}
 			}
 		}

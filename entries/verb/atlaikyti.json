@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atlaikýti",
 	"plain": "atlaikyti",
+	"stressedForms": [
+		"atlaikýti"
+	],
+	"plainForms": [
+		"atlaikyti",
+		"atlaikau",
+		"atlaikiau",
+		"atlaikydavau",
+		"atlaikysiu",
+		"atlaikyčiau",
+		"atlaikai",
+		"atlaikei",
+		"atlaikydavai",
+		"atlaikysi",
+		"atlaikytum",
+		"atlaikytumei",
+		"atlaiko",
+		"atlaikė",
+		"atlaikydavo",
+		"atlaikys",
+		"atlaikytų",
+		"atlaikome",
+		"atlaikom",
+		"atlaikėme",
+		"atlaikėm",
+		"atlaikydavome",
+		"atlaikydavom",
+		"atlaikysime",
+		"atlaikysim",
+		"atlaikytumėme",
+		"atlaikytumėm",
+		"atlaikytume",
+		"atlaikote",
+		"atlaikot",
+		"atlaikėte",
+		"atlaikėt",
+		"atlaikydavote",
+		"atlaikydavot",
+		"atlaikysite",
+		"atlaikysit",
+		"atlaikytumėte",
+		"atlaikytumėt",
+		"atlaikyk",
+		"atlaikyki",
+		"atlaikykime",
+		"atlaikykim",
+		"atlaikykite",
+		"atlaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atlaikýk, atlaikýki",
 					"secondPlural": "atlaikýkite, atlaikýkit",
 					"firstPlural": "atlaikýkime, atlaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atlaikau",
+					"secondSingular": "atlaikai",
+					"thirdSingular": "atlaiko",
+					"firstPlural": "atlaikome, atlaikom",
+					"secondPlural": "atlaikote, atlaikot",
+					"thirdPlural": "atlaiko"
+				},
+				"past": {
+					"firstSingular": "atlaikiau",
+					"secondSingular": "atlaikei",
+					"thirdSingular": "atlaikė",
+					"firstPlural": "atlaikėme, atlaikėm",
+					"secondPlural": "atlaikėte, atlaikėt",
+					"thirdPlural": "atlaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atlaikydavau",
+					"secondSingular": "atlaikydavai",
+					"thirdSingular": "atlaikydavo",
+					"firstPlural": "atlaikydavome, atlaikydavom",
+					"secondPlural": "atlaikydavote, atlaikydavot",
+					"thirdPlural": "atlaikydavo"
+				},
+				"future": {
+					"firstSingular": "atlaikysiu",
+					"secondSingular": "atlaikysi",
+					"thirdSingular": "atlaikys",
+					"firstPlural": "atlaikysime, atlaikysim",
+					"secondPlural": "atlaikysite, atlaikysit",
+					"thirdPlural": "atlaikys"
+				},
+				"conditional": {
+					"firstSingular": "atlaikyčiau",
+					"secondSingular": "atlaikytum, atlaikytumei",
+					"thirdSingular": "atlaikytų",
+					"firstPlural": "atlaikytumėme, atlaikytumėm, atlaikytume",
+					"secondPlural": "atlaikytumėte, atlaikytumėt",
+					"thirdPlural": "atlaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atlaikyk, atlaikyki",
+					"secondPlural": "atlaikykite, atlaikykit",
+					"firstPlural": "atlaikykime, atlaikykim"
 				}
 			}
 		}

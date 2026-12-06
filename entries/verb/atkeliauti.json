@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atkeliáuti",
 	"plain": "atkeliauti",
+	"stressedForms": [
+		"atkeliáuti"
+	],
+	"plainForms": [
+		"atkeliauti",
+		"atkeliauju",
+		"atkeliavau",
+		"atkeliaudavau",
+		"atkeliausiu",
+		"atkeliaučiau",
+		"atkeliauji",
+		"atkeliavai",
+		"atkeliaudavai",
+		"atkeliausi",
+		"atkeliautum",
+		"atkeliautumei",
+		"atkeliauja",
+		"atkeliavo",
+		"atkeliaudavo",
+		"atkeliaus",
+		"atkeliautų",
+		"atkeliaujame",
+		"atkeliaujam",
+		"atkeliavome",
+		"atkeliavom",
+		"atkeliaudavome",
+		"atkeliaudavom",
+		"atkeliausime",
+		"atkeliausim",
+		"atkeliautumėme",
+		"atkeliautumėm",
+		"atkeliautume",
+		"atkeliaujate",
+		"atkeliaujat",
+		"atkeliavote",
+		"atkeliavot",
+		"atkeliaudavote",
+		"atkeliaudavot",
+		"atkeliausite",
+		"atkeliausit",
+		"atkeliautumėte",
+		"atkeliautumėt",
+		"atkeliauk",
+		"atkeliauki",
+		"atkeliaukime",
+		"atkeliaukim",
+		"atkeliaukite",
+		"atkeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atkeliáuk, atkeliáuki",
 					"secondPlural": "atkeliáukite, atkeliáukit",
 					"firstPlural": "atkeliáukime, atkeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atkeliauju",
+					"secondSingular": "atkeliauji",
+					"thirdSingular": "atkeliauja",
+					"firstPlural": "atkeliaujame, atkeliaujam",
+					"secondPlural": "atkeliaujate, atkeliaujat",
+					"thirdPlural": "atkeliauja"
+				},
+				"past": {
+					"firstSingular": "atkeliavau",
+					"secondSingular": "atkeliavai",
+					"thirdSingular": "atkeliavo",
+					"firstPlural": "atkeliavome, atkeliavom",
+					"secondPlural": "atkeliavote, atkeliavot",
+					"thirdPlural": "atkeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atkeliaudavau",
+					"secondSingular": "atkeliaudavai",
+					"thirdSingular": "atkeliaudavo",
+					"firstPlural": "atkeliaudavome, atkeliaudavom",
+					"secondPlural": "atkeliaudavote, atkeliaudavot",
+					"thirdPlural": "atkeliaudavo"
+				},
+				"future": {
+					"firstSingular": "atkeliausiu",
+					"secondSingular": "atkeliausi",
+					"thirdSingular": "atkeliaus",
+					"firstPlural": "atkeliausime, atkeliausim",
+					"secondPlural": "atkeliausite, atkeliausit",
+					"thirdPlural": "atkeliaus"
+				},
+				"conditional": {
+					"firstSingular": "atkeliaučiau",
+					"secondSingular": "atkeliautum, atkeliautumei",
+					"thirdSingular": "atkeliautų",
+					"firstPlural": "atkeliautumėme, atkeliautumėm, atkeliautume",
+					"secondPlural": "atkeliautumėte, atkeliautumėt",
+					"thirdPlural": "atkeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atkeliauk, atkeliauki",
+					"secondPlural": "atkeliaukite, atkeliaukit",
+					"firstPlural": "atkeliaukime, atkeliaukim"
 				}
 			}
 		}

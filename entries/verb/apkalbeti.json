@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apkalbė́ti",
 	"plain": "apkalbėti",
+	"stressedForms": [
+		"apkalbė́ti"
+	],
+	"plainForms": [
+		"apkalbėti",
+		"apkalbu",
+		"apkalbėjau",
+		"apkalbėdavau",
+		"apkalbėsiu",
+		"apkalbėčiau",
+		"apkalbi",
+		"apkalbėjai",
+		"apkalbėdavai",
+		"apkalbėsi",
+		"apkalbėtum",
+		"apkalbėtumei",
+		"apkalba",
+		"apkalbėjo",
+		"apkalbėdavo",
+		"apkalbės",
+		"apkalbėtų",
+		"apkalbame",
+		"apkalbam",
+		"apkalbėjome",
+		"apkalbėjom",
+		"apkalbėdavome",
+		"apkalbėdavom",
+		"apkalbėsime",
+		"apkalbėsim",
+		"apkalbėtumėme",
+		"apkalbėtumėm",
+		"apkalbėtume",
+		"apkalbate",
+		"apkalbat",
+		"apkalbėjote",
+		"apkalbėjot",
+		"apkalbėdavote",
+		"apkalbėdavot",
+		"apkalbėsite",
+		"apkalbėsit",
+		"apkalbėtumėte",
+		"apkalbėtumėt",
+		"apkalbėk",
+		"apkalbėki",
+		"apkalbėkime",
+		"apkalbėkim",
+		"apkalbėkite",
+		"apkalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apkalbė́k, apkalbė́ki",
 					"secondPlural": "apkalbė́kite, apkalbė́kit",
 					"firstPlural": "apkalbė́kime, apkalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apkalbu",
+					"secondSingular": "apkalbi",
+					"thirdSingular": "apkalba",
+					"firstPlural": "apkalbame, apkalbam",
+					"secondPlural": "apkalbate, apkalbat",
+					"thirdPlural": "apkalba"
+				},
+				"past": {
+					"firstSingular": "apkalbėjau",
+					"secondSingular": "apkalbėjai",
+					"thirdSingular": "apkalbėjo",
+					"firstPlural": "apkalbėjome, apkalbėjom",
+					"secondPlural": "apkalbėjote, apkalbėjot",
+					"thirdPlural": "apkalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apkalbėdavau",
+					"secondSingular": "apkalbėdavai",
+					"thirdSingular": "apkalbėdavo",
+					"firstPlural": "apkalbėdavome, apkalbėdavom",
+					"secondPlural": "apkalbėdavote, apkalbėdavot",
+					"thirdPlural": "apkalbėdavo"
+				},
+				"future": {
+					"firstSingular": "apkalbėsiu",
+					"secondSingular": "apkalbėsi",
+					"thirdSingular": "apkalbės",
+					"firstPlural": "apkalbėsime, apkalbėsim",
+					"secondPlural": "apkalbėsite, apkalbėsit",
+					"thirdPlural": "apkalbės"
+				},
+				"conditional": {
+					"firstSingular": "apkalbėčiau",
+					"secondSingular": "apkalbėtum, apkalbėtumei",
+					"thirdSingular": "apkalbėtų",
+					"firstPlural": "apkalbėtumėme, apkalbėtumėm, apkalbėtume",
+					"secondPlural": "apkalbėtumėte, apkalbėtumėt",
+					"thirdPlural": "apkalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apkalbėk, apkalbėki",
+					"secondPlural": "apkalbėkite, apkalbėkit",
+					"firstPlural": "apkalbėkime, apkalbėkim"
 				}
 			}
 		}

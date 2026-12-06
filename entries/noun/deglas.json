@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dẽglas",
 	"plain": "deglas",
+	"stressedForms": [
+		"dẽglas"
+	],
+	"plainForms": [
+		"deglas",
+		"deglai",
+		"deglo",
+		"deglų",
+		"deglui",
+		"deglams",
+		"deglą",
+		"deglus",
+		"deglu",
+		"deglais",
+		"degle",
+		"degluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dẽglais",
 					"locative": "dẽgluose",
 					"vocative": "dẽglai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "deglas",
+					"genitive": "deglo",
+					"dative": "deglui",
+					"accusative": "deglą",
+					"instrumental": "deglu",
+					"locative": "degle",
+					"vocative": "degle"
+				},
+				"plural": {
+					"nominative": "deglai",
+					"genitive": "deglų",
+					"dative": "deglams",
+					"accusative": "deglus",
+					"instrumental": "deglais",
+					"locative": "degluose",
+					"vocative": "deglai"
 				}
 			}
 		}

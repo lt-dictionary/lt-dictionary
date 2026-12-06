@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãdažas",
 	"plain": "padažas",
+	"stressedForms": [
+		"pãdažas"
+	],
+	"plainForms": [
+		"padažas",
+		"padažai",
+		"padažo",
+		"padažų",
+		"padažui",
+		"padažams",
+		"padažą",
+		"padažus",
+		"padažu",
+		"padažais",
+		"padaže",
+		"padažuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pãdažais",
 					"locative": "pãdažuose",
 					"vocative": "pãdažai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "padažas",
+					"genitive": "padažo",
+					"dative": "padažui",
+					"accusative": "padažą",
+					"instrumental": "padažu",
+					"locative": "padaže",
+					"vocative": "padaže"
+				},
+				"plural": {
+					"nominative": "padažai",
+					"genitive": "padažų",
+					"dative": "padažams",
+					"accusative": "padažus",
+					"instrumental": "padažais",
+					"locative": "padažuose",
+					"vocative": "padažai"
 				}
 			}
 		}

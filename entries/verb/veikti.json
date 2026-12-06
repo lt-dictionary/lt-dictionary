@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "veĩkti",
 	"plain": "veikti",
+	"stressedForms": [
+		"veĩkti"
+	],
+	"plainForms": [
+		"veikti",
+		"veikiu",
+		"veikiau",
+		"veikdavau",
+		"veiksiu",
+		"veikčiau",
+		"veiki",
+		"veikei",
+		"veikdavai",
+		"veiksi",
+		"veiktum",
+		"veiktumei",
+		"veikia",
+		"veikė",
+		"veikdavo",
+		"veiks",
+		"veiktų",
+		"veikiame",
+		"veikiam",
+		"veikėme",
+		"veikėm",
+		"veikdavome",
+		"veikdavom",
+		"veiksime",
+		"veiksim",
+		"veiktumėme",
+		"veiktumėm",
+		"veiktume",
+		"veikiate",
+		"veikiat",
+		"veikėte",
+		"veikėt",
+		"veikdavote",
+		"veikdavot",
+		"veiksite",
+		"veiksit",
+		"veiktumėte",
+		"veiktumėt",
+		"veik",
+		"veikime",
+		"veikim",
+		"veikite",
+		"veikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "veĩk, veĩki",
 					"secondPlural": "veĩkite, veĩkit",
 					"firstPlural": "veĩkime, veĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veikiu",
+					"secondSingular": "veiki",
+					"thirdSingular": "veikia",
+					"firstPlural": "veikiame, veikiam",
+					"secondPlural": "veikiate, veikiat",
+					"thirdPlural": "veikia"
+				},
+				"past": {
+					"firstSingular": "veikiau",
+					"secondSingular": "veikei",
+					"thirdSingular": "veikė",
+					"firstPlural": "veikėme, veikėm",
+					"secondPlural": "veikėte, veikėt",
+					"thirdPlural": "veikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "veikdavau",
+					"secondSingular": "veikdavai",
+					"thirdSingular": "veikdavo",
+					"firstPlural": "veikdavome, veikdavom",
+					"secondPlural": "veikdavote, veikdavot",
+					"thirdPlural": "veikdavo"
+				},
+				"future": {
+					"firstSingular": "veiksiu",
+					"secondSingular": "veiksi",
+					"thirdSingular": "veiks",
+					"firstPlural": "veiksime, veiksim",
+					"secondPlural": "veiksite, veiksit",
+					"thirdPlural": "veiks"
+				},
+				"conditional": {
+					"firstSingular": "veikčiau",
+					"secondSingular": "veiktum, veiktumei",
+					"thirdSingular": "veiktų",
+					"firstPlural": "veiktumėme, veiktumėm, veiktume",
+					"secondPlural": "veiktumėte, veiktumėt",
+					"thirdPlural": "veiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "veik, veiki",
+					"secondPlural": "veikite, veikit",
+					"firstPlural": "veikime, veikim"
 				}
 			}
 		}

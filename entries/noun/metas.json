@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mẽtas",
 	"plain": "metas",
+	"stressedForms": [
+		"mẽtas"
+	],
+	"plainForms": [
+		"metas",
+		"metai",
+		"meto",
+		"metų",
+		"metui",
+		"metams",
+		"metą",
+		"metus",
+		"metu",
+		"metais",
+		"mete",
+		"metuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mẽtais",
 					"locative": "mẽtuose",
 					"vocative": "mẽtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "metas",
+					"genitive": "meto",
+					"dative": "metui",
+					"accusative": "metą",
+					"instrumental": "metu",
+					"locative": "mete",
+					"vocative": "mete"
+				},
+				"plural": {
+					"nominative": "metai",
+					"genitive": "metų",
+					"dative": "metams",
+					"accusative": "metus",
+					"instrumental": "metais",
+					"locative": "metuose",
+					"vocative": "metai"
 				}
 			}
 		}

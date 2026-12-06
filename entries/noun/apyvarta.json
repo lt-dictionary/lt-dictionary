@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãpyvarta",
 	"plain": "apyvarta",
+	"stressedForms": [
+		"ãpyvarta"
+	],
+	"plainForms": [
+		"apyvarta",
+		"apyvartos",
+		"apyvartų",
+		"apyvartai",
+		"apyvartoms",
+		"apyvartą",
+		"apyvartas",
+		"apyvartomis",
+		"apyvartoje",
+		"apyvartose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãpyvartomis",
 					"locative": "ãpyvartose",
 					"vocative": "ãpyvartos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apyvarta",
+					"genitive": "apyvartos",
+					"dative": "apyvartai",
+					"accusative": "apyvartą",
+					"instrumental": "apyvarta",
+					"locative": "apyvartoje",
+					"vocative": "apyvarta"
+				},
+				"plural": {
+					"nominative": "apyvartos",
+					"genitive": "apyvartų",
+					"dative": "apyvartoms",
+					"accusative": "apyvartas",
+					"instrumental": "apyvartomis",
+					"locative": "apyvartose",
+					"vocative": "apyvartos"
 				}
 			}
 		}

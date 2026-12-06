@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "knygà",
 	"plain": "knyga",
+	"stressedForms": [
+		"knygà"
+	],
+	"plainForms": [
+		"knyga",
+		"knygos",
+		"knygų",
+		"knygai",
+		"knygoms",
+		"knygą",
+		"knygas",
+		"knygomis",
+		"knygoje",
+		"knygose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "knỹgomis",
 					"locative": "knỹgose",
 					"vocative": "knỹgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "knyga",
+					"genitive": "knygos",
+					"dative": "knygai",
+					"accusative": "knygą",
+					"instrumental": "knyga",
+					"locative": "knygoje",
+					"vocative": "knyga"
+				},
+				"plural": {
+					"nominative": "knygos",
+					"genitive": "knygų",
+					"dative": "knygoms",
+					"accusative": "knygas",
+					"instrumental": "knygomis",
+					"locative": "knygose",
+					"vocative": "knygos"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "teiginỹs",
 	"plain": "teiginys",
+	"stressedForms": [
+		"teiginỹs"
+	],
+	"plainForms": [
+		"teiginys",
+		"teiginiai",
+		"teiginio",
+		"teiginių",
+		"teiginiui",
+		"teiginiams",
+		"teiginį",
+		"teiginius",
+		"teiginiu",
+		"teiginiais",
+		"teiginyje",
+		"teiginiuose",
+		"teiginy"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "teiginiaĩs",
 					"locative": "teiginiuosè",
 					"vocative": "teiginiaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teiginys",
+					"genitive": "teiginio",
+					"dative": "teiginiui",
+					"accusative": "teiginį",
+					"instrumental": "teiginiu",
+					"locative": "teiginyje",
+					"vocative": "teiginy"
+				},
+				"plural": {
+					"nominative": "teiginiai",
+					"genitive": "teiginių",
+					"dative": "teiginiams",
+					"accusative": "teiginius",
+					"instrumental": "teiginiais",
+					"locative": "teiginiuose",
+					"vocative": "teiginiai"
 				}
 			}
 		}

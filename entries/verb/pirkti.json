@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pir̃kti",
 	"plain": "pirkti",
+	"stressedForms": [
+		"pir̃kti"
+	],
+	"plainForms": [
+		"pirkti",
+		"perku",
+		"pirkau",
+		"pirkdavau",
+		"pirksiu",
+		"pirkčiau",
+		"perki",
+		"pirkai",
+		"pirkdavai",
+		"pirksi",
+		"pirktum",
+		"pirktumei",
+		"perka",
+		"pirko",
+		"pirkdavo",
+		"pirks",
+		"pirktų",
+		"perkame",
+		"perkam",
+		"pirkome",
+		"pirkom",
+		"pirkdavome",
+		"pirkdavom",
+		"pirksime",
+		"pirksim",
+		"pirktumėme",
+		"pirktumėm",
+		"pirktume",
+		"perkate",
+		"perkat",
+		"pirkote",
+		"pirkot",
+		"pirkdavote",
+		"pirkdavot",
+		"pirksite",
+		"pirksit",
+		"pirktumėte",
+		"pirktumėt",
+		"pirk",
+		"pirki",
+		"pirkime",
+		"pirkim",
+		"pirkite",
+		"pirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pir̃k, pir̃ki",
 					"secondPlural": "pir̃kite, pir̃kit",
 					"firstPlural": "pir̃kime, pir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perku",
+					"secondSingular": "perki",
+					"thirdSingular": "perka",
+					"firstPlural": "perkame, perkam",
+					"secondPlural": "perkate, perkat",
+					"thirdPlural": "perka"
+				},
+				"past": {
+					"firstSingular": "pirkau",
+					"secondSingular": "pirkai",
+					"thirdSingular": "pirko",
+					"firstPlural": "pirkome, pirkom",
+					"secondPlural": "pirkote, pirkot",
+					"thirdPlural": "pirko"
+				},
+				"pastFrequent": {
+					"firstSingular": "pirkdavau",
+					"secondSingular": "pirkdavai",
+					"thirdSingular": "pirkdavo",
+					"firstPlural": "pirkdavome, pirkdavom",
+					"secondPlural": "pirkdavote, pirkdavot",
+					"thirdPlural": "pirkdavo"
+				},
+				"future": {
+					"firstSingular": "pirksiu",
+					"secondSingular": "pirksi",
+					"thirdSingular": "pirks",
+					"firstPlural": "pirksime, pirksim",
+					"secondPlural": "pirksite, pirksit",
+					"thirdPlural": "pirks"
+				},
+				"conditional": {
+					"firstSingular": "pirkčiau",
+					"secondSingular": "pirktum, pirktumei",
+					"thirdSingular": "pirktų",
+					"firstPlural": "pirktumėme, pirktumėm, pirktume",
+					"secondPlural": "pirktumėte, pirktumėt",
+					"thirdPlural": "pirktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pirk, pirki",
+					"secondPlural": "pirkite, pirkit",
+					"firstPlural": "pirkime, pirkim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "varliãgyvis",
 	"plain": "varliagyvis",
+	"stressedForms": [
+		"varliãgyvis"
+	],
+	"plainForms": [
+		"varliagyvis",
+		"varliagyviai",
+		"varliagyvio",
+		"varliagyvių",
+		"varliagyviui",
+		"varliagyviams",
+		"varliagyvį",
+		"varliagyvius",
+		"varliagyviu",
+		"varliagyviais",
+		"varliagyvyje",
+		"varliagyviuose",
+		"varliagyvi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "varliãgyviais",
 					"locative": "varliãgyviuose",
 					"vocative": "varliãgyviai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varliagyvis",
+					"genitive": "varliagyvio",
+					"dative": "varliagyviui",
+					"accusative": "varliagyvį",
+					"instrumental": "varliagyviu",
+					"locative": "varliagyvyje",
+					"vocative": "varliagyvi"
+				},
+				"plural": {
+					"nominative": "varliagyviai",
+					"genitive": "varliagyvių",
+					"dative": "varliagyviams",
+					"accusative": "varliagyvius",
+					"instrumental": "varliagyviais",
+					"locative": "varliagyviuose",
+					"vocative": "varliagyviai"
 				}
 			}
 		}

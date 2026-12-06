@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "institùcija",
 	"plain": "institucija",
+	"stressedForms": [
+		"institùcija"
+	],
+	"plainForms": [
+		"institucija",
+		"institucijos",
+		"institucijų",
+		"institucijai",
+		"institucijoms",
+		"instituciją",
+		"institucijas",
+		"institucijomis",
+		"institucijoje",
+		"institucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "institùcijomis",
 					"locative": "institùcijose",
 					"vocative": "institùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "institucija",
+					"genitive": "institucijos",
+					"dative": "institucijai",
+					"accusative": "instituciją",
+					"instrumental": "institucija",
+					"locative": "institucijoje",
+					"vocative": "institucija"
+				},
+				"plural": {
+					"nominative": "institucijos",
+					"genitive": "institucijų",
+					"dative": "institucijoms",
+					"accusative": "institucijas",
+					"instrumental": "institucijomis",
+					"locative": "institucijose",
+					"vocative": "institucijos"
 				}
 			}
 		}

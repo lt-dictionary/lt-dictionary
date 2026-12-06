@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apsakýti",
 	"plain": "apsakyti",
+	"stressedForms": [
+		"apsakýti"
+	],
+	"plainForms": [
+		"apsakyti",
+		"apsakau",
+		"apsakiau",
+		"apsakydavau",
+		"apsakysiu",
+		"apsakyčiau",
+		"apsakai",
+		"apsakei",
+		"apsakydavai",
+		"apsakysi",
+		"apsakytum",
+		"apsakytumei",
+		"apsako",
+		"apsakė",
+		"apsakydavo",
+		"apsakys",
+		"apsakytų",
+		"apsakome",
+		"apsakom",
+		"apsakėme",
+		"apsakėm",
+		"apsakydavome",
+		"apsakydavom",
+		"apsakysime",
+		"apsakysim",
+		"apsakytumėme",
+		"apsakytumėm",
+		"apsakytume",
+		"apsakote",
+		"apsakot",
+		"apsakėte",
+		"apsakėt",
+		"apsakydavote",
+		"apsakydavot",
+		"apsakysite",
+		"apsakysit",
+		"apsakytumėte",
+		"apsakytumėt",
+		"apsakyk",
+		"apsakyki",
+		"apsakykime",
+		"apsakykim",
+		"apsakykite",
+		"apsakykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apsakýk, apsakýki",
 					"secondPlural": "apsakýkite, apsakýkit",
 					"firstPlural": "apsakýkime, apsakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apsakau",
+					"secondSingular": "apsakai",
+					"thirdSingular": "apsako",
+					"firstPlural": "apsakome, apsakom",
+					"secondPlural": "apsakote, apsakot",
+					"thirdPlural": "apsako"
+				},
+				"past": {
+					"firstSingular": "apsakiau",
+					"secondSingular": "apsakei",
+					"thirdSingular": "apsakė",
+					"firstPlural": "apsakėme, apsakėm",
+					"secondPlural": "apsakėte, apsakėt",
+					"thirdPlural": "apsakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apsakydavau",
+					"secondSingular": "apsakydavai",
+					"thirdSingular": "apsakydavo",
+					"firstPlural": "apsakydavome, apsakydavom",
+					"secondPlural": "apsakydavote, apsakydavot",
+					"thirdPlural": "apsakydavo"
+				},
+				"future": {
+					"firstSingular": "apsakysiu",
+					"secondSingular": "apsakysi",
+					"thirdSingular": "apsakys",
+					"firstPlural": "apsakysime, apsakysim",
+					"secondPlural": "apsakysite, apsakysit",
+					"thirdPlural": "apsakys"
+				},
+				"conditional": {
+					"firstSingular": "apsakyčiau",
+					"secondSingular": "apsakytum, apsakytumei",
+					"thirdSingular": "apsakytų",
+					"firstPlural": "apsakytumėme, apsakytumėm, apsakytume",
+					"secondPlural": "apsakytumėte, apsakytumėt",
+					"thirdPlural": "apsakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apsakyk, apsakyki",
+					"secondPlural": "apsakykite, apsakykit",
+					"firstPlural": "apsakykime, apsakykim"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "šìkti",
 	"plain": "šikti",
+	"stressedForms": [
+		"šìkti"
+	],
+	"plainForms": [
+		"šikti",
+		"šiku",
+		"šikau",
+		"šikdavau",
+		"šiksiu",
+		"šikčiau",
+		"šiki",
+		"šikai",
+		"šikdavai",
+		"šiksi",
+		"šiktum",
+		"šiktumei",
+		"šika",
+		"šiko",
+		"šikdavo",
+		"šiks",
+		"šiktų",
+		"šikame",
+		"šikam",
+		"šikome",
+		"šikom",
+		"šikdavome",
+		"šikdavom",
+		"šiksime",
+		"šiksim",
+		"šiktumėme",
+		"šiktumėm",
+		"šiktume",
+		"šikate",
+		"šikat",
+		"šikote",
+		"šikot",
+		"šikdavote",
+		"šikdavot",
+		"šiksite",
+		"šiksit",
+		"šiktumėte",
+		"šiktumėt",
+		"šik",
+		"šikime",
+		"šikim",
+		"šikite",
+		"šikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "šìk, šìki",
 					"secondPlural": "šìkite, šìkit",
 					"firstPlural": "šìkime, šìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šiku",
+					"secondSingular": "šiki",
+					"thirdSingular": "šika",
+					"firstPlural": "šikame, šikam",
+					"secondPlural": "šikate, šikat",
+					"thirdPlural": "šika"
+				},
+				"past": {
+					"firstSingular": "šikau",
+					"secondSingular": "šikai",
+					"thirdSingular": "šiko",
+					"firstPlural": "šikome, šikom",
+					"secondPlural": "šikote, šikot",
+					"thirdPlural": "šiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "šikdavau",
+					"secondSingular": "šikdavai",
+					"thirdSingular": "šikdavo",
+					"firstPlural": "šikdavome, šikdavom",
+					"secondPlural": "šikdavote, šikdavot",
+					"thirdPlural": "šikdavo"
+				},
+				"future": {
+					"firstSingular": "šiksiu",
+					"secondSingular": "šiksi",
+					"thirdSingular": "šiks",
+					"firstPlural": "šiksime, šiksim",
+					"secondPlural": "šiksite, šiksit",
+					"thirdPlural": "šiks"
+				},
+				"conditional": {
+					"firstSingular": "šikčiau",
+					"secondSingular": "šiktum, šiktumei",
+					"thirdSingular": "šiktų",
+					"firstPlural": "šiktumėme, šiktumėm, šiktume",
+					"secondPlural": "šiktumėte, šiktumėt",
+					"thirdPlural": "šiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šik, šiki",
+					"secondPlural": "šikite, šikit",
+					"firstPlural": "šikime, šikim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sijõnas",
 	"plain": "sijonas",
+	"stressedForms": [
+		"sijõnas"
+	],
+	"plainForms": [
+		"sijonas",
+		"sijonai",
+		"sijono",
+		"sijonų",
+		"sijonui",
+		"sijonams",
+		"sijoną",
+		"sijonus",
+		"sijonu",
+		"sijonais",
+		"sijone",
+		"sijonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sijõnais",
 					"locative": "sijõnuose",
 					"vocative": "sijõnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sijonas",
+					"genitive": "sijono",
+					"dative": "sijonui",
+					"accusative": "sijoną",
+					"instrumental": "sijonu",
+					"locative": "sijone",
+					"vocative": "sijone"
+				},
+				"plural": {
+					"nominative": "sijonai",
+					"genitive": "sijonų",
+					"dative": "sijonams",
+					"accusative": "sijonus",
+					"instrumental": "sijonais",
+					"locative": "sijonuose",
+					"vocative": "sijonai"
 				}
 			}
 		}

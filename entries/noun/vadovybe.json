@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vadovýbė",
 	"plain": "vadovybė",
+	"stressedForms": [
+		"vadovýbė"
+	],
+	"plainForms": [
+		"vadovybė",
+		"vadovybės",
+		"vadovybių",
+		"vadovybei",
+		"vadovybėms",
+		"vadovybę",
+		"vadovybes",
+		"vadovybe",
+		"vadovybėmis",
+		"vadovybėje",
+		"vadovybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vadovýbėmis",
 					"locative": "vadovýbėse",
 					"vocative": "vadovýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vadovybė",
+					"genitive": "vadovybės",
+					"dative": "vadovybei",
+					"accusative": "vadovybę",
+					"instrumental": "vadovybe",
+					"locative": "vadovybėje",
+					"vocative": "vadovybe"
+				},
+				"plural": {
+					"nominative": "vadovybės",
+					"genitive": "vadovybių",
+					"dative": "vadovybėms",
+					"accusative": "vadovybes",
+					"instrumental": "vadovybėmis",
+					"locative": "vadovybėse",
+					"vocative": "vadovybės"
 				}
 			}
 		}

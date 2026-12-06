@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "plàkti",
 	"plain": "plakti",
+	"stressedForms": [
+		"plàkti"
+	],
+	"plainForms": [
+		"plakti",
+		"plaku",
+		"plakiau",
+		"plakdavau",
+		"plaksiu",
+		"plakčiau",
+		"plaki",
+		"plakei",
+		"plakdavai",
+		"plaksi",
+		"plaktum",
+		"plaktumei",
+		"plaka",
+		"plakė",
+		"plakdavo",
+		"plaks",
+		"plaktų",
+		"plakame",
+		"plakam",
+		"plakėme",
+		"plakėm",
+		"plakdavome",
+		"plakdavom",
+		"plaksime",
+		"plaksim",
+		"plaktumėme",
+		"plaktumėm",
+		"plaktume",
+		"plakate",
+		"plakat",
+		"plakėte",
+		"plakėt",
+		"plakdavote",
+		"plakdavot",
+		"plaksite",
+		"plaksit",
+		"plaktumėte",
+		"plaktumėt",
+		"plak",
+		"plakime",
+		"plakim",
+		"plakite",
+		"plakit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "plàk, plàki",
 					"secondPlural": "plàkite, plàkit",
 					"firstPlural": "plàkime, plàkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "plaku",
+					"secondSingular": "plaki",
+					"thirdSingular": "plaka",
+					"firstPlural": "plakame, plakam",
+					"secondPlural": "plakate, plakat",
+					"thirdPlural": "plaka"
+				},
+				"past": {
+					"firstSingular": "plakiau",
+					"secondSingular": "plakei",
+					"thirdSingular": "plakė",
+					"firstPlural": "plakėme, plakėm",
+					"secondPlural": "plakėte, plakėt",
+					"thirdPlural": "plakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "plakdavau",
+					"secondSingular": "plakdavai",
+					"thirdSingular": "plakdavo",
+					"firstPlural": "plakdavome, plakdavom",
+					"secondPlural": "plakdavote, plakdavot",
+					"thirdPlural": "plakdavo"
+				},
+				"future": {
+					"firstSingular": "plaksiu",
+					"secondSingular": "plaksi",
+					"thirdSingular": "plaks",
+					"firstPlural": "plaksime, plaksim",
+					"secondPlural": "plaksite, plaksit",
+					"thirdPlural": "plaks"
+				},
+				"conditional": {
+					"firstSingular": "plakčiau",
+					"secondSingular": "plaktum, plaktumei",
+					"thirdSingular": "plaktų",
+					"firstPlural": "plaktumėme, plaktumėm, plaktume",
+					"secondPlural": "plaktumėte, plaktumėt",
+					"thirdPlural": "plaktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "plak, plaki",
+					"secondPlural": "plakite, plakit",
+					"firstPlural": "plakime, plakim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "svarbà",
 	"plain": "svarba",
+	"stressedForms": [
+		"svarbà"
+	],
+	"plainForms": [
+		"svarba",
+		"svarbos",
+		"svarbų",
+		"svarbai",
+		"svarboms",
+		"svarbą",
+		"svarbas",
+		"svarbomis",
+		"svarboje",
+		"svarbose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "svarbomìs",
 					"locative": "svarbosè",
 					"vocative": "svar̃bos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svarba",
+					"genitive": "svarbos",
+					"dative": "svarbai",
+					"accusative": "svarbą",
+					"instrumental": "svarba",
+					"locative": "svarboje",
+					"vocative": "svarba"
+				},
+				"plural": {
+					"nominative": "svarbos",
+					"genitive": "svarbų",
+					"dative": "svarboms",
+					"accusative": "svarbas",
+					"instrumental": "svarbomis",
+					"locative": "svarbose",
+					"vocative": "svarbos"
 				}
 			}
 		}

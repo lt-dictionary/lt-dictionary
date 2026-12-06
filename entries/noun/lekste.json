@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "lėkštė̃",
 	"plain": "lėkštė",
+	"stressedForms": [
+		"lėkštė̃"
+	],
+	"plainForms": [
+		"lėkštė",
+		"lėkštės",
+		"lėkščių",
+		"lėkštei",
+		"lėkštėms",
+		"lėkštę",
+		"lėkštes",
+		"lėkšte",
+		"lėkštėmis",
+		"lėkštėje",
+		"lėkštėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "lėkštėmìs",
 					"locative": "lėkštėsè",
 					"vocative": "lė̃kštės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lėkštė",
+					"genitive": "lėkštės",
+					"dative": "lėkštei",
+					"accusative": "lėkštę",
+					"instrumental": "lėkšte",
+					"locative": "lėkštėje",
+					"vocative": "lėkšte"
+				},
+				"plural": {
+					"nominative": "lėkštės",
+					"genitive": "lėkščių",
+					"dative": "lėkštėms",
+					"accusative": "lėkštes",
+					"instrumental": "lėkštėmis",
+					"locative": "lėkštėse",
+					"vocative": "lėkštės"
 				}
 			}
 		}

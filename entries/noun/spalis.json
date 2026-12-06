@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "spãlis",
 	"plain": "spalis",
+	"stressedForms": [
+		"spãlis"
+	],
+	"plainForms": [
+		"spalis",
+		"spaliai",
+		"spalio",
+		"spalių",
+		"spaliui",
+		"spaliams",
+		"spalį",
+		"spalius",
+		"spaliu",
+		"spaliais",
+		"spalyje",
+		"spaliuose",
+		"spali"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "spãliais",
 					"locative": "spãliuose",
 					"vocative": "spãliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "spalis",
+					"genitive": "spalio",
+					"dative": "spaliui",
+					"accusative": "spalį",
+					"instrumental": "spaliu",
+					"locative": "spalyje",
+					"vocative": "spali"
+				},
+				"plural": {
+					"nominative": "spaliai",
+					"genitive": "spalių",
+					"dative": "spaliams",
+					"accusative": "spalius",
+					"instrumental": "spaliais",
+					"locative": "spaliuose",
+					"vocative": "spaliai"
 				}
 			}
 		}

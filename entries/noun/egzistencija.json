@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "egzisténcija",
 	"plain": "egzistencija",
+	"stressedForms": [
+		"egzisténcija"
+	],
+	"plainForms": [
+		"egzistencija",
+		"egzistencijos",
+		"egzistencijų",
+		"egzistencijai",
+		"egzistencijoms",
+		"egzistenciją",
+		"egzistencijas",
+		"egzistencijomis",
+		"egzistencijoje",
+		"egzistencijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "egzisténcijomis",
 					"locative": "egzisténcijose",
 					"vocative": "egzisténcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "egzistencija",
+					"genitive": "egzistencijos",
+					"dative": "egzistencijai",
+					"accusative": "egzistenciją",
+					"instrumental": "egzistencija",
+					"locative": "egzistencijoje",
+					"vocative": "egzistencija"
+				},
+				"plural": {
+					"nominative": "egzistencijos",
+					"genitive": "egzistencijų",
+					"dative": "egzistencijoms",
+					"accusative": "egzistencijas",
+					"instrumental": "egzistencijomis",
+					"locative": "egzistencijose",
+					"vocative": "egzistencijos"
 				}
 			}
 		}

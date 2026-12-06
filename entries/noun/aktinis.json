@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "aktìnis",
 	"plain": "aktinis",
+	"stressedForms": [
+		"aktìnis"
+	],
+	"plainForms": [
+		"aktinis",
+		"aktiniai",
+		"aktinio",
+		"aktinių",
+		"aktiniui",
+		"aktiniams",
+		"aktinį",
+		"aktinius",
+		"aktiniu",
+		"aktiniais",
+		"aktinyje",
+		"aktiniuose",
+		"aktini"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "aktìniais",
 					"locative": "aktìniuose",
 					"vocative": "aktìniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aktinis",
+					"genitive": "aktinio",
+					"dative": "aktiniui",
+					"accusative": "aktinį",
+					"instrumental": "aktiniu",
+					"locative": "aktinyje",
+					"vocative": "aktini"
+				},
+				"plural": {
+					"nominative": "aktiniai",
+					"genitive": "aktinių",
+					"dative": "aktiniams",
+					"accusative": "aktinius",
+					"instrumental": "aktiniais",
+					"locative": "aktiniuose",
+					"vocative": "aktiniai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ideològija",
 	"plain": "ideologija",
+	"stressedForms": [
+		"ideològija"
+	],
+	"plainForms": [
+		"ideologija",
+		"ideologijos",
+		"ideologijų",
+		"ideologijai",
+		"ideologijoms",
+		"ideologiją",
+		"ideologijas",
+		"ideologijomis",
+		"ideologijoje",
+		"ideologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ideològijomis",
 					"locative": "ideològijose",
 					"vocative": "ideològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ideologija",
+					"genitive": "ideologijos",
+					"dative": "ideologijai",
+					"accusative": "ideologiją",
+					"instrumental": "ideologija",
+					"locative": "ideologijoje",
+					"vocative": "ideologija"
+				},
+				"plural": {
+					"nominative": "ideologijos",
+					"genitive": "ideologijų",
+					"dative": "ideologijoms",
+					"accusative": "ideologijas",
+					"instrumental": "ideologijomis",
+					"locative": "ideologijose",
+					"vocative": "ideologijos"
 				}
 			}
 		}

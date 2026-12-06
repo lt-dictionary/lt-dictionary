@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pripràsti",
 	"plain": "priprasti",
+	"stressedForms": [
+		"pripràsti"
+	],
+	"plainForms": [
+		"priprasti",
+		"priprantu",
+		"pripratau",
+		"priprasdavau",
+		"priprasiu",
+		"priprasčiau",
+		"pripranti",
+		"pripratai",
+		"priprasdavai",
+		"priprasi",
+		"priprastum",
+		"priprastumei",
+		"pripranta",
+		"priprato",
+		"priprasdavo",
+		"pripras",
+		"priprastų",
+		"priprantame",
+		"priprantam",
+		"pripratome",
+		"pripratom",
+		"priprasdavome",
+		"priprasdavom",
+		"priprasime",
+		"priprasim",
+		"priprastumėme",
+		"priprastumėm",
+		"priprastume",
+		"priprantate",
+		"priprantat",
+		"pripratote",
+		"pripratot",
+		"priprasdavote",
+		"priprasdavot",
+		"priprasite",
+		"priprasit",
+		"priprastumėte",
+		"priprastumėt",
+		"priprask",
+		"pripraski",
+		"pripraskime",
+		"pripraskim",
+		"pripraskite",
+		"pripraskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pripràsk, pripràski",
 					"secondPlural": "pripràskite, pripràskit",
 					"firstPlural": "pripràskime, pripràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "priprantu",
+					"secondSingular": "pripranti",
+					"thirdSingular": "pripranta",
+					"firstPlural": "priprantame, priprantam",
+					"secondPlural": "priprantate, priprantat",
+					"thirdPlural": "pripranta"
+				},
+				"past": {
+					"firstSingular": "pripratau",
+					"secondSingular": "pripratai",
+					"thirdSingular": "priprato",
+					"firstPlural": "pripratome, pripratom",
+					"secondPlural": "pripratote, pripratot",
+					"thirdPlural": "priprato"
+				},
+				"pastFrequent": {
+					"firstSingular": "priprasdavau",
+					"secondSingular": "priprasdavai",
+					"thirdSingular": "priprasdavo",
+					"firstPlural": "priprasdavome, priprasdavom",
+					"secondPlural": "priprasdavote, priprasdavot",
+					"thirdPlural": "priprasdavo"
+				},
+				"future": {
+					"firstSingular": "priprasiu",
+					"secondSingular": "priprasi",
+					"thirdSingular": "pripras",
+					"firstPlural": "priprasime, priprasim",
+					"secondPlural": "priprasite, priprasit",
+					"thirdPlural": "pripras"
+				},
+				"conditional": {
+					"firstSingular": "priprasčiau",
+					"secondSingular": "priprastum, priprastumei",
+					"thirdSingular": "priprastų",
+					"firstPlural": "priprastumėme, priprastumėm, priprastume",
+					"secondPlural": "priprastumėte, priprastumėt",
+					"thirdPlural": "priprastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "priprask, pripraski",
+					"secondPlural": "pripraskite, pripraskit",
+					"firstPlural": "pripraskime, pripraskim"
 				}
 			}
 		}

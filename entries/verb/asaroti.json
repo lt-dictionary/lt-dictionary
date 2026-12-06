@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ãšaroti",
 	"plain": "ašaroti",
+	"stressedForms": [
+		"ãšaroti"
+	],
+	"plainForms": [
+		"ašaroti",
+		"ašaroju",
+		"ašarojau",
+		"ašarodavau",
+		"ašarosiu",
+		"ašaročiau",
+		"ašaroji",
+		"ašarojai",
+		"ašarodavai",
+		"ašarosi",
+		"ašarotum",
+		"ašarotumei",
+		"ašaroja",
+		"ašarojo",
+		"ašarodavo",
+		"ašaros",
+		"ašarotų",
+		"ašarojame",
+		"ašarojam",
+		"ašarojome",
+		"ašarojom",
+		"ašarodavome",
+		"ašarodavom",
+		"ašarosime",
+		"ašarosim",
+		"ašarotumėme",
+		"ašarotumėm",
+		"ašarotume",
+		"ašarojate",
+		"ašarojat",
+		"ašarojote",
+		"ašarojot",
+		"ašarodavote",
+		"ašarodavot",
+		"ašarosite",
+		"ašarosit",
+		"ašarotumėte",
+		"ašarotumėt",
+		"ašarok",
+		"ašaroki",
+		"ašarokime",
+		"ašarokim",
+		"ašarokite",
+		"ašarokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ãšarok, ãšaroki",
 					"secondPlural": "ãšarokite, ãšarokit",
 					"firstPlural": "ãšarokime, ãšarokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ašaroju",
+					"secondSingular": "ašaroji",
+					"thirdSingular": "ašaroja",
+					"firstPlural": "ašarojame, ašarojam",
+					"secondPlural": "ašarojate, ašarojat",
+					"thirdPlural": "ašaroja"
+				},
+				"past": {
+					"firstSingular": "ašarojau",
+					"secondSingular": "ašarojai",
+					"thirdSingular": "ašarojo",
+					"firstPlural": "ašarojome, ašarojom",
+					"secondPlural": "ašarojote, ašarojot",
+					"thirdPlural": "ašarojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ašarodavau",
+					"secondSingular": "ašarodavai",
+					"thirdSingular": "ašarodavo",
+					"firstPlural": "ašarodavome, ašarodavom",
+					"secondPlural": "ašarodavote, ašarodavot",
+					"thirdPlural": "ašarodavo"
+				},
+				"future": {
+					"firstSingular": "ašarosiu",
+					"secondSingular": "ašarosi",
+					"thirdSingular": "ašaros",
+					"firstPlural": "ašarosime, ašarosim",
+					"secondPlural": "ašarosite, ašarosit",
+					"thirdPlural": "ašaros"
+				},
+				"conditional": {
+					"firstSingular": "ašaročiau",
+					"secondSingular": "ašarotum, ašarotumei",
+					"thirdSingular": "ašarotų",
+					"firstPlural": "ašarotumėme, ašarotumėm, ašarotume",
+					"secondPlural": "ašarotumėte, ašarotumėt",
+					"thirdPlural": "ašarotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ašarok, ašaroki",
+					"secondPlural": "ašarokite, ašarokit",
+					"firstPlural": "ašarokime, ašarokim"
 				}
 			}
 		}

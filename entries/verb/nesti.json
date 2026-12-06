@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "nèšti",
 	"plain": "nešti",
+	"stressedForms": [
+		"nèšti"
+	],
+	"plainForms": [
+		"nešti",
+		"nešu",
+		"nešiau",
+		"nešdavau",
+		"nešiu",
+		"neščiau",
+		"neši",
+		"nešei",
+		"nešdavai",
+		"neštum",
+		"neštumei",
+		"neša",
+		"nešė",
+		"nešdavo",
+		"neš",
+		"neštų",
+		"nešame",
+		"nešam",
+		"nešėme",
+		"nešėm",
+		"nešdavome",
+		"nešdavom",
+		"nešime",
+		"nešim",
+		"neštumėme",
+		"neštumėm",
+		"neštume",
+		"nešate",
+		"nešat",
+		"nešėte",
+		"nešėt",
+		"nešdavote",
+		"nešdavot",
+		"nešite",
+		"nešit",
+		"neštumėte",
+		"neštumėt",
+		"nešk",
+		"neški",
+		"neškime",
+		"neškim",
+		"neškite",
+		"neškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "nèšk, nèški",
 					"secondPlural": "nèškite, nèškit",
 					"firstPlural": "nèškime, nèškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nešu",
+					"secondSingular": "neši",
+					"thirdSingular": "neša",
+					"firstPlural": "nešame, nešam",
+					"secondPlural": "nešate, nešat",
+					"thirdPlural": "neša"
+				},
+				"past": {
+					"firstSingular": "nešiau",
+					"secondSingular": "nešei",
+					"thirdSingular": "nešė",
+					"firstPlural": "nešėme, nešėm",
+					"secondPlural": "nešėte, nešėt",
+					"thirdPlural": "nešė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nešdavau",
+					"secondSingular": "nešdavai",
+					"thirdSingular": "nešdavo",
+					"firstPlural": "nešdavome, nešdavom",
+					"secondPlural": "nešdavote, nešdavot",
+					"thirdPlural": "nešdavo"
+				},
+				"future": {
+					"firstSingular": "nešiu",
+					"secondSingular": "neši",
+					"thirdSingular": "neš",
+					"firstPlural": "nešime, nešim",
+					"secondPlural": "nešite, nešit",
+					"thirdPlural": "neš"
+				},
+				"conditional": {
+					"firstSingular": "neščiau",
+					"secondSingular": "neštum, neštumei",
+					"thirdSingular": "neštų",
+					"firstPlural": "neštumėme, neštumėm, neštume",
+					"secondPlural": "neštumėte, neštumėt",
+					"thirdPlural": "neštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nešk, neški",
+					"secondPlural": "neškite, neškit",
+					"firstPlural": "neškime, neškim"
 				}
 			}
 		}

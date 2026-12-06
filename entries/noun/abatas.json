@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "abãtas",
 	"plain": "abatas",
+	"stressedForms": [
+		"abãtas"
+	],
+	"plainForms": [
+		"abatas",
+		"abatai",
+		"abato",
+		"abatų",
+		"abatui",
+		"abatams",
+		"abatą",
+		"abatus",
+		"abatu",
+		"abatais",
+		"abate",
+		"abatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "abãtais",
 					"locative": "abãtuose",
 					"vocative": "abãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abatas",
+					"genitive": "abato",
+					"dative": "abatui",
+					"accusative": "abatą",
+					"instrumental": "abatu",
+					"locative": "abate",
+					"vocative": "abate"
+				},
+				"plural": {
+					"nominative": "abatai",
+					"genitive": "abatų",
+					"dative": "abatams",
+					"accusative": "abatus",
+					"instrumental": "abatais",
+					"locative": "abatuose",
+					"vocative": "abatai"
 				}
 			}
 		}

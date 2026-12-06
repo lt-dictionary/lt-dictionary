@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kiškà",
 	"plain": "kiška",
+	"stressedForms": [
+		"kiškà"
+	],
+	"plainForms": [
+		"kiška",
+		"kiškos",
+		"kiškų",
+		"kiškai",
+		"kiškoms",
+		"kišką",
+		"kiškas",
+		"kiškomis",
+		"kiškoje",
+		"kiškose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kìškomis",
 					"locative": "kìškose",
 					"vocative": "kìškos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiška",
+					"genitive": "kiškos",
+					"dative": "kiškai",
+					"accusative": "kišką",
+					"instrumental": "kiška",
+					"locative": "kiškoje",
+					"vocative": "kiška"
+				},
+				"plural": {
+					"nominative": "kiškos",
+					"genitive": "kiškų",
+					"dative": "kiškoms",
+					"accusative": "kiškas",
+					"instrumental": "kiškomis",
+					"locative": "kiškose",
+					"vocative": "kiškos"
 				}
 			}
 		}

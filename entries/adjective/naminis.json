@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "namìnis",
 	"plain": "naminis",
+	"stressedForms": [
+		"namìnis"
+	],
+	"plainForms": [
+		"naminis",
+		"naminiai",
+		"naminė",
+		"naminės",
+		"naminio",
+		"naminių",
+		"naminiam",
+		"naminiams",
+		"naminei",
+		"naminėms",
+		"naminį",
+		"naminius",
+		"naminę",
+		"namines",
+		"naminiu",
+		"naminiais",
+		"namine",
+		"naminėmis",
+		"naminiame",
+		"naminiuose",
+		"naminėje",
+		"naminėse",
+		"naminysis",
+		"naminieji",
+		"naminioji",
+		"naminiosios",
+		"naminiojo",
+		"naminiųjų",
+		"naminiajam",
+		"naminiesiems",
+		"naminiajai",
+		"naminiosioms",
+		"naminįjį",
+		"naminiuosius",
+		"naminiąją",
+		"naminiąsias",
+		"naminiuoju",
+		"naminiaisiais",
+		"naminiąja",
+		"naminiosiomis",
+		"naminiajame",
+		"naminiuosiuose",
+		"naminiojoje",
+		"naminiosiose",
+		"naminesnis",
+		"naminesni",
+		"naminesnė",
+		"naminesnės",
+		"naminesnio",
+		"naminesnių",
+		"naminesniam",
+		"naminesniems",
+		"naminesnei",
+		"naminesnėms",
+		"naminesnį",
+		"naminesnius",
+		"naminesnę",
+		"naminesnes",
+		"naminesniu",
+		"naminesniais",
+		"naminesne",
+		"naminesnėmis",
+		"naminesniame",
+		"naminesniuose",
+		"naminesnėje",
+		"naminesnėse",
+		"naminiausias",
+		"naminiausi",
+		"naminiausia",
+		"naminiausios",
+		"naminiausio",
+		"naminiausių",
+		"naminiausiam",
+		"naminiausiems",
+		"naminiausiai",
+		"naminiausioms",
+		"naminiausią",
+		"naminiausius",
+		"naminiausiu",
+		"naminiausiais",
+		"naminiausiomis",
+		"naminiausiame",
+		"naminiausiuose",
+		"naminiausioje",
+		"naminiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "naminiáusiomis",
 					"locative": "naminiáusiose",
 					"vocative": "naminiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naminis",
+					"genitive": "naminio",
+					"dative": "naminiam",
+					"accusative": "naminį",
+					"instrumental": "naminiu",
+					"locative": "naminiame",
+					"vocative": "naminis"
+				},
+				"masculine.plural": {
+					"nominative": "naminiai",
+					"genitive": "naminių",
+					"dative": "naminiams",
+					"accusative": "naminius",
+					"instrumental": "naminiais",
+					"locative": "naminiuose",
+					"vocative": "naminiai"
+				},
+				"feminine.singular": {
+					"nominative": "naminė",
+					"genitive": "naminės",
+					"dative": "naminei",
+					"accusative": "naminę",
+					"instrumental": "namine",
+					"locative": "naminėje",
+					"vocative": "naminė"
+				},
+				"feminine.plural": {
+					"nominative": "naminės",
+					"genitive": "naminių",
+					"dative": "naminėms",
+					"accusative": "namines",
+					"instrumental": "naminėmis",
+					"locative": "naminėse",
+					"vocative": "naminės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naminysis",
+					"genitive": "naminiojo",
+					"dative": "naminiajam",
+					"accusative": "naminįjį",
+					"instrumental": "naminiuoju",
+					"locative": "naminiajame",
+					"vocative": "naminysis"
+				},
+				"masculine.plural": {
+					"nominative": "naminieji",
+					"genitive": "naminiųjų",
+					"dative": "naminiesiems",
+					"accusative": "naminiuosius",
+					"instrumental": "naminiaisiais",
+					"locative": "naminiuosiuose",
+					"vocative": "naminieji"
+				},
+				"feminine.singular": {
+					"nominative": "naminioji",
+					"genitive": "naminiosios",
+					"dative": "naminiajai",
+					"accusative": "naminiąją",
+					"instrumental": "naminiąja",
+					"locative": "naminiojoje",
+					"vocative": "naminioji"
+				},
+				"feminine.plural": {
+					"nominative": "naminiosios",
+					"genitive": "naminiųjų",
+					"dative": "naminiosioms",
+					"accusative": "naminiąsias",
+					"instrumental": "naminiosiomis",
+					"locative": "naminiosiose",
+					"vocative": "naminiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "naminesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naminesnis",
+					"genitive": "naminesnio",
+					"dative": "naminesniam",
+					"accusative": "naminesnį",
+					"instrumental": "naminesniu",
+					"locative": "naminesniame",
+					"vocative": "naminesnis"
+				},
+				"masculine.plural": {
+					"nominative": "naminesni",
+					"genitive": "naminesnių",
+					"dative": "naminesniems",
+					"accusative": "naminesnius",
+					"instrumental": "naminesniais",
+					"locative": "naminesniuose",
+					"vocative": "naminesni"
+				},
+				"feminine.singular": {
+					"nominative": "naminesnė",
+					"genitive": "naminesnės",
+					"dative": "naminesnei",
+					"accusative": "naminesnę",
+					"instrumental": "naminesne",
+					"locative": "naminesnėje",
+					"vocative": "naminesnė"
+				},
+				"feminine.plural": {
+					"nominative": "naminesnės",
+					"genitive": "naminesnių",
+					"dative": "naminesnėms",
+					"accusative": "naminesnes",
+					"instrumental": "naminesnėmis",
+					"locative": "naminesnėse",
+					"vocative": "naminesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "naminiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naminiausias",
+					"genitive": "naminiausio",
+					"dative": "naminiausiam",
+					"accusative": "naminiausią",
+					"instrumental": "naminiausiu",
+					"locative": "naminiausiame",
+					"vocative": "naminiausias"
+				},
+				"masculine.plural": {
+					"nominative": "naminiausi",
+					"genitive": "naminiausių",
+					"dative": "naminiausiems",
+					"accusative": "naminiausius",
+					"instrumental": "naminiausiais",
+					"locative": "naminiausiuose",
+					"vocative": "naminiausi"
+				},
+				"feminine.singular": {
+					"nominative": "naminiausia",
+					"genitive": "naminiausios",
+					"dative": "naminiausiai",
+					"accusative": "naminiausią",
+					"instrumental": "naminiausia",
+					"locative": "naminiausioje",
+					"vocative": "naminiausia"
+				},
+				"feminine.plural": {
+					"nominative": "naminiausios",
+					"genitive": "naminiausių",
+					"dative": "naminiausioms",
+					"accusative": "naminiausias",
+					"instrumental": "naminiausiomis",
+					"locative": "naminiausiose",
+					"vocative": "naminiausios"
 				}
 			}
 		}

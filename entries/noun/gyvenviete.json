@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "gyvenvíetė",
 	"plain": "gyvenvietė",
+	"stressedForms": [
+		"gyvenvíetė"
+	],
+	"plainForms": [
+		"gyvenvietė",
+		"gyvenvietės",
+		"gyvenviečių",
+		"gyvenvietei",
+		"gyvenvietėms",
+		"gyvenvietę",
+		"gyvenvietes",
+		"gyvenviete",
+		"gyvenvietėmis",
+		"gyvenvietėje",
+		"gyvenvietėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "gyvenvíetėmis",
 					"locative": "gyvenvíetėse",
 					"vocative": "gyvenvíetės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gyvenvietė",
+					"genitive": "gyvenvietės",
+					"dative": "gyvenvietei",
+					"accusative": "gyvenvietę",
+					"instrumental": "gyvenviete",
+					"locative": "gyvenvietėje",
+					"vocative": "gyvenviete"
+				},
+				"plural": {
+					"nominative": "gyvenvietės",
+					"genitive": "gyvenviečių",
+					"dative": "gyvenvietėms",
+					"accusative": "gyvenvietes",
+					"instrumental": "gyvenvietėmis",
+					"locative": "gyvenvietėse",
+					"vocative": "gyvenvietės"
 				}
 			}
 		}

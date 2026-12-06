@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "intelèktas",
 	"plain": "intelektas",
+	"stressedForms": [
+		"intelèktas"
+	],
+	"plainForms": [
+		"intelektas",
+		"intelektai",
+		"intelekto",
+		"intelektų",
+		"intelektui",
+		"intelektams",
+		"intelektą",
+		"intelektus",
+		"intelektu",
+		"intelektais",
+		"intelekte",
+		"intelektuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "intelèktais",
 					"locative": "intelèktuose",
 					"vocative": "intelèktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "intelektas",
+					"genitive": "intelekto",
+					"dative": "intelektui",
+					"accusative": "intelektą",
+					"instrumental": "intelektu",
+					"locative": "intelekte",
+					"vocative": "intelekte"
+				},
+				"plural": {
+					"nominative": "intelektai",
+					"genitive": "intelektų",
+					"dative": "intelektams",
+					"accusative": "intelektus",
+					"instrumental": "intelektais",
+					"locative": "intelektuose",
+					"vocative": "intelektai"
 				}
 			}
 		}

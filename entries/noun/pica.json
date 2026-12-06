@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pìca",
 	"plain": "pica",
+	"stressedForms": [
+		"pìca"
+	],
+	"plainForms": [
+		"pica",
+		"picos",
+		"picų",
+		"picai",
+		"picoms",
+		"picą",
+		"picas",
+		"picomis",
+		"picoje",
+		"picose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pìcomis",
 					"locative": "pìcose",
 					"vocative": "pìcos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pica",
+					"genitive": "picos",
+					"dative": "picai",
+					"accusative": "picą",
+					"instrumental": "pica",
+					"locative": "picoje",
+					"vocative": "pica"
+				},
+				"plural": {
+					"nominative": "picos",
+					"genitive": "picų",
+					"dative": "picoms",
+					"accusative": "picas",
+					"instrumental": "picomis",
+					"locative": "picose",
+					"vocative": "picos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nukeliáuti",
 	"plain": "nukeliauti",
+	"stressedForms": [
+		"nukeliáuti"
+	],
+	"plainForms": [
+		"nukeliauti",
+		"nukeliauju",
+		"nukeliavau",
+		"nukeliaudavau",
+		"nukeliausiu",
+		"nukeliaučiau",
+		"nukeliauji",
+		"nukeliavai",
+		"nukeliaudavai",
+		"nukeliausi",
+		"nukeliautum",
+		"nukeliautumei",
+		"nukeliauja",
+		"nukeliavo",
+		"nukeliaudavo",
+		"nukeliaus",
+		"nukeliautų",
+		"nukeliaujame",
+		"nukeliaujam",
+		"nukeliavome",
+		"nukeliavom",
+		"nukeliaudavome",
+		"nukeliaudavom",
+		"nukeliausime",
+		"nukeliausim",
+		"nukeliautumėme",
+		"nukeliautumėm",
+		"nukeliautume",
+		"nukeliaujate",
+		"nukeliaujat",
+		"nukeliavote",
+		"nukeliavot",
+		"nukeliaudavote",
+		"nukeliaudavot",
+		"nukeliausite",
+		"nukeliausit",
+		"nukeliautumėte",
+		"nukeliautumėt",
+		"nukeliauk",
+		"nukeliauki",
+		"nukeliaukime",
+		"nukeliaukim",
+		"nukeliaukite",
+		"nukeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nukeliáuk, nukeliáuki",
 					"secondPlural": "nukeliáukite, nukeliáukit",
 					"firstPlural": "nukeliáukime, nukeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nukeliauju",
+					"secondSingular": "nukeliauji",
+					"thirdSingular": "nukeliauja",
+					"firstPlural": "nukeliaujame, nukeliaujam",
+					"secondPlural": "nukeliaujate, nukeliaujat",
+					"thirdPlural": "nukeliauja"
+				},
+				"past": {
+					"firstSingular": "nukeliavau",
+					"secondSingular": "nukeliavai",
+					"thirdSingular": "nukeliavo",
+					"firstPlural": "nukeliavome, nukeliavom",
+					"secondPlural": "nukeliavote, nukeliavot",
+					"thirdPlural": "nukeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nukeliaudavau",
+					"secondSingular": "nukeliaudavai",
+					"thirdSingular": "nukeliaudavo",
+					"firstPlural": "nukeliaudavome, nukeliaudavom",
+					"secondPlural": "nukeliaudavote, nukeliaudavot",
+					"thirdPlural": "nukeliaudavo"
+				},
+				"future": {
+					"firstSingular": "nukeliausiu",
+					"secondSingular": "nukeliausi",
+					"thirdSingular": "nukeliaus",
+					"firstPlural": "nukeliausime, nukeliausim",
+					"secondPlural": "nukeliausite, nukeliausit",
+					"thirdPlural": "nukeliaus"
+				},
+				"conditional": {
+					"firstSingular": "nukeliaučiau",
+					"secondSingular": "nukeliautum, nukeliautumei",
+					"thirdSingular": "nukeliautų",
+					"firstPlural": "nukeliautumėme, nukeliautumėm, nukeliautume",
+					"secondPlural": "nukeliautumėte, nukeliautumėt",
+					"thirdPlural": "nukeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nukeliauk, nukeliauki",
+					"secondPlural": "nukeliaukite, nukeliaukit",
+					"firstPlural": "nukeliaukime, nukeliaukim"
 				}
 			}
 		}

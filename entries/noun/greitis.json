@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "greĩtis",
 	"plain": "greitis",
+	"stressedForms": [
+		"greĩtis"
+	],
+	"plainForms": [
+		"greitis",
+		"greičiai",
+		"greičio",
+		"greičių",
+		"greičiui",
+		"greičiams",
+		"greitį",
+		"greičius",
+		"greičiu",
+		"greičiais",
+		"greityje",
+		"greičiuose",
+		"greiti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "greĩčiais",
 					"locative": "greĩčiuose",
 					"vocative": "greĩčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "greitis",
+					"genitive": "greičio",
+					"dative": "greičiui",
+					"accusative": "greitį",
+					"instrumental": "greičiu",
+					"locative": "greityje",
+					"vocative": "greiti"
+				},
+				"plural": {
+					"nominative": "greičiai",
+					"genitive": "greičių",
+					"dative": "greičiams",
+					"accusative": "greičius",
+					"instrumental": "greičiais",
+					"locative": "greičiuose",
+					"vocative": "greičiai"
 				}
 			}
 		}

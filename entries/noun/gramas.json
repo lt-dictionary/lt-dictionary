@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "grãmas",
 	"plain": "gramas",
+	"stressedForms": [
+		"grãmas"
+	],
+	"plainForms": [
+		"gramas",
+		"gramai",
+		"gramo",
+		"gramų",
+		"gramui",
+		"gramams",
+		"gramą",
+		"gramus",
+		"gramu",
+		"gramais",
+		"grame",
+		"gramuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "grãmais",
 					"locative": "grãmuose",
 					"vocative": "grãmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gramas",
+					"genitive": "gramo",
+					"dative": "gramui",
+					"accusative": "gramą",
+					"instrumental": "gramu",
+					"locative": "grame",
+					"vocative": "grame"
+				},
+				"plural": {
+					"nominative": "gramai",
+					"genitive": "gramų",
+					"dative": "gramams",
+					"accusative": "gramus",
+					"instrumental": "gramais",
+					"locative": "gramuose",
+					"vocative": "gramai"
 				}
 			}
 		}

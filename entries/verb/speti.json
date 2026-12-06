@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "spė́ti",
 	"plain": "spėti",
+	"stressedForms": [
+		"spė́ti"
+	],
+	"plainForms": [
+		"spėti",
+		"spėju",
+		"spėjau",
+		"spėdavau",
+		"spėsiu",
+		"spėčiau",
+		"spėji",
+		"spėjai",
+		"spėdavai",
+		"spėsi",
+		"spėtum",
+		"spėtumei",
+		"spėja",
+		"spėjo",
+		"spėdavo",
+		"spės",
+		"spėtų",
+		"spėjame",
+		"spėjam",
+		"spėjome",
+		"spėjom",
+		"spėdavome",
+		"spėdavom",
+		"spėsime",
+		"spėsim",
+		"spėtumėme",
+		"spėtumėm",
+		"spėtume",
+		"spėjate",
+		"spėjat",
+		"spėjote",
+		"spėjot",
+		"spėdavote",
+		"spėdavot",
+		"spėsite",
+		"spėsit",
+		"spėtumėte",
+		"spėtumėt",
+		"spėk",
+		"spėki",
+		"spėkime",
+		"spėkim",
+		"spėkite",
+		"spėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "spė́k, spė́ki",
 					"secondPlural": "spė́kite, spė́kit",
 					"firstPlural": "spė́kime, spė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "spėju",
+					"secondSingular": "spėji",
+					"thirdSingular": "spėja",
+					"firstPlural": "spėjame, spėjam",
+					"secondPlural": "spėjate, spėjat",
+					"thirdPlural": "spėja"
+				},
+				"past": {
+					"firstSingular": "spėjau",
+					"secondSingular": "spėjai",
+					"thirdSingular": "spėjo",
+					"firstPlural": "spėjome, spėjom",
+					"secondPlural": "spėjote, spėjot",
+					"thirdPlural": "spėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "spėdavau",
+					"secondSingular": "spėdavai",
+					"thirdSingular": "spėdavo",
+					"firstPlural": "spėdavome, spėdavom",
+					"secondPlural": "spėdavote, spėdavot",
+					"thirdPlural": "spėdavo"
+				},
+				"future": {
+					"firstSingular": "spėsiu",
+					"secondSingular": "spėsi",
+					"thirdSingular": "spės",
+					"firstPlural": "spėsime, spėsim",
+					"secondPlural": "spėsite, spėsit",
+					"thirdPlural": "spės"
+				},
+				"conditional": {
+					"firstSingular": "spėčiau",
+					"secondSingular": "spėtum, spėtumei",
+					"thirdSingular": "spėtų",
+					"firstPlural": "spėtumėme, spėtumėm, spėtume",
+					"secondPlural": "spėtumėte, spėtumėt",
+					"thirdPlural": "spėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "spėk, spėki",
+					"secondPlural": "spėkite, spėkit",
+					"firstPlural": "spėkime, spėkim"
 				}
 			}
 		}

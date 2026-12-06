@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ketiñti",
 	"plain": "ketinti",
+	"stressedForms": [
+		"ketiñti"
+	],
+	"plainForms": [
+		"ketinti",
+		"ketinu",
+		"ketinau",
+		"ketindavau",
+		"ketinsiu",
+		"ketinčiau",
+		"ketini",
+		"ketinai",
+		"ketindavai",
+		"ketinsi",
+		"ketintum",
+		"ketintumei",
+		"ketina",
+		"ketino",
+		"ketindavo",
+		"ketins",
+		"ketintų",
+		"ketiname",
+		"ketinam",
+		"ketinome",
+		"ketinom",
+		"ketindavome",
+		"ketindavom",
+		"ketinsime",
+		"ketinsim",
+		"ketintumėme",
+		"ketintumėm",
+		"ketintume",
+		"ketinate",
+		"ketinat",
+		"ketinote",
+		"ketinot",
+		"ketindavote",
+		"ketindavot",
+		"ketinsite",
+		"ketinsit",
+		"ketintumėte",
+		"ketintumėt",
+		"ketink",
+		"ketinki",
+		"ketinkime",
+		"ketinkim",
+		"ketinkite",
+		"ketinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ketiñk, ketiñki",
 					"secondPlural": "ketiñkite, ketiñkit",
 					"firstPlural": "ketiñkime, ketiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ketinu",
+					"secondSingular": "ketini",
+					"thirdSingular": "ketina",
+					"firstPlural": "ketiname, ketinam",
+					"secondPlural": "ketinate, ketinat",
+					"thirdPlural": "ketina"
+				},
+				"past": {
+					"firstSingular": "ketinau",
+					"secondSingular": "ketinai",
+					"thirdSingular": "ketino",
+					"firstPlural": "ketinome, ketinom",
+					"secondPlural": "ketinote, ketinot",
+					"thirdPlural": "ketino"
+				},
+				"pastFrequent": {
+					"firstSingular": "ketindavau",
+					"secondSingular": "ketindavai",
+					"thirdSingular": "ketindavo",
+					"firstPlural": "ketindavome, ketindavom",
+					"secondPlural": "ketindavote, ketindavot",
+					"thirdPlural": "ketindavo"
+				},
+				"future": {
+					"firstSingular": "ketinsiu",
+					"secondSingular": "ketinsi",
+					"thirdSingular": "ketins",
+					"firstPlural": "ketinsime, ketinsim",
+					"secondPlural": "ketinsite, ketinsit",
+					"thirdPlural": "ketins"
+				},
+				"conditional": {
+					"firstSingular": "ketinčiau",
+					"secondSingular": "ketintum, ketintumei",
+					"thirdSingular": "ketintų",
+					"firstPlural": "ketintumėme, ketintumėm, ketintume",
+					"secondPlural": "ketintumėte, ketintumėt",
+					"thirdPlural": "ketintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ketink, ketinki",
+					"secondPlural": "ketinkite, ketinkit",
+					"firstPlural": "ketinkime, ketinkim"
 				}
 			}
 		}

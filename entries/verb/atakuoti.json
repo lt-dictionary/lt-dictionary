@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atakúoti",
 	"plain": "atakuoti",
+	"stressedForms": [
+		"atakúoti"
+	],
+	"plainForms": [
+		"atakuoti",
+		"atakuoju",
+		"atakavau",
+		"atakuodavau",
+		"atakuosiu",
+		"atakuočiau",
+		"atakuoji",
+		"atakavai",
+		"atakuodavai",
+		"atakuosi",
+		"atakuotum",
+		"atakuotumei",
+		"atakuoja",
+		"atakavo",
+		"atakuodavo",
+		"atakuos",
+		"atakuotų",
+		"atakuojame",
+		"atakuojam",
+		"atakavome",
+		"atakavom",
+		"atakuodavome",
+		"atakuodavom",
+		"atakuosime",
+		"atakuosim",
+		"atakuotumėme",
+		"atakuotumėm",
+		"atakuotume",
+		"atakuojate",
+		"atakuojat",
+		"atakavote",
+		"atakavot",
+		"atakuodavote",
+		"atakuodavot",
+		"atakuosite",
+		"atakuosit",
+		"atakuotumėte",
+		"atakuotumėt",
+		"atakuok",
+		"atakuoki",
+		"atakuokime",
+		"atakuokim",
+		"atakuokite",
+		"atakuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atakúok, atakúoki",
 					"secondPlural": "atakúokite, atakúokit",
 					"firstPlural": "atakúokime, atakúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atakuoju",
+					"secondSingular": "atakuoji",
+					"thirdSingular": "atakuoja",
+					"firstPlural": "atakuojame, atakuojam",
+					"secondPlural": "atakuojate, atakuojat",
+					"thirdPlural": "atakuoja"
+				},
+				"past": {
+					"firstSingular": "atakavau",
+					"secondSingular": "atakavai",
+					"thirdSingular": "atakavo",
+					"firstPlural": "atakavome, atakavom",
+					"secondPlural": "atakavote, atakavot",
+					"thirdPlural": "atakavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atakuodavau",
+					"secondSingular": "atakuodavai",
+					"thirdSingular": "atakuodavo",
+					"firstPlural": "atakuodavome, atakuodavom",
+					"secondPlural": "atakuodavote, atakuodavot",
+					"thirdPlural": "atakuodavo"
+				},
+				"future": {
+					"firstSingular": "atakuosiu",
+					"secondSingular": "atakuosi",
+					"thirdSingular": "atakuos",
+					"firstPlural": "atakuosime, atakuosim",
+					"secondPlural": "atakuosite, atakuosit",
+					"thirdPlural": "atakuos"
+				},
+				"conditional": {
+					"firstSingular": "atakuočiau",
+					"secondSingular": "atakuotum, atakuotumei",
+					"thirdSingular": "atakuotų",
+					"firstPlural": "atakuotumėme, atakuotumėm, atakuotume",
+					"secondPlural": "atakuotumėte, atakuotumėt",
+					"thirdPlural": "atakuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atakuok, atakuoki",
+					"secondPlural": "atakuokite, atakuokit",
+					"firstPlural": "atakuokime, atakuokim"
 				}
 			}
 		}

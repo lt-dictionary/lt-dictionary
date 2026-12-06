@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šizofrènikas",
 	"plain": "šizofrenikas",
+	"stressedForms": [
+		"šizofrènikas"
+	],
+	"plainForms": [
+		"šizofrenikas",
+		"šizofrenikai",
+		"šizofreniko",
+		"šizofrenikų",
+		"šizofrenikui",
+		"šizofrenikams",
+		"šizofreniką",
+		"šizofrenikus",
+		"šizofreniku",
+		"šizofrenikais",
+		"šizofrenike",
+		"šizofrenikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šizofrènikais",
 					"locative": "šizofrènikuose",
 					"vocative": "šizofrènikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šizofrenikas",
+					"genitive": "šizofreniko",
+					"dative": "šizofrenikui",
+					"accusative": "šizofreniką",
+					"instrumental": "šizofreniku",
+					"locative": "šizofrenike",
+					"vocative": "šizofrenike"
+				},
+				"plural": {
+					"nominative": "šizofrenikai",
+					"genitive": "šizofrenikų",
+					"dative": "šizofrenikams",
+					"accusative": "šizofrenikus",
+					"instrumental": "šizofrenikais",
+					"locative": "šizofrenikuose",
+					"vocative": "šizofrenikai"
 				}
 			}
 		}

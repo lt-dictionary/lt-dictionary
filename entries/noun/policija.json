@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "polìcija",
 	"plain": "policija",
+	"stressedForms": [
+		"polìcija"
+	],
+	"plainForms": [
+		"policija",
+		"policijos",
+		"policijų",
+		"policijai",
+		"policijoms",
+		"policiją",
+		"policijas",
+		"policijomis",
+		"policijoje",
+		"policijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "polìcijomis",
 					"locative": "polìcijose",
 					"vocative": "polìcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "policija",
+					"genitive": "policijos",
+					"dative": "policijai",
+					"accusative": "policiją",
+					"instrumental": "policija",
+					"locative": "policijoje",
+					"vocative": "policija"
+				},
+				"plural": {
+					"nominative": "policijos",
+					"genitive": "policijų",
+					"dative": "policijoms",
+					"accusative": "policijas",
+					"instrumental": "policijomis",
+					"locative": "policijose",
+					"vocative": "policijos"
 				}
 			}
 		}

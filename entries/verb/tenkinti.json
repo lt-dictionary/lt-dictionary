@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "teñkinti",
 	"plain": "tenkinti",
+	"stressedForms": [
+		"teñkinti"
+	],
+	"plainForms": [
+		"tenkinti",
+		"tenkinu",
+		"tenkinau",
+		"tenkindavau",
+		"tenkinsiu",
+		"tenkinčiau",
+		"tenkini",
+		"tenkinai",
+		"tenkindavai",
+		"tenkinsi",
+		"tenkintum",
+		"tenkintumei",
+		"tenkina",
+		"tenkino",
+		"tenkindavo",
+		"tenkins",
+		"tenkintų",
+		"tenkiname",
+		"tenkinam",
+		"tenkinome",
+		"tenkinom",
+		"tenkindavome",
+		"tenkindavom",
+		"tenkinsime",
+		"tenkinsim",
+		"tenkintumėme",
+		"tenkintumėm",
+		"tenkintume",
+		"tenkinate",
+		"tenkinat",
+		"tenkinote",
+		"tenkinot",
+		"tenkindavote",
+		"tenkindavot",
+		"tenkinsite",
+		"tenkinsit",
+		"tenkintumėte",
+		"tenkintumėt",
+		"tenkink",
+		"tenkinki",
+		"tenkinkime",
+		"tenkinkim",
+		"tenkinkite",
+		"tenkinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "teñkink, teñkinki",
 					"secondPlural": "teñkinkite, teñkinkit",
 					"firstPlural": "teñkinkime, teñkinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tenkinu",
+					"secondSingular": "tenkini",
+					"thirdSingular": "tenkina",
+					"firstPlural": "tenkiname, tenkinam",
+					"secondPlural": "tenkinate, tenkinat",
+					"thirdPlural": "tenkina"
+				},
+				"past": {
+					"firstSingular": "tenkinau",
+					"secondSingular": "tenkinai",
+					"thirdSingular": "tenkino",
+					"firstPlural": "tenkinome, tenkinom",
+					"secondPlural": "tenkinote, tenkinot",
+					"thirdPlural": "tenkino"
+				},
+				"pastFrequent": {
+					"firstSingular": "tenkindavau",
+					"secondSingular": "tenkindavai",
+					"thirdSingular": "tenkindavo",
+					"firstPlural": "tenkindavome, tenkindavom",
+					"secondPlural": "tenkindavote, tenkindavot",
+					"thirdPlural": "tenkindavo"
+				},
+				"future": {
+					"firstSingular": "tenkinsiu",
+					"secondSingular": "tenkinsi",
+					"thirdSingular": "tenkins",
+					"firstPlural": "tenkinsime, tenkinsim",
+					"secondPlural": "tenkinsite, tenkinsit",
+					"thirdPlural": "tenkins"
+				},
+				"conditional": {
+					"firstSingular": "tenkinčiau",
+					"secondSingular": "tenkintum, tenkintumei",
+					"thirdSingular": "tenkintų",
+					"firstPlural": "tenkintumėme, tenkintumėm, tenkintume",
+					"secondPlural": "tenkintumėte, tenkintumėt",
+					"thirdPlural": "tenkintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tenkink, tenkinki",
+					"secondPlural": "tenkinkite, tenkinkit",
+					"firstPlural": "tenkinkime, tenkinkim"
 				}
 			}
 		}

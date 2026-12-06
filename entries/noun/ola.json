@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "olà",
 	"plain": "ola",
+	"stressedForms": [
+		"olà"
+	],
+	"plainForms": [
+		"ola",
+		"olos",
+		"olų",
+		"olai",
+		"oloms",
+		"olą",
+		"olas",
+		"olomis",
+		"oloje",
+		"olose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "olomìs",
 					"locative": "olosè",
 					"vocative": "õlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ola",
+					"genitive": "olos",
+					"dative": "olai",
+					"accusative": "olą",
+					"instrumental": "ola",
+					"locative": "oloje",
+					"vocative": "ola"
+				},
+				"plural": {
+					"nominative": "olos",
+					"genitive": "olų",
+					"dative": "oloms",
+					"accusative": "olas",
+					"instrumental": "olomis",
+					"locative": "olose",
+					"vocative": "olos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãtranka",
 	"plain": "atranka",
+	"stressedForms": [
+		"ãtranka"
+	],
+	"plainForms": [
+		"atranka",
+		"atrankos",
+		"atrankų",
+		"atrankai",
+		"atrankoms",
+		"atranką",
+		"atrankas",
+		"atrankomis",
+		"atrankoje",
+		"atrankose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãtrankomis",
 					"locative": "ãtrankose",
 					"vocative": "ãtrankos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atranka",
+					"genitive": "atrankos",
+					"dative": "atrankai",
+					"accusative": "atranką",
+					"instrumental": "atranka",
+					"locative": "atrankoje",
+					"vocative": "atranka"
+				},
+				"plural": {
+					"nominative": "atrankos",
+					"genitive": "atrankų",
+					"dative": "atrankoms",
+					"accusative": "atrankas",
+					"instrumental": "atrankomis",
+					"locative": "atrankose",
+					"vocative": "atrankos"
 				}
 			}
 		}

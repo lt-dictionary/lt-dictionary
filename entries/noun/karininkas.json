@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "karìninkas",
 	"plain": "karininkas",
+	"stressedForms": [
+		"karìninkas"
+	],
+	"plainForms": [
+		"karininkas",
+		"karininkai",
+		"karininko",
+		"karininkų",
+		"karininkui",
+		"karininkams",
+		"karininką",
+		"karininkus",
+		"karininku",
+		"karininkais",
+		"karininke",
+		"karininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "karìninkais",
 					"locative": "karìninkuose",
 					"vocative": "karìninkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karininkas",
+					"genitive": "karininko",
+					"dative": "karininkui",
+					"accusative": "karininką",
+					"instrumental": "karininku",
+					"locative": "karininke",
+					"vocative": "karininke"
+				},
+				"plural": {
+					"nominative": "karininkai",
+					"genitive": "karininkų",
+					"dative": "karininkams",
+					"accusative": "karininkus",
+					"instrumental": "karininkais",
+					"locative": "karininkuose",
+					"vocative": "karininkai"
 				}
 			}
 		}

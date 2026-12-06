@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mókslas",
 	"plain": "mokslas",
+	"stressedForms": [
+		"mókslas"
+	],
+	"plainForms": [
+		"mokslas",
+		"mokslai",
+		"mokslo",
+		"mokslų",
+		"mokslui",
+		"mokslams",
+		"mokslą",
+		"mokslus",
+		"mokslu",
+		"mokslais",
+		"moksle",
+		"moksluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mokslaĩs",
 					"locative": "moksluosè",
 					"vocative": "mokslaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mokslas",
+					"genitive": "mokslo",
+					"dative": "mokslui",
+					"accusative": "mokslą",
+					"instrumental": "mokslu",
+					"locative": "moksle",
+					"vocative": "moksle"
+				},
+				"plural": {
+					"nominative": "mokslai",
+					"genitive": "mokslų",
+					"dative": "mokslams",
+					"accusative": "mokslus",
+					"instrumental": "mokslais",
+					"locative": "moksluose",
+					"vocative": "mokslai"
 				}
 			}
 		}

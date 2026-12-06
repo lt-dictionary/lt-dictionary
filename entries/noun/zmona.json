@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žmonà",
 	"plain": "žmona",
+	"stressedForms": [
+		"žmonà"
+	],
+	"plainForms": [
+		"žmona",
+		"žmonos",
+		"žmonų",
+		"žmonai",
+		"žmonoms",
+		"žmoną",
+		"žmonas",
+		"žmonomis",
+		"žmonoje",
+		"žmonose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žmonomìs",
 					"locative": "žmonosè",
 					"vocative": "žmónos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žmona",
+					"genitive": "žmonos",
+					"dative": "žmonai",
+					"accusative": "žmoną",
+					"instrumental": "žmona",
+					"locative": "žmonoje",
+					"vocative": "žmona"
+				},
+				"plural": {
+					"nominative": "žmonos",
+					"genitive": "žmonų",
+					"dative": "žmonoms",
+					"accusative": "žmonas",
+					"instrumental": "žmonomis",
+					"locative": "žmonose",
+					"vocative": "žmonos"
 				}
 			}
 		}

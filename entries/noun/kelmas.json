@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kélmas",
 	"plain": "kelmas",
+	"stressedForms": [
+		"kélmas"
+	],
+	"plainForms": [
+		"kelmas",
+		"kelmai",
+		"kelmo",
+		"kelmų",
+		"kelmui",
+		"kelmams",
+		"kelmą",
+		"kelmus",
+		"kelmu",
+		"kelmais",
+		"kelme",
+		"kelmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kelmaĩs",
 					"locative": "kelmuosè",
 					"vocative": "kelmaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kelmas",
+					"genitive": "kelmo",
+					"dative": "kelmui",
+					"accusative": "kelmą",
+					"instrumental": "kelmu",
+					"locative": "kelme",
+					"vocative": "kelme"
+				},
+				"plural": {
+					"nominative": "kelmai",
+					"genitive": "kelmų",
+					"dative": "kelmams",
+					"accusative": "kelmus",
+					"instrumental": "kelmais",
+					"locative": "kelmuose",
+					"vocative": "kelmai"
 				}
 			}
 		}

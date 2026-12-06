@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "morkà",
 	"plain": "morka",
+	"stressedForms": [
+		"morkà"
+	],
+	"plainForms": [
+		"morka",
+		"morkos",
+		"morkų",
+		"morkai",
+		"morkoms",
+		"morką",
+		"morkas",
+		"morkomis",
+		"morkoje",
+		"morkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mõrkomis",
 					"locative": "mõrkose",
 					"vocative": "mõrkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "morka",
+					"genitive": "morkos",
+					"dative": "morkai",
+					"accusative": "morką",
+					"instrumental": "morka",
+					"locative": "morkoje",
+					"vocative": "morka"
+				},
+				"plural": {
+					"nominative": "morkos",
+					"genitive": "morkų",
+					"dative": "morkoms",
+					"accusative": "morkas",
+					"instrumental": "morkomis",
+					"locative": "morkose",
+					"vocative": "morkos"
 				}
 			}
 		}

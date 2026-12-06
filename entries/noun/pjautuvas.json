@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pjáutuvas",
 	"plain": "pjautuvas",
+	"stressedForms": [
+		"pjáutuvas"
+	],
+	"plainForms": [
+		"pjautuvas",
+		"pjautuvai",
+		"pjautuvo",
+		"pjautuvų",
+		"pjautuvui",
+		"pjautuvams",
+		"pjautuvą",
+		"pjautuvus",
+		"pjautuvu",
+		"pjautuvais",
+		"pjautuve",
+		"pjautuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pjáutuvais",
 					"locative": "pjáutuvuose",
 					"vocative": "pjáutuvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pjautuvas",
+					"genitive": "pjautuvo",
+					"dative": "pjautuvui",
+					"accusative": "pjautuvą",
+					"instrumental": "pjautuvu",
+					"locative": "pjautuve",
+					"vocative": "pjautuve"
+				},
+				"plural": {
+					"nominative": "pjautuvai",
+					"genitive": "pjautuvų",
+					"dative": "pjautuvams",
+					"accusative": "pjautuvus",
+					"instrumental": "pjautuvais",
+					"locative": "pjautuvuose",
+					"vocative": "pjautuvai"
 				}
 			}
 		}

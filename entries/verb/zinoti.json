@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žinóti",
 	"plain": "žinoti",
+	"stressedForms": [
+		"žinóti"
+	],
+	"plainForms": [
+		"žinoti",
+		"žinau",
+		"žinojau",
+		"žinodavau",
+		"žinosiu",
+		"žinočiau",
+		"žinai",
+		"žinojai",
+		"žinodavai",
+		"žinosi",
+		"žinotum",
+		"žinotumei",
+		"žino",
+		"žinojo",
+		"žinodavo",
+		"žinos",
+		"žinotų",
+		"žinome",
+		"žinom",
+		"žinojome",
+		"žinojom",
+		"žinodavome",
+		"žinodavom",
+		"žinosime",
+		"žinosim",
+		"žinotumėme",
+		"žinotumėm",
+		"žinotume",
+		"žinote",
+		"žinot",
+		"žinojote",
+		"žinojot",
+		"žinodavote",
+		"žinodavot",
+		"žinosite",
+		"žinosit",
+		"žinotumėte",
+		"žinotumėt",
+		"žinok",
+		"žinoki",
+		"žinokime",
+		"žinokim",
+		"žinokite",
+		"žinokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žinók, žinóki",
 					"secondPlural": "žinókite, žinókit",
 					"firstPlural": "žinókime, žinókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žinau",
+					"secondSingular": "žinai",
+					"thirdSingular": "žino",
+					"firstPlural": "žinome, žinom",
+					"secondPlural": "žinote, žinot",
+					"thirdPlural": "žino"
+				},
+				"past": {
+					"firstSingular": "žinojau",
+					"secondSingular": "žinojai",
+					"thirdSingular": "žinojo",
+					"firstPlural": "žinojome, žinojom",
+					"secondPlural": "žinojote, žinojot",
+					"thirdPlural": "žinojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žinodavau",
+					"secondSingular": "žinodavai",
+					"thirdSingular": "žinodavo",
+					"firstPlural": "žinodavome, žinodavom",
+					"secondPlural": "žinodavote, žinodavot",
+					"thirdPlural": "žinodavo"
+				},
+				"future": {
+					"firstSingular": "žinosiu",
+					"secondSingular": "žinosi",
+					"thirdSingular": "žinos",
+					"firstPlural": "žinosime, žinosim",
+					"secondPlural": "žinosite, žinosit",
+					"thirdPlural": "žinos"
+				},
+				"conditional": {
+					"firstSingular": "žinočiau",
+					"secondSingular": "žinotum, žinotumei",
+					"thirdSingular": "žinotų",
+					"firstPlural": "žinotumėme, žinotumėm, žinotume",
+					"secondPlural": "žinotumėte, žinotumėt",
+					"thirdPlural": "žinotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žinok, žinoki",
+					"secondPlural": "žinokite, žinokit",
+					"firstPlural": "žinokime, žinokim"
 				}
 			}
 		}

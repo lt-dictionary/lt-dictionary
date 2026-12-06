@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "laĩpinti",
 	"plain": "laipinti",
+	"stressedForms": [
+		"laĩpinti"
+	],
+	"plainForms": [
+		"laipinti",
+		"laipinu",
+		"laipinau",
+		"laipindavau",
+		"laipinsiu",
+		"laipinčiau",
+		"laipini",
+		"laipinai",
+		"laipindavai",
+		"laipinsi",
+		"laipintum",
+		"laipintumei",
+		"laipina",
+		"laipino",
+		"laipindavo",
+		"laipins",
+		"laipintų",
+		"laipiname",
+		"laipinam",
+		"laipinome",
+		"laipinom",
+		"laipindavome",
+		"laipindavom",
+		"laipinsime",
+		"laipinsim",
+		"laipintumėme",
+		"laipintumėm",
+		"laipintume",
+		"laipinate",
+		"laipinat",
+		"laipinote",
+		"laipinot",
+		"laipindavote",
+		"laipindavot",
+		"laipinsite",
+		"laipinsit",
+		"laipintumėte",
+		"laipintumėt",
+		"laipink",
+		"laipinki",
+		"laipinkime",
+		"laipinkim",
+		"laipinkite",
+		"laipinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "laĩpink, laĩpinki",
 					"secondPlural": "laĩpinkite, laĩpinkit",
 					"firstPlural": "laĩpinkime, laĩpinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laipinu",
+					"secondSingular": "laipini",
+					"thirdSingular": "laipina",
+					"firstPlural": "laipiname, laipinam",
+					"secondPlural": "laipinate, laipinat",
+					"thirdPlural": "laipina"
+				},
+				"past": {
+					"firstSingular": "laipinau",
+					"secondSingular": "laipinai",
+					"thirdSingular": "laipino",
+					"firstPlural": "laipinome, laipinom",
+					"secondPlural": "laipinote, laipinot",
+					"thirdPlural": "laipino"
+				},
+				"pastFrequent": {
+					"firstSingular": "laipindavau",
+					"secondSingular": "laipindavai",
+					"thirdSingular": "laipindavo",
+					"firstPlural": "laipindavome, laipindavom",
+					"secondPlural": "laipindavote, laipindavot",
+					"thirdPlural": "laipindavo"
+				},
+				"future": {
+					"firstSingular": "laipinsiu",
+					"secondSingular": "laipinsi",
+					"thirdSingular": "laipins",
+					"firstPlural": "laipinsime, laipinsim",
+					"secondPlural": "laipinsite, laipinsit",
+					"thirdPlural": "laipins"
+				},
+				"conditional": {
+					"firstSingular": "laipinčiau",
+					"secondSingular": "laipintum, laipintumei",
+					"thirdSingular": "laipintų",
+					"firstPlural": "laipintumėme, laipintumėm, laipintume",
+					"secondPlural": "laipintumėte, laipintumėt",
+					"thirdPlural": "laipintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laipink, laipinki",
+					"secondPlural": "laipinkite, laipinkit",
+					"firstPlural": "laipinkime, laipinkim"
 				}
 			}
 		}

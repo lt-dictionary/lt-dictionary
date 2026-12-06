@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "banãnas",
 	"plain": "bananas",
+	"stressedForms": [
+		"banãnas"
+	],
+	"plainForms": [
+		"bananas",
+		"bananai",
+		"banano",
+		"bananų",
+		"bananui",
+		"bananams",
+		"bananą",
+		"bananus",
+		"bananu",
+		"bananais",
+		"banane",
+		"bananuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "banãnais",
 					"locative": "banãnuose",
 					"vocative": "banãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bananas",
+					"genitive": "banano",
+					"dative": "bananui",
+					"accusative": "bananą",
+					"instrumental": "bananu",
+					"locative": "banane",
+					"vocative": "banane"
+				},
+				"plural": {
+					"nominative": "bananai",
+					"genitive": "bananų",
+					"dative": "bananams",
+					"accusative": "bananus",
+					"instrumental": "bananais",
+					"locative": "bananuose",
+					"vocative": "bananai"
 				}
 			}
 		}

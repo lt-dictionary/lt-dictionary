@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kárpa",
 	"plain": "karpa",
+	"stressedForms": [
+		"kárpa"
+	],
+	"plainForms": [
+		"karpa",
+		"karpos",
+		"karpų",
+		"karpai",
+		"karpoms",
+		"karpą",
+		"karpas",
+		"karpomis",
+		"karpoje",
+		"karpose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kárpomis",
 					"locative": "kárpose",
 					"vocative": "kárpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karpa",
+					"genitive": "karpos",
+					"dative": "karpai",
+					"accusative": "karpą",
+					"instrumental": "karpa",
+					"locative": "karpoje",
+					"vocative": "karpa"
+				},
+				"plural": {
+					"nominative": "karpos",
+					"genitive": "karpų",
+					"dative": "karpoms",
+					"accusative": "karpas",
+					"instrumental": "karpomis",
+					"locative": "karpose",
+					"vocative": "karpos"
 				}
 			}
 		}

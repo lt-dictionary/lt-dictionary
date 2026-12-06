@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įválgyti",
 	"plain": "įvalgyti",
+	"stressedForms": [
+		"įválgyti"
+	],
+	"plainForms": [
+		"įvalgyti",
+		"įvalgau",
+		"įvalgiau",
+		"įvalgydavau",
+		"įvalgysiu",
+		"įvalgyčiau",
+		"įvalgai",
+		"įvalgei",
+		"įvalgydavai",
+		"įvalgysi",
+		"įvalgytum",
+		"įvalgytumei",
+		"įvalgo",
+		"įvalgė",
+		"įvalgydavo",
+		"įvalgys",
+		"įvalgytų",
+		"įvalgome",
+		"įvalgom",
+		"įvalgėme",
+		"įvalgėm",
+		"įvalgydavome",
+		"įvalgydavom",
+		"įvalgysime",
+		"įvalgysim",
+		"įvalgytumėme",
+		"įvalgytumėm",
+		"įvalgytume",
+		"įvalgote",
+		"įvalgot",
+		"įvalgėte",
+		"įvalgėt",
+		"įvalgydavote",
+		"įvalgydavot",
+		"įvalgysite",
+		"įvalgysit",
+		"įvalgytumėte",
+		"įvalgytumėt",
+		"įvalgyk",
+		"įvalgyki",
+		"įvalgykime",
+		"įvalgykim",
+		"įvalgykite",
+		"įvalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įválgyk, įválgyki",
 					"secondPlural": "įválgykite, įválgykit",
 					"firstPlural": "įválgykime, įválgykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įvalgau",
+					"secondSingular": "įvalgai",
+					"thirdSingular": "įvalgo",
+					"firstPlural": "įvalgome, įvalgom",
+					"secondPlural": "įvalgote, įvalgot",
+					"thirdPlural": "įvalgo"
+				},
+				"past": {
+					"firstSingular": "įvalgiau",
+					"secondSingular": "įvalgei",
+					"thirdSingular": "įvalgė",
+					"firstPlural": "įvalgėme, įvalgėm",
+					"secondPlural": "įvalgėte, įvalgėt",
+					"thirdPlural": "įvalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įvalgydavau",
+					"secondSingular": "įvalgydavai",
+					"thirdSingular": "įvalgydavo",
+					"firstPlural": "įvalgydavome, įvalgydavom",
+					"secondPlural": "įvalgydavote, įvalgydavot",
+					"thirdPlural": "įvalgydavo"
+				},
+				"future": {
+					"firstSingular": "įvalgysiu",
+					"secondSingular": "įvalgysi",
+					"thirdSingular": "įvalgys",
+					"firstPlural": "įvalgysime, įvalgysim",
+					"secondPlural": "įvalgysite, įvalgysit",
+					"thirdPlural": "įvalgys"
+				},
+				"conditional": {
+					"firstSingular": "įvalgyčiau",
+					"secondSingular": "įvalgytum, įvalgytumei",
+					"thirdSingular": "įvalgytų",
+					"firstPlural": "įvalgytumėme, įvalgytumėm, įvalgytume",
+					"secondPlural": "įvalgytumėte, įvalgytumėt",
+					"thirdPlural": "įvalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įvalgyk, įvalgyki",
+					"secondPlural": "įvalgykite, įvalgykit",
+					"firstPlural": "įvalgykime, įvalgykim"
 				}
 			}
 		}

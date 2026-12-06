@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trankýti",
 	"plain": "trankyti",
+	"stressedForms": [
+		"trankýti"
+	],
+	"plainForms": [
+		"trankyti",
+		"trankau",
+		"trankiau",
+		"trankydavau",
+		"trankysiu",
+		"trankyčiau",
+		"trankai",
+		"trankei",
+		"trankydavai",
+		"trankysi",
+		"trankytum",
+		"trankytumei",
+		"tranko",
+		"trankė",
+		"trankydavo",
+		"trankys",
+		"trankytų",
+		"trankome",
+		"trankom",
+		"trankėme",
+		"trankėm",
+		"trankydavome",
+		"trankydavom",
+		"trankysime",
+		"trankysim",
+		"trankytumėme",
+		"trankytumėm",
+		"trankytume",
+		"trankote",
+		"trankot",
+		"trankėte",
+		"trankėt",
+		"trankydavote",
+		"trankydavot",
+		"trankysite",
+		"trankysit",
+		"trankytumėte",
+		"trankytumėt",
+		"trankyk",
+		"trankyki",
+		"trankykime",
+		"trankykim",
+		"trankykite",
+		"trankykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trankýk, trankýki",
 					"secondPlural": "trankýkite, trankýkit",
 					"firstPlural": "trankýkime, trankýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trankau",
+					"secondSingular": "trankai",
+					"thirdSingular": "tranko",
+					"firstPlural": "trankome, trankom",
+					"secondPlural": "trankote, trankot",
+					"thirdPlural": "tranko"
+				},
+				"past": {
+					"firstSingular": "trankiau",
+					"secondSingular": "trankei",
+					"thirdSingular": "trankė",
+					"firstPlural": "trankėme, trankėm",
+					"secondPlural": "trankėte, trankėt",
+					"thirdPlural": "trankė"
+				},
+				"pastFrequent": {
+					"firstSingular": "trankydavau",
+					"secondSingular": "trankydavai",
+					"thirdSingular": "trankydavo",
+					"firstPlural": "trankydavome, trankydavom",
+					"secondPlural": "trankydavote, trankydavot",
+					"thirdPlural": "trankydavo"
+				},
+				"future": {
+					"firstSingular": "trankysiu",
+					"secondSingular": "trankysi",
+					"thirdSingular": "trankys",
+					"firstPlural": "trankysime, trankysim",
+					"secondPlural": "trankysite, trankysit",
+					"thirdPlural": "trankys"
+				},
+				"conditional": {
+					"firstSingular": "trankyčiau",
+					"secondSingular": "trankytum, trankytumei",
+					"thirdSingular": "trankytų",
+					"firstPlural": "trankytumėme, trankytumėm, trankytume",
+					"secondPlural": "trankytumėte, trankytumėt",
+					"thirdPlural": "trankytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trankyk, trankyki",
+					"secondPlural": "trankykite, trankykit",
+					"firstPlural": "trankykime, trankykim"
 				}
 			}
 		}

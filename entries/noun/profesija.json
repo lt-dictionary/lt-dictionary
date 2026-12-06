@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "profèsija",
 	"plain": "profesija",
+	"stressedForms": [
+		"profèsija"
+	],
+	"plainForms": [
+		"profesija",
+		"profesijos",
+		"profesijų",
+		"profesijai",
+		"profesijoms",
+		"profesiją",
+		"profesijas",
+		"profesijomis",
+		"profesijoje",
+		"profesijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "profèsijomis",
 					"locative": "profèsijose",
 					"vocative": "profèsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "profesija",
+					"genitive": "profesijos",
+					"dative": "profesijai",
+					"accusative": "profesiją",
+					"instrumental": "profesija",
+					"locative": "profesijoje",
+					"vocative": "profesija"
+				},
+				"plural": {
+					"nominative": "profesijos",
+					"genitive": "profesijų",
+					"dative": "profesijoms",
+					"accusative": "profesijas",
+					"instrumental": "profesijomis",
+					"locative": "profesijose",
+					"vocative": "profesijos"
 				}
 			}
 		}

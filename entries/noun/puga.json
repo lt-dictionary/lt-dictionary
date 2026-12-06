@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pūgà",
 	"plain": "pūga",
+	"stressedForms": [
+		"pūgà"
+	],
+	"plainForms": [
+		"pūga",
+		"pūgos",
+		"pūgų",
+		"pūgai",
+		"pūgoms",
+		"pūgą",
+		"pūgas",
+		"pūgomis",
+		"pūgoje",
+		"pūgose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pū̃gomis",
 					"locative": "pū̃gose",
 					"vocative": "pū̃gos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pūga",
+					"genitive": "pūgos",
+					"dative": "pūgai",
+					"accusative": "pūgą",
+					"instrumental": "pūga",
+					"locative": "pūgoje",
+					"vocative": "pūga"
+				},
+				"plural": {
+					"nominative": "pūgos",
+					"genitive": "pūgų",
+					"dative": "pūgoms",
+					"accusative": "pūgas",
+					"instrumental": "pūgomis",
+					"locative": "pūgose",
+					"vocative": "pūgos"
 				}
 			}
 		}

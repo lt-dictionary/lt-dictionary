@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kovóti",
 	"plain": "kovoti",
+	"stressedForms": [
+		"kovóti"
+	],
+	"plainForms": [
+		"kovoti",
+		"kovoju",
+		"kovojau",
+		"kovodavau",
+		"kovosiu",
+		"kovočiau",
+		"kovoji",
+		"kovojai",
+		"kovodavai",
+		"kovosi",
+		"kovotum",
+		"kovotumei",
+		"kovoja",
+		"kovojo",
+		"kovodavo",
+		"kovos",
+		"kovotų",
+		"kovojame",
+		"kovojam",
+		"kovojome",
+		"kovojom",
+		"kovodavome",
+		"kovodavom",
+		"kovosime",
+		"kovosim",
+		"kovotumėme",
+		"kovotumėm",
+		"kovotume",
+		"kovojate",
+		"kovojat",
+		"kovojote",
+		"kovojot",
+		"kovodavote",
+		"kovodavot",
+		"kovosite",
+		"kovosit",
+		"kovotumėte",
+		"kovotumėt",
+		"kovok",
+		"kovoki",
+		"kovokime",
+		"kovokim",
+		"kovokite",
+		"kovokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kovók, kovóki",
 					"secondPlural": "kovókite, kovókit",
 					"firstPlural": "kovókime, kovókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kovoju",
+					"secondSingular": "kovoji",
+					"thirdSingular": "kovoja",
+					"firstPlural": "kovojame, kovojam",
+					"secondPlural": "kovojate, kovojat",
+					"thirdPlural": "kovoja"
+				},
+				"past": {
+					"firstSingular": "kovojau",
+					"secondSingular": "kovojai",
+					"thirdSingular": "kovojo",
+					"firstPlural": "kovojome, kovojom",
+					"secondPlural": "kovojote, kovojot",
+					"thirdPlural": "kovojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kovodavau",
+					"secondSingular": "kovodavai",
+					"thirdSingular": "kovodavo",
+					"firstPlural": "kovodavome, kovodavom",
+					"secondPlural": "kovodavote, kovodavot",
+					"thirdPlural": "kovodavo"
+				},
+				"future": {
+					"firstSingular": "kovosiu",
+					"secondSingular": "kovosi",
+					"thirdSingular": "kovos",
+					"firstPlural": "kovosime, kovosim",
+					"secondPlural": "kovosite, kovosit",
+					"thirdPlural": "kovos"
+				},
+				"conditional": {
+					"firstSingular": "kovočiau",
+					"secondSingular": "kovotum, kovotumei",
+					"thirdSingular": "kovotų",
+					"firstPlural": "kovotumėme, kovotumėm, kovotume",
+					"secondPlural": "kovotumėte, kovotumėt",
+					"thirdPlural": "kovotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kovok, kovoki",
+					"secondPlural": "kovokite, kovokit",
+					"firstPlural": "kovokime, kovokim"
 				}
 			}
 		}

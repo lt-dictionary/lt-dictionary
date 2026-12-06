@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lángas",
 	"plain": "langas",
+	"stressedForms": [
+		"lángas"
+	],
+	"plainForms": [
+		"langas",
+		"langai",
+		"lango",
+		"langų",
+		"langui",
+		"langams",
+		"langą",
+		"langus",
+		"langu",
+		"langais",
+		"lange",
+		"languose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "langaĩs",
 					"locative": "languosè",
 					"vocative": "langaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "langas",
+					"genitive": "lango",
+					"dative": "langui",
+					"accusative": "langą",
+					"instrumental": "langu",
+					"locative": "lange",
+					"vocative": "lange"
+				},
+				"plural": {
+					"nominative": "langai",
+					"genitive": "langų",
+					"dative": "langams",
+					"accusative": "langus",
+					"instrumental": "langais",
+					"locative": "languose",
+					"vocative": "langai"
 				}
 			}
 		}

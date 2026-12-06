@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "poliùcija",
 	"plain": "poliucija",
+	"stressedForms": [
+		"poliùcija"
+	],
+	"plainForms": [
+		"poliucija",
+		"poliucijos",
+		"poliucijų",
+		"poliucijai",
+		"poliucijoms",
+		"poliuciją",
+		"poliucijas",
+		"poliucijomis",
+		"poliucijoje",
+		"poliucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "poliùcijomis",
 					"locative": "poliùcijose",
 					"vocative": "poliùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "poliucija",
+					"genitive": "poliucijos",
+					"dative": "poliucijai",
+					"accusative": "poliuciją",
+					"instrumental": "poliucija",
+					"locative": "poliucijoje",
+					"vocative": "poliucija"
+				},
+				"plural": {
+					"nominative": "poliucijos",
+					"genitive": "poliucijų",
+					"dative": "poliucijoms",
+					"accusative": "poliucijas",
+					"instrumental": "poliucijomis",
+					"locative": "poliucijose",
+					"vocative": "poliucijos"
 				}
 			}
 		}

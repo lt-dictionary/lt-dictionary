@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "civìlinis",
 	"plain": "civilinis",
+	"stressedForms": [
+		"civìlinis"
+	],
+	"plainForms": [
+		"civilinis",
+		"civiliniai",
+		"civilinė",
+		"civilinės",
+		"civilinio",
+		"civilinių",
+		"civiliniam",
+		"civiliniams",
+		"civilinei",
+		"civilinėms",
+		"civilinį",
+		"civilinius",
+		"civilinę",
+		"civilines",
+		"civiliniu",
+		"civiliniais",
+		"civiline",
+		"civilinėmis",
+		"civiliniame",
+		"civiliniuose",
+		"civilinėje",
+		"civilinėse",
+		"civilinysis",
+		"civilinieji",
+		"civilinioji",
+		"civiliniosios",
+		"civiliniojo",
+		"civiliniųjų",
+		"civiliniajam",
+		"civiliniesiems",
+		"civiliniajai",
+		"civiliniosioms",
+		"civilinįjį",
+		"civiliniuosius",
+		"civiliniąją",
+		"civiliniąsias",
+		"civiliniuoju",
+		"civiliniaisiais",
+		"civiliniąja",
+		"civiliniosiomis",
+		"civiliniajame",
+		"civiliniuosiuose",
+		"civiliniojoje",
+		"civiliniosiose",
+		"civilinesnis",
+		"civilinesni",
+		"civilinesnė",
+		"civilinesnės",
+		"civilinesnio",
+		"civilinesnių",
+		"civilinesniam",
+		"civilinesniems",
+		"civilinesnei",
+		"civilinesnėms",
+		"civilinesnį",
+		"civilinesnius",
+		"civilinesnę",
+		"civilinesnes",
+		"civilinesniu",
+		"civilinesniais",
+		"civilinesne",
+		"civilinesnėmis",
+		"civilinesniame",
+		"civilinesniuose",
+		"civilinesnėje",
+		"civilinesnėse",
+		"civiliniausias",
+		"civiliniausi",
+		"civiliniausia",
+		"civiliniausios",
+		"civiliniausio",
+		"civiliniausių",
+		"civiliniausiam",
+		"civiliniausiems",
+		"civiliniausiai",
+		"civiliniausioms",
+		"civiliniausią",
+		"civiliniausius",
+		"civiliniausiu",
+		"civiliniausiais",
+		"civiliniausiomis",
+		"civiliniausiame",
+		"civiliniausiuose",
+		"civiliniausioje",
+		"civiliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "civiliniáusiomis",
 					"locative": "civiliniáusiose",
 					"vocative": "civiliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "civilinis",
+					"genitive": "civilinio",
+					"dative": "civiliniam",
+					"accusative": "civilinį",
+					"instrumental": "civiliniu",
+					"locative": "civiliniame",
+					"vocative": "civilinis"
+				},
+				"masculine.plural": {
+					"nominative": "civiliniai",
+					"genitive": "civilinių",
+					"dative": "civiliniams",
+					"accusative": "civilinius",
+					"instrumental": "civiliniais",
+					"locative": "civiliniuose",
+					"vocative": "civiliniai"
+				},
+				"feminine.singular": {
+					"nominative": "civilinė",
+					"genitive": "civilinės",
+					"dative": "civilinei",
+					"accusative": "civilinę",
+					"instrumental": "civiline",
+					"locative": "civilinėje",
+					"vocative": "civilinė"
+				},
+				"feminine.plural": {
+					"nominative": "civilinės",
+					"genitive": "civilinių",
+					"dative": "civilinėms",
+					"accusative": "civilines",
+					"instrumental": "civilinėmis",
+					"locative": "civilinėse",
+					"vocative": "civilinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "civilinysis",
+					"genitive": "civiliniojo",
+					"dative": "civiliniajam",
+					"accusative": "civilinįjį",
+					"instrumental": "civiliniuoju",
+					"locative": "civiliniajame",
+					"vocative": "civilinysis"
+				},
+				"masculine.plural": {
+					"nominative": "civilinieji",
+					"genitive": "civiliniųjų",
+					"dative": "civiliniesiems",
+					"accusative": "civiliniuosius",
+					"instrumental": "civiliniaisiais",
+					"locative": "civiliniuosiuose",
+					"vocative": "civilinieji"
+				},
+				"feminine.singular": {
+					"nominative": "civilinioji",
+					"genitive": "civiliniosios",
+					"dative": "civiliniajai",
+					"accusative": "civiliniąją",
+					"instrumental": "civiliniąja",
+					"locative": "civiliniojoje",
+					"vocative": "civilinioji"
+				},
+				"feminine.plural": {
+					"nominative": "civiliniosios",
+					"genitive": "civiliniųjų",
+					"dative": "civiliniosioms",
+					"accusative": "civiliniąsias",
+					"instrumental": "civiliniosiomis",
+					"locative": "civiliniosiose",
+					"vocative": "civiliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "civilinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "civilinesnis",
+					"genitive": "civilinesnio",
+					"dative": "civilinesniam",
+					"accusative": "civilinesnį",
+					"instrumental": "civilinesniu",
+					"locative": "civilinesniame",
+					"vocative": "civilinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "civilinesni",
+					"genitive": "civilinesnių",
+					"dative": "civilinesniems",
+					"accusative": "civilinesnius",
+					"instrumental": "civilinesniais",
+					"locative": "civilinesniuose",
+					"vocative": "civilinesni"
+				},
+				"feminine.singular": {
+					"nominative": "civilinesnė",
+					"genitive": "civilinesnės",
+					"dative": "civilinesnei",
+					"accusative": "civilinesnę",
+					"instrumental": "civilinesne",
+					"locative": "civilinesnėje",
+					"vocative": "civilinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "civilinesnės",
+					"genitive": "civilinesnių",
+					"dative": "civilinesnėms",
+					"accusative": "civilinesnes",
+					"instrumental": "civilinesnėmis",
+					"locative": "civilinesnėse",
+					"vocative": "civilinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "civiliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "civiliniausias",
+					"genitive": "civiliniausio",
+					"dative": "civiliniausiam",
+					"accusative": "civiliniausią",
+					"instrumental": "civiliniausiu",
+					"locative": "civiliniausiame",
+					"vocative": "civiliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "civiliniausi",
+					"genitive": "civiliniausių",
+					"dative": "civiliniausiems",
+					"accusative": "civiliniausius",
+					"instrumental": "civiliniausiais",
+					"locative": "civiliniausiuose",
+					"vocative": "civiliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "civiliniausia",
+					"genitive": "civiliniausios",
+					"dative": "civiliniausiai",
+					"accusative": "civiliniausią",
+					"instrumental": "civiliniausia",
+					"locative": "civiliniausioje",
+					"vocative": "civiliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "civiliniausios",
+					"genitive": "civiliniausių",
+					"dative": "civiliniausioms",
+					"accusative": "civiliniausias",
+					"instrumental": "civiliniausiomis",
+					"locative": "civiliniausiose",
+					"vocative": "civiliniausios"
 				}
 			}
 		}

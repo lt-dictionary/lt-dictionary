@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "víenetas",
 	"plain": "vienetas",
+	"stressedForms": [
+		"víenetas"
+	],
+	"plainForms": [
+		"vienetas",
+		"vienetai",
+		"vieneto",
+		"vienetų",
+		"vienetui",
+		"vienetams",
+		"vienetą",
+		"vienetus",
+		"vienetu",
+		"vienetais",
+		"vienete",
+		"vienetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "víenetais",
 					"locative": "víenetuose",
 					"vocative": "víenetai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vienetas",
+					"genitive": "vieneto",
+					"dative": "vienetui",
+					"accusative": "vienetą",
+					"instrumental": "vienetu",
+					"locative": "vienete",
+					"vocative": "vienete"
+				},
+				"plural": {
+					"nominative": "vienetai",
+					"genitive": "vienetų",
+					"dative": "vienetams",
+					"accusative": "vienetus",
+					"instrumental": "vienetais",
+					"locative": "vienetuose",
+					"vocative": "vienetai"
 				}
 			}
 		}

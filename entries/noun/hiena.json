@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "hienà",
 	"plain": "hiena",
+	"stressedForms": [
+		"hienà"
+	],
+	"plainForms": [
+		"hiena",
+		"hienos",
+		"hienų",
+		"hienai",
+		"hienoms",
+		"hieną",
+		"hienas",
+		"hienomis",
+		"hienoje",
+		"hienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "hiẽnomis",
 					"locative": "hiẽnose",
 					"vocative": "hiẽnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "hiena",
+					"genitive": "hienos",
+					"dative": "hienai",
+					"accusative": "hieną",
+					"instrumental": "hiena",
+					"locative": "hienoje",
+					"vocative": "hiena"
+				},
+				"plural": {
+					"nominative": "hienos",
+					"genitive": "hienų",
+					"dative": "hienoms",
+					"accusative": "hienas",
+					"instrumental": "hienomis",
+					"locative": "hienose",
+					"vocative": "hienos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sveikatà",
 	"plain": "sveikata",
+	"stressedForms": [
+		"sveikatà"
+	],
+	"plainForms": [
+		"sveikata",
+		"sveikatos",
+		"sveikatų",
+		"sveikatai",
+		"sveikatoms",
+		"sveikatą",
+		"sveikatas",
+		"sveikatomis",
+		"sveikatoje",
+		"sveikatose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sveikatomìs",
 					"locative": "sveikatosè",
 					"vocative": "sveĩkatos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sveikata",
+					"genitive": "sveikatos",
+					"dative": "sveikatai",
+					"accusative": "sveikatą",
+					"instrumental": "sveikata",
+					"locative": "sveikatoje",
+					"vocative": "sveikata"
+				},
+				"plural": {
+					"nominative": "sveikatos",
+					"genitive": "sveikatų",
+					"dative": "sveikatoms",
+					"accusative": "sveikatas",
+					"instrumental": "sveikatomis",
+					"locative": "sveikatose",
+					"vocative": "sveikatos"
 				}
 			}
 		}

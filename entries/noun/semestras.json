@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "semèstras",
 	"plain": "semestras",
+	"stressedForms": [
+		"semèstras"
+	],
+	"plainForms": [
+		"semestras",
+		"semestrai",
+		"semestro",
+		"semestrų",
+		"semestrui",
+		"semestrams",
+		"semestrą",
+		"semestrus",
+		"semestru",
+		"semestrais",
+		"semestre",
+		"semestruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "semèstrais",
 					"locative": "semèstruose",
 					"vocative": "semèstrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "semestras",
+					"genitive": "semestro",
+					"dative": "semestrui",
+					"accusative": "semestrą",
+					"instrumental": "semestru",
+					"locative": "semestre",
+					"vocative": "semestre"
+				},
+				"plural": {
+					"nominative": "semestrai",
+					"genitive": "semestrų",
+					"dative": "semestrams",
+					"accusative": "semestrus",
+					"instrumental": "semestrais",
+					"locative": "semestruose",
+					"vocative": "semestrai"
 				}
 			}
 		}

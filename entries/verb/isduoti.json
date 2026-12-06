@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išdúoti",
 	"plain": "išduoti",
+	"stressedForms": [
+		"išdúoti"
+	],
+	"plainForms": [
+		"išduoti",
+		"išduodu",
+		"išdaviau",
+		"išduodavau",
+		"išduosiu",
+		"išduočiau",
+		"išduodi",
+		"išdavei",
+		"išduodavai",
+		"išduosi",
+		"išduotum",
+		"išduotumei",
+		"išduoda",
+		"išdavė",
+		"išduodavo",
+		"išduos",
+		"išduotų",
+		"išduodame",
+		"išduodam",
+		"išdavėme",
+		"išdavėm",
+		"išduodavome",
+		"išduodavom",
+		"išduosime",
+		"išduosim",
+		"išduotumėme",
+		"išduotumėm",
+		"išduotume",
+		"išduodate",
+		"išduodat",
+		"išdavėte",
+		"išdavėt",
+		"išduodavote",
+		"išduodavot",
+		"išduosite",
+		"išduosit",
+		"išduotumėte",
+		"išduotumėt",
+		"išduok",
+		"išduoki",
+		"išduokime",
+		"išduokim",
+		"išduokite",
+		"išduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išdúok, išdúoki",
 					"secondPlural": "išdúokite, išdúokit",
 					"firstPlural": "išdúokime, išdúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išduodu",
+					"secondSingular": "išduodi",
+					"thirdSingular": "išduoda",
+					"firstPlural": "išduodame, išduodam",
+					"secondPlural": "išduodate, išduodat",
+					"thirdPlural": "išduoda"
+				},
+				"past": {
+					"firstSingular": "išdaviau",
+					"secondSingular": "išdavei",
+					"thirdSingular": "išdavė",
+					"firstPlural": "išdavėme, išdavėm",
+					"secondPlural": "išdavėte, išdavėt",
+					"thirdPlural": "išdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išduodavau",
+					"secondSingular": "išduodavai",
+					"thirdSingular": "išduodavo",
+					"firstPlural": "išduodavome, išduodavom",
+					"secondPlural": "išduodavote, išduodavot",
+					"thirdPlural": "išduodavo"
+				},
+				"future": {
+					"firstSingular": "išduosiu",
+					"secondSingular": "išduosi",
+					"thirdSingular": "išduos",
+					"firstPlural": "išduosime, išduosim",
+					"secondPlural": "išduosite, išduosit",
+					"thirdPlural": "išduos"
+				},
+				"conditional": {
+					"firstSingular": "išduočiau",
+					"secondSingular": "išduotum, išduotumei",
+					"thirdSingular": "išduotų",
+					"firstPlural": "išduotumėme, išduotumėm, išduotume",
+					"secondPlural": "išduotumėte, išduotumėt",
+					"thirdPlural": "išduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išduok, išduoki",
+					"secondPlural": "išduokite, išduokit",
+					"firstPlural": "išduokime, išduokim"
 				}
 			}
 		}

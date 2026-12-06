@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "oksìdas",
 	"plain": "oksidas",
+	"stressedForms": [
+		"oksìdas"
+	],
+	"plainForms": [
+		"oksidas",
+		"oksidai",
+		"oksido",
+		"oksidų",
+		"oksidui",
+		"oksidams",
+		"oksidą",
+		"oksidus",
+		"oksidu",
+		"oksidais",
+		"okside",
+		"oksiduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "oksìdais",
 					"locative": "oksìduose",
 					"vocative": "oksìdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "oksidas",
+					"genitive": "oksido",
+					"dative": "oksidui",
+					"accusative": "oksidą",
+					"instrumental": "oksidu",
+					"locative": "okside",
+					"vocative": "okside"
+				},
+				"plural": {
+					"nominative": "oksidai",
+					"genitive": "oksidų",
+					"dative": "oksidams",
+					"accusative": "oksidus",
+					"instrumental": "oksidais",
+					"locative": "oksiduose",
+					"vocative": "oksidai"
 				}
 			}
 		}

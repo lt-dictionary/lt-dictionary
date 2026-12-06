@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šliur̃ti",
 	"plain": "šliurti",
+	"stressedForms": [
+		"šliur̃ti"
+	],
+	"plainForms": [
+		"šliurti",
+		"šliuru",
+		"šliurau",
+		"šliurdavau",
+		"šliursiu",
+		"šliurčiau",
+		"šliuri",
+		"šliurai",
+		"šliurdavai",
+		"šliursi",
+		"šliurtum",
+		"šliurtumei",
+		"šliura",
+		"šliuro",
+		"šliurdavo",
+		"šliurs",
+		"šliurtų",
+		"šliurame",
+		"šliuram",
+		"šliurome",
+		"šliurom",
+		"šliurdavome",
+		"šliurdavom",
+		"šliursime",
+		"šliursim",
+		"šliurtumėme",
+		"šliurtumėm",
+		"šliurtume",
+		"šliurate",
+		"šliurat",
+		"šliurote",
+		"šliurot",
+		"šliurdavote",
+		"šliurdavot",
+		"šliursite",
+		"šliursit",
+		"šliurtumėte",
+		"šliurtumėt",
+		"šliurk",
+		"šliurki",
+		"šliurkime",
+		"šliurkim",
+		"šliurkite",
+		"šliurkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šliur̃k, šliur̃ki",
 					"secondPlural": "šliur̃kite, šliur̃kit",
 					"firstPlural": "šliur̃kime, šliur̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šliuru",
+					"secondSingular": "šliuri",
+					"thirdSingular": "šliura",
+					"firstPlural": "šliurame, šliuram",
+					"secondPlural": "šliurate, šliurat",
+					"thirdPlural": "šliura"
+				},
+				"past": {
+					"firstSingular": "šliurau",
+					"secondSingular": "šliurai",
+					"thirdSingular": "šliuro",
+					"firstPlural": "šliurome, šliurom",
+					"secondPlural": "šliurote, šliurot",
+					"thirdPlural": "šliuro"
+				},
+				"pastFrequent": {
+					"firstSingular": "šliurdavau",
+					"secondSingular": "šliurdavai",
+					"thirdSingular": "šliurdavo",
+					"firstPlural": "šliurdavome, šliurdavom",
+					"secondPlural": "šliurdavote, šliurdavot",
+					"thirdPlural": "šliurdavo"
+				},
+				"future": {
+					"firstSingular": "šliursiu",
+					"secondSingular": "šliursi",
+					"thirdSingular": "šliurs",
+					"firstPlural": "šliursime, šliursim",
+					"secondPlural": "šliursite, šliursit",
+					"thirdPlural": "šliurs"
+				},
+				"conditional": {
+					"firstSingular": "šliurčiau",
+					"secondSingular": "šliurtum, šliurtumei",
+					"thirdSingular": "šliurtų",
+					"firstPlural": "šliurtumėme, šliurtumėm, šliurtume",
+					"secondPlural": "šliurtumėte, šliurtumėt",
+					"thirdPlural": "šliurtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šliurk, šliurki",
+					"secondPlural": "šliurkite, šliurkit",
+					"firstPlural": "šliurkime, šliurkim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "várna",
 	"plain": "varna",
+	"stressedForms": [
+		"várna"
+	],
+	"plainForms": [
+		"varna",
+		"varnos",
+		"varnų",
+		"varnai",
+		"varnoms",
+		"varną",
+		"varnas",
+		"varnomis",
+		"varnoje",
+		"varnose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "várnomis",
 					"locative": "várnose",
 					"vocative": "várnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varna",
+					"genitive": "varnos",
+					"dative": "varnai",
+					"accusative": "varną",
+					"instrumental": "varna",
+					"locative": "varnoje",
+					"vocative": "varna"
+				},
+				"plural": {
+					"nominative": "varnos",
+					"genitive": "varnų",
+					"dative": "varnoms",
+					"accusative": "varnas",
+					"instrumental": "varnomis",
+					"locative": "varnose",
+					"vocative": "varnos"
 				}
 			}
 		}

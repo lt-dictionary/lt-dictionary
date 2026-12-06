@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "atlètika",
 	"plain": "atletika",
+	"stressedForms": [
+		"atlètika"
+	],
+	"plainForms": [
+		"atletika",
+		"atletikos",
+		"atletikų",
+		"atletikai",
+		"atletikoms",
+		"atletiką",
+		"atletikas",
+		"atletikomis",
+		"atletikoje",
+		"atletikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "atlètikomis",
 					"locative": "atlètikose",
 					"vocative": "atlètikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atletika",
+					"genitive": "atletikos",
+					"dative": "atletikai",
+					"accusative": "atletiką",
+					"instrumental": "atletika",
+					"locative": "atletikoje",
+					"vocative": "atletika"
+				},
+				"plural": {
+					"nominative": "atletikos",
+					"genitive": "atletikų",
+					"dative": "atletikoms",
+					"accusative": "atletikas",
+					"instrumental": "atletikomis",
+					"locative": "atletikose",
+					"vocative": "atletikos"
 				}
 			}
 		}

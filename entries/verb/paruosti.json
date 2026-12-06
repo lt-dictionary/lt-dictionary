@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "paruõšti",
 	"plain": "paruošti",
+	"stressedForms": [
+		"paruõšti"
+	],
+	"plainForms": [
+		"paruošti",
+		"paruošiu",
+		"paruošiau",
+		"paruošdavau",
+		"paruoščiau",
+		"paruoši",
+		"paruošei",
+		"paruošdavai",
+		"paruoštum",
+		"paruoštumei",
+		"paruošia",
+		"paruošė",
+		"paruošdavo",
+		"paruoš",
+		"paruoštų",
+		"paruošiame",
+		"paruošiam",
+		"paruošėme",
+		"paruošėm",
+		"paruošdavome",
+		"paruošdavom",
+		"paruošime",
+		"paruošim",
+		"paruoštumėme",
+		"paruoštumėm",
+		"paruoštume",
+		"paruošiate",
+		"paruošiat",
+		"paruošėte",
+		"paruošėt",
+		"paruošdavote",
+		"paruošdavot",
+		"paruošite",
+		"paruošit",
+		"paruoštumėte",
+		"paruoštumėt",
+		"paruošk",
+		"paruoški",
+		"paruoškime",
+		"paruoškim",
+		"paruoškite",
+		"paruoškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "paruõšk, paruõški",
 					"secondPlural": "paruõškite, paruõškit",
 					"firstPlural": "paruõškime, paruõškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "paruošiu",
+					"secondSingular": "paruoši",
+					"thirdSingular": "paruošia",
+					"firstPlural": "paruošiame, paruošiam",
+					"secondPlural": "paruošiate, paruošiat",
+					"thirdPlural": "paruošia"
+				},
+				"past": {
+					"firstSingular": "paruošiau",
+					"secondSingular": "paruošei",
+					"thirdSingular": "paruošė",
+					"firstPlural": "paruošėme, paruošėm",
+					"secondPlural": "paruošėte, paruošėt",
+					"thirdPlural": "paruošė"
+				},
+				"pastFrequent": {
+					"firstSingular": "paruošdavau",
+					"secondSingular": "paruošdavai",
+					"thirdSingular": "paruošdavo",
+					"firstPlural": "paruošdavome, paruošdavom",
+					"secondPlural": "paruošdavote, paruošdavot",
+					"thirdPlural": "paruošdavo"
+				},
+				"future": {
+					"firstSingular": "paruošiu",
+					"secondSingular": "paruoši",
+					"thirdSingular": "paruoš",
+					"firstPlural": "paruošime, paruošim",
+					"secondPlural": "paruošite, paruošit",
+					"thirdPlural": "paruoš"
+				},
+				"conditional": {
+					"firstSingular": "paruoščiau",
+					"secondSingular": "paruoštum, paruoštumei",
+					"thirdSingular": "paruoštų",
+					"firstPlural": "paruoštumėme, paruoštumėm, paruoštume",
+					"secondPlural": "paruoštumėte, paruoštumėt",
+					"thirdPlural": "paruoštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "paruošk, paruoški",
+					"secondPlural": "paruoškite, paruoškit",
+					"firstPlural": "paruoškime, paruoškim"
 				}
 			}
 		}

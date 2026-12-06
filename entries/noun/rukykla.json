@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rūkyklà",
 	"plain": "rūkykla",
+	"stressedForms": [
+		"rūkyklà"
+	],
+	"plainForms": [
+		"rūkykla",
+		"rūkyklos",
+		"rūkyklų",
+		"rūkyklai",
+		"rūkykloms",
+		"rūkyklą",
+		"rūkyklas",
+		"rūkyklomis",
+		"rūkykloje",
+		"rūkyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rūkỹklomis",
 					"locative": "rūkỹklose",
 					"vocative": "rūkỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rūkykla",
+					"genitive": "rūkyklos",
+					"dative": "rūkyklai",
+					"accusative": "rūkyklą",
+					"instrumental": "rūkykla",
+					"locative": "rūkykloje",
+					"vocative": "rūkykla"
+				},
+				"plural": {
+					"nominative": "rūkyklos",
+					"genitive": "rūkyklų",
+					"dative": "rūkykloms",
+					"accusative": "rūkyklas",
+					"instrumental": "rūkyklomis",
+					"locative": "rūkyklose",
+					"vocative": "rūkyklos"
 				}
 			}
 		}

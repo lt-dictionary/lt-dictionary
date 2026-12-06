@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "baktèrija",
 	"plain": "bakterija",
+	"stressedForms": [
+		"baktèrija"
+	],
+	"plainForms": [
+		"bakterija",
+		"bakterijos",
+		"bakterijų",
+		"bakterijai",
+		"bakterijoms",
+		"bakteriją",
+		"bakterijas",
+		"bakterijomis",
+		"bakterijoje",
+		"bakterijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "baktèrijomis",
 					"locative": "baktèrijose",
 					"vocative": "baktèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bakterija",
+					"genitive": "bakterijos",
+					"dative": "bakterijai",
+					"accusative": "bakteriją",
+					"instrumental": "bakterija",
+					"locative": "bakterijoje",
+					"vocative": "bakterija"
+				},
+				"plural": {
+					"nominative": "bakterijos",
+					"genitive": "bakterijų",
+					"dative": "bakterijoms",
+					"accusative": "bakterijas",
+					"instrumental": "bakterijomis",
+					"locative": "bakterijose",
+					"vocative": "bakterijos"
 				}
 			}
 		}

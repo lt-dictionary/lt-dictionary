@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prakeliáuti",
 	"plain": "prakeliauti",
+	"stressedForms": [
+		"prakeliáuti"
+	],
+	"plainForms": [
+		"prakeliauti",
+		"prakeliauju",
+		"prakeliavau",
+		"prakeliaudavau",
+		"prakeliausiu",
+		"prakeliaučiau",
+		"prakeliauji",
+		"prakeliavai",
+		"prakeliaudavai",
+		"prakeliausi",
+		"prakeliautum",
+		"prakeliautumei",
+		"prakeliauja",
+		"prakeliavo",
+		"prakeliaudavo",
+		"prakeliaus",
+		"prakeliautų",
+		"prakeliaujame",
+		"prakeliaujam",
+		"prakeliavome",
+		"prakeliavom",
+		"prakeliaudavome",
+		"prakeliaudavom",
+		"prakeliausime",
+		"prakeliausim",
+		"prakeliautumėme",
+		"prakeliautumėm",
+		"prakeliautume",
+		"prakeliaujate",
+		"prakeliaujat",
+		"prakeliavote",
+		"prakeliavot",
+		"prakeliaudavote",
+		"prakeliaudavot",
+		"prakeliausite",
+		"prakeliausit",
+		"prakeliautumėte",
+		"prakeliautumėt",
+		"prakeliauk",
+		"prakeliauki",
+		"prakeliaukime",
+		"prakeliaukim",
+		"prakeliaukite",
+		"prakeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prakeliáuk, prakeliáuki",
 					"secondPlural": "prakeliáukite, prakeliáukit",
 					"firstPlural": "prakeliáukime, prakeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prakeliauju",
+					"secondSingular": "prakeliauji",
+					"thirdSingular": "prakeliauja",
+					"firstPlural": "prakeliaujame, prakeliaujam",
+					"secondPlural": "prakeliaujate, prakeliaujat",
+					"thirdPlural": "prakeliauja"
+				},
+				"past": {
+					"firstSingular": "prakeliavau",
+					"secondSingular": "prakeliavai",
+					"thirdSingular": "prakeliavo",
+					"firstPlural": "prakeliavome, prakeliavom",
+					"secondPlural": "prakeliavote, prakeliavot",
+					"thirdPlural": "prakeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prakeliaudavau",
+					"secondSingular": "prakeliaudavai",
+					"thirdSingular": "prakeliaudavo",
+					"firstPlural": "prakeliaudavome, prakeliaudavom",
+					"secondPlural": "prakeliaudavote, prakeliaudavot",
+					"thirdPlural": "prakeliaudavo"
+				},
+				"future": {
+					"firstSingular": "prakeliausiu",
+					"secondSingular": "prakeliausi",
+					"thirdSingular": "prakeliaus",
+					"firstPlural": "prakeliausime, prakeliausim",
+					"secondPlural": "prakeliausite, prakeliausit",
+					"thirdPlural": "prakeliaus"
+				},
+				"conditional": {
+					"firstSingular": "prakeliaučiau",
+					"secondSingular": "prakeliautum, prakeliautumei",
+					"thirdSingular": "prakeliautų",
+					"firstPlural": "prakeliautumėme, prakeliautumėm, prakeliautume",
+					"secondPlural": "prakeliautumėte, prakeliautumėt",
+					"thirdPlural": "prakeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prakeliauk, prakeliauki",
+					"secondPlural": "prakeliaukite, prakeliaukit",
+					"firstPlural": "prakeliaukime, prakeliaukim"
 				}
 			}
 		}

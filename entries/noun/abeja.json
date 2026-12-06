@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "abejà",
 	"plain": "abeja",
+	"stressedForms": [
+		"abejà"
+	],
+	"plainForms": [
+		"abeja",
+		"abejos",
+		"abejų",
+		"abejai",
+		"abejoms",
+		"abeją",
+		"abejas",
+		"abejomis",
+		"abejoje",
+		"abejose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "abẽjomis",
 					"locative": "abẽjose",
 					"vocative": "abẽjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abeja",
+					"genitive": "abejos",
+					"dative": "abejai",
+					"accusative": "abeją",
+					"instrumental": "abeja",
+					"locative": "abejoje",
+					"vocative": "abeja"
+				},
+				"plural": {
+					"nominative": "abejos",
+					"genitive": "abejų",
+					"dative": "abejoms",
+					"accusative": "abejas",
+					"instrumental": "abejomis",
+					"locative": "abejose",
+					"vocative": "abejos"
 				}
 			}
 		}

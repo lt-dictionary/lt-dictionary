@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pjáustyti",
 	"plain": "pjaustyti",
+	"stressedForms": [
+		"pjáustyti"
+	],
+	"plainForms": [
+		"pjaustyti",
+		"pjaustau",
+		"pjausčiau",
+		"pjaustydavau",
+		"pjaustysiu",
+		"pjaustyčiau",
+		"pjaustai",
+		"pjaustei",
+		"pjaustydavai",
+		"pjaustysi",
+		"pjaustytum",
+		"pjaustytumei",
+		"pjausto",
+		"pjaustė",
+		"pjaustydavo",
+		"pjaustys",
+		"pjaustytų",
+		"pjaustome",
+		"pjaustom",
+		"pjaustėme",
+		"pjaustėm",
+		"pjaustydavome",
+		"pjaustydavom",
+		"pjaustysime",
+		"pjaustysim",
+		"pjaustytumėme",
+		"pjaustytumėm",
+		"pjaustytume",
+		"pjaustote",
+		"pjaustot",
+		"pjaustėte",
+		"pjaustėt",
+		"pjaustydavote",
+		"pjaustydavot",
+		"pjaustysite",
+		"pjaustysit",
+		"pjaustytumėte",
+		"pjaustytumėt",
+		"pjaustyk",
+		"pjaustyki",
+		"pjaustykime",
+		"pjaustykim",
+		"pjaustykite",
+		"pjaustykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pjáustyk, pjáustyki",
 					"secondPlural": "pjáustykite, pjáustykit",
 					"firstPlural": "pjáustykime, pjáustykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pjaustau",
+					"secondSingular": "pjaustai",
+					"thirdSingular": "pjausto",
+					"firstPlural": "pjaustome, pjaustom",
+					"secondPlural": "pjaustote, pjaustot",
+					"thirdPlural": "pjausto"
+				},
+				"past": {
+					"firstSingular": "pjausčiau",
+					"secondSingular": "pjaustei",
+					"thirdSingular": "pjaustė",
+					"firstPlural": "pjaustėme, pjaustėm",
+					"secondPlural": "pjaustėte, pjaustėt",
+					"thirdPlural": "pjaustė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pjaustydavau",
+					"secondSingular": "pjaustydavai",
+					"thirdSingular": "pjaustydavo",
+					"firstPlural": "pjaustydavome, pjaustydavom",
+					"secondPlural": "pjaustydavote, pjaustydavot",
+					"thirdPlural": "pjaustydavo"
+				},
+				"future": {
+					"firstSingular": "pjaustysiu",
+					"secondSingular": "pjaustysi",
+					"thirdSingular": "pjaustys",
+					"firstPlural": "pjaustysime, pjaustysim",
+					"secondPlural": "pjaustysite, pjaustysit",
+					"thirdPlural": "pjaustys"
+				},
+				"conditional": {
+					"firstSingular": "pjaustyčiau",
+					"secondSingular": "pjaustytum, pjaustytumei",
+					"thirdSingular": "pjaustytų",
+					"firstPlural": "pjaustytumėme, pjaustytumėm, pjaustytume",
+					"secondPlural": "pjaustytumėte, pjaustytumėt",
+					"thirdPlural": "pjaustytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pjaustyk, pjaustyki",
+					"secondPlural": "pjaustykite, pjaustykit",
+					"firstPlural": "pjaustykime, pjaustykim"
 				}
 			}
 		}

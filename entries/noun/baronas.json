@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "barònas",
 	"plain": "baronas",
+	"stressedForms": [
+		"barònas"
+	],
+	"plainForms": [
+		"baronas",
+		"baronai",
+		"barono",
+		"baronų",
+		"baronui",
+		"baronams",
+		"baroną",
+		"baronus",
+		"baronu",
+		"baronais",
+		"barone",
+		"baronuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "barònais",
 					"locative": "barònuose",
 					"vocative": "barònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baronas",
+					"genitive": "barono",
+					"dative": "baronui",
+					"accusative": "baroną",
+					"instrumental": "baronu",
+					"locative": "barone",
+					"vocative": "barone"
+				},
+				"plural": {
+					"nominative": "baronai",
+					"genitive": "baronų",
+					"dative": "baronams",
+					"accusative": "baronus",
+					"instrumental": "baronais",
+					"locative": "baronuose",
+					"vocative": "baronai"
 				}
 			}
 		}

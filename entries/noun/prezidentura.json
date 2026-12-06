@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "prezidentūrà",
 	"plain": "prezidentūra",
+	"stressedForms": [
+		"prezidentūrà"
+	],
+	"plainForms": [
+		"prezidentūra",
+		"prezidentūros",
+		"prezidentūrų",
+		"prezidentūrai",
+		"prezidentūroms",
+		"prezidentūrą",
+		"prezidentūras",
+		"prezidentūromis",
+		"prezidentūroje",
+		"prezidentūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "prezidentū̃romis",
 					"locative": "prezidentū̃rose",
 					"vocative": "prezidentū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prezidentūra",
+					"genitive": "prezidentūros",
+					"dative": "prezidentūrai",
+					"accusative": "prezidentūrą",
+					"instrumental": "prezidentūra",
+					"locative": "prezidentūroje",
+					"vocative": "prezidentūra"
+				},
+				"plural": {
+					"nominative": "prezidentūros",
+					"genitive": "prezidentūrų",
+					"dative": "prezidentūroms",
+					"accusative": "prezidentūras",
+					"instrumental": "prezidentūromis",
+					"locative": "prezidentūrose",
+					"vocative": "prezidentūros"
 				}
 			}
 		}

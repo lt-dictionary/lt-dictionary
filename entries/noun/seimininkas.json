@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šeiminiñkas",
 	"plain": "šeimininkas",
+	"stressedForms": [
+		"šeiminiñkas"
+	],
+	"plainForms": [
+		"šeimininkas",
+		"šeimininkai",
+		"šeimininko",
+		"šeimininkų",
+		"šeimininkui",
+		"šeimininkams",
+		"šeimininką",
+		"šeimininkus",
+		"šeimininku",
+		"šeimininkais",
+		"šeimininke",
+		"šeimininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šeiminiñkais",
 					"locative": "šeiminiñkuose",
 					"vocative": "šeiminiñkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šeimininkas",
+					"genitive": "šeimininko",
+					"dative": "šeimininkui",
+					"accusative": "šeimininką",
+					"instrumental": "šeimininku",
+					"locative": "šeimininke",
+					"vocative": "šeimininke"
+				},
+				"plural": {
+					"nominative": "šeimininkai",
+					"genitive": "šeimininkų",
+					"dative": "šeimininkams",
+					"accusative": "šeimininkus",
+					"instrumental": "šeimininkais",
+					"locative": "šeimininkuose",
+					"vocative": "šeimininkai"
 				}
 			}
 		}

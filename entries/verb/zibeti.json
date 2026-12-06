@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žibė́ti",
 	"plain": "žibėti",
+	"stressedForms": [
+		"žibė́ti"
+	],
+	"plainForms": [
+		"žibėti",
+		"žibu",
+		"žibėjau",
+		"žibėdavau",
+		"žibėsiu",
+		"žibėčiau",
+		"žibi",
+		"žibėjai",
+		"žibėdavai",
+		"žibėsi",
+		"žibėtum",
+		"žibėtumei",
+		"žiba",
+		"žibėjo",
+		"žibėdavo",
+		"žibės",
+		"žibėtų",
+		"žibame",
+		"žibam",
+		"žibėjome",
+		"žibėjom",
+		"žibėdavome",
+		"žibėdavom",
+		"žibėsime",
+		"žibėsim",
+		"žibėtumėme",
+		"žibėtumėm",
+		"žibėtume",
+		"žibate",
+		"žibat",
+		"žibėjote",
+		"žibėjot",
+		"žibėdavote",
+		"žibėdavot",
+		"žibėsite",
+		"žibėsit",
+		"žibėtumėte",
+		"žibėtumėt",
+		"žibėk",
+		"žibėki",
+		"žibėkime",
+		"žibėkim",
+		"žibėkite",
+		"žibėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žibė́k, žibė́ki",
 					"secondPlural": "žibė́kite, žibė́kit",
 					"firstPlural": "žibė́kime, žibė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žibu",
+					"secondSingular": "žibi",
+					"thirdSingular": "žiba",
+					"firstPlural": "žibame, žibam",
+					"secondPlural": "žibate, žibat",
+					"thirdPlural": "žiba"
+				},
+				"past": {
+					"firstSingular": "žibėjau",
+					"secondSingular": "žibėjai",
+					"thirdSingular": "žibėjo",
+					"firstPlural": "žibėjome, žibėjom",
+					"secondPlural": "žibėjote, žibėjot",
+					"thirdPlural": "žibėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žibėdavau",
+					"secondSingular": "žibėdavai",
+					"thirdSingular": "žibėdavo",
+					"firstPlural": "žibėdavome, žibėdavom",
+					"secondPlural": "žibėdavote, žibėdavot",
+					"thirdPlural": "žibėdavo"
+				},
+				"future": {
+					"firstSingular": "žibėsiu",
+					"secondSingular": "žibėsi",
+					"thirdSingular": "žibės",
+					"firstPlural": "žibėsime, žibėsim",
+					"secondPlural": "žibėsite, žibėsit",
+					"thirdPlural": "žibės"
+				},
+				"conditional": {
+					"firstSingular": "žibėčiau",
+					"secondSingular": "žibėtum, žibėtumei",
+					"thirdSingular": "žibėtų",
+					"firstPlural": "žibėtumėme, žibėtumėm, žibėtume",
+					"secondPlural": "žibėtumėte, žibėtumėt",
+					"thirdPlural": "žibėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žibėk, žibėki",
+					"secondPlural": "žibėkite, žibėkit",
+					"firstPlural": "žibėkime, žibėkim"
 				}
 			}
 		}

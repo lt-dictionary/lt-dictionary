@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nỹkti",
 	"plain": "nykti",
+	"stressedForms": [
+		"nỹkti"
+	],
+	"plainForms": [
+		"nykti",
+		"nykstu",
+		"nykau",
+		"nykdavau",
+		"nyksiu",
+		"nykčiau",
+		"nyksti",
+		"nykai",
+		"nykdavai",
+		"nyksi",
+		"nyktum",
+		"nyktumei",
+		"nyksta",
+		"nyko",
+		"nykdavo",
+		"nyks",
+		"nyktų",
+		"nykstame",
+		"nykstam",
+		"nykome",
+		"nykom",
+		"nykdavome",
+		"nykdavom",
+		"nyksime",
+		"nyksim",
+		"nyktumėme",
+		"nyktumėm",
+		"nyktume",
+		"nykstate",
+		"nykstat",
+		"nykote",
+		"nykot",
+		"nykdavote",
+		"nykdavot",
+		"nyksite",
+		"nyksit",
+		"nyktumėte",
+		"nyktumėt",
+		"nyk",
+		"nyki",
+		"nykime",
+		"nykim",
+		"nykite",
+		"nykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nỹk, nỹki",
 					"secondPlural": "nỹkite, nỹkit",
 					"firstPlural": "nỹkime, nỹkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nykstu",
+					"secondSingular": "nyksti",
+					"thirdSingular": "nyksta",
+					"firstPlural": "nykstame, nykstam",
+					"secondPlural": "nykstate, nykstat",
+					"thirdPlural": "nyksta"
+				},
+				"past": {
+					"firstSingular": "nykau",
+					"secondSingular": "nykai",
+					"thirdSingular": "nyko",
+					"firstPlural": "nykome, nykom",
+					"secondPlural": "nykote, nykot",
+					"thirdPlural": "nyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "nykdavau",
+					"secondSingular": "nykdavai",
+					"thirdSingular": "nykdavo",
+					"firstPlural": "nykdavome, nykdavom",
+					"secondPlural": "nykdavote, nykdavot",
+					"thirdPlural": "nykdavo"
+				},
+				"future": {
+					"firstSingular": "nyksiu",
+					"secondSingular": "nyksi",
+					"thirdSingular": "nyks",
+					"firstPlural": "nyksime, nyksim",
+					"secondPlural": "nyksite, nyksit",
+					"thirdPlural": "nyks"
+				},
+				"conditional": {
+					"firstSingular": "nykčiau",
+					"secondSingular": "nyktum, nyktumei",
+					"thirdSingular": "nyktų",
+					"firstPlural": "nyktumėme, nyktumėm, nyktume",
+					"secondPlural": "nyktumėte, nyktumėt",
+					"thirdPlural": "nyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nyk, nyki",
+					"secondPlural": "nykite, nykit",
+					"firstPlural": "nykime, nykim"
 				}
 			}
 		}

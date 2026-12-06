@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mazgóti",
 	"plain": "mazgoti",
+	"stressedForms": [
+		"mazgóti"
+	],
+	"plainForms": [
+		"mazgoti",
+		"mazgoju",
+		"mazgojau",
+		"mazgodavau",
+		"mazgosiu",
+		"mazgočiau",
+		"mazgoji",
+		"mazgojai",
+		"mazgodavai",
+		"mazgosi",
+		"mazgotum",
+		"mazgotumei",
+		"mazgoja",
+		"mazgojo",
+		"mazgodavo",
+		"mazgos",
+		"mazgotų",
+		"mazgojame",
+		"mazgojam",
+		"mazgojome",
+		"mazgojom",
+		"mazgodavome",
+		"mazgodavom",
+		"mazgosime",
+		"mazgosim",
+		"mazgotumėme",
+		"mazgotumėm",
+		"mazgotume",
+		"mazgojate",
+		"mazgojat",
+		"mazgojote",
+		"mazgojot",
+		"mazgodavote",
+		"mazgodavot",
+		"mazgosite",
+		"mazgosit",
+		"mazgotumėte",
+		"mazgotumėt",
+		"mazgok",
+		"mazgoki",
+		"mazgokime",
+		"mazgokim",
+		"mazgokite",
+		"mazgokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mazgók, mazgóki",
 					"secondPlural": "mazgókite, mazgókit",
 					"firstPlural": "mazgókime, mazgókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mazgoju",
+					"secondSingular": "mazgoji",
+					"thirdSingular": "mazgoja",
+					"firstPlural": "mazgojame, mazgojam",
+					"secondPlural": "mazgojate, mazgojat",
+					"thirdPlural": "mazgoja"
+				},
+				"past": {
+					"firstSingular": "mazgojau",
+					"secondSingular": "mazgojai",
+					"thirdSingular": "mazgojo",
+					"firstPlural": "mazgojome, mazgojom",
+					"secondPlural": "mazgojote, mazgojot",
+					"thirdPlural": "mazgojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mazgodavau",
+					"secondSingular": "mazgodavai",
+					"thirdSingular": "mazgodavo",
+					"firstPlural": "mazgodavome, mazgodavom",
+					"secondPlural": "mazgodavote, mazgodavot",
+					"thirdPlural": "mazgodavo"
+				},
+				"future": {
+					"firstSingular": "mazgosiu",
+					"secondSingular": "mazgosi",
+					"thirdSingular": "mazgos",
+					"firstPlural": "mazgosime, mazgosim",
+					"secondPlural": "mazgosite, mazgosit",
+					"thirdPlural": "mazgos"
+				},
+				"conditional": {
+					"firstSingular": "mazgočiau",
+					"secondSingular": "mazgotum, mazgotumei",
+					"thirdSingular": "mazgotų",
+					"firstPlural": "mazgotumėme, mazgotumėm, mazgotume",
+					"secondPlural": "mazgotumėte, mazgotumėt",
+					"thirdPlural": "mazgotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mazgok, mazgoki",
+					"secondPlural": "mazgokite, mazgokit",
+					"firstPlural": "mazgokime, mazgokim"
 				}
 			}
 		}

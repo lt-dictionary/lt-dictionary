@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šánsas",
 	"plain": "šansas",
+	"stressedForms": [
+		"šánsas"
+	],
+	"plainForms": [
+		"šansas",
+		"šansai",
+		"šanso",
+		"šansų",
+		"šansui",
+		"šansams",
+		"šansą",
+		"šansus",
+		"šansu",
+		"šansais",
+		"šanse",
+		"šansuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šánsais",
 					"locative": "šánsuose",
 					"vocative": "šánsai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šansas",
+					"genitive": "šanso",
+					"dative": "šansui",
+					"accusative": "šansą",
+					"instrumental": "šansu",
+					"locative": "šanse",
+					"vocative": "šanse"
+				},
+				"plural": {
+					"nominative": "šansai",
+					"genitive": "šansų",
+					"dative": "šansams",
+					"accusative": "šansus",
+					"instrumental": "šansais",
+					"locative": "šansuose",
+					"vocative": "šansai"
 				}
 			}
 		}

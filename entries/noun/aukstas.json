@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áukštas",
 	"plain": "aukštas",
+	"stressedForms": [
+		"áukštas"
+	],
+	"plainForms": [
+		"aukštas",
+		"aukštai",
+		"aukšto",
+		"aukštų",
+		"aukštui",
+		"aukštams",
+		"aukštą",
+		"aukštus",
+		"aukštu",
+		"aukštais",
+		"aukšte",
+		"aukštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aukštaĩs",
 					"locative": "aukštuosè",
 					"vocative": "aukštaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aukštas",
+					"genitive": "aukšto",
+					"dative": "aukštui",
+					"accusative": "aukštą",
+					"instrumental": "aukštu",
+					"locative": "aukšte",
+					"vocative": "aukšte"
+				},
+				"plural": {
+					"nominative": "aukštai",
+					"genitive": "aukštų",
+					"dative": "aukštams",
+					"accusative": "aukštus",
+					"instrumental": "aukštais",
+					"locative": "aukštuose",
+					"vocative": "aukštai"
 				}
 			}
 		}

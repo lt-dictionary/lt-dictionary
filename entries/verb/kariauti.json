@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kariáuti",
 	"plain": "kariauti",
+	"stressedForms": [
+		"kariáuti"
+	],
+	"plainForms": [
+		"kariauti",
+		"kariauju",
+		"kariavau",
+		"kariaudavau",
+		"kariausiu",
+		"kariaučiau",
+		"kariauji",
+		"kariavai",
+		"kariaudavai",
+		"kariausi",
+		"kariautum",
+		"kariautumei",
+		"kariauja",
+		"kariavo",
+		"kariaudavo",
+		"kariaus",
+		"kariautų",
+		"kariaujame",
+		"kariaujam",
+		"kariavome",
+		"kariavom",
+		"kariaudavome",
+		"kariaudavom",
+		"kariausime",
+		"kariausim",
+		"kariautumėme",
+		"kariautumėm",
+		"kariautume",
+		"kariaujate",
+		"kariaujat",
+		"kariavote",
+		"kariavot",
+		"kariaudavote",
+		"kariaudavot",
+		"kariausite",
+		"kariausit",
+		"kariautumėte",
+		"kariautumėt",
+		"kariauk",
+		"kariauki",
+		"kariaukime",
+		"kariaukim",
+		"kariaukite",
+		"kariaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kariáuk, kariáuki",
 					"secondPlural": "kariáukite, kariáukit",
 					"firstPlural": "kariáukime, kariáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kariauju",
+					"secondSingular": "kariauji",
+					"thirdSingular": "kariauja",
+					"firstPlural": "kariaujame, kariaujam",
+					"secondPlural": "kariaujate, kariaujat",
+					"thirdPlural": "kariauja"
+				},
+				"past": {
+					"firstSingular": "kariavau",
+					"secondSingular": "kariavai",
+					"thirdSingular": "kariavo",
+					"firstPlural": "kariavome, kariavom",
+					"secondPlural": "kariavote, kariavot",
+					"thirdPlural": "kariavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kariaudavau",
+					"secondSingular": "kariaudavai",
+					"thirdSingular": "kariaudavo",
+					"firstPlural": "kariaudavome, kariaudavom",
+					"secondPlural": "kariaudavote, kariaudavot",
+					"thirdPlural": "kariaudavo"
+				},
+				"future": {
+					"firstSingular": "kariausiu",
+					"secondSingular": "kariausi",
+					"thirdSingular": "kariaus",
+					"firstPlural": "kariausime, kariausim",
+					"secondPlural": "kariausite, kariausit",
+					"thirdPlural": "kariaus"
+				},
+				"conditional": {
+					"firstSingular": "kariaučiau",
+					"secondSingular": "kariautum, kariautumei",
+					"thirdSingular": "kariautų",
+					"firstPlural": "kariautumėme, kariautumėm, kariautume",
+					"secondPlural": "kariautumėte, kariautumėt",
+					"thirdPlural": "kariautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kariauk, kariauki",
+					"secondPlural": "kariaukite, kariaukit",
+					"firstPlural": "kariaukime, kariaukim"
 				}
 			}
 		}

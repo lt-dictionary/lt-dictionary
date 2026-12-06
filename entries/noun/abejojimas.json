@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "abejójimas",
 	"plain": "abejojimas",
+	"stressedForms": [
+		"abejójimas"
+	],
+	"plainForms": [
+		"abejojimas",
+		"abejojimai",
+		"abejojimo",
+		"abejojimų",
+		"abejojimui",
+		"abejojimams",
+		"abejojimą",
+		"abejojimus",
+		"abejojimu",
+		"abejojimais",
+		"abejojime",
+		"abejojimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "abejójimais",
 					"locative": "abejójimuose",
 					"vocative": "abejójimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abejojimas",
+					"genitive": "abejojimo",
+					"dative": "abejojimui",
+					"accusative": "abejojimą",
+					"instrumental": "abejojimu",
+					"locative": "abejojime",
+					"vocative": "abejojime"
+				},
+				"plural": {
+					"nominative": "abejojimai",
+					"genitive": "abejojimų",
+					"dative": "abejojimams",
+					"accusative": "abejojimus",
+					"instrumental": "abejojimais",
+					"locative": "abejojimuose",
+					"vocative": "abejojimai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "naktikõvas",
 	"plain": "naktikovas",
+	"stressedForms": [
+		"naktikõvas"
+	],
+	"plainForms": [
+		"naktikovas",
+		"naktikovai",
+		"naktikovo",
+		"naktikovų",
+		"naktikovui",
+		"naktikovams",
+		"naktikovą",
+		"naktikovus",
+		"naktikovu",
+		"naktikovais",
+		"naktikove",
+		"naktikovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "naktikõvais",
 					"locative": "naktikõvuose",
 					"vocative": "naktikõvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "naktikovas",
+					"genitive": "naktikovo",
+					"dative": "naktikovui",
+					"accusative": "naktikovą",
+					"instrumental": "naktikovu",
+					"locative": "naktikove",
+					"vocative": "naktikove"
+				},
+				"plural": {
+					"nominative": "naktikovai",
+					"genitive": "naktikovų",
+					"dative": "naktikovams",
+					"accusative": "naktikovus",
+					"instrumental": "naktikovais",
+					"locative": "naktikovuose",
+					"vocative": "naktikovai"
 				}
 			}
 		}

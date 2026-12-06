@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kaimýnas",
 	"plain": "kaimynas",
+	"stressedForms": [
+		"kaimýnas"
+	],
+	"plainForms": [
+		"kaimynas",
+		"kaimynai",
+		"kaimyno",
+		"kaimynų",
+		"kaimynui",
+		"kaimynams",
+		"kaimyną",
+		"kaimynus",
+		"kaimynu",
+		"kaimynais",
+		"kaimyne",
+		"kaimynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaimýnais",
 					"locative": "kaimýnuose",
 					"vocative": "kaimýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaimynas",
+					"genitive": "kaimyno",
+					"dative": "kaimynui",
+					"accusative": "kaimyną",
+					"instrumental": "kaimynu",
+					"locative": "kaimyne",
+					"vocative": "kaimyne"
+				},
+				"plural": {
+					"nominative": "kaimynai",
+					"genitive": "kaimynų",
+					"dative": "kaimynams",
+					"accusative": "kaimynus",
+					"instrumental": "kaimynais",
+					"locative": "kaimynuose",
+					"vocative": "kaimynai"
 				}
 			}
 		}

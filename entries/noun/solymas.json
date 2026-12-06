@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sõlymas",
 	"plain": "solymas",
+	"stressedForms": [
+		"sõlymas"
+	],
+	"plainForms": [
+		"solymas",
+		"solymai",
+		"solymo",
+		"solymų",
+		"solymui",
+		"solymams",
+		"solymą",
+		"solymus",
+		"solymu",
+		"solymais",
+		"solyme",
+		"solymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sõlymais",
 					"locative": "sõlymuose",
 					"vocative": "sõlymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "solymas",
+					"genitive": "solymo",
+					"dative": "solymui",
+					"accusative": "solymą",
+					"instrumental": "solymu",
+					"locative": "solyme",
+					"vocative": "solyme"
+				},
+				"plural": {
+					"nominative": "solymai",
+					"genitive": "solymų",
+					"dative": "solymams",
+					"accusative": "solymus",
+					"instrumental": "solymais",
+					"locative": "solymuose",
+					"vocative": "solymai"
 				}
 			}
 		}

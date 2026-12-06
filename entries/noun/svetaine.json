@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "svetáinė",
 	"plain": "svetainė",
+	"stressedForms": [
+		"svetáinė"
+	],
+	"plainForms": [
+		"svetainė",
+		"svetainės",
+		"svetainių",
+		"svetainei",
+		"svetainėms",
+		"svetainę",
+		"svetaines",
+		"svetaine",
+		"svetainėmis",
+		"svetainėje",
+		"svetainėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "svetáinėmis",
 					"locative": "svetáinėse",
 					"vocative": "svetáinės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svetainė",
+					"genitive": "svetainės",
+					"dative": "svetainei",
+					"accusative": "svetainę",
+					"instrumental": "svetaine",
+					"locative": "svetainėje",
+					"vocative": "svetaine"
+				},
+				"plural": {
+					"nominative": "svetainės",
+					"genitive": "svetainių",
+					"dative": "svetainėms",
+					"accusative": "svetaines",
+					"instrumental": "svetainėmis",
+					"locative": "svetainėse",
+					"vocative": "svetainės"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "turinỹs",
 	"plain": "turinys",
+	"stressedForms": [
+		"turinỹs"
+	],
+	"plainForms": [
+		"turinys",
+		"turiniai",
+		"turinio",
+		"turinių",
+		"turiniui",
+		"turiniams",
+		"turinį",
+		"turinius",
+		"turiniu",
+		"turiniais",
+		"turinyje",
+		"turiniuose",
+		"turiny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "turiniaĩs",
 					"locative": "turiniuosè",
 					"vocative": "turiniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "turinys",
+					"genitive": "turinio",
+					"dative": "turiniui",
+					"accusative": "turinį",
+					"instrumental": "turiniu",
+					"locative": "turinyje",
+					"vocative": "turiny"
+				},
+				"plural": {
+					"nominative": "turiniai",
+					"genitive": "turinių",
+					"dative": "turiniams",
+					"accusative": "turinius",
+					"instrumental": "turiniais",
+					"locative": "turiniuose",
+					"vocative": "turiniai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kastrãtas",
 	"plain": "kastratas",
+	"stressedForms": [
+		"kastrãtas"
+	],
+	"plainForms": [
+		"kastratas",
+		"kastratai",
+		"kastrato",
+		"kastratų",
+		"kastratui",
+		"kastratams",
+		"kastratą",
+		"kastratus",
+		"kastratu",
+		"kastratais",
+		"kastrate",
+		"kastratuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kastrãtais",
 					"locative": "kastrãtuose",
 					"vocative": "kastrãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kastratas",
+					"genitive": "kastrato",
+					"dative": "kastratui",
+					"accusative": "kastratą",
+					"instrumental": "kastratu",
+					"locative": "kastrate",
+					"vocative": "kastrate"
+				},
+				"plural": {
+					"nominative": "kastratai",
+					"genitive": "kastratų",
+					"dative": "kastratams",
+					"accusative": "kastratus",
+					"instrumental": "kastratais",
+					"locative": "kastratuose",
+					"vocative": "kastratai"
 				}
 			}
 		}

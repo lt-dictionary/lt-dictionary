@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Švèdija",
 	"plain": "Švedija",
+	"stressedForms": [
+		"Švèdija"
+	],
+	"plainForms": [
+		"Švedija",
+		"Švedijos",
+		"Švedijų",
+		"Švedijai",
+		"Švedijoms",
+		"Švediją",
+		"Švedijas",
+		"Švedijomis",
+		"Švedijoje",
+		"Švedijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Švèdijomis",
 					"locative": "Švèdijose",
 					"vocative": "Švèdijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Švedija",
+					"genitive": "Švedijos",
+					"dative": "Švedijai",
+					"accusative": "Švediją",
+					"instrumental": "Švedija",
+					"locative": "Švedijoje",
+					"vocative": "Švedija"
+				},
+				"plural": {
+					"nominative": "Švedijos",
+					"genitive": "Švedijų",
+					"dative": "Švedijoms",
+					"accusative": "Švedijas",
+					"instrumental": "Švedijomis",
+					"locative": "Švedijose",
+					"vocative": "Švedijos"
 				}
 			}
 		}

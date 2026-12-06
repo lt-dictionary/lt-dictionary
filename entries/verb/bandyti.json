@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bandýti",
 	"plain": "bandyti",
+	"stressedForms": [
+		"bandýti"
+	],
+	"plainForms": [
+		"bandyti",
+		"bandau",
+		"bandžiau",
+		"bandydavau",
+		"bandysiu",
+		"bandyčiau",
+		"bandai",
+		"bandei",
+		"bandydavai",
+		"bandysi",
+		"bandytum",
+		"bandytumei",
+		"bando",
+		"bandė",
+		"bandydavo",
+		"bandys",
+		"bandytų",
+		"bandome",
+		"bandom",
+		"bandėme",
+		"bandėm",
+		"bandydavome",
+		"bandydavom",
+		"bandysime",
+		"bandysim",
+		"bandytumėme",
+		"bandytumėm",
+		"bandytume",
+		"bandote",
+		"bandot",
+		"bandėte",
+		"bandėt",
+		"bandydavote",
+		"bandydavot",
+		"bandysite",
+		"bandysit",
+		"bandytumėte",
+		"bandytumėt",
+		"bandyk",
+		"bandyki",
+		"bandykime",
+		"bandykim",
+		"bandykite",
+		"bandykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bandýk, bandýki",
 					"secondPlural": "bandýkite, bandýkit",
 					"firstPlural": "bandýkime, bandýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bandau",
+					"secondSingular": "bandai",
+					"thirdSingular": "bando",
+					"firstPlural": "bandome, bandom",
+					"secondPlural": "bandote, bandot",
+					"thirdPlural": "bando"
+				},
+				"past": {
+					"firstSingular": "bandžiau",
+					"secondSingular": "bandei",
+					"thirdSingular": "bandė",
+					"firstPlural": "bandėme, bandėm",
+					"secondPlural": "bandėte, bandėt",
+					"thirdPlural": "bandė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bandydavau",
+					"secondSingular": "bandydavai",
+					"thirdSingular": "bandydavo",
+					"firstPlural": "bandydavome, bandydavom",
+					"secondPlural": "bandydavote, bandydavot",
+					"thirdPlural": "bandydavo"
+				},
+				"future": {
+					"firstSingular": "bandysiu",
+					"secondSingular": "bandysi",
+					"thirdSingular": "bandys",
+					"firstPlural": "bandysime, bandysim",
+					"secondPlural": "bandysite, bandysit",
+					"thirdPlural": "bandys"
+				},
+				"conditional": {
+					"firstSingular": "bandyčiau",
+					"secondSingular": "bandytum, bandytumei",
+					"thirdSingular": "bandytų",
+					"firstPlural": "bandytumėme, bandytumėm, bandytume",
+					"secondPlural": "bandytumėte, bandytumėt",
+					"thirdPlural": "bandytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bandyk, bandyki",
+					"secondPlural": "bandykite, bandykit",
+					"firstPlural": "bandykime, bandykim"
 				}
 			}
 		}

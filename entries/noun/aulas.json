@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áulas",
 	"plain": "aulas",
+	"stressedForms": [
+		"áulas"
+	],
+	"plainForms": [
+		"aulas",
+		"aulai",
+		"aulo",
+		"aulų",
+		"aului",
+		"aulams",
+		"aulą",
+		"aulus",
+		"aulu",
+		"aulais",
+		"aule",
+		"auluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aulaĩs",
 					"locative": "auluosè",
 					"vocative": "aulaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aulas",
+					"genitive": "aulo",
+					"dative": "aului",
+					"accusative": "aulą",
+					"instrumental": "aulu",
+					"locative": "aule",
+					"vocative": "aule"
+				},
+				"plural": {
+					"nominative": "aulai",
+					"genitive": "aulų",
+					"dative": "aulams",
+					"accusative": "aulus",
+					"instrumental": "aulais",
+					"locative": "auluose",
+					"vocative": "aulai"
 				}
 			}
 		}

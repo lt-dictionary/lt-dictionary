@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsiràsti",
 	"plain": "atsirasti",
+	"stressedForms": [
+		"atsiràsti"
+	],
+	"plainForms": [
+		"atsirasti",
+		"atsirandu",
+		"atsiradau",
+		"atsirasdavau",
+		"atsirasiu",
+		"atsirasčiau",
+		"atsirandi",
+		"atsiradai",
+		"atsirasdavai",
+		"atsirasi",
+		"atsirastum",
+		"atsirastumei",
+		"atsiranda",
+		"atsirado",
+		"atsirasdavo",
+		"atsiras",
+		"atsirastų",
+		"atsirandame",
+		"atsirandam",
+		"atsiradome",
+		"atsiradom",
+		"atsirasdavome",
+		"atsirasdavom",
+		"atsirasime",
+		"atsirasim",
+		"atsirastumėme",
+		"atsirastumėm",
+		"atsirastume",
+		"atsirandate",
+		"atsirandat",
+		"atsiradote",
+		"atsiradot",
+		"atsirasdavote",
+		"atsirasdavot",
+		"atsirasite",
+		"atsirasit",
+		"atsirastumėte",
+		"atsirastumėt",
+		"atsirask",
+		"atsiraski",
+		"atsiraskime",
+		"atsiraskim",
+		"atsiraskite",
+		"atsiraskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsiràsk, atsiràski",
 					"secondPlural": "atsiràskite, atsiràskit",
 					"firstPlural": "atsiràskime, atsiràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsirandu",
+					"secondSingular": "atsirandi",
+					"thirdSingular": "atsiranda",
+					"firstPlural": "atsirandame, atsirandam",
+					"secondPlural": "atsirandate, atsirandat",
+					"thirdPlural": "atsiranda"
+				},
+				"past": {
+					"firstSingular": "atsiradau",
+					"secondSingular": "atsiradai",
+					"thirdSingular": "atsirado",
+					"firstPlural": "atsiradome, atsiradom",
+					"secondPlural": "atsiradote, atsiradot",
+					"thirdPlural": "atsirado"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsirasdavau",
+					"secondSingular": "atsirasdavai",
+					"thirdSingular": "atsirasdavo",
+					"firstPlural": "atsirasdavome, atsirasdavom",
+					"secondPlural": "atsirasdavote, atsirasdavot",
+					"thirdPlural": "atsirasdavo"
+				},
+				"future": {
+					"firstSingular": "atsirasiu",
+					"secondSingular": "atsirasi",
+					"thirdSingular": "atsiras",
+					"firstPlural": "atsirasime, atsirasim",
+					"secondPlural": "atsirasite, atsirasit",
+					"thirdPlural": "atsiras"
+				},
+				"conditional": {
+					"firstSingular": "atsirasčiau",
+					"secondSingular": "atsirastum, atsirastumei",
+					"thirdSingular": "atsirastų",
+					"firstPlural": "atsirastumėme, atsirastumėm, atsirastume",
+					"secondPlural": "atsirastumėte, atsirastumėt",
+					"thirdPlural": "atsirastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsirask, atsiraski",
+					"secondPlural": "atsiraskite, atsiraskit",
+					"firstPlural": "atsiraskime, atsiraskim"
 				}
 			}
 		}

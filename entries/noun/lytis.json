@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lytìs",
 	"plain": "lytis",
+	"stressedForms": [
+		"lytìs"
+	],
+	"plainForms": [
+		"lytis",
+		"lytys",
+		"lyties",
+		"lyčių",
+		"lyčiai",
+		"lytims",
+		"lytį",
+		"lytimi",
+		"lytimis",
+		"lytyje",
+		"lytyse",
+		"lytie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "lytimìs",
 					"locative": "lytysè",
 					"vocative": "lỹtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lytis",
+					"genitive": "lyties",
+					"dative": "lyčiai",
+					"accusative": "lytį",
+					"instrumental": "lytimi",
+					"locative": "lytyje",
+					"vocative": "lytie"
+				},
+				"plural": {
+					"nominative": "lytys",
+					"genitive": "lyčių",
+					"dative": "lytims",
+					"accusative": "lytis",
+					"instrumental": "lytimis",
+					"locative": "lytyse",
+					"vocative": "lytys"
 				}
 			}
 		}

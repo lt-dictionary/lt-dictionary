@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃pas",
 	"plain": "varpas",
+	"stressedForms": [
+		"var̃pas"
+	],
+	"plainForms": [
+		"varpas",
+		"varpai",
+		"varpo",
+		"varpų",
+		"varpui",
+		"varpams",
+		"varpą",
+		"varpus",
+		"varpu",
+		"varpais",
+		"varpe",
+		"varpuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "varpaĩs",
 					"locative": "varpuosè",
 					"vocative": "varpaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varpas",
+					"genitive": "varpo",
+					"dative": "varpui",
+					"accusative": "varpą",
+					"instrumental": "varpu",
+					"locative": "varpe",
+					"vocative": "varpe"
+				},
+				"plural": {
+					"nominative": "varpai",
+					"genitive": "varpų",
+					"dative": "varpams",
+					"accusative": "varpus",
+					"instrumental": "varpais",
+					"locative": "varpuose",
+					"vocative": "varpai"
 				}
 			}
 		}

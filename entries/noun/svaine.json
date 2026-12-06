@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "sváinė",
 	"plain": "svainė",
+	"stressedForms": [
+		"sváinė"
+	],
+	"plainForms": [
+		"svainė",
+		"svainės",
+		"svainių",
+		"svainei",
+		"svainėms",
+		"svainę",
+		"svaines",
+		"svaine",
+		"svainėmis",
+		"svainėje",
+		"svainėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "sváinėmis",
 					"locative": "sváinėse",
 					"vocative": "sváinės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svainė",
+					"genitive": "svainės",
+					"dative": "svainei",
+					"accusative": "svainę",
+					"instrumental": "svaine",
+					"locative": "svainėje",
+					"vocative": "svaine"
+				},
+				"plural": {
+					"nominative": "svainės",
+					"genitive": "svainių",
+					"dative": "svainėms",
+					"accusative": "svaines",
+					"instrumental": "svainėmis",
+					"locative": "svainėse",
+					"vocative": "svainės"
 				}
 			}
 		}

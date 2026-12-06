@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kūrinỹs",
 	"plain": "kūrinys",
+	"stressedForms": [
+		"kūrinỹs"
+	],
+	"plainForms": [
+		"kūrinys",
+		"kūriniai",
+		"kūrinio",
+		"kūrinių",
+		"kūriniui",
+		"kūriniams",
+		"kūrinį",
+		"kūrinius",
+		"kūriniu",
+		"kūriniais",
+		"kūrinyje",
+		"kūriniuose",
+		"kūriny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kūriniaĩs",
 					"locative": "kūriniuosè",
 					"vocative": "kūriniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kūrinys",
+					"genitive": "kūrinio",
+					"dative": "kūriniui",
+					"accusative": "kūrinį",
+					"instrumental": "kūriniu",
+					"locative": "kūrinyje",
+					"vocative": "kūriny"
+				},
+				"plural": {
+					"nominative": "kūriniai",
+					"genitive": "kūrinių",
+					"dative": "kūriniams",
+					"accusative": "kūrinius",
+					"instrumental": "kūriniais",
+					"locative": "kūriniuose",
+					"vocative": "kūriniai"
 				}
 			}
 		}

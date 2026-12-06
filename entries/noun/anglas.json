@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ánglas",
 	"plain": "anglas",
+	"stressedForms": [
+		"ánglas"
+	],
+	"plainForms": [
+		"anglas",
+		"anglai",
+		"anglo",
+		"anglų",
+		"anglui",
+		"anglams",
+		"anglą",
+		"anglus",
+		"anglu",
+		"anglais",
+		"angle",
+		"angluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ánglais",
 					"locative": "ángluose",
 					"vocative": "ánglai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "anglas",
+					"genitive": "anglo",
+					"dative": "anglui",
+					"accusative": "anglą",
+					"instrumental": "anglu",
+					"locative": "angle",
+					"vocative": "angle"
+				},
+				"plural": {
+					"nominative": "anglai",
+					"genitive": "anglų",
+					"dative": "anglams",
+					"accusative": "anglus",
+					"instrumental": "anglais",
+					"locative": "angluose",
+					"vocative": "anglai"
 				}
 			}
 		}

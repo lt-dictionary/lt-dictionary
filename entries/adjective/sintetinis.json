@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "sintètinis",
 	"plain": "sintetinis",
+	"stressedForms": [
+		"sintètinis"
+	],
+	"plainForms": [
+		"sintetinis",
+		"sintetiniai",
+		"sintetinė",
+		"sintetinės",
+		"sintetinio",
+		"sintetinių",
+		"sintetiniam",
+		"sintetiniams",
+		"sintetinei",
+		"sintetinėms",
+		"sintetinį",
+		"sintetinius",
+		"sintetinę",
+		"sintetines",
+		"sintetiniu",
+		"sintetiniais",
+		"sintetine",
+		"sintetinėmis",
+		"sintetiniame",
+		"sintetiniuose",
+		"sintetinėje",
+		"sintetinėse",
+		"sintetinysis",
+		"sintetinieji",
+		"sintetinioji",
+		"sintetiniosios",
+		"sintetiniojo",
+		"sintetiniųjų",
+		"sintetiniajam",
+		"sintetiniesiems",
+		"sintetiniajai",
+		"sintetiniosioms",
+		"sintetinįjį",
+		"sintetiniuosius",
+		"sintetiniąją",
+		"sintetiniąsias",
+		"sintetiniuoju",
+		"sintetiniaisiais",
+		"sintetiniąja",
+		"sintetiniosiomis",
+		"sintetiniajame",
+		"sintetiniuosiuose",
+		"sintetiniojoje",
+		"sintetiniosiose",
+		"sintetinesnis",
+		"sintetinesni",
+		"sintetinesnė",
+		"sintetinesnės",
+		"sintetinesnio",
+		"sintetinesnių",
+		"sintetinesniam",
+		"sintetinesniems",
+		"sintetinesnei",
+		"sintetinesnėms",
+		"sintetinesnį",
+		"sintetinesnius",
+		"sintetinesnę",
+		"sintetinesnes",
+		"sintetinesniu",
+		"sintetinesniais",
+		"sintetinesne",
+		"sintetinesnėmis",
+		"sintetinesniame",
+		"sintetinesniuose",
+		"sintetinesnėje",
+		"sintetinesnėse",
+		"sintetiniausias",
+		"sintetiniausi",
+		"sintetiniausia",
+		"sintetiniausios",
+		"sintetiniausio",
+		"sintetiniausių",
+		"sintetiniausiam",
+		"sintetiniausiems",
+		"sintetiniausiai",
+		"sintetiniausioms",
+		"sintetiniausią",
+		"sintetiniausius",
+		"sintetiniausiu",
+		"sintetiniausiais",
+		"sintetiniausiomis",
+		"sintetiniausiame",
+		"sintetiniausiuose",
+		"sintetiniausioje",
+		"sintetiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "sintetiniáusiomis",
 					"locative": "sintetiniáusiose",
 					"vocative": "sintetiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sintetinis",
+					"genitive": "sintetinio",
+					"dative": "sintetiniam",
+					"accusative": "sintetinį",
+					"instrumental": "sintetiniu",
+					"locative": "sintetiniame",
+					"vocative": "sintetinis"
+				},
+				"masculine.plural": {
+					"nominative": "sintetiniai",
+					"genitive": "sintetinių",
+					"dative": "sintetiniams",
+					"accusative": "sintetinius",
+					"instrumental": "sintetiniais",
+					"locative": "sintetiniuose",
+					"vocative": "sintetiniai"
+				},
+				"feminine.singular": {
+					"nominative": "sintetinė",
+					"genitive": "sintetinės",
+					"dative": "sintetinei",
+					"accusative": "sintetinę",
+					"instrumental": "sintetine",
+					"locative": "sintetinėje",
+					"vocative": "sintetinė"
+				},
+				"feminine.plural": {
+					"nominative": "sintetinės",
+					"genitive": "sintetinių",
+					"dative": "sintetinėms",
+					"accusative": "sintetines",
+					"instrumental": "sintetinėmis",
+					"locative": "sintetinėse",
+					"vocative": "sintetinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sintetinysis",
+					"genitive": "sintetiniojo",
+					"dative": "sintetiniajam",
+					"accusative": "sintetinįjį",
+					"instrumental": "sintetiniuoju",
+					"locative": "sintetiniajame",
+					"vocative": "sintetinysis"
+				},
+				"masculine.plural": {
+					"nominative": "sintetinieji",
+					"genitive": "sintetiniųjų",
+					"dative": "sintetiniesiems",
+					"accusative": "sintetiniuosius",
+					"instrumental": "sintetiniaisiais",
+					"locative": "sintetiniuosiuose",
+					"vocative": "sintetinieji"
+				},
+				"feminine.singular": {
+					"nominative": "sintetinioji",
+					"genitive": "sintetiniosios",
+					"dative": "sintetiniajai",
+					"accusative": "sintetiniąją",
+					"instrumental": "sintetiniąja",
+					"locative": "sintetiniojoje",
+					"vocative": "sintetinioji"
+				},
+				"feminine.plural": {
+					"nominative": "sintetiniosios",
+					"genitive": "sintetiniųjų",
+					"dative": "sintetiniosioms",
+					"accusative": "sintetiniąsias",
+					"instrumental": "sintetiniosiomis",
+					"locative": "sintetiniosiose",
+					"vocative": "sintetiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "sintetinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sintetinesnis",
+					"genitive": "sintetinesnio",
+					"dative": "sintetinesniam",
+					"accusative": "sintetinesnį",
+					"instrumental": "sintetinesniu",
+					"locative": "sintetinesniame",
+					"vocative": "sintetinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "sintetinesni",
+					"genitive": "sintetinesnių",
+					"dative": "sintetinesniems",
+					"accusative": "sintetinesnius",
+					"instrumental": "sintetinesniais",
+					"locative": "sintetinesniuose",
+					"vocative": "sintetinesni"
+				},
+				"feminine.singular": {
+					"nominative": "sintetinesnė",
+					"genitive": "sintetinesnės",
+					"dative": "sintetinesnei",
+					"accusative": "sintetinesnę",
+					"instrumental": "sintetinesne",
+					"locative": "sintetinesnėje",
+					"vocative": "sintetinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "sintetinesnės",
+					"genitive": "sintetinesnių",
+					"dative": "sintetinesnėms",
+					"accusative": "sintetinesnes",
+					"instrumental": "sintetinesnėmis",
+					"locative": "sintetinesnėse",
+					"vocative": "sintetinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "sintetiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sintetiniausias",
+					"genitive": "sintetiniausio",
+					"dative": "sintetiniausiam",
+					"accusative": "sintetiniausią",
+					"instrumental": "sintetiniausiu",
+					"locative": "sintetiniausiame",
+					"vocative": "sintetiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "sintetiniausi",
+					"genitive": "sintetiniausių",
+					"dative": "sintetiniausiems",
+					"accusative": "sintetiniausius",
+					"instrumental": "sintetiniausiais",
+					"locative": "sintetiniausiuose",
+					"vocative": "sintetiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "sintetiniausia",
+					"genitive": "sintetiniausios",
+					"dative": "sintetiniausiai",
+					"accusative": "sintetiniausią",
+					"instrumental": "sintetiniausia",
+					"locative": "sintetiniausioje",
+					"vocative": "sintetiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "sintetiniausios",
+					"genitive": "sintetiniausių",
+					"dative": "sintetiniausioms",
+					"accusative": "sintetiniausias",
+					"instrumental": "sintetiniausiomis",
+					"locative": "sintetiniausiose",
+					"vocative": "sintetiniausios"
 				}
 			}
 		}

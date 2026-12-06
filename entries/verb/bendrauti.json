@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bendráuti",
 	"plain": "bendrauti",
+	"stressedForms": [
+		"bendráuti"
+	],
+	"plainForms": [
+		"bendrauti",
+		"bendrauju",
+		"bendravau",
+		"bendraudavau",
+		"bendrausiu",
+		"bendraučiau",
+		"bendrauji",
+		"bendravai",
+		"bendraudavai",
+		"bendrausi",
+		"bendrautum",
+		"bendrautumei",
+		"bendrauja",
+		"bendravo",
+		"bendraudavo",
+		"bendraus",
+		"bendrautų",
+		"bendraujame",
+		"bendraujam",
+		"bendravome",
+		"bendravom",
+		"bendraudavome",
+		"bendraudavom",
+		"bendrausime",
+		"bendrausim",
+		"bendrautumėme",
+		"bendrautumėm",
+		"bendrautume",
+		"bendraujate",
+		"bendraujat",
+		"bendravote",
+		"bendravot",
+		"bendraudavote",
+		"bendraudavot",
+		"bendrausite",
+		"bendrausit",
+		"bendrautumėte",
+		"bendrautumėt",
+		"bendrauk",
+		"bendrauki",
+		"bendraukime",
+		"bendraukim",
+		"bendraukite",
+		"bendraukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bendráuk, bendráuki",
 					"secondPlural": "bendráukite, bendráukit",
 					"firstPlural": "bendráukime, bendráukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bendrauju",
+					"secondSingular": "bendrauji",
+					"thirdSingular": "bendrauja",
+					"firstPlural": "bendraujame, bendraujam",
+					"secondPlural": "bendraujate, bendraujat",
+					"thirdPlural": "bendrauja"
+				},
+				"past": {
+					"firstSingular": "bendravau",
+					"secondSingular": "bendravai",
+					"thirdSingular": "bendravo",
+					"firstPlural": "bendravome, bendravom",
+					"secondPlural": "bendravote, bendravot",
+					"thirdPlural": "bendravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bendraudavau",
+					"secondSingular": "bendraudavai",
+					"thirdSingular": "bendraudavo",
+					"firstPlural": "bendraudavome, bendraudavom",
+					"secondPlural": "bendraudavote, bendraudavot",
+					"thirdPlural": "bendraudavo"
+				},
+				"future": {
+					"firstSingular": "bendrausiu",
+					"secondSingular": "bendrausi",
+					"thirdSingular": "bendraus",
+					"firstPlural": "bendrausime, bendrausim",
+					"secondPlural": "bendrausite, bendrausit",
+					"thirdPlural": "bendraus"
+				},
+				"conditional": {
+					"firstSingular": "bendraučiau",
+					"secondSingular": "bendrautum, bendrautumei",
+					"thirdSingular": "bendrautų",
+					"firstPlural": "bendrautumėme, bendrautumėm, bendrautume",
+					"secondPlural": "bendrautumėte, bendrautumėt",
+					"thirdPlural": "bendrautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bendrauk, bendrauki",
+					"secondPlural": "bendraukite, bendraukit",
+					"firstPlural": "bendraukime, bendraukim"
 				}
 			}
 		}

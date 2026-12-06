@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išjuñgti",
 	"plain": "išjungti",
+	"stressedForms": [
+		"išjuñgti"
+	],
+	"plainForms": [
+		"išjungti",
+		"išjungiu",
+		"išjungiau",
+		"išjungdavau",
+		"išjungsiu",
+		"išjungčiau",
+		"išjungi",
+		"išjungei",
+		"išjungdavai",
+		"išjungsi",
+		"išjungtum",
+		"išjungtumei",
+		"išjungia",
+		"išjungė",
+		"išjungdavo",
+		"išjungs",
+		"išjungtų",
+		"išjungiame",
+		"išjungiam",
+		"išjungėme",
+		"išjungėm",
+		"išjungdavome",
+		"išjungdavom",
+		"išjungsime",
+		"išjungsim",
+		"išjungtumėme",
+		"išjungtumėm",
+		"išjungtume",
+		"išjungiate",
+		"išjungiat",
+		"išjungėte",
+		"išjungėt",
+		"išjungdavote",
+		"išjungdavot",
+		"išjungsite",
+		"išjungsit",
+		"išjungtumėte",
+		"išjungtumėt",
+		"išjunk",
+		"išjunki",
+		"išjunkime",
+		"išjunkim",
+		"išjunkite",
+		"išjunkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išjuñk, išjuñki",
 					"secondPlural": "išjuñkite, išjuñkit",
 					"firstPlural": "išjuñkime, išjuñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išjungiu",
+					"secondSingular": "išjungi",
+					"thirdSingular": "išjungia",
+					"firstPlural": "išjungiame, išjungiam",
+					"secondPlural": "išjungiate, išjungiat",
+					"thirdPlural": "išjungia"
+				},
+				"past": {
+					"firstSingular": "išjungiau",
+					"secondSingular": "išjungei",
+					"thirdSingular": "išjungė",
+					"firstPlural": "išjungėme, išjungėm",
+					"secondPlural": "išjungėte, išjungėt",
+					"thirdPlural": "išjungė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išjungdavau",
+					"secondSingular": "išjungdavai",
+					"thirdSingular": "išjungdavo",
+					"firstPlural": "išjungdavome, išjungdavom",
+					"secondPlural": "išjungdavote, išjungdavot",
+					"thirdPlural": "išjungdavo"
+				},
+				"future": {
+					"firstSingular": "išjungsiu",
+					"secondSingular": "išjungsi",
+					"thirdSingular": "išjungs",
+					"firstPlural": "išjungsime, išjungsim",
+					"secondPlural": "išjungsite, išjungsit",
+					"thirdPlural": "išjungs"
+				},
+				"conditional": {
+					"firstSingular": "išjungčiau",
+					"secondSingular": "išjungtum, išjungtumei",
+					"thirdSingular": "išjungtų",
+					"firstPlural": "išjungtumėme, išjungtumėm, išjungtume",
+					"secondPlural": "išjungtumėte, išjungtumėt",
+					"thirdPlural": "išjungtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išjunk, išjunki",
+					"secondPlural": "išjunkite, išjunkit",
+					"firstPlural": "išjunkime, išjunkim"
 				}
 			}
 		}

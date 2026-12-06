@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pratìmas",
 	"plain": "pratimas",
+	"stressedForms": [
+		"pratìmas"
+	],
+	"plainForms": [
+		"pratimas",
+		"pratimai",
+		"pratimo",
+		"pratimų",
+		"pratimui",
+		"pratimams",
+		"pratimą",
+		"pratimus",
+		"pratimu",
+		"pratimais",
+		"pratime",
+		"pratimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pratìmais",
 					"locative": "pratìmuose",
 					"vocative": "pratìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pratimas",
+					"genitive": "pratimo",
+					"dative": "pratimui",
+					"accusative": "pratimą",
+					"instrumental": "pratimu",
+					"locative": "pratime",
+					"vocative": "pratime"
+				},
+				"plural": {
+					"nominative": "pratimai",
+					"genitive": "pratimų",
+					"dative": "pratimams",
+					"accusative": "pratimus",
+					"instrumental": "pratimais",
+					"locative": "pratimuose",
+					"vocative": "pratimai"
 				}
 			}
 		}

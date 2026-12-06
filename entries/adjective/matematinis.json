@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "matemãtinis",
 	"plain": "matematinis",
+	"stressedForms": [
+		"matemãtinis"
+	],
+	"plainForms": [
+		"matematinis",
+		"matematiniai",
+		"matematinė",
+		"matematinės",
+		"matematinio",
+		"matematinių",
+		"matematiniam",
+		"matematiniams",
+		"matematinei",
+		"matematinėms",
+		"matematinį",
+		"matematinius",
+		"matematinę",
+		"matematines",
+		"matematiniu",
+		"matematiniais",
+		"matematine",
+		"matematinėmis",
+		"matematiniame",
+		"matematiniuose",
+		"matematinėje",
+		"matematinėse",
+		"matematinysis",
+		"matematinieji",
+		"matematinioji",
+		"matematiniosios",
+		"matematiniojo",
+		"matematiniųjų",
+		"matematiniajam",
+		"matematiniesiems",
+		"matematiniajai",
+		"matematiniosioms",
+		"matematinįjį",
+		"matematiniuosius",
+		"matematiniąją",
+		"matematiniąsias",
+		"matematiniuoju",
+		"matematiniaisiais",
+		"matematiniąja",
+		"matematiniosiomis",
+		"matematiniajame",
+		"matematiniuosiuose",
+		"matematiniojoje",
+		"matematiniosiose",
+		"matematinesnis",
+		"matematinesni",
+		"matematinesnė",
+		"matematinesnės",
+		"matematinesnio",
+		"matematinesnių",
+		"matematinesniam",
+		"matematinesniems",
+		"matematinesnei",
+		"matematinesnėms",
+		"matematinesnį",
+		"matematinesnius",
+		"matematinesnę",
+		"matematinesnes",
+		"matematinesniu",
+		"matematinesniais",
+		"matematinesne",
+		"matematinesnėmis",
+		"matematinesniame",
+		"matematinesniuose",
+		"matematinesnėje",
+		"matematinesnėse",
+		"matematiniausias",
+		"matematiniausi",
+		"matematiniausia",
+		"matematiniausios",
+		"matematiniausio",
+		"matematiniausių",
+		"matematiniausiam",
+		"matematiniausiems",
+		"matematiniausiai",
+		"matematiniausioms",
+		"matematiniausią",
+		"matematiniausius",
+		"matematiniausiu",
+		"matematiniausiais",
+		"matematiniausiomis",
+		"matematiniausiame",
+		"matematiniausiuose",
+		"matematiniausioje",
+		"matematiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "matematiniáusiomis",
 					"locative": "matematiniáusiose",
 					"vocative": "matematiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "matematinis",
+					"genitive": "matematinio",
+					"dative": "matematiniam",
+					"accusative": "matematinį",
+					"instrumental": "matematiniu",
+					"locative": "matematiniame",
+					"vocative": "matematinis"
+				},
+				"masculine.plural": {
+					"nominative": "matematiniai",
+					"genitive": "matematinių",
+					"dative": "matematiniams",
+					"accusative": "matematinius",
+					"instrumental": "matematiniais",
+					"locative": "matematiniuose",
+					"vocative": "matematiniai"
+				},
+				"feminine.singular": {
+					"nominative": "matematinė",
+					"genitive": "matematinės",
+					"dative": "matematinei",
+					"accusative": "matematinę",
+					"instrumental": "matematine",
+					"locative": "matematinėje",
+					"vocative": "matematinė"
+				},
+				"feminine.plural": {
+					"nominative": "matematinės",
+					"genitive": "matematinių",
+					"dative": "matematinėms",
+					"accusative": "matematines",
+					"instrumental": "matematinėmis",
+					"locative": "matematinėse",
+					"vocative": "matematinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "matematinysis",
+					"genitive": "matematiniojo",
+					"dative": "matematiniajam",
+					"accusative": "matematinįjį",
+					"instrumental": "matematiniuoju",
+					"locative": "matematiniajame",
+					"vocative": "matematinysis"
+				},
+				"masculine.plural": {
+					"nominative": "matematinieji",
+					"genitive": "matematiniųjų",
+					"dative": "matematiniesiems",
+					"accusative": "matematiniuosius",
+					"instrumental": "matematiniaisiais",
+					"locative": "matematiniuosiuose",
+					"vocative": "matematinieji"
+				},
+				"feminine.singular": {
+					"nominative": "matematinioji",
+					"genitive": "matematiniosios",
+					"dative": "matematiniajai",
+					"accusative": "matematiniąją",
+					"instrumental": "matematiniąja",
+					"locative": "matematiniojoje",
+					"vocative": "matematinioji"
+				},
+				"feminine.plural": {
+					"nominative": "matematiniosios",
+					"genitive": "matematiniųjų",
+					"dative": "matematiniosioms",
+					"accusative": "matematiniąsias",
+					"instrumental": "matematiniosiomis",
+					"locative": "matematiniosiose",
+					"vocative": "matematiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "matematinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "matematinesnis",
+					"genitive": "matematinesnio",
+					"dative": "matematinesniam",
+					"accusative": "matematinesnį",
+					"instrumental": "matematinesniu",
+					"locative": "matematinesniame",
+					"vocative": "matematinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "matematinesni",
+					"genitive": "matematinesnių",
+					"dative": "matematinesniems",
+					"accusative": "matematinesnius",
+					"instrumental": "matematinesniais",
+					"locative": "matematinesniuose",
+					"vocative": "matematinesni"
+				},
+				"feminine.singular": {
+					"nominative": "matematinesnė",
+					"genitive": "matematinesnės",
+					"dative": "matematinesnei",
+					"accusative": "matematinesnę",
+					"instrumental": "matematinesne",
+					"locative": "matematinesnėje",
+					"vocative": "matematinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "matematinesnės",
+					"genitive": "matematinesnių",
+					"dative": "matematinesnėms",
+					"accusative": "matematinesnes",
+					"instrumental": "matematinesnėmis",
+					"locative": "matematinesnėse",
+					"vocative": "matematinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "matematiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "matematiniausias",
+					"genitive": "matematiniausio",
+					"dative": "matematiniausiam",
+					"accusative": "matematiniausią",
+					"instrumental": "matematiniausiu",
+					"locative": "matematiniausiame",
+					"vocative": "matematiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "matematiniausi",
+					"genitive": "matematiniausių",
+					"dative": "matematiniausiems",
+					"accusative": "matematiniausius",
+					"instrumental": "matematiniausiais",
+					"locative": "matematiniausiuose",
+					"vocative": "matematiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "matematiniausia",
+					"genitive": "matematiniausios",
+					"dative": "matematiniausiai",
+					"accusative": "matematiniausią",
+					"instrumental": "matematiniausia",
+					"locative": "matematiniausioje",
+					"vocative": "matematiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "matematiniausios",
+					"genitive": "matematiniausių",
+					"dative": "matematiniausioms",
+					"accusative": "matematiniausias",
+					"instrumental": "matematiniausiomis",
+					"locative": "matematiniausiose",
+					"vocative": "matematiniausios"
 				}
 			}
 		}

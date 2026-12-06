@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pir̃mininkas",
 	"plain": "pirmininkas",
+	"stressedForms": [
+		"pir̃mininkas"
+	],
+	"plainForms": [
+		"pirmininkas",
+		"pirmininkai",
+		"pirmininko",
+		"pirmininkų",
+		"pirmininkui",
+		"pirmininkams",
+		"pirmininką",
+		"pirmininkus",
+		"pirmininku",
+		"pirmininkais",
+		"pirmininke",
+		"pirmininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pir̃mininkais",
 					"locative": "pir̃mininkuose",
 					"vocative": "pir̃mininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pirmininkas",
+					"genitive": "pirmininko",
+					"dative": "pirmininkui",
+					"accusative": "pirmininką",
+					"instrumental": "pirmininku",
+					"locative": "pirmininke",
+					"vocative": "pirmininke"
+				},
+				"plural": {
+					"nominative": "pirmininkai",
+					"genitive": "pirmininkų",
+					"dative": "pirmininkams",
+					"accusative": "pirmininkus",
+					"instrumental": "pirmininkais",
+					"locative": "pirmininkuose",
+					"vocative": "pirmininkai"
 				}
 			}
 		}

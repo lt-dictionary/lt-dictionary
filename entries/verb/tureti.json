@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "turė́ti",
 	"plain": "turėti",
+	"stressedForms": [
+		"turė́ti"
+	],
+	"plainForms": [
+		"turėti",
+		"turiu",
+		"turėjau",
+		"turėdavau",
+		"turėsiu",
+		"turėčiau",
+		"turi",
+		"turėjai",
+		"turėdavai",
+		"turėsi",
+		"turėtum",
+		"turėtumei",
+		"turėjo",
+		"turėdavo",
+		"turės",
+		"turėtų",
+		"turime",
+		"turim",
+		"turėjome",
+		"turėjom",
+		"turėdavome",
+		"turėdavom",
+		"turėsime",
+		"turėsim",
+		"turėtumėme",
+		"turėtumėm",
+		"turėtume",
+		"turite",
+		"turit",
+		"turėjote",
+		"turėjot",
+		"turėdavote",
+		"turėdavot",
+		"turėsite",
+		"turėsit",
+		"turėtumėte",
+		"turėtumėt",
+		"turėk",
+		"turėki",
+		"turėkime",
+		"turėkim",
+		"turėkite",
+		"turėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "turė́k, turė́ki",
 					"secondPlural": "turė́kite, turė́kit",
 					"firstPlural": "turė́kime, turė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "turiu",
+					"secondSingular": "turi",
+					"thirdSingular": "turi",
+					"firstPlural": "turime, turim",
+					"secondPlural": "turite, turit",
+					"thirdPlural": "turi"
+				},
+				"past": {
+					"firstSingular": "turėjau",
+					"secondSingular": "turėjai",
+					"thirdSingular": "turėjo",
+					"firstPlural": "turėjome, turėjom",
+					"secondPlural": "turėjote, turėjot",
+					"thirdPlural": "turėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "turėdavau",
+					"secondSingular": "turėdavai",
+					"thirdSingular": "turėdavo",
+					"firstPlural": "turėdavome, turėdavom",
+					"secondPlural": "turėdavote, turėdavot",
+					"thirdPlural": "turėdavo"
+				},
+				"future": {
+					"firstSingular": "turėsiu",
+					"secondSingular": "turėsi",
+					"thirdSingular": "turės",
+					"firstPlural": "turėsime, turėsim",
+					"secondPlural": "turėsite, turėsit",
+					"thirdPlural": "turės"
+				},
+				"conditional": {
+					"firstSingular": "turėčiau",
+					"secondSingular": "turėtum, turėtumei",
+					"thirdSingular": "turėtų",
+					"firstPlural": "turėtumėme, turėtumėm, turėtume",
+					"secondPlural": "turėtumėte, turėtumėt",
+					"thirdPlural": "turėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "turėk, turėki",
+					"secondPlural": "turėkite, turėkit",
+					"firstPlural": "turėkime, turėkim"
 				}
 			}
 		}

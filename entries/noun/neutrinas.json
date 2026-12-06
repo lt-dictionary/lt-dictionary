@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "neutrìnas",
 	"plain": "neutrinas",
+	"stressedForms": [
+		"neutrìnas"
+	],
+	"plainForms": [
+		"neutrinas",
+		"neutrinai",
+		"neutrino",
+		"neutrinų",
+		"neutrinui",
+		"neutrinams",
+		"neutriną",
+		"neutrinus",
+		"neutrinu",
+		"neutrinais",
+		"neutrine",
+		"neutrinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "neutrìnais",
 					"locative": "neutrìnuose",
 					"vocative": "neutrìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "neutrinas",
+					"genitive": "neutrino",
+					"dative": "neutrinui",
+					"accusative": "neutriną",
+					"instrumental": "neutrinu",
+					"locative": "neutrine",
+					"vocative": "neutrine"
+				},
+				"plural": {
+					"nominative": "neutrinai",
+					"genitive": "neutrinų",
+					"dative": "neutrinams",
+					"accusative": "neutrinus",
+					"instrumental": "neutrinais",
+					"locative": "neutrinuose",
+					"vocative": "neutrinai"
 				}
 			}
 		}

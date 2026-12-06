@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "subjèktas",
 	"plain": "subjektas",
+	"stressedForms": [
+		"subjèktas"
+	],
+	"plainForms": [
+		"subjektas",
+		"subjektai",
+		"subjekto",
+		"subjektų",
+		"subjektui",
+		"subjektams",
+		"subjektą",
+		"subjektus",
+		"subjektu",
+		"subjektais",
+		"subjekte",
+		"subjektuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "subjèktais",
 					"locative": "subjèktuose",
 					"vocative": "subjèktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "subjektas",
+					"genitive": "subjekto",
+					"dative": "subjektui",
+					"accusative": "subjektą",
+					"instrumental": "subjektu",
+					"locative": "subjekte",
+					"vocative": "subjekte"
+				},
+				"plural": {
+					"nominative": "subjektai",
+					"genitive": "subjektų",
+					"dative": "subjektams",
+					"accusative": "subjektus",
+					"instrumental": "subjektais",
+					"locative": "subjektuose",
+					"vocative": "subjektai"
 				}
 			}
 		}

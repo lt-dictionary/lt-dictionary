@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãpvaras",
 	"plain": "apvaras",
+	"stressedForms": [
+		"ãpvaras"
+	],
+	"plainForms": [
+		"apvaras",
+		"apvarai",
+		"apvaro",
+		"apvarų",
+		"apvarui",
+		"apvarams",
+		"apvarą",
+		"apvarus",
+		"apvaru",
+		"apvarais",
+		"apvare",
+		"apvaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apvaraĩs",
 					"locative": "apvaruosè",
 					"vocative": "apvaraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apvaras",
+					"genitive": "apvaro",
+					"dative": "apvarui",
+					"accusative": "apvarą",
+					"instrumental": "apvaru",
+					"locative": "apvare",
+					"vocative": "apvare"
+				},
+				"plural": {
+					"nominative": "apvarai",
+					"genitive": "apvarų",
+					"dative": "apvarams",
+					"accusative": "apvarus",
+					"instrumental": "apvarais",
+					"locative": "apvaruose",
+					"vocative": "apvarai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "bendrijà",
 	"plain": "bendrija",
+	"stressedForms": [
+		"bendrijà"
+	],
+	"plainForms": [
+		"bendrija",
+		"bendrijos",
+		"bendrijų",
+		"bendrijai",
+		"bendrijoms",
+		"bendriją",
+		"bendrijas",
+		"bendrijomis",
+		"bendrijoje",
+		"bendrijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "bendrìjomis",
 					"locative": "bendrìjose",
 					"vocative": "bendrìjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bendrija",
+					"genitive": "bendrijos",
+					"dative": "bendrijai",
+					"accusative": "bendriją",
+					"instrumental": "bendrija",
+					"locative": "bendrijoje",
+					"vocative": "bendrija"
+				},
+				"plural": {
+					"nominative": "bendrijos",
+					"genitive": "bendrijų",
+					"dative": "bendrijoms",
+					"accusative": "bendrijas",
+					"instrumental": "bendrijomis",
+					"locative": "bendrijose",
+					"vocative": "bendrijos"
 				}
 			}
 		}

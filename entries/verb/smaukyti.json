@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "smaukýti",
 	"plain": "smaukyti",
+	"stressedForms": [
+		"smaukýti"
+	],
+	"plainForms": [
+		"smaukyti",
+		"smaukau",
+		"smaukiau",
+		"smaukydavau",
+		"smaukysiu",
+		"smaukyčiau",
+		"smaukai",
+		"smaukei",
+		"smaukydavai",
+		"smaukysi",
+		"smaukytum",
+		"smaukytumei",
+		"smauko",
+		"smaukė",
+		"smaukydavo",
+		"smaukys",
+		"smaukytų",
+		"smaukome",
+		"smaukom",
+		"smaukėme",
+		"smaukėm",
+		"smaukydavome",
+		"smaukydavom",
+		"smaukysime",
+		"smaukysim",
+		"smaukytumėme",
+		"smaukytumėm",
+		"smaukytume",
+		"smaukote",
+		"smaukot",
+		"smaukėte",
+		"smaukėt",
+		"smaukydavote",
+		"smaukydavot",
+		"smaukysite",
+		"smaukysit",
+		"smaukytumėte",
+		"smaukytumėt",
+		"smaukyk",
+		"smaukyki",
+		"smaukykime",
+		"smaukykim",
+		"smaukykite",
+		"smaukykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "smaukýk, smaukýki",
 					"secondPlural": "smaukýkite, smaukýkit",
 					"firstPlural": "smaukýkime, smaukýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "smaukau",
+					"secondSingular": "smaukai",
+					"thirdSingular": "smauko",
+					"firstPlural": "smaukome, smaukom",
+					"secondPlural": "smaukote, smaukot",
+					"thirdPlural": "smauko"
+				},
+				"past": {
+					"firstSingular": "smaukiau",
+					"secondSingular": "smaukei",
+					"thirdSingular": "smaukė",
+					"firstPlural": "smaukėme, smaukėm",
+					"secondPlural": "smaukėte, smaukėt",
+					"thirdPlural": "smaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "smaukydavau",
+					"secondSingular": "smaukydavai",
+					"thirdSingular": "smaukydavo",
+					"firstPlural": "smaukydavome, smaukydavom",
+					"secondPlural": "smaukydavote, smaukydavot",
+					"thirdPlural": "smaukydavo"
+				},
+				"future": {
+					"firstSingular": "smaukysiu",
+					"secondSingular": "smaukysi",
+					"thirdSingular": "smaukys",
+					"firstPlural": "smaukysime, smaukysim",
+					"secondPlural": "smaukysite, smaukysit",
+					"thirdPlural": "smaukys"
+				},
+				"conditional": {
+					"firstSingular": "smaukyčiau",
+					"secondSingular": "smaukytum, smaukytumei",
+					"thirdSingular": "smaukytų",
+					"firstPlural": "smaukytumėme, smaukytumėm, smaukytume",
+					"secondPlural": "smaukytumėte, smaukytumėt",
+					"thirdPlural": "smaukytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "smaukyk, smaukyki",
+					"secondPlural": "smaukykite, smaukykit",
+					"firstPlural": "smaukykime, smaukykim"
 				}
 			}
 		}

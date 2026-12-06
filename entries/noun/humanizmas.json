@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "humanìzmas",
 	"plain": "humanizmas",
+	"stressedForms": [
+		"humanìzmas"
+	],
+	"plainForms": [
+		"humanizmas",
+		"humanizmai",
+		"humanizmo",
+		"humanizmų",
+		"humanizmui",
+		"humanizmams",
+		"humanizmą",
+		"humanizmus",
+		"humanizmu",
+		"humanizmais",
+		"humanizme",
+		"humanizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "humanìzmais",
 					"locative": "humanìzmuose",
 					"vocative": "humanìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "humanizmas",
+					"genitive": "humanizmo",
+					"dative": "humanizmui",
+					"accusative": "humanizmą",
+					"instrumental": "humanizmu",
+					"locative": "humanizme",
+					"vocative": "humanizme"
+				},
+				"plural": {
+					"nominative": "humanizmai",
+					"genitive": "humanizmų",
+					"dative": "humanizmams",
+					"accusative": "humanizmus",
+					"instrumental": "humanizmais",
+					"locative": "humanizmuose",
+					"vocative": "humanizmai"
 				}
 			}
 		}

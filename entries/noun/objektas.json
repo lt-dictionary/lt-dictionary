@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "objèktas",
 	"plain": "objektas",
+	"stressedForms": [
+		"objèktas"
+	],
+	"plainForms": [
+		"objektas",
+		"objektai",
+		"objekto",
+		"objektų",
+		"objektui",
+		"objektams",
+		"objektą",
+		"objektus",
+		"objektu",
+		"objektais",
+		"objekte",
+		"objektuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "objèktais",
 					"locative": "objèktuose",
 					"vocative": "objèktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "objektas",
+					"genitive": "objekto",
+					"dative": "objektui",
+					"accusative": "objektą",
+					"instrumental": "objektu",
+					"locative": "objekte",
+					"vocative": "objekte"
+				},
+				"plural": {
+					"nominative": "objektai",
+					"genitive": "objektų",
+					"dative": "objektams",
+					"accusative": "objektus",
+					"instrumental": "objektais",
+					"locative": "objektuose",
+					"vocative": "objektai"
 				}
 			}
 		}

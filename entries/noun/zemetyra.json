@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žemė́tyra",
 	"plain": "žemėtyra",
+	"stressedForms": [
+		"žemė́tyra"
+	],
+	"plainForms": [
+		"žemėtyra",
+		"žemėtyros",
+		"žemėtyrų",
+		"žemėtyrai",
+		"žemėtyroms",
+		"žemėtyrą",
+		"žemėtyras",
+		"žemėtyromis",
+		"žemėtyroje",
+		"žemėtyrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žemė́tyromis",
 					"locative": "žemė́tyrose",
 					"vocative": "žemė́tyros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemėtyra",
+					"genitive": "žemėtyros",
+					"dative": "žemėtyrai",
+					"accusative": "žemėtyrą",
+					"instrumental": "žemėtyra",
+					"locative": "žemėtyroje",
+					"vocative": "žemėtyra"
+				},
+				"plural": {
+					"nominative": "žemėtyros",
+					"genitive": "žemėtyrų",
+					"dative": "žemėtyroms",
+					"accusative": "žemėtyras",
+					"instrumental": "žemėtyromis",
+					"locative": "žemėtyrose",
+					"vocative": "žemėtyros"
 				}
 			}
 		}

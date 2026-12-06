@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "imperãtorius",
 	"plain": "imperatorius",
+	"stressedForms": [
+		"imperãtorius"
+	],
+	"plainForms": [
+		"imperatorius",
+		"imperatoriai",
+		"imperatoriaus",
+		"imperatorių",
+		"imperatoriui",
+		"imperatoriams",
+		"imperatoriumi",
+		"imperatoriais",
+		"imperatoriuje",
+		"imperatoriuose",
+		"imperatoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "imperãtoriais",
 					"locative": "imperãtoriuose",
 					"vocative": "imperãtoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "imperatorius",
+					"genitive": "imperatoriaus",
+					"dative": "imperatoriui",
+					"accusative": "imperatorių",
+					"instrumental": "imperatoriumi",
+					"locative": "imperatoriuje",
+					"vocative": "imperatoriau"
+				},
+				"plural": {
+					"nominative": "imperatoriai",
+					"genitive": "imperatorių",
+					"dative": "imperatoriams",
+					"accusative": "imperatorius",
+					"instrumental": "imperatoriais",
+					"locative": "imperatoriuose",
+					"vocative": "imperatoriai"
 				}
 			}
 		}

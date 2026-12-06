@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ekològinis",
 	"plain": "ekologinis",
+	"stressedForms": [
+		"ekològinis"
+	],
+	"plainForms": [
+		"ekologinis",
+		"ekologiniai",
+		"ekologinė",
+		"ekologinės",
+		"ekologinio",
+		"ekologinių",
+		"ekologiniam",
+		"ekologiniams",
+		"ekologinei",
+		"ekologinėms",
+		"ekologinį",
+		"ekologinius",
+		"ekologinę",
+		"ekologines",
+		"ekologiniu",
+		"ekologiniais",
+		"ekologine",
+		"ekologinėmis",
+		"ekologiniame",
+		"ekologiniuose",
+		"ekologinėje",
+		"ekologinėse",
+		"ekologinysis",
+		"ekologinieji",
+		"ekologinioji",
+		"ekologiniosios",
+		"ekologiniojo",
+		"ekologiniųjų",
+		"ekologiniajam",
+		"ekologiniesiems",
+		"ekologiniajai",
+		"ekologiniosioms",
+		"ekologinįjį",
+		"ekologiniuosius",
+		"ekologiniąją",
+		"ekologiniąsias",
+		"ekologiniuoju",
+		"ekologiniaisiais",
+		"ekologiniąja",
+		"ekologiniosiomis",
+		"ekologiniajame",
+		"ekologiniuosiuose",
+		"ekologiniojoje",
+		"ekologiniosiose",
+		"ekologinesnis",
+		"ekologinesni",
+		"ekologinesnė",
+		"ekologinesnės",
+		"ekologinesnio",
+		"ekologinesnių",
+		"ekologinesniam",
+		"ekologinesniems",
+		"ekologinesnei",
+		"ekologinesnėms",
+		"ekologinesnį",
+		"ekologinesnius",
+		"ekologinesnę",
+		"ekologinesnes",
+		"ekologinesniu",
+		"ekologinesniais",
+		"ekologinesne",
+		"ekologinesnėmis",
+		"ekologinesniame",
+		"ekologinesniuose",
+		"ekologinesnėje",
+		"ekologinesnėse",
+		"ekologiniausias",
+		"ekologiniausi",
+		"ekologiniausia",
+		"ekologiniausios",
+		"ekologiniausio",
+		"ekologiniausių",
+		"ekologiniausiam",
+		"ekologiniausiems",
+		"ekologiniausiai",
+		"ekologiniausioms",
+		"ekologiniausią",
+		"ekologiniausius",
+		"ekologiniausiu",
+		"ekologiniausiais",
+		"ekologiniausiomis",
+		"ekologiniausiame",
+		"ekologiniausiuose",
+		"ekologiniausioje",
+		"ekologiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "ekologiniáusiomis",
 					"locative": "ekologiniáusiose",
 					"vocative": "ekologiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekologinis",
+					"genitive": "ekologinio",
+					"dative": "ekologiniam",
+					"accusative": "ekologinį",
+					"instrumental": "ekologiniu",
+					"locative": "ekologiniame",
+					"vocative": "ekologinis"
+				},
+				"masculine.plural": {
+					"nominative": "ekologiniai",
+					"genitive": "ekologinių",
+					"dative": "ekologiniams",
+					"accusative": "ekologinius",
+					"instrumental": "ekologiniais",
+					"locative": "ekologiniuose",
+					"vocative": "ekologiniai"
+				},
+				"feminine.singular": {
+					"nominative": "ekologinė",
+					"genitive": "ekologinės",
+					"dative": "ekologinei",
+					"accusative": "ekologinę",
+					"instrumental": "ekologine",
+					"locative": "ekologinėje",
+					"vocative": "ekologinė"
+				},
+				"feminine.plural": {
+					"nominative": "ekologinės",
+					"genitive": "ekologinių",
+					"dative": "ekologinėms",
+					"accusative": "ekologines",
+					"instrumental": "ekologinėmis",
+					"locative": "ekologinėse",
+					"vocative": "ekologinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekologinysis",
+					"genitive": "ekologiniojo",
+					"dative": "ekologiniajam",
+					"accusative": "ekologinįjį",
+					"instrumental": "ekologiniuoju",
+					"locative": "ekologiniajame",
+					"vocative": "ekologinysis"
+				},
+				"masculine.plural": {
+					"nominative": "ekologinieji",
+					"genitive": "ekologiniųjų",
+					"dative": "ekologiniesiems",
+					"accusative": "ekologiniuosius",
+					"instrumental": "ekologiniaisiais",
+					"locative": "ekologiniuosiuose",
+					"vocative": "ekologinieji"
+				},
+				"feminine.singular": {
+					"nominative": "ekologinioji",
+					"genitive": "ekologiniosios",
+					"dative": "ekologiniajai",
+					"accusative": "ekologiniąją",
+					"instrumental": "ekologiniąja",
+					"locative": "ekologiniojoje",
+					"vocative": "ekologinioji"
+				},
+				"feminine.plural": {
+					"nominative": "ekologiniosios",
+					"genitive": "ekologiniųjų",
+					"dative": "ekologiniosioms",
+					"accusative": "ekologiniąsias",
+					"instrumental": "ekologiniosiomis",
+					"locative": "ekologiniosiose",
+					"vocative": "ekologiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ekologinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekologinesnis",
+					"genitive": "ekologinesnio",
+					"dative": "ekologinesniam",
+					"accusative": "ekologinesnį",
+					"instrumental": "ekologinesniu",
+					"locative": "ekologinesniame",
+					"vocative": "ekologinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ekologinesni",
+					"genitive": "ekologinesnių",
+					"dative": "ekologinesniems",
+					"accusative": "ekologinesnius",
+					"instrumental": "ekologinesniais",
+					"locative": "ekologinesniuose",
+					"vocative": "ekologinesni"
+				},
+				"feminine.singular": {
+					"nominative": "ekologinesnė",
+					"genitive": "ekologinesnės",
+					"dative": "ekologinesnei",
+					"accusative": "ekologinesnę",
+					"instrumental": "ekologinesne",
+					"locative": "ekologinesnėje",
+					"vocative": "ekologinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ekologinesnės",
+					"genitive": "ekologinesnių",
+					"dative": "ekologinesnėms",
+					"accusative": "ekologinesnes",
+					"instrumental": "ekologinesnėmis",
+					"locative": "ekologinesnėse",
+					"vocative": "ekologinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ekologiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekologiniausias",
+					"genitive": "ekologiniausio",
+					"dative": "ekologiniausiam",
+					"accusative": "ekologiniausią",
+					"instrumental": "ekologiniausiu",
+					"locative": "ekologiniausiame",
+					"vocative": "ekologiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "ekologiniausi",
+					"genitive": "ekologiniausių",
+					"dative": "ekologiniausiems",
+					"accusative": "ekologiniausius",
+					"instrumental": "ekologiniausiais",
+					"locative": "ekologiniausiuose",
+					"vocative": "ekologiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "ekologiniausia",
+					"genitive": "ekologiniausios",
+					"dative": "ekologiniausiai",
+					"accusative": "ekologiniausią",
+					"instrumental": "ekologiniausia",
+					"locative": "ekologiniausioje",
+					"vocative": "ekologiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "ekologiniausios",
+					"genitive": "ekologiniausių",
+					"dative": "ekologiniausioms",
+					"accusative": "ekologiniausias",
+					"instrumental": "ekologiniausiomis",
+					"locative": "ekologiniausiose",
+					"vocative": "ekologiniausios"
 				}
 			}
 		}

@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "nutéisti",
 	"plain": "nuteisti",
+	"stressedForms": [
+		"nutéisti"
+	],
+	"plainForms": [
+		"nuteisti",
+		"nuteisiu",
+		"nuteisiau",
+		"nuteisdavau",
+		"nuteisčiau",
+		"nuteisi",
+		"nuteisei",
+		"nuteisdavai",
+		"nuteistum",
+		"nuteistumei",
+		"nuteisia",
+		"nuteisė",
+		"nuteisdavo",
+		"nuteis",
+		"nuteistų",
+		"nuteisiame",
+		"nuteisiam",
+		"nuteisėme",
+		"nuteisėm",
+		"nuteisdavome",
+		"nuteisdavom",
+		"nuteisime",
+		"nuteisim",
+		"nuteistumėme",
+		"nuteistumėm",
+		"nuteistume",
+		"nuteisiate",
+		"nuteisiat",
+		"nuteisėte",
+		"nuteisėt",
+		"nuteisdavote",
+		"nuteisdavot",
+		"nuteisite",
+		"nuteisit",
+		"nuteistumėte",
+		"nuteistumėt",
+		"nuteisk",
+		"nuteiski",
+		"nuteiskime",
+		"nuteiskim",
+		"nuteiskite",
+		"nuteiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "nutéisk, nutéiski",
 					"secondPlural": "nutéiskite, nutéiskit",
 					"firstPlural": "nutéiskime, nutéiskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuteisiu",
+					"secondSingular": "nuteisi",
+					"thirdSingular": "nuteisia",
+					"firstPlural": "nuteisiame, nuteisiam",
+					"secondPlural": "nuteisiate, nuteisiat",
+					"thirdPlural": "nuteisia"
+				},
+				"past": {
+					"firstSingular": "nuteisiau",
+					"secondSingular": "nuteisei",
+					"thirdSingular": "nuteisė",
+					"firstPlural": "nuteisėme, nuteisėm",
+					"secondPlural": "nuteisėte, nuteisėt",
+					"thirdPlural": "nuteisė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuteisdavau",
+					"secondSingular": "nuteisdavai",
+					"thirdSingular": "nuteisdavo",
+					"firstPlural": "nuteisdavome, nuteisdavom",
+					"secondPlural": "nuteisdavote, nuteisdavot",
+					"thirdPlural": "nuteisdavo"
+				},
+				"future": {
+					"firstSingular": "nuteisiu",
+					"secondSingular": "nuteisi",
+					"thirdSingular": "nuteis",
+					"firstPlural": "nuteisime, nuteisim",
+					"secondPlural": "nuteisite, nuteisit",
+					"thirdPlural": "nuteis"
+				},
+				"conditional": {
+					"firstSingular": "nuteisčiau",
+					"secondSingular": "nuteistum, nuteistumei",
+					"thirdSingular": "nuteistų",
+					"firstPlural": "nuteistumėme, nuteistumėm, nuteistume",
+					"secondPlural": "nuteistumėte, nuteistumėt",
+					"thirdPlural": "nuteistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuteisk, nuteiski",
+					"secondPlural": "nuteiskite, nuteiskit",
+					"firstPlural": "nuteiskime, nuteiskim"
 				}
 			}
 		}

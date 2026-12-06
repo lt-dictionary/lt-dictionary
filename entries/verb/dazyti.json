@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dažýti",
 	"plain": "dažyti",
+	"stressedForms": [
+		"dažýti"
+	],
+	"plainForms": [
+		"dažyti",
+		"dažau",
+		"dažiau",
+		"dažydavau",
+		"dažysiu",
+		"dažyčiau",
+		"dažai",
+		"dažei",
+		"dažydavai",
+		"dažysi",
+		"dažytum",
+		"dažytumei",
+		"dažo",
+		"dažė",
+		"dažydavo",
+		"dažys",
+		"dažytų",
+		"dažome",
+		"dažom",
+		"dažėme",
+		"dažėm",
+		"dažydavome",
+		"dažydavom",
+		"dažysime",
+		"dažysim",
+		"dažytumėme",
+		"dažytumėm",
+		"dažytume",
+		"dažote",
+		"dažot",
+		"dažėte",
+		"dažėt",
+		"dažydavote",
+		"dažydavot",
+		"dažysite",
+		"dažysit",
+		"dažytumėte",
+		"dažytumėt",
+		"dažyk",
+		"dažyki",
+		"dažykime",
+		"dažykim",
+		"dažykite",
+		"dažykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dažýk, dažýki",
 					"secondPlural": "dažýkite, dažýkit",
 					"firstPlural": "dažýkime, dažýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dažau",
+					"secondSingular": "dažai",
+					"thirdSingular": "dažo",
+					"firstPlural": "dažome, dažom",
+					"secondPlural": "dažote, dažot",
+					"thirdPlural": "dažo"
+				},
+				"past": {
+					"firstSingular": "dažiau",
+					"secondSingular": "dažei",
+					"thirdSingular": "dažė",
+					"firstPlural": "dažėme, dažėm",
+					"secondPlural": "dažėte, dažėt",
+					"thirdPlural": "dažė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dažydavau",
+					"secondSingular": "dažydavai",
+					"thirdSingular": "dažydavo",
+					"firstPlural": "dažydavome, dažydavom",
+					"secondPlural": "dažydavote, dažydavot",
+					"thirdPlural": "dažydavo"
+				},
+				"future": {
+					"firstSingular": "dažysiu",
+					"secondSingular": "dažysi",
+					"thirdSingular": "dažys",
+					"firstPlural": "dažysime, dažysim",
+					"secondPlural": "dažysite, dažysit",
+					"thirdPlural": "dažys"
+				},
+				"conditional": {
+					"firstSingular": "dažyčiau",
+					"secondSingular": "dažytum, dažytumei",
+					"thirdSingular": "dažytų",
+					"firstPlural": "dažytumėme, dažytumėm, dažytume",
+					"secondPlural": "dažytumėte, dažytumėt",
+					"thirdPlural": "dažytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dažyk, dažyki",
+					"secondPlural": "dažykite, dažykit",
+					"firstPlural": "dažykime, dažykim"
 				}
 			}
 		}

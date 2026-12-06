@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gamýba",
 	"plain": "gamyba",
+	"stressedForms": [
+		"gamýba"
+	],
+	"plainForms": [
+		"gamyba",
+		"gamybos",
+		"gamybų",
+		"gamybai",
+		"gamyboms",
+		"gamybą",
+		"gamybas",
+		"gamybomis",
+		"gamyboje",
+		"gamybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gamýbomis",
 					"locative": "gamýbose",
 					"vocative": "gamýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gamyba",
+					"genitive": "gamybos",
+					"dative": "gamybai",
+					"accusative": "gamybą",
+					"instrumental": "gamyba",
+					"locative": "gamyboje",
+					"vocative": "gamyba"
+				},
+				"plural": {
+					"nominative": "gamybos",
+					"genitive": "gamybų",
+					"dative": "gamyboms",
+					"accusative": "gamybas",
+					"instrumental": "gamybomis",
+					"locative": "gamybose",
+					"vocative": "gamybos"
 				}
 			}
 		}

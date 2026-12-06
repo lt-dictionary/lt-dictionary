@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "asteròidas",
 	"plain": "asteroidas",
+	"stressedForms": [
+		"asteròidas"
+	],
+	"plainForms": [
+		"asteroidas",
+		"asteroidai",
+		"asteroido",
+		"asteroidų",
+		"asteroidui",
+		"asteroidams",
+		"asteroidą",
+		"asteroidus",
+		"asteroidu",
+		"asteroidais",
+		"asteroide",
+		"asteroiduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "asteròidais",
 					"locative": "asteròiduose",
 					"vocative": "asteròidai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "asteroidas",
+					"genitive": "asteroido",
+					"dative": "asteroidui",
+					"accusative": "asteroidą",
+					"instrumental": "asteroidu",
+					"locative": "asteroide",
+					"vocative": "asteroide"
+				},
+				"plural": {
+					"nominative": "asteroidai",
+					"genitive": "asteroidų",
+					"dative": "asteroidams",
+					"accusative": "asteroidus",
+					"instrumental": "asteroidais",
+					"locative": "asteroiduose",
+					"vocative": "asteroidai"
 				}
 			}
 		}

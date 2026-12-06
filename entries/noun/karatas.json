@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "karãtas",
 	"plain": "karatas",
+	"stressedForms": [
+		"karãtas"
+	],
+	"plainForms": [
+		"karatas",
+		"karatai",
+		"karato",
+		"karatų",
+		"karatui",
+		"karatams",
+		"karatą",
+		"karatus",
+		"karatu",
+		"karatais",
+		"karate",
+		"karatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "karãtais",
 					"locative": "karãtuose",
 					"vocative": "karãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karatas",
+					"genitive": "karato",
+					"dative": "karatui",
+					"accusative": "karatą",
+					"instrumental": "karatu",
+					"locative": "karate",
+					"vocative": "karate"
+				},
+				"plural": {
+					"nominative": "karatai",
+					"genitive": "karatų",
+					"dative": "karatams",
+					"accusative": "karatus",
+					"instrumental": "karatais",
+					"locative": "karatuose",
+					"vocative": "karatai"
 				}
 			}
 		}

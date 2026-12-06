@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "drum̃sti",
 	"plain": "drumsti",
+	"stressedForms": [
+		"drum̃sti"
+	],
+	"plainForms": [
+		"drumsti",
+		"drumsčiu",
+		"drumsčiau",
+		"drumsdavau",
+		"drumsiu",
+		"drumstei",
+		"drumsdavai",
+		"drumsi",
+		"drumstum",
+		"drumstumei",
+		"drumsčia",
+		"drumstė",
+		"drumsdavo",
+		"drums",
+		"drumstų",
+		"drumsčiame",
+		"drumsčiam",
+		"drumstėme",
+		"drumstėm",
+		"drumsdavome",
+		"drumsdavom",
+		"drumsime",
+		"drumsim",
+		"drumstumėme",
+		"drumstumėm",
+		"drumstume",
+		"drumsčiate",
+		"drumsčiat",
+		"drumstėte",
+		"drumstėt",
+		"drumsdavote",
+		"drumsdavot",
+		"drumsite",
+		"drumsit",
+		"drumstumėte",
+		"drumstumėt",
+		"drumsk",
+		"drumski",
+		"drumskime",
+		"drumskim",
+		"drumskite",
+		"drumskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "drum̃sk, drum̃ski",
 					"secondPlural": "drum̃skite, drum̃skit",
 					"firstPlural": "drum̃skime, drum̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "drumsčiu",
+					"secondSingular": "drumsti",
+					"thirdSingular": "drumsčia",
+					"firstPlural": "drumsčiame, drumsčiam",
+					"secondPlural": "drumsčiate, drumsčiat",
+					"thirdPlural": "drumsčia"
+				},
+				"past": {
+					"firstSingular": "drumsčiau",
+					"secondSingular": "drumstei",
+					"thirdSingular": "drumstė",
+					"firstPlural": "drumstėme, drumstėm",
+					"secondPlural": "drumstėte, drumstėt",
+					"thirdPlural": "drumstė"
+				},
+				"pastFrequent": {
+					"firstSingular": "drumsdavau",
+					"secondSingular": "drumsdavai",
+					"thirdSingular": "drumsdavo",
+					"firstPlural": "drumsdavome, drumsdavom",
+					"secondPlural": "drumsdavote, drumsdavot",
+					"thirdPlural": "drumsdavo"
+				},
+				"future": {
+					"firstSingular": "drumsiu",
+					"secondSingular": "drumsi",
+					"thirdSingular": "drums",
+					"firstPlural": "drumsime, drumsim",
+					"secondPlural": "drumsite, drumsit",
+					"thirdPlural": "drums"
+				},
+				"conditional": {
+					"firstSingular": "drumsčiau",
+					"secondSingular": "drumstum, drumstumei",
+					"thirdSingular": "drumstų",
+					"firstPlural": "drumstumėme, drumstumėm, drumstume",
+					"secondPlural": "drumstumėte, drumstumėt",
+					"thirdPlural": "drumstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "drumsk, drumski",
+					"secondPlural": "drumskite, drumskit",
+					"firstPlural": "drumskime, drumskim"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "gėlė̃",
 	"plain": "gėlė",
+	"stressedForms": [
+		"gėlė̃"
+	],
+	"plainForms": [
+		"gėlė",
+		"gėlės",
+		"gėlių",
+		"gėlei",
+		"gėlėms",
+		"gėlę",
+		"gėles",
+		"gėle",
+		"gėlėmis",
+		"gėlėje",
+		"gėlėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "gėlėmìs",
 					"locative": "gėlėsè",
 					"vocative": "gė̃lės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gėlė",
+					"genitive": "gėlės",
+					"dative": "gėlei",
+					"accusative": "gėlę",
+					"instrumental": "gėle",
+					"locative": "gėlėje",
+					"vocative": "gėle"
+				},
+				"plural": {
+					"nominative": "gėlės",
+					"genitive": "gėlių",
+					"dative": "gėlėms",
+					"accusative": "gėles",
+					"instrumental": "gėlėmis",
+					"locative": "gėlėse",
+					"vocative": "gėlės"
 				}
 			}
 		}

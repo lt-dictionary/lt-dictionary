@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "alýva",
 	"plain": "alyva",
+	"stressedForms": [
+		"alýva"
+	],
+	"plainForms": [
+		"alyva",
+		"alyvos",
+		"alyvų",
+		"alyvai",
+		"alyvoms",
+		"alyvą",
+		"alyvas",
+		"alyvomis",
+		"alyvoje",
+		"alyvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "alývomis",
 					"locative": "alývose",
 					"vocative": "alývos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "alyva",
+					"genitive": "alyvos",
+					"dative": "alyvai",
+					"accusative": "alyvą",
+					"instrumental": "alyva",
+					"locative": "alyvoje",
+					"vocative": "alyva"
+				},
+				"plural": {
+					"nominative": "alyvos",
+					"genitive": "alyvų",
+					"dative": "alyvoms",
+					"accusative": "alyvas",
+					"instrumental": "alyvomis",
+					"locative": "alyvose",
+					"vocative": "alyvos"
 				}
 			}
 		}

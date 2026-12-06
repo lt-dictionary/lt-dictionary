@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prilìpinti",
 	"plain": "prilipinti",
+	"stressedForms": [
+		"prilìpinti"
+	],
+	"plainForms": [
+		"prilipinti",
+		"prilipinu",
+		"prilipinau",
+		"prilipindavau",
+		"prilipinsiu",
+		"prilipinčiau",
+		"prilipini",
+		"prilipinai",
+		"prilipindavai",
+		"prilipinsi",
+		"prilipintum",
+		"prilipintumei",
+		"prilipina",
+		"prilipino",
+		"prilipindavo",
+		"prilipins",
+		"prilipintų",
+		"prilipiname",
+		"prilipinam",
+		"prilipinome",
+		"prilipinom",
+		"prilipindavome",
+		"prilipindavom",
+		"prilipinsime",
+		"prilipinsim",
+		"prilipintumėme",
+		"prilipintumėm",
+		"prilipintume",
+		"prilipinate",
+		"prilipinat",
+		"prilipinote",
+		"prilipinot",
+		"prilipindavote",
+		"prilipindavot",
+		"prilipinsite",
+		"prilipinsit",
+		"prilipintumėte",
+		"prilipintumėt",
+		"prilipink",
+		"prilipinki",
+		"prilipinkime",
+		"prilipinkim",
+		"prilipinkite",
+		"prilipinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prilìpink, prilìpinki",
 					"secondPlural": "prilìpinkite, prilìpinkit",
 					"firstPlural": "prilìpinkime, prilìpinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prilipinu",
+					"secondSingular": "prilipini",
+					"thirdSingular": "prilipina",
+					"firstPlural": "prilipiname, prilipinam",
+					"secondPlural": "prilipinate, prilipinat",
+					"thirdPlural": "prilipina"
+				},
+				"past": {
+					"firstSingular": "prilipinau",
+					"secondSingular": "prilipinai",
+					"thirdSingular": "prilipino",
+					"firstPlural": "prilipinome, prilipinom",
+					"secondPlural": "prilipinote, prilipinot",
+					"thirdPlural": "prilipino"
+				},
+				"pastFrequent": {
+					"firstSingular": "prilipindavau",
+					"secondSingular": "prilipindavai",
+					"thirdSingular": "prilipindavo",
+					"firstPlural": "prilipindavome, prilipindavom",
+					"secondPlural": "prilipindavote, prilipindavot",
+					"thirdPlural": "prilipindavo"
+				},
+				"future": {
+					"firstSingular": "prilipinsiu",
+					"secondSingular": "prilipinsi",
+					"thirdSingular": "prilipins",
+					"firstPlural": "prilipinsime, prilipinsim",
+					"secondPlural": "prilipinsite, prilipinsit",
+					"thirdPlural": "prilipins"
+				},
+				"conditional": {
+					"firstSingular": "prilipinčiau",
+					"secondSingular": "prilipintum, prilipintumei",
+					"thirdSingular": "prilipintų",
+					"firstPlural": "prilipintumėme, prilipintumėm, prilipintume",
+					"secondPlural": "prilipintumėte, prilipintumėt",
+					"thirdPlural": "prilipintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prilipink, prilipinki",
+					"secondPlural": "prilipinkite, prilipinkit",
+					"firstPlural": "prilipinkime, prilipinkim"
 				}
 			}
 		}

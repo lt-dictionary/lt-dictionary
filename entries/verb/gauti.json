@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gáuti",
 	"plain": "gauti",
+	"stressedForms": [
+		"gáuti"
+	],
+	"plainForms": [
+		"gauti",
+		"gaunu",
+		"gavau",
+		"gaudavau",
+		"gausiu",
+		"gaučiau",
+		"gauni",
+		"gavai",
+		"gaudavai",
+		"gausi",
+		"gautum",
+		"gautumei",
+		"gauna",
+		"gavo",
+		"gaudavo",
+		"gaus",
+		"gautų",
+		"gauname",
+		"gaunam",
+		"gavome",
+		"gavom",
+		"gaudavome",
+		"gaudavom",
+		"gausime",
+		"gausim",
+		"gautumėme",
+		"gautumėm",
+		"gautume",
+		"gaunate",
+		"gaunat",
+		"gavote",
+		"gavot",
+		"gaudavote",
+		"gaudavot",
+		"gausite",
+		"gausit",
+		"gautumėte",
+		"gautumėt",
+		"gauk",
+		"gauki",
+		"gaukime",
+		"gaukim",
+		"gaukite",
+		"gaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gáuk, gáuki",
 					"secondPlural": "gáukite, gáukit",
 					"firstPlural": "gáukime, gáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gaunu",
+					"secondSingular": "gauni",
+					"thirdSingular": "gauna",
+					"firstPlural": "gauname, gaunam",
+					"secondPlural": "gaunate, gaunat",
+					"thirdPlural": "gauna"
+				},
+				"past": {
+					"firstSingular": "gavau",
+					"secondSingular": "gavai",
+					"thirdSingular": "gavo",
+					"firstPlural": "gavome, gavom",
+					"secondPlural": "gavote, gavot",
+					"thirdPlural": "gavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gaudavau",
+					"secondSingular": "gaudavai",
+					"thirdSingular": "gaudavo",
+					"firstPlural": "gaudavome, gaudavom",
+					"secondPlural": "gaudavote, gaudavot",
+					"thirdPlural": "gaudavo"
+				},
+				"future": {
+					"firstSingular": "gausiu",
+					"secondSingular": "gausi",
+					"thirdSingular": "gaus",
+					"firstPlural": "gausime, gausim",
+					"secondPlural": "gausite, gausit",
+					"thirdPlural": "gaus"
+				},
+				"conditional": {
+					"firstSingular": "gaučiau",
+					"secondSingular": "gautum, gautumei",
+					"thirdSingular": "gautų",
+					"firstPlural": "gautumėme, gautumėm, gautume",
+					"secondPlural": "gautumėte, gautumėt",
+					"thirdPlural": "gautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gauk, gauki",
+					"secondPlural": "gaukite, gaukit",
+					"firstPlural": "gaukime, gaukim"
 				}
 			}
 		}

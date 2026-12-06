@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gumà",
 	"plain": "guma",
+	"stressedForms": [
+		"gumà"
+	],
+	"plainForms": [
+		"guma",
+		"gumos",
+		"gumų",
+		"gumai",
+		"gumoms",
+		"gumą",
+		"gumas",
+		"gumomis",
+		"gumoje",
+		"gumose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gùmomis",
 					"locative": "gùmose",
 					"vocative": "gùmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "guma",
+					"genitive": "gumos",
+					"dative": "gumai",
+					"accusative": "gumą",
+					"instrumental": "guma",
+					"locative": "gumoje",
+					"vocative": "guma"
+				},
+				"plural": {
+					"nominative": "gumos",
+					"genitive": "gumų",
+					"dative": "gumoms",
+					"accusative": "gumas",
+					"instrumental": "gumomis",
+					"locative": "gumose",
+					"vocative": "gumos"
 				}
 			}
 		}

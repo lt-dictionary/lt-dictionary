@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "atstovýbė",
 	"plain": "atstovybė",
+	"stressedForms": [
+		"atstovýbė"
+	],
+	"plainForms": [
+		"atstovybė",
+		"atstovybės",
+		"atstovybių",
+		"atstovybei",
+		"atstovybėms",
+		"atstovybę",
+		"atstovybes",
+		"atstovybe",
+		"atstovybėmis",
+		"atstovybėje",
+		"atstovybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "atstovýbėmis",
 					"locative": "atstovýbėse",
 					"vocative": "atstovýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atstovybė",
+					"genitive": "atstovybės",
+					"dative": "atstovybei",
+					"accusative": "atstovybę",
+					"instrumental": "atstovybe",
+					"locative": "atstovybėje",
+					"vocative": "atstovybe"
+				},
+				"plural": {
+					"nominative": "atstovybės",
+					"genitive": "atstovybių",
+					"dative": "atstovybėms",
+					"accusative": "atstovybes",
+					"instrumental": "atstovybėmis",
+					"locative": "atstovybėse",
+					"vocative": "atstovybės"
 				}
 			}
 		}

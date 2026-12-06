@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "artė́ti",
 	"plain": "artėti",
+	"stressedForms": [
+		"artė́ti"
+	],
+	"plainForms": [
+		"artėti",
+		"artėju",
+		"artėjau",
+		"artėdavau",
+		"artėsiu",
+		"artėčiau",
+		"artėji",
+		"artėjai",
+		"artėdavai",
+		"artėsi",
+		"artėtum",
+		"artėtumei",
+		"artėja",
+		"artėjo",
+		"artėdavo",
+		"artės",
+		"artėtų",
+		"artėjame",
+		"artėjam",
+		"artėjome",
+		"artėjom",
+		"artėdavome",
+		"artėdavom",
+		"artėsime",
+		"artėsim",
+		"artėtumėme",
+		"artėtumėm",
+		"artėtume",
+		"artėjate",
+		"artėjat",
+		"artėjote",
+		"artėjot",
+		"artėdavote",
+		"artėdavot",
+		"artėsite",
+		"artėsit",
+		"artėtumėte",
+		"artėtumėt",
+		"artėk",
+		"artėki",
+		"artėkime",
+		"artėkim",
+		"artėkite",
+		"artėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "artė́k, artė́ki",
 					"secondPlural": "artė́kite, artė́kit",
 					"firstPlural": "artė́kime, artė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "artėju",
+					"secondSingular": "artėji",
+					"thirdSingular": "artėja",
+					"firstPlural": "artėjame, artėjam",
+					"secondPlural": "artėjate, artėjat",
+					"thirdPlural": "artėja"
+				},
+				"past": {
+					"firstSingular": "artėjau",
+					"secondSingular": "artėjai",
+					"thirdSingular": "artėjo",
+					"firstPlural": "artėjome, artėjom",
+					"secondPlural": "artėjote, artėjot",
+					"thirdPlural": "artėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "artėdavau",
+					"secondSingular": "artėdavai",
+					"thirdSingular": "artėdavo",
+					"firstPlural": "artėdavome, artėdavom",
+					"secondPlural": "artėdavote, artėdavot",
+					"thirdPlural": "artėdavo"
+				},
+				"future": {
+					"firstSingular": "artėsiu",
+					"secondSingular": "artėsi",
+					"thirdSingular": "artės",
+					"firstPlural": "artėsime, artėsim",
+					"secondPlural": "artėsite, artėsit",
+					"thirdPlural": "artės"
+				},
+				"conditional": {
+					"firstSingular": "artėčiau",
+					"secondSingular": "artėtum, artėtumei",
+					"thirdSingular": "artėtų",
+					"firstPlural": "artėtumėme, artėtumėm, artėtume",
+					"secondPlural": "artėtumėte, artėtumėt",
+					"thirdPlural": "artėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "artėk, artėki",
+					"secondPlural": "artėkite, artėkit",
+					"firstPlural": "artėkime, artėkim"
 				}
 			}
 		}

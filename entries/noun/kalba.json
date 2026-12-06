@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kalbà",
 	"plain": "kalba",
+	"stressedForms": [
+		"kalbà"
+	],
+	"plainForms": [
+		"kalba",
+		"kalbos",
+		"kalbų",
+		"kalbai",
+		"kalboms",
+		"kalbą",
+		"kalbas",
+		"kalbomis",
+		"kalboje",
+		"kalbose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kalbomìs",
 					"locative": "kalbosè",
 					"vocative": "kal̃bos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalba",
+					"genitive": "kalbos",
+					"dative": "kalbai",
+					"accusative": "kalbą",
+					"instrumental": "kalba",
+					"locative": "kalboje",
+					"vocative": "kalba"
+				},
+				"plural": {
+					"nominative": "kalbos",
+					"genitive": "kalbų",
+					"dative": "kalboms",
+					"accusative": "kalbas",
+					"instrumental": "kalbomis",
+					"locative": "kalbose",
+					"vocative": "kalbos"
 				}
 			}
 		}

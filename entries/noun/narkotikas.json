@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "narkòtikas",
 	"plain": "narkotikas",
+	"stressedForms": [
+		"narkòtikas"
+	],
+	"plainForms": [
+		"narkotikas",
+		"narkotikai",
+		"narkotiko",
+		"narkotikų",
+		"narkotikui",
+		"narkotikams",
+		"narkotiką",
+		"narkotikus",
+		"narkotiku",
+		"narkotikais",
+		"narkotike",
+		"narkotikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "narkòtikais",
 					"locative": "narkòtikuose",
 					"vocative": "narkòtikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "narkotikas",
+					"genitive": "narkotiko",
+					"dative": "narkotikui",
+					"accusative": "narkotiką",
+					"instrumental": "narkotiku",
+					"locative": "narkotike",
+					"vocative": "narkotike"
+				},
+				"plural": {
+					"nominative": "narkotikai",
+					"genitive": "narkotikų",
+					"dative": "narkotikams",
+					"accusative": "narkotikus",
+					"instrumental": "narkotikais",
+					"locative": "narkotikuose",
+					"vocative": "narkotikai"
 				}
 			}
 		}

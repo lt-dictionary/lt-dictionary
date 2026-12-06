@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lingvìstika",
 	"plain": "lingvistika",
+	"stressedForms": [
+		"lingvìstika"
+	],
+	"plainForms": [
+		"lingvistika",
+		"lingvistikos",
+		"lingvistikų",
+		"lingvistikai",
+		"lingvistikoms",
+		"lingvistiką",
+		"lingvistikas",
+		"lingvistikomis",
+		"lingvistikoje",
+		"lingvistikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lingvìstikomis",
 					"locative": "lingvìstikose",
 					"vocative": "lingvìstikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lingvistika",
+					"genitive": "lingvistikos",
+					"dative": "lingvistikai",
+					"accusative": "lingvistiką",
+					"instrumental": "lingvistika",
+					"locative": "lingvistikoje",
+					"vocative": "lingvistika"
+				},
+				"plural": {
+					"nominative": "lingvistikos",
+					"genitive": "lingvistikų",
+					"dative": "lingvistikoms",
+					"accusative": "lingvistikas",
+					"instrumental": "lingvistikomis",
+					"locative": "lingvistikose",
+					"vocative": "lingvistikos"
 				}
 			}
 		}

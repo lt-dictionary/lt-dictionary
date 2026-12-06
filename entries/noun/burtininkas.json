@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bùrtininkas",
 	"plain": "burtininkas",
+	"stressedForms": [
+		"bùrtininkas"
+	],
+	"plainForms": [
+		"burtininkas",
+		"burtininkai",
+		"burtininko",
+		"burtininkų",
+		"burtininkui",
+		"burtininkams",
+		"burtininką",
+		"burtininkus",
+		"burtininku",
+		"burtininkais",
+		"burtininke",
+		"burtininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bùrtininkais",
 					"locative": "bùrtininkuose",
 					"vocative": "bùrtininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "burtininkas",
+					"genitive": "burtininko",
+					"dative": "burtininkui",
+					"accusative": "burtininką",
+					"instrumental": "burtininku",
+					"locative": "burtininke",
+					"vocative": "burtininke"
+				},
+				"plural": {
+					"nominative": "burtininkai",
+					"genitive": "burtininkų",
+					"dative": "burtininkams",
+					"accusative": "burtininkus",
+					"instrumental": "burtininkais",
+					"locative": "burtininkuose",
+					"vocative": "burtininkai"
 				}
 			}
 		}

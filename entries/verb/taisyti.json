@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "taisýti",
 	"plain": "taisyti",
+	"stressedForms": [
+		"taisýti"
+	],
+	"plainForms": [
+		"taisyti",
+		"taisau",
+		"taisiau",
+		"taisydavau",
+		"taisysiu",
+		"taisyčiau",
+		"taisai",
+		"taisei",
+		"taisydavai",
+		"taisysi",
+		"taisytum",
+		"taisytumei",
+		"taiso",
+		"taisė",
+		"taisydavo",
+		"taisys",
+		"taisytų",
+		"taisome",
+		"taisom",
+		"taisėme",
+		"taisėm",
+		"taisydavome",
+		"taisydavom",
+		"taisysime",
+		"taisysim",
+		"taisytumėme",
+		"taisytumėm",
+		"taisytume",
+		"taisote",
+		"taisot",
+		"taisėte",
+		"taisėt",
+		"taisydavote",
+		"taisydavot",
+		"taisysite",
+		"taisysit",
+		"taisytumėte",
+		"taisytumėt",
+		"taisyk",
+		"taisyki",
+		"taisykime",
+		"taisykim",
+		"taisykite",
+		"taisykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "taisýk, taisýki",
 					"secondPlural": "taisýkite, taisýkit",
 					"firstPlural": "taisýkime, taisýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "taisau",
+					"secondSingular": "taisai",
+					"thirdSingular": "taiso",
+					"firstPlural": "taisome, taisom",
+					"secondPlural": "taisote, taisot",
+					"thirdPlural": "taiso"
+				},
+				"past": {
+					"firstSingular": "taisiau",
+					"secondSingular": "taisei",
+					"thirdSingular": "taisė",
+					"firstPlural": "taisėme, taisėm",
+					"secondPlural": "taisėte, taisėt",
+					"thirdPlural": "taisė"
+				},
+				"pastFrequent": {
+					"firstSingular": "taisydavau",
+					"secondSingular": "taisydavai",
+					"thirdSingular": "taisydavo",
+					"firstPlural": "taisydavome, taisydavom",
+					"secondPlural": "taisydavote, taisydavot",
+					"thirdPlural": "taisydavo"
+				},
+				"future": {
+					"firstSingular": "taisysiu",
+					"secondSingular": "taisysi",
+					"thirdSingular": "taisys",
+					"firstPlural": "taisysime, taisysim",
+					"secondPlural": "taisysite, taisysit",
+					"thirdPlural": "taisys"
+				},
+				"conditional": {
+					"firstSingular": "taisyčiau",
+					"secondSingular": "taisytum, taisytumei",
+					"thirdSingular": "taisytų",
+					"firstPlural": "taisytumėme, taisytumėm, taisytume",
+					"secondPlural": "taisytumėte, taisytumėt",
+					"thirdPlural": "taisytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "taisyk, taisyki",
+					"secondPlural": "taisykite, taisykit",
+					"firstPlural": "taisykime, taisykim"
 				}
 			}
 		}

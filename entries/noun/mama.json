@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mamà",
 	"plain": "mama",
+	"stressedForms": [
+		"mamà"
+	],
+	"plainForms": [
+		"mama",
+		"mamos",
+		"mamų",
+		"mamai",
+		"mamoms",
+		"mamą",
+		"mamas",
+		"mamomis",
+		"mamoje",
+		"mamose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mãmomis",
 					"locative": "mãmose",
 					"vocative": "mãmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mama",
+					"genitive": "mamos",
+					"dative": "mamai",
+					"accusative": "mamą",
+					"instrumental": "mama",
+					"locative": "mamoje",
+					"vocative": "mama"
+				},
+				"plural": {
+					"nominative": "mamos",
+					"genitive": "mamų",
+					"dative": "mamoms",
+					"accusative": "mamas",
+					"instrumental": "mamomis",
+					"locative": "mamose",
+					"vocative": "mamos"
 				}
 			}
 		}

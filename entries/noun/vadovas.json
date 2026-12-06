@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vadòvas",
 	"plain": "vadovas",
+	"stressedForms": [
+		"vadòvas"
+	],
+	"plainForms": [
+		"vadovas",
+		"vadovai",
+		"vadovo",
+		"vadovų",
+		"vadovui",
+		"vadovams",
+		"vadovą",
+		"vadovus",
+		"vadovu",
+		"vadovais",
+		"vadove",
+		"vadovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vadòvais",
 					"locative": "vadòvuose",
 					"vocative": "vadòvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vadovas",
+					"genitive": "vadovo",
+					"dative": "vadovui",
+					"accusative": "vadovą",
+					"instrumental": "vadovu",
+					"locative": "vadove",
+					"vocative": "vadove"
+				},
+				"plural": {
+					"nominative": "vadovai",
+					"genitive": "vadovų",
+					"dative": "vadovams",
+					"accusative": "vadovus",
+					"instrumental": "vadovais",
+					"locative": "vadovuose",
+					"vocative": "vadovai"
 				}
 			}
 		}

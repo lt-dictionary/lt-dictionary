@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "religijotyrà",
 	"plain": "religijotyra",
+	"stressedForms": [
+		"religijotyrà"
+	],
+	"plainForms": [
+		"religijotyra",
+		"religijotyros",
+		"religijotyrų",
+		"religijotyrai",
+		"religijotyroms",
+		"religijotyrą",
+		"religijotyras",
+		"religijotyromis",
+		"religijotyroje",
+		"religijotyrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "religijotỹromis",
 					"locative": "religijotỹrose",
 					"vocative": "religijotỹros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "religijotyra",
+					"genitive": "religijotyros",
+					"dative": "religijotyrai",
+					"accusative": "religijotyrą",
+					"instrumental": "religijotyra",
+					"locative": "religijotyroje",
+					"vocative": "religijotyra"
+				},
+				"plural": {
+					"nominative": "religijotyros",
+					"genitive": "religijotyrų",
+					"dative": "religijotyroms",
+					"accusative": "religijotyras",
+					"instrumental": "religijotyromis",
+					"locative": "religijotyrose",
+					"vocative": "religijotyros"
 				}
 			}
 		}

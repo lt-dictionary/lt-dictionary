@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "šẽštas",
 	"plain": "šeštas",
+	"stressedForms": [
+		"šẽštas"
+	],
+	"plainForms": [
+		"šeštas",
+		"šešti",
+		"šešta",
+		"šeštos",
+		"šešto",
+		"šeštų",
+		"šeštam",
+		"šeštiems",
+		"šeštai",
+		"šeštoms",
+		"šeštą",
+		"šeštus",
+		"šeštu",
+		"šeštais",
+		"šeštomis",
+		"šeštame",
+		"šeštuose",
+		"šeštoje",
+		"šeštose",
+		"šeštasis",
+		"šeštieji",
+		"šeštoji",
+		"šeštosios",
+		"šeštojo",
+		"šeštųjų",
+		"šeštajam",
+		"šeštiesiems",
+		"šeštajai",
+		"šeštosioms",
+		"šeštąjį",
+		"šeštuosius",
+		"šeštąją",
+		"šeštąsias",
+		"šeštuoju",
+		"šeštaisiais",
+		"šeštąja",
+		"šeštosiomis",
+		"šeštajame",
+		"šeštuosiuose",
+		"šeštojoje",
+		"šeštosiose",
+		"šeštesnis",
+		"šeštesni",
+		"šeštesnė",
+		"šeštesnės",
+		"šeštesnio",
+		"šeštesnių",
+		"šeštesniam",
+		"šeštesniems",
+		"šeštesnei",
+		"šeštesnėms",
+		"šeštesnį",
+		"šeštesnius",
+		"šeštesnę",
+		"šeštesnes",
+		"šeštesniu",
+		"šeštesniais",
+		"šeštesne",
+		"šeštesnėmis",
+		"šeštesniame",
+		"šeštesniuose",
+		"šeštesnėje",
+		"šeštesnėse",
+		"šeščiausias",
+		"šeščiausi",
+		"šeščiausia",
+		"šeščiausios",
+		"šeščiausio",
+		"šeščiausių",
+		"šeščiausiam",
+		"šeščiausiems",
+		"šeščiausiai",
+		"šeščiausioms",
+		"šeščiausią",
+		"šeščiausius",
+		"šeščiausiu",
+		"šeščiausiais",
+		"šeščiausiomis",
+		"šeščiausiame",
+		"šeščiausiuose",
+		"šeščiausioje",
+		"šeščiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "šeščiáusiomis",
 					"locative": "šeščiáusiose",
 					"vocative": "šeščiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šeštas",
+					"genitive": "šešto",
+					"dative": "šeštam",
+					"accusative": "šeštą",
+					"instrumental": "šeštu",
+					"locative": "šeštame",
+					"vocative": "šeštas"
+				},
+				"masculine.plural": {
+					"nominative": "šešti",
+					"genitive": "šeštų",
+					"dative": "šeštiems",
+					"accusative": "šeštus",
+					"instrumental": "šeštais",
+					"locative": "šeštuose",
+					"vocative": "šešti"
+				},
+				"feminine.singular": {
+					"nominative": "šešta",
+					"genitive": "šeštos",
+					"dative": "šeštai",
+					"accusative": "šeštą",
+					"instrumental": "šešta",
+					"locative": "šeštoje",
+					"vocative": "šešta"
+				},
+				"feminine.plural": {
+					"nominative": "šeštos",
+					"genitive": "šeštų",
+					"dative": "šeštoms",
+					"accusative": "šeštas",
+					"instrumental": "šeštomis",
+					"locative": "šeštose",
+					"vocative": "šeštos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šeštasis",
+					"genitive": "šeštojo",
+					"dative": "šeštajam",
+					"accusative": "šeštąjį",
+					"instrumental": "šeštuoju",
+					"locative": "šeštajame",
+					"vocative": "šeštasis"
+				},
+				"masculine.plural": {
+					"nominative": "šeštieji",
+					"genitive": "šeštųjų",
+					"dative": "šeštiesiems",
+					"accusative": "šeštuosius",
+					"instrumental": "šeštaisiais",
+					"locative": "šeštuosiuose",
+					"vocative": "šeštieji"
+				},
+				"feminine.singular": {
+					"nominative": "šeštoji",
+					"genitive": "šeštosios",
+					"dative": "šeštajai",
+					"accusative": "šeštąją",
+					"instrumental": "šeštąja",
+					"locative": "šeštojoje",
+					"vocative": "šeštoji"
+				},
+				"feminine.plural": {
+					"nominative": "šeštosios",
+					"genitive": "šeštųjų",
+					"dative": "šeštosioms",
+					"accusative": "šeštąsias",
+					"instrumental": "šeštosiomis",
+					"locative": "šeštosiose",
+					"vocative": "šeštosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "šeštesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šeštesnis",
+					"genitive": "šeštesnio",
+					"dative": "šeštesniam",
+					"accusative": "šeštesnį",
+					"instrumental": "šeštesniu",
+					"locative": "šeštesniame",
+					"vocative": "šeštesnis"
+				},
+				"masculine.plural": {
+					"nominative": "šeštesni",
+					"genitive": "šeštesnių",
+					"dative": "šeštesniems",
+					"accusative": "šeštesnius",
+					"instrumental": "šeštesniais",
+					"locative": "šeštesniuose",
+					"vocative": "šeštesni"
+				},
+				"feminine.singular": {
+					"nominative": "šeštesnė",
+					"genitive": "šeštesnės",
+					"dative": "šeštesnei",
+					"accusative": "šeštesnę",
+					"instrumental": "šeštesne",
+					"locative": "šeštesnėje",
+					"vocative": "šeštesnė"
+				},
+				"feminine.plural": {
+					"nominative": "šeštesnės",
+					"genitive": "šeštesnių",
+					"dative": "šeštesnėms",
+					"accusative": "šeštesnes",
+					"instrumental": "šeštesnėmis",
+					"locative": "šeštesnėse",
+					"vocative": "šeštesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "šeščiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šeščiausias",
+					"genitive": "šeščiausio",
+					"dative": "šeščiausiam",
+					"accusative": "šeščiausią",
+					"instrumental": "šeščiausiu",
+					"locative": "šeščiausiame",
+					"vocative": "šeščiausias"
+				},
+				"masculine.plural": {
+					"nominative": "šeščiausi",
+					"genitive": "šeščiausių",
+					"dative": "šeščiausiems",
+					"accusative": "šeščiausius",
+					"instrumental": "šeščiausiais",
+					"locative": "šeščiausiuose",
+					"vocative": "šeščiausi"
+				},
+				"feminine.singular": {
+					"nominative": "šeščiausia",
+					"genitive": "šeščiausios",
+					"dative": "šeščiausiai",
+					"accusative": "šeščiausią",
+					"instrumental": "šeščiausia",
+					"locative": "šeščiausioje",
+					"vocative": "šeščiausia"
+				},
+				"feminine.plural": {
+					"nominative": "šeščiausios",
+					"genitive": "šeščiausių",
+					"dative": "šeščiausioms",
+					"accusative": "šeščiausias",
+					"instrumental": "šeščiausiomis",
+					"locative": "šeščiausiose",
+					"vocative": "šeščiausios"
 				}
 			}
 		}

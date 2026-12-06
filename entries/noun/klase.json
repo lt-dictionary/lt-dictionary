@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "klãsė",
 	"plain": "klasė",
+	"stressedForms": [
+		"klãsė"
+	],
+	"plainForms": [
+		"klasė",
+		"klasės",
+		"klasių",
+		"klasei",
+		"klasėms",
+		"klasę",
+		"klases",
+		"klase",
+		"klasėmis",
+		"klasėje",
+		"klasėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "klãsėmis",
 					"locative": "klãsėse",
 					"vocative": "klãsės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klasė",
+					"genitive": "klasės",
+					"dative": "klasei",
+					"accusative": "klasę",
+					"instrumental": "klase",
+					"locative": "klasėje",
+					"vocative": "klase"
+				},
+				"plural": {
+					"nominative": "klasės",
+					"genitive": "klasių",
+					"dative": "klasėms",
+					"accusative": "klases",
+					"instrumental": "klasėmis",
+					"locative": "klasėse",
+					"vocative": "klasės"
 				}
 			}
 		}

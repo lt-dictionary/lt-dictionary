@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ylà",
 	"plain": "yla",
+	"stressedForms": [
+		"ylà"
+	],
+	"plainForms": [
+		"yla",
+		"ylos",
+		"ylų",
+		"ylai",
+		"yloms",
+		"ylą",
+		"ylas",
+		"ylomis",
+		"yloje",
+		"ylose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ylomìs",
 					"locative": "ylosè",
 					"vocative": "ỹlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "yla",
+					"genitive": "ylos",
+					"dative": "ylai",
+					"accusative": "ylą",
+					"instrumental": "yla",
+					"locative": "yloje",
+					"vocative": "yla"
+				},
+				"plural": {
+					"nominative": "ylos",
+					"genitive": "ylų",
+					"dative": "yloms",
+					"accusative": "ylas",
+					"instrumental": "ylomis",
+					"locative": "ylose",
+					"vocative": "ylos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "finansúoti",
 	"plain": "finansuoti",
+	"stressedForms": [
+		"finansúoti"
+	],
+	"plainForms": [
+		"finansuoti",
+		"finansuoju",
+		"finansavau",
+		"finansuodavau",
+		"finansuosiu",
+		"finansuočiau",
+		"finansuoji",
+		"finansavai",
+		"finansuodavai",
+		"finansuosi",
+		"finansuotum",
+		"finansuotumei",
+		"finansuoja",
+		"finansavo",
+		"finansuodavo",
+		"finansuos",
+		"finansuotų",
+		"finansuojame",
+		"finansuojam",
+		"finansavome",
+		"finansavom",
+		"finansuodavome",
+		"finansuodavom",
+		"finansuosime",
+		"finansuosim",
+		"finansuotumėme",
+		"finansuotumėm",
+		"finansuotume",
+		"finansuojate",
+		"finansuojat",
+		"finansavote",
+		"finansavot",
+		"finansuodavote",
+		"finansuodavot",
+		"finansuosite",
+		"finansuosit",
+		"finansuotumėte",
+		"finansuotumėt",
+		"finansuok",
+		"finansuoki",
+		"finansuokime",
+		"finansuokim",
+		"finansuokite",
+		"finansuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "finansúok, finansúoki",
 					"secondPlural": "finansúokite, finansúokit",
 					"firstPlural": "finansúokime, finansúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "finansuoju",
+					"secondSingular": "finansuoji",
+					"thirdSingular": "finansuoja",
+					"firstPlural": "finansuojame, finansuojam",
+					"secondPlural": "finansuojate, finansuojat",
+					"thirdPlural": "finansuoja"
+				},
+				"past": {
+					"firstSingular": "finansavau",
+					"secondSingular": "finansavai",
+					"thirdSingular": "finansavo",
+					"firstPlural": "finansavome, finansavom",
+					"secondPlural": "finansavote, finansavot",
+					"thirdPlural": "finansavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "finansuodavau",
+					"secondSingular": "finansuodavai",
+					"thirdSingular": "finansuodavo",
+					"firstPlural": "finansuodavome, finansuodavom",
+					"secondPlural": "finansuodavote, finansuodavot",
+					"thirdPlural": "finansuodavo"
+				},
+				"future": {
+					"firstSingular": "finansuosiu",
+					"secondSingular": "finansuosi",
+					"thirdSingular": "finansuos",
+					"firstPlural": "finansuosime, finansuosim",
+					"secondPlural": "finansuosite, finansuosit",
+					"thirdPlural": "finansuos"
+				},
+				"conditional": {
+					"firstSingular": "finansuočiau",
+					"secondSingular": "finansuotum, finansuotumei",
+					"thirdSingular": "finansuotų",
+					"firstPlural": "finansuotumėme, finansuotumėm, finansuotume",
+					"secondPlural": "finansuotumėte, finansuotumėt",
+					"thirdPlural": "finansuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "finansuok, finansuoki",
+					"secondPlural": "finansuokite, finansuokit",
+					"firstPlural": "finansuokime, finansuokim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "galãktika",
 	"plain": "galaktika",
+	"stressedForms": [
+		"galãktika"
+	],
+	"plainForms": [
+		"galaktika",
+		"galaktikos",
+		"galaktikų",
+		"galaktikai",
+		"galaktikoms",
+		"galaktiką",
+		"galaktikas",
+		"galaktikomis",
+		"galaktikoje",
+		"galaktikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "galãktikomis",
 					"locative": "galãktikose",
 					"vocative": "galãktikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "galaktika",
+					"genitive": "galaktikos",
+					"dative": "galaktikai",
+					"accusative": "galaktiką",
+					"instrumental": "galaktika",
+					"locative": "galaktikoje",
+					"vocative": "galaktika"
+				},
+				"plural": {
+					"nominative": "galaktikos",
+					"genitive": "galaktikų",
+					"dative": "galaktikoms",
+					"accusative": "galaktikas",
+					"instrumental": "galaktikomis",
+					"locative": "galaktikose",
+					"vocative": "galaktikos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pradžià",
 	"plain": "pradžia",
+	"stressedForms": [
+		"pradžià"
+	],
+	"plainForms": [
+		"pradžia",
+		"pradžios",
+		"pradžių",
+		"pradžiai",
+		"pradžioms",
+		"pradžią",
+		"pradžias",
+		"pradžiomis",
+		"pradžioje",
+		"pradžiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pradžiomìs",
 					"locative": "pradžiosè",
 					"vocative": "prãdžios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pradžia",
+					"genitive": "pradžios",
+					"dative": "pradžiai",
+					"accusative": "pradžią",
+					"instrumental": "pradžia",
+					"locative": "pradžioje",
+					"vocative": "pradžia"
+				},
+				"plural": {
+					"nominative": "pradžios",
+					"genitive": "pradžių",
+					"dative": "pradžioms",
+					"accusative": "pradžias",
+					"instrumental": "pradžiomis",
+					"locative": "pradžiose",
+					"vocative": "pradžios"
 				}
 			}
 		}

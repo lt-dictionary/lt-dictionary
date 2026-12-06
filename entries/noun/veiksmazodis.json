@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "veiksmãžodis",
 	"plain": "veiksmažodis",
+	"stressedForms": [
+		"veiksmãžodis"
+	],
+	"plainForms": [
+		"veiksmažodis",
+		"veiksmažodžiai",
+		"veiksmažodžio",
+		"veiksmažodžių",
+		"veiksmažodžiui",
+		"veiksmažodžiams",
+		"veiksmažodį",
+		"veiksmažodžius",
+		"veiksmažodžiu",
+		"veiksmažodžiais",
+		"veiksmažodyje",
+		"veiksmažodžiuose",
+		"veiksmažodi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "veiksmãžodžiais",
 					"locative": "veiksmãžodžiuose",
 					"vocative": "veiksmãžodžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veiksmažodis",
+					"genitive": "veiksmažodžio",
+					"dative": "veiksmažodžiui",
+					"accusative": "veiksmažodį",
+					"instrumental": "veiksmažodžiu",
+					"locative": "veiksmažodyje",
+					"vocative": "veiksmažodi"
+				},
+				"plural": {
+					"nominative": "veiksmažodžiai",
+					"genitive": "veiksmažodžių",
+					"dative": "veiksmažodžiams",
+					"accusative": "veiksmažodžius",
+					"instrumental": "veiksmažodžiais",
+					"locative": "veiksmažodžiuose",
+					"vocative": "veiksmažodžiai"
 				}
 			}
 		}

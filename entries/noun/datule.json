@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "datùlė",
 	"plain": "datulė",
+	"stressedForms": [
+		"datùlė"
+	],
+	"plainForms": [
+		"datulė",
+		"datulės",
+		"datulių",
+		"datulei",
+		"datulėms",
+		"datulę",
+		"datules",
+		"datule",
+		"datulėmis",
+		"datulėje",
+		"datulėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "datùlėmis",
 					"locative": "datùlėse",
 					"vocative": "datùlės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "datulė",
+					"genitive": "datulės",
+					"dative": "datulei",
+					"accusative": "datulę",
+					"instrumental": "datule",
+					"locative": "datulėje",
+					"vocative": "datule"
+				},
+				"plural": {
+					"nominative": "datulės",
+					"genitive": "datulių",
+					"dative": "datulėms",
+					"accusative": "datules",
+					"instrumental": "datulėmis",
+					"locative": "datulėse",
+					"vocative": "datulės"
 				}
 			}
 		}

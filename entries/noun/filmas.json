@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fìlmas",
 	"plain": "filmas",
+	"stressedForms": [
+		"fìlmas"
+	],
+	"plainForms": [
+		"filmas",
+		"filmai",
+		"filmo",
+		"filmų",
+		"filmui",
+		"filmams",
+		"filmą",
+		"filmus",
+		"filmu",
+		"filmais",
+		"filme",
+		"filmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fìlmais",
 					"locative": "fìlmuose",
 					"vocative": "fìlmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "filmas",
+					"genitive": "filmo",
+					"dative": "filmui",
+					"accusative": "filmą",
+					"instrumental": "filmu",
+					"locative": "filme",
+					"vocative": "filme"
+				},
+				"plural": {
+					"nominative": "filmai",
+					"genitive": "filmų",
+					"dative": "filmams",
+					"accusative": "filmus",
+					"instrumental": "filmais",
+					"locative": "filmuose",
+					"vocative": "filmai"
 				}
 			}
 		}

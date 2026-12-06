@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "są́lyga",
 	"plain": "sąlyga",
+	"stressedForms": [
+		"są́lyga"
+	],
+	"plainForms": [
+		"sąlyga",
+		"sąlygos",
+		"sąlygų",
+		"sąlygai",
+		"sąlygoms",
+		"sąlygą",
+		"sąlygas",
+		"sąlygomis",
+		"sąlygoje",
+		"sąlygose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "są́lygomis",
 					"locative": "są́lygose",
 					"vocative": "są́lygos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sąlyga",
+					"genitive": "sąlygos",
+					"dative": "sąlygai",
+					"accusative": "sąlygą",
+					"instrumental": "sąlyga",
+					"locative": "sąlygoje",
+					"vocative": "sąlyga"
+				},
+				"plural": {
+					"nominative": "sąlygos",
+					"genitive": "sąlygų",
+					"dative": "sąlygoms",
+					"accusative": "sąlygas",
+					"instrumental": "sąlygomis",
+					"locative": "sąlygose",
+					"vocative": "sąlygos"
 				}
 			}
 		}

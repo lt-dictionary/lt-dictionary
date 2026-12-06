@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãkcija",
 	"plain": "akcija",
+	"stressedForms": [
+		"ãkcija"
+	],
+	"plainForms": [
+		"akcija",
+		"akcijos",
+		"akcijų",
+		"akcijai",
+		"akcijoms",
+		"akciją",
+		"akcijas",
+		"akcijomis",
+		"akcijoje",
+		"akcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãkcijomis",
 					"locative": "ãkcijose",
 					"vocative": "ãkcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akcija",
+					"genitive": "akcijos",
+					"dative": "akcijai",
+					"accusative": "akciją",
+					"instrumental": "akcija",
+					"locative": "akcijoje",
+					"vocative": "akcija"
+				},
+				"plural": {
+					"nominative": "akcijos",
+					"genitive": "akcijų",
+					"dative": "akcijoms",
+					"accusative": "akcijas",
+					"instrumental": "akcijomis",
+					"locative": "akcijose",
+					"vocative": "akcijos"
 				}
 			}
 		}

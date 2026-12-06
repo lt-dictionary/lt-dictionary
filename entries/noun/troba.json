@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "trobà",
 	"plain": "troba",
+	"stressedForms": [
+		"trobà"
+	],
+	"plainForms": [
+		"troba",
+		"trobos",
+		"trobų",
+		"trobai",
+		"troboms",
+		"trobą",
+		"trobas",
+		"trobomis",
+		"troboje",
+		"trobose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "trobomìs",
 					"locative": "trobosè",
 					"vocative": "trõbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "troba",
+					"genitive": "trobos",
+					"dative": "trobai",
+					"accusative": "trobą",
+					"instrumental": "troba",
+					"locative": "troboje",
+					"vocative": "troba"
+				},
+				"plural": {
+					"nominative": "trobos",
+					"genitive": "trobų",
+					"dative": "troboms",
+					"accusative": "trobas",
+					"instrumental": "trobomis",
+					"locative": "trobose",
+					"vocative": "trobos"
 				}
 			}
 		}

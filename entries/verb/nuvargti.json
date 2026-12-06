@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nuvar̃gti",
 	"plain": "nuvargti",
+	"stressedForms": [
+		"nuvar̃gti"
+	],
+	"plainForms": [
+		"nuvargti",
+		"nuvargstu",
+		"nuvargau",
+		"nuvargdavau",
+		"nuvargsiu",
+		"nuvargčiau",
+		"nuvargsti",
+		"nuvargai",
+		"nuvargdavai",
+		"nuvargsi",
+		"nuvargtum",
+		"nuvargtumei",
+		"nuvargsta",
+		"nuvargo",
+		"nuvargdavo",
+		"nuvargs",
+		"nuvargtų",
+		"nuvargstame",
+		"nuvargstam",
+		"nuvargome",
+		"nuvargom",
+		"nuvargdavome",
+		"nuvargdavom",
+		"nuvargsime",
+		"nuvargsim",
+		"nuvargtumėme",
+		"nuvargtumėm",
+		"nuvargtume",
+		"nuvargstate",
+		"nuvargstat",
+		"nuvargote",
+		"nuvargot",
+		"nuvargdavote",
+		"nuvargdavot",
+		"nuvargsite",
+		"nuvargsit",
+		"nuvargtumėte",
+		"nuvargtumėt",
+		"nuvark",
+		"nuvarki",
+		"nuvarkime",
+		"nuvarkim",
+		"nuvarkite",
+		"nuvarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nuvar̃k, nuvar̃ki",
 					"secondPlural": "nuvar̃kite, nuvar̃kit",
 					"firstPlural": "nuvar̃kime, nuvar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuvargstu",
+					"secondSingular": "nuvargsti",
+					"thirdSingular": "nuvargsta",
+					"firstPlural": "nuvargstame, nuvargstam",
+					"secondPlural": "nuvargstate, nuvargstat",
+					"thirdPlural": "nuvargsta"
+				},
+				"past": {
+					"firstSingular": "nuvargau",
+					"secondSingular": "nuvargai",
+					"thirdSingular": "nuvargo",
+					"firstPlural": "nuvargome, nuvargom",
+					"secondPlural": "nuvargote, nuvargot",
+					"thirdPlural": "nuvargo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuvargdavau",
+					"secondSingular": "nuvargdavai",
+					"thirdSingular": "nuvargdavo",
+					"firstPlural": "nuvargdavome, nuvargdavom",
+					"secondPlural": "nuvargdavote, nuvargdavot",
+					"thirdPlural": "nuvargdavo"
+				},
+				"future": {
+					"firstSingular": "nuvargsiu",
+					"secondSingular": "nuvargsi",
+					"thirdSingular": "nuvargs",
+					"firstPlural": "nuvargsime, nuvargsim",
+					"secondPlural": "nuvargsite, nuvargsit",
+					"thirdPlural": "nuvargs"
+				},
+				"conditional": {
+					"firstSingular": "nuvargčiau",
+					"secondSingular": "nuvargtum, nuvargtumei",
+					"thirdSingular": "nuvargtų",
+					"firstPlural": "nuvargtumėme, nuvargtumėm, nuvargtume",
+					"secondPlural": "nuvargtumėte, nuvargtumėt",
+					"thirdPlural": "nuvargtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuvark, nuvarki",
+					"secondPlural": "nuvarkite, nuvarkit",
+					"firstPlural": "nuvarkime, nuvarkim"
 				}
 			}
 		}

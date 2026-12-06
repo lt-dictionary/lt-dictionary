@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "adýti",
 	"plain": "adyti",
+	"stressedForms": [
+		"adýti"
+	],
+	"plainForms": [
+		"adyti",
+		"adau",
+		"adžiau",
+		"adydavau",
+		"adysiu",
+		"adyčiau",
+		"adai",
+		"adei",
+		"adydavai",
+		"adysi",
+		"adytum",
+		"adytumei",
+		"ado",
+		"adė",
+		"adydavo",
+		"adys",
+		"adytų",
+		"adome",
+		"adom",
+		"adėme",
+		"adėm",
+		"adydavome",
+		"adydavom",
+		"adysime",
+		"adysim",
+		"adytumėme",
+		"adytumėm",
+		"adytume",
+		"adote",
+		"adot",
+		"adėte",
+		"adėt",
+		"adydavote",
+		"adydavot",
+		"adysite",
+		"adysit",
+		"adytumėte",
+		"adytumėt",
+		"adyk",
+		"adyki",
+		"adykime",
+		"adykim",
+		"adykite",
+		"adykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "adýk, adýki",
 					"secondPlural": "adýkite, adýkit",
 					"firstPlural": "adýkime, adýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "adau",
+					"secondSingular": "adai",
+					"thirdSingular": "ado",
+					"firstPlural": "adome, adom",
+					"secondPlural": "adote, adot",
+					"thirdPlural": "ado"
+				},
+				"past": {
+					"firstSingular": "adžiau",
+					"secondSingular": "adei",
+					"thirdSingular": "adė",
+					"firstPlural": "adėme, adėm",
+					"secondPlural": "adėte, adėt",
+					"thirdPlural": "adė"
+				},
+				"pastFrequent": {
+					"firstSingular": "adydavau",
+					"secondSingular": "adydavai",
+					"thirdSingular": "adydavo",
+					"firstPlural": "adydavome, adydavom",
+					"secondPlural": "adydavote, adydavot",
+					"thirdPlural": "adydavo"
+				},
+				"future": {
+					"firstSingular": "adysiu",
+					"secondSingular": "adysi",
+					"thirdSingular": "adys",
+					"firstPlural": "adysime, adysim",
+					"secondPlural": "adysite, adysit",
+					"thirdPlural": "adys"
+				},
+				"conditional": {
+					"firstSingular": "adyčiau",
+					"secondSingular": "adytum, adytumei",
+					"thirdSingular": "adytų",
+					"firstPlural": "adytumėme, adytumėm, adytume",
+					"secondPlural": "adytumėte, adytumėt",
+					"thirdPlural": "adytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "adyk, adyki",
+					"secondPlural": "adykite, adykit",
+					"firstPlural": "adykime, adykim"
 				}
 			}
 		}

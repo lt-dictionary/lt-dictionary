@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dejúoti",
 	"plain": "dejuoti",
+	"stressedForms": [
+		"dejúoti"
+	],
+	"plainForms": [
+		"dejuoti",
+		"dejuoju",
+		"dejavau",
+		"dejuodavau",
+		"dejuosiu",
+		"dejuočiau",
+		"dejuoji",
+		"dejavai",
+		"dejuodavai",
+		"dejuosi",
+		"dejuotum",
+		"dejuotumei",
+		"dejuoja",
+		"dejavo",
+		"dejuodavo",
+		"dejuos",
+		"dejuotų",
+		"dejuojame",
+		"dejuojam",
+		"dejavome",
+		"dejavom",
+		"dejuodavome",
+		"dejuodavom",
+		"dejuosime",
+		"dejuosim",
+		"dejuotumėme",
+		"dejuotumėm",
+		"dejuotume",
+		"dejuojate",
+		"dejuojat",
+		"dejavote",
+		"dejavot",
+		"dejuodavote",
+		"dejuodavot",
+		"dejuosite",
+		"dejuosit",
+		"dejuotumėte",
+		"dejuotumėt",
+		"dejuok",
+		"dejuoki",
+		"dejuokime",
+		"dejuokim",
+		"dejuokite",
+		"dejuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dejúok, dejúoki",
 					"secondPlural": "dejúokite, dejúokit",
 					"firstPlural": "dejúokime, dejúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dejuoju",
+					"secondSingular": "dejuoji",
+					"thirdSingular": "dejuoja",
+					"firstPlural": "dejuojame, dejuojam",
+					"secondPlural": "dejuojate, dejuojat",
+					"thirdPlural": "dejuoja"
+				},
+				"past": {
+					"firstSingular": "dejavau",
+					"secondSingular": "dejavai",
+					"thirdSingular": "dejavo",
+					"firstPlural": "dejavome, dejavom",
+					"secondPlural": "dejavote, dejavot",
+					"thirdPlural": "dejavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dejuodavau",
+					"secondSingular": "dejuodavai",
+					"thirdSingular": "dejuodavo",
+					"firstPlural": "dejuodavome, dejuodavom",
+					"secondPlural": "dejuodavote, dejuodavot",
+					"thirdPlural": "dejuodavo"
+				},
+				"future": {
+					"firstSingular": "dejuosiu",
+					"secondSingular": "dejuosi",
+					"thirdSingular": "dejuos",
+					"firstPlural": "dejuosime, dejuosim",
+					"secondPlural": "dejuosite, dejuosit",
+					"thirdPlural": "dejuos"
+				},
+				"conditional": {
+					"firstSingular": "dejuočiau",
+					"secondSingular": "dejuotum, dejuotumei",
+					"thirdSingular": "dejuotų",
+					"firstPlural": "dejuotumėme, dejuotumėm, dejuotume",
+					"secondPlural": "dejuotumėte, dejuotumėt",
+					"thirdPlural": "dejuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dejuok, dejuoki",
+					"secondPlural": "dejuokite, dejuokit",
+					"firstPlural": "dejuokime, dejuokim"
 				}
 			}
 		}

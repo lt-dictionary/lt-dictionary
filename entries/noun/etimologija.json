@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "etimològija",
 	"plain": "etimologija",
+	"stressedForms": [
+		"etimològija"
+	],
+	"plainForms": [
+		"etimologija",
+		"etimologijos",
+		"etimologijų",
+		"etimologijai",
+		"etimologijoms",
+		"etimologiją",
+		"etimologijas",
+		"etimologijomis",
+		"etimologijoje",
+		"etimologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "etimològijomis",
 					"locative": "etimològijose",
 					"vocative": "etimològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "etimologija",
+					"genitive": "etimologijos",
+					"dative": "etimologijai",
+					"accusative": "etimologiją",
+					"instrumental": "etimologija",
+					"locative": "etimologijoje",
+					"vocative": "etimologija"
+				},
+				"plural": {
+					"nominative": "etimologijos",
+					"genitive": "etimologijų",
+					"dative": "etimologijoms",
+					"accusative": "etimologijas",
+					"instrumental": "etimologijomis",
+					"locative": "etimologijose",
+					"vocative": "etimologijos"
 				}
 			}
 		}

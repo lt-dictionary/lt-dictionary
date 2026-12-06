@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "poètas",
 	"plain": "poetas",
+	"stressedForms": [
+		"poètas"
+	],
+	"plainForms": [
+		"poetas",
+		"poetai",
+		"poeto",
+		"poetų",
+		"poetui",
+		"poetams",
+		"poetą",
+		"poetus",
+		"poetu",
+		"poetais",
+		"poete",
+		"poetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "poètais",
 					"locative": "poètuose",
 					"vocative": "poètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "poetas",
+					"genitive": "poeto",
+					"dative": "poetui",
+					"accusative": "poetą",
+					"instrumental": "poetu",
+					"locative": "poete",
+					"vocative": "poete"
+				},
+				"plural": {
+					"nominative": "poetai",
+					"genitive": "poetų",
+					"dative": "poetams",
+					"accusative": "poetus",
+					"instrumental": "poetais",
+					"locative": "poetuose",
+					"vocative": "poetai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sprę̃sti",
 	"plain": "spręsti",
+	"stressedForms": [
+		"sprę̃sti"
+	],
+	"plainForms": [
+		"spręsti",
+		"sprendžiu",
+		"sprendžiau",
+		"spręsdavau",
+		"spręsiu",
+		"spręsčiau",
+		"sprendi",
+		"sprendei",
+		"spręsdavai",
+		"spręsi",
+		"spręstum",
+		"spręstumei",
+		"sprendžia",
+		"sprendė",
+		"spręsdavo",
+		"spręs",
+		"spręstų",
+		"sprendžiame",
+		"sprendžiam",
+		"sprendėme",
+		"sprendėm",
+		"spręsdavome",
+		"spręsdavom",
+		"spręsime",
+		"spręsim",
+		"spręstumėme",
+		"spręstumėm",
+		"spręstume",
+		"sprendžiate",
+		"sprendžiat",
+		"sprendėte",
+		"sprendėt",
+		"spręsdavote",
+		"spręsdavot",
+		"spręsite",
+		"spręsit",
+		"spręstumėte",
+		"spręstumėt",
+		"spręsk",
+		"spręski",
+		"spręskime",
+		"spręskim",
+		"spręskite",
+		"spręskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sprę̃sk, sprę̃ski",
 					"secondPlural": "sprę̃skite, sprę̃skit",
 					"firstPlural": "sprę̃skime, sprę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sprendžiu",
+					"secondSingular": "sprendi",
+					"thirdSingular": "sprendžia",
+					"firstPlural": "sprendžiame, sprendžiam",
+					"secondPlural": "sprendžiate, sprendžiat",
+					"thirdPlural": "sprendžia"
+				},
+				"past": {
+					"firstSingular": "sprendžiau",
+					"secondSingular": "sprendei",
+					"thirdSingular": "sprendė",
+					"firstPlural": "sprendėme, sprendėm",
+					"secondPlural": "sprendėte, sprendėt",
+					"thirdPlural": "sprendė"
+				},
+				"pastFrequent": {
+					"firstSingular": "spręsdavau",
+					"secondSingular": "spręsdavai",
+					"thirdSingular": "spręsdavo",
+					"firstPlural": "spręsdavome, spręsdavom",
+					"secondPlural": "spręsdavote, spręsdavot",
+					"thirdPlural": "spręsdavo"
+				},
+				"future": {
+					"firstSingular": "spręsiu",
+					"secondSingular": "spręsi",
+					"thirdSingular": "spręs",
+					"firstPlural": "spręsime, spręsim",
+					"secondPlural": "spręsite, spręsit",
+					"thirdPlural": "spręs"
+				},
+				"conditional": {
+					"firstSingular": "spręsčiau",
+					"secondSingular": "spręstum, spręstumei",
+					"thirdSingular": "spręstų",
+					"firstPlural": "spręstumėme, spręstumėm, spręstume",
+					"secondPlural": "spręstumėte, spręstumėt",
+					"thirdPlural": "spręstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "spręsk, spręski",
+					"secondPlural": "spręskite, spręskit",
+					"firstPlural": "spręskime, spręskim"
 				}
 			}
 		}

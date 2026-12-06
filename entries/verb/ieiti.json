@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įeĩti",
 	"plain": "įeiti",
+	"stressedForms": [
+		"įeĩti"
+	],
+	"plainForms": [
+		"įeiti",
+		"įeinu",
+		"įėjau",
+		"įeidavau",
+		"įeisiu",
+		"įeičiau",
+		"įeini",
+		"įėjai",
+		"įeidavai",
+		"įeisi",
+		"įeitum",
+		"įeitumei",
+		"įeina",
+		"įėjo",
+		"įeidavo",
+		"įeis",
+		"įeitų",
+		"įeiname",
+		"įeinam",
+		"įėjome",
+		"įėjom",
+		"įeidavome",
+		"įeidavom",
+		"įeisime",
+		"įeisim",
+		"įeitumėme",
+		"įeitumėm",
+		"įeitume",
+		"įeinate",
+		"įeinat",
+		"įėjote",
+		"įėjot",
+		"įeidavote",
+		"įeidavot",
+		"įeisite",
+		"įeisit",
+		"įeitumėte",
+		"įeitumėt",
+		"įeik",
+		"įeiki",
+		"įeikime",
+		"įeikim",
+		"įeikite",
+		"įeikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įeĩk, įeĩki",
 					"secondPlural": "įeĩkite, įeĩkit",
 					"firstPlural": "įeĩkime, įeĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įeinu",
+					"secondSingular": "įeini",
+					"thirdSingular": "įeina",
+					"firstPlural": "įeiname, įeinam",
+					"secondPlural": "įeinate, įeinat",
+					"thirdPlural": "įeina"
+				},
+				"past": {
+					"firstSingular": "įėjau",
+					"secondSingular": "įėjai",
+					"thirdSingular": "įėjo",
+					"firstPlural": "įėjome, įėjom",
+					"secondPlural": "įėjote, įėjot",
+					"thirdPlural": "įėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "įeidavau",
+					"secondSingular": "įeidavai",
+					"thirdSingular": "įeidavo",
+					"firstPlural": "įeidavome, įeidavom",
+					"secondPlural": "įeidavote, įeidavot",
+					"thirdPlural": "įeidavo"
+				},
+				"future": {
+					"firstSingular": "įeisiu",
+					"secondSingular": "įeisi",
+					"thirdSingular": "įeis",
+					"firstPlural": "įeisime, įeisim",
+					"secondPlural": "įeisite, įeisit",
+					"thirdPlural": "įeis"
+				},
+				"conditional": {
+					"firstSingular": "įeičiau",
+					"secondSingular": "įeitum, įeitumei",
+					"thirdSingular": "įeitų",
+					"firstPlural": "įeitumėme, įeitumėm, įeitume",
+					"secondPlural": "įeitumėte, įeitumėt",
+					"thirdPlural": "įeitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įeik, įeiki",
+					"secondPlural": "įeikite, įeikit",
+					"firstPlural": "įeikime, įeikim"
 				}
 			}
 		}

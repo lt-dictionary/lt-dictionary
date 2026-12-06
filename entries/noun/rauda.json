@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "raudà",
 	"plain": "rauda",
+	"stressedForms": [
+		"raudà"
+	],
+	"plainForms": [
+		"rauda",
+		"raudos",
+		"raudų",
+		"raudai",
+		"raudoms",
+		"raudą",
+		"raudas",
+		"raudomis",
+		"raudoje",
+		"raudose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "raudomìs",
 					"locative": "raudosè",
 					"vocative": "raũdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rauda",
+					"genitive": "raudos",
+					"dative": "raudai",
+					"accusative": "raudą",
+					"instrumental": "rauda",
+					"locative": "raudoje",
+					"vocative": "rauda"
+				},
+				"plural": {
+					"nominative": "raudos",
+					"genitive": "raudų",
+					"dative": "raudoms",
+					"accusative": "raudas",
+					"instrumental": "raudomis",
+					"locative": "raudose",
+					"vocative": "raudos"
 				}
 			}
 		}

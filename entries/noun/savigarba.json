@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "savìgarba",
 	"plain": "savigarba",
+	"stressedForms": [
+		"savìgarba"
+	],
+	"plainForms": [
+		"savigarba",
+		"savigarbos",
+		"savigarbų",
+		"savigarbai",
+		"savigarboms",
+		"savigarbą",
+		"savigarbas",
+		"savigarbomis",
+		"savigarboje",
+		"savigarbose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "savìgarbomis",
 					"locative": "savìgarbose",
 					"vocative": "savìgarbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "savigarba",
+					"genitive": "savigarbos",
+					"dative": "savigarbai",
+					"accusative": "savigarbą",
+					"instrumental": "savigarba",
+					"locative": "savigarboje",
+					"vocative": "savigarba"
+				},
+				"plural": {
+					"nominative": "savigarbos",
+					"genitive": "savigarbų",
+					"dative": "savigarboms",
+					"accusative": "savigarbas",
+					"instrumental": "savigarbomis",
+					"locative": "savigarbose",
+					"vocative": "savigarbos"
 				}
 			}
 		}

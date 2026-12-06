@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "káltas",
 	"plain": "kaltas",
+	"stressedForms": [
+		"káltas"
+	],
+	"plainForms": [
+		"kaltas",
+		"kaltai",
+		"kalto",
+		"kaltų",
+		"kaltui",
+		"kaltams",
+		"kaltą",
+		"kaltus",
+		"kaltu",
+		"kaltais",
+		"kalte",
+		"kaltuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaltaĩs",
 					"locative": "kaltuosè",
 					"vocative": "kaltaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaltas",
+					"genitive": "kalto",
+					"dative": "kaltui",
+					"accusative": "kaltą",
+					"instrumental": "kaltu",
+					"locative": "kalte",
+					"vocative": "kalte"
+				},
+				"plural": {
+					"nominative": "kaltai",
+					"genitive": "kaltų",
+					"dative": "kaltams",
+					"accusative": "kaltus",
+					"instrumental": "kaltais",
+					"locative": "kaltuose",
+					"vocative": "kaltai"
 				}
 			}
 		}

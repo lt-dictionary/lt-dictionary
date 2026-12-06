@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "katalõnas",
 	"plain": "katalonas",
+	"stressedForms": [
+		"katalõnas"
+	],
+	"plainForms": [
+		"katalonas",
+		"katalonai",
+		"katalono",
+		"katalonų",
+		"katalonui",
+		"katalonams",
+		"kataloną",
+		"katalonus",
+		"katalonu",
+		"katalonais",
+		"katalone",
+		"katalonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "katalõnais",
 					"locative": "katalõnuose",
 					"vocative": "katalõnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "katalonas",
+					"genitive": "katalono",
+					"dative": "katalonui",
+					"accusative": "kataloną",
+					"instrumental": "katalonu",
+					"locative": "katalone",
+					"vocative": "katalone"
+				},
+				"plural": {
+					"nominative": "katalonai",
+					"genitive": "katalonų",
+					"dative": "katalonams",
+					"accusative": "katalonus",
+					"instrumental": "katalonais",
+					"locative": "katalonuose",
+					"vocative": "katalonai"
 				}
 			}
 		}

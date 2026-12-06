@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tarmėtyrà",
 	"plain": "tarmėtyra",
+	"stressedForms": [
+		"tarmėtyrà"
+	],
+	"plainForms": [
+		"tarmėtyra",
+		"tarmėtyros",
+		"tarmėtyrų",
+		"tarmėtyrai",
+		"tarmėtyroms",
+		"tarmėtyrą",
+		"tarmėtyras",
+		"tarmėtyromis",
+		"tarmėtyroje",
+		"tarmėtyrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tarmėtỹromis",
 					"locative": "tarmėtỹrose",
 					"vocative": "tarmėtỹros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tarmėtyra",
+					"genitive": "tarmėtyros",
+					"dative": "tarmėtyrai",
+					"accusative": "tarmėtyrą",
+					"instrumental": "tarmėtyra",
+					"locative": "tarmėtyroje",
+					"vocative": "tarmėtyra"
+				},
+				"plural": {
+					"nominative": "tarmėtyros",
+					"genitive": "tarmėtyrų",
+					"dative": "tarmėtyroms",
+					"accusative": "tarmėtyras",
+					"instrumental": "tarmėtyromis",
+					"locative": "tarmėtyrose",
+					"vocative": "tarmėtyros"
 				}
 			}
 		}

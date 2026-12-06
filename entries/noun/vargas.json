@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃gas",
 	"plain": "vargas",
+	"stressedForms": [
+		"var̃gas"
+	],
+	"plainForms": [
+		"vargas",
+		"vargai",
+		"vargo",
+		"vargų",
+		"vargui",
+		"vargams",
+		"vargą",
+		"vargus",
+		"vargu",
+		"vargais",
+		"varge",
+		"varguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vargaĩs",
 					"locative": "varguosè",
 					"vocative": "vargaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vargas",
+					"genitive": "vargo",
+					"dative": "vargui",
+					"accusative": "vargą",
+					"instrumental": "vargu",
+					"locative": "varge",
+					"vocative": "varge"
+				},
+				"plural": {
+					"nominative": "vargai",
+					"genitive": "vargų",
+					"dative": "vargams",
+					"accusative": "vargus",
+					"instrumental": "vargais",
+					"locative": "varguose",
+					"vocative": "vargai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kal̃ti",
 	"plain": "kalti",
+	"stressedForms": [
+		"kal̃ti"
+	],
+	"plainForms": [
+		"kalti",
+		"kalu",
+		"kaliau",
+		"kaldavau",
+		"kalsiu",
+		"kalčiau",
+		"kali",
+		"kalei",
+		"kaldavai",
+		"kalsi",
+		"kaltum",
+		"kaltumei",
+		"kala",
+		"kalė",
+		"kaldavo",
+		"kals",
+		"kaltų",
+		"kalame",
+		"kalam",
+		"kalėme",
+		"kalėm",
+		"kaldavome",
+		"kaldavom",
+		"kalsime",
+		"kalsim",
+		"kaltumėme",
+		"kaltumėm",
+		"kaltume",
+		"kalate",
+		"kalat",
+		"kalėte",
+		"kalėt",
+		"kaldavote",
+		"kaldavot",
+		"kalsite",
+		"kalsit",
+		"kaltumėte",
+		"kaltumėt",
+		"kalk",
+		"kalki",
+		"kalkime",
+		"kalkim",
+		"kalkite",
+		"kalkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kal̃k, kal̃ki",
 					"secondPlural": "kal̃kite, kal̃kit",
 					"firstPlural": "kal̃kime, kal̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kalu",
+					"secondSingular": "kali",
+					"thirdSingular": "kala",
+					"firstPlural": "kalame, kalam",
+					"secondPlural": "kalate, kalat",
+					"thirdPlural": "kala"
+				},
+				"past": {
+					"firstSingular": "kaliau",
+					"secondSingular": "kalei",
+					"thirdSingular": "kalė",
+					"firstPlural": "kalėme, kalėm",
+					"secondPlural": "kalėte, kalėt",
+					"thirdPlural": "kalė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaldavau",
+					"secondSingular": "kaldavai",
+					"thirdSingular": "kaldavo",
+					"firstPlural": "kaldavome, kaldavom",
+					"secondPlural": "kaldavote, kaldavot",
+					"thirdPlural": "kaldavo"
+				},
+				"future": {
+					"firstSingular": "kalsiu",
+					"secondSingular": "kalsi",
+					"thirdSingular": "kals",
+					"firstPlural": "kalsime, kalsim",
+					"secondPlural": "kalsite, kalsit",
+					"thirdPlural": "kals"
+				},
+				"conditional": {
+					"firstSingular": "kalčiau",
+					"secondSingular": "kaltum, kaltumei",
+					"thirdSingular": "kaltų",
+					"firstPlural": "kaltumėme, kaltumėm, kaltume",
+					"secondPlural": "kaltumėte, kaltumėt",
+					"thirdPlural": "kaltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kalk, kalki",
+					"secondPlural": "kalkite, kalkit",
+					"firstPlural": "kalkime, kalkim"
 				}
 			}
 		}

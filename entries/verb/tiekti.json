@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "tiẽkti",
 	"plain": "tiekti",
+	"stressedForms": [
+		"tiẽkti"
+	],
+	"plainForms": [
+		"tiekti",
+		"tiekiu",
+		"tiekiau",
+		"tiekdavau",
+		"tieksiu",
+		"tiekčiau",
+		"tieki",
+		"tiekei",
+		"tiekdavai",
+		"tieksi",
+		"tiektum",
+		"tiektumei",
+		"tiekia",
+		"tiekė",
+		"tiekdavo",
+		"tieks",
+		"tiektų",
+		"tiekiame",
+		"tiekiam",
+		"tiekėme",
+		"tiekėm",
+		"tiekdavome",
+		"tiekdavom",
+		"tieksime",
+		"tieksim",
+		"tiektumėme",
+		"tiektumėm",
+		"tiektume",
+		"tiekiate",
+		"tiekiat",
+		"tiekėte",
+		"tiekėt",
+		"tiekdavote",
+		"tiekdavot",
+		"tieksite",
+		"tieksit",
+		"tiektumėte",
+		"tiektumėt",
+		"tiek",
+		"tiekime",
+		"tiekim",
+		"tiekite",
+		"tiekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "tiẽk, tiẽki",
 					"secondPlural": "tiẽkite, tiẽkit",
 					"firstPlural": "tiẽkime, tiẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tiekiu",
+					"secondSingular": "tieki",
+					"thirdSingular": "tiekia",
+					"firstPlural": "tiekiame, tiekiam",
+					"secondPlural": "tiekiate, tiekiat",
+					"thirdPlural": "tiekia"
+				},
+				"past": {
+					"firstSingular": "tiekiau",
+					"secondSingular": "tiekei",
+					"thirdSingular": "tiekė",
+					"firstPlural": "tiekėme, tiekėm",
+					"secondPlural": "tiekėte, tiekėt",
+					"thirdPlural": "tiekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "tiekdavau",
+					"secondSingular": "tiekdavai",
+					"thirdSingular": "tiekdavo",
+					"firstPlural": "tiekdavome, tiekdavom",
+					"secondPlural": "tiekdavote, tiekdavot",
+					"thirdPlural": "tiekdavo"
+				},
+				"future": {
+					"firstSingular": "tieksiu",
+					"secondSingular": "tieksi",
+					"thirdSingular": "tieks",
+					"firstPlural": "tieksime, tieksim",
+					"secondPlural": "tieksite, tieksit",
+					"thirdPlural": "tieks"
+				},
+				"conditional": {
+					"firstSingular": "tiekčiau",
+					"secondSingular": "tiektum, tiektumei",
+					"thirdSingular": "tiektų",
+					"firstPlural": "tiektumėme, tiektumėm, tiektume",
+					"secondPlural": "tiektumėte, tiektumėt",
+					"thirdPlural": "tiektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tiek, tieki",
+					"secondPlural": "tiekite, tiekit",
+					"firstPlural": "tiekime, tiekim"
 				}
 			}
 		}

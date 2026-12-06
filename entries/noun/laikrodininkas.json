@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩkrodininkas",
 	"plain": "laikrodininkas",
+	"stressedForms": [
+		"laĩkrodininkas"
+	],
+	"plainForms": [
+		"laikrodininkas",
+		"laikrodininkai",
+		"laikrodininko",
+		"laikrodininkų",
+		"laikrodininkui",
+		"laikrodininkams",
+		"laikrodininką",
+		"laikrodininkus",
+		"laikrodininku",
+		"laikrodininkais",
+		"laikrodininke",
+		"laikrodininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laĩkrodininkais",
 					"locative": "laĩkrodininkuose",
 					"vocative": "laĩkrodininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laikrodininkas",
+					"genitive": "laikrodininko",
+					"dative": "laikrodininkui",
+					"accusative": "laikrodininką",
+					"instrumental": "laikrodininku",
+					"locative": "laikrodininke",
+					"vocative": "laikrodininke"
+				},
+				"plural": {
+					"nominative": "laikrodininkai",
+					"genitive": "laikrodininkų",
+					"dative": "laikrodininkams",
+					"accusative": "laikrodininkus",
+					"instrumental": "laikrodininkais",
+					"locative": "laikrodininkuose",
+					"vocative": "laikrodininkai"
 				}
 			}
 		}

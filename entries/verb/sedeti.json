@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "sėdė́ti",
 	"plain": "sėdėti",
+	"stressedForms": [
+		"sėdė́ti"
+	],
+	"plainForms": [
+		"sėdėti",
+		"sėdžiu",
+		"sėdėjau",
+		"sėdėdavau",
+		"sėdėsiu",
+		"sėdėčiau",
+		"sėdi",
+		"sėdėjai",
+		"sėdėdavai",
+		"sėdėsi",
+		"sėdėtum",
+		"sėdėtumei",
+		"sėdėjo",
+		"sėdėdavo",
+		"sėdės",
+		"sėdėtų",
+		"sėdime",
+		"sėdim",
+		"sėdėjome",
+		"sėdėjom",
+		"sėdėdavome",
+		"sėdėdavom",
+		"sėdėsime",
+		"sėdėsim",
+		"sėdėtumėme",
+		"sėdėtumėm",
+		"sėdėtume",
+		"sėdite",
+		"sėdit",
+		"sėdėjote",
+		"sėdėjot",
+		"sėdėdavote",
+		"sėdėdavot",
+		"sėdėsite",
+		"sėdėsit",
+		"sėdėtumėte",
+		"sėdėtumėt",
+		"sėdėk",
+		"sėdėki",
+		"sėdėkime",
+		"sėdėkim",
+		"sėdėkite",
+		"sėdėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "sėdė́k, sėdė́ki",
 					"secondPlural": "sėdė́kite, sėdė́kit",
 					"firstPlural": "sėdė́kime, sėdė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sėdžiu",
+					"secondSingular": "sėdi",
+					"thirdSingular": "sėdi",
+					"firstPlural": "sėdime, sėdim",
+					"secondPlural": "sėdite, sėdit",
+					"thirdPlural": "sėdi"
+				},
+				"past": {
+					"firstSingular": "sėdėjau",
+					"secondSingular": "sėdėjai",
+					"thirdSingular": "sėdėjo",
+					"firstPlural": "sėdėjome, sėdėjom",
+					"secondPlural": "sėdėjote, sėdėjot",
+					"thirdPlural": "sėdėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sėdėdavau",
+					"secondSingular": "sėdėdavai",
+					"thirdSingular": "sėdėdavo",
+					"firstPlural": "sėdėdavome, sėdėdavom",
+					"secondPlural": "sėdėdavote, sėdėdavot",
+					"thirdPlural": "sėdėdavo"
+				},
+				"future": {
+					"firstSingular": "sėdėsiu",
+					"secondSingular": "sėdėsi",
+					"thirdSingular": "sėdės",
+					"firstPlural": "sėdėsime, sėdėsim",
+					"secondPlural": "sėdėsite, sėdėsit",
+					"thirdPlural": "sėdės"
+				},
+				"conditional": {
+					"firstSingular": "sėdėčiau",
+					"secondSingular": "sėdėtum, sėdėtumei",
+					"thirdSingular": "sėdėtų",
+					"firstPlural": "sėdėtumėme, sėdėtumėm, sėdėtume",
+					"secondPlural": "sėdėtumėte, sėdėtumėt",
+					"thirdPlural": "sėdėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sėdėk, sėdėki",
+					"secondPlural": "sėdėkite, sėdėkit",
+					"firstPlural": "sėdėkime, sėdėkim"
 				}
 			}
 		}

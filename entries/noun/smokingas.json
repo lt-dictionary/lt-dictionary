@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "smòkingas",
 	"plain": "smokingas",
+	"stressedForms": [
+		"smòkingas"
+	],
+	"plainForms": [
+		"smokingas",
+		"smokingai",
+		"smokingo",
+		"smokingų",
+		"smokingui",
+		"smokingams",
+		"smokingą",
+		"smokingus",
+		"smokingu",
+		"smokingais",
+		"smokinge",
+		"smokinguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "smòkingais",
 					"locative": "smòkinguose",
 					"vocative": "smòkingai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "smokingas",
+					"genitive": "smokingo",
+					"dative": "smokingui",
+					"accusative": "smokingą",
+					"instrumental": "smokingu",
+					"locative": "smokinge",
+					"vocative": "smokinge"
+				},
+				"plural": {
+					"nominative": "smokingai",
+					"genitive": "smokingų",
+					"dative": "smokingams",
+					"accusative": "smokingus",
+					"instrumental": "smokingais",
+					"locative": "smokinguose",
+					"vocative": "smokingai"
 				}
 			}
 		}

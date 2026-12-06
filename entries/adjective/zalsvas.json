@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "žal̃svas",
 	"plain": "žalsvas",
+	"stressedForms": [
+		"žal̃svas"
+	],
+	"plainForms": [
+		"žalsvas",
+		"žalsvi",
+		"žalsva",
+		"žalsvos",
+		"žalsvo",
+		"žalsvų",
+		"žalsvam",
+		"žalsviems",
+		"žalsvai",
+		"žalsvoms",
+		"žalsvą",
+		"žalsvus",
+		"žalsvu",
+		"žalsvais",
+		"žalsvomis",
+		"žalsvame",
+		"žalsvuose",
+		"žalsvoje",
+		"žalsvose",
+		"žalsvasis",
+		"žalsvieji",
+		"žalsvoji",
+		"žalsvosios",
+		"žalsvojo",
+		"žalsvųjų",
+		"žalsvajam",
+		"žalsviesiems",
+		"žalsvajai",
+		"žalsvosioms",
+		"žalsvąjį",
+		"žalsvuosius",
+		"žalsvąją",
+		"žalsvąsias",
+		"žalsvuoju",
+		"žalsvaisiais",
+		"žalsvąja",
+		"žalsvosiomis",
+		"žalsvajame",
+		"žalsvuosiuose",
+		"žalsvojoje",
+		"žalsvosiose",
+		"žalsvesnis",
+		"žalsvesni",
+		"žalsvesnė",
+		"žalsvesnės",
+		"žalsvesnio",
+		"žalsvesnių",
+		"žalsvesniam",
+		"žalsvesniems",
+		"žalsvesnei",
+		"žalsvesnėms",
+		"žalsvesnį",
+		"žalsvesnius",
+		"žalsvesnę",
+		"žalsvesnes",
+		"žalsvesniu",
+		"žalsvesniais",
+		"žalsvesne",
+		"žalsvesnėmis",
+		"žalsvesniame",
+		"žalsvesniuose",
+		"žalsvesnėje",
+		"žalsvesnėse",
+		"žalsviausias",
+		"žalsviausi",
+		"žalsviausia",
+		"žalsviausios",
+		"žalsviausio",
+		"žalsviausių",
+		"žalsviausiam",
+		"žalsviausiems",
+		"žalsviausiai",
+		"žalsviausioms",
+		"žalsviausią",
+		"žalsviausius",
+		"žalsviausiu",
+		"žalsviausiais",
+		"žalsviausiomis",
+		"žalsviausiame",
+		"žalsviausiuose",
+		"žalsviausioje",
+		"žalsviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "žalsviáusiomis",
 					"locative": "žalsviáusiose",
 					"vocative": "žalsviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žalsvas",
+					"genitive": "žalsvo",
+					"dative": "žalsvam",
+					"accusative": "žalsvą",
+					"instrumental": "žalsvu",
+					"locative": "žalsvame",
+					"vocative": "žalsvas"
+				},
+				"masculine.plural": {
+					"nominative": "žalsvi",
+					"genitive": "žalsvų",
+					"dative": "žalsviems",
+					"accusative": "žalsvus",
+					"instrumental": "žalsvais",
+					"locative": "žalsvuose",
+					"vocative": "žalsvi"
+				},
+				"feminine.singular": {
+					"nominative": "žalsva",
+					"genitive": "žalsvos",
+					"dative": "žalsvai",
+					"accusative": "žalsvą",
+					"instrumental": "žalsva",
+					"locative": "žalsvoje",
+					"vocative": "žalsva"
+				},
+				"feminine.plural": {
+					"nominative": "žalsvos",
+					"genitive": "žalsvų",
+					"dative": "žalsvoms",
+					"accusative": "žalsvas",
+					"instrumental": "žalsvomis",
+					"locative": "žalsvose",
+					"vocative": "žalsvos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žalsvasis",
+					"genitive": "žalsvojo",
+					"dative": "žalsvajam",
+					"accusative": "žalsvąjį",
+					"instrumental": "žalsvuoju",
+					"locative": "žalsvajame",
+					"vocative": "žalsvasis"
+				},
+				"masculine.plural": {
+					"nominative": "žalsvieji",
+					"genitive": "žalsvųjų",
+					"dative": "žalsviesiems",
+					"accusative": "žalsvuosius",
+					"instrumental": "žalsvaisiais",
+					"locative": "žalsvuosiuose",
+					"vocative": "žalsvieji"
+				},
+				"feminine.singular": {
+					"nominative": "žalsvoji",
+					"genitive": "žalsvosios",
+					"dative": "žalsvajai",
+					"accusative": "žalsvąją",
+					"instrumental": "žalsvąja",
+					"locative": "žalsvojoje",
+					"vocative": "žalsvoji"
+				},
+				"feminine.plural": {
+					"nominative": "žalsvosios",
+					"genitive": "žalsvųjų",
+					"dative": "žalsvosioms",
+					"accusative": "žalsvąsias",
+					"instrumental": "žalsvosiomis",
+					"locative": "žalsvosiose",
+					"vocative": "žalsvosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žalsvesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žalsvesnis",
+					"genitive": "žalsvesnio",
+					"dative": "žalsvesniam",
+					"accusative": "žalsvesnį",
+					"instrumental": "žalsvesniu",
+					"locative": "žalsvesniame",
+					"vocative": "žalsvesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žalsvesni",
+					"genitive": "žalsvesnių",
+					"dative": "žalsvesniems",
+					"accusative": "žalsvesnius",
+					"instrumental": "žalsvesniais",
+					"locative": "žalsvesniuose",
+					"vocative": "žalsvesni"
+				},
+				"feminine.singular": {
+					"nominative": "žalsvesnė",
+					"genitive": "žalsvesnės",
+					"dative": "žalsvesnei",
+					"accusative": "žalsvesnę",
+					"instrumental": "žalsvesne",
+					"locative": "žalsvesnėje",
+					"vocative": "žalsvesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žalsvesnės",
+					"genitive": "žalsvesnių",
+					"dative": "žalsvesnėms",
+					"accusative": "žalsvesnes",
+					"instrumental": "žalsvesnėmis",
+					"locative": "žalsvesnėse",
+					"vocative": "žalsvesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žalsviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žalsviausias",
+					"genitive": "žalsviausio",
+					"dative": "žalsviausiam",
+					"accusative": "žalsviausią",
+					"instrumental": "žalsviausiu",
+					"locative": "žalsviausiame",
+					"vocative": "žalsviausias"
+				},
+				"masculine.plural": {
+					"nominative": "žalsviausi",
+					"genitive": "žalsviausių",
+					"dative": "žalsviausiems",
+					"accusative": "žalsviausius",
+					"instrumental": "žalsviausiais",
+					"locative": "žalsviausiuose",
+					"vocative": "žalsviausi"
+				},
+				"feminine.singular": {
+					"nominative": "žalsviausia",
+					"genitive": "žalsviausios",
+					"dative": "žalsviausiai",
+					"accusative": "žalsviausią",
+					"instrumental": "žalsviausia",
+					"locative": "žalsviausioje",
+					"vocative": "žalsviausia"
+				},
+				"feminine.plural": {
+					"nominative": "žalsviausios",
+					"genitive": "žalsviausių",
+					"dative": "žalsviausioms",
+					"accusative": "žalsviausias",
+					"instrumental": "žalsviausiomis",
+					"locative": "žalsviausiose",
+					"vocative": "žalsviausios"
 				}
 			}
 		}

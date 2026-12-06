@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "rytìnis",
 	"plain": "rytinis",
+	"stressedForms": [
+		"rytìnis"
+	],
+	"plainForms": [
+		"rytinis",
+		"rytiniai",
+		"rytinė",
+		"rytinės",
+		"rytinio",
+		"rytinių",
+		"rytiniam",
+		"rytiniams",
+		"rytinei",
+		"rytinėms",
+		"rytinį",
+		"rytinius",
+		"rytinę",
+		"rytines",
+		"rytiniu",
+		"rytiniais",
+		"rytine",
+		"rytinėmis",
+		"rytiniame",
+		"rytiniuose",
+		"rytinėje",
+		"rytinėse",
+		"rytinysis",
+		"rytinieji",
+		"rytinioji",
+		"rytiniosios",
+		"rytiniojo",
+		"rytiniųjų",
+		"rytiniajam",
+		"rytiniesiems",
+		"rytiniajai",
+		"rytiniosioms",
+		"rytinįjį",
+		"rytiniuosius",
+		"rytiniąją",
+		"rytiniąsias",
+		"rytiniuoju",
+		"rytiniaisiais",
+		"rytiniąja",
+		"rytiniosiomis",
+		"rytiniajame",
+		"rytiniuosiuose",
+		"rytiniojoje",
+		"rytiniosiose",
+		"rytinesnis",
+		"rytinesni",
+		"rytinesnė",
+		"rytinesnės",
+		"rytinesnio",
+		"rytinesnių",
+		"rytinesniam",
+		"rytinesniems",
+		"rytinesnei",
+		"rytinesnėms",
+		"rytinesnį",
+		"rytinesnius",
+		"rytinesnę",
+		"rytinesnes",
+		"rytinesniu",
+		"rytinesniais",
+		"rytinesne",
+		"rytinesnėmis",
+		"rytinesniame",
+		"rytinesniuose",
+		"rytinesnėje",
+		"rytinesnėse",
+		"rytiniausias",
+		"rytiniausi",
+		"rytiniausia",
+		"rytiniausios",
+		"rytiniausio",
+		"rytiniausių",
+		"rytiniausiam",
+		"rytiniausiems",
+		"rytiniausiai",
+		"rytiniausioms",
+		"rytiniausią",
+		"rytiniausius",
+		"rytiniausiu",
+		"rytiniausiais",
+		"rytiniausiomis",
+		"rytiniausiame",
+		"rytiniausiuose",
+		"rytiniausioje",
+		"rytiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "rytiniáusiomis",
 					"locative": "rytiniáusiose",
 					"vocative": "rytiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rytinis",
+					"genitive": "rytinio",
+					"dative": "rytiniam",
+					"accusative": "rytinį",
+					"instrumental": "rytiniu",
+					"locative": "rytiniame",
+					"vocative": "rytinis"
+				},
+				"masculine.plural": {
+					"nominative": "rytiniai",
+					"genitive": "rytinių",
+					"dative": "rytiniams",
+					"accusative": "rytinius",
+					"instrumental": "rytiniais",
+					"locative": "rytiniuose",
+					"vocative": "rytiniai"
+				},
+				"feminine.singular": {
+					"nominative": "rytinė",
+					"genitive": "rytinės",
+					"dative": "rytinei",
+					"accusative": "rytinę",
+					"instrumental": "rytine",
+					"locative": "rytinėje",
+					"vocative": "rytinė"
+				},
+				"feminine.plural": {
+					"nominative": "rytinės",
+					"genitive": "rytinių",
+					"dative": "rytinėms",
+					"accusative": "rytines",
+					"instrumental": "rytinėmis",
+					"locative": "rytinėse",
+					"vocative": "rytinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rytinysis",
+					"genitive": "rytiniojo",
+					"dative": "rytiniajam",
+					"accusative": "rytinįjį",
+					"instrumental": "rytiniuoju",
+					"locative": "rytiniajame",
+					"vocative": "rytinysis"
+				},
+				"masculine.plural": {
+					"nominative": "rytinieji",
+					"genitive": "rytiniųjų",
+					"dative": "rytiniesiems",
+					"accusative": "rytiniuosius",
+					"instrumental": "rytiniaisiais",
+					"locative": "rytiniuosiuose",
+					"vocative": "rytinieji"
+				},
+				"feminine.singular": {
+					"nominative": "rytinioji",
+					"genitive": "rytiniosios",
+					"dative": "rytiniajai",
+					"accusative": "rytiniąją",
+					"instrumental": "rytiniąja",
+					"locative": "rytiniojoje",
+					"vocative": "rytinioji"
+				},
+				"feminine.plural": {
+					"nominative": "rytiniosios",
+					"genitive": "rytiniųjų",
+					"dative": "rytiniosioms",
+					"accusative": "rytiniąsias",
+					"instrumental": "rytiniosiomis",
+					"locative": "rytiniosiose",
+					"vocative": "rytiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "rytinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rytinesnis",
+					"genitive": "rytinesnio",
+					"dative": "rytinesniam",
+					"accusative": "rytinesnį",
+					"instrumental": "rytinesniu",
+					"locative": "rytinesniame",
+					"vocative": "rytinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "rytinesni",
+					"genitive": "rytinesnių",
+					"dative": "rytinesniems",
+					"accusative": "rytinesnius",
+					"instrumental": "rytinesniais",
+					"locative": "rytinesniuose",
+					"vocative": "rytinesni"
+				},
+				"feminine.singular": {
+					"nominative": "rytinesnė",
+					"genitive": "rytinesnės",
+					"dative": "rytinesnei",
+					"accusative": "rytinesnę",
+					"instrumental": "rytinesne",
+					"locative": "rytinesnėje",
+					"vocative": "rytinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "rytinesnės",
+					"genitive": "rytinesnių",
+					"dative": "rytinesnėms",
+					"accusative": "rytinesnes",
+					"instrumental": "rytinesnėmis",
+					"locative": "rytinesnėse",
+					"vocative": "rytinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "rytiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rytiniausias",
+					"genitive": "rytiniausio",
+					"dative": "rytiniausiam",
+					"accusative": "rytiniausią",
+					"instrumental": "rytiniausiu",
+					"locative": "rytiniausiame",
+					"vocative": "rytiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "rytiniausi",
+					"genitive": "rytiniausių",
+					"dative": "rytiniausiems",
+					"accusative": "rytiniausius",
+					"instrumental": "rytiniausiais",
+					"locative": "rytiniausiuose",
+					"vocative": "rytiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "rytiniausia",
+					"genitive": "rytiniausios",
+					"dative": "rytiniausiai",
+					"accusative": "rytiniausią",
+					"instrumental": "rytiniausia",
+					"locative": "rytiniausioje",
+					"vocative": "rytiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "rytiniausios",
+					"genitive": "rytiniausių",
+					"dative": "rytiniausioms",
+					"accusative": "rytiniausias",
+					"instrumental": "rytiniausiomis",
+					"locative": "rytiniausiose",
+					"vocative": "rytiniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ugningùmas",
 	"plain": "ugningumas",
+	"stressedForms": [
+		"ugningùmas"
+	],
+	"plainForms": [
+		"ugningumas",
+		"ugningumai",
+		"ugningumo",
+		"ugningumų",
+		"ugningumui",
+		"ugningumams",
+		"ugningumą",
+		"ugningumus",
+		"ugningumu",
+		"ugningumais",
+		"ugningume",
+		"ugningumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ugningùmais",
 					"locative": "ugningùmuose",
 					"vocative": "ugningùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ugningumas",
+					"genitive": "ugningumo",
+					"dative": "ugningumui",
+					"accusative": "ugningumą",
+					"instrumental": "ugningumu",
+					"locative": "ugningume",
+					"vocative": "ugningume"
+				},
+				"plural": {
+					"nominative": "ugningumai",
+					"genitive": "ugningumų",
+					"dative": "ugningumams",
+					"accusative": "ugningumus",
+					"instrumental": "ugningumais",
+					"locative": "ugningumuose",
+					"vocative": "ugningumai"
 				}
 			}
 		}

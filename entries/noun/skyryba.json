@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "skyrýba",
 	"plain": "skyryba",
+	"stressedForms": [
+		"skyrýba"
+	],
+	"plainForms": [
+		"skyryba",
+		"skyrybos",
+		"skyrybų",
+		"skyrybai",
+		"skyryboms",
+		"skyrybą",
+		"skyrybas",
+		"skyrybomis",
+		"skyryboje",
+		"skyrybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "skyrýbomis",
 					"locative": "skyrýbose",
 					"vocative": "skyrýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skyryba",
+					"genitive": "skyrybos",
+					"dative": "skyrybai",
+					"accusative": "skyrybą",
+					"instrumental": "skyryba",
+					"locative": "skyryboje",
+					"vocative": "skyryba"
+				},
+				"plural": {
+					"nominative": "skyrybos",
+					"genitive": "skyrybų",
+					"dative": "skyryboms",
+					"accusative": "skyrybas",
+					"instrumental": "skyrybomis",
+					"locative": "skyrybose",
+					"vocative": "skyrybos"
 				}
 			}
 		}

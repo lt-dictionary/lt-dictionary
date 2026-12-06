@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ràsti",
 	"plain": "rasti",
+	"stressedForms": [
+		"ràsti"
+	],
+	"plainForms": [
+		"rasti",
+		"randu",
+		"radau",
+		"rasdavau",
+		"rasiu",
+		"rasčiau",
+		"randi",
+		"radai",
+		"rasdavai",
+		"rasi",
+		"rastum",
+		"rastumei",
+		"randa",
+		"rado",
+		"rasdavo",
+		"ras",
+		"rastų",
+		"randame",
+		"randam",
+		"radome",
+		"radom",
+		"rasdavome",
+		"rasdavom",
+		"rasime",
+		"rasim",
+		"rastumėme",
+		"rastumėm",
+		"rastume",
+		"randate",
+		"randat",
+		"radote",
+		"radot",
+		"rasdavote",
+		"rasdavot",
+		"rasite",
+		"rasit",
+		"rastumėte",
+		"rastumėt",
+		"rask",
+		"raski",
+		"raskime",
+		"raskim",
+		"raskite",
+		"raskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ràsk, ràski",
 					"secondPlural": "ràskite, ràskit",
 					"firstPlural": "ràskime, ràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "randu",
+					"secondSingular": "randi",
+					"thirdSingular": "randa",
+					"firstPlural": "randame, randam",
+					"secondPlural": "randate, randat",
+					"thirdPlural": "randa"
+				},
+				"past": {
+					"firstSingular": "radau",
+					"secondSingular": "radai",
+					"thirdSingular": "rado",
+					"firstPlural": "radome, radom",
+					"secondPlural": "radote, radot",
+					"thirdPlural": "rado"
+				},
+				"pastFrequent": {
+					"firstSingular": "rasdavau",
+					"secondSingular": "rasdavai",
+					"thirdSingular": "rasdavo",
+					"firstPlural": "rasdavome, rasdavom",
+					"secondPlural": "rasdavote, rasdavot",
+					"thirdPlural": "rasdavo"
+				},
+				"future": {
+					"firstSingular": "rasiu",
+					"secondSingular": "rasi",
+					"thirdSingular": "ras",
+					"firstPlural": "rasime, rasim",
+					"secondPlural": "rasite, rasit",
+					"thirdPlural": "ras"
+				},
+				"conditional": {
+					"firstSingular": "rasčiau",
+					"secondSingular": "rastum, rastumei",
+					"thirdSingular": "rastų",
+					"firstPlural": "rastumėme, rastumėm, rastume",
+					"secondPlural": "rastumėte, rastumėt",
+					"thirdPlural": "rastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rask, raski",
+					"secondPlural": "raskite, raskit",
+					"firstPlural": "raskime, raskim"
 				}
 			}
 		}

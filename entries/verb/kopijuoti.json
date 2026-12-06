@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kopijúoti",
 	"plain": "kopijuoti",
+	"stressedForms": [
+		"kopijúoti"
+	],
+	"plainForms": [
+		"kopijuoti",
+		"kopijuoju",
+		"kopijavau",
+		"kopijuodavau",
+		"kopijuosiu",
+		"kopijuočiau",
+		"kopijuoji",
+		"kopijavai",
+		"kopijuodavai",
+		"kopijuosi",
+		"kopijuotum",
+		"kopijuotumei",
+		"kopijuoja",
+		"kopijavo",
+		"kopijuodavo",
+		"kopijuos",
+		"kopijuotų",
+		"kopijuojame",
+		"kopijuojam",
+		"kopijavome",
+		"kopijavom",
+		"kopijuodavome",
+		"kopijuodavom",
+		"kopijuosime",
+		"kopijuosim",
+		"kopijuotumėme",
+		"kopijuotumėm",
+		"kopijuotume",
+		"kopijuojate",
+		"kopijuojat",
+		"kopijavote",
+		"kopijavot",
+		"kopijuodavote",
+		"kopijuodavot",
+		"kopijuosite",
+		"kopijuosit",
+		"kopijuotumėte",
+		"kopijuotumėt",
+		"kopijuok",
+		"kopijuoki",
+		"kopijuokime",
+		"kopijuokim",
+		"kopijuokite",
+		"kopijuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kopijúok, kopijúoki",
 					"secondPlural": "kopijúokite, kopijúokit",
 					"firstPlural": "kopijúokime, kopijúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kopijuoju",
+					"secondSingular": "kopijuoji",
+					"thirdSingular": "kopijuoja",
+					"firstPlural": "kopijuojame, kopijuojam",
+					"secondPlural": "kopijuojate, kopijuojat",
+					"thirdPlural": "kopijuoja"
+				},
+				"past": {
+					"firstSingular": "kopijavau",
+					"secondSingular": "kopijavai",
+					"thirdSingular": "kopijavo",
+					"firstPlural": "kopijavome, kopijavom",
+					"secondPlural": "kopijavote, kopijavot",
+					"thirdPlural": "kopijavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kopijuodavau",
+					"secondSingular": "kopijuodavai",
+					"thirdSingular": "kopijuodavo",
+					"firstPlural": "kopijuodavome, kopijuodavom",
+					"secondPlural": "kopijuodavote, kopijuodavot",
+					"thirdPlural": "kopijuodavo"
+				},
+				"future": {
+					"firstSingular": "kopijuosiu",
+					"secondSingular": "kopijuosi",
+					"thirdSingular": "kopijuos",
+					"firstPlural": "kopijuosime, kopijuosim",
+					"secondPlural": "kopijuosite, kopijuosit",
+					"thirdPlural": "kopijuos"
+				},
+				"conditional": {
+					"firstSingular": "kopijuočiau",
+					"secondSingular": "kopijuotum, kopijuotumei",
+					"thirdSingular": "kopijuotų",
+					"firstPlural": "kopijuotumėme, kopijuotumėm, kopijuotume",
+					"secondPlural": "kopijuotumėte, kopijuotumėt",
+					"thirdPlural": "kopijuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kopijuok, kopijuoki",
+					"secondPlural": "kopijuokite, kopijuokit",
+					"firstPlural": "kopijuokime, kopijuokim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vienãskaita",
 	"plain": "vienaskaita",
+	"stressedForms": [
+		"vienãskaita"
+	],
+	"plainForms": [
+		"vienaskaita",
+		"vienaskaitos",
+		"vienaskaitų",
+		"vienaskaitai",
+		"vienaskaitoms",
+		"vienaskaitą",
+		"vienaskaitas",
+		"vienaskaitomis",
+		"vienaskaitoje",
+		"vienaskaitose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vienãskaitomis",
 					"locative": "vienãskaitose",
 					"vocative": "vienãskaitos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vienaskaita",
+					"genitive": "vienaskaitos",
+					"dative": "vienaskaitai",
+					"accusative": "vienaskaitą",
+					"instrumental": "vienaskaita",
+					"locative": "vienaskaitoje",
+					"vocative": "vienaskaita"
+				},
+				"plural": {
+					"nominative": "vienaskaitos",
+					"genitive": "vienaskaitų",
+					"dative": "vienaskaitoms",
+					"accusative": "vienaskaitas",
+					"instrumental": "vienaskaitomis",
+					"locative": "vienaskaitose",
+					"vocative": "vienaskaitos"
 				}
 			}
 		}

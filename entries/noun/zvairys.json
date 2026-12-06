@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "žvairỹs",
 	"plain": "žvairys",
+	"stressedForms": [
+		"žvairỹs"
+	],
+	"plainForms": [
+		"žvairys",
+		"žvairiai",
+		"žvairio",
+		"žvairių",
+		"žvairiui",
+		"žvairiams",
+		"žvairį",
+		"žvairius",
+		"žvairiu",
+		"žvairiais",
+		"žvairyje",
+		"žvairiuose",
+		"žvairy"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "žvairiaĩs",
 					"locative": "žvairiuosè",
 					"vocative": "žvairiaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvairys",
+					"genitive": "žvairio",
+					"dative": "žvairiui",
+					"accusative": "žvairį",
+					"instrumental": "žvairiu",
+					"locative": "žvairyje",
+					"vocative": "žvairy"
+				},
+				"plural": {
+					"nominative": "žvairiai",
+					"genitive": "žvairių",
+					"dative": "žvairiams",
+					"accusative": "žvairius",
+					"instrumental": "žvairiais",
+					"locative": "žvairiuose",
+					"vocative": "žvairiai"
 				}
 			}
 		}

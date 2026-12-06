@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apkeliáuti",
 	"plain": "apkeliauti",
+	"stressedForms": [
+		"apkeliáuti"
+	],
+	"plainForms": [
+		"apkeliauti",
+		"apkeliauju",
+		"apkeliavau",
+		"apkeliaudavau",
+		"apkeliausiu",
+		"apkeliaučiau",
+		"apkeliauji",
+		"apkeliavai",
+		"apkeliaudavai",
+		"apkeliausi",
+		"apkeliautum",
+		"apkeliautumei",
+		"apkeliauja",
+		"apkeliavo",
+		"apkeliaudavo",
+		"apkeliaus",
+		"apkeliautų",
+		"apkeliaujame",
+		"apkeliaujam",
+		"apkeliavome",
+		"apkeliavom",
+		"apkeliaudavome",
+		"apkeliaudavom",
+		"apkeliausime",
+		"apkeliausim",
+		"apkeliautumėme",
+		"apkeliautumėm",
+		"apkeliautume",
+		"apkeliaujate",
+		"apkeliaujat",
+		"apkeliavote",
+		"apkeliavot",
+		"apkeliaudavote",
+		"apkeliaudavot",
+		"apkeliausite",
+		"apkeliausit",
+		"apkeliautumėte",
+		"apkeliautumėt",
+		"apkeliauk",
+		"apkeliauki",
+		"apkeliaukime",
+		"apkeliaukim",
+		"apkeliaukite",
+		"apkeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apkeliáuk, apkeliáuki",
 					"secondPlural": "apkeliáukite, apkeliáukit",
 					"firstPlural": "apkeliáukime, apkeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apkeliauju",
+					"secondSingular": "apkeliauji",
+					"thirdSingular": "apkeliauja",
+					"firstPlural": "apkeliaujame, apkeliaujam",
+					"secondPlural": "apkeliaujate, apkeliaujat",
+					"thirdPlural": "apkeliauja"
+				},
+				"past": {
+					"firstSingular": "apkeliavau",
+					"secondSingular": "apkeliavai",
+					"thirdSingular": "apkeliavo",
+					"firstPlural": "apkeliavome, apkeliavom",
+					"secondPlural": "apkeliavote, apkeliavot",
+					"thirdPlural": "apkeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apkeliaudavau",
+					"secondSingular": "apkeliaudavai",
+					"thirdSingular": "apkeliaudavo",
+					"firstPlural": "apkeliaudavome, apkeliaudavom",
+					"secondPlural": "apkeliaudavote, apkeliaudavot",
+					"thirdPlural": "apkeliaudavo"
+				},
+				"future": {
+					"firstSingular": "apkeliausiu",
+					"secondSingular": "apkeliausi",
+					"thirdSingular": "apkeliaus",
+					"firstPlural": "apkeliausime, apkeliausim",
+					"secondPlural": "apkeliausite, apkeliausit",
+					"thirdPlural": "apkeliaus"
+				},
+				"conditional": {
+					"firstSingular": "apkeliaučiau",
+					"secondSingular": "apkeliautum, apkeliautumei",
+					"thirdSingular": "apkeliautų",
+					"firstPlural": "apkeliautumėme, apkeliautumėm, apkeliautume",
+					"secondPlural": "apkeliautumėte, apkeliautumėt",
+					"thirdPlural": "apkeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apkeliauk, apkeliauki",
+					"secondPlural": "apkeliaukite, apkeliaukit",
+					"firstPlural": "apkeliaukime, apkeliaukim"
 				}
 			}
 		}

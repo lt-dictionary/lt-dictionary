@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "korporãcija",
 	"plain": "korporacija",
+	"stressedForms": [
+		"korporãcija"
+	],
+	"plainForms": [
+		"korporacija",
+		"korporacijos",
+		"korporacijų",
+		"korporacijai",
+		"korporacijoms",
+		"korporaciją",
+		"korporacijas",
+		"korporacijomis",
+		"korporacijoje",
+		"korporacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "korporãcijomis",
 					"locative": "korporãcijose",
 					"vocative": "korporãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "korporacija",
+					"genitive": "korporacijos",
+					"dative": "korporacijai",
+					"accusative": "korporaciją",
+					"instrumental": "korporacija",
+					"locative": "korporacijoje",
+					"vocative": "korporacija"
+				},
+				"plural": {
+					"nominative": "korporacijos",
+					"genitive": "korporacijų",
+					"dative": "korporacijoms",
+					"accusative": "korporacijas",
+					"instrumental": "korporacijomis",
+					"locative": "korporacijose",
+					"vocative": "korporacijos"
 				}
 			}
 		}

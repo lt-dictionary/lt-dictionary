@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "piešìmas",
 	"plain": "piešimas",
+	"stressedForms": [
+		"piešìmas"
+	],
+	"plainForms": [
+		"piešimas",
+		"piešimai",
+		"piešimo",
+		"piešimų",
+		"piešimui",
+		"piešimams",
+		"piešimą",
+		"piešimus",
+		"piešimu",
+		"piešimais",
+		"piešime",
+		"piešimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "piešìmais",
 					"locative": "piešìmuose",
 					"vocative": "piešìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piešimas",
+					"genitive": "piešimo",
+					"dative": "piešimui",
+					"accusative": "piešimą",
+					"instrumental": "piešimu",
+					"locative": "piešime",
+					"vocative": "piešime"
+				},
+				"plural": {
+					"nominative": "piešimai",
+					"genitive": "piešimų",
+					"dative": "piešimams",
+					"accusative": "piešimus",
+					"instrumental": "piešimais",
+					"locative": "piešimuose",
+					"vocative": "piešimai"
 				}
 			}
 		}

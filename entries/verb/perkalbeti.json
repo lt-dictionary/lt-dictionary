@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perkalbė́ti",
 	"plain": "perkalbėti",
+	"stressedForms": [
+		"perkalbė́ti"
+	],
+	"plainForms": [
+		"perkalbėti",
+		"perkalbu",
+		"perkalbėjau",
+		"perkalbėdavau",
+		"perkalbėsiu",
+		"perkalbėčiau",
+		"perkalbi",
+		"perkalbėjai",
+		"perkalbėdavai",
+		"perkalbėsi",
+		"perkalbėtum",
+		"perkalbėtumei",
+		"perkalba",
+		"perkalbėjo",
+		"perkalbėdavo",
+		"perkalbės",
+		"perkalbėtų",
+		"perkalbame",
+		"perkalbam",
+		"perkalbėjome",
+		"perkalbėjom",
+		"perkalbėdavome",
+		"perkalbėdavom",
+		"perkalbėsime",
+		"perkalbėsim",
+		"perkalbėtumėme",
+		"perkalbėtumėm",
+		"perkalbėtume",
+		"perkalbate",
+		"perkalbat",
+		"perkalbėjote",
+		"perkalbėjot",
+		"perkalbėdavote",
+		"perkalbėdavot",
+		"perkalbėsite",
+		"perkalbėsit",
+		"perkalbėtumėte",
+		"perkalbėtumėt",
+		"perkalbėk",
+		"perkalbėki",
+		"perkalbėkime",
+		"perkalbėkim",
+		"perkalbėkite",
+		"perkalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perkalbė́k, perkalbė́ki",
 					"secondPlural": "perkalbė́kite, perkalbė́kit",
 					"firstPlural": "perkalbė́kime, perkalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perkalbu",
+					"secondSingular": "perkalbi",
+					"thirdSingular": "perkalba",
+					"firstPlural": "perkalbame, perkalbam",
+					"secondPlural": "perkalbate, perkalbat",
+					"thirdPlural": "perkalba"
+				},
+				"past": {
+					"firstSingular": "perkalbėjau",
+					"secondSingular": "perkalbėjai",
+					"thirdSingular": "perkalbėjo",
+					"firstPlural": "perkalbėjome, perkalbėjom",
+					"secondPlural": "perkalbėjote, perkalbėjot",
+					"thirdPlural": "perkalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "perkalbėdavau",
+					"secondSingular": "perkalbėdavai",
+					"thirdSingular": "perkalbėdavo",
+					"firstPlural": "perkalbėdavome, perkalbėdavom",
+					"secondPlural": "perkalbėdavote, perkalbėdavot",
+					"thirdPlural": "perkalbėdavo"
+				},
+				"future": {
+					"firstSingular": "perkalbėsiu",
+					"secondSingular": "perkalbėsi",
+					"thirdSingular": "perkalbės",
+					"firstPlural": "perkalbėsime, perkalbėsim",
+					"secondPlural": "perkalbėsite, perkalbėsit",
+					"thirdPlural": "perkalbės"
+				},
+				"conditional": {
+					"firstSingular": "perkalbėčiau",
+					"secondSingular": "perkalbėtum, perkalbėtumei",
+					"thirdSingular": "perkalbėtų",
+					"firstPlural": "perkalbėtumėme, perkalbėtumėm, perkalbėtume",
+					"secondPlural": "perkalbėtumėte, perkalbėtumėt",
+					"thirdPlural": "perkalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perkalbėk, perkalbėki",
+					"secondPlural": "perkalbėkite, perkalbėkit",
+					"firstPlural": "perkalbėkime, perkalbėkim"
 				}
 			}
 		}

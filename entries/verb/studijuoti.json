@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "studijúoti",
 	"plain": "studijuoti",
+	"stressedForms": [
+		"studijúoti"
+	],
+	"plainForms": [
+		"studijuoti",
+		"studijuoju",
+		"studijavau",
+		"studijuodavau",
+		"studijuosiu",
+		"studijuočiau",
+		"studijuoji",
+		"studijavai",
+		"studijuodavai",
+		"studijuosi",
+		"studijuotum",
+		"studijuotumei",
+		"studijuoja",
+		"studijavo",
+		"studijuodavo",
+		"studijuos",
+		"studijuotų",
+		"studijuojame",
+		"studijuojam",
+		"studijavome",
+		"studijavom",
+		"studijuodavome",
+		"studijuodavom",
+		"studijuosime",
+		"studijuosim",
+		"studijuotumėme",
+		"studijuotumėm",
+		"studijuotume",
+		"studijuojate",
+		"studijuojat",
+		"studijavote",
+		"studijavot",
+		"studijuodavote",
+		"studijuodavot",
+		"studijuosite",
+		"studijuosit",
+		"studijuotumėte",
+		"studijuotumėt",
+		"studijuok",
+		"studijuoki",
+		"studijuokime",
+		"studijuokim",
+		"studijuokite",
+		"studijuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "studijúok, studijúoki",
 					"secondPlural": "studijúokite, studijúokit",
 					"firstPlural": "studijúokime, studijúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "studijuoju",
+					"secondSingular": "studijuoji",
+					"thirdSingular": "studijuoja",
+					"firstPlural": "studijuojame, studijuojam",
+					"secondPlural": "studijuojate, studijuojat",
+					"thirdPlural": "studijuoja"
+				},
+				"past": {
+					"firstSingular": "studijavau",
+					"secondSingular": "studijavai",
+					"thirdSingular": "studijavo",
+					"firstPlural": "studijavome, studijavom",
+					"secondPlural": "studijavote, studijavot",
+					"thirdPlural": "studijavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "studijuodavau",
+					"secondSingular": "studijuodavai",
+					"thirdSingular": "studijuodavo",
+					"firstPlural": "studijuodavome, studijuodavom",
+					"secondPlural": "studijuodavote, studijuodavot",
+					"thirdPlural": "studijuodavo"
+				},
+				"future": {
+					"firstSingular": "studijuosiu",
+					"secondSingular": "studijuosi",
+					"thirdSingular": "studijuos",
+					"firstPlural": "studijuosime, studijuosim",
+					"secondPlural": "studijuosite, studijuosit",
+					"thirdPlural": "studijuos"
+				},
+				"conditional": {
+					"firstSingular": "studijuočiau",
+					"secondSingular": "studijuotum, studijuotumei",
+					"thirdSingular": "studijuotų",
+					"firstPlural": "studijuotumėme, studijuotumėm, studijuotume",
+					"secondPlural": "studijuotumėte, studijuotumėt",
+					"thirdPlural": "studijuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "studijuok, studijuoki",
+					"secondPlural": "studijuokite, studijuokit",
+					"firstPlural": "studijuokime, studijuokim"
 				}
 			}
 		}

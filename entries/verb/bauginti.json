@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "baũginti",
 	"plain": "bauginti",
+	"stressedForms": [
+		"baũginti"
+	],
+	"plainForms": [
+		"bauginti",
+		"bauginu",
+		"bauginau",
+		"baugindavau",
+		"bauginsiu",
+		"bauginčiau",
+		"baugini",
+		"bauginai",
+		"baugindavai",
+		"bauginsi",
+		"baugintum",
+		"baugintumei",
+		"baugina",
+		"baugino",
+		"baugindavo",
+		"baugins",
+		"baugintų",
+		"bauginame",
+		"bauginam",
+		"bauginome",
+		"bauginom",
+		"baugindavome",
+		"baugindavom",
+		"bauginsime",
+		"bauginsim",
+		"baugintumėme",
+		"baugintumėm",
+		"baugintume",
+		"bauginate",
+		"bauginat",
+		"bauginote",
+		"bauginot",
+		"baugindavote",
+		"baugindavot",
+		"bauginsite",
+		"bauginsit",
+		"baugintumėte",
+		"baugintumėt",
+		"baugink",
+		"bauginki",
+		"bauginkime",
+		"bauginkim",
+		"bauginkite",
+		"bauginkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "baũgink, baũginki",
 					"secondPlural": "baũginkite, baũginkit",
 					"firstPlural": "baũginkime, baũginkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bauginu",
+					"secondSingular": "baugini",
+					"thirdSingular": "baugina",
+					"firstPlural": "bauginame, bauginam",
+					"secondPlural": "bauginate, bauginat",
+					"thirdPlural": "baugina"
+				},
+				"past": {
+					"firstSingular": "bauginau",
+					"secondSingular": "bauginai",
+					"thirdSingular": "baugino",
+					"firstPlural": "bauginome, bauginom",
+					"secondPlural": "bauginote, bauginot",
+					"thirdPlural": "baugino"
+				},
+				"pastFrequent": {
+					"firstSingular": "baugindavau",
+					"secondSingular": "baugindavai",
+					"thirdSingular": "baugindavo",
+					"firstPlural": "baugindavome, baugindavom",
+					"secondPlural": "baugindavote, baugindavot",
+					"thirdPlural": "baugindavo"
+				},
+				"future": {
+					"firstSingular": "bauginsiu",
+					"secondSingular": "bauginsi",
+					"thirdSingular": "baugins",
+					"firstPlural": "bauginsime, bauginsim",
+					"secondPlural": "bauginsite, bauginsit",
+					"thirdPlural": "baugins"
+				},
+				"conditional": {
+					"firstSingular": "bauginčiau",
+					"secondSingular": "baugintum, baugintumei",
+					"thirdSingular": "baugintų",
+					"firstPlural": "baugintumėme, baugintumėm, baugintume",
+					"secondPlural": "baugintumėte, baugintumėt",
+					"thirdPlural": "baugintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "baugink, bauginki",
+					"secondPlural": "bauginkite, bauginkit",
+					"firstPlural": "bauginkime, bauginkim"
 				}
 			}
 		}

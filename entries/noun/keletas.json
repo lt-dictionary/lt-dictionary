@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kẽletas",
 	"plain": "keletas",
+	"stressedForms": [
+		"kẽletas"
+	],
+	"plainForms": [
+		"keletas",
+		"keletai",
+		"keleto",
+		"keletų",
+		"keletui",
+		"keletams",
+		"keletą",
+		"keletus",
+		"keletu",
+		"keletais",
+		"kelete",
+		"keletuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kẽletais",
 					"locative": "kẽletuose",
 					"vocative": "kẽletai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "keletas",
+					"genitive": "keleto",
+					"dative": "keletui",
+					"accusative": "keletą",
+					"instrumental": "keletu",
+					"locative": "kelete",
+					"vocative": "kelete"
+				},
+				"plural": {
+					"nominative": "keletai",
+					"genitive": "keletų",
+					"dative": "keletams",
+					"accusative": "keletus",
+					"instrumental": "keletais",
+					"locative": "keletuose",
+					"vocative": "keletai"
 				}
 			}
 		}

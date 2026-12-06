@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ráuti",
 	"plain": "rauti",
+	"stressedForms": [
+		"ráuti"
+	],
+	"plainForms": [
+		"rauti",
+		"raunu",
+		"roviau",
+		"raudavau",
+		"rausiu",
+		"raučiau",
+		"rauni",
+		"rovei",
+		"raudavai",
+		"rausi",
+		"rautum",
+		"rautumei",
+		"rauna",
+		"rovė",
+		"raudavo",
+		"raus",
+		"rautų",
+		"rauname",
+		"raunam",
+		"rovėme",
+		"rovėm",
+		"raudavome",
+		"raudavom",
+		"rausime",
+		"rausim",
+		"rautumėme",
+		"rautumėm",
+		"rautume",
+		"raunate",
+		"raunat",
+		"rovėte",
+		"rovėt",
+		"raudavote",
+		"raudavot",
+		"rausite",
+		"rausit",
+		"rautumėte",
+		"rautumėt",
+		"rauk",
+		"rauki",
+		"raukime",
+		"raukim",
+		"raukite",
+		"raukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ráuk, ráuki",
 					"secondPlural": "ráukite, ráukit",
 					"firstPlural": "ráukime, ráukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "raunu",
+					"secondSingular": "rauni",
+					"thirdSingular": "rauna",
+					"firstPlural": "rauname, raunam",
+					"secondPlural": "raunate, raunat",
+					"thirdPlural": "rauna"
+				},
+				"past": {
+					"firstSingular": "roviau",
+					"secondSingular": "rovei",
+					"thirdSingular": "rovė",
+					"firstPlural": "rovėme, rovėm",
+					"secondPlural": "rovėte, rovėt",
+					"thirdPlural": "rovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "raudavau",
+					"secondSingular": "raudavai",
+					"thirdSingular": "raudavo",
+					"firstPlural": "raudavome, raudavom",
+					"secondPlural": "raudavote, raudavot",
+					"thirdPlural": "raudavo"
+				},
+				"future": {
+					"firstSingular": "rausiu",
+					"secondSingular": "rausi",
+					"thirdSingular": "raus",
+					"firstPlural": "rausime, rausim",
+					"secondPlural": "rausite, rausit",
+					"thirdPlural": "raus"
+				},
+				"conditional": {
+					"firstSingular": "raučiau",
+					"secondSingular": "rautum, rautumei",
+					"thirdSingular": "rautų",
+					"firstPlural": "rautumėme, rautumėm, rautume",
+					"secondPlural": "rautumėte, rautumėt",
+					"thirdPlural": "rautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rauk, rauki",
+					"secondPlural": "raukite, raukit",
+					"firstPlural": "raukime, raukim"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mùšti",
 	"plain": "mušti",
+	"stressedForms": [
+		"mùšti"
+	],
+	"plainForms": [
+		"mušti",
+		"mušu",
+		"mušiau",
+		"mušdavau",
+		"mušiu",
+		"muščiau",
+		"muši",
+		"mušei",
+		"mušdavai",
+		"muštum",
+		"muštumei",
+		"muša",
+		"mušė",
+		"mušdavo",
+		"muš",
+		"muštų",
+		"mušame",
+		"mušam",
+		"mušėme",
+		"mušėm",
+		"mušdavome",
+		"mušdavom",
+		"mušime",
+		"mušim",
+		"muštumėme",
+		"muštumėm",
+		"muštume",
+		"mušate",
+		"mušat",
+		"mušėte",
+		"mušėt",
+		"mušdavote",
+		"mušdavot",
+		"mušite",
+		"mušit",
+		"muštumėte",
+		"muštumėt",
+		"mušk",
+		"muški",
+		"muškime",
+		"muškim",
+		"muškite",
+		"muškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mùšk, mùški",
 					"secondPlural": "mùškite, mùškit",
 					"firstPlural": "mùškime, mùškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mušu",
+					"secondSingular": "muši",
+					"thirdSingular": "muša",
+					"firstPlural": "mušame, mušam",
+					"secondPlural": "mušate, mušat",
+					"thirdPlural": "muša"
+				},
+				"past": {
+					"firstSingular": "mušiau",
+					"secondSingular": "mušei",
+					"thirdSingular": "mušė",
+					"firstPlural": "mušėme, mušėm",
+					"secondPlural": "mušėte, mušėt",
+					"thirdPlural": "mušė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mušdavau",
+					"secondSingular": "mušdavai",
+					"thirdSingular": "mušdavo",
+					"firstPlural": "mušdavome, mušdavom",
+					"secondPlural": "mušdavote, mušdavot",
+					"thirdPlural": "mušdavo"
+				},
+				"future": {
+					"firstSingular": "mušiu",
+					"secondSingular": "muši",
+					"thirdSingular": "muš",
+					"firstPlural": "mušime, mušim",
+					"secondPlural": "mušite, mušit",
+					"thirdPlural": "muš"
+				},
+				"conditional": {
+					"firstSingular": "muščiau",
+					"secondSingular": "muštum, muštumei",
+					"thirdSingular": "muštų",
+					"firstPlural": "muštumėme, muštumėm, muštume",
+					"secondPlural": "muštumėte, muštumėt",
+					"thirdPlural": "muštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mušk, muški",
+					"secondPlural": "muškite, muškit",
+					"firstPlural": "muškime, muškim"
 				}
 			}
 		}

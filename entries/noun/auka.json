@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "aukà",
 	"plain": "auka",
+	"stressedForms": [
+		"aukà"
+	],
+	"plainForms": [
+		"auka",
+		"aukos",
+		"aukų",
+		"aukai",
+		"aukoms",
+		"auką",
+		"aukas",
+		"aukomis",
+		"aukoje",
+		"aukose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "aukomìs",
 					"locative": "aukosè",
 					"vocative": "aũkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "auka",
+					"genitive": "aukos",
+					"dative": "aukai",
+					"accusative": "auką",
+					"instrumental": "auka",
+					"locative": "aukoje",
+					"vocative": "auka"
+				},
+				"plural": {
+					"nominative": "aukos",
+					"genitive": "aukų",
+					"dative": "aukoms",
+					"accusative": "aukas",
+					"instrumental": "aukomis",
+					"locative": "aukose",
+					"vocative": "aukos"
 				}
 			}
 		}

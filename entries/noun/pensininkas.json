@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "peñsininkas",
 	"plain": "pensininkas",
+	"stressedForms": [
+		"peñsininkas"
+	],
+	"plainForms": [
+		"pensininkas",
+		"pensininkai",
+		"pensininko",
+		"pensininkų",
+		"pensininkui",
+		"pensininkams",
+		"pensininką",
+		"pensininkus",
+		"pensininku",
+		"pensininkais",
+		"pensininke",
+		"pensininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "peñsininkais",
 					"locative": "peñsininkuose",
 					"vocative": "peñsininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pensininkas",
+					"genitive": "pensininko",
+					"dative": "pensininkui",
+					"accusative": "pensininką",
+					"instrumental": "pensininku",
+					"locative": "pensininke",
+					"vocative": "pensininke"
+				},
+				"plural": {
+					"nominative": "pensininkai",
+					"genitive": "pensininkų",
+					"dative": "pensininkams",
+					"accusative": "pensininkus",
+					"instrumental": "pensininkais",
+					"locative": "pensininkuose",
+					"vocative": "pensininkai"
 				}
 			}
 		}

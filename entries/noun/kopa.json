@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kopà",
 	"plain": "kopa",
+	"stressedForms": [
+		"kopà"
+	],
+	"plainForms": [
+		"kopa",
+		"kopos",
+		"kopų",
+		"kopai",
+		"kopoms",
+		"kopą",
+		"kopas",
+		"kopomis",
+		"kopoje",
+		"kopose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kopomìs",
 					"locative": "koposè",
 					"vocative": "kõpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kopa",
+					"genitive": "kopos",
+					"dative": "kopai",
+					"accusative": "kopą",
+					"instrumental": "kopa",
+					"locative": "kopoje",
+					"vocative": "kopa"
+				},
+				"plural": {
+					"nominative": "kopos",
+					"genitive": "kopų",
+					"dative": "kopoms",
+					"accusative": "kopas",
+					"instrumental": "kopomis",
+					"locative": "kopose",
+					"vocative": "kopos"
 				}
 			}
 		}

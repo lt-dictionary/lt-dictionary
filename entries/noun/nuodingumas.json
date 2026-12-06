@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nuodingùmas",
 	"plain": "nuodingumas",
+	"stressedForms": [
+		"nuodingùmas"
+	],
+	"plainForms": [
+		"nuodingumas",
+		"nuodingumai",
+		"nuodingumo",
+		"nuodingumų",
+		"nuodingumui",
+		"nuodingumams",
+		"nuodingumą",
+		"nuodingumus",
+		"nuodingumu",
+		"nuodingumais",
+		"nuodingume",
+		"nuodingumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nuodingùmais",
 					"locative": "nuodingùmuose",
 					"vocative": "nuodingùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nuodingumas",
+					"genitive": "nuodingumo",
+					"dative": "nuodingumui",
+					"accusative": "nuodingumą",
+					"instrumental": "nuodingumu",
+					"locative": "nuodingume",
+					"vocative": "nuodingume"
+				},
+				"plural": {
+					"nominative": "nuodingumai",
+					"genitive": "nuodingumų",
+					"dative": "nuodingumams",
+					"accusative": "nuodingumus",
+					"instrumental": "nuodingumais",
+					"locative": "nuodingumuose",
+					"vocative": "nuodingumai"
 				}
 			}
 		}

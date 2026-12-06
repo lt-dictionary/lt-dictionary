@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mìtas",
 	"plain": "mitas",
+	"stressedForms": [
+		"mìtas"
+	],
+	"plainForms": [
+		"mitas",
+		"mitai",
+		"mito",
+		"mitų",
+		"mitui",
+		"mitams",
+		"mitą",
+		"mitus",
+		"mitu",
+		"mitais",
+		"mite",
+		"mituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mìtais",
 					"locative": "mìtuose",
 					"vocative": "mìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mitas",
+					"genitive": "mito",
+					"dative": "mitui",
+					"accusative": "mitą",
+					"instrumental": "mitu",
+					"locative": "mite",
+					"vocative": "mite"
+				},
+				"plural": {
+					"nominative": "mitai",
+					"genitive": "mitų",
+					"dative": "mitams",
+					"accusative": "mitus",
+					"instrumental": "mitais",
+					"locative": "mituose",
+					"vocative": "mitai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kramtýti",
 	"plain": "kramtyti",
+	"stressedForms": [
+		"kramtýti"
+	],
+	"plainForms": [
+		"kramtyti",
+		"kramtau",
+		"kramčiau",
+		"kramtydavau",
+		"kramtysiu",
+		"kramtyčiau",
+		"kramtai",
+		"kramtei",
+		"kramtydavai",
+		"kramtysi",
+		"kramtytum",
+		"kramtytumei",
+		"kramto",
+		"kramtė",
+		"kramtydavo",
+		"kramtys",
+		"kramtytų",
+		"kramtome",
+		"kramtom",
+		"kramtėme",
+		"kramtėm",
+		"kramtydavome",
+		"kramtydavom",
+		"kramtysime",
+		"kramtysim",
+		"kramtytumėme",
+		"kramtytumėm",
+		"kramtytume",
+		"kramtote",
+		"kramtot",
+		"kramtėte",
+		"kramtėt",
+		"kramtydavote",
+		"kramtydavot",
+		"kramtysite",
+		"kramtysit",
+		"kramtytumėte",
+		"kramtytumėt",
+		"kramtyk",
+		"kramtyki",
+		"kramtykime",
+		"kramtykim",
+		"kramtykite",
+		"kramtykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kramtýk, kramtýki",
 					"secondPlural": "kramtýkite, kramtýkit",
 					"firstPlural": "kramtýkime, kramtýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kramtau",
+					"secondSingular": "kramtai",
+					"thirdSingular": "kramto",
+					"firstPlural": "kramtome, kramtom",
+					"secondPlural": "kramtote, kramtot",
+					"thirdPlural": "kramto"
+				},
+				"past": {
+					"firstSingular": "kramčiau",
+					"secondSingular": "kramtei",
+					"thirdSingular": "kramtė",
+					"firstPlural": "kramtėme, kramtėm",
+					"secondPlural": "kramtėte, kramtėt",
+					"thirdPlural": "kramtė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kramtydavau",
+					"secondSingular": "kramtydavai",
+					"thirdSingular": "kramtydavo",
+					"firstPlural": "kramtydavome, kramtydavom",
+					"secondPlural": "kramtydavote, kramtydavot",
+					"thirdPlural": "kramtydavo"
+				},
+				"future": {
+					"firstSingular": "kramtysiu",
+					"secondSingular": "kramtysi",
+					"thirdSingular": "kramtys",
+					"firstPlural": "kramtysime, kramtysim",
+					"secondPlural": "kramtysite, kramtysit",
+					"thirdPlural": "kramtys"
+				},
+				"conditional": {
+					"firstSingular": "kramtyčiau",
+					"secondSingular": "kramtytum, kramtytumei",
+					"thirdSingular": "kramtytų",
+					"firstPlural": "kramtytumėme, kramtytumėm, kramtytume",
+					"secondPlural": "kramtytumėte, kramtytumėt",
+					"thirdPlural": "kramtytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kramtyk, kramtyki",
+					"secondPlural": "kramtykite, kramtykit",
+					"firstPlural": "kramtykime, kramtykim"
 				}
 			}
 		}

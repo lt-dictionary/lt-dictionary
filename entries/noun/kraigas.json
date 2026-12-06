@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kraĩgas",
 	"plain": "kraigas",
+	"stressedForms": [
+		"kraĩgas"
+	],
+	"plainForms": [
+		"kraigas",
+		"kraigai",
+		"kraigo",
+		"kraigų",
+		"kraigui",
+		"kraigams",
+		"kraigą",
+		"kraigus",
+		"kraigu",
+		"kraigais",
+		"kraige",
+		"kraiguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kraigaĩs",
 					"locative": "kraiguosè",
 					"vocative": "kraigaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kraigas",
+					"genitive": "kraigo",
+					"dative": "kraigui",
+					"accusative": "kraigą",
+					"instrumental": "kraigu",
+					"locative": "kraige",
+					"vocative": "kraige"
+				},
+				"plural": {
+					"nominative": "kraigai",
+					"genitive": "kraigų",
+					"dative": "kraigams",
+					"accusative": "kraigus",
+					"instrumental": "kraigais",
+					"locative": "kraiguose",
+					"vocative": "kraigai"
 				}
 			}
 		}

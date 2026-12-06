@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "lietùviškas",
 	"plain": "lietuviškas",
+	"stressedForms": [
+		"lietùviškas"
+	],
+	"plainForms": [
+		"lietuviškas",
+		"lietuviški",
+		"lietuviška",
+		"lietuviškos",
+		"lietuviško",
+		"lietuviškų",
+		"lietuviškam",
+		"lietuviškiems",
+		"lietuviškai",
+		"lietuviškoms",
+		"lietuvišką",
+		"lietuviškus",
+		"lietuvišku",
+		"lietuviškais",
+		"lietuviškomis",
+		"lietuviškame",
+		"lietuviškuose",
+		"lietuviškoje",
+		"lietuviškose",
+		"lietuviškasis",
+		"lietuviškieji",
+		"lietuviškoji",
+		"lietuviškosios",
+		"lietuviškojo",
+		"lietuviškųjų",
+		"lietuviškajam",
+		"lietuviškiesiems",
+		"lietuviškajai",
+		"lietuviškosioms",
+		"lietuviškąjį",
+		"lietuviškuosius",
+		"lietuviškąją",
+		"lietuviškąsias",
+		"lietuviškuoju",
+		"lietuviškaisiais",
+		"lietuviškąja",
+		"lietuviškosiomis",
+		"lietuviškajame",
+		"lietuviškuosiuose",
+		"lietuviškojoje",
+		"lietuviškosiose",
+		"lietuviškesnis",
+		"lietuviškesni",
+		"lietuviškesnė",
+		"lietuviškesnės",
+		"lietuviškesnio",
+		"lietuviškesnių",
+		"lietuviškesniam",
+		"lietuviškesniems",
+		"lietuviškesnei",
+		"lietuviškesnėms",
+		"lietuviškesnį",
+		"lietuviškesnius",
+		"lietuviškesnę",
+		"lietuviškesnes",
+		"lietuviškesniu",
+		"lietuviškesniais",
+		"lietuviškesne",
+		"lietuviškesnėmis",
+		"lietuviškesniame",
+		"lietuviškesniuose",
+		"lietuviškesnėje",
+		"lietuviškesnėse",
+		"lietuviškiausias",
+		"lietuviškiausi",
+		"lietuviškiausia",
+		"lietuviškiausios",
+		"lietuviškiausio",
+		"lietuviškiausių",
+		"lietuviškiausiam",
+		"lietuviškiausiems",
+		"lietuviškiausiai",
+		"lietuviškiausioms",
+		"lietuviškiausią",
+		"lietuviškiausius",
+		"lietuviškiausiu",
+		"lietuviškiausiais",
+		"lietuviškiausiomis",
+		"lietuviškiausiame",
+		"lietuviškiausiuose",
+		"lietuviškiausioje",
+		"lietuviškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "lietuviškiáusiomis",
 					"locative": "lietuviškiáusiose",
 					"vocative": "lietuviškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lietuviškas",
+					"genitive": "lietuviško",
+					"dative": "lietuviškam",
+					"accusative": "lietuvišką",
+					"instrumental": "lietuvišku",
+					"locative": "lietuviškame",
+					"vocative": "lietuviškas"
+				},
+				"masculine.plural": {
+					"nominative": "lietuviški",
+					"genitive": "lietuviškų",
+					"dative": "lietuviškiems",
+					"accusative": "lietuviškus",
+					"instrumental": "lietuviškais",
+					"locative": "lietuviškuose",
+					"vocative": "lietuviški"
+				},
+				"feminine.singular": {
+					"nominative": "lietuviška",
+					"genitive": "lietuviškos",
+					"dative": "lietuviškai",
+					"accusative": "lietuvišką",
+					"instrumental": "lietuviška",
+					"locative": "lietuviškoje",
+					"vocative": "lietuviška"
+				},
+				"feminine.plural": {
+					"nominative": "lietuviškos",
+					"genitive": "lietuviškų",
+					"dative": "lietuviškoms",
+					"accusative": "lietuviškas",
+					"instrumental": "lietuviškomis",
+					"locative": "lietuviškose",
+					"vocative": "lietuviškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lietuviškasis",
+					"genitive": "lietuviškojo",
+					"dative": "lietuviškajam",
+					"accusative": "lietuviškąjį",
+					"instrumental": "lietuviškuoju",
+					"locative": "lietuviškajame",
+					"vocative": "lietuviškasis"
+				},
+				"masculine.plural": {
+					"nominative": "lietuviškieji",
+					"genitive": "lietuviškųjų",
+					"dative": "lietuviškiesiems",
+					"accusative": "lietuviškuosius",
+					"instrumental": "lietuviškaisiais",
+					"locative": "lietuviškuosiuose",
+					"vocative": "lietuviškieji"
+				},
+				"feminine.singular": {
+					"nominative": "lietuviškoji",
+					"genitive": "lietuviškosios",
+					"dative": "lietuviškajai",
+					"accusative": "lietuviškąją",
+					"instrumental": "lietuviškąja",
+					"locative": "lietuviškojoje",
+					"vocative": "lietuviškoji"
+				},
+				"feminine.plural": {
+					"nominative": "lietuviškosios",
+					"genitive": "lietuviškųjų",
+					"dative": "lietuviškosioms",
+					"accusative": "lietuviškąsias",
+					"instrumental": "lietuviškosiomis",
+					"locative": "lietuviškosiose",
+					"vocative": "lietuviškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lietuviškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lietuviškesnis",
+					"genitive": "lietuviškesnio",
+					"dative": "lietuviškesniam",
+					"accusative": "lietuviškesnį",
+					"instrumental": "lietuviškesniu",
+					"locative": "lietuviškesniame",
+					"vocative": "lietuviškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lietuviškesni",
+					"genitive": "lietuviškesnių",
+					"dative": "lietuviškesniems",
+					"accusative": "lietuviškesnius",
+					"instrumental": "lietuviškesniais",
+					"locative": "lietuviškesniuose",
+					"vocative": "lietuviškesni"
+				},
+				"feminine.singular": {
+					"nominative": "lietuviškesnė",
+					"genitive": "lietuviškesnės",
+					"dative": "lietuviškesnei",
+					"accusative": "lietuviškesnę",
+					"instrumental": "lietuviškesne",
+					"locative": "lietuviškesnėje",
+					"vocative": "lietuviškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lietuviškesnės",
+					"genitive": "lietuviškesnių",
+					"dative": "lietuviškesnėms",
+					"accusative": "lietuviškesnes",
+					"instrumental": "lietuviškesnėmis",
+					"locative": "lietuviškesnėse",
+					"vocative": "lietuviškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lietuviškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lietuviškiausias",
+					"genitive": "lietuviškiausio",
+					"dative": "lietuviškiausiam",
+					"accusative": "lietuviškiausią",
+					"instrumental": "lietuviškiausiu",
+					"locative": "lietuviškiausiame",
+					"vocative": "lietuviškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "lietuviškiausi",
+					"genitive": "lietuviškiausių",
+					"dative": "lietuviškiausiems",
+					"accusative": "lietuviškiausius",
+					"instrumental": "lietuviškiausiais",
+					"locative": "lietuviškiausiuose",
+					"vocative": "lietuviškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "lietuviškiausia",
+					"genitive": "lietuviškiausios",
+					"dative": "lietuviškiausiai",
+					"accusative": "lietuviškiausią",
+					"instrumental": "lietuviškiausia",
+					"locative": "lietuviškiausioje",
+					"vocative": "lietuviškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "lietuviškiausios",
+					"genitive": "lietuviškiausių",
+					"dative": "lietuviškiausioms",
+					"accusative": "lietuviškiausias",
+					"instrumental": "lietuviškiausiomis",
+					"locative": "lietuviškiausiose",
+					"vocative": "lietuviškiausios"
 				}
 			}
 		}

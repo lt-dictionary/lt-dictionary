@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "enérgija",
 	"plain": "energija",
+	"stressedForms": [
+		"enérgija"
+	],
+	"plainForms": [
+		"energija",
+		"energijos",
+		"energijų",
+		"energijai",
+		"energijoms",
+		"energiją",
+		"energijas",
+		"energijomis",
+		"energijoje",
+		"energijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "enérgijomis",
 					"locative": "enérgijose",
 					"vocative": "enérgijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "energija",
+					"genitive": "energijos",
+					"dative": "energijai",
+					"accusative": "energiją",
+					"instrumental": "energija",
+					"locative": "energijoje",
+					"vocative": "energija"
+				},
+				"plural": {
+					"nominative": "energijos",
+					"genitive": "energijų",
+					"dative": "energijoms",
+					"accusative": "energijas",
+					"instrumental": "energijomis",
+					"locative": "energijose",
+					"vocative": "energijos"
 				}
 			}
 		}

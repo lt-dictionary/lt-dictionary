@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áuklas",
 	"plain": "auklas",
+	"stressedForms": [
+		"áuklas"
+	],
+	"plainForms": [
+		"auklas",
+		"auklai",
+		"auklo",
+		"auklų",
+		"auklui",
+		"auklams",
+		"auklą",
+		"auklus",
+		"auklu",
+		"auklais",
+		"aukle",
+		"aukluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "auklaĩs",
 					"locative": "aukluosè",
 					"vocative": "auklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "auklas",
+					"genitive": "auklo",
+					"dative": "auklui",
+					"accusative": "auklą",
+					"instrumental": "auklu",
+					"locative": "aukle",
+					"vocative": "aukle"
+				},
+				"plural": {
+					"nominative": "auklai",
+					"genitive": "auklų",
+					"dative": "auklams",
+					"accusative": "auklus",
+					"instrumental": "auklais",
+					"locative": "aukluose",
+					"vocative": "auklai"
 				}
 			}
 		}

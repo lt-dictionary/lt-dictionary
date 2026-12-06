@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mokė́ti",
 	"plain": "mokėti",
+	"stressedForms": [
+		"mokė́ti"
+	],
+	"plainForms": [
+		"mokėti",
+		"moku",
+		"mokėjau",
+		"mokėdavau",
+		"mokėsiu",
+		"mokėčiau",
+		"moki",
+		"mokėjai",
+		"mokėdavai",
+		"mokėsi",
+		"mokėtum",
+		"mokėtumei",
+		"moka",
+		"mokėjo",
+		"mokėdavo",
+		"mokės",
+		"mokėtų",
+		"mokame",
+		"mokam",
+		"mokėjome",
+		"mokėjom",
+		"mokėdavome",
+		"mokėdavom",
+		"mokėsime",
+		"mokėsim",
+		"mokėtumėme",
+		"mokėtumėm",
+		"mokėtume",
+		"mokate",
+		"mokat",
+		"mokėjote",
+		"mokėjot",
+		"mokėdavote",
+		"mokėdavot",
+		"mokėsite",
+		"mokėsit",
+		"mokėtumėte",
+		"mokėtumėt",
+		"mokėk",
+		"mokėki",
+		"mokėkime",
+		"mokėkim",
+		"mokėkite",
+		"mokėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mokė́k, mokė́ki",
 					"secondPlural": "mokė́kite, mokė́kit",
 					"firstPlural": "mokė́kime, mokė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "moku",
+					"secondSingular": "moki",
+					"thirdSingular": "moka",
+					"firstPlural": "mokame, mokam",
+					"secondPlural": "mokate, mokat",
+					"thirdPlural": "moka"
+				},
+				"past": {
+					"firstSingular": "mokėjau",
+					"secondSingular": "mokėjai",
+					"thirdSingular": "mokėjo",
+					"firstPlural": "mokėjome, mokėjom",
+					"secondPlural": "mokėjote, mokėjot",
+					"thirdPlural": "mokėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mokėdavau",
+					"secondSingular": "mokėdavai",
+					"thirdSingular": "mokėdavo",
+					"firstPlural": "mokėdavome, mokėdavom",
+					"secondPlural": "mokėdavote, mokėdavot",
+					"thirdPlural": "mokėdavo"
+				},
+				"future": {
+					"firstSingular": "mokėsiu",
+					"secondSingular": "mokėsi",
+					"thirdSingular": "mokės",
+					"firstPlural": "mokėsime, mokėsim",
+					"secondPlural": "mokėsite, mokėsit",
+					"thirdPlural": "mokės"
+				},
+				"conditional": {
+					"firstSingular": "mokėčiau",
+					"secondSingular": "mokėtum, mokėtumei",
+					"thirdSingular": "mokėtų",
+					"firstPlural": "mokėtumėme, mokėtumėm, mokėtume",
+					"secondPlural": "mokėtumėte, mokėtumėt",
+					"thirdPlural": "mokėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mokėk, mokėki",
+					"secondPlural": "mokėkite, mokėkit",
+					"firstPlural": "mokėkime, mokėkim"
 				}
 			}
 		}

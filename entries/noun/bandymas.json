@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bañdymas",
 	"plain": "bandymas",
+	"stressedForms": [
+		"bañdymas"
+	],
+	"plainForms": [
+		"bandymas",
+		"bandymai",
+		"bandymo",
+		"bandymų",
+		"bandymui",
+		"bandymams",
+		"bandymą",
+		"bandymus",
+		"bandymu",
+		"bandymais",
+		"bandyme",
+		"bandymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bañdymais",
 					"locative": "bañdymuose",
 					"vocative": "bañdymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bandymas",
+					"genitive": "bandymo",
+					"dative": "bandymui",
+					"accusative": "bandymą",
+					"instrumental": "bandymu",
+					"locative": "bandyme",
+					"vocative": "bandyme"
+				},
+				"plural": {
+					"nominative": "bandymai",
+					"genitive": "bandymų",
+					"dative": "bandymams",
+					"accusative": "bandymus",
+					"instrumental": "bandymais",
+					"locative": "bandymuose",
+					"vocative": "bandymai"
 				}
 			}
 		}

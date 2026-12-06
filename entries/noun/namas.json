@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nãmas",
 	"plain": "namas",
+	"stressedForms": [
+		"nãmas"
+	],
+	"plainForms": [
+		"namas",
+		"namai",
+		"namo",
+		"namų",
+		"namui",
+		"namams",
+		"namą",
+		"namus",
+		"namu",
+		"namais",
+		"name",
+		"namuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "namaĩs",
 					"locative": "namuosè",
 					"vocative": "namaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "namas",
+					"genitive": "namo",
+					"dative": "namui",
+					"accusative": "namą",
+					"instrumental": "namu",
+					"locative": "name",
+					"vocative": "name"
+				},
+				"plural": {
+					"nominative": "namai",
+					"genitive": "namų",
+					"dative": "namams",
+					"accusative": "namus",
+					"instrumental": "namais",
+					"locative": "namuose",
+					"vocative": "namai"
 				}
 			}
 		}

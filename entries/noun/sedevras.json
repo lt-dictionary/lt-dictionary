@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šedèvras",
 	"plain": "šedevras",
+	"stressedForms": [
+		"šedèvras"
+	],
+	"plainForms": [
+		"šedevras",
+		"šedevrai",
+		"šedevro",
+		"šedevrų",
+		"šedevrui",
+		"šedevrams",
+		"šedevrą",
+		"šedevrus",
+		"šedevru",
+		"šedevrais",
+		"šedevre",
+		"šedevruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šedèvrais",
 					"locative": "šedèvruose",
 					"vocative": "šedèvrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šedevras",
+					"genitive": "šedevro",
+					"dative": "šedevrui",
+					"accusative": "šedevrą",
+					"instrumental": "šedevru",
+					"locative": "šedevre",
+					"vocative": "šedevre"
+				},
+				"plural": {
+					"nominative": "šedevrai",
+					"genitive": "šedevrų",
+					"dative": "šedevrams",
+					"accusative": "šedevrus",
+					"instrumental": "šedevrais",
+					"locative": "šedevruose",
+					"vocative": "šedevrai"
 				}
 			}
 		}

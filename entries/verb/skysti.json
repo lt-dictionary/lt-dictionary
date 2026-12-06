@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "skýsti",
 	"plain": "skysti",
+	"stressedForms": [
+		"skýsti"
+	],
+	"plainForms": [
+		"skysti",
+		"skystu",
+		"skydau",
+		"skysdavau",
+		"skysiu",
+		"skysčiau",
+		"skydai",
+		"skysdavai",
+		"skysi",
+		"skystum",
+		"skystumei",
+		"skysta",
+		"skydo",
+		"skysdavo",
+		"skys",
+		"skystų",
+		"skystame",
+		"skystam",
+		"skydome",
+		"skydom",
+		"skysdavome",
+		"skysdavom",
+		"skysime",
+		"skysim",
+		"skystumėme",
+		"skystumėm",
+		"skystume",
+		"skystate",
+		"skystat",
+		"skydote",
+		"skydot",
+		"skysdavote",
+		"skysdavot",
+		"skysite",
+		"skysit",
+		"skystumėte",
+		"skystumėt",
+		"skysk",
+		"skyski",
+		"skyskime",
+		"skyskim",
+		"skyskite",
+		"skyskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "skýsk, skýski",
 					"secondPlural": "skýskite, skýskit",
 					"firstPlural": "skýskime, skýskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skystu",
+					"secondSingular": "skysti",
+					"thirdSingular": "skysta",
+					"firstPlural": "skystame, skystam",
+					"secondPlural": "skystate, skystat",
+					"thirdPlural": "skysta"
+				},
+				"past": {
+					"firstSingular": "skydau",
+					"secondSingular": "skydai",
+					"thirdSingular": "skydo",
+					"firstPlural": "skydome, skydom",
+					"secondPlural": "skydote, skydot",
+					"thirdPlural": "skydo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skysdavau",
+					"secondSingular": "skysdavai",
+					"thirdSingular": "skysdavo",
+					"firstPlural": "skysdavome, skysdavom",
+					"secondPlural": "skysdavote, skysdavot",
+					"thirdPlural": "skysdavo"
+				},
+				"future": {
+					"firstSingular": "skysiu",
+					"secondSingular": "skysi",
+					"thirdSingular": "skys",
+					"firstPlural": "skysime, skysim",
+					"secondPlural": "skysite, skysit",
+					"thirdPlural": "skys"
+				},
+				"conditional": {
+					"firstSingular": "skysčiau",
+					"secondSingular": "skystum, skystumei",
+					"thirdSingular": "skystų",
+					"firstPlural": "skystumėme, skystumėm, skystume",
+					"secondPlural": "skystumėte, skystumėt",
+					"thirdPlural": "skystų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skysk, skyski",
+					"secondPlural": "skyskite, skyskit",
+					"firstPlural": "skyskime, skyskim"
 				}
 			}
 		}

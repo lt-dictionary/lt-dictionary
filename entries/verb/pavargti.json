@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pavar̃gti",
 	"plain": "pavargti",
+	"stressedForms": [
+		"pavar̃gti"
+	],
+	"plainForms": [
+		"pavargti",
+		"pavargstu",
+		"pavargau",
+		"pavargdavau",
+		"pavargsiu",
+		"pavargčiau",
+		"pavargsti",
+		"pavargai",
+		"pavargdavai",
+		"pavargsi",
+		"pavargtum",
+		"pavargtumei",
+		"pavargsta",
+		"pavargo",
+		"pavargdavo",
+		"pavargs",
+		"pavargtų",
+		"pavargstame",
+		"pavargstam",
+		"pavargome",
+		"pavargom",
+		"pavargdavome",
+		"pavargdavom",
+		"pavargsime",
+		"pavargsim",
+		"pavargtumėme",
+		"pavargtumėm",
+		"pavargtume",
+		"pavargstate",
+		"pavargstat",
+		"pavargote",
+		"pavargot",
+		"pavargdavote",
+		"pavargdavot",
+		"pavargsite",
+		"pavargsit",
+		"pavargtumėte",
+		"pavargtumėt",
+		"pavark",
+		"pavarki",
+		"pavarkime",
+		"pavarkim",
+		"pavarkite",
+		"pavarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pavar̃k, pavar̃ki",
 					"secondPlural": "pavar̃kite, pavar̃kit",
 					"firstPlural": "pavar̃kime, pavar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pavargstu",
+					"secondSingular": "pavargsti",
+					"thirdSingular": "pavargsta",
+					"firstPlural": "pavargstame, pavargstam",
+					"secondPlural": "pavargstate, pavargstat",
+					"thirdPlural": "pavargsta"
+				},
+				"past": {
+					"firstSingular": "pavargau",
+					"secondSingular": "pavargai",
+					"thirdSingular": "pavargo",
+					"firstPlural": "pavargome, pavargom",
+					"secondPlural": "pavargote, pavargot",
+					"thirdPlural": "pavargo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pavargdavau",
+					"secondSingular": "pavargdavai",
+					"thirdSingular": "pavargdavo",
+					"firstPlural": "pavargdavome, pavargdavom",
+					"secondPlural": "pavargdavote, pavargdavot",
+					"thirdPlural": "pavargdavo"
+				},
+				"future": {
+					"firstSingular": "pavargsiu",
+					"secondSingular": "pavargsi",
+					"thirdSingular": "pavargs",
+					"firstPlural": "pavargsime, pavargsim",
+					"secondPlural": "pavargsite, pavargsit",
+					"thirdPlural": "pavargs"
+				},
+				"conditional": {
+					"firstSingular": "pavargčiau",
+					"secondSingular": "pavargtum, pavargtumei",
+					"thirdSingular": "pavargtų",
+					"firstPlural": "pavargtumėme, pavargtumėm, pavargtume",
+					"secondPlural": "pavargtumėte, pavargtumėt",
+					"thirdPlural": "pavargtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pavark, pavarki",
+					"secondPlural": "pavarkite, pavarkit",
+					"firstPlural": "pavarkime, pavarkim"
 				}
 			}
 		}

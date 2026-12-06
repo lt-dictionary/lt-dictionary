@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "samdýti",
 	"plain": "samdyti",
+	"stressedForms": [
+		"samdýti"
+	],
+	"plainForms": [
+		"samdyti",
+		"samdau",
+		"samdžiau",
+		"samdydavau",
+		"samdysiu",
+		"samdyčiau",
+		"samdai",
+		"samdei",
+		"samdydavai",
+		"samdysi",
+		"samdytum",
+		"samdytumei",
+		"samdo",
+		"samdė",
+		"samdydavo",
+		"samdys",
+		"samdytų",
+		"samdome",
+		"samdom",
+		"samdėme",
+		"samdėm",
+		"samdydavome",
+		"samdydavom",
+		"samdysime",
+		"samdysim",
+		"samdytumėme",
+		"samdytumėm",
+		"samdytume",
+		"samdote",
+		"samdot",
+		"samdėte",
+		"samdėt",
+		"samdydavote",
+		"samdydavot",
+		"samdysite",
+		"samdysit",
+		"samdytumėte",
+		"samdytumėt",
+		"samdyk",
+		"samdyki",
+		"samdykime",
+		"samdykim",
+		"samdykite",
+		"samdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "samdýk, samdýki",
 					"secondPlural": "samdýkite, samdýkit",
 					"firstPlural": "samdýkime, samdýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "samdau",
+					"secondSingular": "samdai",
+					"thirdSingular": "samdo",
+					"firstPlural": "samdome, samdom",
+					"secondPlural": "samdote, samdot",
+					"thirdPlural": "samdo"
+				},
+				"past": {
+					"firstSingular": "samdžiau",
+					"secondSingular": "samdei",
+					"thirdSingular": "samdė",
+					"firstPlural": "samdėme, samdėm",
+					"secondPlural": "samdėte, samdėt",
+					"thirdPlural": "samdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "samdydavau",
+					"secondSingular": "samdydavai",
+					"thirdSingular": "samdydavo",
+					"firstPlural": "samdydavome, samdydavom",
+					"secondPlural": "samdydavote, samdydavot",
+					"thirdPlural": "samdydavo"
+				},
+				"future": {
+					"firstSingular": "samdysiu",
+					"secondSingular": "samdysi",
+					"thirdSingular": "samdys",
+					"firstPlural": "samdysime, samdysim",
+					"secondPlural": "samdysite, samdysit",
+					"thirdPlural": "samdys"
+				},
+				"conditional": {
+					"firstSingular": "samdyčiau",
+					"secondSingular": "samdytum, samdytumei",
+					"thirdSingular": "samdytų",
+					"firstPlural": "samdytumėme, samdytumėm, samdytume",
+					"secondPlural": "samdytumėte, samdytumėt",
+					"thirdPlural": "samdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "samdyk, samdyki",
+					"secondPlural": "samdykite, samdykit",
+					"firstPlural": "samdykime, samdykim"
 				}
 			}
 		}

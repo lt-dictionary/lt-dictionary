@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "reputãcija",
 	"plain": "reputacija",
+	"stressedForms": [
+		"reputãcija"
+	],
+	"plainForms": [
+		"reputacija",
+		"reputacijos",
+		"reputacijų",
+		"reputacijai",
+		"reputacijoms",
+		"reputaciją",
+		"reputacijas",
+		"reputacijomis",
+		"reputacijoje",
+		"reputacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "reputãcijomis",
 					"locative": "reputãcijose",
 					"vocative": "reputãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "reputacija",
+					"genitive": "reputacijos",
+					"dative": "reputacijai",
+					"accusative": "reputaciją",
+					"instrumental": "reputacija",
+					"locative": "reputacijoje",
+					"vocative": "reputacija"
+				},
+				"plural": {
+					"nominative": "reputacijos",
+					"genitive": "reputacijų",
+					"dative": "reputacijoms",
+					"accusative": "reputacijas",
+					"instrumental": "reputacijomis",
+					"locative": "reputacijose",
+					"vocative": "reputacijos"
 				}
 			}
 		}

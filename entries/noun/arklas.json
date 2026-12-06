@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "árklas",
 	"plain": "arklas",
+	"stressedForms": [
+		"árklas"
+	],
+	"plainForms": [
+		"arklas",
+		"arklai",
+		"arklo",
+		"arklų",
+		"arklui",
+		"arklams",
+		"arklą",
+		"arklus",
+		"arklu",
+		"arklais",
+		"arkle",
+		"arkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "arklaĩs",
 					"locative": "arkluosè",
 					"vocative": "arklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arklas",
+					"genitive": "arklo",
+					"dative": "arklui",
+					"accusative": "arklą",
+					"instrumental": "arklu",
+					"locative": "arkle",
+					"vocative": "arkle"
+				},
+				"plural": {
+					"nominative": "arklai",
+					"genitive": "arklų",
+					"dative": "arklams",
+					"accusative": "arklus",
+					"instrumental": "arklais",
+					"locative": "arkluose",
+					"vocative": "arklai"
 				}
 			}
 		}

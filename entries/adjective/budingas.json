@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "būdìngas",
 	"plain": "būdingas",
+	"stressedForms": [
+		"būdìngas"
+	],
+	"plainForms": [
+		"būdingas",
+		"būdingi",
+		"būdinga",
+		"būdingos",
+		"būdingo",
+		"būdingų",
+		"būdingam",
+		"būdingiems",
+		"būdingai",
+		"būdingoms",
+		"būdingą",
+		"būdingus",
+		"būdingu",
+		"būdingais",
+		"būdingomis",
+		"būdingame",
+		"būdinguose",
+		"būdingoje",
+		"būdingose",
+		"būdingasis",
+		"būdingieji",
+		"būdingoji",
+		"būdingosios",
+		"būdingojo",
+		"būdingųjų",
+		"būdingajam",
+		"būdingiesiems",
+		"būdingajai",
+		"būdingosioms",
+		"būdingąjį",
+		"būdinguosius",
+		"būdingąją",
+		"būdingąsias",
+		"būdinguoju",
+		"būdingaisiais",
+		"būdingąja",
+		"būdingosiomis",
+		"būdingajame",
+		"būdinguosiuose",
+		"būdingojoje",
+		"būdingosiose",
+		"būdingesnis",
+		"būdingesni",
+		"būdingesnė",
+		"būdingesnės",
+		"būdingesnio",
+		"būdingesnių",
+		"būdingesniam",
+		"būdingesniems",
+		"būdingesnei",
+		"būdingesnėms",
+		"būdingesnį",
+		"būdingesnius",
+		"būdingesnę",
+		"būdingesnes",
+		"būdingesniu",
+		"būdingesniais",
+		"būdingesne",
+		"būdingesnėmis",
+		"būdingesniame",
+		"būdingesniuose",
+		"būdingesnėje",
+		"būdingesnėse",
+		"būdingiausias",
+		"būdingiausi",
+		"būdingiausia",
+		"būdingiausios",
+		"būdingiausio",
+		"būdingiausių",
+		"būdingiausiam",
+		"būdingiausiems",
+		"būdingiausiai",
+		"būdingiausioms",
+		"būdingiausią",
+		"būdingiausius",
+		"būdingiausiu",
+		"būdingiausiais",
+		"būdingiausiomis",
+		"būdingiausiame",
+		"būdingiausiuose",
+		"būdingiausioje",
+		"būdingiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "būdingiáusiomis",
 					"locative": "būdingiáusiose",
 					"vocative": "būdingiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "būdingas",
+					"genitive": "būdingo",
+					"dative": "būdingam",
+					"accusative": "būdingą",
+					"instrumental": "būdingu",
+					"locative": "būdingame",
+					"vocative": "būdingas"
+				},
+				"masculine.plural": {
+					"nominative": "būdingi",
+					"genitive": "būdingų",
+					"dative": "būdingiems",
+					"accusative": "būdingus",
+					"instrumental": "būdingais",
+					"locative": "būdinguose",
+					"vocative": "būdingi"
+				},
+				"feminine.singular": {
+					"nominative": "būdinga",
+					"genitive": "būdingos",
+					"dative": "būdingai",
+					"accusative": "būdingą",
+					"instrumental": "būdinga",
+					"locative": "būdingoje",
+					"vocative": "būdinga"
+				},
+				"feminine.plural": {
+					"nominative": "būdingos",
+					"genitive": "būdingų",
+					"dative": "būdingoms",
+					"accusative": "būdingas",
+					"instrumental": "būdingomis",
+					"locative": "būdingose",
+					"vocative": "būdingos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "būdingasis",
+					"genitive": "būdingojo",
+					"dative": "būdingajam",
+					"accusative": "būdingąjį",
+					"instrumental": "būdinguoju",
+					"locative": "būdingajame",
+					"vocative": "būdingasis"
+				},
+				"masculine.plural": {
+					"nominative": "būdingieji",
+					"genitive": "būdingųjų",
+					"dative": "būdingiesiems",
+					"accusative": "būdinguosius",
+					"instrumental": "būdingaisiais",
+					"locative": "būdinguosiuose",
+					"vocative": "būdingieji"
+				},
+				"feminine.singular": {
+					"nominative": "būdingoji",
+					"genitive": "būdingosios",
+					"dative": "būdingajai",
+					"accusative": "būdingąją",
+					"instrumental": "būdingąja",
+					"locative": "būdingojoje",
+					"vocative": "būdingoji"
+				},
+				"feminine.plural": {
+					"nominative": "būdingosios",
+					"genitive": "būdingųjų",
+					"dative": "būdingosioms",
+					"accusative": "būdingąsias",
+					"instrumental": "būdingosiomis",
+					"locative": "būdingosiose",
+					"vocative": "būdingosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "būdingesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "būdingesnis",
+					"genitive": "būdingesnio",
+					"dative": "būdingesniam",
+					"accusative": "būdingesnį",
+					"instrumental": "būdingesniu",
+					"locative": "būdingesniame",
+					"vocative": "būdingesnis"
+				},
+				"masculine.plural": {
+					"nominative": "būdingesni",
+					"genitive": "būdingesnių",
+					"dative": "būdingesniems",
+					"accusative": "būdingesnius",
+					"instrumental": "būdingesniais",
+					"locative": "būdingesniuose",
+					"vocative": "būdingesni"
+				},
+				"feminine.singular": {
+					"nominative": "būdingesnė",
+					"genitive": "būdingesnės",
+					"dative": "būdingesnei",
+					"accusative": "būdingesnę",
+					"instrumental": "būdingesne",
+					"locative": "būdingesnėje",
+					"vocative": "būdingesnė"
+				},
+				"feminine.plural": {
+					"nominative": "būdingesnės",
+					"genitive": "būdingesnių",
+					"dative": "būdingesnėms",
+					"accusative": "būdingesnes",
+					"instrumental": "būdingesnėmis",
+					"locative": "būdingesnėse",
+					"vocative": "būdingesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "būdingiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "būdingiausias",
+					"genitive": "būdingiausio",
+					"dative": "būdingiausiam",
+					"accusative": "būdingiausią",
+					"instrumental": "būdingiausiu",
+					"locative": "būdingiausiame",
+					"vocative": "būdingiausias"
+				},
+				"masculine.plural": {
+					"nominative": "būdingiausi",
+					"genitive": "būdingiausių",
+					"dative": "būdingiausiems",
+					"accusative": "būdingiausius",
+					"instrumental": "būdingiausiais",
+					"locative": "būdingiausiuose",
+					"vocative": "būdingiausi"
+				},
+				"feminine.singular": {
+					"nominative": "būdingiausia",
+					"genitive": "būdingiausios",
+					"dative": "būdingiausiai",
+					"accusative": "būdingiausią",
+					"instrumental": "būdingiausia",
+					"locative": "būdingiausioje",
+					"vocative": "būdingiausia"
+				},
+				"feminine.plural": {
+					"nominative": "būdingiausios",
+					"genitive": "būdingiausių",
+					"dative": "būdingiausioms",
+					"accusative": "būdingiausias",
+					"instrumental": "būdingiausiomis",
+					"locative": "būdingiausiose",
+					"vocative": "būdingiausios"
 				}
 			}
 		}

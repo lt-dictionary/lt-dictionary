@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "legeñdinis",
 	"plain": "legendinis",
+	"stressedForms": [
+		"legeñdinis"
+	],
+	"plainForms": [
+		"legendinis",
+		"legendiniai",
+		"legendinė",
+		"legendinės",
+		"legendinio",
+		"legendinių",
+		"legendiniam",
+		"legendiniams",
+		"legendinei",
+		"legendinėms",
+		"legendinį",
+		"legendinius",
+		"legendinę",
+		"legendines",
+		"legendiniu",
+		"legendiniais",
+		"legendine",
+		"legendinėmis",
+		"legendiniame",
+		"legendiniuose",
+		"legendinėje",
+		"legendinėse",
+		"legendinysis",
+		"legendinieji",
+		"legendinioji",
+		"legendiniosios",
+		"legendiniojo",
+		"legendiniųjų",
+		"legendiniajam",
+		"legendiniesiems",
+		"legendiniajai",
+		"legendiniosioms",
+		"legendinįjį",
+		"legendiniuosius",
+		"legendiniąją",
+		"legendiniąsias",
+		"legendiniuoju",
+		"legendiniaisiais",
+		"legendiniąja",
+		"legendiniosiomis",
+		"legendiniajame",
+		"legendiniuosiuose",
+		"legendiniojoje",
+		"legendiniosiose",
+		"legendinesnis",
+		"legendinesni",
+		"legendinesnė",
+		"legendinesnės",
+		"legendinesnio",
+		"legendinesnių",
+		"legendinesniam",
+		"legendinesniems",
+		"legendinesnei",
+		"legendinesnėms",
+		"legendinesnį",
+		"legendinesnius",
+		"legendinesnę",
+		"legendinesnes",
+		"legendinesniu",
+		"legendinesniais",
+		"legendinesne",
+		"legendinesnėmis",
+		"legendinesniame",
+		"legendinesniuose",
+		"legendinesnėje",
+		"legendinesnėse",
+		"legendiniausias",
+		"legendiniausi",
+		"legendiniausia",
+		"legendiniausios",
+		"legendiniausio",
+		"legendiniausių",
+		"legendiniausiam",
+		"legendiniausiems",
+		"legendiniausiai",
+		"legendiniausioms",
+		"legendiniausią",
+		"legendiniausius",
+		"legendiniausiu",
+		"legendiniausiais",
+		"legendiniausiomis",
+		"legendiniausiame",
+		"legendiniausiuose",
+		"legendiniausioje",
+		"legendiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "legendiniáusiomis",
 					"locative": "legendiniáusiose",
 					"vocative": "legendiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "legendinis",
+					"genitive": "legendinio",
+					"dative": "legendiniam",
+					"accusative": "legendinį",
+					"instrumental": "legendiniu",
+					"locative": "legendiniame",
+					"vocative": "legendinis"
+				},
+				"masculine.plural": {
+					"nominative": "legendiniai",
+					"genitive": "legendinių",
+					"dative": "legendiniams",
+					"accusative": "legendinius",
+					"instrumental": "legendiniais",
+					"locative": "legendiniuose",
+					"vocative": "legendiniai"
+				},
+				"feminine.singular": {
+					"nominative": "legendinė",
+					"genitive": "legendinės",
+					"dative": "legendinei",
+					"accusative": "legendinę",
+					"instrumental": "legendine",
+					"locative": "legendinėje",
+					"vocative": "legendinė"
+				},
+				"feminine.plural": {
+					"nominative": "legendinės",
+					"genitive": "legendinių",
+					"dative": "legendinėms",
+					"accusative": "legendines",
+					"instrumental": "legendinėmis",
+					"locative": "legendinėse",
+					"vocative": "legendinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "legendinysis",
+					"genitive": "legendiniojo",
+					"dative": "legendiniajam",
+					"accusative": "legendinįjį",
+					"instrumental": "legendiniuoju",
+					"locative": "legendiniajame",
+					"vocative": "legendinysis"
+				},
+				"masculine.plural": {
+					"nominative": "legendinieji",
+					"genitive": "legendiniųjų",
+					"dative": "legendiniesiems",
+					"accusative": "legendiniuosius",
+					"instrumental": "legendiniaisiais",
+					"locative": "legendiniuosiuose",
+					"vocative": "legendinieji"
+				},
+				"feminine.singular": {
+					"nominative": "legendinioji",
+					"genitive": "legendiniosios",
+					"dative": "legendiniajai",
+					"accusative": "legendiniąją",
+					"instrumental": "legendiniąja",
+					"locative": "legendiniojoje",
+					"vocative": "legendinioji"
+				},
+				"feminine.plural": {
+					"nominative": "legendiniosios",
+					"genitive": "legendiniųjų",
+					"dative": "legendiniosioms",
+					"accusative": "legendiniąsias",
+					"instrumental": "legendiniosiomis",
+					"locative": "legendiniosiose",
+					"vocative": "legendiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "legendinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "legendinesnis",
+					"genitive": "legendinesnio",
+					"dative": "legendinesniam",
+					"accusative": "legendinesnį",
+					"instrumental": "legendinesniu",
+					"locative": "legendinesniame",
+					"vocative": "legendinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "legendinesni",
+					"genitive": "legendinesnių",
+					"dative": "legendinesniems",
+					"accusative": "legendinesnius",
+					"instrumental": "legendinesniais",
+					"locative": "legendinesniuose",
+					"vocative": "legendinesni"
+				},
+				"feminine.singular": {
+					"nominative": "legendinesnė",
+					"genitive": "legendinesnės",
+					"dative": "legendinesnei",
+					"accusative": "legendinesnę",
+					"instrumental": "legendinesne",
+					"locative": "legendinesnėje",
+					"vocative": "legendinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "legendinesnės",
+					"genitive": "legendinesnių",
+					"dative": "legendinesnėms",
+					"accusative": "legendinesnes",
+					"instrumental": "legendinesnėmis",
+					"locative": "legendinesnėse",
+					"vocative": "legendinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "legendiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "legendiniausias",
+					"genitive": "legendiniausio",
+					"dative": "legendiniausiam",
+					"accusative": "legendiniausią",
+					"instrumental": "legendiniausiu",
+					"locative": "legendiniausiame",
+					"vocative": "legendiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "legendiniausi",
+					"genitive": "legendiniausių",
+					"dative": "legendiniausiems",
+					"accusative": "legendiniausius",
+					"instrumental": "legendiniausiais",
+					"locative": "legendiniausiuose",
+					"vocative": "legendiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "legendiniausia",
+					"genitive": "legendiniausios",
+					"dative": "legendiniausiai",
+					"accusative": "legendiniausią",
+					"instrumental": "legendiniausia",
+					"locative": "legendiniausioje",
+					"vocative": "legendiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "legendiniausios",
+					"genitive": "legendiniausių",
+					"dative": "legendiniausioms",
+					"accusative": "legendiniausias",
+					"instrumental": "legendiniausiomis",
+					"locative": "legendiniausiose",
+					"vocative": "legendiniausios"
 				}
 			}
 		}

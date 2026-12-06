@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atidúoti",
 	"plain": "atiduoti",
+	"stressedForms": [
+		"atidúoti"
+	],
+	"plainForms": [
+		"atiduoti",
+		"atiduodu",
+		"atidaviau",
+		"atiduodavau",
+		"atiduosiu",
+		"atiduočiau",
+		"atiduodi",
+		"atidavei",
+		"atiduodavai",
+		"atiduosi",
+		"atiduotum",
+		"atiduotumei",
+		"atiduoda",
+		"atidavė",
+		"atiduodavo",
+		"atiduos",
+		"atiduotų",
+		"atiduodame",
+		"atiduodam",
+		"atidavėme",
+		"atidavėm",
+		"atiduodavome",
+		"atiduodavom",
+		"atiduosime",
+		"atiduosim",
+		"atiduotumėme",
+		"atiduotumėm",
+		"atiduotume",
+		"atiduodate",
+		"atiduodat",
+		"atidavėte",
+		"atidavėt",
+		"atiduodavote",
+		"atiduodavot",
+		"atiduosite",
+		"atiduosit",
+		"atiduotumėte",
+		"atiduotumėt",
+		"atiduok",
+		"atiduoki",
+		"atiduokime",
+		"atiduokim",
+		"atiduokite",
+		"atiduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atidúok, atidúoki",
 					"secondPlural": "atidúokite, atidúokit",
 					"firstPlural": "atidúokime, atidúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atiduodu",
+					"secondSingular": "atiduodi",
+					"thirdSingular": "atiduoda",
+					"firstPlural": "atiduodame, atiduodam",
+					"secondPlural": "atiduodate, atiduodat",
+					"thirdPlural": "atiduoda"
+				},
+				"past": {
+					"firstSingular": "atidaviau",
+					"secondSingular": "atidavei",
+					"thirdSingular": "atidavė",
+					"firstPlural": "atidavėme, atidavėm",
+					"secondPlural": "atidavėte, atidavėt",
+					"thirdPlural": "atidavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atiduodavau",
+					"secondSingular": "atiduodavai",
+					"thirdSingular": "atiduodavo",
+					"firstPlural": "atiduodavome, atiduodavom",
+					"secondPlural": "atiduodavote, atiduodavot",
+					"thirdPlural": "atiduodavo"
+				},
+				"future": {
+					"firstSingular": "atiduosiu",
+					"secondSingular": "atiduosi",
+					"thirdSingular": "atiduos",
+					"firstPlural": "atiduosime, atiduosim",
+					"secondPlural": "atiduosite, atiduosit",
+					"thirdPlural": "atiduos"
+				},
+				"conditional": {
+					"firstSingular": "atiduočiau",
+					"secondSingular": "atiduotum, atiduotumei",
+					"thirdSingular": "atiduotų",
+					"firstPlural": "atiduotumėme, atiduotumėm, atiduotume",
+					"secondPlural": "atiduotumėte, atiduotumėt",
+					"thirdPlural": "atiduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atiduok, atiduoki",
+					"secondPlural": "atiduokite, atiduokit",
+					"firstPlural": "atiduokime, atiduokim"
 				}
 			}
 		}

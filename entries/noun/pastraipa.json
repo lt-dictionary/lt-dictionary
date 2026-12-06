@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pãstraipa",
 	"plain": "pastraipa",
+	"stressedForms": [
+		"pãstraipa"
+	],
+	"plainForms": [
+		"pastraipa",
+		"pastraipos",
+		"pastraipų",
+		"pastraipai",
+		"pastraipoms",
+		"pastraipą",
+		"pastraipas",
+		"pastraipomis",
+		"pastraipoje",
+		"pastraipose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pãstraipomis",
 					"locative": "pãstraipose",
 					"vocative": "pãstraipos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pastraipa",
+					"genitive": "pastraipos",
+					"dative": "pastraipai",
+					"accusative": "pastraipą",
+					"instrumental": "pastraipa",
+					"locative": "pastraipoje",
+					"vocative": "pastraipa"
+				},
+				"plural": {
+					"nominative": "pastraipos",
+					"genitive": "pastraipų",
+					"dative": "pastraipoms",
+					"accusative": "pastraipas",
+					"instrumental": "pastraipomis",
+					"locative": "pastraipose",
+					"vocative": "pastraipos"
 				}
 			}
 		}

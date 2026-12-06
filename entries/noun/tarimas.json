@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tarìmas",
 	"plain": "tarimas",
+	"stressedForms": [
+		"tarìmas"
+	],
+	"plainForms": [
+		"tarimas",
+		"tarimai",
+		"tarimo",
+		"tarimų",
+		"tarimui",
+		"tarimams",
+		"tarimą",
+		"tarimus",
+		"tarimu",
+		"tarimais",
+		"tarime",
+		"tarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tarìmais",
 					"locative": "tarìmuose",
 					"vocative": "tarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tarimas",
+					"genitive": "tarimo",
+					"dative": "tarimui",
+					"accusative": "tarimą",
+					"instrumental": "tarimu",
+					"locative": "tarime",
+					"vocative": "tarime"
+				},
+				"plural": {
+					"nominative": "tarimai",
+					"genitive": "tarimų",
+					"dative": "tarimams",
+					"accusative": "tarimus",
+					"instrumental": "tarimais",
+					"locative": "tarimuose",
+					"vocative": "tarimai"
 				}
 			}
 		}

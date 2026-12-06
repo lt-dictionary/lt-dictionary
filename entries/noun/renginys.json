@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "renginỹs",
 	"plain": "renginys",
+	"stressedForms": [
+		"renginỹs"
+	],
+	"plainForms": [
+		"renginys",
+		"renginiai",
+		"renginio",
+		"renginių",
+		"renginiui",
+		"renginiams",
+		"renginį",
+		"renginius",
+		"renginiu",
+		"renginiais",
+		"renginyje",
+		"renginiuose",
+		"renginy"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "renginiaĩs",
 					"locative": "renginiuosè",
 					"vocative": "renginiaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "renginys",
+					"genitive": "renginio",
+					"dative": "renginiui",
+					"accusative": "renginį",
+					"instrumental": "renginiu",
+					"locative": "renginyje",
+					"vocative": "renginy"
+				},
+				"plural": {
+					"nominative": "renginiai",
+					"genitive": "renginių",
+					"dative": "renginiams",
+					"accusative": "renginius",
+					"instrumental": "renginiais",
+					"locative": "renginiuose",
+					"vocative": "renginiai"
 				}
 			}
 		}

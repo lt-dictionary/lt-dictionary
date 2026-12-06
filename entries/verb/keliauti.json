@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "keliáuti",
 	"plain": "keliauti",
+	"stressedForms": [
+		"keliáuti"
+	],
+	"plainForms": [
+		"keliauti",
+		"keliauju",
+		"keliavau",
+		"keliaudavau",
+		"keliausiu",
+		"keliaučiau",
+		"keliauji",
+		"keliavai",
+		"keliaudavai",
+		"keliausi",
+		"keliautum",
+		"keliautumei",
+		"keliauja",
+		"keliavo",
+		"keliaudavo",
+		"keliaus",
+		"keliautų",
+		"keliaujame",
+		"keliaujam",
+		"keliavome",
+		"keliavom",
+		"keliaudavome",
+		"keliaudavom",
+		"keliausime",
+		"keliausim",
+		"keliautumėme",
+		"keliautumėm",
+		"keliautume",
+		"keliaujate",
+		"keliaujat",
+		"keliavote",
+		"keliavot",
+		"keliaudavote",
+		"keliaudavot",
+		"keliausite",
+		"keliausit",
+		"keliautumėte",
+		"keliautumėt",
+		"keliauk",
+		"keliauki",
+		"keliaukime",
+		"keliaukim",
+		"keliaukite",
+		"keliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "keliáuk, keliáuki",
 					"secondPlural": "keliáukite, keliáukit",
 					"firstPlural": "keliáukime, keliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keliauju",
+					"secondSingular": "keliauji",
+					"thirdSingular": "keliauja",
+					"firstPlural": "keliaujame, keliaujam",
+					"secondPlural": "keliaujate, keliaujat",
+					"thirdPlural": "keliauja"
+				},
+				"past": {
+					"firstSingular": "keliavau",
+					"secondSingular": "keliavai",
+					"thirdSingular": "keliavo",
+					"firstPlural": "keliavome, keliavom",
+					"secondPlural": "keliavote, keliavot",
+					"thirdPlural": "keliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "keliaudavau",
+					"secondSingular": "keliaudavai",
+					"thirdSingular": "keliaudavo",
+					"firstPlural": "keliaudavome, keliaudavom",
+					"secondPlural": "keliaudavote, keliaudavot",
+					"thirdPlural": "keliaudavo"
+				},
+				"future": {
+					"firstSingular": "keliausiu",
+					"secondSingular": "keliausi",
+					"thirdSingular": "keliaus",
+					"firstPlural": "keliausime, keliausim",
+					"secondPlural": "keliausite, keliausit",
+					"thirdPlural": "keliaus"
+				},
+				"conditional": {
+					"firstSingular": "keliaučiau",
+					"secondSingular": "keliautum, keliautumei",
+					"thirdSingular": "keliautų",
+					"firstPlural": "keliautumėme, keliautumėm, keliautume",
+					"secondPlural": "keliautumėte, keliautumėt",
+					"thirdPlural": "keliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "keliauk, keliauki",
+					"secondPlural": "keliaukite, keliaukit",
+					"firstPlural": "keliaukime, keliaukim"
 				}
 			}
 		}

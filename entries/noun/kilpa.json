@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kilpà",
 	"plain": "kilpa",
+	"stressedForms": [
+		"kilpà"
+	],
+	"plainForms": [
+		"kilpa",
+		"kilpos",
+		"kilpų",
+		"kilpai",
+		"kilpoms",
+		"kilpą",
+		"kilpas",
+		"kilpomis",
+		"kilpoje",
+		"kilpose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kilpomìs",
 					"locative": "kilposè",
 					"vocative": "kil̃pos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kilpa",
+					"genitive": "kilpos",
+					"dative": "kilpai",
+					"accusative": "kilpą",
+					"instrumental": "kilpa",
+					"locative": "kilpoje",
+					"vocative": "kilpa"
+				},
+				"plural": {
+					"nominative": "kilpos",
+					"genitive": "kilpų",
+					"dative": "kilpoms",
+					"accusative": "kilpas",
+					"instrumental": "kilpomis",
+					"locative": "kilpose",
+					"vocative": "kilpos"
 				}
 			}
 		}

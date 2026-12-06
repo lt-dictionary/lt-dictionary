@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ardýti",
 	"plain": "ardyti",
+	"stressedForms": [
+		"ardýti"
+	],
+	"plainForms": [
+		"ardyti",
+		"ardau",
+		"ardžiau",
+		"ardydavau",
+		"ardysiu",
+		"ardyčiau",
+		"ardai",
+		"ardei",
+		"ardydavai",
+		"ardysi",
+		"ardytum",
+		"ardytumei",
+		"ardo",
+		"ardė",
+		"ardydavo",
+		"ardys",
+		"ardytų",
+		"ardome",
+		"ardom",
+		"ardėme",
+		"ardėm",
+		"ardydavome",
+		"ardydavom",
+		"ardysime",
+		"ardysim",
+		"ardytumėme",
+		"ardytumėm",
+		"ardytume",
+		"ardote",
+		"ardot",
+		"ardėte",
+		"ardėt",
+		"ardydavote",
+		"ardydavot",
+		"ardysite",
+		"ardysit",
+		"ardytumėte",
+		"ardytumėt",
+		"ardyk",
+		"ardyki",
+		"ardykime",
+		"ardykim",
+		"ardykite",
+		"ardykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ardýk, ardýki",
 					"secondPlural": "ardýkite, ardýkit",
 					"firstPlural": "ardýkime, ardýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ardau",
+					"secondSingular": "ardai",
+					"thirdSingular": "ardo",
+					"firstPlural": "ardome, ardom",
+					"secondPlural": "ardote, ardot",
+					"thirdPlural": "ardo"
+				},
+				"past": {
+					"firstSingular": "ardžiau",
+					"secondSingular": "ardei",
+					"thirdSingular": "ardė",
+					"firstPlural": "ardėme, ardėm",
+					"secondPlural": "ardėte, ardėt",
+					"thirdPlural": "ardė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ardydavau",
+					"secondSingular": "ardydavai",
+					"thirdSingular": "ardydavo",
+					"firstPlural": "ardydavome, ardydavom",
+					"secondPlural": "ardydavote, ardydavot",
+					"thirdPlural": "ardydavo"
+				},
+				"future": {
+					"firstSingular": "ardysiu",
+					"secondSingular": "ardysi",
+					"thirdSingular": "ardys",
+					"firstPlural": "ardysime, ardysim",
+					"secondPlural": "ardysite, ardysit",
+					"thirdPlural": "ardys"
+				},
+				"conditional": {
+					"firstSingular": "ardyčiau",
+					"secondSingular": "ardytum, ardytumei",
+					"thirdSingular": "ardytų",
+					"firstPlural": "ardytumėme, ardytumėm, ardytume",
+					"secondPlural": "ardytumėte, ardytumėt",
+					"thirdPlural": "ardytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ardyk, ardyki",
+					"secondPlural": "ardykite, ardykit",
+					"firstPlural": "ardykime, ardykim"
 				}
 			}
 		}

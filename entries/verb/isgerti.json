@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išger̃ti",
 	"plain": "išgerti",
+	"stressedForms": [
+		"išger̃ti"
+	],
+	"plainForms": [
+		"išgerti",
+		"išgeriu",
+		"išgėriau",
+		"išgerdavau",
+		"išgersiu",
+		"išgerčiau",
+		"išgeri",
+		"išgėrei",
+		"išgerdavai",
+		"išgersi",
+		"išgertum",
+		"išgertumei",
+		"išgeria",
+		"išgėrė",
+		"išgerdavo",
+		"išgers",
+		"išgertų",
+		"išgeriame",
+		"išgeriam",
+		"išgėrėme",
+		"išgėrėm",
+		"išgerdavome",
+		"išgerdavom",
+		"išgersime",
+		"išgersim",
+		"išgertumėme",
+		"išgertumėm",
+		"išgertume",
+		"išgeriate",
+		"išgeriat",
+		"išgėrėte",
+		"išgėrėt",
+		"išgerdavote",
+		"išgerdavot",
+		"išgersite",
+		"išgersit",
+		"išgertumėte",
+		"išgertumėt",
+		"išgerk",
+		"išgerki",
+		"išgerkime",
+		"išgerkim",
+		"išgerkite",
+		"išgerkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išger̃k, išger̃ki",
 					"secondPlural": "išger̃kite, išger̃kit",
 					"firstPlural": "išger̃kime, išger̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išgeriu",
+					"secondSingular": "išgeri",
+					"thirdSingular": "išgeria",
+					"firstPlural": "išgeriame, išgeriam",
+					"secondPlural": "išgeriate, išgeriat",
+					"thirdPlural": "išgeria"
+				},
+				"past": {
+					"firstSingular": "išgėriau",
+					"secondSingular": "išgėrei",
+					"thirdSingular": "išgėrė",
+					"firstPlural": "išgėrėme, išgėrėm",
+					"secondPlural": "išgėrėte, išgėrėt",
+					"thirdPlural": "išgėrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išgerdavau",
+					"secondSingular": "išgerdavai",
+					"thirdSingular": "išgerdavo",
+					"firstPlural": "išgerdavome, išgerdavom",
+					"secondPlural": "išgerdavote, išgerdavot",
+					"thirdPlural": "išgerdavo"
+				},
+				"future": {
+					"firstSingular": "išgersiu",
+					"secondSingular": "išgersi",
+					"thirdSingular": "išgers",
+					"firstPlural": "išgersime, išgersim",
+					"secondPlural": "išgersite, išgersit",
+					"thirdPlural": "išgers"
+				},
+				"conditional": {
+					"firstSingular": "išgerčiau",
+					"secondSingular": "išgertum, išgertumei",
+					"thirdSingular": "išgertų",
+					"firstPlural": "išgertumėme, išgertumėm, išgertume",
+					"secondPlural": "išgertumėte, išgertumėt",
+					"thirdPlural": "išgertų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išgerk, išgerki",
+					"secondPlural": "išgerkite, išgerkit",
+					"firstPlural": "išgerkime, išgerkim"
 				}
 			}
 		}

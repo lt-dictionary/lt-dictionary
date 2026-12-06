@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skuñdas",
 	"plain": "skundas",
+	"stressedForms": [
+		"skuñdas"
+	],
+	"plainForms": [
+		"skundas",
+		"skundai",
+		"skundo",
+		"skundų",
+		"skundui",
+		"skundams",
+		"skundą",
+		"skundus",
+		"skundu",
+		"skundais",
+		"skunde",
+		"skunduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skundaĩs",
 					"locative": "skunduosè",
 					"vocative": "skundaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skundas",
+					"genitive": "skundo",
+					"dative": "skundui",
+					"accusative": "skundą",
+					"instrumental": "skundu",
+					"locative": "skunde",
+					"vocative": "skunde"
+				},
+				"plural": {
+					"nominative": "skundai",
+					"genitive": "skundų",
+					"dative": "skundams",
+					"accusative": "skundus",
+					"instrumental": "skundais",
+					"locative": "skunduose",
+					"vocative": "skundai"
 				}
 			}
 		}

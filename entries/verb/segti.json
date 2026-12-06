@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sègti",
 	"plain": "segti",
+	"stressedForms": [
+		"sègti"
+	],
+	"plainForms": [
+		"segti",
+		"segu",
+		"segiau",
+		"segdavau",
+		"segsiu",
+		"segčiau",
+		"segi",
+		"segei",
+		"segdavai",
+		"segsi",
+		"segtum",
+		"segtumei",
+		"sega",
+		"segė",
+		"segdavo",
+		"segs",
+		"segtų",
+		"segame",
+		"segam",
+		"segėme",
+		"segėm",
+		"segdavome",
+		"segdavom",
+		"segsime",
+		"segsim",
+		"segtumėme",
+		"segtumėm",
+		"segtume",
+		"segate",
+		"segat",
+		"segėte",
+		"segėt",
+		"segdavote",
+		"segdavot",
+		"segsite",
+		"segsit",
+		"segtumėte",
+		"segtumėt",
+		"sek",
+		"seki",
+		"sekime",
+		"sekim",
+		"sekite",
+		"sekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sèk, sèki",
 					"secondPlural": "sèkite, sèkit",
 					"firstPlural": "sèkime, sèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "segu",
+					"secondSingular": "segi",
+					"thirdSingular": "sega",
+					"firstPlural": "segame, segam",
+					"secondPlural": "segate, segat",
+					"thirdPlural": "sega"
+				},
+				"past": {
+					"firstSingular": "segiau",
+					"secondSingular": "segei",
+					"thirdSingular": "segė",
+					"firstPlural": "segėme, segėm",
+					"secondPlural": "segėte, segėt",
+					"thirdPlural": "segė"
+				},
+				"pastFrequent": {
+					"firstSingular": "segdavau",
+					"secondSingular": "segdavai",
+					"thirdSingular": "segdavo",
+					"firstPlural": "segdavome, segdavom",
+					"secondPlural": "segdavote, segdavot",
+					"thirdPlural": "segdavo"
+				},
+				"future": {
+					"firstSingular": "segsiu",
+					"secondSingular": "segsi",
+					"thirdSingular": "segs",
+					"firstPlural": "segsime, segsim",
+					"secondPlural": "segsite, segsit",
+					"thirdPlural": "segs"
+				},
+				"conditional": {
+					"firstSingular": "segčiau",
+					"secondSingular": "segtum, segtumei",
+					"thirdSingular": "segtų",
+					"firstPlural": "segtumėme, segtumėm, segtume",
+					"secondPlural": "segtumėte, segtumėt",
+					"thirdPlural": "segtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sek, seki",
+					"secondPlural": "sekite, sekit",
+					"firstPlural": "sekime, sekim"
 				}
 			}
 		}

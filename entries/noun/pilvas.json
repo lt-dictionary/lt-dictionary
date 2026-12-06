@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pil̃vas",
 	"plain": "pilvas",
+	"stressedForms": [
+		"pil̃vas"
+	],
+	"plainForms": [
+		"pilvas",
+		"pilvai",
+		"pilvo",
+		"pilvų",
+		"pilvui",
+		"pilvams",
+		"pilvą",
+		"pilvus",
+		"pilvu",
+		"pilvais",
+		"pilve",
+		"pilvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pilvaĩs",
 					"locative": "pilvuosè",
 					"vocative": "pilvaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pilvas",
+					"genitive": "pilvo",
+					"dative": "pilvui",
+					"accusative": "pilvą",
+					"instrumental": "pilvu",
+					"locative": "pilve",
+					"vocative": "pilve"
+				},
+				"plural": {
+					"nominative": "pilvai",
+					"genitive": "pilvų",
+					"dative": "pilvams",
+					"accusative": "pilvus",
+					"instrumental": "pilvais",
+					"locative": "pilvuose",
+					"vocative": "pilvai"
 				}
 			}
 		}

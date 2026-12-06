@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "klasifikãcija",
 	"plain": "klasifikacija",
+	"stressedForms": [
+		"klasifikãcija"
+	],
+	"plainForms": [
+		"klasifikacija",
+		"klasifikacijos",
+		"klasifikacijų",
+		"klasifikacijai",
+		"klasifikacijoms",
+		"klasifikaciją",
+		"klasifikacijas",
+		"klasifikacijomis",
+		"klasifikacijoje",
+		"klasifikacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "klasifikãcijomis",
 					"locative": "klasifikãcijose",
 					"vocative": "klasifikãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klasifikacija",
+					"genitive": "klasifikacijos",
+					"dative": "klasifikacijai",
+					"accusative": "klasifikaciją",
+					"instrumental": "klasifikacija",
+					"locative": "klasifikacijoje",
+					"vocative": "klasifikacija"
+				},
+				"plural": {
+					"nominative": "klasifikacijos",
+					"genitive": "klasifikacijų",
+					"dative": "klasifikacijoms",
+					"accusative": "klasifikacijas",
+					"instrumental": "klasifikacijomis",
+					"locative": "klasifikacijose",
+					"vocative": "klasifikacijos"
 				}
 			}
 		}

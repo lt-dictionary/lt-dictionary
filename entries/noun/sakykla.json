@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sakyklà",
 	"plain": "sakykla",
+	"stressedForms": [
+		"sakyklà"
+	],
+	"plainForms": [
+		"sakykla",
+		"sakyklos",
+		"sakyklų",
+		"sakyklai",
+		"sakykloms",
+		"sakyklą",
+		"sakyklas",
+		"sakyklomis",
+		"sakykloje",
+		"sakyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sakỹklomis",
 					"locative": "sakỹklose",
 					"vocative": "sakỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sakykla",
+					"genitive": "sakyklos",
+					"dative": "sakyklai",
+					"accusative": "sakyklą",
+					"instrumental": "sakykla",
+					"locative": "sakykloje",
+					"vocative": "sakykla"
+				},
+				"plural": {
+					"nominative": "sakyklos",
+					"genitive": "sakyklų",
+					"dative": "sakykloms",
+					"accusative": "sakyklas",
+					"instrumental": "sakyklomis",
+					"locative": "sakyklose",
+					"vocative": "sakyklos"
 				}
 			}
 		}

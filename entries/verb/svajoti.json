@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "svajóti",
 	"plain": "svajoti",
+	"stressedForms": [
+		"svajóti"
+	],
+	"plainForms": [
+		"svajoti",
+		"svajoju",
+		"svajojau",
+		"svajodavau",
+		"svajosiu",
+		"svajočiau",
+		"svajoji",
+		"svajojai",
+		"svajodavai",
+		"svajosi",
+		"svajotum",
+		"svajotumei",
+		"svajoja",
+		"svajojo",
+		"svajodavo",
+		"svajos",
+		"svajotų",
+		"svajojame",
+		"svajojam",
+		"svajojome",
+		"svajojom",
+		"svajodavome",
+		"svajodavom",
+		"svajosime",
+		"svajosim",
+		"svajotumėme",
+		"svajotumėm",
+		"svajotume",
+		"svajojate",
+		"svajojat",
+		"svajojote",
+		"svajojot",
+		"svajodavote",
+		"svajodavot",
+		"svajosite",
+		"svajosit",
+		"svajotumėte",
+		"svajotumėt",
+		"svajok",
+		"svajoki",
+		"svajokime",
+		"svajokim",
+		"svajokite",
+		"svajokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "svajók, svajóki",
 					"secondPlural": "svajókite, svajókit",
 					"firstPlural": "svajókime, svajókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svajoju",
+					"secondSingular": "svajoji",
+					"thirdSingular": "svajoja",
+					"firstPlural": "svajojame, svajojam",
+					"secondPlural": "svajojate, svajojat",
+					"thirdPlural": "svajoja"
+				},
+				"past": {
+					"firstSingular": "svajojau",
+					"secondSingular": "svajojai",
+					"thirdSingular": "svajojo",
+					"firstPlural": "svajojome, svajojom",
+					"secondPlural": "svajojote, svajojot",
+					"thirdPlural": "svajojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "svajodavau",
+					"secondSingular": "svajodavai",
+					"thirdSingular": "svajodavo",
+					"firstPlural": "svajodavome, svajodavom",
+					"secondPlural": "svajodavote, svajodavot",
+					"thirdPlural": "svajodavo"
+				},
+				"future": {
+					"firstSingular": "svajosiu",
+					"secondSingular": "svajosi",
+					"thirdSingular": "svajos",
+					"firstPlural": "svajosime, svajosim",
+					"secondPlural": "svajosite, svajosit",
+					"thirdPlural": "svajos"
+				},
+				"conditional": {
+					"firstSingular": "svajočiau",
+					"secondSingular": "svajotum, svajotumei",
+					"thirdSingular": "svajotų",
+					"firstPlural": "svajotumėme, svajotumėm, svajotume",
+					"secondPlural": "svajotumėte, svajotumėt",
+					"thirdPlural": "svajotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svajok, svajoki",
+					"secondPlural": "svajokite, svajokit",
+					"firstPlural": "svajokime, svajokim"
 				}
 			}
 		}

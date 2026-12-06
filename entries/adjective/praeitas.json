@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "prãeitas",
 	"plain": "praeitas",
+	"stressedForms": [
+		"prãeitas"
+	],
+	"plainForms": [
+		"praeitas",
+		"praeiti",
+		"praeita",
+		"praeitos",
+		"praeito",
+		"praeitų",
+		"praeitam",
+		"praeitiems",
+		"praeitai",
+		"praeitoms",
+		"praeitą",
+		"praeitus",
+		"praeitu",
+		"praeitais",
+		"praeitomis",
+		"praeitame",
+		"praeituose",
+		"praeitoje",
+		"praeitose",
+		"praeitasis",
+		"praeitieji",
+		"praeitoji",
+		"praeitosios",
+		"praeitojo",
+		"praeitųjų",
+		"praeitajam",
+		"praeitiesiems",
+		"praeitajai",
+		"praeitosioms",
+		"praeitąjį",
+		"praeituosius",
+		"praeitąją",
+		"praeitąsias",
+		"praeituoju",
+		"praeitaisiais",
+		"praeitąja",
+		"praeitosiomis",
+		"praeitajame",
+		"praeituosiuose",
+		"praeitojoje",
+		"praeitosiose",
+		"praeitesnis",
+		"praeitesni",
+		"praeitesnė",
+		"praeitesnės",
+		"praeitesnio",
+		"praeitesnių",
+		"praeitesniam",
+		"praeitesniems",
+		"praeitesnei",
+		"praeitesnėms",
+		"praeitesnį",
+		"praeitesnius",
+		"praeitesnę",
+		"praeitesnes",
+		"praeitesniu",
+		"praeitesniais",
+		"praeitesne",
+		"praeitesnėmis",
+		"praeitesniame",
+		"praeitesniuose",
+		"praeitesnėje",
+		"praeitesnėse",
+		"praeičiausias",
+		"praeičiausi",
+		"praeičiausia",
+		"praeičiausios",
+		"praeičiausio",
+		"praeičiausių",
+		"praeičiausiam",
+		"praeičiausiems",
+		"praeičiausiai",
+		"praeičiausioms",
+		"praeičiausią",
+		"praeičiausius",
+		"praeičiausiu",
+		"praeičiausiais",
+		"praeičiausiomis",
+		"praeičiausiame",
+		"praeičiausiuose",
+		"praeičiausioje",
+		"praeičiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "praeičiáusiomis",
 					"locative": "praeičiáusiose",
 					"vocative": "praeičiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "praeitas",
+					"genitive": "praeito",
+					"dative": "praeitam",
+					"accusative": "praeitą",
+					"instrumental": "praeitu",
+					"locative": "praeitame",
+					"vocative": "praeitas"
+				},
+				"masculine.plural": {
+					"nominative": "praeiti",
+					"genitive": "praeitų",
+					"dative": "praeitiems",
+					"accusative": "praeitus",
+					"instrumental": "praeitais",
+					"locative": "praeituose",
+					"vocative": "praeiti"
+				},
+				"feminine.singular": {
+					"nominative": "praeita",
+					"genitive": "praeitos",
+					"dative": "praeitai",
+					"accusative": "praeitą",
+					"instrumental": "praeita",
+					"locative": "praeitoje",
+					"vocative": "praeita"
+				},
+				"feminine.plural": {
+					"nominative": "praeitos",
+					"genitive": "praeitų",
+					"dative": "praeitoms",
+					"accusative": "praeitas",
+					"instrumental": "praeitomis",
+					"locative": "praeitose",
+					"vocative": "praeitos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "praeitasis",
+					"genitive": "praeitojo",
+					"dative": "praeitajam",
+					"accusative": "praeitąjį",
+					"instrumental": "praeituoju",
+					"locative": "praeitajame",
+					"vocative": "praeitasis"
+				},
+				"masculine.plural": {
+					"nominative": "praeitieji",
+					"genitive": "praeitųjų",
+					"dative": "praeitiesiems",
+					"accusative": "praeituosius",
+					"instrumental": "praeitaisiais",
+					"locative": "praeituosiuose",
+					"vocative": "praeitieji"
+				},
+				"feminine.singular": {
+					"nominative": "praeitoji",
+					"genitive": "praeitosios",
+					"dative": "praeitajai",
+					"accusative": "praeitąją",
+					"instrumental": "praeitąja",
+					"locative": "praeitojoje",
+					"vocative": "praeitoji"
+				},
+				"feminine.plural": {
+					"nominative": "praeitosios",
+					"genitive": "praeitųjų",
+					"dative": "praeitosioms",
+					"accusative": "praeitąsias",
+					"instrumental": "praeitosiomis",
+					"locative": "praeitosiose",
+					"vocative": "praeitosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "praeitesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "praeitesnis",
+					"genitive": "praeitesnio",
+					"dative": "praeitesniam",
+					"accusative": "praeitesnį",
+					"instrumental": "praeitesniu",
+					"locative": "praeitesniame",
+					"vocative": "praeitesnis"
+				},
+				"masculine.plural": {
+					"nominative": "praeitesni",
+					"genitive": "praeitesnių",
+					"dative": "praeitesniems",
+					"accusative": "praeitesnius",
+					"instrumental": "praeitesniais",
+					"locative": "praeitesniuose",
+					"vocative": "praeitesni"
+				},
+				"feminine.singular": {
+					"nominative": "praeitesnė",
+					"genitive": "praeitesnės",
+					"dative": "praeitesnei",
+					"accusative": "praeitesnę",
+					"instrumental": "praeitesne",
+					"locative": "praeitesnėje",
+					"vocative": "praeitesnė"
+				},
+				"feminine.plural": {
+					"nominative": "praeitesnės",
+					"genitive": "praeitesnių",
+					"dative": "praeitesnėms",
+					"accusative": "praeitesnes",
+					"instrumental": "praeitesnėmis",
+					"locative": "praeitesnėse",
+					"vocative": "praeitesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "praeičiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "praeičiausias",
+					"genitive": "praeičiausio",
+					"dative": "praeičiausiam",
+					"accusative": "praeičiausią",
+					"instrumental": "praeičiausiu",
+					"locative": "praeičiausiame",
+					"vocative": "praeičiausias"
+				},
+				"masculine.plural": {
+					"nominative": "praeičiausi",
+					"genitive": "praeičiausių",
+					"dative": "praeičiausiems",
+					"accusative": "praeičiausius",
+					"instrumental": "praeičiausiais",
+					"locative": "praeičiausiuose",
+					"vocative": "praeičiausi"
+				},
+				"feminine.singular": {
+					"nominative": "praeičiausia",
+					"genitive": "praeičiausios",
+					"dative": "praeičiausiai",
+					"accusative": "praeičiausią",
+					"instrumental": "praeičiausia",
+					"locative": "praeičiausioje",
+					"vocative": "praeičiausia"
+				},
+				"feminine.plural": {
+					"nominative": "praeičiausios",
+					"genitive": "praeičiausių",
+					"dative": "praeičiausioms",
+					"accusative": "praeičiausias",
+					"instrumental": "praeičiausiomis",
+					"locative": "praeičiausiose",
+					"vocative": "praeičiausios"
 				}
 			}
 		}

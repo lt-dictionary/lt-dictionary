@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "befstrògenas",
 	"plain": "befstrogenas",
+	"stressedForms": [
+		"befstrògenas"
+	],
+	"plainForms": [
+		"befstrogenas",
+		"befstrogenai",
+		"befstrogeno",
+		"befstrogenų",
+		"befstrogenui",
+		"befstrogenams",
+		"befstrogeną",
+		"befstrogenus",
+		"befstrogenu",
+		"befstrogenais",
+		"befstrogene",
+		"befstrogenuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "befstrògenais",
 					"locative": "befstrògenuose",
 					"vocative": "befstrògenai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "befstrogenas",
+					"genitive": "befstrogeno",
+					"dative": "befstrogenui",
+					"accusative": "befstrogeną",
+					"instrumental": "befstrogenu",
+					"locative": "befstrogene",
+					"vocative": "befstrogene"
+				},
+				"plural": {
+					"nominative": "befstrogenai",
+					"genitive": "befstrogenų",
+					"dative": "befstrogenams",
+					"accusative": "befstrogenus",
+					"instrumental": "befstrogenais",
+					"locative": "befstrogenuose",
+					"vocative": "befstrogenai"
 				}
 			}
 		}

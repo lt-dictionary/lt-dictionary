@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nukalbė́ti",
 	"plain": "nukalbėti",
+	"stressedForms": [
+		"nukalbė́ti"
+	],
+	"plainForms": [
+		"nukalbėti",
+		"nukalbu",
+		"nukalbėjau",
+		"nukalbėdavau",
+		"nukalbėsiu",
+		"nukalbėčiau",
+		"nukalbi",
+		"nukalbėjai",
+		"nukalbėdavai",
+		"nukalbėsi",
+		"nukalbėtum",
+		"nukalbėtumei",
+		"nukalba",
+		"nukalbėjo",
+		"nukalbėdavo",
+		"nukalbės",
+		"nukalbėtų",
+		"nukalbame",
+		"nukalbam",
+		"nukalbėjome",
+		"nukalbėjom",
+		"nukalbėdavome",
+		"nukalbėdavom",
+		"nukalbėsime",
+		"nukalbėsim",
+		"nukalbėtumėme",
+		"nukalbėtumėm",
+		"nukalbėtume",
+		"nukalbate",
+		"nukalbat",
+		"nukalbėjote",
+		"nukalbėjot",
+		"nukalbėdavote",
+		"nukalbėdavot",
+		"nukalbėsite",
+		"nukalbėsit",
+		"nukalbėtumėte",
+		"nukalbėtumėt",
+		"nukalbėk",
+		"nukalbėki",
+		"nukalbėkime",
+		"nukalbėkim",
+		"nukalbėkite",
+		"nukalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nukalbė́k, nukalbė́ki",
 					"secondPlural": "nukalbė́kite, nukalbė́kit",
 					"firstPlural": "nukalbė́kime, nukalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nukalbu",
+					"secondSingular": "nukalbi",
+					"thirdSingular": "nukalba",
+					"firstPlural": "nukalbame, nukalbam",
+					"secondPlural": "nukalbate, nukalbat",
+					"thirdPlural": "nukalba"
+				},
+				"past": {
+					"firstSingular": "nukalbėjau",
+					"secondSingular": "nukalbėjai",
+					"thirdSingular": "nukalbėjo",
+					"firstPlural": "nukalbėjome, nukalbėjom",
+					"secondPlural": "nukalbėjote, nukalbėjot",
+					"thirdPlural": "nukalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nukalbėdavau",
+					"secondSingular": "nukalbėdavai",
+					"thirdSingular": "nukalbėdavo",
+					"firstPlural": "nukalbėdavome, nukalbėdavom",
+					"secondPlural": "nukalbėdavote, nukalbėdavot",
+					"thirdPlural": "nukalbėdavo"
+				},
+				"future": {
+					"firstSingular": "nukalbėsiu",
+					"secondSingular": "nukalbėsi",
+					"thirdSingular": "nukalbės",
+					"firstPlural": "nukalbėsime, nukalbėsim",
+					"secondPlural": "nukalbėsite, nukalbėsit",
+					"thirdPlural": "nukalbės"
+				},
+				"conditional": {
+					"firstSingular": "nukalbėčiau",
+					"secondSingular": "nukalbėtum, nukalbėtumei",
+					"thirdSingular": "nukalbėtų",
+					"firstPlural": "nukalbėtumėme, nukalbėtumėm, nukalbėtume",
+					"secondPlural": "nukalbėtumėte, nukalbėtumėt",
+					"thirdPlural": "nukalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nukalbėk, nukalbėki",
+					"secondPlural": "nukalbėkite, nukalbėkit",
+					"firstPlural": "nukalbėkime, nukalbėkim"
 				}
 			}
 		}

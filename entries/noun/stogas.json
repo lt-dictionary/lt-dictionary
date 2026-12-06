@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stógas",
 	"plain": "stogas",
+	"stressedForms": [
+		"stógas"
+	],
+	"plainForms": [
+		"stogas",
+		"stogai",
+		"stogo",
+		"stogų",
+		"stogui",
+		"stogams",
+		"stogą",
+		"stogus",
+		"stogu",
+		"stogais",
+		"stoge",
+		"stoguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stogaĩs",
 					"locative": "stoguosè",
 					"vocative": "stogaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stogas",
+					"genitive": "stogo",
+					"dative": "stogui",
+					"accusative": "stogą",
+					"instrumental": "stogu",
+					"locative": "stoge",
+					"vocative": "stoge"
+				},
+				"plural": {
+					"nominative": "stogai",
+					"genitive": "stogų",
+					"dative": "stogams",
+					"accusative": "stogus",
+					"instrumental": "stogais",
+					"locative": "stoguose",
+					"vocative": "stogai"
 				}
 			}
 		}

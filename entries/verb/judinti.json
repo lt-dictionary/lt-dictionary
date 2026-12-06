@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "jùdinti",
 	"plain": "judinti",
+	"stressedForms": [
+		"jùdinti"
+	],
+	"plainForms": [
+		"judinti",
+		"judinu",
+		"judinau",
+		"judindavau",
+		"judinsiu",
+		"judinčiau",
+		"judini",
+		"judinai",
+		"judindavai",
+		"judinsi",
+		"judintum",
+		"judintumei",
+		"judina",
+		"judino",
+		"judindavo",
+		"judins",
+		"judintų",
+		"judiname",
+		"judinam",
+		"judinome",
+		"judinom",
+		"judindavome",
+		"judindavom",
+		"judinsime",
+		"judinsim",
+		"judintumėme",
+		"judintumėm",
+		"judintume",
+		"judinate",
+		"judinat",
+		"judinote",
+		"judinot",
+		"judindavote",
+		"judindavot",
+		"judinsite",
+		"judinsit",
+		"judintumėte",
+		"judintumėt",
+		"judink",
+		"judinki",
+		"judinkime",
+		"judinkim",
+		"judinkite",
+		"judinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "jùdink, jùdinki",
 					"secondPlural": "jùdinkite, jùdinkit",
 					"firstPlural": "jùdinkime, jùdinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "judinu",
+					"secondSingular": "judini",
+					"thirdSingular": "judina",
+					"firstPlural": "judiname, judinam",
+					"secondPlural": "judinate, judinat",
+					"thirdPlural": "judina"
+				},
+				"past": {
+					"firstSingular": "judinau",
+					"secondSingular": "judinai",
+					"thirdSingular": "judino",
+					"firstPlural": "judinome, judinom",
+					"secondPlural": "judinote, judinot",
+					"thirdPlural": "judino"
+				},
+				"pastFrequent": {
+					"firstSingular": "judindavau",
+					"secondSingular": "judindavai",
+					"thirdSingular": "judindavo",
+					"firstPlural": "judindavome, judindavom",
+					"secondPlural": "judindavote, judindavot",
+					"thirdPlural": "judindavo"
+				},
+				"future": {
+					"firstSingular": "judinsiu",
+					"secondSingular": "judinsi",
+					"thirdSingular": "judins",
+					"firstPlural": "judinsime, judinsim",
+					"secondPlural": "judinsite, judinsit",
+					"thirdPlural": "judins"
+				},
+				"conditional": {
+					"firstSingular": "judinčiau",
+					"secondSingular": "judintum, judintumei",
+					"thirdSingular": "judintų",
+					"firstPlural": "judintumėme, judintumėm, judintume",
+					"secondPlural": "judintumėte, judintumėt",
+					"thirdPlural": "judintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "judink, judinki",
+					"secondPlural": "judinkite, judinkit",
+					"firstPlural": "judinkime, judinkim"
 				}
 			}
 		}

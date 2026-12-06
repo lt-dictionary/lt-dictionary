@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "boikotúoti",
 	"plain": "boikotuoti",
+	"stressedForms": [
+		"boikotúoti"
+	],
+	"plainForms": [
+		"boikotuoti",
+		"boikotuoju",
+		"boikotavau",
+		"boikotuodavau",
+		"boikotuosiu",
+		"boikotuočiau",
+		"boikotuoji",
+		"boikotavai",
+		"boikotuodavai",
+		"boikotuosi",
+		"boikotuotum",
+		"boikotuotumei",
+		"boikotuoja",
+		"boikotavo",
+		"boikotuodavo",
+		"boikotuos",
+		"boikotuotų",
+		"boikotuojame",
+		"boikotuojam",
+		"boikotavome",
+		"boikotavom",
+		"boikotuodavome",
+		"boikotuodavom",
+		"boikotuosime",
+		"boikotuosim",
+		"boikotuotumėme",
+		"boikotuotumėm",
+		"boikotuotume",
+		"boikotuojate",
+		"boikotuojat",
+		"boikotavote",
+		"boikotavot",
+		"boikotuodavote",
+		"boikotuodavot",
+		"boikotuosite",
+		"boikotuosit",
+		"boikotuotumėte",
+		"boikotuotumėt",
+		"boikotuok",
+		"boikotuoki",
+		"boikotuokime",
+		"boikotuokim",
+		"boikotuokite",
+		"boikotuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "boikotúok, boikotúoki",
 					"secondPlural": "boikotúokite, boikotúokit",
 					"firstPlural": "boikotúokime, boikotúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "boikotuoju",
+					"secondSingular": "boikotuoji",
+					"thirdSingular": "boikotuoja",
+					"firstPlural": "boikotuojame, boikotuojam",
+					"secondPlural": "boikotuojate, boikotuojat",
+					"thirdPlural": "boikotuoja"
+				},
+				"past": {
+					"firstSingular": "boikotavau",
+					"secondSingular": "boikotavai",
+					"thirdSingular": "boikotavo",
+					"firstPlural": "boikotavome, boikotavom",
+					"secondPlural": "boikotavote, boikotavot",
+					"thirdPlural": "boikotavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "boikotuodavau",
+					"secondSingular": "boikotuodavai",
+					"thirdSingular": "boikotuodavo",
+					"firstPlural": "boikotuodavome, boikotuodavom",
+					"secondPlural": "boikotuodavote, boikotuodavot",
+					"thirdPlural": "boikotuodavo"
+				},
+				"future": {
+					"firstSingular": "boikotuosiu",
+					"secondSingular": "boikotuosi",
+					"thirdSingular": "boikotuos",
+					"firstPlural": "boikotuosime, boikotuosim",
+					"secondPlural": "boikotuosite, boikotuosit",
+					"thirdPlural": "boikotuos"
+				},
+				"conditional": {
+					"firstSingular": "boikotuočiau",
+					"secondSingular": "boikotuotum, boikotuotumei",
+					"thirdSingular": "boikotuotų",
+					"firstPlural": "boikotuotumėme, boikotuotumėm, boikotuotume",
+					"secondPlural": "boikotuotumėte, boikotuotumėt",
+					"thirdPlural": "boikotuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "boikotuok, boikotuoki",
+					"secondPlural": "boikotuokite, boikotuokit",
+					"firstPlural": "boikotuokime, boikotuokim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pingvìnas",
 	"plain": "pingvinas",
+	"stressedForms": [
+		"pingvìnas"
+	],
+	"plainForms": [
+		"pingvinas",
+		"pingvinai",
+		"pingvino",
+		"pingvinų",
+		"pingvinui",
+		"pingvinams",
+		"pingviną",
+		"pingvinus",
+		"pingvinu",
+		"pingvinais",
+		"pingvine",
+		"pingvinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pingvìnais",
 					"locative": "pingvìnuose",
 					"vocative": "pingvìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pingvinas",
+					"genitive": "pingvino",
+					"dative": "pingvinui",
+					"accusative": "pingviną",
+					"instrumental": "pingvinu",
+					"locative": "pingvine",
+					"vocative": "pingvine"
+				},
+				"plural": {
+					"nominative": "pingvinai",
+					"genitive": "pingvinų",
+					"dative": "pingvinams",
+					"accusative": "pingvinus",
+					"instrumental": "pingvinais",
+					"locative": "pingvinuose",
+					"vocative": "pingvinai"
 				}
 			}
 		}

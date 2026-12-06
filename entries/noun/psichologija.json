@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "psichològija",
 	"plain": "psichologija",
+	"stressedForms": [
+		"psichològija"
+	],
+	"plainForms": [
+		"psichologija",
+		"psichologijos",
+		"psichologijų",
+		"psichologijai",
+		"psichologijoms",
+		"psichologiją",
+		"psichologijas",
+		"psichologijomis",
+		"psichologijoje",
+		"psichologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "psichològijomis",
 					"locative": "psichològijose",
 					"vocative": "psichològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "psichologija",
+					"genitive": "psichologijos",
+					"dative": "psichologijai",
+					"accusative": "psichologiją",
+					"instrumental": "psichologija",
+					"locative": "psichologijoje",
+					"vocative": "psichologija"
+				},
+				"plural": {
+					"nominative": "psichologijos",
+					"genitive": "psichologijų",
+					"dative": "psichologijoms",
+					"accusative": "psichologijas",
+					"instrumental": "psichologijomis",
+					"locative": "psichologijose",
+					"vocative": "psichologijos"
 				}
 			}
 		}

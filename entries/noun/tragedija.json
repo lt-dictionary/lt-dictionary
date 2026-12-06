@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tragèdija",
 	"plain": "tragedija",
+	"stressedForms": [
+		"tragèdija"
+	],
+	"plainForms": [
+		"tragedija",
+		"tragedijos",
+		"tragedijų",
+		"tragedijai",
+		"tragedijoms",
+		"tragediją",
+		"tragedijas",
+		"tragedijomis",
+		"tragedijoje",
+		"tragedijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tragèdijomis",
 					"locative": "tragèdijose",
 					"vocative": "tragèdijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tragedija",
+					"genitive": "tragedijos",
+					"dative": "tragedijai",
+					"accusative": "tragediją",
+					"instrumental": "tragedija",
+					"locative": "tragedijoje",
+					"vocative": "tragedija"
+				},
+				"plural": {
+					"nominative": "tragedijos",
+					"genitive": "tragedijų",
+					"dative": "tragedijoms",
+					"accusative": "tragedijas",
+					"instrumental": "tragedijomis",
+					"locative": "tragedijose",
+					"vocative": "tragedijos"
 				}
 			}
 		}

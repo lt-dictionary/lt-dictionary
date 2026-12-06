@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "áinis",
 	"plain": "ainis",
+	"stressedForms": [
+		"áinis"
+	],
+	"plainForms": [
+		"ainis",
+		"ainiai",
+		"ainio",
+		"ainių",
+		"ainiui",
+		"ainiams",
+		"ainį",
+		"ainius",
+		"ainiu",
+		"ainiais",
+		"ainyje",
+		"ainiuose",
+		"aini"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "áiniais",
 					"locative": "áiniuose",
 					"vocative": "áiniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ainis",
+					"genitive": "ainio",
+					"dative": "ainiui",
+					"accusative": "ainį",
+					"instrumental": "ainiu",
+					"locative": "ainyje",
+					"vocative": "aini"
+				},
+				"plural": {
+					"nominative": "ainiai",
+					"genitive": "ainių",
+					"dative": "ainiams",
+					"accusative": "ainius",
+					"instrumental": "ainiais",
+					"locative": "ainiuose",
+					"vocative": "ainiai"
 				}
 			}
 		}

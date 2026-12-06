@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kur̃ti",
 	"plain": "kurti",
+	"stressedForms": [
+		"kur̃ti"
+	],
+	"plainForms": [
+		"kurti",
+		"kuriu",
+		"kūriau",
+		"kurdavau",
+		"kursiu",
+		"kurčiau",
+		"kuri",
+		"kūrei",
+		"kurdavai",
+		"kursi",
+		"kurtum",
+		"kurtumei",
+		"kuria",
+		"kūrė",
+		"kurdavo",
+		"kurs",
+		"kurtų",
+		"kuriame",
+		"kuriam",
+		"kūrėme",
+		"kūrėm",
+		"kurdavome",
+		"kurdavom",
+		"kursime",
+		"kursim",
+		"kurtumėme",
+		"kurtumėm",
+		"kurtume",
+		"kuriate",
+		"kuriat",
+		"kūrėte",
+		"kūrėt",
+		"kurdavote",
+		"kurdavot",
+		"kursite",
+		"kursit",
+		"kurtumėte",
+		"kurtumėt",
+		"kurk",
+		"kurki",
+		"kurkime",
+		"kurkim",
+		"kurkite",
+		"kurkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kur̃k, kur̃ki",
 					"secondPlural": "kur̃kite, kur̃kit",
 					"firstPlural": "kur̃kime, kur̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kuriu",
+					"secondSingular": "kuri",
+					"thirdSingular": "kuria",
+					"firstPlural": "kuriame, kuriam",
+					"secondPlural": "kuriate, kuriat",
+					"thirdPlural": "kuria"
+				},
+				"past": {
+					"firstSingular": "kūriau",
+					"secondSingular": "kūrei",
+					"thirdSingular": "kūrė",
+					"firstPlural": "kūrėme, kūrėm",
+					"secondPlural": "kūrėte, kūrėt",
+					"thirdPlural": "kūrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kurdavau",
+					"secondSingular": "kurdavai",
+					"thirdSingular": "kurdavo",
+					"firstPlural": "kurdavome, kurdavom",
+					"secondPlural": "kurdavote, kurdavot",
+					"thirdPlural": "kurdavo"
+				},
+				"future": {
+					"firstSingular": "kursiu",
+					"secondSingular": "kursi",
+					"thirdSingular": "kurs",
+					"firstPlural": "kursime, kursim",
+					"secondPlural": "kursite, kursit",
+					"thirdPlural": "kurs"
+				},
+				"conditional": {
+					"firstSingular": "kurčiau",
+					"secondSingular": "kurtum, kurtumei",
+					"thirdSingular": "kurtų",
+					"firstPlural": "kurtumėme, kurtumėm, kurtume",
+					"secondPlural": "kurtumėte, kurtumėt",
+					"thirdPlural": "kurtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kurk, kurki",
+					"secondPlural": "kurkite, kurkit",
+					"firstPlural": "kurkime, kurkim"
 				}
 			}
 		}

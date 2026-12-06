@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pritarìmas",
 	"plain": "pritarimas",
+	"stressedForms": [
+		"pritarìmas"
+	],
+	"plainForms": [
+		"pritarimas",
+		"pritarimai",
+		"pritarimo",
+		"pritarimų",
+		"pritarimui",
+		"pritarimams",
+		"pritarimą",
+		"pritarimus",
+		"pritarimu",
+		"pritarimais",
+		"pritarime",
+		"pritarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pritarìmais",
 					"locative": "pritarìmuose",
 					"vocative": "pritarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pritarimas",
+					"genitive": "pritarimo",
+					"dative": "pritarimui",
+					"accusative": "pritarimą",
+					"instrumental": "pritarimu",
+					"locative": "pritarime",
+					"vocative": "pritarime"
+				},
+				"plural": {
+					"nominative": "pritarimai",
+					"genitive": "pritarimų",
+					"dative": "pritarimams",
+					"accusative": "pritarimus",
+					"instrumental": "pritarimais",
+					"locative": "pritarimuose",
+					"vocative": "pritarimai"
 				}
 			}
 		}

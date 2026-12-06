@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "giñčas",
 	"plain": "ginčas",
+	"stressedForms": [
+		"giñčas"
+	],
+	"plainForms": [
+		"ginčas",
+		"ginčai",
+		"ginčo",
+		"ginčų",
+		"ginčui",
+		"ginčams",
+		"ginčą",
+		"ginčus",
+		"ginču",
+		"ginčais",
+		"ginče",
+		"ginčuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ginčaĩs",
 					"locative": "ginčuosè",
 					"vocative": "ginčaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ginčas",
+					"genitive": "ginčo",
+					"dative": "ginčui",
+					"accusative": "ginčą",
+					"instrumental": "ginču",
+					"locative": "ginče",
+					"vocative": "ginče"
+				},
+				"plural": {
+					"nominative": "ginčai",
+					"genitive": "ginčų",
+					"dative": "ginčams",
+					"accusative": "ginčus",
+					"instrumental": "ginčais",
+					"locative": "ginčuose",
+					"vocative": "ginčai"
 				}
 			}
 		}

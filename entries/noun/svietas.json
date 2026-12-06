@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sviẽtas",
 	"plain": "svietas",
+	"stressedForms": [
+		"sviẽtas"
+	],
+	"plainForms": [
+		"svietas",
+		"svietai",
+		"svieto",
+		"svietų",
+		"svietui",
+		"svietams",
+		"svietą",
+		"svietus",
+		"svietu",
+		"svietais",
+		"sviete",
+		"svietuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sviẽtais",
 					"locative": "sviẽtuose",
 					"vocative": "sviẽtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svietas",
+					"genitive": "svieto",
+					"dative": "svietui",
+					"accusative": "svietą",
+					"instrumental": "svietu",
+					"locative": "sviete",
+					"vocative": "sviete"
+				},
+				"plural": {
+					"nominative": "svietai",
+					"genitive": "svietų",
+					"dative": "svietams",
+					"accusative": "svietus",
+					"instrumental": "svietais",
+					"locative": "svietuose",
+					"vocative": "svietai"
 				}
 			}
 		}

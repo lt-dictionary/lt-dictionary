@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "legiònas",
 	"plain": "legionas",
+	"stressedForms": [
+		"legiònas"
+	],
+	"plainForms": [
+		"legionas",
+		"legionai",
+		"legiono",
+		"legionų",
+		"legionui",
+		"legionams",
+		"legioną",
+		"legionus",
+		"legionu",
+		"legionais",
+		"legione",
+		"legionuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "legiònais",
 					"locative": "legiònuose",
 					"vocative": "legiònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "legionas",
+					"genitive": "legiono",
+					"dative": "legionui",
+					"accusative": "legioną",
+					"instrumental": "legionu",
+					"locative": "legione",
+					"vocative": "legione"
+				},
+				"plural": {
+					"nominative": "legionai",
+					"genitive": "legionų",
+					"dative": "legionams",
+					"accusative": "legionus",
+					"instrumental": "legionais",
+					"locative": "legionuose",
+					"vocative": "legionai"
 				}
 			}
 		}

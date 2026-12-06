@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "dokumentìnis",
 	"plain": "dokumentinis",
+	"stressedForms": [
+		"dokumentìnis"
+	],
+	"plainForms": [
+		"dokumentinis",
+		"dokumentiniai",
+		"dokumentinė",
+		"dokumentinės",
+		"dokumentinio",
+		"dokumentinių",
+		"dokumentiniam",
+		"dokumentiniams",
+		"dokumentinei",
+		"dokumentinėms",
+		"dokumentinį",
+		"dokumentinius",
+		"dokumentinę",
+		"dokumentines",
+		"dokumentiniu",
+		"dokumentiniais",
+		"dokumentine",
+		"dokumentinėmis",
+		"dokumentiniame",
+		"dokumentiniuose",
+		"dokumentinėje",
+		"dokumentinėse",
+		"dokumentinysis",
+		"dokumentinieji",
+		"dokumentinioji",
+		"dokumentiniosios",
+		"dokumentiniojo",
+		"dokumentiniųjų",
+		"dokumentiniajam",
+		"dokumentiniesiems",
+		"dokumentiniajai",
+		"dokumentiniosioms",
+		"dokumentinįjį",
+		"dokumentiniuosius",
+		"dokumentiniąją",
+		"dokumentiniąsias",
+		"dokumentiniuoju",
+		"dokumentiniaisiais",
+		"dokumentiniąja",
+		"dokumentiniosiomis",
+		"dokumentiniajame",
+		"dokumentiniuosiuose",
+		"dokumentiniojoje",
+		"dokumentiniosiose",
+		"dokumentinesnis",
+		"dokumentinesni",
+		"dokumentinesnė",
+		"dokumentinesnės",
+		"dokumentinesnio",
+		"dokumentinesnių",
+		"dokumentinesniam",
+		"dokumentinesniems",
+		"dokumentinesnei",
+		"dokumentinesnėms",
+		"dokumentinesnį",
+		"dokumentinesnius",
+		"dokumentinesnę",
+		"dokumentinesnes",
+		"dokumentinesniu",
+		"dokumentinesniais",
+		"dokumentinesne",
+		"dokumentinesnėmis",
+		"dokumentinesniame",
+		"dokumentinesniuose",
+		"dokumentinesnėje",
+		"dokumentinesnėse",
+		"dokumentiniausias",
+		"dokumentiniausi",
+		"dokumentiniausia",
+		"dokumentiniausios",
+		"dokumentiniausio",
+		"dokumentiniausių",
+		"dokumentiniausiam",
+		"dokumentiniausiems",
+		"dokumentiniausiai",
+		"dokumentiniausioms",
+		"dokumentiniausią",
+		"dokumentiniausius",
+		"dokumentiniausiu",
+		"dokumentiniausiais",
+		"dokumentiniausiomis",
+		"dokumentiniausiame",
+		"dokumentiniausiuose",
+		"dokumentiniausioje",
+		"dokumentiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "dokumentiniáusiomis",
 					"locative": "dokumentiniáusiose",
 					"vocative": "dokumentiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dokumentinis",
+					"genitive": "dokumentinio",
+					"dative": "dokumentiniam",
+					"accusative": "dokumentinį",
+					"instrumental": "dokumentiniu",
+					"locative": "dokumentiniame",
+					"vocative": "dokumentinis"
+				},
+				"masculine.plural": {
+					"nominative": "dokumentiniai",
+					"genitive": "dokumentinių",
+					"dative": "dokumentiniams",
+					"accusative": "dokumentinius",
+					"instrumental": "dokumentiniais",
+					"locative": "dokumentiniuose",
+					"vocative": "dokumentiniai"
+				},
+				"feminine.singular": {
+					"nominative": "dokumentinė",
+					"genitive": "dokumentinės",
+					"dative": "dokumentinei",
+					"accusative": "dokumentinę",
+					"instrumental": "dokumentine",
+					"locative": "dokumentinėje",
+					"vocative": "dokumentinė"
+				},
+				"feminine.plural": {
+					"nominative": "dokumentinės",
+					"genitive": "dokumentinių",
+					"dative": "dokumentinėms",
+					"accusative": "dokumentines",
+					"instrumental": "dokumentinėmis",
+					"locative": "dokumentinėse",
+					"vocative": "dokumentinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dokumentinysis",
+					"genitive": "dokumentiniojo",
+					"dative": "dokumentiniajam",
+					"accusative": "dokumentinįjį",
+					"instrumental": "dokumentiniuoju",
+					"locative": "dokumentiniajame",
+					"vocative": "dokumentinysis"
+				},
+				"masculine.plural": {
+					"nominative": "dokumentinieji",
+					"genitive": "dokumentiniųjų",
+					"dative": "dokumentiniesiems",
+					"accusative": "dokumentiniuosius",
+					"instrumental": "dokumentiniaisiais",
+					"locative": "dokumentiniuosiuose",
+					"vocative": "dokumentinieji"
+				},
+				"feminine.singular": {
+					"nominative": "dokumentinioji",
+					"genitive": "dokumentiniosios",
+					"dative": "dokumentiniajai",
+					"accusative": "dokumentiniąją",
+					"instrumental": "dokumentiniąja",
+					"locative": "dokumentiniojoje",
+					"vocative": "dokumentinioji"
+				},
+				"feminine.plural": {
+					"nominative": "dokumentiniosios",
+					"genitive": "dokumentiniųjų",
+					"dative": "dokumentiniosioms",
+					"accusative": "dokumentiniąsias",
+					"instrumental": "dokumentiniosiomis",
+					"locative": "dokumentiniosiose",
+					"vocative": "dokumentiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "dokumentinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dokumentinesnis",
+					"genitive": "dokumentinesnio",
+					"dative": "dokumentinesniam",
+					"accusative": "dokumentinesnį",
+					"instrumental": "dokumentinesniu",
+					"locative": "dokumentinesniame",
+					"vocative": "dokumentinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "dokumentinesni",
+					"genitive": "dokumentinesnių",
+					"dative": "dokumentinesniems",
+					"accusative": "dokumentinesnius",
+					"instrumental": "dokumentinesniais",
+					"locative": "dokumentinesniuose",
+					"vocative": "dokumentinesni"
+				},
+				"feminine.singular": {
+					"nominative": "dokumentinesnė",
+					"genitive": "dokumentinesnės",
+					"dative": "dokumentinesnei",
+					"accusative": "dokumentinesnę",
+					"instrumental": "dokumentinesne",
+					"locative": "dokumentinesnėje",
+					"vocative": "dokumentinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "dokumentinesnės",
+					"genitive": "dokumentinesnių",
+					"dative": "dokumentinesnėms",
+					"accusative": "dokumentinesnes",
+					"instrumental": "dokumentinesnėmis",
+					"locative": "dokumentinesnėse",
+					"vocative": "dokumentinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "dokumentiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dokumentiniausias",
+					"genitive": "dokumentiniausio",
+					"dative": "dokumentiniausiam",
+					"accusative": "dokumentiniausią",
+					"instrumental": "dokumentiniausiu",
+					"locative": "dokumentiniausiame",
+					"vocative": "dokumentiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "dokumentiniausi",
+					"genitive": "dokumentiniausių",
+					"dative": "dokumentiniausiems",
+					"accusative": "dokumentiniausius",
+					"instrumental": "dokumentiniausiais",
+					"locative": "dokumentiniausiuose",
+					"vocative": "dokumentiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "dokumentiniausia",
+					"genitive": "dokumentiniausios",
+					"dative": "dokumentiniausiai",
+					"accusative": "dokumentiniausią",
+					"instrumental": "dokumentiniausia",
+					"locative": "dokumentiniausioje",
+					"vocative": "dokumentiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "dokumentiniausios",
+					"genitive": "dokumentiniausių",
+					"dative": "dokumentiniausioms",
+					"accusative": "dokumentiniausias",
+					"instrumental": "dokumentiniausiomis",
+					"locative": "dokumentiniausiose",
+					"vocative": "dokumentiniausios"
 				}
 			}
 		}

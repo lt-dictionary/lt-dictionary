@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "chalãtas",
 	"plain": "chalatas",
+	"stressedForms": [
+		"chalãtas"
+	],
+	"plainForms": [
+		"chalatas",
+		"chalatai",
+		"chalato",
+		"chalatų",
+		"chalatui",
+		"chalatams",
+		"chalatą",
+		"chalatus",
+		"chalatu",
+		"chalatais",
+		"chalate",
+		"chalatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "chalãtais",
 					"locative": "chalãtuose",
 					"vocative": "chalãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "chalatas",
+					"genitive": "chalato",
+					"dative": "chalatui",
+					"accusative": "chalatą",
+					"instrumental": "chalatu",
+					"locative": "chalate",
+					"vocative": "chalate"
+				},
+				"plural": {
+					"nominative": "chalatai",
+					"genitive": "chalatų",
+					"dative": "chalatams",
+					"accusative": "chalatus",
+					"instrumental": "chalatais",
+					"locative": "chalatuose",
+					"vocative": "chalatai"
 				}
 			}
 		}

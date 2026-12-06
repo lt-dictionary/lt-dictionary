@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "boikòtas",
 	"plain": "boikotas",
+	"stressedForms": [
+		"boikòtas"
+	],
+	"plainForms": [
+		"boikotas",
+		"boikotai",
+		"boikoto",
+		"boikotų",
+		"boikotui",
+		"boikotams",
+		"boikotą",
+		"boikotus",
+		"boikotu",
+		"boikotais",
+		"boikote",
+		"boikotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "boikòtais",
 					"locative": "boikòtuose",
 					"vocative": "boikòtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "boikotas",
+					"genitive": "boikoto",
+					"dative": "boikotui",
+					"accusative": "boikotą",
+					"instrumental": "boikotu",
+					"locative": "boikote",
+					"vocative": "boikote"
+				},
+				"plural": {
+					"nominative": "boikotai",
+					"genitive": "boikotų",
+					"dative": "boikotams",
+					"accusative": "boikotus",
+					"instrumental": "boikotais",
+					"locative": "boikotuose",
+					"vocative": "boikotai"
 				}
 			}
 		}

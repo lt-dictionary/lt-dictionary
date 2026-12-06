@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kiaulíena",
 	"plain": "kiauliena",
+	"stressedForms": [
+		"kiaulíena"
+	],
+	"plainForms": [
+		"kiauliena",
+		"kiaulienos",
+		"kiaulienų",
+		"kiaulienai",
+		"kiaulienoms",
+		"kiaulieną",
+		"kiaulienas",
+		"kiaulienomis",
+		"kiaulienoje",
+		"kiaulienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kiaulíenomis",
 					"locative": "kiaulíenose",
 					"vocative": "kiaulíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiauliena",
+					"genitive": "kiaulienos",
+					"dative": "kiaulienai",
+					"accusative": "kiaulieną",
+					"instrumental": "kiauliena",
+					"locative": "kiaulienoje",
+					"vocative": "kiauliena"
+				},
+				"plural": {
+					"nominative": "kiaulienos",
+					"genitive": "kiaulienų",
+					"dative": "kiaulienoms",
+					"accusative": "kiaulienas",
+					"instrumental": "kiaulienomis",
+					"locative": "kiaulienose",
+					"vocative": "kiaulienos"
 				}
 			}
 		}

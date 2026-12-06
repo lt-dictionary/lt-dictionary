@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "nacionãlinis",
 	"plain": "nacionalinis",
+	"stressedForms": [
+		"nacionãlinis"
+	],
+	"plainForms": [
+		"nacionalinis",
+		"nacionaliniai",
+		"nacionalinė",
+		"nacionalinės",
+		"nacionalinio",
+		"nacionalinių",
+		"nacionaliniam",
+		"nacionaliniams",
+		"nacionalinei",
+		"nacionalinėms",
+		"nacionalinį",
+		"nacionalinius",
+		"nacionalinę",
+		"nacionalines",
+		"nacionaliniu",
+		"nacionaliniais",
+		"nacionaline",
+		"nacionalinėmis",
+		"nacionaliniame",
+		"nacionaliniuose",
+		"nacionalinėje",
+		"nacionalinėse",
+		"nacionalinysis",
+		"nacionalinieji",
+		"nacionalinioji",
+		"nacionaliniosios",
+		"nacionaliniojo",
+		"nacionaliniųjų",
+		"nacionaliniajam",
+		"nacionaliniesiems",
+		"nacionaliniajai",
+		"nacionaliniosioms",
+		"nacionalinįjį",
+		"nacionaliniuosius",
+		"nacionaliniąją",
+		"nacionaliniąsias",
+		"nacionaliniuoju",
+		"nacionaliniaisiais",
+		"nacionaliniąja",
+		"nacionaliniosiomis",
+		"nacionaliniajame",
+		"nacionaliniuosiuose",
+		"nacionaliniojoje",
+		"nacionaliniosiose",
+		"nacionalinesnis",
+		"nacionalinesni",
+		"nacionalinesnė",
+		"nacionalinesnės",
+		"nacionalinesnio",
+		"nacionalinesnių",
+		"nacionalinesniam",
+		"nacionalinesniems",
+		"nacionalinesnei",
+		"nacionalinesnėms",
+		"nacionalinesnį",
+		"nacionalinesnius",
+		"nacionalinesnę",
+		"nacionalinesnes",
+		"nacionalinesniu",
+		"nacionalinesniais",
+		"nacionalinesne",
+		"nacionalinesnėmis",
+		"nacionalinesniame",
+		"nacionalinesniuose",
+		"nacionalinesnėje",
+		"nacionalinesnėse",
+		"nacionaliniausias",
+		"nacionaliniausi",
+		"nacionaliniausia",
+		"nacionaliniausios",
+		"nacionaliniausio",
+		"nacionaliniausių",
+		"nacionaliniausiam",
+		"nacionaliniausiems",
+		"nacionaliniausiai",
+		"nacionaliniausioms",
+		"nacionaliniausią",
+		"nacionaliniausius",
+		"nacionaliniausiu",
+		"nacionaliniausiais",
+		"nacionaliniausiomis",
+		"nacionaliniausiame",
+		"nacionaliniausiuose",
+		"nacionaliniausioje",
+		"nacionaliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "nacionaliniáusiomis",
 					"locative": "nacionaliniáusiose",
 					"vocative": "nacionaliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nacionalinis",
+					"genitive": "nacionalinio",
+					"dative": "nacionaliniam",
+					"accusative": "nacionalinį",
+					"instrumental": "nacionaliniu",
+					"locative": "nacionaliniame",
+					"vocative": "nacionalinis"
+				},
+				"masculine.plural": {
+					"nominative": "nacionaliniai",
+					"genitive": "nacionalinių",
+					"dative": "nacionaliniams",
+					"accusative": "nacionalinius",
+					"instrumental": "nacionaliniais",
+					"locative": "nacionaliniuose",
+					"vocative": "nacionaliniai"
+				},
+				"feminine.singular": {
+					"nominative": "nacionalinė",
+					"genitive": "nacionalinės",
+					"dative": "nacionalinei",
+					"accusative": "nacionalinę",
+					"instrumental": "nacionaline",
+					"locative": "nacionalinėje",
+					"vocative": "nacionalinė"
+				},
+				"feminine.plural": {
+					"nominative": "nacionalinės",
+					"genitive": "nacionalinių",
+					"dative": "nacionalinėms",
+					"accusative": "nacionalines",
+					"instrumental": "nacionalinėmis",
+					"locative": "nacionalinėse",
+					"vocative": "nacionalinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nacionalinysis",
+					"genitive": "nacionaliniojo",
+					"dative": "nacionaliniajam",
+					"accusative": "nacionalinįjį",
+					"instrumental": "nacionaliniuoju",
+					"locative": "nacionaliniajame",
+					"vocative": "nacionalinysis"
+				},
+				"masculine.plural": {
+					"nominative": "nacionalinieji",
+					"genitive": "nacionaliniųjų",
+					"dative": "nacionaliniesiems",
+					"accusative": "nacionaliniuosius",
+					"instrumental": "nacionaliniaisiais",
+					"locative": "nacionaliniuosiuose",
+					"vocative": "nacionalinieji"
+				},
+				"feminine.singular": {
+					"nominative": "nacionalinioji",
+					"genitive": "nacionaliniosios",
+					"dative": "nacionaliniajai",
+					"accusative": "nacionaliniąją",
+					"instrumental": "nacionaliniąja",
+					"locative": "nacionaliniojoje",
+					"vocative": "nacionalinioji"
+				},
+				"feminine.plural": {
+					"nominative": "nacionaliniosios",
+					"genitive": "nacionaliniųjų",
+					"dative": "nacionaliniosioms",
+					"accusative": "nacionaliniąsias",
+					"instrumental": "nacionaliniosiomis",
+					"locative": "nacionaliniosiose",
+					"vocative": "nacionaliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "nacionalinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nacionalinesnis",
+					"genitive": "nacionalinesnio",
+					"dative": "nacionalinesniam",
+					"accusative": "nacionalinesnį",
+					"instrumental": "nacionalinesniu",
+					"locative": "nacionalinesniame",
+					"vocative": "nacionalinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "nacionalinesni",
+					"genitive": "nacionalinesnių",
+					"dative": "nacionalinesniems",
+					"accusative": "nacionalinesnius",
+					"instrumental": "nacionalinesniais",
+					"locative": "nacionalinesniuose",
+					"vocative": "nacionalinesni"
+				},
+				"feminine.singular": {
+					"nominative": "nacionalinesnė",
+					"genitive": "nacionalinesnės",
+					"dative": "nacionalinesnei",
+					"accusative": "nacionalinesnę",
+					"instrumental": "nacionalinesne",
+					"locative": "nacionalinesnėje",
+					"vocative": "nacionalinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "nacionalinesnės",
+					"genitive": "nacionalinesnių",
+					"dative": "nacionalinesnėms",
+					"accusative": "nacionalinesnes",
+					"instrumental": "nacionalinesnėmis",
+					"locative": "nacionalinesnėse",
+					"vocative": "nacionalinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "nacionaliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nacionaliniausias",
+					"genitive": "nacionaliniausio",
+					"dative": "nacionaliniausiam",
+					"accusative": "nacionaliniausią",
+					"instrumental": "nacionaliniausiu",
+					"locative": "nacionaliniausiame",
+					"vocative": "nacionaliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "nacionaliniausi",
+					"genitive": "nacionaliniausių",
+					"dative": "nacionaliniausiems",
+					"accusative": "nacionaliniausius",
+					"instrumental": "nacionaliniausiais",
+					"locative": "nacionaliniausiuose",
+					"vocative": "nacionaliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "nacionaliniausia",
+					"genitive": "nacionaliniausios",
+					"dative": "nacionaliniausiai",
+					"accusative": "nacionaliniausią",
+					"instrumental": "nacionaliniausia",
+					"locative": "nacionaliniausioje",
+					"vocative": "nacionaliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "nacionaliniausios",
+					"genitive": "nacionaliniausių",
+					"dative": "nacionaliniausioms",
+					"accusative": "nacionaliniausias",
+					"instrumental": "nacionaliniausiomis",
+					"locative": "nacionaliniausiose",
+					"vocative": "nacionaliniausios"
 				}
 			}
 		}

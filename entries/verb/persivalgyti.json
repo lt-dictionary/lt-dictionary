@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "persiválgyti",
 	"plain": "persivalgyti",
+	"stressedForms": [
+		"persiválgyti"
+	],
+	"plainForms": [
+		"persivalgyti",
+		"persivalgau",
+		"persivalgiau",
+		"persivalgydavau",
+		"persivalgysiu",
+		"persivalgyčiau",
+		"persivalgai",
+		"persivalgei",
+		"persivalgydavai",
+		"persivalgysi",
+		"persivalgytum",
+		"persivalgytumei",
+		"persivalgo",
+		"persivalgė",
+		"persivalgydavo",
+		"persivalgys",
+		"persivalgytų",
+		"persivalgome",
+		"persivalgom",
+		"persivalgėme",
+		"persivalgėm",
+		"persivalgydavome",
+		"persivalgydavom",
+		"persivalgysime",
+		"persivalgysim",
+		"persivalgytumėme",
+		"persivalgytumėm",
+		"persivalgytume",
+		"persivalgote",
+		"persivalgot",
+		"persivalgėte",
+		"persivalgėt",
+		"persivalgydavote",
+		"persivalgydavot",
+		"persivalgysite",
+		"persivalgysit",
+		"persivalgytumėte",
+		"persivalgytumėt",
+		"persivalgyk",
+		"persivalgyki",
+		"persivalgykime",
+		"persivalgykim",
+		"persivalgykite",
+		"persivalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "persiválgyk, persiválgyki",
 					"secondPlural": "persiválgykite, persiválgykit",
 					"firstPlural": "persiválgykime, persiválgykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "persivalgau",
+					"secondSingular": "persivalgai",
+					"thirdSingular": "persivalgo",
+					"firstPlural": "persivalgome, persivalgom",
+					"secondPlural": "persivalgote, persivalgot",
+					"thirdPlural": "persivalgo"
+				},
+				"past": {
+					"firstSingular": "persivalgiau",
+					"secondSingular": "persivalgei",
+					"thirdSingular": "persivalgė",
+					"firstPlural": "persivalgėme, persivalgėm",
+					"secondPlural": "persivalgėte, persivalgėt",
+					"thirdPlural": "persivalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "persivalgydavau",
+					"secondSingular": "persivalgydavai",
+					"thirdSingular": "persivalgydavo",
+					"firstPlural": "persivalgydavome, persivalgydavom",
+					"secondPlural": "persivalgydavote, persivalgydavot",
+					"thirdPlural": "persivalgydavo"
+				},
+				"future": {
+					"firstSingular": "persivalgysiu",
+					"secondSingular": "persivalgysi",
+					"thirdSingular": "persivalgys",
+					"firstPlural": "persivalgysime, persivalgysim",
+					"secondPlural": "persivalgysite, persivalgysit",
+					"thirdPlural": "persivalgys"
+				},
+				"conditional": {
+					"firstSingular": "persivalgyčiau",
+					"secondSingular": "persivalgytum, persivalgytumei",
+					"thirdSingular": "persivalgytų",
+					"firstPlural": "persivalgytumėme, persivalgytumėm, persivalgytume",
+					"secondPlural": "persivalgytumėte, persivalgytumėt",
+					"thirdPlural": "persivalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "persivalgyk, persivalgyki",
+					"secondPlural": "persivalgykite, persivalgykit",
+					"firstPlural": "persivalgykime, persivalgykim"
 				}
 			}
 		}

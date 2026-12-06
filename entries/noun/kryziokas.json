@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kryžiõkas",
 	"plain": "kryžiokas",
+	"stressedForms": [
+		"kryžiõkas"
+	],
+	"plainForms": [
+		"kryžiokas",
+		"kryžiokai",
+		"kryžioko",
+		"kryžiokų",
+		"kryžiokui",
+		"kryžiokams",
+		"kryžioką",
+		"kryžiokus",
+		"kryžioku",
+		"kryžiokais",
+		"kryžioke",
+		"kryžiokuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kryžiõkais",
 					"locative": "kryžiõkuose",
 					"vocative": "kryžiõkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kryžiokas",
+					"genitive": "kryžioko",
+					"dative": "kryžiokui",
+					"accusative": "kryžioką",
+					"instrumental": "kryžioku",
+					"locative": "kryžioke",
+					"vocative": "kryžioke"
+				},
+				"plural": {
+					"nominative": "kryžiokai",
+					"genitive": "kryžiokų",
+					"dative": "kryžiokams",
+					"accusative": "kryžiokus",
+					"instrumental": "kryžiokais",
+					"locative": "kryžiokuose",
+					"vocative": "kryžiokai"
 				}
 			}
 		}

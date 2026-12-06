@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "perùkas",
 	"plain": "perukas",
+	"stressedForms": [
+		"perùkas"
+	],
+	"plainForms": [
+		"perukas",
+		"perukai",
+		"peruko",
+		"perukų",
+		"perukui",
+		"perukams",
+		"peruką",
+		"perukus",
+		"peruku",
+		"perukais",
+		"peruke",
+		"perukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "perùkais",
 					"locative": "perùkuose",
 					"vocative": "perùkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "perukas",
+					"genitive": "peruko",
+					"dative": "perukui",
+					"accusative": "peruką",
+					"instrumental": "peruku",
+					"locative": "peruke",
+					"vocative": "peruke"
+				},
+				"plural": {
+					"nominative": "perukai",
+					"genitive": "perukų",
+					"dative": "perukams",
+					"accusative": "perukus",
+					"instrumental": "perukais",
+					"locative": "perukuose",
+					"vocative": "perukai"
 				}
 			}
 		}

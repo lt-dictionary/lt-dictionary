@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "mãkleris",
 	"plain": "makleris",
+	"stressedForms": [
+		"mãkleris"
+	],
+	"plainForms": [
+		"makleris",
+		"makleriai",
+		"maklerio",
+		"maklerių",
+		"makleriui",
+		"makleriams",
+		"maklerį",
+		"maklerius",
+		"makleriu",
+		"makleriais",
+		"makleryje",
+		"makleriuose",
+		"makleri"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "mãkleriais",
 					"locative": "mãkleriuose",
 					"vocative": "mãkleriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "makleris",
+					"genitive": "maklerio",
+					"dative": "makleriui",
+					"accusative": "maklerį",
+					"instrumental": "makleriu",
+					"locative": "makleryje",
+					"vocative": "makleri"
+				},
+				"plural": {
+					"nominative": "makleriai",
+					"genitive": "maklerių",
+					"dative": "makleriams",
+					"accusative": "maklerius",
+					"instrumental": "makleriais",
+					"locative": "makleriuose",
+					"vocative": "makleriai"
 				}
 			}
 		}

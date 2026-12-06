@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kaimẽlis",
 	"plain": "kaimelis",
+	"stressedForms": [
+		"kaimẽlis"
+	],
+	"plainForms": [
+		"kaimelis",
+		"kaimeliai",
+		"kaimelio",
+		"kaimelių",
+		"kaimeliui",
+		"kaimeliams",
+		"kaimelį",
+		"kaimelius",
+		"kaimeliu",
+		"kaimeliais",
+		"kaimelyje",
+		"kaimeliuose",
+		"kaimeli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kaimẽliais",
 					"locative": "kaimẽliuose",
 					"vocative": "kaimẽliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaimelis",
+					"genitive": "kaimelio",
+					"dative": "kaimeliui",
+					"accusative": "kaimelį",
+					"instrumental": "kaimeliu",
+					"locative": "kaimelyje",
+					"vocative": "kaimeli"
+				},
+				"plural": {
+					"nominative": "kaimeliai",
+					"genitive": "kaimelių",
+					"dative": "kaimeliams",
+					"accusative": "kaimelius",
+					"instrumental": "kaimeliais",
+					"locative": "kaimeliuose",
+					"vocative": "kaimeliai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "varvė́ti",
 	"plain": "varvėti",
+	"stressedForms": [
+		"varvė́ti"
+	],
+	"plainForms": [
+		"varvėti",
+		"varvu",
+		"varvėjau",
+		"varvėdavau",
+		"varvėsiu",
+		"varvėčiau",
+		"varvi",
+		"varvėjai",
+		"varvėdavai",
+		"varvėsi",
+		"varvėtum",
+		"varvėtumei",
+		"varva",
+		"varvėjo",
+		"varvėdavo",
+		"varvės",
+		"varvėtų",
+		"varvame",
+		"varvam",
+		"varvėjome",
+		"varvėjom",
+		"varvėdavome",
+		"varvėdavom",
+		"varvėsime",
+		"varvėsim",
+		"varvėtumėme",
+		"varvėtumėm",
+		"varvėtume",
+		"varvate",
+		"varvat",
+		"varvėjote",
+		"varvėjot",
+		"varvėdavote",
+		"varvėdavot",
+		"varvėsite",
+		"varvėsit",
+		"varvėtumėte",
+		"varvėtumėt",
+		"varvėk",
+		"varvėki",
+		"varvėkime",
+		"varvėkim",
+		"varvėkite",
+		"varvėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "varvė́k, varvė́ki",
 					"secondPlural": "varvė́kite, varvė́kit",
 					"firstPlural": "varvė́kime, varvė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "varvu",
+					"secondSingular": "varvi",
+					"thirdSingular": "varva",
+					"firstPlural": "varvame, varvam",
+					"secondPlural": "varvate, varvat",
+					"thirdPlural": "varva"
+				},
+				"past": {
+					"firstSingular": "varvėjau",
+					"secondSingular": "varvėjai",
+					"thirdSingular": "varvėjo",
+					"firstPlural": "varvėjome, varvėjom",
+					"secondPlural": "varvėjote, varvėjot",
+					"thirdPlural": "varvėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "varvėdavau",
+					"secondSingular": "varvėdavai",
+					"thirdSingular": "varvėdavo",
+					"firstPlural": "varvėdavome, varvėdavom",
+					"secondPlural": "varvėdavote, varvėdavot",
+					"thirdPlural": "varvėdavo"
+				},
+				"future": {
+					"firstSingular": "varvėsiu",
+					"secondSingular": "varvėsi",
+					"thirdSingular": "varvės",
+					"firstPlural": "varvėsime, varvėsim",
+					"secondPlural": "varvėsite, varvėsit",
+					"thirdPlural": "varvės"
+				},
+				"conditional": {
+					"firstSingular": "varvėčiau",
+					"secondSingular": "varvėtum, varvėtumei",
+					"thirdSingular": "varvėtų",
+					"firstPlural": "varvėtumėme, varvėtumėm, varvėtume",
+					"secondPlural": "varvėtumėte, varvėtumėt",
+					"thirdPlural": "varvėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "varvėk, varvėki",
+					"secondPlural": "varvėkite, varvėkit",
+					"firstPlural": "varvėkime, varvėkim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kaitrà",
 	"plain": "kaitra",
+	"stressedForms": [
+		"kaitrà"
+	],
+	"plainForms": [
+		"kaitra",
+		"kaitros",
+		"kaitrų",
+		"kaitrai",
+		"kaitroms",
+		"kaitrą",
+		"kaitras",
+		"kaitromis",
+		"kaitroje",
+		"kaitrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kaitromìs",
 					"locative": "kaitrosè",
 					"vocative": "kaĩtros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaitra",
+					"genitive": "kaitros",
+					"dative": "kaitrai",
+					"accusative": "kaitrą",
+					"instrumental": "kaitra",
+					"locative": "kaitroje",
+					"vocative": "kaitra"
+				},
+				"plural": {
+					"nominative": "kaitros",
+					"genitive": "kaitrų",
+					"dative": "kaitroms",
+					"accusative": "kaitras",
+					"instrumental": "kaitromis",
+					"locative": "kaitrose",
+					"vocative": "kaitros"
 				}
 			}
 		}

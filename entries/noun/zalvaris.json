@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "žálvaris",
 	"plain": "žalvaris",
+	"stressedForms": [
+		"žálvaris"
+	],
+	"plainForms": [
+		"žalvaris",
+		"žalvariai",
+		"žalvario",
+		"žalvarių",
+		"žalvariui",
+		"žalvariams",
+		"žalvarį",
+		"žalvarius",
+		"žalvariu",
+		"žalvariais",
+		"žalvaryje",
+		"žalvariuose",
+		"žalvari"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "žálvariais",
 					"locative": "žálvariuose",
 					"vocative": "žálvariai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žalvaris",
+					"genitive": "žalvario",
+					"dative": "žalvariui",
+					"accusative": "žalvarį",
+					"instrumental": "žalvariu",
+					"locative": "žalvaryje",
+					"vocative": "žalvari"
+				},
+				"plural": {
+					"nominative": "žalvariai",
+					"genitive": "žalvarių",
+					"dative": "žalvariams",
+					"accusative": "žalvarius",
+					"instrumental": "žalvariais",
+					"locative": "žalvariuose",
+					"vocative": "žalvariai"
 				}
 			}
 		}

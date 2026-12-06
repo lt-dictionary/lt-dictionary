@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vitamìnas",
 	"plain": "vitaminas",
+	"stressedForms": [
+		"vitamìnas"
+	],
+	"plainForms": [
+		"vitaminas",
+		"vitaminai",
+		"vitamino",
+		"vitaminų",
+		"vitaminui",
+		"vitaminams",
+		"vitaminą",
+		"vitaminus",
+		"vitaminu",
+		"vitaminais",
+		"vitamine",
+		"vitaminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vitamìnais",
 					"locative": "vitamìnuose",
 					"vocative": "vitamìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vitaminas",
+					"genitive": "vitamino",
+					"dative": "vitaminui",
+					"accusative": "vitaminą",
+					"instrumental": "vitaminu",
+					"locative": "vitamine",
+					"vocative": "vitamine"
+				},
+				"plural": {
+					"nominative": "vitaminai",
+					"genitive": "vitaminų",
+					"dative": "vitaminams",
+					"accusative": "vitaminus",
+					"instrumental": "vitaminais",
+					"locative": "vitaminuose",
+					"vocative": "vitaminai"
 				}
 			}
 		}

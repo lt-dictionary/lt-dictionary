@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "partizãnas",
 	"plain": "partizanas",
+	"stressedForms": [
+		"partizãnas"
+	],
+	"plainForms": [
+		"partizanas",
+		"partizanai",
+		"partizano",
+		"partizanų",
+		"partizanui",
+		"partizanams",
+		"partizaną",
+		"partizanus",
+		"partizanu",
+		"partizanais",
+		"partizane",
+		"partizanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "partizãnais",
 					"locative": "partizãnuose",
 					"vocative": "partizãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "partizanas",
+					"genitive": "partizano",
+					"dative": "partizanui",
+					"accusative": "partizaną",
+					"instrumental": "partizanu",
+					"locative": "partizane",
+					"vocative": "partizane"
+				},
+				"plural": {
+					"nominative": "partizanai",
+					"genitive": "partizanų",
+					"dative": "partizanams",
+					"accusative": "partizanus",
+					"instrumental": "partizanais",
+					"locative": "partizanuose",
+					"vocative": "partizanai"
 				}
 			}
 		}

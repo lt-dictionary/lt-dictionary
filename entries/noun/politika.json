@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "polìtika",
 	"plain": "politika",
+	"stressedForms": [
+		"polìtika"
+	],
+	"plainForms": [
+		"politika",
+		"politikos",
+		"politikų",
+		"politikai",
+		"politikoms",
+		"politiką",
+		"politikas",
+		"politikomis",
+		"politikoje",
+		"politikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "polìtikomis",
 					"locative": "polìtikose",
 					"vocative": "polìtikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "politika",
+					"genitive": "politikos",
+					"dative": "politikai",
+					"accusative": "politiką",
+					"instrumental": "politika",
+					"locative": "politikoje",
+					"vocative": "politika"
+				},
+				"plural": {
+					"nominative": "politikos",
+					"genitive": "politikų",
+					"dative": "politikoms",
+					"accusative": "politikas",
+					"instrumental": "politikomis",
+					"locative": "politikose",
+					"vocative": "politikos"
 				}
 			}
 		}

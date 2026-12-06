@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vèsti",
 	"plain": "vesti",
+	"stressedForms": [
+		"vèsti"
+	],
+	"plainForms": [
+		"vesti",
+		"vedu",
+		"vedžiau",
+		"vesdavau",
+		"vesiu",
+		"vesčiau",
+		"vedi",
+		"vedei",
+		"vesdavai",
+		"vesi",
+		"vestum",
+		"vestumei",
+		"veda",
+		"vedė",
+		"vesdavo",
+		"ves",
+		"vestų",
+		"vedame",
+		"vedam",
+		"vedėme",
+		"vedėm",
+		"vesdavome",
+		"vesdavom",
+		"vesime",
+		"vesim",
+		"vestumėme",
+		"vestumėm",
+		"vestume",
+		"vedate",
+		"vedat",
+		"vedėte",
+		"vedėt",
+		"vesdavote",
+		"vesdavot",
+		"vesite",
+		"vesit",
+		"vestumėte",
+		"vestumėt",
+		"vesk",
+		"veski",
+		"veskime",
+		"veskim",
+		"veskite",
+		"veskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vèsk, vèski",
 					"secondPlural": "vèskite, vèskit",
 					"firstPlural": "vèskime, vèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vedu",
+					"secondSingular": "vedi",
+					"thirdSingular": "veda",
+					"firstPlural": "vedame, vedam",
+					"secondPlural": "vedate, vedat",
+					"thirdPlural": "veda"
+				},
+				"past": {
+					"firstSingular": "vedžiau",
+					"secondSingular": "vedei",
+					"thirdSingular": "vedė",
+					"firstPlural": "vedėme, vedėm",
+					"secondPlural": "vedėte, vedėt",
+					"thirdPlural": "vedė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vesdavau",
+					"secondSingular": "vesdavai",
+					"thirdSingular": "vesdavo",
+					"firstPlural": "vesdavome, vesdavom",
+					"secondPlural": "vesdavote, vesdavot",
+					"thirdPlural": "vesdavo"
+				},
+				"future": {
+					"firstSingular": "vesiu",
+					"secondSingular": "vesi",
+					"thirdSingular": "ves",
+					"firstPlural": "vesime, vesim",
+					"secondPlural": "vesite, vesit",
+					"thirdPlural": "ves"
+				},
+				"conditional": {
+					"firstSingular": "vesčiau",
+					"secondSingular": "vestum, vestumei",
+					"thirdSingular": "vestų",
+					"firstPlural": "vestumėme, vestumėm, vestume",
+					"secondPlural": "vestumėte, vestumėt",
+					"thirdPlural": "vestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vesk, veski",
+					"secondPlural": "veskite, veskit",
+					"firstPlural": "veskime, veskim"
 				}
 			}
 		}

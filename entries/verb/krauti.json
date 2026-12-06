@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kráuti",
 	"plain": "krauti",
+	"stressedForms": [
+		"kráuti"
+	],
+	"plainForms": [
+		"krauti",
+		"kraunu",
+		"kroviau",
+		"kraudavau",
+		"krausiu",
+		"kraučiau",
+		"krauni",
+		"krovei",
+		"kraudavai",
+		"krausi",
+		"krautum",
+		"krautumei",
+		"krauna",
+		"krovė",
+		"kraudavo",
+		"kraus",
+		"krautų",
+		"krauname",
+		"kraunam",
+		"krovėme",
+		"krovėm",
+		"kraudavome",
+		"kraudavom",
+		"krausime",
+		"krausim",
+		"krautumėme",
+		"krautumėm",
+		"krautume",
+		"kraunate",
+		"kraunat",
+		"krovėte",
+		"krovėt",
+		"kraudavote",
+		"kraudavot",
+		"krausite",
+		"krausit",
+		"krautumėte",
+		"krautumėt",
+		"krauk",
+		"krauki",
+		"kraukime",
+		"kraukim",
+		"kraukite",
+		"kraukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kráuk, kráuki",
 					"secondPlural": "kráukite, kráukit",
 					"firstPlural": "kráukime, kráukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kraunu",
+					"secondSingular": "krauni",
+					"thirdSingular": "krauna",
+					"firstPlural": "krauname, kraunam",
+					"secondPlural": "kraunate, kraunat",
+					"thirdPlural": "krauna"
+				},
+				"past": {
+					"firstSingular": "kroviau",
+					"secondSingular": "krovei",
+					"thirdSingular": "krovė",
+					"firstPlural": "krovėme, krovėm",
+					"secondPlural": "krovėte, krovėt",
+					"thirdPlural": "krovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kraudavau",
+					"secondSingular": "kraudavai",
+					"thirdSingular": "kraudavo",
+					"firstPlural": "kraudavome, kraudavom",
+					"secondPlural": "kraudavote, kraudavot",
+					"thirdPlural": "kraudavo"
+				},
+				"future": {
+					"firstSingular": "krausiu",
+					"secondSingular": "krausi",
+					"thirdSingular": "kraus",
+					"firstPlural": "krausime, krausim",
+					"secondPlural": "krausite, krausit",
+					"thirdPlural": "kraus"
+				},
+				"conditional": {
+					"firstSingular": "kraučiau",
+					"secondSingular": "krautum, krautumei",
+					"thirdSingular": "krautų",
+					"firstPlural": "krautumėme, krautumėm, krautume",
+					"secondPlural": "krautumėte, krautumėt",
+					"thirdPlural": "krautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krauk, krauki",
+					"secondPlural": "kraukite, kraukit",
+					"firstPlural": "kraukime, kraukim"
 				}
 			}
 		}

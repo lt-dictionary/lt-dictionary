@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "seksualùmas",
 	"plain": "seksualumas",
+	"stressedForms": [
+		"seksualùmas"
+	],
+	"plainForms": [
+		"seksualumas",
+		"seksualumai",
+		"seksualumo",
+		"seksualumų",
+		"seksualumui",
+		"seksualumams",
+		"seksualumą",
+		"seksualumus",
+		"seksualumu",
+		"seksualumais",
+		"seksualume",
+		"seksualumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "seksualùmais",
 					"locative": "seksualùmuose",
 					"vocative": "seksualùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "seksualumas",
+					"genitive": "seksualumo",
+					"dative": "seksualumui",
+					"accusative": "seksualumą",
+					"instrumental": "seksualumu",
+					"locative": "seksualume",
+					"vocative": "seksualume"
+				},
+				"plural": {
+					"nominative": "seksualumai",
+					"genitive": "seksualumų",
+					"dative": "seksualumams",
+					"accusative": "seksualumus",
+					"instrumental": "seksualumais",
+					"locative": "seksualumuose",
+					"vocative": "seksualumai"
 				}
 			}
 		}

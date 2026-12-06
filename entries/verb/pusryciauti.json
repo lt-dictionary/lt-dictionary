@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pùsryčiauti",
 	"plain": "pusryčiauti",
+	"stressedForms": [
+		"pùsryčiauti"
+	],
+	"plainForms": [
+		"pusryčiauti",
+		"pusryčiauju",
+		"pusryčiavau",
+		"pusryčiaudavau",
+		"pusryčiausiu",
+		"pusryčiaučiau",
+		"pusryčiauji",
+		"pusryčiavai",
+		"pusryčiaudavai",
+		"pusryčiausi",
+		"pusryčiautum",
+		"pusryčiautumei",
+		"pusryčiauja",
+		"pusryčiavo",
+		"pusryčiaudavo",
+		"pusryčiaus",
+		"pusryčiautų",
+		"pusryčiaujame",
+		"pusryčiaujam",
+		"pusryčiavome",
+		"pusryčiavom",
+		"pusryčiaudavome",
+		"pusryčiaudavom",
+		"pusryčiausime",
+		"pusryčiausim",
+		"pusryčiautumėme",
+		"pusryčiautumėm",
+		"pusryčiautume",
+		"pusryčiaujate",
+		"pusryčiaujat",
+		"pusryčiavote",
+		"pusryčiavot",
+		"pusryčiaudavote",
+		"pusryčiaudavot",
+		"pusryčiausite",
+		"pusryčiausit",
+		"pusryčiautumėte",
+		"pusryčiautumėt",
+		"pusryčiauk",
+		"pusryčiauki",
+		"pusryčiaukime",
+		"pusryčiaukim",
+		"pusryčiaukite",
+		"pusryčiaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pùsryčiauk, pùsryčiauki",
 					"secondPlural": "pùsryčiaukite, pùsryčiaukit",
 					"firstPlural": "pùsryčiaukime, pùsryčiaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pusryčiauju",
+					"secondSingular": "pusryčiauji",
+					"thirdSingular": "pusryčiauja",
+					"firstPlural": "pusryčiaujame, pusryčiaujam",
+					"secondPlural": "pusryčiaujate, pusryčiaujat",
+					"thirdPlural": "pusryčiauja"
+				},
+				"past": {
+					"firstSingular": "pusryčiavau",
+					"secondSingular": "pusryčiavai",
+					"thirdSingular": "pusryčiavo",
+					"firstPlural": "pusryčiavome, pusryčiavom",
+					"secondPlural": "pusryčiavote, pusryčiavot",
+					"thirdPlural": "pusryčiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pusryčiaudavau",
+					"secondSingular": "pusryčiaudavai",
+					"thirdSingular": "pusryčiaudavo",
+					"firstPlural": "pusryčiaudavome, pusryčiaudavom",
+					"secondPlural": "pusryčiaudavote, pusryčiaudavot",
+					"thirdPlural": "pusryčiaudavo"
+				},
+				"future": {
+					"firstSingular": "pusryčiausiu",
+					"secondSingular": "pusryčiausi",
+					"thirdSingular": "pusryčiaus",
+					"firstPlural": "pusryčiausime, pusryčiausim",
+					"secondPlural": "pusryčiausite, pusryčiausit",
+					"thirdPlural": "pusryčiaus"
+				},
+				"conditional": {
+					"firstSingular": "pusryčiaučiau",
+					"secondSingular": "pusryčiautum, pusryčiautumei",
+					"thirdSingular": "pusryčiautų",
+					"firstPlural": "pusryčiautumėme, pusryčiautumėm, pusryčiautume",
+					"secondPlural": "pusryčiautumėte, pusryčiautumėt",
+					"thirdPlural": "pusryčiautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pusryčiauk, pusryčiauki",
+					"secondPlural": "pusryčiaukite, pusryčiaukit",
+					"firstPlural": "pusryčiaukime, pusryčiaukim"
 				}
 			}
 		}

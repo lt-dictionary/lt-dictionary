@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skam̃binti",
 	"plain": "skambinti",
+	"stressedForms": [
+		"skam̃binti"
+	],
+	"plainForms": [
+		"skambinti",
+		"skambinu",
+		"skambinau",
+		"skambindavau",
+		"skambinsiu",
+		"skambinčiau",
+		"skambini",
+		"skambinai",
+		"skambindavai",
+		"skambinsi",
+		"skambintum",
+		"skambintumei",
+		"skambina",
+		"skambino",
+		"skambindavo",
+		"skambins",
+		"skambintų",
+		"skambiname",
+		"skambinam",
+		"skambinome",
+		"skambinom",
+		"skambindavome",
+		"skambindavom",
+		"skambinsime",
+		"skambinsim",
+		"skambintumėme",
+		"skambintumėm",
+		"skambintume",
+		"skambinate",
+		"skambinat",
+		"skambinote",
+		"skambinot",
+		"skambindavote",
+		"skambindavot",
+		"skambinsite",
+		"skambinsit",
+		"skambintumėte",
+		"skambintumėt",
+		"skambink",
+		"skambinki",
+		"skambinkime",
+		"skambinkim",
+		"skambinkite",
+		"skambinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skam̃bink, skam̃binki",
 					"secondPlural": "skam̃binkite, skam̃binkit",
 					"firstPlural": "skam̃binkime, skam̃binkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skambinu",
+					"secondSingular": "skambini",
+					"thirdSingular": "skambina",
+					"firstPlural": "skambiname, skambinam",
+					"secondPlural": "skambinate, skambinat",
+					"thirdPlural": "skambina"
+				},
+				"past": {
+					"firstSingular": "skambinau",
+					"secondSingular": "skambinai",
+					"thirdSingular": "skambino",
+					"firstPlural": "skambinome, skambinom",
+					"secondPlural": "skambinote, skambinot",
+					"thirdPlural": "skambino"
+				},
+				"pastFrequent": {
+					"firstSingular": "skambindavau",
+					"secondSingular": "skambindavai",
+					"thirdSingular": "skambindavo",
+					"firstPlural": "skambindavome, skambindavom",
+					"secondPlural": "skambindavote, skambindavot",
+					"thirdPlural": "skambindavo"
+				},
+				"future": {
+					"firstSingular": "skambinsiu",
+					"secondSingular": "skambinsi",
+					"thirdSingular": "skambins",
+					"firstPlural": "skambinsime, skambinsim",
+					"secondPlural": "skambinsite, skambinsit",
+					"thirdPlural": "skambins"
+				},
+				"conditional": {
+					"firstSingular": "skambinčiau",
+					"secondSingular": "skambintum, skambintumei",
+					"thirdSingular": "skambintų",
+					"firstPlural": "skambintumėme, skambintumėm, skambintume",
+					"secondPlural": "skambintumėte, skambintumėt",
+					"thirdPlural": "skambintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skambink, skambinki",
+					"secondPlural": "skambinkite, skambinkit",
+					"firstPlural": "skambinkime, skambinkim"
 				}
 			}
 		}

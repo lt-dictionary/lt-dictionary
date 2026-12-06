@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gẽrinti",
 	"plain": "gerinti",
+	"stressedForms": [
+		"gẽrinti"
+	],
+	"plainForms": [
+		"gerinti",
+		"gerinu",
+		"gerinau",
+		"gerindavau",
+		"gerinsiu",
+		"gerinčiau",
+		"gerini",
+		"gerinai",
+		"gerindavai",
+		"gerinsi",
+		"gerintum",
+		"gerintumei",
+		"gerina",
+		"gerino",
+		"gerindavo",
+		"gerins",
+		"gerintų",
+		"geriname",
+		"gerinam",
+		"gerinome",
+		"gerinom",
+		"gerindavome",
+		"gerindavom",
+		"gerinsime",
+		"gerinsim",
+		"gerintumėme",
+		"gerintumėm",
+		"gerintume",
+		"gerinate",
+		"gerinat",
+		"gerinote",
+		"gerinot",
+		"gerindavote",
+		"gerindavot",
+		"gerinsite",
+		"gerinsit",
+		"gerintumėte",
+		"gerintumėt",
+		"gerink",
+		"gerinki",
+		"gerinkime",
+		"gerinkim",
+		"gerinkite",
+		"gerinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gẽrink, gẽrinki",
 					"secondPlural": "gẽrinkite, gẽrinkit",
 					"firstPlural": "gẽrinkime, gẽrinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gerinu",
+					"secondSingular": "gerini",
+					"thirdSingular": "gerina",
+					"firstPlural": "geriname, gerinam",
+					"secondPlural": "gerinate, gerinat",
+					"thirdPlural": "gerina"
+				},
+				"past": {
+					"firstSingular": "gerinau",
+					"secondSingular": "gerinai",
+					"thirdSingular": "gerino",
+					"firstPlural": "gerinome, gerinom",
+					"secondPlural": "gerinote, gerinot",
+					"thirdPlural": "gerino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gerindavau",
+					"secondSingular": "gerindavai",
+					"thirdSingular": "gerindavo",
+					"firstPlural": "gerindavome, gerindavom",
+					"secondPlural": "gerindavote, gerindavot",
+					"thirdPlural": "gerindavo"
+				},
+				"future": {
+					"firstSingular": "gerinsiu",
+					"secondSingular": "gerinsi",
+					"thirdSingular": "gerins",
+					"firstPlural": "gerinsime, gerinsim",
+					"secondPlural": "gerinsite, gerinsit",
+					"thirdPlural": "gerins"
+				},
+				"conditional": {
+					"firstSingular": "gerinčiau",
+					"secondSingular": "gerintum, gerintumei",
+					"thirdSingular": "gerintų",
+					"firstPlural": "gerintumėme, gerintumėm, gerintume",
+					"secondPlural": "gerintumėte, gerintumėt",
+					"thirdPlural": "gerintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gerink, gerinki",
+					"secondPlural": "gerinkite, gerinkit",
+					"firstPlural": "gerinkime, gerinkim"
 				}
 			}
 		}

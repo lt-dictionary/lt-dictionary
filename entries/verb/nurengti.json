@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nureñgti",
 	"plain": "nurengti",
+	"stressedForms": [
+		"nureñgti"
+	],
+	"plainForms": [
+		"nurengti",
+		"nurengiu",
+		"nurengiau",
+		"nurengdavau",
+		"nurengsiu",
+		"nurengčiau",
+		"nurengi",
+		"nurengei",
+		"nurengdavai",
+		"nurengsi",
+		"nurengtum",
+		"nurengtumei",
+		"nurengia",
+		"nurengė",
+		"nurengdavo",
+		"nurengs",
+		"nurengtų",
+		"nurengiame",
+		"nurengiam",
+		"nurengėme",
+		"nurengėm",
+		"nurengdavome",
+		"nurengdavom",
+		"nurengsime",
+		"nurengsim",
+		"nurengtumėme",
+		"nurengtumėm",
+		"nurengtume",
+		"nurengiate",
+		"nurengiat",
+		"nurengėte",
+		"nurengėt",
+		"nurengdavote",
+		"nurengdavot",
+		"nurengsite",
+		"nurengsit",
+		"nurengtumėte",
+		"nurengtumėt",
+		"nurenk",
+		"nurenki",
+		"nurenkime",
+		"nurenkim",
+		"nurenkite",
+		"nurenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nureñk, nureñki",
 					"secondPlural": "nureñkite, nureñkit",
 					"firstPlural": "nureñkime, nureñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nurengiu",
+					"secondSingular": "nurengi",
+					"thirdSingular": "nurengia",
+					"firstPlural": "nurengiame, nurengiam",
+					"secondPlural": "nurengiate, nurengiat",
+					"thirdPlural": "nurengia"
+				},
+				"past": {
+					"firstSingular": "nurengiau",
+					"secondSingular": "nurengei",
+					"thirdSingular": "nurengė",
+					"firstPlural": "nurengėme, nurengėm",
+					"secondPlural": "nurengėte, nurengėt",
+					"thirdPlural": "nurengė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nurengdavau",
+					"secondSingular": "nurengdavai",
+					"thirdSingular": "nurengdavo",
+					"firstPlural": "nurengdavome, nurengdavom",
+					"secondPlural": "nurengdavote, nurengdavot",
+					"thirdPlural": "nurengdavo"
+				},
+				"future": {
+					"firstSingular": "nurengsiu",
+					"secondSingular": "nurengsi",
+					"thirdSingular": "nurengs",
+					"firstPlural": "nurengsime, nurengsim",
+					"secondPlural": "nurengsite, nurengsit",
+					"thirdPlural": "nurengs"
+				},
+				"conditional": {
+					"firstSingular": "nurengčiau",
+					"secondSingular": "nurengtum, nurengtumei",
+					"thirdSingular": "nurengtų",
+					"firstPlural": "nurengtumėme, nurengtumėm, nurengtume",
+					"secondPlural": "nurengtumėte, nurengtumėt",
+					"thirdPlural": "nurengtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nurenk, nurenki",
+					"secondPlural": "nurenkite, nurenkit",
+					"firstPlural": "nurenkime, nurenkim"
 				}
 			}
 		}

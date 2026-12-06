@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "meñkė",
 	"plain": "menkė",
+	"stressedForms": [
+		"meñkė"
+	],
+	"plainForms": [
+		"menkė",
+		"menkės",
+		"menkių",
+		"menkei",
+		"menkėms",
+		"menkę",
+		"menkes",
+		"menke",
+		"menkėmis",
+		"menkėje",
+		"menkėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "meñkėmis",
 					"locative": "meñkėse",
 					"vocative": "meñkės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "menkė",
+					"genitive": "menkės",
+					"dative": "menkei",
+					"accusative": "menkę",
+					"instrumental": "menke",
+					"locative": "menkėje",
+					"vocative": "menke"
+				},
+				"plural": {
+					"nominative": "menkės",
+					"genitive": "menkių",
+					"dative": "menkėms",
+					"accusative": "menkes",
+					"instrumental": "menkėmis",
+					"locative": "menkėse",
+					"vocative": "menkės"
 				}
 			}
 		}

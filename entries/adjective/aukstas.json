@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "áukštas",
 	"plain": "aukštas",
+	"stressedForms": [
+		"áukštas"
+	],
+	"plainForms": [
+		"aukštas",
+		"aukšti",
+		"aukšta",
+		"aukštos",
+		"aukšto",
+		"aukštų",
+		"aukštam",
+		"aukštiems",
+		"aukštai",
+		"aukštoms",
+		"aukštą",
+		"aukštus",
+		"aukštu",
+		"aukštais",
+		"aukštomis",
+		"aukštame",
+		"aukštuose",
+		"aukštoje",
+		"aukštose",
+		"aukštasis",
+		"aukštieji",
+		"aukštoji",
+		"aukštosios",
+		"aukštojo",
+		"aukštųjų",
+		"aukštajam",
+		"aukštiesiems",
+		"aukštajai",
+		"aukštosioms",
+		"aukštąjį",
+		"aukštuosius",
+		"aukštąją",
+		"aukštąsias",
+		"aukštuoju",
+		"aukštaisiais",
+		"aukštąja",
+		"aukštosiomis",
+		"aukštajame",
+		"aukštuosiuose",
+		"aukštojoje",
+		"aukštosiose",
+		"aukštesnis",
+		"aukštesni",
+		"aukštesnė",
+		"aukštesnės",
+		"aukštesnio",
+		"aukštesnių",
+		"aukštesniam",
+		"aukštesniems",
+		"aukštesnei",
+		"aukštesnėms",
+		"aukštesnį",
+		"aukštesnius",
+		"aukštesnę",
+		"aukštesnes",
+		"aukštesniu",
+		"aukštesniais",
+		"aukštesne",
+		"aukštesnėmis",
+		"aukštesniame",
+		"aukštesniuose",
+		"aukštesnėje",
+		"aukštesnėse",
+		"aukščiausias",
+		"aukščiausi",
+		"aukščiausia",
+		"aukščiausios",
+		"aukščiausio",
+		"aukščiausių",
+		"aukščiausiam",
+		"aukščiausiems",
+		"aukščiausiai",
+		"aukščiausioms",
+		"aukščiausią",
+		"aukščiausius",
+		"aukščiausiu",
+		"aukščiausiais",
+		"aukščiausiomis",
+		"aukščiausiame",
+		"aukščiausiuose",
+		"aukščiausioje",
+		"aukščiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "aukščiáusiomis",
 					"locative": "aukščiáusiose",
 					"vocative": "aukščiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštas",
+					"genitive": "aukšto",
+					"dative": "aukštam",
+					"accusative": "aukštą",
+					"instrumental": "aukštu",
+					"locative": "aukštame",
+					"vocative": "aukštas"
+				},
+				"masculine.plural": {
+					"nominative": "aukšti",
+					"genitive": "aukštų",
+					"dative": "aukštiems",
+					"accusative": "aukštus",
+					"instrumental": "aukštais",
+					"locative": "aukštuose",
+					"vocative": "aukšti"
+				},
+				"feminine.singular": {
+					"nominative": "aukšta",
+					"genitive": "aukštos",
+					"dative": "aukštai",
+					"accusative": "aukštą",
+					"instrumental": "aukšta",
+					"locative": "aukštoje",
+					"vocative": "aukšta"
+				},
+				"feminine.plural": {
+					"nominative": "aukštos",
+					"genitive": "aukštų",
+					"dative": "aukštoms",
+					"accusative": "aukštas",
+					"instrumental": "aukštomis",
+					"locative": "aukštose",
+					"vocative": "aukštos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštasis",
+					"genitive": "aukštojo",
+					"dative": "aukštajam",
+					"accusative": "aukštąjį",
+					"instrumental": "aukštuoju",
+					"locative": "aukštajame",
+					"vocative": "aukštasis"
+				},
+				"masculine.plural": {
+					"nominative": "aukštieji",
+					"genitive": "aukštųjų",
+					"dative": "aukštiesiems",
+					"accusative": "aukštuosius",
+					"instrumental": "aukštaisiais",
+					"locative": "aukštuosiuose",
+					"vocative": "aukštieji"
+				},
+				"feminine.singular": {
+					"nominative": "aukštoji",
+					"genitive": "aukštosios",
+					"dative": "aukštajai",
+					"accusative": "aukštąją",
+					"instrumental": "aukštąja",
+					"locative": "aukštojoje",
+					"vocative": "aukštoji"
+				},
+				"feminine.plural": {
+					"nominative": "aukštosios",
+					"genitive": "aukštųjų",
+					"dative": "aukštosioms",
+					"accusative": "aukštąsias",
+					"instrumental": "aukštosiomis",
+					"locative": "aukštosiose",
+					"vocative": "aukštosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "aukštesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštesnis",
+					"genitive": "aukštesnio",
+					"dative": "aukštesniam",
+					"accusative": "aukštesnį",
+					"instrumental": "aukštesniu",
+					"locative": "aukštesniame",
+					"vocative": "aukštesnis"
+				},
+				"masculine.plural": {
+					"nominative": "aukštesni",
+					"genitive": "aukštesnių",
+					"dative": "aukštesniems",
+					"accusative": "aukštesnius",
+					"instrumental": "aukštesniais",
+					"locative": "aukštesniuose",
+					"vocative": "aukštesni"
+				},
+				"feminine.singular": {
+					"nominative": "aukštesnė",
+					"genitive": "aukštesnės",
+					"dative": "aukštesnei",
+					"accusative": "aukštesnę",
+					"instrumental": "aukštesne",
+					"locative": "aukštesnėje",
+					"vocative": "aukštesnė"
+				},
+				"feminine.plural": {
+					"nominative": "aukštesnės",
+					"genitive": "aukštesnių",
+					"dative": "aukštesnėms",
+					"accusative": "aukštesnes",
+					"instrumental": "aukštesnėmis",
+					"locative": "aukštesnėse",
+					"vocative": "aukštesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "aukščiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukščiausias",
+					"genitive": "aukščiausio",
+					"dative": "aukščiausiam",
+					"accusative": "aukščiausią",
+					"instrumental": "aukščiausiu",
+					"locative": "aukščiausiame",
+					"vocative": "aukščiausias"
+				},
+				"masculine.plural": {
+					"nominative": "aukščiausi",
+					"genitive": "aukščiausių",
+					"dative": "aukščiausiems",
+					"accusative": "aukščiausius",
+					"instrumental": "aukščiausiais",
+					"locative": "aukščiausiuose",
+					"vocative": "aukščiausi"
+				},
+				"feminine.singular": {
+					"nominative": "aukščiausia",
+					"genitive": "aukščiausios",
+					"dative": "aukščiausiai",
+					"accusative": "aukščiausią",
+					"instrumental": "aukščiausia",
+					"locative": "aukščiausioje",
+					"vocative": "aukščiausia"
+				},
+				"feminine.plural": {
+					"nominative": "aukščiausios",
+					"genitive": "aukščiausių",
+					"dative": "aukščiausioms",
+					"accusative": "aukščiausias",
+					"instrumental": "aukščiausiomis",
+					"locative": "aukščiausiose",
+					"vocative": "aukščiausios"
 				}
 			}
 		}

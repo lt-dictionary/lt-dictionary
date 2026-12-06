@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "avỹnas",
 	"plain": "avynas",
+	"stressedForms": [
+		"avỹnas"
+	],
+	"plainForms": [
+		"avynas",
+		"avynai",
+		"avyno",
+		"avynų",
+		"avynui",
+		"avynams",
+		"avyną",
+		"avynus",
+		"avynu",
+		"avynais",
+		"avyne",
+		"avynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "avỹnais",
 					"locative": "avỹnuose",
 					"vocative": "avỹnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avynas",
+					"genitive": "avyno",
+					"dative": "avynui",
+					"accusative": "avyną",
+					"instrumental": "avynu",
+					"locative": "avyne",
+					"vocative": "avyne"
+				},
+				"plural": {
+					"nominative": "avynai",
+					"genitive": "avynų",
+					"dative": "avynams",
+					"accusative": "avynus",
+					"instrumental": "avynais",
+					"locative": "avynuose",
+					"vocative": "avynai"
 				}
 			}
 		}

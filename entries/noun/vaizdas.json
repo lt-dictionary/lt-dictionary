@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vaĩzdas",
 	"plain": "vaizdas",
+	"stressedForms": [
+		"vaĩzdas"
+	],
+	"plainForms": [
+		"vaizdas",
+		"vaizdai",
+		"vaizdo",
+		"vaizdų",
+		"vaizdui",
+		"vaizdams",
+		"vaizdą",
+		"vaizdus",
+		"vaizdu",
+		"vaizdais",
+		"vaizde",
+		"vaizduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaizdaĩs",
 					"locative": "vaizduosè",
 					"vocative": "vaizdaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaizdas",
+					"genitive": "vaizdo",
+					"dative": "vaizdui",
+					"accusative": "vaizdą",
+					"instrumental": "vaizdu",
+					"locative": "vaizde",
+					"vocative": "vaizde"
+				},
+				"plural": {
+					"nominative": "vaizdai",
+					"genitive": "vaizdų",
+					"dative": "vaizdams",
+					"accusative": "vaizdus",
+					"instrumental": "vaizdais",
+					"locative": "vaizduose",
+					"vocative": "vaizdai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "švỹturininkas",
 	"plain": "švyturininkas",
+	"stressedForms": [
+		"švỹturininkas"
+	],
+	"plainForms": [
+		"švyturininkas",
+		"švyturininkai",
+		"švyturininko",
+		"švyturininkų",
+		"švyturininkui",
+		"švyturininkams",
+		"švyturininką",
+		"švyturininkus",
+		"švyturininku",
+		"švyturininkais",
+		"švyturininke",
+		"švyturininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "švỹturininkais",
 					"locative": "švỹturininkuose",
 					"vocative": "švỹturininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "švyturininkas",
+					"genitive": "švyturininko",
+					"dative": "švyturininkui",
+					"accusative": "švyturininką",
+					"instrumental": "švyturininku",
+					"locative": "švyturininke",
+					"vocative": "švyturininke"
+				},
+				"plural": {
+					"nominative": "švyturininkai",
+					"genitive": "švyturininkų",
+					"dative": "švyturininkams",
+					"accusative": "švyturininkus",
+					"instrumental": "švyturininkais",
+					"locative": "švyturininkuose",
+					"vocative": "švyturininkai"
 				}
 			}
 		}

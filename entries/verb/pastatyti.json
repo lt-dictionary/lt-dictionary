@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pastatýti",
 	"plain": "pastatyti",
+	"stressedForms": [
+		"pastatýti"
+	],
+	"plainForms": [
+		"pastatyti",
+		"pastatau",
+		"pastačiau",
+		"pastatydavau",
+		"pastatysiu",
+		"pastatyčiau",
+		"pastatai",
+		"pastatei",
+		"pastatydavai",
+		"pastatysi",
+		"pastatytum",
+		"pastatytumei",
+		"pastato",
+		"pastatė",
+		"pastatydavo",
+		"pastatys",
+		"pastatytų",
+		"pastatome",
+		"pastatom",
+		"pastatėme",
+		"pastatėm",
+		"pastatydavome",
+		"pastatydavom",
+		"pastatysime",
+		"pastatysim",
+		"pastatytumėme",
+		"pastatytumėm",
+		"pastatytume",
+		"pastatote",
+		"pastatot",
+		"pastatėte",
+		"pastatėt",
+		"pastatydavote",
+		"pastatydavot",
+		"pastatysite",
+		"pastatysit",
+		"pastatytumėte",
+		"pastatytumėt",
+		"pastatyk",
+		"pastatyki",
+		"pastatykime",
+		"pastatykim",
+		"pastatykite",
+		"pastatykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pastatýk, pastatýki",
 					"secondPlural": "pastatýkite, pastatýkit",
 					"firstPlural": "pastatýkime, pastatýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pastatau",
+					"secondSingular": "pastatai",
+					"thirdSingular": "pastato",
+					"firstPlural": "pastatome, pastatom",
+					"secondPlural": "pastatote, pastatot",
+					"thirdPlural": "pastato"
+				},
+				"past": {
+					"firstSingular": "pastačiau",
+					"secondSingular": "pastatei",
+					"thirdSingular": "pastatė",
+					"firstPlural": "pastatėme, pastatėm",
+					"secondPlural": "pastatėte, pastatėt",
+					"thirdPlural": "pastatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pastatydavau",
+					"secondSingular": "pastatydavai",
+					"thirdSingular": "pastatydavo",
+					"firstPlural": "pastatydavome, pastatydavom",
+					"secondPlural": "pastatydavote, pastatydavot",
+					"thirdPlural": "pastatydavo"
+				},
+				"future": {
+					"firstSingular": "pastatysiu",
+					"secondSingular": "pastatysi",
+					"thirdSingular": "pastatys",
+					"firstPlural": "pastatysime, pastatysim",
+					"secondPlural": "pastatysite, pastatysit",
+					"thirdPlural": "pastatys"
+				},
+				"conditional": {
+					"firstSingular": "pastatyčiau",
+					"secondSingular": "pastatytum, pastatytumei",
+					"thirdSingular": "pastatytų",
+					"firstPlural": "pastatytumėme, pastatytumėm, pastatytume",
+					"secondPlural": "pastatytumėte, pastatytumėt",
+					"thirdPlural": "pastatytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pastatyk, pastatyki",
+					"secondPlural": "pastatykite, pastatykit",
+					"firstPlural": "pastatykime, pastatykim"
 				}
 			}
 		}

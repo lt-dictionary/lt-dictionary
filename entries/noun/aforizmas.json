@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aforìzmas",
 	"plain": "aforizmas",
+	"stressedForms": [
+		"aforìzmas"
+	],
+	"plainForms": [
+		"aforizmas",
+		"aforizmai",
+		"aforizmo",
+		"aforizmų",
+		"aforizmui",
+		"aforizmams",
+		"aforizmą",
+		"aforizmus",
+		"aforizmu",
+		"aforizmais",
+		"aforizme",
+		"aforizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aforìzmais",
 					"locative": "aforìzmuose",
 					"vocative": "aforìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aforizmas",
+					"genitive": "aforizmo",
+					"dative": "aforizmui",
+					"accusative": "aforizmą",
+					"instrumental": "aforizmu",
+					"locative": "aforizme",
+					"vocative": "aforizme"
+				},
+				"plural": {
+					"nominative": "aforizmai",
+					"genitive": "aforizmų",
+					"dative": "aforizmams",
+					"accusative": "aforizmus",
+					"instrumental": "aforizmais",
+					"locative": "aforizmuose",
+					"vocative": "aforizmai"
 				}
 			}
 		}

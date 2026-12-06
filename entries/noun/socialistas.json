@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "socialìstas",
 	"plain": "socialistas",
+	"stressedForms": [
+		"socialìstas"
+	],
+	"plainForms": [
+		"socialistas",
+		"socialistai",
+		"socialisto",
+		"socialistų",
+		"socialistui",
+		"socialistams",
+		"socialistą",
+		"socialistus",
+		"socialistu",
+		"socialistais",
+		"socialiste",
+		"socialistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "socialìstais",
 					"locative": "socialìstuose",
 					"vocative": "socialìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "socialistas",
+					"genitive": "socialisto",
+					"dative": "socialistui",
+					"accusative": "socialistą",
+					"instrumental": "socialistu",
+					"locative": "socialiste",
+					"vocative": "socialiste"
+				},
+				"plural": {
+					"nominative": "socialistai",
+					"genitive": "socialistų",
+					"dative": "socialistams",
+					"accusative": "socialistus",
+					"instrumental": "socialistais",
+					"locative": "socialistuose",
+					"vocative": "socialistai"
 				}
 			}
 		}

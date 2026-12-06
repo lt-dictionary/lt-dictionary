@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šauktùkas",
 	"plain": "šauktukas",
+	"stressedForms": [
+		"šauktùkas"
+	],
+	"plainForms": [
+		"šauktukas",
+		"šauktukai",
+		"šauktuko",
+		"šauktukų",
+		"šauktukui",
+		"šauktukams",
+		"šauktuką",
+		"šauktukus",
+		"šauktuku",
+		"šauktukais",
+		"šauktuke",
+		"šauktukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šauktùkais",
 					"locative": "šauktùkuose",
 					"vocative": "šauktùkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šauktukas",
+					"genitive": "šauktuko",
+					"dative": "šauktukui",
+					"accusative": "šauktuką",
+					"instrumental": "šauktuku",
+					"locative": "šauktuke",
+					"vocative": "šauktuke"
+				},
+				"plural": {
+					"nominative": "šauktukai",
+					"genitive": "šauktukų",
+					"dative": "šauktukams",
+					"accusative": "šauktukus",
+					"instrumental": "šauktukais",
+					"locative": "šauktukuose",
+					"vocative": "šauktukai"
 				}
 			}
 		}

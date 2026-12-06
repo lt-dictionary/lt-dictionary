@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Leñkija",
 	"plain": "Lenkija",
+	"stressedForms": [
+		"Leñkija"
+	],
+	"plainForms": [
+		"Lenkija",
+		"Lenkijos",
+		"Lenkijų",
+		"Lenkijai",
+		"Lenkijoms",
+		"Lenkiją",
+		"Lenkijas",
+		"Lenkijomis",
+		"Lenkijoje",
+		"Lenkijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Leñkijomis",
 					"locative": "Leñkijose",
 					"vocative": "Leñkijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Lenkija",
+					"genitive": "Lenkijos",
+					"dative": "Lenkijai",
+					"accusative": "Lenkiją",
+					"instrumental": "Lenkija",
+					"locative": "Lenkijoje",
+					"vocative": "Lenkija"
+				},
+				"plural": {
+					"nominative": "Lenkijos",
+					"genitive": "Lenkijų",
+					"dative": "Lenkijoms",
+					"accusative": "Lenkijas",
+					"instrumental": "Lenkijomis",
+					"locative": "Lenkijose",
+					"vocative": "Lenkijos"
 				}
 			}
 		}

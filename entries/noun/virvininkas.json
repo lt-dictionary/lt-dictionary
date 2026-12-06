@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vir̃vininkas",
 	"plain": "virvininkas",
+	"stressedForms": [
+		"vir̃vininkas"
+	],
+	"plainForms": [
+		"virvininkas",
+		"virvininkai",
+		"virvininko",
+		"virvininkų",
+		"virvininkui",
+		"virvininkams",
+		"virvininką",
+		"virvininkus",
+		"virvininku",
+		"virvininkais",
+		"virvininke",
+		"virvininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vir̃vininkais",
 					"locative": "vir̃vininkuose",
 					"vocative": "vir̃vininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "virvininkas",
+					"genitive": "virvininko",
+					"dative": "virvininkui",
+					"accusative": "virvininką",
+					"instrumental": "virvininku",
+					"locative": "virvininke",
+					"vocative": "virvininke"
+				},
+				"plural": {
+					"nominative": "virvininkai",
+					"genitive": "virvininkų",
+					"dative": "virvininkams",
+					"accusative": "virvininkus",
+					"instrumental": "virvininkais",
+					"locative": "virvininkuose",
+					"vocative": "virvininkai"
 				}
 			}
 		}

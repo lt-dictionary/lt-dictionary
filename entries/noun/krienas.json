@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kríenas",
 	"plain": "krienas",
+	"stressedForms": [
+		"kríenas"
+	],
+	"plainForms": [
+		"krienas",
+		"krienai",
+		"krieno",
+		"krienų",
+		"krienui",
+		"krienams",
+		"krieną",
+		"krienus",
+		"krienu",
+		"krienais",
+		"kriene",
+		"krienuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kríenais",
 					"locative": "kríenuose",
 					"vocative": "kríenai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krienas",
+					"genitive": "krieno",
+					"dative": "krienui",
+					"accusative": "krieną",
+					"instrumental": "krienu",
+					"locative": "kriene",
+					"vocative": "kriene"
+				},
+				"plural": {
+					"nominative": "krienai",
+					"genitive": "krienų",
+					"dative": "krienams",
+					"accusative": "krienus",
+					"instrumental": "krienais",
+					"locative": "krienuose",
+					"vocative": "krienai"
 				}
 			}
 		}

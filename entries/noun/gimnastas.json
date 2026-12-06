@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gimnãstas",
 	"plain": "gimnastas",
+	"stressedForms": [
+		"gimnãstas"
+	],
+	"plainForms": [
+		"gimnastas",
+		"gimnastai",
+		"gimnasto",
+		"gimnastų",
+		"gimnastui",
+		"gimnastams",
+		"gimnastą",
+		"gimnastus",
+		"gimnastu",
+		"gimnastais",
+		"gimnaste",
+		"gimnastuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gimnãstais",
 					"locative": "gimnãstuose",
 					"vocative": "gimnãstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gimnastas",
+					"genitive": "gimnasto",
+					"dative": "gimnastui",
+					"accusative": "gimnastą",
+					"instrumental": "gimnastu",
+					"locative": "gimnaste",
+					"vocative": "gimnaste"
+				},
+				"plural": {
+					"nominative": "gimnastai",
+					"genitive": "gimnastų",
+					"dative": "gimnastams",
+					"accusative": "gimnastus",
+					"instrumental": "gimnastais",
+					"locative": "gimnastuose",
+					"vocative": "gimnastai"
 				}
 			}
 		}

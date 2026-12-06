@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tarnáuti",
 	"plain": "tarnauti",
+	"stressedForms": [
+		"tarnáuti"
+	],
+	"plainForms": [
+		"tarnauti",
+		"tarnauju",
+		"tarnavau",
+		"tarnaudavau",
+		"tarnausiu",
+		"tarnaučiau",
+		"tarnauji",
+		"tarnavai",
+		"tarnaudavai",
+		"tarnausi",
+		"tarnautum",
+		"tarnautumei",
+		"tarnauja",
+		"tarnavo",
+		"tarnaudavo",
+		"tarnaus",
+		"tarnautų",
+		"tarnaujame",
+		"tarnaujam",
+		"tarnavome",
+		"tarnavom",
+		"tarnaudavome",
+		"tarnaudavom",
+		"tarnausime",
+		"tarnausim",
+		"tarnautumėme",
+		"tarnautumėm",
+		"tarnautume",
+		"tarnaujate",
+		"tarnaujat",
+		"tarnavote",
+		"tarnavot",
+		"tarnaudavote",
+		"tarnaudavot",
+		"tarnausite",
+		"tarnausit",
+		"tarnautumėte",
+		"tarnautumėt",
+		"tarnauk",
+		"tarnauki",
+		"tarnaukime",
+		"tarnaukim",
+		"tarnaukite",
+		"tarnaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tarnáuk, tarnáuki",
 					"secondPlural": "tarnáukite, tarnáukit",
 					"firstPlural": "tarnáukime, tarnáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tarnauju",
+					"secondSingular": "tarnauji",
+					"thirdSingular": "tarnauja",
+					"firstPlural": "tarnaujame, tarnaujam",
+					"secondPlural": "tarnaujate, tarnaujat",
+					"thirdPlural": "tarnauja"
+				},
+				"past": {
+					"firstSingular": "tarnavau",
+					"secondSingular": "tarnavai",
+					"thirdSingular": "tarnavo",
+					"firstPlural": "tarnavome, tarnavom",
+					"secondPlural": "tarnavote, tarnavot",
+					"thirdPlural": "tarnavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tarnaudavau",
+					"secondSingular": "tarnaudavai",
+					"thirdSingular": "tarnaudavo",
+					"firstPlural": "tarnaudavome, tarnaudavom",
+					"secondPlural": "tarnaudavote, tarnaudavot",
+					"thirdPlural": "tarnaudavo"
+				},
+				"future": {
+					"firstSingular": "tarnausiu",
+					"secondSingular": "tarnausi",
+					"thirdSingular": "tarnaus",
+					"firstPlural": "tarnausime, tarnausim",
+					"secondPlural": "tarnausite, tarnausit",
+					"thirdPlural": "tarnaus"
+				},
+				"conditional": {
+					"firstSingular": "tarnaučiau",
+					"secondSingular": "tarnautum, tarnautumei",
+					"thirdSingular": "tarnautų",
+					"firstPlural": "tarnautumėme, tarnautumėm, tarnautume",
+					"secondPlural": "tarnautumėte, tarnautumėt",
+					"thirdPlural": "tarnautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tarnauk, tarnauki",
+					"secondPlural": "tarnaukite, tarnaukit",
+					"firstPlural": "tarnaukime, tarnaukim"
 				}
 			}
 		}

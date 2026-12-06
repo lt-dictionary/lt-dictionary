@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "są́veikauti",
 	"plain": "sąveikauti",
+	"stressedForms": [
+		"są́veikauti"
+	],
+	"plainForms": [
+		"sąveikauti",
+		"sąveikauju",
+		"sąveikavau",
+		"sąveikaudavau",
+		"sąveikausiu",
+		"sąveikaučiau",
+		"sąveikauji",
+		"sąveikavai",
+		"sąveikaudavai",
+		"sąveikausi",
+		"sąveikautum",
+		"sąveikautumei",
+		"sąveikauja",
+		"sąveikavo",
+		"sąveikaudavo",
+		"sąveikaus",
+		"sąveikautų",
+		"sąveikaujame",
+		"sąveikaujam",
+		"sąveikavome",
+		"sąveikavom",
+		"sąveikaudavome",
+		"sąveikaudavom",
+		"sąveikausime",
+		"sąveikausim",
+		"sąveikautumėme",
+		"sąveikautumėm",
+		"sąveikautume",
+		"sąveikaujate",
+		"sąveikaujat",
+		"sąveikavote",
+		"sąveikavot",
+		"sąveikaudavote",
+		"sąveikaudavot",
+		"sąveikausite",
+		"sąveikausit",
+		"sąveikautumėte",
+		"sąveikautumėt",
+		"sąveikauk",
+		"sąveikauki",
+		"sąveikaukime",
+		"sąveikaukim",
+		"sąveikaukite",
+		"sąveikaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "są́veikauk, są́veikauki",
 					"secondPlural": "są́veikaukite, są́veikaukit",
 					"firstPlural": "są́veikaukime, są́veikaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sąveikauju",
+					"secondSingular": "sąveikauji",
+					"thirdSingular": "sąveikauja",
+					"firstPlural": "sąveikaujame, sąveikaujam",
+					"secondPlural": "sąveikaujate, sąveikaujat",
+					"thirdPlural": "sąveikauja"
+				},
+				"past": {
+					"firstSingular": "sąveikavau",
+					"secondSingular": "sąveikavai",
+					"thirdSingular": "sąveikavo",
+					"firstPlural": "sąveikavome, sąveikavom",
+					"secondPlural": "sąveikavote, sąveikavot",
+					"thirdPlural": "sąveikavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sąveikaudavau",
+					"secondSingular": "sąveikaudavai",
+					"thirdSingular": "sąveikaudavo",
+					"firstPlural": "sąveikaudavome, sąveikaudavom",
+					"secondPlural": "sąveikaudavote, sąveikaudavot",
+					"thirdPlural": "sąveikaudavo"
+				},
+				"future": {
+					"firstSingular": "sąveikausiu",
+					"secondSingular": "sąveikausi",
+					"thirdSingular": "sąveikaus",
+					"firstPlural": "sąveikausime, sąveikausim",
+					"secondPlural": "sąveikausite, sąveikausit",
+					"thirdPlural": "sąveikaus"
+				},
+				"conditional": {
+					"firstSingular": "sąveikaučiau",
+					"secondSingular": "sąveikautum, sąveikautumei",
+					"thirdSingular": "sąveikautų",
+					"firstPlural": "sąveikautumėme, sąveikautumėm, sąveikautume",
+					"secondPlural": "sąveikautumėte, sąveikautumėt",
+					"thirdPlural": "sąveikautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sąveikauk, sąveikauki",
+					"secondPlural": "sąveikaukite, sąveikaukit",
+					"firstPlural": "sąveikaukime, sąveikaukim"
 				}
 			}
 		}

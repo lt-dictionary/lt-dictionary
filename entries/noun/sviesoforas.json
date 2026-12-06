@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šviesofòras",
 	"plain": "šviesoforas",
+	"stressedForms": [
+		"šviesofòras"
+	],
+	"plainForms": [
+		"šviesoforas",
+		"šviesoforai",
+		"šviesoforo",
+		"šviesoforų",
+		"šviesoforui",
+		"šviesoforams",
+		"šviesoforą",
+		"šviesoforus",
+		"šviesoforu",
+		"šviesoforais",
+		"šviesofore",
+		"šviesoforuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šviesofòrais",
 					"locative": "šviesofòruose",
 					"vocative": "šviesofòrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šviesoforas",
+					"genitive": "šviesoforo",
+					"dative": "šviesoforui",
+					"accusative": "šviesoforą",
+					"instrumental": "šviesoforu",
+					"locative": "šviesofore",
+					"vocative": "šviesofore"
+				},
+				"plural": {
+					"nominative": "šviesoforai",
+					"genitive": "šviesoforų",
+					"dative": "šviesoforams",
+					"accusative": "šviesoforus",
+					"instrumental": "šviesoforais",
+					"locative": "šviesoforuose",
+					"vocative": "šviesoforai"
 				}
 			}
 		}

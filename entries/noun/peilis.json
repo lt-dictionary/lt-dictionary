@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "peĩlis",
 	"plain": "peilis",
+	"stressedForms": [
+		"peĩlis"
+	],
+	"plainForms": [
+		"peilis",
+		"peiliai",
+		"peilio",
+		"peilių",
+		"peiliui",
+		"peiliams",
+		"peilį",
+		"peilius",
+		"peiliu",
+		"peiliais",
+		"peilyje",
+		"peiliuose",
+		"peili"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "peĩliais",
 					"locative": "peĩliuose",
 					"vocative": "peĩliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "peilis",
+					"genitive": "peilio",
+					"dative": "peiliui",
+					"accusative": "peilį",
+					"instrumental": "peiliu",
+					"locative": "peilyje",
+					"vocative": "peili"
+				},
+				"plural": {
+					"nominative": "peiliai",
+					"genitive": "peilių",
+					"dative": "peiliams",
+					"accusative": "peilius",
+					"instrumental": "peiliais",
+					"locative": "peiliuose",
+					"vocative": "peiliai"
 				}
 			}
 		}

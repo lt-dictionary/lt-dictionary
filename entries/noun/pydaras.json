@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pýdaras",
 	"plain": "pydaras",
+	"stressedForms": [
+		"pýdaras"
+	],
+	"plainForms": [
+		"pydaras",
+		"pydarai",
+		"pydaro",
+		"pydarų",
+		"pydarui",
+		"pydarams",
+		"pydarą",
+		"pydarus",
+		"pydaru",
+		"pydarais",
+		"pydare",
+		"pydaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pýdarais",
 					"locative": "pýdaruose",
 					"vocative": "pýdarai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pydaras",
+					"genitive": "pydaro",
+					"dative": "pydarui",
+					"accusative": "pydarą",
+					"instrumental": "pydaru",
+					"locative": "pydare",
+					"vocative": "pydare"
+				},
+				"plural": {
+					"nominative": "pydarai",
+					"genitive": "pydarų",
+					"dative": "pydarams",
+					"accusative": "pydarus",
+					"instrumental": "pydarais",
+					"locative": "pydaruose",
+					"vocative": "pydarai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mýlia",
 	"plain": "mylia",
+	"stressedForms": [
+		"mýlia"
+	],
+	"plainForms": [
+		"mylia",
+		"mylios",
+		"mylių",
+		"myliai",
+		"mylioms",
+		"mylią",
+		"mylias",
+		"myliomis",
+		"mylioje",
+		"myliose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mýliomis",
 					"locative": "mýliose",
 					"vocative": "mýlios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mylia",
+					"genitive": "mylios",
+					"dative": "myliai",
+					"accusative": "mylią",
+					"instrumental": "mylia",
+					"locative": "mylioje",
+					"vocative": "mylia"
+				},
+				"plural": {
+					"nominative": "mylios",
+					"genitive": "mylių",
+					"dative": "mylioms",
+					"accusative": "mylias",
+					"instrumental": "myliomis",
+					"locative": "myliose",
+					"vocative": "mylios"
 				}
 			}
 		}

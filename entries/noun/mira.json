@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mirà",
 	"plain": "mira",
+	"stressedForms": [
+		"mirà"
+	],
+	"plainForms": [
+		"mira",
+		"miros",
+		"mirų",
+		"mirai",
+		"miroms",
+		"mirą",
+		"miras",
+		"miromis",
+		"miroje",
+		"mirose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mìromis",
 					"locative": "mìrose",
 					"vocative": "mìros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mira",
+					"genitive": "miros",
+					"dative": "mirai",
+					"accusative": "mirą",
+					"instrumental": "mira",
+					"locative": "miroje",
+					"vocative": "mira"
+				},
+				"plural": {
+					"nominative": "miros",
+					"genitive": "mirų",
+					"dative": "miroms",
+					"accusative": "miras",
+					"instrumental": "miromis",
+					"locative": "mirose",
+					"vocative": "miros"
 				}
 			}
 		}

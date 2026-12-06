@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvailùmas",
 	"plain": "kvailumas",
+	"stressedForms": [
+		"kvailùmas"
+	],
+	"plainForms": [
+		"kvailumas",
+		"kvailumai",
+		"kvailumo",
+		"kvailumų",
+		"kvailumui",
+		"kvailumams",
+		"kvailumą",
+		"kvailumus",
+		"kvailumu",
+		"kvailumais",
+		"kvailume",
+		"kvailumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvailùmais",
 					"locative": "kvailùmuose",
 					"vocative": "kvailùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvailumas",
+					"genitive": "kvailumo",
+					"dative": "kvailumui",
+					"accusative": "kvailumą",
+					"instrumental": "kvailumu",
+					"locative": "kvailume",
+					"vocative": "kvailume"
+				},
+				"plural": {
+					"nominative": "kvailumai",
+					"genitive": "kvailumų",
+					"dative": "kvailumams",
+					"accusative": "kvailumus",
+					"instrumental": "kvailumais",
+					"locative": "kvailumuose",
+					"vocative": "kvailumai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "liáudis",
 	"plain": "liaudis",
+	"stressedForms": [
+		"liáudis"
+	],
+	"plainForms": [
+		"liaudis",
+		"liaudys",
+		"liaudies",
+		"liaudžių",
+		"liaudžiai",
+		"liaudims",
+		"liaudį",
+		"liaudimi",
+		"liaudimis",
+		"liaudyje",
+		"liaudyse",
+		"liaudie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "liáudimis",
 					"locative": "liáudyse",
 					"vocative": "liáudys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liaudis",
+					"genitive": "liaudies",
+					"dative": "liaudžiai",
+					"accusative": "liaudį",
+					"instrumental": "liaudimi",
+					"locative": "liaudyje",
+					"vocative": "liaudie"
+				},
+				"plural": {
+					"nominative": "liaudys",
+					"genitive": "liaudžių",
+					"dative": "liaudims",
+					"accusative": "liaudis",
+					"instrumental": "liaudimis",
+					"locative": "liaudyse",
+					"vocative": "liaudys"
 				}
 			}
 		}

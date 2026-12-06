@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "akcentúoti",
 	"plain": "akcentuoti",
+	"stressedForms": [
+		"akcentúoti"
+	],
+	"plainForms": [
+		"akcentuoti",
+		"akcentuoju",
+		"akcentavau",
+		"akcentuodavau",
+		"akcentuosiu",
+		"akcentuočiau",
+		"akcentuoji",
+		"akcentavai",
+		"akcentuodavai",
+		"akcentuosi",
+		"akcentuotum",
+		"akcentuotumei",
+		"akcentuoja",
+		"akcentavo",
+		"akcentuodavo",
+		"akcentuos",
+		"akcentuotų",
+		"akcentuojame",
+		"akcentuojam",
+		"akcentavome",
+		"akcentavom",
+		"akcentuodavome",
+		"akcentuodavom",
+		"akcentuosime",
+		"akcentuosim",
+		"akcentuotumėme",
+		"akcentuotumėm",
+		"akcentuotume",
+		"akcentuojate",
+		"akcentuojat",
+		"akcentavote",
+		"akcentavot",
+		"akcentuodavote",
+		"akcentuodavot",
+		"akcentuosite",
+		"akcentuosit",
+		"akcentuotumėte",
+		"akcentuotumėt",
+		"akcentuok",
+		"akcentuoki",
+		"akcentuokime",
+		"akcentuokim",
+		"akcentuokite",
+		"akcentuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "akcentúok, akcentúoki",
 					"secondPlural": "akcentúokite, akcentúokit",
 					"firstPlural": "akcentúokime, akcentúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "akcentuoju",
+					"secondSingular": "akcentuoji",
+					"thirdSingular": "akcentuoja",
+					"firstPlural": "akcentuojame, akcentuojam",
+					"secondPlural": "akcentuojate, akcentuojat",
+					"thirdPlural": "akcentuoja"
+				},
+				"past": {
+					"firstSingular": "akcentavau",
+					"secondSingular": "akcentavai",
+					"thirdSingular": "akcentavo",
+					"firstPlural": "akcentavome, akcentavom",
+					"secondPlural": "akcentavote, akcentavot",
+					"thirdPlural": "akcentavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "akcentuodavau",
+					"secondSingular": "akcentuodavai",
+					"thirdSingular": "akcentuodavo",
+					"firstPlural": "akcentuodavome, akcentuodavom",
+					"secondPlural": "akcentuodavote, akcentuodavot",
+					"thirdPlural": "akcentuodavo"
+				},
+				"future": {
+					"firstSingular": "akcentuosiu",
+					"secondSingular": "akcentuosi",
+					"thirdSingular": "akcentuos",
+					"firstPlural": "akcentuosime, akcentuosim",
+					"secondPlural": "akcentuosite, akcentuosit",
+					"thirdPlural": "akcentuos"
+				},
+				"conditional": {
+					"firstSingular": "akcentuočiau",
+					"secondSingular": "akcentuotum, akcentuotumei",
+					"thirdSingular": "akcentuotų",
+					"firstPlural": "akcentuotumėme, akcentuotumėm, akcentuotume",
+					"secondPlural": "akcentuotumėte, akcentuotumėt",
+					"thirdPlural": "akcentuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "akcentuok, akcentuoki",
+					"secondPlural": "akcentuokite, akcentuokit",
+					"firstPlural": "akcentuokime, akcentuokim"
 				}
 			}
 		}

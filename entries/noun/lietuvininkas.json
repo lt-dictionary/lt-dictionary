@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lietùvininkas",
 	"plain": "lietuvininkas",
+	"stressedForms": [
+		"lietùvininkas"
+	],
+	"plainForms": [
+		"lietuvininkas",
+		"lietuvininkai",
+		"lietuvininko",
+		"lietuvininkų",
+		"lietuvininkui",
+		"lietuvininkams",
+		"lietuvininką",
+		"lietuvininkus",
+		"lietuvininku",
+		"lietuvininkais",
+		"lietuvininke",
+		"lietuvininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lietùvininkais",
 					"locative": "lietùvininkuose",
 					"vocative": "lietùvininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lietuvininkas",
+					"genitive": "lietuvininko",
+					"dative": "lietuvininkui",
+					"accusative": "lietuvininką",
+					"instrumental": "lietuvininku",
+					"locative": "lietuvininke",
+					"vocative": "lietuvininke"
+				},
+				"plural": {
+					"nominative": "lietuvininkai",
+					"genitive": "lietuvininkų",
+					"dative": "lietuvininkams",
+					"accusative": "lietuvininkus",
+					"instrumental": "lietuvininkais",
+					"locative": "lietuvininkuose",
+					"vocative": "lietuvininkai"
 				}
 			}
 		}

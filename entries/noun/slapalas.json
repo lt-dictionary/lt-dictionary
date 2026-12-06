@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šlãpalas",
 	"plain": "šlapalas",
+	"stressedForms": [
+		"šlãpalas"
+	],
+	"plainForms": [
+		"šlapalas",
+		"šlapalai",
+		"šlapalo",
+		"šlapalų",
+		"šlapalui",
+		"šlapalams",
+		"šlapalą",
+		"šlapalus",
+		"šlapalu",
+		"šlapalais",
+		"šlapale",
+		"šlapaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šlapalaĩs",
 					"locative": "šlapaluosè",
 					"vocative": "šlapalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šlapalas",
+					"genitive": "šlapalo",
+					"dative": "šlapalui",
+					"accusative": "šlapalą",
+					"instrumental": "šlapalu",
+					"locative": "šlapale",
+					"vocative": "šlapale"
+				},
+				"plural": {
+					"nominative": "šlapalai",
+					"genitive": "šlapalų",
+					"dative": "šlapalams",
+					"accusative": "šlapalus",
+					"instrumental": "šlapalais",
+					"locative": "šlapaluose",
+					"vocative": "šlapalai"
 				}
 			}
 		}

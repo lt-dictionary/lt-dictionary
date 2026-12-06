@@ -26,8 +26,11 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | `pos` | Part of speech. |
 | `baseForm` | The dictionary form with stress marks. |
 | `plain` | The base form without stress marks, letter case kept. Sort and group by it. |
+| `stressedForms` | Every form of the base cell with stress marks, the main form first: two when the word has two accepted stresses there. |
+| `plainForms` | Every form of the entry without stress marks, letter case kept, each once: the base cell, then the tables row by row. Index or search by it. |
 | `facts` | Grammatical facts: gender, participle type, reflexive, the verb a participle is derived from, aspect. |
 | `tables` | Paradigm tables. `cells` maps a column to a row to a form. A cell with several forms separates them by a comma, the main form first. |
+| `plainTables` | The same tables with every form without stress marks, letter case kept. |
 | `participles`, `idioms` | For a verb: the participles derived from it and the idioms it heads, with their keys. |
 | `translations` | Translations by language code (`en`, `ru`), each a list of texts. An entry without translations has no such field. |
 | `categories` | The categories of [lt-categories](https://github.com/lt-dictionary/lt-categories) the entry is a member of, with its position in each. |

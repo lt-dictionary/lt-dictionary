@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "deklinãcija",
 	"plain": "deklinacija",
+	"stressedForms": [
+		"deklinãcija"
+	],
+	"plainForms": [
+		"deklinacija",
+		"deklinacijos",
+		"deklinacijų",
+		"deklinacijai",
+		"deklinacijoms",
+		"deklinaciją",
+		"deklinacijas",
+		"deklinacijomis",
+		"deklinacijoje",
+		"deklinacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "deklinãcijomis",
 					"locative": "deklinãcijose",
 					"vocative": "deklinãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "deklinacija",
+					"genitive": "deklinacijos",
+					"dative": "deklinacijai",
+					"accusative": "deklinaciją",
+					"instrumental": "deklinacija",
+					"locative": "deklinacijoje",
+					"vocative": "deklinacija"
+				},
+				"plural": {
+					"nominative": "deklinacijos",
+					"genitive": "deklinacijų",
+					"dative": "deklinacijoms",
+					"accusative": "deklinacijas",
+					"instrumental": "deklinacijomis",
+					"locative": "deklinacijose",
+					"vocative": "deklinacijos"
 				}
 			}
 		}

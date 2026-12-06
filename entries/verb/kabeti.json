@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kabė́ti",
 	"plain": "kabėti",
+	"stressedForms": [
+		"kabė́ti"
+	],
+	"plainForms": [
+		"kabėti",
+		"kabu",
+		"kabėjau",
+		"kabėdavau",
+		"kabėsiu",
+		"kabėčiau",
+		"kabi",
+		"kabėjai",
+		"kabėdavai",
+		"kabėsi",
+		"kabėtum",
+		"kabėtumei",
+		"kaba",
+		"kabėjo",
+		"kabėdavo",
+		"kabės",
+		"kabėtų",
+		"kabame",
+		"kabam",
+		"kabėjome",
+		"kabėjom",
+		"kabėdavome",
+		"kabėdavom",
+		"kabėsime",
+		"kabėsim",
+		"kabėtumėme",
+		"kabėtumėm",
+		"kabėtume",
+		"kabate",
+		"kabat",
+		"kabėjote",
+		"kabėjot",
+		"kabėdavote",
+		"kabėdavot",
+		"kabėsite",
+		"kabėsit",
+		"kabėtumėte",
+		"kabėtumėt",
+		"kabėk",
+		"kabėki",
+		"kabėkime",
+		"kabėkim",
+		"kabėkite",
+		"kabėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kabė́k, kabė́ki",
 					"secondPlural": "kabė́kite, kabė́kit",
 					"firstPlural": "kabė́kime, kabė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kabu",
+					"secondSingular": "kabi",
+					"thirdSingular": "kaba",
+					"firstPlural": "kabame, kabam",
+					"secondPlural": "kabate, kabat",
+					"thirdPlural": "kaba"
+				},
+				"past": {
+					"firstSingular": "kabėjau",
+					"secondSingular": "kabėjai",
+					"thirdSingular": "kabėjo",
+					"firstPlural": "kabėjome, kabėjom",
+					"secondPlural": "kabėjote, kabėjot",
+					"thirdPlural": "kabėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kabėdavau",
+					"secondSingular": "kabėdavai",
+					"thirdSingular": "kabėdavo",
+					"firstPlural": "kabėdavome, kabėdavom",
+					"secondPlural": "kabėdavote, kabėdavot",
+					"thirdPlural": "kabėdavo"
+				},
+				"future": {
+					"firstSingular": "kabėsiu",
+					"secondSingular": "kabėsi",
+					"thirdSingular": "kabės",
+					"firstPlural": "kabėsime, kabėsim",
+					"secondPlural": "kabėsite, kabėsit",
+					"thirdPlural": "kabės"
+				},
+				"conditional": {
+					"firstSingular": "kabėčiau",
+					"secondSingular": "kabėtum, kabėtumei",
+					"thirdSingular": "kabėtų",
+					"firstPlural": "kabėtumėme, kabėtumėm, kabėtume",
+					"secondPlural": "kabėtumėte, kabėtumėt",
+					"thirdPlural": "kabėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kabėk, kabėki",
+					"secondPlural": "kabėkite, kabėkit",
+					"firstPlural": "kabėkime, kabėkim"
 				}
 			}
 		}

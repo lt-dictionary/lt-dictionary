@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pagáuti",
 	"plain": "pagauti",
+	"stressedForms": [
+		"pagáuti"
+	],
+	"plainForms": [
+		"pagauti",
+		"pagaunu",
+		"pagavau",
+		"pagaudavau",
+		"pagausiu",
+		"pagaučiau",
+		"pagauni",
+		"pagavai",
+		"pagaudavai",
+		"pagausi",
+		"pagautum",
+		"pagautumei",
+		"pagauna",
+		"pagavo",
+		"pagaudavo",
+		"pagaus",
+		"pagautų",
+		"pagauname",
+		"pagaunam",
+		"pagavome",
+		"pagavom",
+		"pagaudavome",
+		"pagaudavom",
+		"pagausime",
+		"pagausim",
+		"pagautumėme",
+		"pagautumėm",
+		"pagautume",
+		"pagaunate",
+		"pagaunat",
+		"pagavote",
+		"pagavot",
+		"pagaudavote",
+		"pagaudavot",
+		"pagausite",
+		"pagausit",
+		"pagautumėte",
+		"pagautumėt",
+		"pagauk",
+		"pagauki",
+		"pagaukime",
+		"pagaukim",
+		"pagaukite",
+		"pagaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pagáuk, pagáuki",
 					"secondPlural": "pagáukite, pagáukit",
 					"firstPlural": "pagáukime, pagáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pagaunu",
+					"secondSingular": "pagauni",
+					"thirdSingular": "pagauna",
+					"firstPlural": "pagauname, pagaunam",
+					"secondPlural": "pagaunate, pagaunat",
+					"thirdPlural": "pagauna"
+				},
+				"past": {
+					"firstSingular": "pagavau",
+					"secondSingular": "pagavai",
+					"thirdSingular": "pagavo",
+					"firstPlural": "pagavome, pagavom",
+					"secondPlural": "pagavote, pagavot",
+					"thirdPlural": "pagavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pagaudavau",
+					"secondSingular": "pagaudavai",
+					"thirdSingular": "pagaudavo",
+					"firstPlural": "pagaudavome, pagaudavom",
+					"secondPlural": "pagaudavote, pagaudavot",
+					"thirdPlural": "pagaudavo"
+				},
+				"future": {
+					"firstSingular": "pagausiu",
+					"secondSingular": "pagausi",
+					"thirdSingular": "pagaus",
+					"firstPlural": "pagausime, pagausim",
+					"secondPlural": "pagausite, pagausit",
+					"thirdPlural": "pagaus"
+				},
+				"conditional": {
+					"firstSingular": "pagaučiau",
+					"secondSingular": "pagautum, pagautumei",
+					"thirdSingular": "pagautų",
+					"firstPlural": "pagautumėme, pagautumėm, pagautume",
+					"secondPlural": "pagautumėte, pagautumėt",
+					"thirdPlural": "pagautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pagauk, pagauki",
+					"secondPlural": "pagaukite, pagaukit",
+					"firstPlural": "pagaukime, pagaukim"
 				}
 			}
 		}

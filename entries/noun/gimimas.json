@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gimìmas",
 	"plain": "gimimas",
+	"stressedForms": [
+		"gimìmas"
+	],
+	"plainForms": [
+		"gimimas",
+		"gimimai",
+		"gimimo",
+		"gimimų",
+		"gimimui",
+		"gimimams",
+		"gimimą",
+		"gimimus",
+		"gimimu",
+		"gimimais",
+		"gimime",
+		"gimimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gimìmais",
 					"locative": "gimìmuose",
 					"vocative": "gimìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gimimas",
+					"genitive": "gimimo",
+					"dative": "gimimui",
+					"accusative": "gimimą",
+					"instrumental": "gimimu",
+					"locative": "gimime",
+					"vocative": "gimime"
+				},
+				"plural": {
+					"nominative": "gimimai",
+					"genitive": "gimimų",
+					"dative": "gimimams",
+					"accusative": "gimimus",
+					"instrumental": "gimimais",
+					"locative": "gimimuose",
+					"vocative": "gimimai"
 				}
 			}
 		}

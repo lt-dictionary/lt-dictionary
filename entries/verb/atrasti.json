@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atràsti",
 	"plain": "atrasti",
+	"stressedForms": [
+		"atràsti"
+	],
+	"plainForms": [
+		"atrasti",
+		"atrandu",
+		"atradau",
+		"atrasdavau",
+		"atrasiu",
+		"atrasčiau",
+		"atrandi",
+		"atradai",
+		"atrasdavai",
+		"atrasi",
+		"atrastum",
+		"atrastumei",
+		"atranda",
+		"atrado",
+		"atrasdavo",
+		"atras",
+		"atrastų",
+		"atrandame",
+		"atrandam",
+		"atradome",
+		"atradom",
+		"atrasdavome",
+		"atrasdavom",
+		"atrasime",
+		"atrasim",
+		"atrastumėme",
+		"atrastumėm",
+		"atrastume",
+		"atrandate",
+		"atrandat",
+		"atradote",
+		"atradot",
+		"atrasdavote",
+		"atrasdavot",
+		"atrasite",
+		"atrasit",
+		"atrastumėte",
+		"atrastumėt",
+		"atrask",
+		"atraski",
+		"atraskime",
+		"atraskim",
+		"atraskite",
+		"atraskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atràsk, atràski",
 					"secondPlural": "atràskite, atràskit",
 					"firstPlural": "atràskime, atràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atrandu",
+					"secondSingular": "atrandi",
+					"thirdSingular": "atranda",
+					"firstPlural": "atrandame, atrandam",
+					"secondPlural": "atrandate, atrandat",
+					"thirdPlural": "atranda"
+				},
+				"past": {
+					"firstSingular": "atradau",
+					"secondSingular": "atradai",
+					"thirdSingular": "atrado",
+					"firstPlural": "atradome, atradom",
+					"secondPlural": "atradote, atradot",
+					"thirdPlural": "atrado"
+				},
+				"pastFrequent": {
+					"firstSingular": "atrasdavau",
+					"secondSingular": "atrasdavai",
+					"thirdSingular": "atrasdavo",
+					"firstPlural": "atrasdavome, atrasdavom",
+					"secondPlural": "atrasdavote, atrasdavot",
+					"thirdPlural": "atrasdavo"
+				},
+				"future": {
+					"firstSingular": "atrasiu",
+					"secondSingular": "atrasi",
+					"thirdSingular": "atras",
+					"firstPlural": "atrasime, atrasim",
+					"secondPlural": "atrasite, atrasit",
+					"thirdPlural": "atras"
+				},
+				"conditional": {
+					"firstSingular": "atrasčiau",
+					"secondSingular": "atrastum, atrastumei",
+					"thirdSingular": "atrastų",
+					"firstPlural": "atrastumėme, atrastumėm, atrastume",
+					"secondPlural": "atrastumėte, atrastumėt",
+					"thirdPlural": "atrastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atrask, atraski",
+					"secondPlural": "atraskite, atraskit",
+					"firstPlural": "atraskime, atraskim"
 				}
 			}
 		}

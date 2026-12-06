@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "tráukti",
 	"plain": "traukti",
+	"stressedForms": [
+		"tráukti"
+	],
+	"plainForms": [
+		"traukti",
+		"traukiu",
+		"traukiau",
+		"traukdavau",
+		"trauksiu",
+		"traukčiau",
+		"trauki",
+		"traukei",
+		"traukdavai",
+		"trauksi",
+		"trauktum",
+		"trauktumei",
+		"traukia",
+		"traukė",
+		"traukdavo",
+		"trauks",
+		"trauktų",
+		"traukiame",
+		"traukiam",
+		"traukėme",
+		"traukėm",
+		"traukdavome",
+		"traukdavom",
+		"trauksime",
+		"trauksim",
+		"trauktumėme",
+		"trauktumėm",
+		"trauktume",
+		"traukiate",
+		"traukiat",
+		"traukėte",
+		"traukėt",
+		"traukdavote",
+		"traukdavot",
+		"trauksite",
+		"trauksit",
+		"trauktumėte",
+		"trauktumėt",
+		"trauk",
+		"traukime",
+		"traukim",
+		"traukite",
+		"traukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "tráuk, tráuki",
 					"secondPlural": "tráukite, tráukit",
 					"firstPlural": "tráukime, tráukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "traukiu",
+					"secondSingular": "trauki",
+					"thirdSingular": "traukia",
+					"firstPlural": "traukiame, traukiam",
+					"secondPlural": "traukiate, traukiat",
+					"thirdPlural": "traukia"
+				},
+				"past": {
+					"firstSingular": "traukiau",
+					"secondSingular": "traukei",
+					"thirdSingular": "traukė",
+					"firstPlural": "traukėme, traukėm",
+					"secondPlural": "traukėte, traukėt",
+					"thirdPlural": "traukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "traukdavau",
+					"secondSingular": "traukdavai",
+					"thirdSingular": "traukdavo",
+					"firstPlural": "traukdavome, traukdavom",
+					"secondPlural": "traukdavote, traukdavot",
+					"thirdPlural": "traukdavo"
+				},
+				"future": {
+					"firstSingular": "trauksiu",
+					"secondSingular": "trauksi",
+					"thirdSingular": "trauks",
+					"firstPlural": "trauksime, trauksim",
+					"secondPlural": "trauksite, trauksit",
+					"thirdPlural": "trauks"
+				},
+				"conditional": {
+					"firstSingular": "traukčiau",
+					"secondSingular": "trauktum, trauktumei",
+					"thirdSingular": "trauktų",
+					"firstPlural": "trauktumėme, trauktumėm, trauktume",
+					"secondPlural": "trauktumėte, trauktumėt",
+					"thirdPlural": "trauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trauk, trauki",
+					"secondPlural": "traukite, traukit",
+					"firstPlural": "traukime, traukim"
 				}
 			}
 		}

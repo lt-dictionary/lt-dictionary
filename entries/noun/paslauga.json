@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pãslauga",
 	"plain": "paslauga",
+	"stressedForms": [
+		"pãslauga"
+	],
+	"plainForms": [
+		"paslauga",
+		"paslaugos",
+		"paslaugų",
+		"paslaugai",
+		"paslaugoms",
+		"paslaugą",
+		"paslaugas",
+		"paslaugomis",
+		"paslaugoje",
+		"paslaugose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pãslaugomis",
 					"locative": "pãslaugose",
 					"vocative": "pãslaugos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paslauga",
+					"genitive": "paslaugos",
+					"dative": "paslaugai",
+					"accusative": "paslaugą",
+					"instrumental": "paslauga",
+					"locative": "paslaugoje",
+					"vocative": "paslauga"
+				},
+				"plural": {
+					"nominative": "paslaugos",
+					"genitive": "paslaugų",
+					"dative": "paslaugoms",
+					"accusative": "paslaugas",
+					"instrumental": "paslaugomis",
+					"locative": "paslaugose",
+					"vocative": "paslaugos"
 				}
 			}
 		}

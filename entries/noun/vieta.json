@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vietà",
 	"plain": "vieta",
+	"stressedForms": [
+		"vietà"
+	],
+	"plainForms": [
+		"vieta",
+		"vietos",
+		"vietų",
+		"vietai",
+		"vietoms",
+		"vietą",
+		"vietas",
+		"vietomis",
+		"vietoje",
+		"vietose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "viẽtomis",
 					"locative": "viẽtose",
 					"vocative": "viẽtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vieta",
+					"genitive": "vietos",
+					"dative": "vietai",
+					"accusative": "vietą",
+					"instrumental": "vieta",
+					"locative": "vietoje",
+					"vocative": "vieta"
+				},
+				"plural": {
+					"nominative": "vietos",
+					"genitive": "vietų",
+					"dative": "vietoms",
+					"accusative": "vietas",
+					"instrumental": "vietomis",
+					"locative": "vietose",
+					"vocative": "vietos"
 				}
 			}
 		}

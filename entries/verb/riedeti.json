@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "riedė́ti",
 	"plain": "riedėti",
+	"stressedForms": [
+		"riedė́ti"
+	],
+	"plainForms": [
+		"riedėti",
+		"riedu",
+		"riedėjau",
+		"riedėdavau",
+		"riedėsiu",
+		"riedėčiau",
+		"riedi",
+		"riedėjai",
+		"riedėdavai",
+		"riedėsi",
+		"riedėtum",
+		"riedėtumei",
+		"rieda",
+		"riedėjo",
+		"riedėdavo",
+		"riedės",
+		"riedėtų",
+		"riedame",
+		"riedam",
+		"riedėjome",
+		"riedėjom",
+		"riedėdavome",
+		"riedėdavom",
+		"riedėsime",
+		"riedėsim",
+		"riedėtumėme",
+		"riedėtumėm",
+		"riedėtume",
+		"riedate",
+		"riedat",
+		"riedėjote",
+		"riedėjot",
+		"riedėdavote",
+		"riedėdavot",
+		"riedėsite",
+		"riedėsit",
+		"riedėtumėte",
+		"riedėtumėt",
+		"riedėk",
+		"riedėki",
+		"riedėkime",
+		"riedėkim",
+		"riedėkite",
+		"riedėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "riedė́k, riedė́ki",
 					"secondPlural": "riedė́kite, riedė́kit",
 					"firstPlural": "riedė́kime, riedė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "riedu",
+					"secondSingular": "riedi",
+					"thirdSingular": "rieda",
+					"firstPlural": "riedame, riedam",
+					"secondPlural": "riedate, riedat",
+					"thirdPlural": "rieda"
+				},
+				"past": {
+					"firstSingular": "riedėjau",
+					"secondSingular": "riedėjai",
+					"thirdSingular": "riedėjo",
+					"firstPlural": "riedėjome, riedėjom",
+					"secondPlural": "riedėjote, riedėjot",
+					"thirdPlural": "riedėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "riedėdavau",
+					"secondSingular": "riedėdavai",
+					"thirdSingular": "riedėdavo",
+					"firstPlural": "riedėdavome, riedėdavom",
+					"secondPlural": "riedėdavote, riedėdavot",
+					"thirdPlural": "riedėdavo"
+				},
+				"future": {
+					"firstSingular": "riedėsiu",
+					"secondSingular": "riedėsi",
+					"thirdSingular": "riedės",
+					"firstPlural": "riedėsime, riedėsim",
+					"secondPlural": "riedėsite, riedėsit",
+					"thirdPlural": "riedės"
+				},
+				"conditional": {
+					"firstSingular": "riedėčiau",
+					"secondSingular": "riedėtum, riedėtumei",
+					"thirdSingular": "riedėtų",
+					"firstPlural": "riedėtumėme, riedėtumėm, riedėtume",
+					"secondPlural": "riedėtumėte, riedėtumėt",
+					"thirdPlural": "riedėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "riedėk, riedėki",
+					"secondPlural": "riedėkite, riedėkit",
+					"firstPlural": "riedėkime, riedėkim"
 				}
 			}
 		}

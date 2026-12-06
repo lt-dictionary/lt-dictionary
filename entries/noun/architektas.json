@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "architèktas",
 	"plain": "architektas",
+	"stressedForms": [
+		"architèktas"
+	],
+	"plainForms": [
+		"architektas",
+		"architektai",
+		"architekto",
+		"architektų",
+		"architektui",
+		"architektams",
+		"architektą",
+		"architektus",
+		"architektu",
+		"architektais",
+		"architekte",
+		"architektuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "architèktais",
 					"locative": "architèktuose",
 					"vocative": "architèktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "architektas",
+					"genitive": "architekto",
+					"dative": "architektui",
+					"accusative": "architektą",
+					"instrumental": "architektu",
+					"locative": "architekte",
+					"vocative": "architekte"
+				},
+				"plural": {
+					"nominative": "architektai",
+					"genitive": "architektų",
+					"dative": "architektams",
+					"accusative": "architektus",
+					"instrumental": "architektais",
+					"locative": "architektuose",
+					"vocative": "architektai"
 				}
 			}
 		}

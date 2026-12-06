@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "orkèstras",
 	"plain": "orkestras",
+	"stressedForms": [
+		"orkèstras"
+	],
+	"plainForms": [
+		"orkestras",
+		"orkestrai",
+		"orkestro",
+		"orkestrų",
+		"orkestrui",
+		"orkestrams",
+		"orkestrą",
+		"orkestrus",
+		"orkestru",
+		"orkestrais",
+		"orkestre",
+		"orkestruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "orkèstrais",
 					"locative": "orkèstruose",
 					"vocative": "orkèstrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "orkestras",
+					"genitive": "orkestro",
+					"dative": "orkestrui",
+					"accusative": "orkestrą",
+					"instrumental": "orkestru",
+					"locative": "orkestre",
+					"vocative": "orkestre"
+				},
+				"plural": {
+					"nominative": "orkestrai",
+					"genitive": "orkestrų",
+					"dative": "orkestrams",
+					"accusative": "orkestrus",
+					"instrumental": "orkestrais",
+					"locative": "orkestruose",
+					"vocative": "orkestrai"
 				}
 			}
 		}

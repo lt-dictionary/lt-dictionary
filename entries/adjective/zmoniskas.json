@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "žmóniškas",
 	"plain": "žmoniškas",
+	"stressedForms": [
+		"žmóniškas"
+	],
+	"plainForms": [
+		"žmoniškas",
+		"žmoniški",
+		"žmoniška",
+		"žmoniškos",
+		"žmoniško",
+		"žmoniškų",
+		"žmoniškam",
+		"žmoniškiems",
+		"žmoniškai",
+		"žmoniškoms",
+		"žmonišką",
+		"žmoniškus",
+		"žmonišku",
+		"žmoniškais",
+		"žmoniškomis",
+		"žmoniškame",
+		"žmoniškuose",
+		"žmoniškoje",
+		"žmoniškose",
+		"žmoniškasis",
+		"žmoniškieji",
+		"žmoniškoji",
+		"žmoniškosios",
+		"žmoniškojo",
+		"žmoniškųjų",
+		"žmoniškajam",
+		"žmoniškiesiems",
+		"žmoniškajai",
+		"žmoniškosioms",
+		"žmoniškąjį",
+		"žmoniškuosius",
+		"žmoniškąją",
+		"žmoniškąsias",
+		"žmoniškuoju",
+		"žmoniškaisiais",
+		"žmoniškąja",
+		"žmoniškosiomis",
+		"žmoniškajame",
+		"žmoniškuosiuose",
+		"žmoniškojoje",
+		"žmoniškosiose",
+		"žmoniškesnis",
+		"žmoniškesni",
+		"žmoniškesnė",
+		"žmoniškesnės",
+		"žmoniškesnio",
+		"žmoniškesnių",
+		"žmoniškesniam",
+		"žmoniškesniems",
+		"žmoniškesnei",
+		"žmoniškesnėms",
+		"žmoniškesnį",
+		"žmoniškesnius",
+		"žmoniškesnę",
+		"žmoniškesnes",
+		"žmoniškesniu",
+		"žmoniškesniais",
+		"žmoniškesne",
+		"žmoniškesnėmis",
+		"žmoniškesniame",
+		"žmoniškesniuose",
+		"žmoniškesnėje",
+		"žmoniškesnėse",
+		"žmoniškiausias",
+		"žmoniškiausi",
+		"žmoniškiausia",
+		"žmoniškiausios",
+		"žmoniškiausio",
+		"žmoniškiausių",
+		"žmoniškiausiam",
+		"žmoniškiausiems",
+		"žmoniškiausiai",
+		"žmoniškiausioms",
+		"žmoniškiausią",
+		"žmoniškiausius",
+		"žmoniškiausiu",
+		"žmoniškiausiais",
+		"žmoniškiausiomis",
+		"žmoniškiausiame",
+		"žmoniškiausiuose",
+		"žmoniškiausioje",
+		"žmoniškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "žmoniškiáusiomis",
 					"locative": "žmoniškiáusiose",
 					"vocative": "žmoniškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žmoniškas",
+					"genitive": "žmoniško",
+					"dative": "žmoniškam",
+					"accusative": "žmonišką",
+					"instrumental": "žmonišku",
+					"locative": "žmoniškame",
+					"vocative": "žmoniškas"
+				},
+				"masculine.plural": {
+					"nominative": "žmoniški",
+					"genitive": "žmoniškų",
+					"dative": "žmoniškiems",
+					"accusative": "žmoniškus",
+					"instrumental": "žmoniškais",
+					"locative": "žmoniškuose",
+					"vocative": "žmoniški"
+				},
+				"feminine.singular": {
+					"nominative": "žmoniška",
+					"genitive": "žmoniškos",
+					"dative": "žmoniškai",
+					"accusative": "žmonišką",
+					"instrumental": "žmoniška",
+					"locative": "žmoniškoje",
+					"vocative": "žmoniška"
+				},
+				"feminine.plural": {
+					"nominative": "žmoniškos",
+					"genitive": "žmoniškų",
+					"dative": "žmoniškoms",
+					"accusative": "žmoniškas",
+					"instrumental": "žmoniškomis",
+					"locative": "žmoniškose",
+					"vocative": "žmoniškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žmoniškasis",
+					"genitive": "žmoniškojo",
+					"dative": "žmoniškajam",
+					"accusative": "žmoniškąjį",
+					"instrumental": "žmoniškuoju",
+					"locative": "žmoniškajame",
+					"vocative": "žmoniškasis"
+				},
+				"masculine.plural": {
+					"nominative": "žmoniškieji",
+					"genitive": "žmoniškųjų",
+					"dative": "žmoniškiesiems",
+					"accusative": "žmoniškuosius",
+					"instrumental": "žmoniškaisiais",
+					"locative": "žmoniškuosiuose",
+					"vocative": "žmoniškieji"
+				},
+				"feminine.singular": {
+					"nominative": "žmoniškoji",
+					"genitive": "žmoniškosios",
+					"dative": "žmoniškajai",
+					"accusative": "žmoniškąją",
+					"instrumental": "žmoniškąja",
+					"locative": "žmoniškojoje",
+					"vocative": "žmoniškoji"
+				},
+				"feminine.plural": {
+					"nominative": "žmoniškosios",
+					"genitive": "žmoniškųjų",
+					"dative": "žmoniškosioms",
+					"accusative": "žmoniškąsias",
+					"instrumental": "žmoniškosiomis",
+					"locative": "žmoniškosiose",
+					"vocative": "žmoniškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žmoniškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žmoniškesnis",
+					"genitive": "žmoniškesnio",
+					"dative": "žmoniškesniam",
+					"accusative": "žmoniškesnį",
+					"instrumental": "žmoniškesniu",
+					"locative": "žmoniškesniame",
+					"vocative": "žmoniškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žmoniškesni",
+					"genitive": "žmoniškesnių",
+					"dative": "žmoniškesniems",
+					"accusative": "žmoniškesnius",
+					"instrumental": "žmoniškesniais",
+					"locative": "žmoniškesniuose",
+					"vocative": "žmoniškesni"
+				},
+				"feminine.singular": {
+					"nominative": "žmoniškesnė",
+					"genitive": "žmoniškesnės",
+					"dative": "žmoniškesnei",
+					"accusative": "žmoniškesnę",
+					"instrumental": "žmoniškesne",
+					"locative": "žmoniškesnėje",
+					"vocative": "žmoniškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žmoniškesnės",
+					"genitive": "žmoniškesnių",
+					"dative": "žmoniškesnėms",
+					"accusative": "žmoniškesnes",
+					"instrumental": "žmoniškesnėmis",
+					"locative": "žmoniškesnėse",
+					"vocative": "žmoniškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žmoniškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žmoniškiausias",
+					"genitive": "žmoniškiausio",
+					"dative": "žmoniškiausiam",
+					"accusative": "žmoniškiausią",
+					"instrumental": "žmoniškiausiu",
+					"locative": "žmoniškiausiame",
+					"vocative": "žmoniškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "žmoniškiausi",
+					"genitive": "žmoniškiausių",
+					"dative": "žmoniškiausiems",
+					"accusative": "žmoniškiausius",
+					"instrumental": "žmoniškiausiais",
+					"locative": "žmoniškiausiuose",
+					"vocative": "žmoniškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "žmoniškiausia",
+					"genitive": "žmoniškiausios",
+					"dative": "žmoniškiausiai",
+					"accusative": "žmoniškiausią",
+					"instrumental": "žmoniškiausia",
+					"locative": "žmoniškiausioje",
+					"vocative": "žmoniškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "žmoniškiausios",
+					"genitive": "žmoniškiausių",
+					"dative": "žmoniškiausioms",
+					"accusative": "žmoniškiausias",
+					"instrumental": "žmoniškiausiomis",
+					"locative": "žmoniškiausiose",
+					"vocative": "žmoniškiausios"
 				}
 			}
 		}

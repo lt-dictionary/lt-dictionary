@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mãstas",
 	"plain": "mastas",
+	"stressedForms": [
+		"mãstas"
+	],
+	"plainForms": [
+		"mastas",
+		"mastai",
+		"masto",
+		"mastų",
+		"mastui",
+		"mastams",
+		"mastą",
+		"mastus",
+		"mastu",
+		"mastais",
+		"maste",
+		"mastuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mãstais",
 					"locative": "mãstuose",
 					"vocative": "mãstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mastas",
+					"genitive": "masto",
+					"dative": "mastui",
+					"accusative": "mastą",
+					"instrumental": "mastu",
+					"locative": "maste",
+					"vocative": "maste"
+				},
+				"plural": {
+					"nominative": "mastai",
+					"genitive": "mastų",
+					"dative": "mastams",
+					"accusative": "mastus",
+					"instrumental": "mastais",
+					"locative": "mastuose",
+					"vocative": "mastai"
 				}
 			}
 		}

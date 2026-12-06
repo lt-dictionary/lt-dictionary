@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mùzika",
 	"plain": "muzika",
+	"stressedForms": [
+		"mùzika"
+	],
+	"plainForms": [
+		"muzika",
+		"muzikos",
+		"muzikų",
+		"muzikai",
+		"muzikoms",
+		"muziką",
+		"muzikas",
+		"muzikomis",
+		"muzikoje",
+		"muzikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mùzikomis",
 					"locative": "mùzikose",
 					"vocative": "mùzikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "muzika",
+					"genitive": "muzikos",
+					"dative": "muzikai",
+					"accusative": "muziką",
+					"instrumental": "muzika",
+					"locative": "muzikoje",
+					"vocative": "muzika"
+				},
+				"plural": {
+					"nominative": "muzikos",
+					"genitive": "muzikų",
+					"dative": "muzikoms",
+					"accusative": "muzikas",
+					"instrumental": "muzikomis",
+					"locative": "muzikose",
+					"vocative": "muzikos"
 				}
 			}
 		}

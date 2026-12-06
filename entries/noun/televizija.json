@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "televìzija",
 	"plain": "televizija",
+	"stressedForms": [
+		"televìzija"
+	],
+	"plainForms": [
+		"televizija",
+		"televizijos",
+		"televizijų",
+		"televizijai",
+		"televizijoms",
+		"televiziją",
+		"televizijas",
+		"televizijomis",
+		"televizijoje",
+		"televizijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "televìzijomis",
 					"locative": "televìzijose",
 					"vocative": "televìzijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "televizija",
+					"genitive": "televizijos",
+					"dative": "televizijai",
+					"accusative": "televiziją",
+					"instrumental": "televizija",
+					"locative": "televizijoje",
+					"vocative": "televizija"
+				},
+				"plural": {
+					"nominative": "televizijos",
+					"genitive": "televizijų",
+					"dative": "televizijoms",
+					"accusative": "televizijas",
+					"instrumental": "televizijomis",
+					"locative": "televizijose",
+					"vocative": "televizijos"
 				}
 			}
 		}

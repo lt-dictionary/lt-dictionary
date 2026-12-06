@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "skę̃sti",
 	"plain": "skęsti",
+	"stressedForms": [
+		"skę̃sti"
+	],
+	"plainForms": [
+		"skęsti",
+		"skęstu",
+		"skendau",
+		"skęsdavau",
+		"skęsiu",
+		"skęsčiau",
+		"skendai",
+		"skęsdavai",
+		"skęsi",
+		"skęstum",
+		"skęstumei",
+		"skęsta",
+		"skendo",
+		"skęsdavo",
+		"skęs",
+		"skęstų",
+		"skęstame",
+		"skęstam",
+		"skendome",
+		"skendom",
+		"skęsdavome",
+		"skęsdavom",
+		"skęsime",
+		"skęsim",
+		"skęstumėme",
+		"skęstumėm",
+		"skęstume",
+		"skęstate",
+		"skęstat",
+		"skendote",
+		"skendot",
+		"skęsdavote",
+		"skęsdavot",
+		"skęsite",
+		"skęsit",
+		"skęstumėte",
+		"skęstumėt",
+		"skęsk",
+		"skęski",
+		"skęskime",
+		"skęskim",
+		"skęskite",
+		"skęskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "skę̃sk, skę̃ski",
 					"secondPlural": "skę̃skite, skę̃skit",
 					"firstPlural": "skę̃skime, skę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skęstu",
+					"secondSingular": "skęsti",
+					"thirdSingular": "skęsta",
+					"firstPlural": "skęstame, skęstam",
+					"secondPlural": "skęstate, skęstat",
+					"thirdPlural": "skęsta"
+				},
+				"past": {
+					"firstSingular": "skendau",
+					"secondSingular": "skendai",
+					"thirdSingular": "skendo",
+					"firstPlural": "skendome, skendom",
+					"secondPlural": "skendote, skendot",
+					"thirdPlural": "skendo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skęsdavau",
+					"secondSingular": "skęsdavai",
+					"thirdSingular": "skęsdavo",
+					"firstPlural": "skęsdavome, skęsdavom",
+					"secondPlural": "skęsdavote, skęsdavot",
+					"thirdPlural": "skęsdavo"
+				},
+				"future": {
+					"firstSingular": "skęsiu",
+					"secondSingular": "skęsi",
+					"thirdSingular": "skęs",
+					"firstPlural": "skęsime, skęsim",
+					"secondPlural": "skęsite, skęsit",
+					"thirdPlural": "skęs"
+				},
+				"conditional": {
+					"firstSingular": "skęsčiau",
+					"secondSingular": "skęstum, skęstumei",
+					"thirdSingular": "skęstų",
+					"firstPlural": "skęstumėme, skęstumėm, skęstume",
+					"secondPlural": "skęstumėte, skęstumėt",
+					"thirdPlural": "skęstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skęsk, skęski",
+					"secondPlural": "skęskite, skęskit",
+					"firstPlural": "skęskime, skęskim"
 				}
 			}
 		}

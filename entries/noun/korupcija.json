@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "korùpcija",
 	"plain": "korupcija",
+	"stressedForms": [
+		"korùpcija"
+	],
+	"plainForms": [
+		"korupcija",
+		"korupcijos",
+		"korupcijų",
+		"korupcijai",
+		"korupcijoms",
+		"korupciją",
+		"korupcijas",
+		"korupcijomis",
+		"korupcijoje",
+		"korupcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "korùpcijomis",
 					"locative": "korùpcijose",
 					"vocative": "korùpcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "korupcija",
+					"genitive": "korupcijos",
+					"dative": "korupcijai",
+					"accusative": "korupciją",
+					"instrumental": "korupcija",
+					"locative": "korupcijoje",
+					"vocative": "korupcija"
+				},
+				"plural": {
+					"nominative": "korupcijos",
+					"genitive": "korupcijų",
+					"dative": "korupcijoms",
+					"accusative": "korupcijas",
+					"instrumental": "korupcijomis",
+					"locative": "korupcijose",
+					"vocative": "korupcijos"
 				}
 			}
 		}

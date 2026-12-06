@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "balamùtinti",
 	"plain": "balamutinti",
+	"stressedForms": [
+		"balamùtinti"
+	],
+	"plainForms": [
+		"balamutinti",
+		"balamutinu",
+		"balamutinau",
+		"balamutindavau",
+		"balamutinsiu",
+		"balamutinčiau",
+		"balamutini",
+		"balamutinai",
+		"balamutindavai",
+		"balamutinsi",
+		"balamutintum",
+		"balamutintumei",
+		"balamutina",
+		"balamutino",
+		"balamutindavo",
+		"balamutins",
+		"balamutintų",
+		"balamutiname",
+		"balamutinam",
+		"balamutinome",
+		"balamutinom",
+		"balamutindavome",
+		"balamutindavom",
+		"balamutinsime",
+		"balamutinsim",
+		"balamutintumėme",
+		"balamutintumėm",
+		"balamutintume",
+		"balamutinate",
+		"balamutinat",
+		"balamutinote",
+		"balamutinot",
+		"balamutindavote",
+		"balamutindavot",
+		"balamutinsite",
+		"balamutinsit",
+		"balamutintumėte",
+		"balamutintumėt",
+		"balamutink",
+		"balamutinki",
+		"balamutinkime",
+		"balamutinkim",
+		"balamutinkite",
+		"balamutinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "balamùtink, balamùtinki",
 					"secondPlural": "balamùtinkite, balamùtinkit",
 					"firstPlural": "balamùtinkime, balamùtinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "balamutinu",
+					"secondSingular": "balamutini",
+					"thirdSingular": "balamutina",
+					"firstPlural": "balamutiname, balamutinam",
+					"secondPlural": "balamutinate, balamutinat",
+					"thirdPlural": "balamutina"
+				},
+				"past": {
+					"firstSingular": "balamutinau",
+					"secondSingular": "balamutinai",
+					"thirdSingular": "balamutino",
+					"firstPlural": "balamutinome, balamutinom",
+					"secondPlural": "balamutinote, balamutinot",
+					"thirdPlural": "balamutino"
+				},
+				"pastFrequent": {
+					"firstSingular": "balamutindavau",
+					"secondSingular": "balamutindavai",
+					"thirdSingular": "balamutindavo",
+					"firstPlural": "balamutindavome, balamutindavom",
+					"secondPlural": "balamutindavote, balamutindavot",
+					"thirdPlural": "balamutindavo"
+				},
+				"future": {
+					"firstSingular": "balamutinsiu",
+					"secondSingular": "balamutinsi",
+					"thirdSingular": "balamutins",
+					"firstPlural": "balamutinsime, balamutinsim",
+					"secondPlural": "balamutinsite, balamutinsit",
+					"thirdPlural": "balamutins"
+				},
+				"conditional": {
+					"firstSingular": "balamutinčiau",
+					"secondSingular": "balamutintum, balamutintumei",
+					"thirdSingular": "balamutintų",
+					"firstPlural": "balamutintumėme, balamutintumėm, balamutintume",
+					"secondPlural": "balamutintumėte, balamutintumėt",
+					"thirdPlural": "balamutintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "balamutink, balamutinki",
+					"secondPlural": "balamutinkite, balamutinkit",
+					"firstPlural": "balamutinkime, balamutinkim"
 				}
 			}
 		}

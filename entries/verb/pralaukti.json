@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pralaũkti",
 	"plain": "pralaukti",
+	"stressedForms": [
+		"pralaũkti"
+	],
+	"plainForms": [
+		"pralaukti",
+		"pralaukiu",
+		"pralaukiau",
+		"pralaukdavau",
+		"pralauksiu",
+		"pralaukčiau",
+		"pralauki",
+		"pralaukei",
+		"pralaukdavai",
+		"pralauksi",
+		"pralauktum",
+		"pralauktumei",
+		"pralaukia",
+		"pralaukė",
+		"pralaukdavo",
+		"pralauks",
+		"pralauktų",
+		"pralaukiame",
+		"pralaukiam",
+		"pralaukėme",
+		"pralaukėm",
+		"pralaukdavome",
+		"pralaukdavom",
+		"pralauksime",
+		"pralauksim",
+		"pralauktumėme",
+		"pralauktumėm",
+		"pralauktume",
+		"pralaukiate",
+		"pralaukiat",
+		"pralaukėte",
+		"pralaukėt",
+		"pralaukdavote",
+		"pralaukdavot",
+		"pralauksite",
+		"pralauksit",
+		"pralauktumėte",
+		"pralauktumėt",
+		"pralauk",
+		"pralaukime",
+		"pralaukim",
+		"pralaukite",
+		"pralaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pralaũk, pralaũki",
 					"secondPlural": "pralaũkite, pralaũkit",
 					"firstPlural": "pralaũkime, pralaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pralaukiu",
+					"secondSingular": "pralauki",
+					"thirdSingular": "pralaukia",
+					"firstPlural": "pralaukiame, pralaukiam",
+					"secondPlural": "pralaukiate, pralaukiat",
+					"thirdPlural": "pralaukia"
+				},
+				"past": {
+					"firstSingular": "pralaukiau",
+					"secondSingular": "pralaukei",
+					"thirdSingular": "pralaukė",
+					"firstPlural": "pralaukėme, pralaukėm",
+					"secondPlural": "pralaukėte, pralaukėt",
+					"thirdPlural": "pralaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pralaukdavau",
+					"secondSingular": "pralaukdavai",
+					"thirdSingular": "pralaukdavo",
+					"firstPlural": "pralaukdavome, pralaukdavom",
+					"secondPlural": "pralaukdavote, pralaukdavot",
+					"thirdPlural": "pralaukdavo"
+				},
+				"future": {
+					"firstSingular": "pralauksiu",
+					"secondSingular": "pralauksi",
+					"thirdSingular": "pralauks",
+					"firstPlural": "pralauksime, pralauksim",
+					"secondPlural": "pralauksite, pralauksit",
+					"thirdPlural": "pralauks"
+				},
+				"conditional": {
+					"firstSingular": "pralaukčiau",
+					"secondSingular": "pralauktum, pralauktumei",
+					"thirdSingular": "pralauktų",
+					"firstPlural": "pralauktumėme, pralauktumėm, pralauktume",
+					"secondPlural": "pralauktumėte, pralauktumėt",
+					"thirdPlural": "pralauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pralauk, pralauki",
+					"secondPlural": "pralaukite, pralaukit",
+					"firstPlural": "pralaukime, pralaukim"
 				}
 			}
 		}

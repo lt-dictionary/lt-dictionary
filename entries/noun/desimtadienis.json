@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "dešimtãdienis",
 	"plain": "dešimtadienis",
+	"stressedForms": [
+		"dešimtãdienis"
+	],
+	"plainForms": [
+		"dešimtadienis",
+		"dešimtadieniai",
+		"dešimtadienio",
+		"dešimtadienių",
+		"dešimtadieniui",
+		"dešimtadieniams",
+		"dešimtadienį",
+		"dešimtadienius",
+		"dešimtadieniu",
+		"dešimtadieniais",
+		"dešimtadienyje",
+		"dešimtadieniuose",
+		"dešimtadieni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "dešimtãdieniais",
 					"locative": "dešimtãdieniuose",
 					"vocative": "dešimtãdieniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dešimtadienis",
+					"genitive": "dešimtadienio",
+					"dative": "dešimtadieniui",
+					"accusative": "dešimtadienį",
+					"instrumental": "dešimtadieniu",
+					"locative": "dešimtadienyje",
+					"vocative": "dešimtadieni"
+				},
+				"plural": {
+					"nominative": "dešimtadieniai",
+					"genitive": "dešimtadienių",
+					"dative": "dešimtadieniams",
+					"accusative": "dešimtadienius",
+					"instrumental": "dešimtadieniais",
+					"locative": "dešimtadieniuose",
+					"vocative": "dešimtadieniai"
 				}
 			}
 		}

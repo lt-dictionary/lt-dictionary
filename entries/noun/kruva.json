@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "krūvà",
 	"plain": "krūva",
+	"stressedForms": [
+		"krūvà"
+	],
+	"plainForms": [
+		"krūva",
+		"krūvos",
+		"krūvų",
+		"krūvai",
+		"krūvoms",
+		"krūvą",
+		"krūvas",
+		"krūvomis",
+		"krūvoje",
+		"krūvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "krūvomìs",
 					"locative": "krūvosè",
 					"vocative": "krū̃vos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krūva",
+					"genitive": "krūvos",
+					"dative": "krūvai",
+					"accusative": "krūvą",
+					"instrumental": "krūva",
+					"locative": "krūvoje",
+					"vocative": "krūva"
+				},
+				"plural": {
+					"nominative": "krūvos",
+					"genitive": "krūvų",
+					"dative": "krūvoms",
+					"accusative": "krūvas",
+					"instrumental": "krūvomis",
+					"locative": "krūvose",
+					"vocative": "krūvos"
 				}
 			}
 		}

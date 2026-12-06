@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pavéikslas",
 	"plain": "paveikslas",
+	"stressedForms": [
+		"pavéikslas"
+	],
+	"plainForms": [
+		"paveikslas",
+		"paveikslai",
+		"paveikslo",
+		"paveikslų",
+		"paveikslui",
+		"paveikslams",
+		"paveikslą",
+		"paveikslus",
+		"paveikslu",
+		"paveikslais",
+		"paveiksle",
+		"paveiksluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pavéikslais",
 					"locative": "pavéiksluose",
 					"vocative": "pavéikslai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paveikslas",
+					"genitive": "paveikslo",
+					"dative": "paveikslui",
+					"accusative": "paveikslą",
+					"instrumental": "paveikslu",
+					"locative": "paveiksle",
+					"vocative": "paveiksle"
+				},
+				"plural": {
+					"nominative": "paveikslai",
+					"genitive": "paveikslų",
+					"dative": "paveikslams",
+					"accusative": "paveikslus",
+					"instrumental": "paveikslais",
+					"locative": "paveiksluose",
+					"vocative": "paveikslai"
 				}
 			}
 		}

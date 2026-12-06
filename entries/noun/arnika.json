@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "árnika",
 	"plain": "arnika",
+	"stressedForms": [
+		"árnika"
+	],
+	"plainForms": [
+		"arnika",
+		"arnikos",
+		"arnikų",
+		"arnikai",
+		"arnikoms",
+		"arniką",
+		"arnikas",
+		"arnikomis",
+		"arnikoje",
+		"arnikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "árnikomis",
 					"locative": "árnikose",
 					"vocative": "árnikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arnika",
+					"genitive": "arnikos",
+					"dative": "arnikai",
+					"accusative": "arniką",
+					"instrumental": "arnika",
+					"locative": "arnikoje",
+					"vocative": "arnika"
+				},
+				"plural": {
+					"nominative": "arnikos",
+					"genitive": "arnikų",
+					"dative": "arnikoms",
+					"accusative": "arnikas",
+					"instrumental": "arnikomis",
+					"locative": "arnikose",
+					"vocative": "arnikos"
 				}
 			}
 		}

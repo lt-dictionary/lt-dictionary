@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "visuomenìnis",
 	"plain": "visuomeninis",
+	"stressedForms": [
+		"visuomenìnis"
+	],
+	"plainForms": [
+		"visuomeninis",
+		"visuomeniniai",
+		"visuomeninė",
+		"visuomeninės",
+		"visuomeninio",
+		"visuomeninių",
+		"visuomeniniam",
+		"visuomeniniams",
+		"visuomeninei",
+		"visuomeninėms",
+		"visuomeninį",
+		"visuomeninius",
+		"visuomeninę",
+		"visuomenines",
+		"visuomeniniu",
+		"visuomeniniais",
+		"visuomenine",
+		"visuomeninėmis",
+		"visuomeniniame",
+		"visuomeniniuose",
+		"visuomeninėje",
+		"visuomeninėse",
+		"visuomeninysis",
+		"visuomeninieji",
+		"visuomeninioji",
+		"visuomeniniosios",
+		"visuomeniniojo",
+		"visuomeniniųjų",
+		"visuomeniniajam",
+		"visuomeniniesiems",
+		"visuomeniniajai",
+		"visuomeniniosioms",
+		"visuomeninįjį",
+		"visuomeniniuosius",
+		"visuomeniniąją",
+		"visuomeniniąsias",
+		"visuomeniniuoju",
+		"visuomeniniaisiais",
+		"visuomeniniąja",
+		"visuomeniniosiomis",
+		"visuomeniniajame",
+		"visuomeniniuosiuose",
+		"visuomeniniojoje",
+		"visuomeniniosiose",
+		"visuomeninesnis",
+		"visuomeninesni",
+		"visuomeninesnė",
+		"visuomeninesnės",
+		"visuomeninesnio",
+		"visuomeninesnių",
+		"visuomeninesniam",
+		"visuomeninesniems",
+		"visuomeninesnei",
+		"visuomeninesnėms",
+		"visuomeninesnį",
+		"visuomeninesnius",
+		"visuomeninesnę",
+		"visuomeninesnes",
+		"visuomeninesniu",
+		"visuomeninesniais",
+		"visuomeninesne",
+		"visuomeninesnėmis",
+		"visuomeninesniame",
+		"visuomeninesniuose",
+		"visuomeninesnėje",
+		"visuomeninesnėse",
+		"visuomeniniausias",
+		"visuomeniniausi",
+		"visuomeniniausia",
+		"visuomeniniausios",
+		"visuomeniniausio",
+		"visuomeniniausių",
+		"visuomeniniausiam",
+		"visuomeniniausiems",
+		"visuomeniniausiai",
+		"visuomeniniausioms",
+		"visuomeniniausią",
+		"visuomeniniausius",
+		"visuomeniniausiu",
+		"visuomeniniausiais",
+		"visuomeniniausiomis",
+		"visuomeniniausiame",
+		"visuomeniniausiuose",
+		"visuomeniniausioje",
+		"visuomeniniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "visuomeniniáusiomis",
 					"locative": "visuomeniniáusiose",
 					"vocative": "visuomeniniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "visuomeninis",
+					"genitive": "visuomeninio",
+					"dative": "visuomeniniam",
+					"accusative": "visuomeninį",
+					"instrumental": "visuomeniniu",
+					"locative": "visuomeniniame",
+					"vocative": "visuomeninis"
+				},
+				"masculine.plural": {
+					"nominative": "visuomeniniai",
+					"genitive": "visuomeninių",
+					"dative": "visuomeniniams",
+					"accusative": "visuomeninius",
+					"instrumental": "visuomeniniais",
+					"locative": "visuomeniniuose",
+					"vocative": "visuomeniniai"
+				},
+				"feminine.singular": {
+					"nominative": "visuomeninė",
+					"genitive": "visuomeninės",
+					"dative": "visuomeninei",
+					"accusative": "visuomeninę",
+					"instrumental": "visuomenine",
+					"locative": "visuomeninėje",
+					"vocative": "visuomeninė"
+				},
+				"feminine.plural": {
+					"nominative": "visuomeninės",
+					"genitive": "visuomeninių",
+					"dative": "visuomeninėms",
+					"accusative": "visuomenines",
+					"instrumental": "visuomeninėmis",
+					"locative": "visuomeninėse",
+					"vocative": "visuomeninės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "visuomeninysis",
+					"genitive": "visuomeniniojo",
+					"dative": "visuomeniniajam",
+					"accusative": "visuomeninįjį",
+					"instrumental": "visuomeniniuoju",
+					"locative": "visuomeniniajame",
+					"vocative": "visuomeninysis"
+				},
+				"masculine.plural": {
+					"nominative": "visuomeninieji",
+					"genitive": "visuomeniniųjų",
+					"dative": "visuomeniniesiems",
+					"accusative": "visuomeniniuosius",
+					"instrumental": "visuomeniniaisiais",
+					"locative": "visuomeniniuosiuose",
+					"vocative": "visuomeninieji"
+				},
+				"feminine.singular": {
+					"nominative": "visuomeninioji",
+					"genitive": "visuomeniniosios",
+					"dative": "visuomeniniajai",
+					"accusative": "visuomeniniąją",
+					"instrumental": "visuomeniniąja",
+					"locative": "visuomeniniojoje",
+					"vocative": "visuomeninioji"
+				},
+				"feminine.plural": {
+					"nominative": "visuomeniniosios",
+					"genitive": "visuomeniniųjų",
+					"dative": "visuomeniniosioms",
+					"accusative": "visuomeniniąsias",
+					"instrumental": "visuomeniniosiomis",
+					"locative": "visuomeniniosiose",
+					"vocative": "visuomeniniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "visuomeninesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "visuomeninesnis",
+					"genitive": "visuomeninesnio",
+					"dative": "visuomeninesniam",
+					"accusative": "visuomeninesnį",
+					"instrumental": "visuomeninesniu",
+					"locative": "visuomeninesniame",
+					"vocative": "visuomeninesnis"
+				},
+				"masculine.plural": {
+					"nominative": "visuomeninesni",
+					"genitive": "visuomeninesnių",
+					"dative": "visuomeninesniems",
+					"accusative": "visuomeninesnius",
+					"instrumental": "visuomeninesniais",
+					"locative": "visuomeninesniuose",
+					"vocative": "visuomeninesni"
+				},
+				"feminine.singular": {
+					"nominative": "visuomeninesnė",
+					"genitive": "visuomeninesnės",
+					"dative": "visuomeninesnei",
+					"accusative": "visuomeninesnę",
+					"instrumental": "visuomeninesne",
+					"locative": "visuomeninesnėje",
+					"vocative": "visuomeninesnė"
+				},
+				"feminine.plural": {
+					"nominative": "visuomeninesnės",
+					"genitive": "visuomeninesnių",
+					"dative": "visuomeninesnėms",
+					"accusative": "visuomeninesnes",
+					"instrumental": "visuomeninesnėmis",
+					"locative": "visuomeninesnėse",
+					"vocative": "visuomeninesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "visuomeniniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "visuomeniniausias",
+					"genitive": "visuomeniniausio",
+					"dative": "visuomeniniausiam",
+					"accusative": "visuomeniniausią",
+					"instrumental": "visuomeniniausiu",
+					"locative": "visuomeniniausiame",
+					"vocative": "visuomeniniausias"
+				},
+				"masculine.plural": {
+					"nominative": "visuomeniniausi",
+					"genitive": "visuomeniniausių",
+					"dative": "visuomeniniausiems",
+					"accusative": "visuomeniniausius",
+					"instrumental": "visuomeniniausiais",
+					"locative": "visuomeniniausiuose",
+					"vocative": "visuomeniniausi"
+				},
+				"feminine.singular": {
+					"nominative": "visuomeniniausia",
+					"genitive": "visuomeniniausios",
+					"dative": "visuomeniniausiai",
+					"accusative": "visuomeniniausią",
+					"instrumental": "visuomeniniausia",
+					"locative": "visuomeniniausioje",
+					"vocative": "visuomeniniausia"
+				},
+				"feminine.plural": {
+					"nominative": "visuomeniniausios",
+					"genitive": "visuomeniniausių",
+					"dative": "visuomeniniausioms",
+					"accusative": "visuomeniniausias",
+					"instrumental": "visuomeniniausiomis",
+					"locative": "visuomeniniausiose",
+					"vocative": "visuomeniniausios"
 				}
 			}
 		}

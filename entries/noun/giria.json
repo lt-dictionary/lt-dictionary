@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "girià",
 	"plain": "giria",
+	"stressedForms": [
+		"girià"
+	],
+	"plainForms": [
+		"giria",
+		"girios",
+		"girių",
+		"giriai",
+		"girioms",
+		"girią",
+		"girias",
+		"giriomis",
+		"girioje",
+		"giriose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "giriomìs",
 					"locative": "giriosè",
 					"vocative": "gìrios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "giria",
+					"genitive": "girios",
+					"dative": "giriai",
+					"accusative": "girią",
+					"instrumental": "giria",
+					"locative": "girioje",
+					"vocative": "giria"
+				},
+				"plural": {
+					"nominative": "girios",
+					"genitive": "girių",
+					"dative": "girioms",
+					"accusative": "girias",
+					"instrumental": "giriomis",
+					"locative": "giriose",
+					"vocative": "girios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "geĩbti",
 	"plain": "geibti",
+	"stressedForms": [
+		"geĩbti"
+	],
+	"plainForms": [
+		"geibti",
+		"geibstu",
+		"geibau",
+		"geibdavau",
+		"geibsiu",
+		"geibčiau",
+		"geibsti",
+		"geibai",
+		"geibdavai",
+		"geibsi",
+		"geibtum",
+		"geibtumei",
+		"geibsta",
+		"geibo",
+		"geibdavo",
+		"geibs",
+		"geibtų",
+		"geibstame",
+		"geibstam",
+		"geibome",
+		"geibom",
+		"geibdavome",
+		"geibdavom",
+		"geibsime",
+		"geibsim",
+		"geibtumėme",
+		"geibtumėm",
+		"geibtume",
+		"geibstate",
+		"geibstat",
+		"geibote",
+		"geibot",
+		"geibdavote",
+		"geibdavot",
+		"geibsite",
+		"geibsit",
+		"geibtumėte",
+		"geibtumėt",
+		"geibk",
+		"geibki",
+		"geibkime",
+		"geibkim",
+		"geibkite",
+		"geibkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "geĩbk, geĩbki",
 					"secondPlural": "geĩbkite, geĩbkit",
 					"firstPlural": "geĩbkime, geĩbkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "geibstu",
+					"secondSingular": "geibsti",
+					"thirdSingular": "geibsta",
+					"firstPlural": "geibstame, geibstam",
+					"secondPlural": "geibstate, geibstat",
+					"thirdPlural": "geibsta"
+				},
+				"past": {
+					"firstSingular": "geibau",
+					"secondSingular": "geibai",
+					"thirdSingular": "geibo",
+					"firstPlural": "geibome, geibom",
+					"secondPlural": "geibote, geibot",
+					"thirdPlural": "geibo"
+				},
+				"pastFrequent": {
+					"firstSingular": "geibdavau",
+					"secondSingular": "geibdavai",
+					"thirdSingular": "geibdavo",
+					"firstPlural": "geibdavome, geibdavom",
+					"secondPlural": "geibdavote, geibdavot",
+					"thirdPlural": "geibdavo"
+				},
+				"future": {
+					"firstSingular": "geibsiu",
+					"secondSingular": "geibsi",
+					"thirdSingular": "geibs",
+					"firstPlural": "geibsime, geibsim",
+					"secondPlural": "geibsite, geibsit",
+					"thirdPlural": "geibs"
+				},
+				"conditional": {
+					"firstSingular": "geibčiau",
+					"secondSingular": "geibtum, geibtumei",
+					"thirdSingular": "geibtų",
+					"firstPlural": "geibtumėme, geibtumėm, geibtume",
+					"secondPlural": "geibtumėte, geibtumėt",
+					"thirdPlural": "geibtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "geibk, geibki",
+					"secondPlural": "geibkite, geibkit",
+					"firstPlural": "geibkime, geibkim"
 				}
 			}
 		}

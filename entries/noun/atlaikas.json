@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãtlaikas",
 	"plain": "atlaikas",
+	"stressedForms": [
+		"ãtlaikas"
+	],
+	"plainForms": [
+		"atlaikas",
+		"atlaikai",
+		"atlaiko",
+		"atlaikų",
+		"atlaikui",
+		"atlaikams",
+		"atlaiką",
+		"atlaikus",
+		"atlaiku",
+		"atlaikais",
+		"atlaike",
+		"atlaikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atlaikaĩs",
 					"locative": "atlaikuosè",
 					"vocative": "atlaikaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atlaikas",
+					"genitive": "atlaiko",
+					"dative": "atlaikui",
+					"accusative": "atlaiką",
+					"instrumental": "atlaiku",
+					"locative": "atlaike",
+					"vocative": "atlaike"
+				},
+				"plural": {
+					"nominative": "atlaikai",
+					"genitive": "atlaikų",
+					"dative": "atlaikams",
+					"accusative": "atlaikus",
+					"instrumental": "atlaikais",
+					"locative": "atlaikuose",
+					"vocative": "atlaikai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ribà",
 	"plain": "riba",
+	"stressedForms": [
+		"ribà"
+	],
+	"plainForms": [
+		"riba",
+		"ribos",
+		"ribų",
+		"ribai",
+		"riboms",
+		"ribą",
+		"ribas",
+		"ribomis",
+		"riboje",
+		"ribose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ribomìs",
 					"locative": "ribosè",
 					"vocative": "rìbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "riba",
+					"genitive": "ribos",
+					"dative": "ribai",
+					"accusative": "ribą",
+					"instrumental": "riba",
+					"locative": "riboje",
+					"vocative": "riba"
+				},
+				"plural": {
+					"nominative": "ribos",
+					"genitive": "ribų",
+					"dative": "riboms",
+					"accusative": "ribas",
+					"instrumental": "ribomis",
+					"locative": "ribose",
+					"vocative": "ribos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "akadèmija",
 	"plain": "akademija",
+	"stressedForms": [
+		"akadèmija"
+	],
+	"plainForms": [
+		"akademija",
+		"akademijos",
+		"akademijų",
+		"akademijai",
+		"akademijoms",
+		"akademiją",
+		"akademijas",
+		"akademijomis",
+		"akademijoje",
+		"akademijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "akadèmijomis",
 					"locative": "akadèmijose",
 					"vocative": "akadèmijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akademija",
+					"genitive": "akademijos",
+					"dative": "akademijai",
+					"accusative": "akademiją",
+					"instrumental": "akademija",
+					"locative": "akademijoje",
+					"vocative": "akademija"
+				},
+				"plural": {
+					"nominative": "akademijos",
+					"genitive": "akademijų",
+					"dative": "akademijoms",
+					"accusative": "akademijas",
+					"instrumental": "akademijomis",
+					"locative": "akademijose",
+					"vocative": "akademijos"
 				}
 			}
 		}

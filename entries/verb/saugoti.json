@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sáugoti",
 	"plain": "saugoti",
+	"stressedForms": [
+		"sáugoti"
+	],
+	"plainForms": [
+		"saugoti",
+		"saugau",
+		"saugojau",
+		"saugodavau",
+		"saugosiu",
+		"saugočiau",
+		"saugai",
+		"saugojai",
+		"saugodavai",
+		"saugosi",
+		"saugotum",
+		"saugotumei",
+		"saugo",
+		"saugojo",
+		"saugodavo",
+		"saugos",
+		"saugotų",
+		"saugome",
+		"saugom",
+		"saugojome",
+		"saugojom",
+		"saugodavome",
+		"saugodavom",
+		"saugosime",
+		"saugosim",
+		"saugotumėme",
+		"saugotumėm",
+		"saugotume",
+		"saugote",
+		"saugot",
+		"saugojote",
+		"saugojot",
+		"saugodavote",
+		"saugodavot",
+		"saugosite",
+		"saugosit",
+		"saugotumėte",
+		"saugotumėt",
+		"saugok",
+		"saugoki",
+		"saugokime",
+		"saugokim",
+		"saugokite",
+		"saugokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sáugok, sáugoki",
 					"secondPlural": "sáugokite, sáugokit",
 					"firstPlural": "sáugokime, sáugokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "saugau",
+					"secondSingular": "saugai",
+					"thirdSingular": "saugo",
+					"firstPlural": "saugome, saugom",
+					"secondPlural": "saugote, saugot",
+					"thirdPlural": "saugo"
+				},
+				"past": {
+					"firstSingular": "saugojau",
+					"secondSingular": "saugojai",
+					"thirdSingular": "saugojo",
+					"firstPlural": "saugojome, saugojom",
+					"secondPlural": "saugojote, saugojot",
+					"thirdPlural": "saugojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "saugodavau",
+					"secondSingular": "saugodavai",
+					"thirdSingular": "saugodavo",
+					"firstPlural": "saugodavome, saugodavom",
+					"secondPlural": "saugodavote, saugodavot",
+					"thirdPlural": "saugodavo"
+				},
+				"future": {
+					"firstSingular": "saugosiu",
+					"secondSingular": "saugosi",
+					"thirdSingular": "saugos",
+					"firstPlural": "saugosime, saugosim",
+					"secondPlural": "saugosite, saugosit",
+					"thirdPlural": "saugos"
+				},
+				"conditional": {
+					"firstSingular": "saugočiau",
+					"secondSingular": "saugotum, saugotumei",
+					"thirdSingular": "saugotų",
+					"firstPlural": "saugotumėme, saugotumėm, saugotume",
+					"secondPlural": "saugotumėte, saugotumėt",
+					"thirdPlural": "saugotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "saugok, saugoki",
+					"secondPlural": "saugokite, saugokit",
+					"firstPlural": "saugokime, saugokim"
 				}
 			}
 		}

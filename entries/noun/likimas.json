@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "likìmas",
 	"plain": "likimas",
+	"stressedForms": [
+		"likìmas"
+	],
+	"plainForms": [
+		"likimas",
+		"likimai",
+		"likimo",
+		"likimų",
+		"likimui",
+		"likimams",
+		"likimą",
+		"likimus",
+		"likimu",
+		"likimais",
+		"likime",
+		"likimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "likìmais",
 					"locative": "likìmuose",
 					"vocative": "likìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "likimas",
+					"genitive": "likimo",
+					"dative": "likimui",
+					"accusative": "likimą",
+					"instrumental": "likimu",
+					"locative": "likime",
+					"vocative": "likime"
+				},
+				"plural": {
+					"nominative": "likimai",
+					"genitive": "likimų",
+					"dative": "likimams",
+					"accusative": "likimus",
+					"instrumental": "likimais",
+					"locative": "likimuose",
+					"vocative": "likimai"
 				}
 			}
 		}

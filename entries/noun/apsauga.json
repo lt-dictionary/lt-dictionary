@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "apsaugà",
 	"plain": "apsauga",
+	"stressedForms": [
+		"apsaugà"
+	],
+	"plainForms": [
+		"apsauga",
+		"apsaugos",
+		"apsaugų",
+		"apsaugai",
+		"apsaugoms",
+		"apsaugą",
+		"apsaugas",
+		"apsaugomis",
+		"apsaugoje",
+		"apsaugose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "apsaugomìs",
 					"locative": "apsaugosè",
 					"vocative": "ãpsaugos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apsauga",
+					"genitive": "apsaugos",
+					"dative": "apsaugai",
+					"accusative": "apsaugą",
+					"instrumental": "apsauga",
+					"locative": "apsaugoje",
+					"vocative": "apsauga"
+				},
+				"plural": {
+					"nominative": "apsaugos",
+					"genitive": "apsaugų",
+					"dative": "apsaugoms",
+					"accusative": "apsaugas",
+					"instrumental": "apsaugomis",
+					"locative": "apsaugose",
+					"vocative": "apsaugos"
 				}
 			}
 		}

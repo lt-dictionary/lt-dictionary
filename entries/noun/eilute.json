@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "eilùtė",
 	"plain": "eilutė",
+	"stressedForms": [
+		"eilùtė"
+	],
+	"plainForms": [
+		"eilutė",
+		"eilutės",
+		"eilučių",
+		"eilutei",
+		"eilutėms",
+		"eilutę",
+		"eilutes",
+		"eilute",
+		"eilutėmis",
+		"eilutėje",
+		"eilutėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "eilùtėmis",
 					"locative": "eilùtėse",
 					"vocative": "eilùtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "eilutė",
+					"genitive": "eilutės",
+					"dative": "eilutei",
+					"accusative": "eilutę",
+					"instrumental": "eilute",
+					"locative": "eilutėje",
+					"vocative": "eilute"
+				},
+				"plural": {
+					"nominative": "eilutės",
+					"genitive": "eilučių",
+					"dative": "eilutėms",
+					"accusative": "eilutes",
+					"instrumental": "eilutėmis",
+					"locative": "eilutėse",
+					"vocative": "eilutės"
 				}
 			}
 		}

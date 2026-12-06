@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "arklíena",
 	"plain": "arkliena",
+	"stressedForms": [
+		"arklíena"
+	],
+	"plainForms": [
+		"arkliena",
+		"arklienos",
+		"arklienų",
+		"arklienai",
+		"arklienoms",
+		"arklieną",
+		"arklienas",
+		"arklienomis",
+		"arklienoje",
+		"arklienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "arklíenomis",
 					"locative": "arklíenose",
 					"vocative": "arklíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arkliena",
+					"genitive": "arklienos",
+					"dative": "arklienai",
+					"accusative": "arklieną",
+					"instrumental": "arkliena",
+					"locative": "arklienoje",
+					"vocative": "arkliena"
+				},
+				"plural": {
+					"nominative": "arklienos",
+					"genitive": "arklienų",
+					"dative": "arklienoms",
+					"accusative": "arklienas",
+					"instrumental": "arklienomis",
+					"locative": "arklienose",
+					"vocative": "arklienos"
 				}
 			}
 		}

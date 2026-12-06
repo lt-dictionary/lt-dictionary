@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "naujíena",
 	"plain": "naujiena",
+	"stressedForms": [
+		"naujíena"
+	],
+	"plainForms": [
+		"naujiena",
+		"naujienos",
+		"naujienų",
+		"naujienai",
+		"naujienoms",
+		"naujieną",
+		"naujienas",
+		"naujienomis",
+		"naujienoje",
+		"naujienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "naujíenomis",
 					"locative": "naujíenose",
 					"vocative": "naujíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "naujiena",
+					"genitive": "naujienos",
+					"dative": "naujienai",
+					"accusative": "naujieną",
+					"instrumental": "naujiena",
+					"locative": "naujienoje",
+					"vocative": "naujiena"
+				},
+				"plural": {
+					"nominative": "naujienos",
+					"genitive": "naujienų",
+					"dative": "naujienoms",
+					"accusative": "naujienas",
+					"instrumental": "naujienomis",
+					"locative": "naujienose",
+					"vocative": "naujienos"
 				}
 			}
 		}

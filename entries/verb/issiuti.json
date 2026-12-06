@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išsiū́ti",
 	"plain": "išsiūti",
+	"stressedForms": [
+		"išsiū́ti"
+	],
+	"plainForms": [
+		"išsiūti",
+		"išsiuvu",
+		"išsiuvau",
+		"išsiūdavau",
+		"išsiūsiu",
+		"išsiūčiau",
+		"išsiuvi",
+		"išsiuvai",
+		"išsiūdavai",
+		"išsiūsi",
+		"išsiūtum",
+		"išsiūtumei",
+		"išsiuva",
+		"išsiuvo",
+		"išsiūdavo",
+		"išsiūs",
+		"išsiūtų",
+		"išsiuvame",
+		"išsiuvam",
+		"išsiuvome",
+		"išsiuvom",
+		"išsiūdavome",
+		"išsiūdavom",
+		"išsiūsime",
+		"išsiūsim",
+		"išsiūtumėme",
+		"išsiūtumėm",
+		"išsiūtume",
+		"išsiuvate",
+		"išsiuvat",
+		"išsiuvote",
+		"išsiuvot",
+		"išsiūdavote",
+		"išsiūdavot",
+		"išsiūsite",
+		"išsiūsit",
+		"išsiūtumėte",
+		"išsiūtumėt",
+		"išsiūk",
+		"išsiūki",
+		"išsiūkime",
+		"išsiūkim",
+		"išsiūkite",
+		"išsiūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išsiū́k, išsiū́ki",
 					"secondPlural": "išsiū́kite, išsiū́kit",
 					"firstPlural": "išsiū́kime, išsiū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išsiuvu",
+					"secondSingular": "išsiuvi",
+					"thirdSingular": "išsiuva",
+					"firstPlural": "išsiuvame, išsiuvam",
+					"secondPlural": "išsiuvate, išsiuvat",
+					"thirdPlural": "išsiuva"
+				},
+				"past": {
+					"firstSingular": "išsiuvau",
+					"secondSingular": "išsiuvai",
+					"thirdSingular": "išsiuvo",
+					"firstPlural": "išsiuvome, išsiuvom",
+					"secondPlural": "išsiuvote, išsiuvot",
+					"thirdPlural": "išsiuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "išsiūdavau",
+					"secondSingular": "išsiūdavai",
+					"thirdSingular": "išsiūdavo",
+					"firstPlural": "išsiūdavome, išsiūdavom",
+					"secondPlural": "išsiūdavote, išsiūdavot",
+					"thirdPlural": "išsiūdavo"
+				},
+				"future": {
+					"firstSingular": "išsiūsiu",
+					"secondSingular": "išsiūsi",
+					"thirdSingular": "išsiūs",
+					"firstPlural": "išsiūsime, išsiūsim",
+					"secondPlural": "išsiūsite, išsiūsit",
+					"thirdPlural": "išsiūs"
+				},
+				"conditional": {
+					"firstSingular": "išsiūčiau",
+					"secondSingular": "išsiūtum, išsiūtumei",
+					"thirdSingular": "išsiūtų",
+					"firstPlural": "išsiūtumėme, išsiūtumėm, išsiūtume",
+					"secondPlural": "išsiūtumėte, išsiūtumėt",
+					"thirdPlural": "išsiūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išsiūk, išsiūki",
+					"secondPlural": "išsiūkite, išsiūkit",
+					"firstPlural": "išsiūkime, išsiūkim"
 				}
 			}
 		}

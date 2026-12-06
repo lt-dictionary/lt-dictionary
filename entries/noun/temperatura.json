@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "temperatūrà",
 	"plain": "temperatūra",
+	"stressedForms": [
+		"temperatūrà"
+	],
+	"plainForms": [
+		"temperatūra",
+		"temperatūros",
+		"temperatūrų",
+		"temperatūrai",
+		"temperatūroms",
+		"temperatūrą",
+		"temperatūras",
+		"temperatūromis",
+		"temperatūroje",
+		"temperatūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "temperatū̃romis",
 					"locative": "temperatū̃rose",
 					"vocative": "temperatū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "temperatūra",
+					"genitive": "temperatūros",
+					"dative": "temperatūrai",
+					"accusative": "temperatūrą",
+					"instrumental": "temperatūra",
+					"locative": "temperatūroje",
+					"vocative": "temperatūra"
+				},
+				"plural": {
+					"nominative": "temperatūros",
+					"genitive": "temperatūrų",
+					"dative": "temperatūroms",
+					"accusative": "temperatūras",
+					"instrumental": "temperatūromis",
+					"locative": "temperatūrose",
+					"vocative": "temperatūros"
 				}
 			}
 		}

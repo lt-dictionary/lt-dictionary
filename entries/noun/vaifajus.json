@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vaifãjus",
 	"plain": "vaifajus",
+	"stressedForms": [
+		"vaifãjus"
+	],
+	"plainForms": [
+		"vaifajus",
+		"vaifajūs",
+		"vaifajaus",
+		"vaifajų",
+		"vaifajui",
+		"vaifajums",
+		"vaifajumi",
+		"vaifajumis",
+		"vaifajuje",
+		"vaifajuose",
+		"vaifajau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "vaifãjumis",
 					"locative": "vaifãjuose",
 					"vocative": "vaifãjūs"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaifajus",
+					"genitive": "vaifajaus",
+					"dative": "vaifajui",
+					"accusative": "vaifajų",
+					"instrumental": "vaifajumi",
+					"locative": "vaifajuje",
+					"vocative": "vaifajau"
+				},
+				"plural": {
+					"nominative": "vaifajūs",
+					"genitive": "vaifajų",
+					"dative": "vaifajums",
+					"accusative": "vaifajus",
+					"instrumental": "vaifajumis",
+					"locative": "vaifajuose",
+					"vocative": "vaifajūs"
 				}
 			}
 		}

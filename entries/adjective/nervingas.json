@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "nervìngas",
 	"plain": "nervingas",
+	"stressedForms": [
+		"nervìngas"
+	],
+	"plainForms": [
+		"nervingas",
+		"nervingi",
+		"nervinga",
+		"nervingos",
+		"nervingo",
+		"nervingų",
+		"nervingam",
+		"nervingiems",
+		"nervingai",
+		"nervingoms",
+		"nervingą",
+		"nervingus",
+		"nervingu",
+		"nervingais",
+		"nervingomis",
+		"nervingame",
+		"nervinguose",
+		"nervingoje",
+		"nervingose",
+		"nervingasis",
+		"nervingieji",
+		"nervingoji",
+		"nervingosios",
+		"nervingojo",
+		"nervingųjų",
+		"nervingajam",
+		"nervingiesiems",
+		"nervingajai",
+		"nervingosioms",
+		"nervingąjį",
+		"nervinguosius",
+		"nervingąją",
+		"nervingąsias",
+		"nervinguoju",
+		"nervingaisiais",
+		"nervingąja",
+		"nervingosiomis",
+		"nervingajame",
+		"nervinguosiuose",
+		"nervingojoje",
+		"nervingosiose",
+		"nervingesnis",
+		"nervingesni",
+		"nervingesnė",
+		"nervingesnės",
+		"nervingesnio",
+		"nervingesnių",
+		"nervingesniam",
+		"nervingesniems",
+		"nervingesnei",
+		"nervingesnėms",
+		"nervingesnį",
+		"nervingesnius",
+		"nervingesnę",
+		"nervingesnes",
+		"nervingesniu",
+		"nervingesniais",
+		"nervingesne",
+		"nervingesnėmis",
+		"nervingesniame",
+		"nervingesniuose",
+		"nervingesnėje",
+		"nervingesnėse",
+		"nervingiausias",
+		"nervingiausi",
+		"nervingiausia",
+		"nervingiausios",
+		"nervingiausio",
+		"nervingiausių",
+		"nervingiausiam",
+		"nervingiausiems",
+		"nervingiausiai",
+		"nervingiausioms",
+		"nervingiausią",
+		"nervingiausius",
+		"nervingiausiu",
+		"nervingiausiais",
+		"nervingiausiomis",
+		"nervingiausiame",
+		"nervingiausiuose",
+		"nervingiausioje",
+		"nervingiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "nervingiáusiomis",
 					"locative": "nervingiáusiose",
 					"vocative": "nervingiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nervingas",
+					"genitive": "nervingo",
+					"dative": "nervingam",
+					"accusative": "nervingą",
+					"instrumental": "nervingu",
+					"locative": "nervingame",
+					"vocative": "nervingas"
+				},
+				"masculine.plural": {
+					"nominative": "nervingi",
+					"genitive": "nervingų",
+					"dative": "nervingiems",
+					"accusative": "nervingus",
+					"instrumental": "nervingais",
+					"locative": "nervinguose",
+					"vocative": "nervingi"
+				},
+				"feminine.singular": {
+					"nominative": "nervinga",
+					"genitive": "nervingos",
+					"dative": "nervingai",
+					"accusative": "nervingą",
+					"instrumental": "nervinga",
+					"locative": "nervingoje",
+					"vocative": "nervinga"
+				},
+				"feminine.plural": {
+					"nominative": "nervingos",
+					"genitive": "nervingų",
+					"dative": "nervingoms",
+					"accusative": "nervingas",
+					"instrumental": "nervingomis",
+					"locative": "nervingose",
+					"vocative": "nervingos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nervingasis",
+					"genitive": "nervingojo",
+					"dative": "nervingajam",
+					"accusative": "nervingąjį",
+					"instrumental": "nervinguoju",
+					"locative": "nervingajame",
+					"vocative": "nervingasis"
+				},
+				"masculine.plural": {
+					"nominative": "nervingieji",
+					"genitive": "nervingųjų",
+					"dative": "nervingiesiems",
+					"accusative": "nervinguosius",
+					"instrumental": "nervingaisiais",
+					"locative": "nervinguosiuose",
+					"vocative": "nervingieji"
+				},
+				"feminine.singular": {
+					"nominative": "nervingoji",
+					"genitive": "nervingosios",
+					"dative": "nervingajai",
+					"accusative": "nervingąją",
+					"instrumental": "nervingąja",
+					"locative": "nervingojoje",
+					"vocative": "nervingoji"
+				},
+				"feminine.plural": {
+					"nominative": "nervingosios",
+					"genitive": "nervingųjų",
+					"dative": "nervingosioms",
+					"accusative": "nervingąsias",
+					"instrumental": "nervingosiomis",
+					"locative": "nervingosiose",
+					"vocative": "nervingosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "nervingesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nervingesnis",
+					"genitive": "nervingesnio",
+					"dative": "nervingesniam",
+					"accusative": "nervingesnį",
+					"instrumental": "nervingesniu",
+					"locative": "nervingesniame",
+					"vocative": "nervingesnis"
+				},
+				"masculine.plural": {
+					"nominative": "nervingesni",
+					"genitive": "nervingesnių",
+					"dative": "nervingesniems",
+					"accusative": "nervingesnius",
+					"instrumental": "nervingesniais",
+					"locative": "nervingesniuose",
+					"vocative": "nervingesni"
+				},
+				"feminine.singular": {
+					"nominative": "nervingesnė",
+					"genitive": "nervingesnės",
+					"dative": "nervingesnei",
+					"accusative": "nervingesnę",
+					"instrumental": "nervingesne",
+					"locative": "nervingesnėje",
+					"vocative": "nervingesnė"
+				},
+				"feminine.plural": {
+					"nominative": "nervingesnės",
+					"genitive": "nervingesnių",
+					"dative": "nervingesnėms",
+					"accusative": "nervingesnes",
+					"instrumental": "nervingesnėmis",
+					"locative": "nervingesnėse",
+					"vocative": "nervingesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "nervingiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nervingiausias",
+					"genitive": "nervingiausio",
+					"dative": "nervingiausiam",
+					"accusative": "nervingiausią",
+					"instrumental": "nervingiausiu",
+					"locative": "nervingiausiame",
+					"vocative": "nervingiausias"
+				},
+				"masculine.plural": {
+					"nominative": "nervingiausi",
+					"genitive": "nervingiausių",
+					"dative": "nervingiausiems",
+					"accusative": "nervingiausius",
+					"instrumental": "nervingiausiais",
+					"locative": "nervingiausiuose",
+					"vocative": "nervingiausi"
+				},
+				"feminine.singular": {
+					"nominative": "nervingiausia",
+					"genitive": "nervingiausios",
+					"dative": "nervingiausiai",
+					"accusative": "nervingiausią",
+					"instrumental": "nervingiausia",
+					"locative": "nervingiausioje",
+					"vocative": "nervingiausia"
+				},
+				"feminine.plural": {
+					"nominative": "nervingiausios",
+					"genitive": "nervingiausių",
+					"dative": "nervingiausioms",
+					"accusative": "nervingiausias",
+					"instrumental": "nervingiausiomis",
+					"locative": "nervingiausiose",
+					"vocative": "nervingiausios"
 				}
 			}
 		}

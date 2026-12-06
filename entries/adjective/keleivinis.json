@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "keleĩvinis",
 	"plain": "keleivinis",
+	"stressedForms": [
+		"keleĩvinis"
+	],
+	"plainForms": [
+		"keleivinis",
+		"keleiviniai",
+		"keleivinė",
+		"keleivinės",
+		"keleivinio",
+		"keleivinių",
+		"keleiviniam",
+		"keleiviniams",
+		"keleivinei",
+		"keleivinėms",
+		"keleivinį",
+		"keleivinius",
+		"keleivinę",
+		"keleivines",
+		"keleiviniu",
+		"keleiviniais",
+		"keleivine",
+		"keleivinėmis",
+		"keleiviniame",
+		"keleiviniuose",
+		"keleivinėje",
+		"keleivinėse",
+		"keleivinysis",
+		"keleivinieji",
+		"keleivinioji",
+		"keleiviniosios",
+		"keleiviniojo",
+		"keleiviniųjų",
+		"keleiviniajam",
+		"keleiviniesiems",
+		"keleiviniajai",
+		"keleiviniosioms",
+		"keleivinįjį",
+		"keleiviniuosius",
+		"keleiviniąją",
+		"keleiviniąsias",
+		"keleiviniuoju",
+		"keleiviniaisiais",
+		"keleiviniąja",
+		"keleiviniosiomis",
+		"keleiviniajame",
+		"keleiviniuosiuose",
+		"keleiviniojoje",
+		"keleiviniosiose",
+		"keleivinesnis",
+		"keleivinesni",
+		"keleivinesnė",
+		"keleivinesnės",
+		"keleivinesnio",
+		"keleivinesnių",
+		"keleivinesniam",
+		"keleivinesniems",
+		"keleivinesnei",
+		"keleivinesnėms",
+		"keleivinesnį",
+		"keleivinesnius",
+		"keleivinesnę",
+		"keleivinesnes",
+		"keleivinesniu",
+		"keleivinesniais",
+		"keleivinesne",
+		"keleivinesnėmis",
+		"keleivinesniame",
+		"keleivinesniuose",
+		"keleivinesnėje",
+		"keleivinesnėse",
+		"keleiviniausias",
+		"keleiviniausi",
+		"keleiviniausia",
+		"keleiviniausios",
+		"keleiviniausio",
+		"keleiviniausių",
+		"keleiviniausiam",
+		"keleiviniausiems",
+		"keleiviniausiai",
+		"keleiviniausioms",
+		"keleiviniausią",
+		"keleiviniausius",
+		"keleiviniausiu",
+		"keleiviniausiais",
+		"keleiviniausiomis",
+		"keleiviniausiame",
+		"keleiviniausiuose",
+		"keleiviniausioje",
+		"keleiviniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "keleiviniáusiomis",
 					"locative": "keleiviniáusiose",
 					"vocative": "keleiviniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keleivinis",
+					"genitive": "keleivinio",
+					"dative": "keleiviniam",
+					"accusative": "keleivinį",
+					"instrumental": "keleiviniu",
+					"locative": "keleiviniame",
+					"vocative": "keleivinis"
+				},
+				"masculine.plural": {
+					"nominative": "keleiviniai",
+					"genitive": "keleivinių",
+					"dative": "keleiviniams",
+					"accusative": "keleivinius",
+					"instrumental": "keleiviniais",
+					"locative": "keleiviniuose",
+					"vocative": "keleiviniai"
+				},
+				"feminine.singular": {
+					"nominative": "keleivinė",
+					"genitive": "keleivinės",
+					"dative": "keleivinei",
+					"accusative": "keleivinę",
+					"instrumental": "keleivine",
+					"locative": "keleivinėje",
+					"vocative": "keleivinė"
+				},
+				"feminine.plural": {
+					"nominative": "keleivinės",
+					"genitive": "keleivinių",
+					"dative": "keleivinėms",
+					"accusative": "keleivines",
+					"instrumental": "keleivinėmis",
+					"locative": "keleivinėse",
+					"vocative": "keleivinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keleivinysis",
+					"genitive": "keleiviniojo",
+					"dative": "keleiviniajam",
+					"accusative": "keleivinįjį",
+					"instrumental": "keleiviniuoju",
+					"locative": "keleiviniajame",
+					"vocative": "keleivinysis"
+				},
+				"masculine.plural": {
+					"nominative": "keleivinieji",
+					"genitive": "keleiviniųjų",
+					"dative": "keleiviniesiems",
+					"accusative": "keleiviniuosius",
+					"instrumental": "keleiviniaisiais",
+					"locative": "keleiviniuosiuose",
+					"vocative": "keleivinieji"
+				},
+				"feminine.singular": {
+					"nominative": "keleivinioji",
+					"genitive": "keleiviniosios",
+					"dative": "keleiviniajai",
+					"accusative": "keleiviniąją",
+					"instrumental": "keleiviniąja",
+					"locative": "keleiviniojoje",
+					"vocative": "keleivinioji"
+				},
+				"feminine.plural": {
+					"nominative": "keleiviniosios",
+					"genitive": "keleiviniųjų",
+					"dative": "keleiviniosioms",
+					"accusative": "keleiviniąsias",
+					"instrumental": "keleiviniosiomis",
+					"locative": "keleiviniosiose",
+					"vocative": "keleiviniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "keleivinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keleivinesnis",
+					"genitive": "keleivinesnio",
+					"dative": "keleivinesniam",
+					"accusative": "keleivinesnį",
+					"instrumental": "keleivinesniu",
+					"locative": "keleivinesniame",
+					"vocative": "keleivinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "keleivinesni",
+					"genitive": "keleivinesnių",
+					"dative": "keleivinesniems",
+					"accusative": "keleivinesnius",
+					"instrumental": "keleivinesniais",
+					"locative": "keleivinesniuose",
+					"vocative": "keleivinesni"
+				},
+				"feminine.singular": {
+					"nominative": "keleivinesnė",
+					"genitive": "keleivinesnės",
+					"dative": "keleivinesnei",
+					"accusative": "keleivinesnę",
+					"instrumental": "keleivinesne",
+					"locative": "keleivinesnėje",
+					"vocative": "keleivinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "keleivinesnės",
+					"genitive": "keleivinesnių",
+					"dative": "keleivinesnėms",
+					"accusative": "keleivinesnes",
+					"instrumental": "keleivinesnėmis",
+					"locative": "keleivinesnėse",
+					"vocative": "keleivinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "keleiviniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keleiviniausias",
+					"genitive": "keleiviniausio",
+					"dative": "keleiviniausiam",
+					"accusative": "keleiviniausią",
+					"instrumental": "keleiviniausiu",
+					"locative": "keleiviniausiame",
+					"vocative": "keleiviniausias"
+				},
+				"masculine.plural": {
+					"nominative": "keleiviniausi",
+					"genitive": "keleiviniausių",
+					"dative": "keleiviniausiems",
+					"accusative": "keleiviniausius",
+					"instrumental": "keleiviniausiais",
+					"locative": "keleiviniausiuose",
+					"vocative": "keleiviniausi"
+				},
+				"feminine.singular": {
+					"nominative": "keleiviniausia",
+					"genitive": "keleiviniausios",
+					"dative": "keleiviniausiai",
+					"accusative": "keleiviniausią",
+					"instrumental": "keleiviniausia",
+					"locative": "keleiviniausioje",
+					"vocative": "keleiviniausia"
+				},
+				"feminine.plural": {
+					"nominative": "keleiviniausios",
+					"genitive": "keleiviniausių",
+					"dative": "keleiviniausioms",
+					"accusative": "keleiviniausias",
+					"instrumental": "keleiviniausiomis",
+					"locative": "keleiviniausiose",
+					"vocative": "keleiviniausios"
 				}
 			}
 		}

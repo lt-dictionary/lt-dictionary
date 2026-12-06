@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lãpinas",
 	"plain": "lapinas",
+	"stressedForms": [
+		"lãpinas"
+	],
+	"plainForms": [
+		"lapinas",
+		"lapinai",
+		"lapino",
+		"lapinų",
+		"lapinui",
+		"lapinams",
+		"lapiną",
+		"lapinus",
+		"lapinu",
+		"lapinais",
+		"lapine",
+		"lapinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lãpinais",
 					"locative": "lãpinuose",
 					"vocative": "lãpinai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lapinas",
+					"genitive": "lapino",
+					"dative": "lapinui",
+					"accusative": "lapiną",
+					"instrumental": "lapinu",
+					"locative": "lapine",
+					"vocative": "lapine"
+				},
+				"plural": {
+					"nominative": "lapinai",
+					"genitive": "lapinų",
+					"dative": "lapinams",
+					"accusative": "lapinus",
+					"instrumental": "lapinais",
+					"locative": "lapinuose",
+					"vocative": "lapinai"
 				}
 			}
 		}

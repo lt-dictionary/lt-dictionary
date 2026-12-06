@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ugnìs",
 	"plain": "ugnis",
+	"stressedForms": [
+		"ugnìs"
+	],
+	"plainForms": [
+		"ugnis",
+		"ugnys",
+		"ugnies",
+		"ugnių",
+		"ugniai",
+		"ugnims",
+		"ugnį",
+		"ugnimi",
+		"ugnimis",
+		"ugnyje",
+		"ugnyse",
+		"ugnie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "ugnimìs",
 					"locative": "ugnysè",
 					"vocative": "ùgnys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ugnis",
+					"genitive": "ugnies",
+					"dative": "ugniai",
+					"accusative": "ugnį",
+					"instrumental": "ugnimi",
+					"locative": "ugnyje",
+					"vocative": "ugnie"
+				},
+				"plural": {
+					"nominative": "ugnys",
+					"genitive": "ugnių",
+					"dative": "ugnims",
+					"accusative": "ugnis",
+					"instrumental": "ugnimis",
+					"locative": "ugnyse",
+					"vocative": "ugnys"
 				}
 			}
 		}

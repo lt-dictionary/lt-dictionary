@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užsičiaũpti",
 	"plain": "užsičiaupti",
+	"stressedForms": [
+		"užsičiaũpti"
+	],
+	"plainForms": [
+		"užsičiaupti",
+		"užsičiaupiu",
+		"užsičiaupiau",
+		"užsičiaupdavau",
+		"užsičiaupsiu",
+		"užsičiaupčiau",
+		"užsičiaupi",
+		"užsičiaupei",
+		"užsičiaupdavai",
+		"užsičiaupsi",
+		"užsičiauptum",
+		"užsičiauptumei",
+		"užsičiaupia",
+		"užsičiaupė",
+		"užsičiaupdavo",
+		"užsičiaups",
+		"užsičiauptų",
+		"užsičiaupiame",
+		"užsičiaupiam",
+		"užsičiaupėme",
+		"užsičiaupėm",
+		"užsičiaupdavome",
+		"užsičiaupdavom",
+		"užsičiaupsime",
+		"užsičiaupsim",
+		"užsičiauptumėme",
+		"užsičiauptumėm",
+		"užsičiauptume",
+		"užsičiaupiate",
+		"užsičiaupiat",
+		"užsičiaupėte",
+		"užsičiaupėt",
+		"užsičiaupdavote",
+		"užsičiaupdavot",
+		"užsičiaupsite",
+		"užsičiaupsit",
+		"užsičiauptumėte",
+		"užsičiauptumėt",
+		"užsičiaupk",
+		"užsičiaupki",
+		"užsičiaupkime",
+		"užsičiaupkim",
+		"užsičiaupkite",
+		"užsičiaupkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užsičiaũpk, užsičiaũpki",
 					"secondPlural": "užsičiaũpkite, užsičiaũpkit",
 					"firstPlural": "užsičiaũpkime, užsičiaũpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užsičiaupiu",
+					"secondSingular": "užsičiaupi",
+					"thirdSingular": "užsičiaupia",
+					"firstPlural": "užsičiaupiame, užsičiaupiam",
+					"secondPlural": "užsičiaupiate, užsičiaupiat",
+					"thirdPlural": "užsičiaupia"
+				},
+				"past": {
+					"firstSingular": "užsičiaupiau",
+					"secondSingular": "užsičiaupei",
+					"thirdSingular": "užsičiaupė",
+					"firstPlural": "užsičiaupėme, užsičiaupėm",
+					"secondPlural": "užsičiaupėte, užsičiaupėt",
+					"thirdPlural": "užsičiaupė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užsičiaupdavau",
+					"secondSingular": "užsičiaupdavai",
+					"thirdSingular": "užsičiaupdavo",
+					"firstPlural": "užsičiaupdavome, užsičiaupdavom",
+					"secondPlural": "užsičiaupdavote, užsičiaupdavot",
+					"thirdPlural": "užsičiaupdavo"
+				},
+				"future": {
+					"firstSingular": "užsičiaupsiu",
+					"secondSingular": "užsičiaupsi",
+					"thirdSingular": "užsičiaups",
+					"firstPlural": "užsičiaupsime, užsičiaupsim",
+					"secondPlural": "užsičiaupsite, užsičiaupsit",
+					"thirdPlural": "užsičiaups"
+				},
+				"conditional": {
+					"firstSingular": "užsičiaupčiau",
+					"secondSingular": "užsičiauptum, užsičiauptumei",
+					"thirdSingular": "užsičiauptų",
+					"firstPlural": "užsičiauptumėme, užsičiauptumėm, užsičiauptume",
+					"secondPlural": "užsičiauptumėte, užsičiauptumėt",
+					"thirdPlural": "užsičiauptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užsičiaupk, užsičiaupki",
+					"secondPlural": "užsičiaupkite, užsičiaupkit",
+					"firstPlural": "užsičiaupkime, užsičiaupkim"
 				}
 			}
 		}

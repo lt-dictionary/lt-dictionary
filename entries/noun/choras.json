@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "chòras",
 	"plain": "choras",
+	"stressedForms": [
+		"chòras"
+	],
+	"plainForms": [
+		"choras",
+		"chorai",
+		"choro",
+		"chorų",
+		"chorui",
+		"chorams",
+		"chorą",
+		"chorus",
+		"choru",
+		"chorais",
+		"chore",
+		"choruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "chòrais",
 					"locative": "chòruose",
 					"vocative": "chòrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "choras",
+					"genitive": "choro",
+					"dative": "chorui",
+					"accusative": "chorą",
+					"instrumental": "choru",
+					"locative": "chore",
+					"vocative": "chore"
+				},
+				"plural": {
+					"nominative": "chorai",
+					"genitive": "chorų",
+					"dative": "chorams",
+					"accusative": "chorus",
+					"instrumental": "chorais",
+					"locative": "choruose",
+					"vocative": "chorai"
 				}
 			}
 		}

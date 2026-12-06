@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skalìkas",
 	"plain": "skalikas",
+	"stressedForms": [
+		"skalìkas"
+	],
+	"plainForms": [
+		"skalikas",
+		"skalikai",
+		"skaliko",
+		"skalikų",
+		"skalikui",
+		"skalikams",
+		"skaliką",
+		"skalikus",
+		"skaliku",
+		"skalikais",
+		"skalike",
+		"skalikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skalìkais",
 					"locative": "skalìkuose",
 					"vocative": "skalìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skalikas",
+					"genitive": "skaliko",
+					"dative": "skalikui",
+					"accusative": "skaliką",
+					"instrumental": "skaliku",
+					"locative": "skalike",
+					"vocative": "skalike"
+				},
+				"plural": {
+					"nominative": "skalikai",
+					"genitive": "skalikų",
+					"dative": "skalikams",
+					"accusative": "skalikus",
+					"instrumental": "skalikais",
+					"locative": "skalikuose",
+					"vocative": "skalikai"
 				}
 			}
 		}

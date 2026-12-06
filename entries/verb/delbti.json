@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "del̃bti",
 	"plain": "delbti",
+	"stressedForms": [
+		"del̃bti"
+	],
+	"plainForms": [
+		"delbti",
+		"delbiu",
+		"delbiau",
+		"delbdavau",
+		"delbsiu",
+		"delbčiau",
+		"delbi",
+		"delbei",
+		"delbdavai",
+		"delbsi",
+		"delbtum",
+		"delbtumei",
+		"delbia",
+		"delbė",
+		"delbdavo",
+		"delbs",
+		"delbtų",
+		"delbiame",
+		"delbiam",
+		"delbėme",
+		"delbėm",
+		"delbdavome",
+		"delbdavom",
+		"delbsime",
+		"delbsim",
+		"delbtumėme",
+		"delbtumėm",
+		"delbtume",
+		"delbiate",
+		"delbiat",
+		"delbėte",
+		"delbėt",
+		"delbdavote",
+		"delbdavot",
+		"delbsite",
+		"delbsit",
+		"delbtumėte",
+		"delbtumėt",
+		"delbk",
+		"delbki",
+		"delbkime",
+		"delbkim",
+		"delbkite",
+		"delbkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "del̃bk, del̃bki",
 					"secondPlural": "del̃bkite, del̃bkit",
 					"firstPlural": "del̃bkime, del̃bkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "delbiu",
+					"secondSingular": "delbi",
+					"thirdSingular": "delbia",
+					"firstPlural": "delbiame, delbiam",
+					"secondPlural": "delbiate, delbiat",
+					"thirdPlural": "delbia"
+				},
+				"past": {
+					"firstSingular": "delbiau",
+					"secondSingular": "delbei",
+					"thirdSingular": "delbė",
+					"firstPlural": "delbėme, delbėm",
+					"secondPlural": "delbėte, delbėt",
+					"thirdPlural": "delbė"
+				},
+				"pastFrequent": {
+					"firstSingular": "delbdavau",
+					"secondSingular": "delbdavai",
+					"thirdSingular": "delbdavo",
+					"firstPlural": "delbdavome, delbdavom",
+					"secondPlural": "delbdavote, delbdavot",
+					"thirdPlural": "delbdavo"
+				},
+				"future": {
+					"firstSingular": "delbsiu",
+					"secondSingular": "delbsi",
+					"thirdSingular": "delbs",
+					"firstPlural": "delbsime, delbsim",
+					"secondPlural": "delbsite, delbsit",
+					"thirdPlural": "delbs"
+				},
+				"conditional": {
+					"firstSingular": "delbčiau",
+					"secondSingular": "delbtum, delbtumei",
+					"thirdSingular": "delbtų",
+					"firstPlural": "delbtumėme, delbtumėm, delbtume",
+					"secondPlural": "delbtumėte, delbtumėt",
+					"thirdPlural": "delbtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "delbk, delbki",
+					"secondPlural": "delbkite, delbkit",
+					"firstPlural": "delbkime, delbkim"
 				}
 			}
 		}

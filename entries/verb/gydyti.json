@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gýdyti",
 	"plain": "gydyti",
+	"stressedForms": [
+		"gýdyti"
+	],
+	"plainForms": [
+		"gydyti",
+		"gydau",
+		"gydžiau",
+		"gydydavau",
+		"gydysiu",
+		"gydyčiau",
+		"gydai",
+		"gydei",
+		"gydydavai",
+		"gydysi",
+		"gydytum",
+		"gydytumei",
+		"gydo",
+		"gydė",
+		"gydydavo",
+		"gydys",
+		"gydytų",
+		"gydome",
+		"gydom",
+		"gydėme",
+		"gydėm",
+		"gydydavome",
+		"gydydavom",
+		"gydysime",
+		"gydysim",
+		"gydytumėme",
+		"gydytumėm",
+		"gydytume",
+		"gydote",
+		"gydot",
+		"gydėte",
+		"gydėt",
+		"gydydavote",
+		"gydydavot",
+		"gydysite",
+		"gydysit",
+		"gydytumėte",
+		"gydytumėt",
+		"gydyk",
+		"gydyki",
+		"gydykime",
+		"gydykim",
+		"gydykite",
+		"gydykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gýdyk, gýdyki",
 					"secondPlural": "gýdykite, gýdykit",
 					"firstPlural": "gýdykime, gýdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gydau",
+					"secondSingular": "gydai",
+					"thirdSingular": "gydo",
+					"firstPlural": "gydome, gydom",
+					"secondPlural": "gydote, gydot",
+					"thirdPlural": "gydo"
+				},
+				"past": {
+					"firstSingular": "gydžiau",
+					"secondSingular": "gydei",
+					"thirdSingular": "gydė",
+					"firstPlural": "gydėme, gydėm",
+					"secondPlural": "gydėte, gydėt",
+					"thirdPlural": "gydė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gydydavau",
+					"secondSingular": "gydydavai",
+					"thirdSingular": "gydydavo",
+					"firstPlural": "gydydavome, gydydavom",
+					"secondPlural": "gydydavote, gydydavot",
+					"thirdPlural": "gydydavo"
+				},
+				"future": {
+					"firstSingular": "gydysiu",
+					"secondSingular": "gydysi",
+					"thirdSingular": "gydys",
+					"firstPlural": "gydysime, gydysim",
+					"secondPlural": "gydysite, gydysit",
+					"thirdPlural": "gydys"
+				},
+				"conditional": {
+					"firstSingular": "gydyčiau",
+					"secondSingular": "gydytum, gydytumei",
+					"thirdSingular": "gydytų",
+					"firstPlural": "gydytumėme, gydytumėm, gydytume",
+					"secondPlural": "gydytumėte, gydytumėt",
+					"thirdPlural": "gydytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gydyk, gydyki",
+					"secondPlural": "gydykite, gydykit",
+					"firstPlural": "gydykime, gydykim"
 				}
 			}
 		}

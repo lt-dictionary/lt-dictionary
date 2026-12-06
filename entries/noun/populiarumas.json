@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "populiarùmas",
 	"plain": "populiarumas",
+	"stressedForms": [
+		"populiarùmas"
+	],
+	"plainForms": [
+		"populiarumas",
+		"populiarumai",
+		"populiarumo",
+		"populiarumų",
+		"populiarumui",
+		"populiarumams",
+		"populiarumą",
+		"populiarumus",
+		"populiarumu",
+		"populiarumais",
+		"populiarume",
+		"populiarumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "populiarùmais",
 					"locative": "populiarùmuose",
 					"vocative": "populiarùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "populiarumas",
+					"genitive": "populiarumo",
+					"dative": "populiarumui",
+					"accusative": "populiarumą",
+					"instrumental": "populiarumu",
+					"locative": "populiarume",
+					"vocative": "populiarume"
+				},
+				"plural": {
+					"nominative": "populiarumai",
+					"genitive": "populiarumų",
+					"dative": "populiarumams",
+					"accusative": "populiarumus",
+					"instrumental": "populiarumais",
+					"locative": "populiarumuose",
+					"vocative": "populiarumai"
 				}
 			}
 		}

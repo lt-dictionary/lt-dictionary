@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "kompiùterinis",
 	"plain": "kompiuterinis",
+	"stressedForms": [
+		"kompiùterinis"
+	],
+	"plainForms": [
+		"kompiuterinis",
+		"kompiuteriniai",
+		"kompiuterinė",
+		"kompiuterinės",
+		"kompiuterinio",
+		"kompiuterinių",
+		"kompiuteriniam",
+		"kompiuteriniams",
+		"kompiuterinei",
+		"kompiuterinėms",
+		"kompiuterinį",
+		"kompiuterinius",
+		"kompiuterinę",
+		"kompiuterines",
+		"kompiuteriniu",
+		"kompiuteriniais",
+		"kompiuterine",
+		"kompiuterinėmis",
+		"kompiuteriniame",
+		"kompiuteriniuose",
+		"kompiuterinėje",
+		"kompiuterinėse",
+		"kompiuterinysis",
+		"kompiuterinieji",
+		"kompiuterinioji",
+		"kompiuteriniosios",
+		"kompiuteriniojo",
+		"kompiuteriniųjų",
+		"kompiuteriniajam",
+		"kompiuteriniesiems",
+		"kompiuteriniajai",
+		"kompiuteriniosioms",
+		"kompiuterinįjį",
+		"kompiuteriniuosius",
+		"kompiuteriniąją",
+		"kompiuteriniąsias",
+		"kompiuteriniuoju",
+		"kompiuteriniaisiais",
+		"kompiuteriniąja",
+		"kompiuteriniosiomis",
+		"kompiuteriniajame",
+		"kompiuteriniuosiuose",
+		"kompiuteriniojoje",
+		"kompiuteriniosiose",
+		"kompiuterinesnis",
+		"kompiuterinesni",
+		"kompiuterinesnė",
+		"kompiuterinesnės",
+		"kompiuterinesnio",
+		"kompiuterinesnių",
+		"kompiuterinesniam",
+		"kompiuterinesniems",
+		"kompiuterinesnei",
+		"kompiuterinesnėms",
+		"kompiuterinesnį",
+		"kompiuterinesnius",
+		"kompiuterinesnę",
+		"kompiuterinesnes",
+		"kompiuterinesniu",
+		"kompiuterinesniais",
+		"kompiuterinesne",
+		"kompiuterinesnėmis",
+		"kompiuterinesniame",
+		"kompiuterinesniuose",
+		"kompiuterinesnėje",
+		"kompiuterinesnėse",
+		"kompiuteriniausias",
+		"kompiuteriniausi",
+		"kompiuteriniausia",
+		"kompiuteriniausios",
+		"kompiuteriniausio",
+		"kompiuteriniausių",
+		"kompiuteriniausiam",
+		"kompiuteriniausiems",
+		"kompiuteriniausiai",
+		"kompiuteriniausioms",
+		"kompiuteriniausią",
+		"kompiuteriniausius",
+		"kompiuteriniausiu",
+		"kompiuteriniausiais",
+		"kompiuteriniausiomis",
+		"kompiuteriniausiame",
+		"kompiuteriniausiuose",
+		"kompiuteriniausioje",
+		"kompiuteriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "kompiuteriniáusiomis",
 					"locative": "kompiuteriniáusiose",
 					"vocative": "kompiuteriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kompiuterinis",
+					"genitive": "kompiuterinio",
+					"dative": "kompiuteriniam",
+					"accusative": "kompiuterinį",
+					"instrumental": "kompiuteriniu",
+					"locative": "kompiuteriniame",
+					"vocative": "kompiuterinis"
+				},
+				"masculine.plural": {
+					"nominative": "kompiuteriniai",
+					"genitive": "kompiuterinių",
+					"dative": "kompiuteriniams",
+					"accusative": "kompiuterinius",
+					"instrumental": "kompiuteriniais",
+					"locative": "kompiuteriniuose",
+					"vocative": "kompiuteriniai"
+				},
+				"feminine.singular": {
+					"nominative": "kompiuterinė",
+					"genitive": "kompiuterinės",
+					"dative": "kompiuterinei",
+					"accusative": "kompiuterinę",
+					"instrumental": "kompiuterine",
+					"locative": "kompiuterinėje",
+					"vocative": "kompiuterinė"
+				},
+				"feminine.plural": {
+					"nominative": "kompiuterinės",
+					"genitive": "kompiuterinių",
+					"dative": "kompiuterinėms",
+					"accusative": "kompiuterines",
+					"instrumental": "kompiuterinėmis",
+					"locative": "kompiuterinėse",
+					"vocative": "kompiuterinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kompiuterinysis",
+					"genitive": "kompiuteriniojo",
+					"dative": "kompiuteriniajam",
+					"accusative": "kompiuterinįjį",
+					"instrumental": "kompiuteriniuoju",
+					"locative": "kompiuteriniajame",
+					"vocative": "kompiuterinysis"
+				},
+				"masculine.plural": {
+					"nominative": "kompiuterinieji",
+					"genitive": "kompiuteriniųjų",
+					"dative": "kompiuteriniesiems",
+					"accusative": "kompiuteriniuosius",
+					"instrumental": "kompiuteriniaisiais",
+					"locative": "kompiuteriniuosiuose",
+					"vocative": "kompiuterinieji"
+				},
+				"feminine.singular": {
+					"nominative": "kompiuterinioji",
+					"genitive": "kompiuteriniosios",
+					"dative": "kompiuteriniajai",
+					"accusative": "kompiuteriniąją",
+					"instrumental": "kompiuteriniąja",
+					"locative": "kompiuteriniojoje",
+					"vocative": "kompiuterinioji"
+				},
+				"feminine.plural": {
+					"nominative": "kompiuteriniosios",
+					"genitive": "kompiuteriniųjų",
+					"dative": "kompiuteriniosioms",
+					"accusative": "kompiuteriniąsias",
+					"instrumental": "kompiuteriniosiomis",
+					"locative": "kompiuteriniosiose",
+					"vocative": "kompiuteriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kompiuterinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kompiuterinesnis",
+					"genitive": "kompiuterinesnio",
+					"dative": "kompiuterinesniam",
+					"accusative": "kompiuterinesnį",
+					"instrumental": "kompiuterinesniu",
+					"locative": "kompiuterinesniame",
+					"vocative": "kompiuterinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "kompiuterinesni",
+					"genitive": "kompiuterinesnių",
+					"dative": "kompiuterinesniems",
+					"accusative": "kompiuterinesnius",
+					"instrumental": "kompiuterinesniais",
+					"locative": "kompiuterinesniuose",
+					"vocative": "kompiuterinesni"
+				},
+				"feminine.singular": {
+					"nominative": "kompiuterinesnė",
+					"genitive": "kompiuterinesnės",
+					"dative": "kompiuterinesnei",
+					"accusative": "kompiuterinesnę",
+					"instrumental": "kompiuterinesne",
+					"locative": "kompiuterinesnėje",
+					"vocative": "kompiuterinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "kompiuterinesnės",
+					"genitive": "kompiuterinesnių",
+					"dative": "kompiuterinesnėms",
+					"accusative": "kompiuterinesnes",
+					"instrumental": "kompiuterinesnėmis",
+					"locative": "kompiuterinesnėse",
+					"vocative": "kompiuterinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kompiuteriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kompiuteriniausias",
+					"genitive": "kompiuteriniausio",
+					"dative": "kompiuteriniausiam",
+					"accusative": "kompiuteriniausią",
+					"instrumental": "kompiuteriniausiu",
+					"locative": "kompiuteriniausiame",
+					"vocative": "kompiuteriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "kompiuteriniausi",
+					"genitive": "kompiuteriniausių",
+					"dative": "kompiuteriniausiems",
+					"accusative": "kompiuteriniausius",
+					"instrumental": "kompiuteriniausiais",
+					"locative": "kompiuteriniausiuose",
+					"vocative": "kompiuteriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "kompiuteriniausia",
+					"genitive": "kompiuteriniausios",
+					"dative": "kompiuteriniausiai",
+					"accusative": "kompiuteriniausią",
+					"instrumental": "kompiuteriniausia",
+					"locative": "kompiuteriniausioje",
+					"vocative": "kompiuteriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "kompiuteriniausios",
+					"genitive": "kompiuteriniausių",
+					"dative": "kompiuteriniausioms",
+					"accusative": "kompiuteriniausias",
+					"instrumental": "kompiuteriniausiomis",
+					"locative": "kompiuteriniausiose",
+					"vocative": "kompiuteriniausios"
 				}
 			}
 		}

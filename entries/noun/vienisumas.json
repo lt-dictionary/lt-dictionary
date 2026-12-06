@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vienìšumas",
 	"plain": "vienišumas",
+	"stressedForms": [
+		"vienìšumas"
+	],
+	"plainForms": [
+		"vienišumas",
+		"vienišumai",
+		"vienišumo",
+		"vienišumų",
+		"vienišumui",
+		"vienišumams",
+		"vienišumą",
+		"vienišumus",
+		"vienišumu",
+		"vienišumais",
+		"vienišume",
+		"vienišumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vienìšumais",
 					"locative": "vienìšumuose",
 					"vocative": "vienìšumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vienišumas",
+					"genitive": "vienišumo",
+					"dative": "vienišumui",
+					"accusative": "vienišumą",
+					"instrumental": "vienišumu",
+					"locative": "vienišume",
+					"vocative": "vienišume"
+				},
+				"plural": {
+					"nominative": "vienišumai",
+					"genitive": "vienišumų",
+					"dative": "vienišumams",
+					"accusative": "vienišumus",
+					"instrumental": "vienišumais",
+					"locative": "vienišumuose",
+					"vocative": "vienišumai"
 				}
 			}
 		}

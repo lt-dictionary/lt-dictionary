@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bìtininkas",
 	"plain": "bitininkas",
+	"stressedForms": [
+		"bìtininkas"
+	],
+	"plainForms": [
+		"bitininkas",
+		"bitininkai",
+		"bitininko",
+		"bitininkų",
+		"bitininkui",
+		"bitininkams",
+		"bitininką",
+		"bitininkus",
+		"bitininku",
+		"bitininkais",
+		"bitininke",
+		"bitininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bìtininkais",
 					"locative": "bìtininkuose",
 					"vocative": "bìtininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bitininkas",
+					"genitive": "bitininko",
+					"dative": "bitininkui",
+					"accusative": "bitininką",
+					"instrumental": "bitininku",
+					"locative": "bitininke",
+					"vocative": "bitininke"
+				},
+				"plural": {
+					"nominative": "bitininkai",
+					"genitive": "bitininkų",
+					"dative": "bitininkams",
+					"accusative": "bitininkus",
+					"instrumental": "bitininkais",
+					"locative": "bitininkuose",
+					"vocative": "bitininkai"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pavir̃sti",
 	"plain": "pavirsti",
+	"stressedForms": [
+		"pavir̃sti"
+	],
+	"plainForms": [
+		"pavirsti",
+		"pavirstu",
+		"pavirtau",
+		"pavirsdavau",
+		"pavirsiu",
+		"pavirsčiau",
+		"pavirtai",
+		"pavirsdavai",
+		"pavirsi",
+		"pavirstum",
+		"pavirstumei",
+		"pavirsta",
+		"pavirto",
+		"pavirsdavo",
+		"pavirs",
+		"pavirstų",
+		"pavirstame",
+		"pavirstam",
+		"pavirtome",
+		"pavirtom",
+		"pavirsdavome",
+		"pavirsdavom",
+		"pavirsime",
+		"pavirsim",
+		"pavirstumėme",
+		"pavirstumėm",
+		"pavirstume",
+		"pavirstate",
+		"pavirstat",
+		"pavirtote",
+		"pavirtot",
+		"pavirsdavote",
+		"pavirsdavot",
+		"pavirsite",
+		"pavirsit",
+		"pavirstumėte",
+		"pavirstumėt",
+		"pavirsk",
+		"pavirski",
+		"pavirskime",
+		"pavirskim",
+		"pavirskite",
+		"pavirskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pavir̃sk, pavir̃ski",
 					"secondPlural": "pavir̃skite, pavir̃skit",
 					"firstPlural": "pavir̃skime, pavir̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pavirstu",
+					"secondSingular": "pavirsti",
+					"thirdSingular": "pavirsta",
+					"firstPlural": "pavirstame, pavirstam",
+					"secondPlural": "pavirstate, pavirstat",
+					"thirdPlural": "pavirsta"
+				},
+				"past": {
+					"firstSingular": "pavirtau",
+					"secondSingular": "pavirtai",
+					"thirdSingular": "pavirto",
+					"firstPlural": "pavirtome, pavirtom",
+					"secondPlural": "pavirtote, pavirtot",
+					"thirdPlural": "pavirto"
+				},
+				"pastFrequent": {
+					"firstSingular": "pavirsdavau",
+					"secondSingular": "pavirsdavai",
+					"thirdSingular": "pavirsdavo",
+					"firstPlural": "pavirsdavome, pavirsdavom",
+					"secondPlural": "pavirsdavote, pavirsdavot",
+					"thirdPlural": "pavirsdavo"
+				},
+				"future": {
+					"firstSingular": "pavirsiu",
+					"secondSingular": "pavirsi",
+					"thirdSingular": "pavirs",
+					"firstPlural": "pavirsime, pavirsim",
+					"secondPlural": "pavirsite, pavirsit",
+					"thirdPlural": "pavirs"
+				},
+				"conditional": {
+					"firstSingular": "pavirsčiau",
+					"secondSingular": "pavirstum, pavirstumei",
+					"thirdSingular": "pavirstų",
+					"firstPlural": "pavirstumėme, pavirstumėm, pavirstume",
+					"secondPlural": "pavirstumėte, pavirstumėt",
+					"thirdPlural": "pavirstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pavirsk, pavirski",
+					"secondPlural": "pavirskite, pavirskit",
+					"firstPlural": "pavirskime, pavirskim"
 				}
 			}
 		}

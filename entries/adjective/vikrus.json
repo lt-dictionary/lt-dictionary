@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "vikrùs",
 	"plain": "vikrus",
+	"stressedForms": [
+		"vikrùs"
+	],
+	"plainForms": [
+		"vikrus",
+		"vikrūs",
+		"vikri",
+		"vikrios",
+		"vikraus",
+		"vikrių",
+		"vikriam",
+		"vikriems",
+		"vikriai",
+		"vikrioms",
+		"vikrų",
+		"vikrius",
+		"vikrią",
+		"vikrias",
+		"vikriu",
+		"vikriais",
+		"vikria",
+		"vikriomis",
+		"vikriame",
+		"vikriuose",
+		"vikrioje",
+		"vikriose",
+		"vikrusis",
+		"vikrieji",
+		"vikrioji",
+		"vikriosios",
+		"vikriojo",
+		"vikriųjų",
+		"vikriajam",
+		"vikriesiems",
+		"vikriajai",
+		"vikriosioms",
+		"vikrųjį",
+		"vikriuosius",
+		"vikriąją",
+		"vikriąsias",
+		"vikriuoju",
+		"vikriaisiais",
+		"vikriąja",
+		"vikriosiomis",
+		"vikriajame",
+		"vikriuosiuose",
+		"vikriojoje",
+		"vikriosiose",
+		"vikresnis",
+		"vikresni",
+		"vikresnė",
+		"vikresnės",
+		"vikresnio",
+		"vikresnių",
+		"vikresniam",
+		"vikresniems",
+		"vikresnei",
+		"vikresnėms",
+		"vikresnį",
+		"vikresnius",
+		"vikresnę",
+		"vikresnes",
+		"vikresniu",
+		"vikresniais",
+		"vikresne",
+		"vikresnėmis",
+		"vikresniame",
+		"vikresniuose",
+		"vikresnėje",
+		"vikresnėse",
+		"vikriausias",
+		"vikriausi",
+		"vikriausia",
+		"vikriausios",
+		"vikriausio",
+		"vikriausių",
+		"vikriausiam",
+		"vikriausiems",
+		"vikriausiai",
+		"vikriausioms",
+		"vikriausią",
+		"vikriausius",
+		"vikriausiu",
+		"vikriausiais",
+		"vikriausiomis",
+		"vikriausiame",
+		"vikriausiuose",
+		"vikriausioje",
+		"vikriausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "vikriáusiomis",
 					"locative": "vikriáusiose",
 					"vocative": "vikriáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vikrus",
+					"genitive": "vikraus",
+					"dative": "vikriam",
+					"accusative": "vikrų",
+					"instrumental": "vikriu",
+					"locative": "vikriame",
+					"vocative": "vikrus"
+				},
+				"masculine.plural": {
+					"nominative": "vikrūs",
+					"genitive": "vikrių",
+					"dative": "vikriems",
+					"accusative": "vikrius",
+					"instrumental": "vikriais",
+					"locative": "vikriuose",
+					"vocative": "vikrūs"
+				},
+				"feminine.singular": {
+					"nominative": "vikri",
+					"genitive": "vikrios",
+					"dative": "vikriai",
+					"accusative": "vikrią",
+					"instrumental": "vikria",
+					"locative": "vikrioje",
+					"vocative": "vikri"
+				},
+				"feminine.plural": {
+					"nominative": "vikrios",
+					"genitive": "vikrių",
+					"dative": "vikrioms",
+					"accusative": "vikrias",
+					"instrumental": "vikriomis",
+					"locative": "vikriose",
+					"vocative": "vikrios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vikrusis",
+					"genitive": "vikriojo",
+					"dative": "vikriajam",
+					"accusative": "vikrųjį",
+					"instrumental": "vikriuoju",
+					"locative": "vikriajame",
+					"vocative": "vikrusis"
+				},
+				"masculine.plural": {
+					"nominative": "vikrieji",
+					"genitive": "vikriųjų",
+					"dative": "vikriesiems",
+					"accusative": "vikriuosius",
+					"instrumental": "vikriaisiais",
+					"locative": "vikriuosiuose",
+					"vocative": "vikrieji"
+				},
+				"feminine.singular": {
+					"nominative": "vikrioji",
+					"genitive": "vikriosios",
+					"dative": "vikriajai",
+					"accusative": "vikriąją",
+					"instrumental": "vikriąja",
+					"locative": "vikriojoje",
+					"vocative": "vikrioji"
+				},
+				"feminine.plural": {
+					"nominative": "vikriosios",
+					"genitive": "vikriųjų",
+					"dative": "vikriosioms",
+					"accusative": "vikriąsias",
+					"instrumental": "vikriosiomis",
+					"locative": "vikriosiose",
+					"vocative": "vikriosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vikresnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vikresnis",
+					"genitive": "vikresnio",
+					"dative": "vikresniam",
+					"accusative": "vikresnį",
+					"instrumental": "vikresniu",
+					"locative": "vikresniame",
+					"vocative": "vikresnis"
+				},
+				"masculine.plural": {
+					"nominative": "vikresni",
+					"genitive": "vikresnių",
+					"dative": "vikresniems",
+					"accusative": "vikresnius",
+					"instrumental": "vikresniais",
+					"locative": "vikresniuose",
+					"vocative": "vikresni"
+				},
+				"feminine.singular": {
+					"nominative": "vikresnė",
+					"genitive": "vikresnės",
+					"dative": "vikresnei",
+					"accusative": "vikresnę",
+					"instrumental": "vikresne",
+					"locative": "vikresnėje",
+					"vocative": "vikresnė"
+				},
+				"feminine.plural": {
+					"nominative": "vikresnės",
+					"genitive": "vikresnių",
+					"dative": "vikresnėms",
+					"accusative": "vikresnes",
+					"instrumental": "vikresnėmis",
+					"locative": "vikresnėse",
+					"vocative": "vikresnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vikriausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vikriausias",
+					"genitive": "vikriausio",
+					"dative": "vikriausiam",
+					"accusative": "vikriausią",
+					"instrumental": "vikriausiu",
+					"locative": "vikriausiame",
+					"vocative": "vikriausias"
+				},
+				"masculine.plural": {
+					"nominative": "vikriausi",
+					"genitive": "vikriausių",
+					"dative": "vikriausiems",
+					"accusative": "vikriausius",
+					"instrumental": "vikriausiais",
+					"locative": "vikriausiuose",
+					"vocative": "vikriausi"
+				},
+				"feminine.singular": {
+					"nominative": "vikriausia",
+					"genitive": "vikriausios",
+					"dative": "vikriausiai",
+					"accusative": "vikriausią",
+					"instrumental": "vikriausia",
+					"locative": "vikriausioje",
+					"vocative": "vikriausia"
+				},
+				"feminine.plural": {
+					"nominative": "vikriausios",
+					"genitive": "vikriausių",
+					"dative": "vikriausioms",
+					"accusative": "vikriausias",
+					"instrumental": "vikriausiomis",
+					"locative": "vikriausiose",
+					"vocative": "vikriausios"
 				}
 			}
 		}

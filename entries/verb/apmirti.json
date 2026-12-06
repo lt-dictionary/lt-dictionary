@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apmir̃ti",
 	"plain": "apmirti",
+	"stressedForms": [
+		"apmir̃ti"
+	],
+	"plainForms": [
+		"apmirti",
+		"apmirštu",
+		"apmiriau",
+		"apmirdavau",
+		"apmirsiu",
+		"apmirčiau",
+		"apmiršti",
+		"apmirei",
+		"apmirdavai",
+		"apmirsi",
+		"apmirtum",
+		"apmirtumei",
+		"apmiršta",
+		"apmirė",
+		"apmirdavo",
+		"apmirs",
+		"apmirtų",
+		"apmirštame",
+		"apmirštam",
+		"apmirėme",
+		"apmirėm",
+		"apmirdavome",
+		"apmirdavom",
+		"apmirsime",
+		"apmirsim",
+		"apmirtumėme",
+		"apmirtumėm",
+		"apmirtume",
+		"apmirštate",
+		"apmirštat",
+		"apmirėte",
+		"apmirėt",
+		"apmirdavote",
+		"apmirdavot",
+		"apmirsite",
+		"apmirsit",
+		"apmirtumėte",
+		"apmirtumėt",
+		"apmirk",
+		"apmirki",
+		"apmirkime",
+		"apmirkim",
+		"apmirkite",
+		"apmirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apmir̃k, apmir̃ki",
 					"secondPlural": "apmir̃kite, apmir̃kit",
 					"firstPlural": "apmir̃kime, apmir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apmirštu",
+					"secondSingular": "apmiršti",
+					"thirdSingular": "apmiršta",
+					"firstPlural": "apmirštame, apmirštam",
+					"secondPlural": "apmirštate, apmirštat",
+					"thirdPlural": "apmiršta"
+				},
+				"past": {
+					"firstSingular": "apmiriau",
+					"secondSingular": "apmirei",
+					"thirdSingular": "apmirė",
+					"firstPlural": "apmirėme, apmirėm",
+					"secondPlural": "apmirėte, apmirėt",
+					"thirdPlural": "apmirė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apmirdavau",
+					"secondSingular": "apmirdavai",
+					"thirdSingular": "apmirdavo",
+					"firstPlural": "apmirdavome, apmirdavom",
+					"secondPlural": "apmirdavote, apmirdavot",
+					"thirdPlural": "apmirdavo"
+				},
+				"future": {
+					"firstSingular": "apmirsiu",
+					"secondSingular": "apmirsi",
+					"thirdSingular": "apmirs",
+					"firstPlural": "apmirsime, apmirsim",
+					"secondPlural": "apmirsite, apmirsit",
+					"thirdPlural": "apmirs"
+				},
+				"conditional": {
+					"firstSingular": "apmirčiau",
+					"secondSingular": "apmirtum, apmirtumei",
+					"thirdSingular": "apmirtų",
+					"firstPlural": "apmirtumėme, apmirtumėm, apmirtume",
+					"secondPlural": "apmirtumėte, apmirtumėt",
+					"thirdPlural": "apmirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apmirk, apmirki",
+					"secondPlural": "apmirkite, apmirkit",
+					"firstPlural": "apmirkime, apmirkim"
 				}
 			}
 		}

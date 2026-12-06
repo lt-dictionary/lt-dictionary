@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vorãgyvis",
 	"plain": "voragyvis",
+	"stressedForms": [
+		"vorãgyvis"
+	],
+	"plainForms": [
+		"voragyvis",
+		"voragyviai",
+		"voragyvio",
+		"voragyvių",
+		"voragyviui",
+		"voragyviams",
+		"voragyvį",
+		"voragyvius",
+		"voragyviu",
+		"voragyviais",
+		"voragyvyje",
+		"voragyviuose",
+		"voragyvi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vorãgyviais",
 					"locative": "vorãgyviuose",
 					"vocative": "vorãgyviai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "voragyvis",
+					"genitive": "voragyvio",
+					"dative": "voragyviui",
+					"accusative": "voragyvį",
+					"instrumental": "voragyviu",
+					"locative": "voragyvyje",
+					"vocative": "voragyvi"
+				},
+				"plural": {
+					"nominative": "voragyviai",
+					"genitive": "voragyvių",
+					"dative": "voragyviams",
+					"accusative": "voragyvius",
+					"instrumental": "voragyviais",
+					"locative": "voragyviuose",
+					"vocative": "voragyviai"
 				}
 			}
 		}

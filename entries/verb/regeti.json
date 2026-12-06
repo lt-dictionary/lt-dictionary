@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "regė́ti",
 	"plain": "regėti",
+	"stressedForms": [
+		"regė́ti"
+	],
+	"plainForms": [
+		"regėti",
+		"regiu",
+		"regėjau",
+		"regėdavau",
+		"regėsiu",
+		"regėčiau",
+		"regi",
+		"regėjai",
+		"regėdavai",
+		"regėsi",
+		"regėtum",
+		"regėtumei",
+		"regėjo",
+		"regėdavo",
+		"regės",
+		"regėtų",
+		"regime",
+		"regim",
+		"regėjome",
+		"regėjom",
+		"regėdavome",
+		"regėdavom",
+		"regėsime",
+		"regėsim",
+		"regėtumėme",
+		"regėtumėm",
+		"regėtume",
+		"regite",
+		"regit",
+		"regėjote",
+		"regėjot",
+		"regėdavote",
+		"regėdavot",
+		"regėsite",
+		"regėsit",
+		"regėtumėte",
+		"regėtumėt",
+		"regėk",
+		"regėki",
+		"regėkime",
+		"regėkim",
+		"regėkite",
+		"regėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "regė́k, regė́ki",
 					"secondPlural": "regė́kite, regė́kit",
 					"firstPlural": "regė́kime, regė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "regiu",
+					"secondSingular": "regi",
+					"thirdSingular": "regi",
+					"firstPlural": "regime, regim",
+					"secondPlural": "regite, regit",
+					"thirdPlural": "regi"
+				},
+				"past": {
+					"firstSingular": "regėjau",
+					"secondSingular": "regėjai",
+					"thirdSingular": "regėjo",
+					"firstPlural": "regėjome, regėjom",
+					"secondPlural": "regėjote, regėjot",
+					"thirdPlural": "regėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "regėdavau",
+					"secondSingular": "regėdavai",
+					"thirdSingular": "regėdavo",
+					"firstPlural": "regėdavome, regėdavom",
+					"secondPlural": "regėdavote, regėdavot",
+					"thirdPlural": "regėdavo"
+				},
+				"future": {
+					"firstSingular": "regėsiu",
+					"secondSingular": "regėsi",
+					"thirdSingular": "regės",
+					"firstPlural": "regėsime, regėsim",
+					"secondPlural": "regėsite, regėsit",
+					"thirdPlural": "regės"
+				},
+				"conditional": {
+					"firstSingular": "regėčiau",
+					"secondSingular": "regėtum, regėtumei",
+					"thirdSingular": "regėtų",
+					"firstPlural": "regėtumėme, regėtumėm, regėtume",
+					"secondPlural": "regėtumėte, regėtumėt",
+					"thirdPlural": "regėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "regėk, regėki",
+					"secondPlural": "regėkite, regėkit",
+					"firstPlural": "regėkime, regėkim"
 				}
 			}
 		}

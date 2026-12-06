@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "unìtas",
 	"plain": "unitas",
+	"stressedForms": [
+		"unìtas"
+	],
+	"plainForms": [
+		"unitas",
+		"unitai",
+		"unito",
+		"unitų",
+		"unitui",
+		"unitams",
+		"unitą",
+		"unitus",
+		"unitu",
+		"unitais",
+		"unite",
+		"unituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "unìtais",
 					"locative": "unìtuose",
 					"vocative": "unìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "unitas",
+					"genitive": "unito",
+					"dative": "unitui",
+					"accusative": "unitą",
+					"instrumental": "unitu",
+					"locative": "unite",
+					"vocative": "unite"
+				},
+				"plural": {
+					"nominative": "unitai",
+					"genitive": "unitų",
+					"dative": "unitams",
+					"accusative": "unitus",
+					"instrumental": "unitais",
+					"locative": "unituose",
+					"vocative": "unitai"
 				}
 			}
 		}

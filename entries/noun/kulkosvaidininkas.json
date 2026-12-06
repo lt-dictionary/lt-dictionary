@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kulkósvaidininkas",
 	"plain": "kulkosvaidininkas",
+	"stressedForms": [
+		"kulkósvaidininkas"
+	],
+	"plainForms": [
+		"kulkosvaidininkas",
+		"kulkosvaidininkai",
+		"kulkosvaidininko",
+		"kulkosvaidininkų",
+		"kulkosvaidininkui",
+		"kulkosvaidininkams",
+		"kulkosvaidininką",
+		"kulkosvaidininkus",
+		"kulkosvaidininku",
+		"kulkosvaidininkais",
+		"kulkosvaidininke",
+		"kulkosvaidininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kulkósvaidininkais",
 					"locative": "kulkósvaidininkuose",
 					"vocative": "kulkósvaidininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kulkosvaidininkas",
+					"genitive": "kulkosvaidininko",
+					"dative": "kulkosvaidininkui",
+					"accusative": "kulkosvaidininką",
+					"instrumental": "kulkosvaidininku",
+					"locative": "kulkosvaidininke",
+					"vocative": "kulkosvaidininke"
+				},
+				"plural": {
+					"nominative": "kulkosvaidininkai",
+					"genitive": "kulkosvaidininkų",
+					"dative": "kulkosvaidininkams",
+					"accusative": "kulkosvaidininkus",
+					"instrumental": "kulkosvaidininkais",
+					"locative": "kulkosvaidininkuose",
+					"vocative": "kulkosvaidininkai"
 				}
 			}
 		}

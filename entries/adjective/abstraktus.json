@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "abstraktùs",
 	"plain": "abstraktus",
+	"stressedForms": [
+		"abstraktùs"
+	],
+	"plainForms": [
+		"abstraktus",
+		"abstraktūs",
+		"abstrakti",
+		"abstrakčios",
+		"abstraktaus",
+		"abstrakčių",
+		"abstrakčiam",
+		"abstraktiems",
+		"abstrakčiai",
+		"abstrakčioms",
+		"abstraktų",
+		"abstrakčius",
+		"abstrakčią",
+		"abstrakčias",
+		"abstrakčiu",
+		"abstrakčiais",
+		"abstrakčia",
+		"abstrakčiomis",
+		"abstrakčiame",
+		"abstrakčiuose",
+		"abstrakčioje",
+		"abstrakčiose",
+		"abstraktusis",
+		"abstraktieji",
+		"abstrakčioji",
+		"abstrakčiosios",
+		"abstrakčiojo",
+		"abstrakčiųjų",
+		"abstrakčiajam",
+		"abstraktiesiems",
+		"abstrakčiajai",
+		"abstrakčiosioms",
+		"abstraktųjį",
+		"abstrakčiuosius",
+		"abstrakčiąją",
+		"abstrakčiąsias",
+		"abstrakčiuoju",
+		"abstrakčiaisiais",
+		"abstrakčiąja",
+		"abstrakčiosiomis",
+		"abstrakčiajame",
+		"abstrakčiuosiuose",
+		"abstrakčiojoje",
+		"abstrakčiosiose",
+		"abstraktesnis",
+		"abstraktesni",
+		"abstraktesnė",
+		"abstraktesnės",
+		"abstraktesnio",
+		"abstraktesnių",
+		"abstraktesniam",
+		"abstraktesniems",
+		"abstraktesnei",
+		"abstraktesnėms",
+		"abstraktesnį",
+		"abstraktesnius",
+		"abstraktesnę",
+		"abstraktesnes",
+		"abstraktesniu",
+		"abstraktesniais",
+		"abstraktesne",
+		"abstraktesnėmis",
+		"abstraktesniame",
+		"abstraktesniuose",
+		"abstraktesnėje",
+		"abstraktesnėse",
+		"abstrakčiausias",
+		"abstrakčiausi",
+		"abstrakčiausia",
+		"abstrakčiausios",
+		"abstrakčiausio",
+		"abstrakčiausių",
+		"abstrakčiausiam",
+		"abstrakčiausiems",
+		"abstrakčiausiai",
+		"abstrakčiausioms",
+		"abstrakčiausią",
+		"abstrakčiausius",
+		"abstrakčiausiu",
+		"abstrakčiausiais",
+		"abstrakčiausiomis",
+		"abstrakčiausiame",
+		"abstrakčiausiuose",
+		"abstrakčiausioje",
+		"abstrakčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "abstrakčiáusiomis",
 					"locative": "abstrakčiáusiose",
 					"vocative": "abstrakčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "abstraktus",
+					"genitive": "abstraktaus",
+					"dative": "abstrakčiam",
+					"accusative": "abstraktų",
+					"instrumental": "abstrakčiu",
+					"locative": "abstrakčiame",
+					"vocative": "abstraktus"
+				},
+				"masculine.plural": {
+					"nominative": "abstraktūs",
+					"genitive": "abstrakčių",
+					"dative": "abstraktiems",
+					"accusative": "abstrakčius",
+					"instrumental": "abstrakčiais",
+					"locative": "abstrakčiuose",
+					"vocative": "abstraktūs"
+				},
+				"feminine.singular": {
+					"nominative": "abstrakti",
+					"genitive": "abstrakčios",
+					"dative": "abstrakčiai",
+					"accusative": "abstrakčią",
+					"instrumental": "abstrakčia",
+					"locative": "abstrakčioje",
+					"vocative": "abstrakti"
+				},
+				"feminine.plural": {
+					"nominative": "abstrakčios",
+					"genitive": "abstrakčių",
+					"dative": "abstrakčioms",
+					"accusative": "abstrakčias",
+					"instrumental": "abstrakčiomis",
+					"locative": "abstrakčiose",
+					"vocative": "abstrakčios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "abstraktusis",
+					"genitive": "abstrakčiojo",
+					"dative": "abstrakčiajam",
+					"accusative": "abstraktųjį",
+					"instrumental": "abstrakčiuoju",
+					"locative": "abstrakčiajame",
+					"vocative": "abstraktusis"
+				},
+				"masculine.plural": {
+					"nominative": "abstraktieji",
+					"genitive": "abstrakčiųjų",
+					"dative": "abstraktiesiems",
+					"accusative": "abstrakčiuosius",
+					"instrumental": "abstrakčiaisiais",
+					"locative": "abstrakčiuosiuose",
+					"vocative": "abstraktieji"
+				},
+				"feminine.singular": {
+					"nominative": "abstrakčioji",
+					"genitive": "abstrakčiosios",
+					"dative": "abstrakčiajai",
+					"accusative": "abstrakčiąją",
+					"instrumental": "abstrakčiąja",
+					"locative": "abstrakčiojoje",
+					"vocative": "abstrakčioji"
+				},
+				"feminine.plural": {
+					"nominative": "abstrakčiosios",
+					"genitive": "abstrakčiųjų",
+					"dative": "abstrakčiosioms",
+					"accusative": "abstrakčiąsias",
+					"instrumental": "abstrakčiosiomis",
+					"locative": "abstrakčiosiose",
+					"vocative": "abstrakčiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "abstraktesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "abstraktesnis",
+					"genitive": "abstraktesnio",
+					"dative": "abstraktesniam",
+					"accusative": "abstraktesnį",
+					"instrumental": "abstraktesniu",
+					"locative": "abstraktesniame",
+					"vocative": "abstraktesnis"
+				},
+				"masculine.plural": {
+					"nominative": "abstraktesni",
+					"genitive": "abstraktesnių",
+					"dative": "abstraktesniems",
+					"accusative": "abstraktesnius",
+					"instrumental": "abstraktesniais",
+					"locative": "abstraktesniuose",
+					"vocative": "abstraktesni"
+				},
+				"feminine.singular": {
+					"nominative": "abstraktesnė",
+					"genitive": "abstraktesnės",
+					"dative": "abstraktesnei",
+					"accusative": "abstraktesnę",
+					"instrumental": "abstraktesne",
+					"locative": "abstraktesnėje",
+					"vocative": "abstraktesnė"
+				},
+				"feminine.plural": {
+					"nominative": "abstraktesnės",
+					"genitive": "abstraktesnių",
+					"dative": "abstraktesnėms",
+					"accusative": "abstraktesnes",
+					"instrumental": "abstraktesnėmis",
+					"locative": "abstraktesnėse",
+					"vocative": "abstraktesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "abstrakčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "abstrakčiausias",
+					"genitive": "abstrakčiausio",
+					"dative": "abstrakčiausiam",
+					"accusative": "abstrakčiausią",
+					"instrumental": "abstrakčiausiu",
+					"locative": "abstrakčiausiame",
+					"vocative": "abstrakčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "abstrakčiausi",
+					"genitive": "abstrakčiausių",
+					"dative": "abstrakčiausiems",
+					"accusative": "abstrakčiausius",
+					"instrumental": "abstrakčiausiais",
+					"locative": "abstrakčiausiuose",
+					"vocative": "abstrakčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "abstrakčiausia",
+					"genitive": "abstrakčiausios",
+					"dative": "abstrakčiausiai",
+					"accusative": "abstrakčiausią",
+					"instrumental": "abstrakčiausia",
+					"locative": "abstrakčiausioje",
+					"vocative": "abstrakčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "abstrakčiausios",
+					"genitive": "abstrakčiausių",
+					"dative": "abstrakčiausioms",
+					"accusative": "abstrakčiausias",
+					"instrumental": "abstrakčiausiomis",
+					"locative": "abstrakčiausiose",
+					"vocative": "abstrakčiausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "komunìstas",
 	"plain": "komunistas",
+	"stressedForms": [
+		"komunìstas"
+	],
+	"plainForms": [
+		"komunistas",
+		"komunistai",
+		"komunisto",
+		"komunistų",
+		"komunistui",
+		"komunistams",
+		"komunistą",
+		"komunistus",
+		"komunistu",
+		"komunistais",
+		"komuniste",
+		"komunistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "komunìstais",
 					"locative": "komunìstuose",
 					"vocative": "komunìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komunistas",
+					"genitive": "komunisto",
+					"dative": "komunistui",
+					"accusative": "komunistą",
+					"instrumental": "komunistu",
+					"locative": "komuniste",
+					"vocative": "komuniste"
+				},
+				"plural": {
+					"nominative": "komunistai",
+					"genitive": "komunistų",
+					"dative": "komunistams",
+					"accusative": "komunistus",
+					"instrumental": "komunistais",
+					"locative": "komunistuose",
+					"vocative": "komunistai"
 				}
 			}
 		}

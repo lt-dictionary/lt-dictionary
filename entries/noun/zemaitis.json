@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "žemaĩtis",
 	"plain": "žemaitis",
+	"stressedForms": [
+		"žemaĩtis"
+	],
+	"plainForms": [
+		"žemaitis",
+		"žemaičiai",
+		"žemaičio",
+		"žemaičių",
+		"žemaičiui",
+		"žemaičiams",
+		"žemaitį",
+		"žemaičius",
+		"žemaičiu",
+		"žemaičiais",
+		"žemaityje",
+		"žemaičiuose",
+		"žemaiti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "žemaĩčiais",
 					"locative": "žemaĩčiuose",
 					"vocative": "žemaĩčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemaitis",
+					"genitive": "žemaičio",
+					"dative": "žemaičiui",
+					"accusative": "žemaitį",
+					"instrumental": "žemaičiu",
+					"locative": "žemaityje",
+					"vocative": "žemaiti"
+				},
+				"plural": {
+					"nominative": "žemaičiai",
+					"genitive": "žemaičių",
+					"dative": "žemaičiams",
+					"accusative": "žemaičius",
+					"instrumental": "žemaičiais",
+					"locative": "žemaičiuose",
+					"vocative": "žemaičiai"
 				}
 			}
 		}

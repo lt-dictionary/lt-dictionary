@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skiñti",
 	"plain": "skinti",
+	"stressedForms": [
+		"skiñti"
+	],
+	"plainForms": [
+		"skinti",
+		"skinu",
+		"skyniau",
+		"skindavau",
+		"skinsiu",
+		"skinčiau",
+		"skini",
+		"skynei",
+		"skindavai",
+		"skinsi",
+		"skintum",
+		"skintumei",
+		"skina",
+		"skynė",
+		"skindavo",
+		"skins",
+		"skintų",
+		"skiname",
+		"skinam",
+		"skynėme",
+		"skynėm",
+		"skindavome",
+		"skindavom",
+		"skinsime",
+		"skinsim",
+		"skintumėme",
+		"skintumėm",
+		"skintume",
+		"skinate",
+		"skinat",
+		"skynėte",
+		"skynėt",
+		"skindavote",
+		"skindavot",
+		"skinsite",
+		"skinsit",
+		"skintumėte",
+		"skintumėt",
+		"skink",
+		"skinki",
+		"skinkime",
+		"skinkim",
+		"skinkite",
+		"skinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skiñk, skiñki",
 					"secondPlural": "skiñkite, skiñkit",
 					"firstPlural": "skiñkime, skiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skinu",
+					"secondSingular": "skini",
+					"thirdSingular": "skina",
+					"firstPlural": "skiname, skinam",
+					"secondPlural": "skinate, skinat",
+					"thirdPlural": "skina"
+				},
+				"past": {
+					"firstSingular": "skyniau",
+					"secondSingular": "skynei",
+					"thirdSingular": "skynė",
+					"firstPlural": "skynėme, skynėm",
+					"secondPlural": "skynėte, skynėt",
+					"thirdPlural": "skynė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skindavau",
+					"secondSingular": "skindavai",
+					"thirdSingular": "skindavo",
+					"firstPlural": "skindavome, skindavom",
+					"secondPlural": "skindavote, skindavot",
+					"thirdPlural": "skindavo"
+				},
+				"future": {
+					"firstSingular": "skinsiu",
+					"secondSingular": "skinsi",
+					"thirdSingular": "skins",
+					"firstPlural": "skinsime, skinsim",
+					"secondPlural": "skinsite, skinsit",
+					"thirdPlural": "skins"
+				},
+				"conditional": {
+					"firstSingular": "skinčiau",
+					"secondSingular": "skintum, skintumei",
+					"thirdSingular": "skintų",
+					"firstPlural": "skintumėme, skintumėm, skintume",
+					"secondPlural": "skintumėte, skintumėt",
+					"thirdPlural": "skintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skink, skinki",
+					"secondPlural": "skinkite, skinkit",
+					"firstPlural": "skinkime, skinkim"
 				}
 			}
 		}

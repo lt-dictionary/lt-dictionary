@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išeĩti",
 	"plain": "išeiti",
+	"stressedForms": [
+		"išeĩti"
+	],
+	"plainForms": [
+		"išeiti",
+		"išeinu",
+		"išėjau",
+		"išeidavau",
+		"išeisiu",
+		"išeičiau",
+		"išeini",
+		"išėjai",
+		"išeidavai",
+		"išeisi",
+		"išeitum",
+		"išeitumei",
+		"išeina",
+		"išėjo",
+		"išeidavo",
+		"išeis",
+		"išeitų",
+		"išeiname",
+		"išeinam",
+		"išėjome",
+		"išėjom",
+		"išeidavome",
+		"išeidavom",
+		"išeisime",
+		"išeisim",
+		"išeitumėme",
+		"išeitumėm",
+		"išeitume",
+		"išeinate",
+		"išeinat",
+		"išėjote",
+		"išėjot",
+		"išeidavote",
+		"išeidavot",
+		"išeisite",
+		"išeisit",
+		"išeitumėte",
+		"išeitumėt",
+		"išeik",
+		"išeiki",
+		"išeikime",
+		"išeikim",
+		"išeikite",
+		"išeikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išeĩk, išeĩki",
 					"secondPlural": "išeĩkite, išeĩkit",
 					"firstPlural": "išeĩkime, išeĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išeinu",
+					"secondSingular": "išeini",
+					"thirdSingular": "išeina",
+					"firstPlural": "išeiname, išeinam",
+					"secondPlural": "išeinate, išeinat",
+					"thirdPlural": "išeina"
+				},
+				"past": {
+					"firstSingular": "išėjau",
+					"secondSingular": "išėjai",
+					"thirdSingular": "išėjo",
+					"firstPlural": "išėjome, išėjom",
+					"secondPlural": "išėjote, išėjot",
+					"thirdPlural": "išėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "išeidavau",
+					"secondSingular": "išeidavai",
+					"thirdSingular": "išeidavo",
+					"firstPlural": "išeidavome, išeidavom",
+					"secondPlural": "išeidavote, išeidavot",
+					"thirdPlural": "išeidavo"
+				},
+				"future": {
+					"firstSingular": "išeisiu",
+					"secondSingular": "išeisi",
+					"thirdSingular": "išeis",
+					"firstPlural": "išeisime, išeisim",
+					"secondPlural": "išeisite, išeisit",
+					"thirdPlural": "išeis"
+				},
+				"conditional": {
+					"firstSingular": "išeičiau",
+					"secondSingular": "išeitum, išeitumei",
+					"thirdSingular": "išeitų",
+					"firstPlural": "išeitumėme, išeitumėm, išeitume",
+					"secondPlural": "išeitumėte, išeitumėt",
+					"thirdPlural": "išeitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išeik, išeiki",
+					"secondPlural": "išeikite, išeikit",
+					"firstPlural": "išeikime, išeikim"
 				}
 			}
 		}

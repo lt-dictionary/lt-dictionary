@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "plaũtas",
 	"plain": "plautas",
+	"stressedForms": [
+		"plaũtas"
+	],
+	"plainForms": [
+		"plautas",
+		"plautai",
+		"plauto",
+		"plautų",
+		"plautui",
+		"plautams",
+		"plautą",
+		"plautus",
+		"plautu",
+		"plautais",
+		"plaute",
+		"plautuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "plaũtais",
 					"locative": "plaũtuose",
 					"vocative": "plaũtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plautas",
+					"genitive": "plauto",
+					"dative": "plautui",
+					"accusative": "plautą",
+					"instrumental": "plautu",
+					"locative": "plaute",
+					"vocative": "plaute"
+				},
+				"plural": {
+					"nominative": "plautai",
+					"genitive": "plautų",
+					"dative": "plautams",
+					"accusative": "plautus",
+					"instrumental": "plautais",
+					"locative": "plautuose",
+					"vocative": "plautai"
 				}
 			}
 		}

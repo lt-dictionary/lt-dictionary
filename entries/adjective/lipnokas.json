@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "lipnókas",
 	"plain": "lipnokas",
+	"stressedForms": [
+		"lipnókas"
+	],
+	"plainForms": [
+		"lipnokas",
+		"lipnoki",
+		"lipnoka",
+		"lipnokos",
+		"lipnoko",
+		"lipnokų",
+		"lipnokam",
+		"lipnokiems",
+		"lipnokai",
+		"lipnokoms",
+		"lipnoką",
+		"lipnokus",
+		"lipnoku",
+		"lipnokais",
+		"lipnokomis",
+		"lipnokame",
+		"lipnokuose",
+		"lipnokoje",
+		"lipnokose",
+		"lipnokasis",
+		"lipnokieji",
+		"lipnokoji",
+		"lipnokosios",
+		"lipnokojo",
+		"lipnokųjų",
+		"lipnokajam",
+		"lipnokiesiems",
+		"lipnokajai",
+		"lipnokosioms",
+		"lipnokąjį",
+		"lipnokuosius",
+		"lipnokąją",
+		"lipnokąsias",
+		"lipnokuoju",
+		"lipnokaisiais",
+		"lipnokąja",
+		"lipnokosiomis",
+		"lipnokajame",
+		"lipnokuosiuose",
+		"lipnokojoje",
+		"lipnokosiose",
+		"lipnokesnis",
+		"lipnokesni",
+		"lipnokesnė",
+		"lipnokesnės",
+		"lipnokesnio",
+		"lipnokesnių",
+		"lipnokesniam",
+		"lipnokesniems",
+		"lipnokesnei",
+		"lipnokesnėms",
+		"lipnokesnį",
+		"lipnokesnius",
+		"lipnokesnę",
+		"lipnokesnes",
+		"lipnokesniu",
+		"lipnokesniais",
+		"lipnokesne",
+		"lipnokesnėmis",
+		"lipnokesniame",
+		"lipnokesniuose",
+		"lipnokesnėje",
+		"lipnokesnėse",
+		"lipnokiausias",
+		"lipnokiausi",
+		"lipnokiausia",
+		"lipnokiausios",
+		"lipnokiausio",
+		"lipnokiausių",
+		"lipnokiausiam",
+		"lipnokiausiems",
+		"lipnokiausiai",
+		"lipnokiausioms",
+		"lipnokiausią",
+		"lipnokiausius",
+		"lipnokiausiu",
+		"lipnokiausiais",
+		"lipnokiausiomis",
+		"lipnokiausiame",
+		"lipnokiausiuose",
+		"lipnokiausioje",
+		"lipnokiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "lipnokiáusiomis",
 					"locative": "lipnokiáusiose",
 					"vocative": "lipnokiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lipnokas",
+					"genitive": "lipnoko",
+					"dative": "lipnokam",
+					"accusative": "lipnoką",
+					"instrumental": "lipnoku",
+					"locative": "lipnokame",
+					"vocative": "lipnokas"
+				},
+				"masculine.plural": {
+					"nominative": "lipnoki",
+					"genitive": "lipnokų",
+					"dative": "lipnokiems",
+					"accusative": "lipnokus",
+					"instrumental": "lipnokais",
+					"locative": "lipnokuose",
+					"vocative": "lipnoki"
+				},
+				"feminine.singular": {
+					"nominative": "lipnoka",
+					"genitive": "lipnokos",
+					"dative": "lipnokai",
+					"accusative": "lipnoką",
+					"instrumental": "lipnoka",
+					"locative": "lipnokoje",
+					"vocative": "lipnoka"
+				},
+				"feminine.plural": {
+					"nominative": "lipnokos",
+					"genitive": "lipnokų",
+					"dative": "lipnokoms",
+					"accusative": "lipnokas",
+					"instrumental": "lipnokomis",
+					"locative": "lipnokose",
+					"vocative": "lipnokos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lipnokasis",
+					"genitive": "lipnokojo",
+					"dative": "lipnokajam",
+					"accusative": "lipnokąjį",
+					"instrumental": "lipnokuoju",
+					"locative": "lipnokajame",
+					"vocative": "lipnokasis"
+				},
+				"masculine.plural": {
+					"nominative": "lipnokieji",
+					"genitive": "lipnokųjų",
+					"dative": "lipnokiesiems",
+					"accusative": "lipnokuosius",
+					"instrumental": "lipnokaisiais",
+					"locative": "lipnokuosiuose",
+					"vocative": "lipnokieji"
+				},
+				"feminine.singular": {
+					"nominative": "lipnokoji",
+					"genitive": "lipnokosios",
+					"dative": "lipnokajai",
+					"accusative": "lipnokąją",
+					"instrumental": "lipnokąja",
+					"locative": "lipnokojoje",
+					"vocative": "lipnokoji"
+				},
+				"feminine.plural": {
+					"nominative": "lipnokosios",
+					"genitive": "lipnokųjų",
+					"dative": "lipnokosioms",
+					"accusative": "lipnokąsias",
+					"instrumental": "lipnokosiomis",
+					"locative": "lipnokosiose",
+					"vocative": "lipnokosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lipnokesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lipnokesnis",
+					"genitive": "lipnokesnio",
+					"dative": "lipnokesniam",
+					"accusative": "lipnokesnį",
+					"instrumental": "lipnokesniu",
+					"locative": "lipnokesniame",
+					"vocative": "lipnokesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lipnokesni",
+					"genitive": "lipnokesnių",
+					"dative": "lipnokesniems",
+					"accusative": "lipnokesnius",
+					"instrumental": "lipnokesniais",
+					"locative": "lipnokesniuose",
+					"vocative": "lipnokesni"
+				},
+				"feminine.singular": {
+					"nominative": "lipnokesnė",
+					"genitive": "lipnokesnės",
+					"dative": "lipnokesnei",
+					"accusative": "lipnokesnę",
+					"instrumental": "lipnokesne",
+					"locative": "lipnokesnėje",
+					"vocative": "lipnokesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lipnokesnės",
+					"genitive": "lipnokesnių",
+					"dative": "lipnokesnėms",
+					"accusative": "lipnokesnes",
+					"instrumental": "lipnokesnėmis",
+					"locative": "lipnokesnėse",
+					"vocative": "lipnokesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lipnokiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lipnokiausias",
+					"genitive": "lipnokiausio",
+					"dative": "lipnokiausiam",
+					"accusative": "lipnokiausią",
+					"instrumental": "lipnokiausiu",
+					"locative": "lipnokiausiame",
+					"vocative": "lipnokiausias"
+				},
+				"masculine.plural": {
+					"nominative": "lipnokiausi",
+					"genitive": "lipnokiausių",
+					"dative": "lipnokiausiems",
+					"accusative": "lipnokiausius",
+					"instrumental": "lipnokiausiais",
+					"locative": "lipnokiausiuose",
+					"vocative": "lipnokiausi"
+				},
+				"feminine.singular": {
+					"nominative": "lipnokiausia",
+					"genitive": "lipnokiausios",
+					"dative": "lipnokiausiai",
+					"accusative": "lipnokiausią",
+					"instrumental": "lipnokiausia",
+					"locative": "lipnokiausioje",
+					"vocative": "lipnokiausia"
+				},
+				"feminine.plural": {
+					"nominative": "lipnokiausios",
+					"genitive": "lipnokiausių",
+					"dative": "lipnokiausioms",
+					"accusative": "lipnokiausias",
+					"instrumental": "lipnokiausiomis",
+					"locative": "lipnokiausiose",
+					"vocative": "lipnokiausios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perdúoti",
 	"plain": "perduoti",
+	"stressedForms": [
+		"perdúoti"
+	],
+	"plainForms": [
+		"perduoti",
+		"perduodu",
+		"perdaviau",
+		"perduodavau",
+		"perduosiu",
+		"perduočiau",
+		"perduodi",
+		"perdavei",
+		"perduodavai",
+		"perduosi",
+		"perduotum",
+		"perduotumei",
+		"perduoda",
+		"perdavė",
+		"perduodavo",
+		"perduos",
+		"perduotų",
+		"perduodame",
+		"perduodam",
+		"perdavėme",
+		"perdavėm",
+		"perduodavome",
+		"perduodavom",
+		"perduosime",
+		"perduosim",
+		"perduotumėme",
+		"perduotumėm",
+		"perduotume",
+		"perduodate",
+		"perduodat",
+		"perdavėte",
+		"perdavėt",
+		"perduodavote",
+		"perduodavot",
+		"perduosite",
+		"perduosit",
+		"perduotumėte",
+		"perduotumėt",
+		"perduok",
+		"perduoki",
+		"perduokime",
+		"perduokim",
+		"perduokite",
+		"perduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perdúok, perdúoki",
 					"secondPlural": "perdúokite, perdúokit",
 					"firstPlural": "perdúokime, perdúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perduodu",
+					"secondSingular": "perduodi",
+					"thirdSingular": "perduoda",
+					"firstPlural": "perduodame, perduodam",
+					"secondPlural": "perduodate, perduodat",
+					"thirdPlural": "perduoda"
+				},
+				"past": {
+					"firstSingular": "perdaviau",
+					"secondSingular": "perdavei",
+					"thirdSingular": "perdavė",
+					"firstPlural": "perdavėme, perdavėm",
+					"secondPlural": "perdavėte, perdavėt",
+					"thirdPlural": "perdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perduodavau",
+					"secondSingular": "perduodavai",
+					"thirdSingular": "perduodavo",
+					"firstPlural": "perduodavome, perduodavom",
+					"secondPlural": "perduodavote, perduodavot",
+					"thirdPlural": "perduodavo"
+				},
+				"future": {
+					"firstSingular": "perduosiu",
+					"secondSingular": "perduosi",
+					"thirdSingular": "perduos",
+					"firstPlural": "perduosime, perduosim",
+					"secondPlural": "perduosite, perduosit",
+					"thirdPlural": "perduos"
+				},
+				"conditional": {
+					"firstSingular": "perduočiau",
+					"secondSingular": "perduotum, perduotumei",
+					"thirdSingular": "perduotų",
+					"firstPlural": "perduotumėme, perduotumėm, perduotume",
+					"secondPlural": "perduotumėte, perduotumėt",
+					"thirdPlural": "perduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perduok, perduoki",
+					"secondPlural": "perduokite, perduokit",
+					"firstPlural": "perduokime, perduokim"
 				}
 			}
 		}

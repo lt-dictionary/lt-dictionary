@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "albùmas",
 	"plain": "albumas",
+	"stressedForms": [
+		"albùmas"
+	],
+	"plainForms": [
+		"albumas",
+		"albumai",
+		"albumo",
+		"albumų",
+		"albumui",
+		"albumams",
+		"albumą",
+		"albumus",
+		"albumu",
+		"albumais",
+		"albume",
+		"albumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "albùmais",
 					"locative": "albùmuose",
 					"vocative": "albùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "albumas",
+					"genitive": "albumo",
+					"dative": "albumui",
+					"accusative": "albumą",
+					"instrumental": "albumu",
+					"locative": "albume",
+					"vocative": "albume"
+				},
+				"plural": {
+					"nominative": "albumai",
+					"genitive": "albumų",
+					"dative": "albumams",
+					"accusative": "albumus",
+					"instrumental": "albumais",
+					"locative": "albumuose",
+					"vocative": "albumai"
 				}
 			}
 		}

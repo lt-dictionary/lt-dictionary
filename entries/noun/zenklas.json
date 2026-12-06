@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žénklas",
 	"plain": "ženklas",
+	"stressedForms": [
+		"žénklas"
+	],
+	"plainForms": [
+		"ženklas",
+		"ženklai",
+		"ženklo",
+		"ženklų",
+		"ženklui",
+		"ženklams",
+		"ženklą",
+		"ženklus",
+		"ženklu",
+		"ženklais",
+		"ženkle",
+		"ženkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ženklaĩs",
 					"locative": "ženkluosè",
 					"vocative": "ženklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ženklas",
+					"genitive": "ženklo",
+					"dative": "ženklui",
+					"accusative": "ženklą",
+					"instrumental": "ženklu",
+					"locative": "ženkle",
+					"vocative": "ženkle"
+				},
+				"plural": {
+					"nominative": "ženklai",
+					"genitive": "ženklų",
+					"dative": "ženklams",
+					"accusative": "ženklus",
+					"instrumental": "ženklais",
+					"locative": "ženkluose",
+					"vocative": "ženklai"
 				}
 			}
 		}

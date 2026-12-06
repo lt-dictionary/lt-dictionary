@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skir̃tumas",
 	"plain": "skirtumas",
+	"stressedForms": [
+		"skir̃tumas"
+	],
+	"plainForms": [
+		"skirtumas",
+		"skirtumai",
+		"skirtumo",
+		"skirtumų",
+		"skirtumui",
+		"skirtumams",
+		"skirtumą",
+		"skirtumus",
+		"skirtumu",
+		"skirtumais",
+		"skirtume",
+		"skirtumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skir̃tumais",
 					"locative": "skir̃tumuose",
 					"vocative": "skir̃tumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skirtumas",
+					"genitive": "skirtumo",
+					"dative": "skirtumui",
+					"accusative": "skirtumą",
+					"instrumental": "skirtumu",
+					"locative": "skirtume",
+					"vocative": "skirtume"
+				},
+				"plural": {
+					"nominative": "skirtumai",
+					"genitive": "skirtumų",
+					"dative": "skirtumams",
+					"accusative": "skirtumus",
+					"instrumental": "skirtumais",
+					"locative": "skirtumuose",
+					"vocative": "skirtumai"
 				}
 			}
 		}

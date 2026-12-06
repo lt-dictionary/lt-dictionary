@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "siùsti",
 	"plain": "siusti",
+	"stressedForms": [
+		"siùsti"
+	],
+	"plainForms": [
+		"siusti",
+		"siuntu",
+		"siutau",
+		"siusdavau",
+		"siusiu",
+		"siusčiau",
+		"siunti",
+		"siutai",
+		"siusdavai",
+		"siusi",
+		"siustum",
+		"siustumei",
+		"siunta",
+		"siuto",
+		"siusdavo",
+		"sius",
+		"siustų",
+		"siuntame",
+		"siuntam",
+		"siutome",
+		"siutom",
+		"siusdavome",
+		"siusdavom",
+		"siusime",
+		"siusim",
+		"siustumėme",
+		"siustumėm",
+		"siustume",
+		"siuntate",
+		"siuntat",
+		"siutote",
+		"siutot",
+		"siusdavote",
+		"siusdavot",
+		"siusite",
+		"siusit",
+		"siustumėte",
+		"siustumėt",
+		"siusk",
+		"siuski",
+		"siuskime",
+		"siuskim",
+		"siuskite",
+		"siuskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "siùsk, siùski",
 					"secondPlural": "siùskite, siùskit",
 					"firstPlural": "siùskime, siùskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "siuntu",
+					"secondSingular": "siunti",
+					"thirdSingular": "siunta",
+					"firstPlural": "siuntame, siuntam",
+					"secondPlural": "siuntate, siuntat",
+					"thirdPlural": "siunta"
+				},
+				"past": {
+					"firstSingular": "siutau",
+					"secondSingular": "siutai",
+					"thirdSingular": "siuto",
+					"firstPlural": "siutome, siutom",
+					"secondPlural": "siutote, siutot",
+					"thirdPlural": "siuto"
+				},
+				"pastFrequent": {
+					"firstSingular": "siusdavau",
+					"secondSingular": "siusdavai",
+					"thirdSingular": "siusdavo",
+					"firstPlural": "siusdavome, siusdavom",
+					"secondPlural": "siusdavote, siusdavot",
+					"thirdPlural": "siusdavo"
+				},
+				"future": {
+					"firstSingular": "siusiu",
+					"secondSingular": "siusi",
+					"thirdSingular": "sius",
+					"firstPlural": "siusime, siusim",
+					"secondPlural": "siusite, siusit",
+					"thirdPlural": "sius"
+				},
+				"conditional": {
+					"firstSingular": "siusčiau",
+					"secondSingular": "siustum, siustumei",
+					"thirdSingular": "siustų",
+					"firstPlural": "siustumėme, siustumėm, siustume",
+					"secondPlural": "siustumėte, siustumėt",
+					"thirdPlural": "siustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "siusk, siuski",
+					"secondPlural": "siuskite, siuskit",
+					"firstPlural": "siuskime, siuskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kanòjininkas",
 	"plain": "kanojininkas",
+	"stressedForms": [
+		"kanòjininkas"
+	],
+	"plainForms": [
+		"kanojininkas",
+		"kanojininkai",
+		"kanojininko",
+		"kanojininkų",
+		"kanojininkui",
+		"kanojininkams",
+		"kanojininką",
+		"kanojininkus",
+		"kanojininku",
+		"kanojininkais",
+		"kanojininke",
+		"kanojininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kanòjininkais",
 					"locative": "kanòjininkuose",
 					"vocative": "kanòjininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kanojininkas",
+					"genitive": "kanojininko",
+					"dative": "kanojininkui",
+					"accusative": "kanojininką",
+					"instrumental": "kanojininku",
+					"locative": "kanojininke",
+					"vocative": "kanojininke"
+				},
+				"plural": {
+					"nominative": "kanojininkai",
+					"genitive": "kanojininkų",
+					"dative": "kanojininkams",
+					"accusative": "kanojininkus",
+					"instrumental": "kanojininkais",
+					"locative": "kanojininkuose",
+					"vocative": "kanojininkai"
 				}
 			}
 		}

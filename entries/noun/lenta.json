@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lentà",
 	"plain": "lenta",
+	"stressedForms": [
+		"lentà"
+	],
+	"plainForms": [
+		"lenta",
+		"lentos",
+		"lentų",
+		"lentai",
+		"lentoms",
+		"lentą",
+		"lentas",
+		"lentomis",
+		"lentoje",
+		"lentose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lentomìs",
 					"locative": "lentosè",
 					"vocative": "leñtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lenta",
+					"genitive": "lentos",
+					"dative": "lentai",
+					"accusative": "lentą",
+					"instrumental": "lenta",
+					"locative": "lentoje",
+					"vocative": "lenta"
+				},
+				"plural": {
+					"nominative": "lentos",
+					"genitive": "lentų",
+					"dative": "lentoms",
+					"accusative": "lentas",
+					"instrumental": "lentomis",
+					"locative": "lentose",
+					"vocative": "lentos"
 				}
 			}
 		}

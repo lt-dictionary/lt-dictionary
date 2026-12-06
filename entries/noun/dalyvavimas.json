@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dalyvãvimas",
 	"plain": "dalyvavimas",
+	"stressedForms": [
+		"dalyvãvimas"
+	],
+	"plainForms": [
+		"dalyvavimas",
+		"dalyvavimai",
+		"dalyvavimo",
+		"dalyvavimų",
+		"dalyvavimui",
+		"dalyvavimams",
+		"dalyvavimą",
+		"dalyvavimus",
+		"dalyvavimu",
+		"dalyvavimais",
+		"dalyvavime",
+		"dalyvavimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dalyvãvimais",
 					"locative": "dalyvãvimuose",
 					"vocative": "dalyvãvimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dalyvavimas",
+					"genitive": "dalyvavimo",
+					"dative": "dalyvavimui",
+					"accusative": "dalyvavimą",
+					"instrumental": "dalyvavimu",
+					"locative": "dalyvavime",
+					"vocative": "dalyvavime"
+				},
+				"plural": {
+					"nominative": "dalyvavimai",
+					"genitive": "dalyvavimų",
+					"dative": "dalyvavimams",
+					"accusative": "dalyvavimus",
+					"instrumental": "dalyvavimais",
+					"locative": "dalyvavimuose",
+					"vocative": "dalyvavimai"
 				}
 			}
 		}

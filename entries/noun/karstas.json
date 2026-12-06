@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kar̃stas",
 	"plain": "karstas",
+	"stressedForms": [
+		"kar̃stas"
+	],
+	"plainForms": [
+		"karstas",
+		"karstai",
+		"karsto",
+		"karstų",
+		"karstui",
+		"karstams",
+		"karstą",
+		"karstus",
+		"karstu",
+		"karstais",
+		"karste",
+		"karstuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "karstaĩs",
 					"locative": "karstuosè",
 					"vocative": "karstaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karstas",
+					"genitive": "karsto",
+					"dative": "karstui",
+					"accusative": "karstą",
+					"instrumental": "karstu",
+					"locative": "karste",
+					"vocative": "karste"
+				},
+				"plural": {
+					"nominative": "karstai",
+					"genitive": "karstų",
+					"dative": "karstams",
+					"accusative": "karstus",
+					"instrumental": "karstais",
+					"locative": "karstuose",
+					"vocative": "karstai"
 				}
 			}
 		}

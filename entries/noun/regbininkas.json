@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "règbininkas",
 	"plain": "regbininkas",
+	"stressedForms": [
+		"règbininkas"
+	],
+	"plainForms": [
+		"regbininkas",
+		"regbininkai",
+		"regbininko",
+		"regbininkų",
+		"regbininkui",
+		"regbininkams",
+		"regbininką",
+		"regbininkus",
+		"regbininku",
+		"regbininkais",
+		"regbininke",
+		"regbininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "règbininkais",
 					"locative": "règbininkuose",
 					"vocative": "règbininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "regbininkas",
+					"genitive": "regbininko",
+					"dative": "regbininkui",
+					"accusative": "regbininką",
+					"instrumental": "regbininku",
+					"locative": "regbininke",
+					"vocative": "regbininke"
+				},
+				"plural": {
+					"nominative": "regbininkai",
+					"genitive": "regbininkų",
+					"dative": "regbininkams",
+					"accusative": "regbininkus",
+					"instrumental": "regbininkais",
+					"locative": "regbininkuose",
+					"vocative": "regbininkai"
 				}
 			}
 		}

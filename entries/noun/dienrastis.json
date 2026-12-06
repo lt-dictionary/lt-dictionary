@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "diẽnraštis",
 	"plain": "dienraštis",
+	"stressedForms": [
+		"diẽnraštis"
+	],
+	"plainForms": [
+		"dienraštis",
+		"dienraščiai",
+		"dienraščio",
+		"dienraščių",
+		"dienraščiui",
+		"dienraščiams",
+		"dienraštį",
+		"dienraščius",
+		"dienraščiu",
+		"dienraščiais",
+		"dienraštyje",
+		"dienraščiuose",
+		"dienrašti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "diẽnraščiais",
 					"locative": "diẽnraščiuose",
 					"vocative": "diẽnraščiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dienraštis",
+					"genitive": "dienraščio",
+					"dative": "dienraščiui",
+					"accusative": "dienraštį",
+					"instrumental": "dienraščiu",
+					"locative": "dienraštyje",
+					"vocative": "dienrašti"
+				},
+				"plural": {
+					"nominative": "dienraščiai",
+					"genitive": "dienraščių",
+					"dative": "dienraščiams",
+					"accusative": "dienraščius",
+					"instrumental": "dienraščiais",
+					"locative": "dienraščiuose",
+					"vocative": "dienraščiai"
 				}
 			}
 		}

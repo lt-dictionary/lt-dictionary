@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "keñkti",
 	"plain": "kenkti",
+	"stressedForms": [
+		"keñkti"
+	],
+	"plainForms": [
+		"kenkti",
+		"kenkiu",
+		"kenkiau",
+		"kenkdavau",
+		"kenksiu",
+		"kenkčiau",
+		"kenki",
+		"kenkei",
+		"kenkdavai",
+		"kenksi",
+		"kenktum",
+		"kenktumei",
+		"kenkia",
+		"kenkė",
+		"kenkdavo",
+		"kenks",
+		"kenktų",
+		"kenkiame",
+		"kenkiam",
+		"kenkėme",
+		"kenkėm",
+		"kenkdavome",
+		"kenkdavom",
+		"kenksime",
+		"kenksim",
+		"kenktumėme",
+		"kenktumėm",
+		"kenktume",
+		"kenkiate",
+		"kenkiat",
+		"kenkėte",
+		"kenkėt",
+		"kenkdavote",
+		"kenkdavot",
+		"kenksite",
+		"kenksit",
+		"kenktumėte",
+		"kenktumėt",
+		"kenk",
+		"kenkime",
+		"kenkim",
+		"kenkite",
+		"kenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "keñk, keñki",
 					"secondPlural": "keñkite, keñkit",
 					"firstPlural": "keñkime, keñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kenkiu",
+					"secondSingular": "kenki",
+					"thirdSingular": "kenkia",
+					"firstPlural": "kenkiame, kenkiam",
+					"secondPlural": "kenkiate, kenkiat",
+					"thirdPlural": "kenkia"
+				},
+				"past": {
+					"firstSingular": "kenkiau",
+					"secondSingular": "kenkei",
+					"thirdSingular": "kenkė",
+					"firstPlural": "kenkėme, kenkėm",
+					"secondPlural": "kenkėte, kenkėt",
+					"thirdPlural": "kenkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kenkdavau",
+					"secondSingular": "kenkdavai",
+					"thirdSingular": "kenkdavo",
+					"firstPlural": "kenkdavome, kenkdavom",
+					"secondPlural": "kenkdavote, kenkdavot",
+					"thirdPlural": "kenkdavo"
+				},
+				"future": {
+					"firstSingular": "kenksiu",
+					"secondSingular": "kenksi",
+					"thirdSingular": "kenks",
+					"firstPlural": "kenksime, kenksim",
+					"secondPlural": "kenksite, kenksit",
+					"thirdPlural": "kenks"
+				},
+				"conditional": {
+					"firstSingular": "kenkčiau",
+					"secondSingular": "kenktum, kenktumei",
+					"thirdSingular": "kenktų",
+					"firstPlural": "kenktumėme, kenktumėm, kenktume",
+					"secondPlural": "kenktumėte, kenktumėt",
+					"thirdPlural": "kenktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kenk, kenki",
+					"secondPlural": "kenkite, kenkit",
+					"firstPlural": "kenkime, kenkim"
 				}
 			}
 		}

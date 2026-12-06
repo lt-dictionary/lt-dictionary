@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "seismològija",
 	"plain": "seismologija",
+	"stressedForms": [
+		"seismològija"
+	],
+	"plainForms": [
+		"seismologija",
+		"seismologijos",
+		"seismologijų",
+		"seismologijai",
+		"seismologijoms",
+		"seismologiją",
+		"seismologijas",
+		"seismologijomis",
+		"seismologijoje",
+		"seismologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "seismològijomis",
 					"locative": "seismològijose",
 					"vocative": "seismològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "seismologija",
+					"genitive": "seismologijos",
+					"dative": "seismologijai",
+					"accusative": "seismologiją",
+					"instrumental": "seismologija",
+					"locative": "seismologijoje",
+					"vocative": "seismologija"
+				},
+				"plural": {
+					"nominative": "seismologijos",
+					"genitive": "seismologijų",
+					"dative": "seismologijoms",
+					"accusative": "seismologijas",
+					"instrumental": "seismologijomis",
+					"locative": "seismologijose",
+					"vocative": "seismologijos"
 				}
 			}
 		}

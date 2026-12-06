@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šìlas",
 	"plain": "šilas",
+	"stressedForms": [
+		"šìlas"
+	],
+	"plainForms": [
+		"šilas",
+		"šilai",
+		"šilo",
+		"šilų",
+		"šilui",
+		"šilams",
+		"šilą",
+		"šilus",
+		"šilu",
+		"šilais",
+		"šile",
+		"šiluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šìlais",
 					"locative": "šìluose",
 					"vocative": "šìlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šilas",
+					"genitive": "šilo",
+					"dative": "šilui",
+					"accusative": "šilą",
+					"instrumental": "šilu",
+					"locative": "šile",
+					"vocative": "šile"
+				},
+				"plural": {
+					"nominative": "šilai",
+					"genitive": "šilų",
+					"dative": "šilams",
+					"accusative": "šilus",
+					"instrumental": "šilais",
+					"locative": "šiluose",
+					"vocative": "šilai"
 				}
 			}
 		}

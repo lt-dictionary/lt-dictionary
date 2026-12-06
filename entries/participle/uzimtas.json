@@ -4,6 +4,52 @@
 	"pos": "participle",
 	"baseForm": "ùžimtas",
 	"plain": "užimtas",
+	"stressedForms": [
+		"ùžimtas"
+	],
+	"plainForms": [
+		"užimtas",
+		"užimti",
+		"užimta",
+		"užimtos",
+		"užimto",
+		"užimtų",
+		"užimtam",
+		"užimtiems",
+		"užimtai",
+		"užimtoms",
+		"užimtą",
+		"užimtus",
+		"užimtu",
+		"užimtais",
+		"užimtomis",
+		"užimtame",
+		"užimtuose",
+		"užimtoje",
+		"užimtose",
+		"užimtasis",
+		"užimtieji",
+		"užimtoji",
+		"užimtosios",
+		"užimtojo",
+		"užimtųjų",
+		"užimtajam",
+		"užimtiesiems",
+		"užimtajai",
+		"užimtosioms",
+		"užimtąjį",
+		"užimtuosius",
+		"užimtąją",
+		"užimtąsias",
+		"užimtuoju",
+		"užimtaisiais",
+		"užimtąja",
+		"užimtosiomis",
+		"užimtajame",
+		"užimtuosiuose",
+		"užimtojoje",
+		"užimtosiose"
+	],
 	"facts": [
 		{
 			"key": "past-passive"
@@ -125,6 +171,122 @@
 					"instrumental": "užimtõsiomis",
 					"locative": "užimtõsiose",
 					"vocative": "ùžimtosios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "užimtas",
+					"genitive": "užimto",
+					"dative": "užimtam",
+					"accusative": "užimtą",
+					"instrumental": "užimtu",
+					"locative": "užimtame",
+					"vocative": "užimtas"
+				},
+				"masculine.plural": {
+					"nominative": "užimti",
+					"genitive": "užimtų",
+					"dative": "užimtiems",
+					"accusative": "užimtus",
+					"instrumental": "užimtais",
+					"locative": "užimtuose",
+					"vocative": "užimti"
+				},
+				"feminine.singular": {
+					"nominative": "užimta",
+					"genitive": "užimtos",
+					"dative": "užimtai",
+					"accusative": "užimtą",
+					"instrumental": "užimta",
+					"locative": "užimtoje",
+					"vocative": "užimta"
+				},
+				"feminine.plural": {
+					"nominative": "užimtos",
+					"genitive": "užimtų",
+					"dative": "užimtoms",
+					"accusative": "užimtas",
+					"instrumental": "užimtomis",
+					"locative": "užimtose",
+					"vocative": "užimtos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "užimtasis",
+					"genitive": "užimtojo",
+					"dative": "užimtajam",
+					"accusative": "užimtąjį",
+					"instrumental": "užimtuoju",
+					"locative": "užimtajame",
+					"vocative": "užimtasis"
+				},
+				"masculine.plural": {
+					"nominative": "užimtieji",
+					"genitive": "užimtųjų",
+					"dative": "užimtiesiems",
+					"accusative": "užimtuosius",
+					"instrumental": "užimtaisiais",
+					"locative": "užimtuosiuose",
+					"vocative": "užimtieji"
+				},
+				"feminine.singular": {
+					"nominative": "užimtoji",
+					"genitive": "užimtosios",
+					"dative": "užimtajai",
+					"accusative": "užimtąją",
+					"instrumental": "užimtąja",
+					"locative": "užimtojoje",
+					"vocative": "užimtoji"
+				},
+				"feminine.plural": {
+					"nominative": "užimtosios",
+					"genitive": "užimtųjų",
+					"dative": "užimtosioms",
+					"accusative": "užimtąsias",
+					"instrumental": "užimtosiomis",
+					"locative": "užimtosiose",
+					"vocative": "užimtosios"
 				}
 			}
 		}

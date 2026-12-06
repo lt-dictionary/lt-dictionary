@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sienà",
 	"plain": "siena",
+	"stressedForms": [
+		"sienà"
+	],
+	"plainForms": [
+		"siena",
+		"sienos",
+		"sienų",
+		"sienai",
+		"sienoms",
+		"sieną",
+		"sienas",
+		"sienomis",
+		"sienoje",
+		"sienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sienomìs",
 					"locative": "sienosè",
 					"vocative": "siẽnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "siena",
+					"genitive": "sienos",
+					"dative": "sienai",
+					"accusative": "sieną",
+					"instrumental": "siena",
+					"locative": "sienoje",
+					"vocative": "siena"
+				},
+				"plural": {
+					"nominative": "sienos",
+					"genitive": "sienų",
+					"dative": "sienoms",
+					"accusative": "sienas",
+					"instrumental": "sienomis",
+					"locative": "sienose",
+					"vocative": "sienos"
 				}
 			}
 		}

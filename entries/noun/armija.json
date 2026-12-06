@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ármija",
 	"plain": "armija",
+	"stressedForms": [
+		"ármija"
+	],
+	"plainForms": [
+		"armija",
+		"armijos",
+		"armijų",
+		"armijai",
+		"armijoms",
+		"armiją",
+		"armijas",
+		"armijomis",
+		"armijoje",
+		"armijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ármijomis",
 					"locative": "ármijose",
 					"vocative": "ármijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "armija",
+					"genitive": "armijos",
+					"dative": "armijai",
+					"accusative": "armiją",
+					"instrumental": "armija",
+					"locative": "armijoje",
+					"vocative": "armija"
+				},
+				"plural": {
+					"nominative": "armijos",
+					"genitive": "armijų",
+					"dative": "armijoms",
+					"accusative": "armijas",
+					"instrumental": "armijomis",
+					"locative": "armijose",
+					"vocative": "armijos"
 				}
 			}
 		}

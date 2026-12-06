@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "administrãcija",
 	"plain": "administracija",
+	"stressedForms": [
+		"administrãcija"
+	],
+	"plainForms": [
+		"administracija",
+		"administracijos",
+		"administracijų",
+		"administracijai",
+		"administracijoms",
+		"administraciją",
+		"administracijas",
+		"administracijomis",
+		"administracijoje",
+		"administracijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "administrãcijomis",
 					"locative": "administrãcijose",
 					"vocative": "administrãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "administracija",
+					"genitive": "administracijos",
+					"dative": "administracijai",
+					"accusative": "administraciją",
+					"instrumental": "administracija",
+					"locative": "administracijoje",
+					"vocative": "administracija"
+				},
+				"plural": {
+					"nominative": "administracijos",
+					"genitive": "administracijų",
+					"dative": "administracijoms",
+					"accusative": "administracijas",
+					"instrumental": "administracijomis",
+					"locative": "administracijose",
+					"vocative": "administracijos"
 				}
 			}
 		}

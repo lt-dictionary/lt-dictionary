@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "genitỹvas",
 	"plain": "genityvas",
+	"stressedForms": [
+		"genitỹvas"
+	],
+	"plainForms": [
+		"genityvas",
+		"genityvai",
+		"genityvo",
+		"genityvų",
+		"genityvui",
+		"genityvams",
+		"genityvą",
+		"genityvus",
+		"genityvu",
+		"genityvais",
+		"genityve",
+		"genityvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "genitỹvais",
 					"locative": "genitỹvuose",
 					"vocative": "genitỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "genityvas",
+					"genitive": "genityvo",
+					"dative": "genityvui",
+					"accusative": "genityvą",
+					"instrumental": "genityvu",
+					"locative": "genityve",
+					"vocative": "genityve"
+				},
+				"plural": {
+					"nominative": "genityvai",
+					"genitive": "genityvų",
+					"dative": "genityvams",
+					"accusative": "genityvus",
+					"instrumental": "genityvais",
+					"locative": "genityvuose",
+					"vocative": "genityvai"
 				}
 			}
 		}

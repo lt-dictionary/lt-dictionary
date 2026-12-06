@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žéntas",
 	"plain": "žentas",
+	"stressedForms": [
+		"žéntas"
+	],
+	"plainForms": [
+		"žentas",
+		"žentai",
+		"žento",
+		"žentų",
+		"žentui",
+		"žentams",
+		"žentą",
+		"žentus",
+		"žentu",
+		"žentais",
+		"žente",
+		"žentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žéntais",
 					"locative": "žéntuose",
 					"vocative": "žéntai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žentas",
+					"genitive": "žento",
+					"dative": "žentui",
+					"accusative": "žentą",
+					"instrumental": "žentu",
+					"locative": "žente",
+					"vocative": "žente"
+				},
+				"plural": {
+					"nominative": "žentai",
+					"genitive": "žentų",
+					"dative": "žentams",
+					"accusative": "žentus",
+					"instrumental": "žentais",
+					"locative": "žentuose",
+					"vocative": "žentai"
 				}
 			}
 		}

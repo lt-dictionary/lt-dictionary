@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "piliõrius",
 	"plain": "piliorius",
+	"stressedForms": [
+		"piliõrius"
+	],
+	"plainForms": [
+		"piliorius",
+		"pilioriai",
+		"pilioriaus",
+		"piliorių",
+		"pilioriui",
+		"pilioriams",
+		"pilioriumi",
+		"pilioriais",
+		"pilioriuje",
+		"pilioriuose",
+		"pilioriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "piliõriais",
 					"locative": "piliõriuose",
 					"vocative": "piliõriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piliorius",
+					"genitive": "pilioriaus",
+					"dative": "pilioriui",
+					"accusative": "piliorių",
+					"instrumental": "pilioriumi",
+					"locative": "pilioriuje",
+					"vocative": "pilioriau"
+				},
+				"plural": {
+					"nominative": "pilioriai",
+					"genitive": "piliorių",
+					"dative": "pilioriams",
+					"accusative": "piliorius",
+					"instrumental": "pilioriais",
+					"locative": "pilioriuose",
+					"vocative": "pilioriai"
 				}
 			}
 		}

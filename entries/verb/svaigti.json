@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "svaĩgti",
 	"plain": "svaigti",
+	"stressedForms": [
+		"svaĩgti"
+	],
+	"plainForms": [
+		"svaigti",
+		"svaigstu",
+		"svaigau",
+		"svaigdavau",
+		"svaigsiu",
+		"svaigčiau",
+		"svaigsti",
+		"svaigai",
+		"svaigdavai",
+		"svaigsi",
+		"svaigtum",
+		"svaigtumei",
+		"svaigsta",
+		"svaigo",
+		"svaigdavo",
+		"svaigs",
+		"svaigtų",
+		"svaigstame",
+		"svaigstam",
+		"svaigome",
+		"svaigom",
+		"svaigdavome",
+		"svaigdavom",
+		"svaigsime",
+		"svaigsim",
+		"svaigtumėme",
+		"svaigtumėm",
+		"svaigtume",
+		"svaigstate",
+		"svaigstat",
+		"svaigote",
+		"svaigot",
+		"svaigdavote",
+		"svaigdavot",
+		"svaigsite",
+		"svaigsit",
+		"svaigtumėte",
+		"svaigtumėt",
+		"svaik",
+		"svaiki",
+		"svaikime",
+		"svaikim",
+		"svaikite",
+		"svaikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "svaĩk, svaĩki",
 					"secondPlural": "svaĩkite, svaĩkit",
 					"firstPlural": "svaĩkime, svaĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svaigstu",
+					"secondSingular": "svaigsti",
+					"thirdSingular": "svaigsta",
+					"firstPlural": "svaigstame, svaigstam",
+					"secondPlural": "svaigstate, svaigstat",
+					"thirdPlural": "svaigsta"
+				},
+				"past": {
+					"firstSingular": "svaigau",
+					"secondSingular": "svaigai",
+					"thirdSingular": "svaigo",
+					"firstPlural": "svaigome, svaigom",
+					"secondPlural": "svaigote, svaigot",
+					"thirdPlural": "svaigo"
+				},
+				"pastFrequent": {
+					"firstSingular": "svaigdavau",
+					"secondSingular": "svaigdavai",
+					"thirdSingular": "svaigdavo",
+					"firstPlural": "svaigdavome, svaigdavom",
+					"secondPlural": "svaigdavote, svaigdavot",
+					"thirdPlural": "svaigdavo"
+				},
+				"future": {
+					"firstSingular": "svaigsiu",
+					"secondSingular": "svaigsi",
+					"thirdSingular": "svaigs",
+					"firstPlural": "svaigsime, svaigsim",
+					"secondPlural": "svaigsite, svaigsit",
+					"thirdPlural": "svaigs"
+				},
+				"conditional": {
+					"firstSingular": "svaigčiau",
+					"secondSingular": "svaigtum, svaigtumei",
+					"thirdSingular": "svaigtų",
+					"firstPlural": "svaigtumėme, svaigtumėm, svaigtume",
+					"secondPlural": "svaigtumėte, svaigtumėt",
+					"thirdPlural": "svaigtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svaik, svaiki",
+					"secondPlural": "svaikite, svaikit",
+					"firstPlural": "svaikime, svaikim"
 				}
 			}
 		}

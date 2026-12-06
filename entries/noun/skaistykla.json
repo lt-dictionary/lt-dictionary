@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "skaistyklà",
 	"plain": "skaistykla",
+	"stressedForms": [
+		"skaistyklà"
+	],
+	"plainForms": [
+		"skaistykla",
+		"skaistyklos",
+		"skaistyklų",
+		"skaistyklai",
+		"skaistykloms",
+		"skaistyklą",
+		"skaistyklas",
+		"skaistyklomis",
+		"skaistykloje",
+		"skaistyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "skaistỹklomis",
 					"locative": "skaistỹklose",
 					"vocative": "skaistỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skaistykla",
+					"genitive": "skaistyklos",
+					"dative": "skaistyklai",
+					"accusative": "skaistyklą",
+					"instrumental": "skaistykla",
+					"locative": "skaistykloje",
+					"vocative": "skaistykla"
+				},
+				"plural": {
+					"nominative": "skaistyklos",
+					"genitive": "skaistyklų",
+					"dative": "skaistykloms",
+					"accusative": "skaistyklas",
+					"instrumental": "skaistyklomis",
+					"locative": "skaistyklose",
+					"vocative": "skaistyklos"
 				}
 			}
 		}

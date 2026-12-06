@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šaũksmininkas",
 	"plain": "šauksmininkas",
+	"stressedForms": [
+		"šaũksmininkas"
+	],
+	"plainForms": [
+		"šauksmininkas",
+		"šauksmininkai",
+		"šauksmininko",
+		"šauksmininkų",
+		"šauksmininkui",
+		"šauksmininkams",
+		"šauksmininką",
+		"šauksmininkus",
+		"šauksmininku",
+		"šauksmininkais",
+		"šauksmininke",
+		"šauksmininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šaũksmininkais",
 					"locative": "šaũksmininkuose",
 					"vocative": "šaũksmininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šauksmininkas",
+					"genitive": "šauksmininko",
+					"dative": "šauksmininkui",
+					"accusative": "šauksmininką",
+					"instrumental": "šauksmininku",
+					"locative": "šauksmininke",
+					"vocative": "šauksmininke"
+				},
+				"plural": {
+					"nominative": "šauksmininkai",
+					"genitive": "šauksmininkų",
+					"dative": "šauksmininkams",
+					"accusative": "šauksmininkus",
+					"instrumental": "šauksmininkais",
+					"locative": "šauksmininkuose",
+					"vocative": "šauksmininkai"
 				}
 			}
 		}

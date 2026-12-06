@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kirpyklà",
 	"plain": "kirpykla",
+	"stressedForms": [
+		"kirpyklà"
+	],
+	"plainForms": [
+		"kirpykla",
+		"kirpyklos",
+		"kirpyklų",
+		"kirpyklai",
+		"kirpykloms",
+		"kirpyklą",
+		"kirpyklas",
+		"kirpyklomis",
+		"kirpykloje",
+		"kirpyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kirpỹklomis",
 					"locative": "kirpỹklose",
 					"vocative": "kirpỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kirpykla",
+					"genitive": "kirpyklos",
+					"dative": "kirpyklai",
+					"accusative": "kirpyklą",
+					"instrumental": "kirpykla",
+					"locative": "kirpykloje",
+					"vocative": "kirpykla"
+				},
+				"plural": {
+					"nominative": "kirpyklos",
+					"genitive": "kirpyklų",
+					"dative": "kirpykloms",
+					"accusative": "kirpyklas",
+					"instrumental": "kirpyklomis",
+					"locative": "kirpyklose",
+					"vocative": "kirpyklos"
 				}
 			}
 		}

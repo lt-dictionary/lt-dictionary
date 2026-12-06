@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "giñklas",
 	"plain": "ginklas",
+	"stressedForms": [
+		"giñklas"
+	],
+	"plainForms": [
+		"ginklas",
+		"ginklai",
+		"ginklo",
+		"ginklų",
+		"ginklui",
+		"ginklams",
+		"ginklą",
+		"ginklus",
+		"ginklu",
+		"ginklais",
+		"ginkle",
+		"ginkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "giñklais",
 					"locative": "giñkluose",
 					"vocative": "giñklai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ginklas",
+					"genitive": "ginklo",
+					"dative": "ginklui",
+					"accusative": "ginklą",
+					"instrumental": "ginklu",
+					"locative": "ginkle",
+					"vocative": "ginkle"
+				},
+				"plural": {
+					"nominative": "ginklai",
+					"genitive": "ginklų",
+					"dative": "ginklams",
+					"accusative": "ginklus",
+					"instrumental": "ginklais",
+					"locative": "ginkluose",
+					"vocative": "ginklai"
 				}
 			}
 		}

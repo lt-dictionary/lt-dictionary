@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ligà",
 	"plain": "liga",
+	"stressedForms": [
+		"ligà"
+	],
+	"plainForms": [
+		"liga",
+		"ligos",
+		"ligų",
+		"ligai",
+		"ligoms",
+		"ligą",
+		"ligas",
+		"ligomis",
+		"ligoje",
+		"ligose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ligomìs",
 					"locative": "ligosè",
 					"vocative": "lìgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liga",
+					"genitive": "ligos",
+					"dative": "ligai",
+					"accusative": "ligą",
+					"instrumental": "liga",
+					"locative": "ligoje",
+					"vocative": "liga"
+				},
+				"plural": {
+					"nominative": "ligos",
+					"genitive": "ligų",
+					"dative": "ligoms",
+					"accusative": "ligas",
+					"instrumental": "ligomis",
+					"locative": "ligose",
+					"vocative": "ligos"
 				}
 			}
 		}

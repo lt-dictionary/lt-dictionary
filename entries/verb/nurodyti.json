@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nuródyti",
 	"plain": "nurodyti",
+	"stressedForms": [
+		"nuródyti"
+	],
+	"plainForms": [
+		"nurodyti",
+		"nurodau",
+		"nurodžiau",
+		"nurodydavau",
+		"nurodysiu",
+		"nurodyčiau",
+		"nurodai",
+		"nurodei",
+		"nurodydavai",
+		"nurodysi",
+		"nurodytum",
+		"nurodytumei",
+		"nurodo",
+		"nurodė",
+		"nurodydavo",
+		"nurodys",
+		"nurodytų",
+		"nurodome",
+		"nurodom",
+		"nurodėme",
+		"nurodėm",
+		"nurodydavome",
+		"nurodydavom",
+		"nurodysime",
+		"nurodysim",
+		"nurodytumėme",
+		"nurodytumėm",
+		"nurodytume",
+		"nurodote",
+		"nurodot",
+		"nurodėte",
+		"nurodėt",
+		"nurodydavote",
+		"nurodydavot",
+		"nurodysite",
+		"nurodysit",
+		"nurodytumėte",
+		"nurodytumėt",
+		"nurodyk",
+		"nurodyki",
+		"nurodykime",
+		"nurodykim",
+		"nurodykite",
+		"nurodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nuródyk, nuródyki",
 					"secondPlural": "nuródykite, nuródykit",
 					"firstPlural": "nuródykime, nuródykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nurodau",
+					"secondSingular": "nurodai",
+					"thirdSingular": "nurodo",
+					"firstPlural": "nurodome, nurodom",
+					"secondPlural": "nurodote, nurodot",
+					"thirdPlural": "nurodo"
+				},
+				"past": {
+					"firstSingular": "nurodžiau",
+					"secondSingular": "nurodei",
+					"thirdSingular": "nurodė",
+					"firstPlural": "nurodėme, nurodėm",
+					"secondPlural": "nurodėte, nurodėt",
+					"thirdPlural": "nurodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nurodydavau",
+					"secondSingular": "nurodydavai",
+					"thirdSingular": "nurodydavo",
+					"firstPlural": "nurodydavome, nurodydavom",
+					"secondPlural": "nurodydavote, nurodydavot",
+					"thirdPlural": "nurodydavo"
+				},
+				"future": {
+					"firstSingular": "nurodysiu",
+					"secondSingular": "nurodysi",
+					"thirdSingular": "nurodys",
+					"firstPlural": "nurodysime, nurodysim",
+					"secondPlural": "nurodysite, nurodysit",
+					"thirdPlural": "nurodys"
+				},
+				"conditional": {
+					"firstSingular": "nurodyčiau",
+					"secondSingular": "nurodytum, nurodytumei",
+					"thirdSingular": "nurodytų",
+					"firstPlural": "nurodytumėme, nurodytumėm, nurodytume",
+					"secondPlural": "nurodytumėte, nurodytumėt",
+					"thirdPlural": "nurodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nurodyk, nurodyki",
+					"secondPlural": "nurodykite, nurodykit",
+					"firstPlural": "nurodykime, nurodykim"
 				}
 			}
 		}

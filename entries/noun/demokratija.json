@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "demokrãtija",
 	"plain": "demokratija",
+	"stressedForms": [
+		"demokrãtija"
+	],
+	"plainForms": [
+		"demokratija",
+		"demokratijos",
+		"demokratijų",
+		"demokratijai",
+		"demokratijoms",
+		"demokratiją",
+		"demokratijas",
+		"demokratijomis",
+		"demokratijoje",
+		"demokratijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "demokrãtijomis",
 					"locative": "demokrãtijose",
 					"vocative": "demokrãtijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "demokratija",
+					"genitive": "demokratijos",
+					"dative": "demokratijai",
+					"accusative": "demokratiją",
+					"instrumental": "demokratija",
+					"locative": "demokratijoje",
+					"vocative": "demokratija"
+				},
+				"plural": {
+					"nominative": "demokratijos",
+					"genitive": "demokratijų",
+					"dative": "demokratijoms",
+					"accusative": "demokratijas",
+					"instrumental": "demokratijomis",
+					"locative": "demokratijose",
+					"vocative": "demokratijos"
 				}
 			}
 		}

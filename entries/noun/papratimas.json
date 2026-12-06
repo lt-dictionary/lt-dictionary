@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "papratìmas",
 	"plain": "papratimas",
+	"stressedForms": [
+		"papratìmas"
+	],
+	"plainForms": [
+		"papratimas",
+		"papratimai",
+		"papratimo",
+		"papratimų",
+		"papratimui",
+		"papratimams",
+		"papratimą",
+		"papratimus",
+		"papratimu",
+		"papratimais",
+		"papratime",
+		"papratimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "papratìmais",
 					"locative": "papratìmuose",
 					"vocative": "papratìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "papratimas",
+					"genitive": "papratimo",
+					"dative": "papratimui",
+					"accusative": "papratimą",
+					"instrumental": "papratimu",
+					"locative": "papratime",
+					"vocative": "papratime"
+				},
+				"plural": {
+					"nominative": "papratimai",
+					"genitive": "papratimų",
+					"dative": "papratimams",
+					"accusative": "papratimus",
+					"instrumental": "papratimais",
+					"locative": "papratimuose",
+					"vocative": "papratimai"
 				}
 			}
 		}

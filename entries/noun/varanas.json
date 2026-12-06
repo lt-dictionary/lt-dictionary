@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "varãnas",
 	"plain": "varanas",
+	"stressedForms": [
+		"varãnas"
+	],
+	"plainForms": [
+		"varanas",
+		"varanai",
+		"varano",
+		"varanų",
+		"varanui",
+		"varanams",
+		"varaną",
+		"varanus",
+		"varanu",
+		"varanais",
+		"varane",
+		"varanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "varãnais",
 					"locative": "varãnuose",
 					"vocative": "varãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varanas",
+					"genitive": "varano",
+					"dative": "varanui",
+					"accusative": "varaną",
+					"instrumental": "varanu",
+					"locative": "varane",
+					"vocative": "varane"
+				},
+				"plural": {
+					"nominative": "varanai",
+					"genitive": "varanų",
+					"dative": "varanams",
+					"accusative": "varanus",
+					"instrumental": "varanais",
+					"locative": "varanuose",
+					"vocative": "varanai"
 				}
 			}
 		}

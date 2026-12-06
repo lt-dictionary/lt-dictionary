@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "príežiūra",
 	"plain": "priežiūra",
+	"stressedForms": [
+		"príežiūra"
+	],
+	"plainForms": [
+		"priežiūra",
+		"priežiūros",
+		"priežiūrų",
+		"priežiūrai",
+		"priežiūroms",
+		"priežiūrą",
+		"priežiūras",
+		"priežiūromis",
+		"priežiūroje",
+		"priežiūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "príežiūromis",
 					"locative": "príežiūrose",
 					"vocative": "príežiūros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priežiūra",
+					"genitive": "priežiūros",
+					"dative": "priežiūrai",
+					"accusative": "priežiūrą",
+					"instrumental": "priežiūra",
+					"locative": "priežiūroje",
+					"vocative": "priežiūra"
+				},
+				"plural": {
+					"nominative": "priežiūros",
+					"genitive": "priežiūrų",
+					"dative": "priežiūroms",
+					"accusative": "priežiūras",
+					"instrumental": "priežiūromis",
+					"locative": "priežiūrose",
+					"vocative": "priežiūros"
 				}
 			}
 		}

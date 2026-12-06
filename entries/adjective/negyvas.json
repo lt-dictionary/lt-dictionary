@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "negývas",
 	"plain": "negyvas",
+	"stressedForms": [
+		"negývas"
+	],
+	"plainForms": [
+		"negyvas",
+		"negyvi",
+		"negyva",
+		"negyvos",
+		"negyvo",
+		"negyvų",
+		"negyvam",
+		"negyviems",
+		"negyvai",
+		"negyvoms",
+		"negyvą",
+		"negyvus",
+		"negyvu",
+		"negyvais",
+		"negyvomis",
+		"negyvame",
+		"negyvuose",
+		"negyvoje",
+		"negyvose",
+		"negyvasis",
+		"negyvieji",
+		"negyvoji",
+		"negyvosios",
+		"negyvojo",
+		"negyvųjų",
+		"negyvajam",
+		"negyviesiems",
+		"negyvajai",
+		"negyvosioms",
+		"negyvąjį",
+		"negyvuosius",
+		"negyvąją",
+		"negyvąsias",
+		"negyvuoju",
+		"negyvaisiais",
+		"negyvąja",
+		"negyvosiomis",
+		"negyvajame",
+		"negyvuosiuose",
+		"negyvojoje",
+		"negyvosiose",
+		"negyvesnis",
+		"negyvesni",
+		"negyvesnė",
+		"negyvesnės",
+		"negyvesnio",
+		"negyvesnių",
+		"negyvesniam",
+		"negyvesniems",
+		"negyvesnei",
+		"negyvesnėms",
+		"negyvesnį",
+		"negyvesnius",
+		"negyvesnę",
+		"negyvesnes",
+		"negyvesniu",
+		"negyvesniais",
+		"negyvesne",
+		"negyvesnėmis",
+		"negyvesniame",
+		"negyvesniuose",
+		"negyvesnėje",
+		"negyvesnėse",
+		"negyviausias",
+		"negyviausi",
+		"negyviausia",
+		"negyviausios",
+		"negyviausio",
+		"negyviausių",
+		"negyviausiam",
+		"negyviausiems",
+		"negyviausiai",
+		"negyviausioms",
+		"negyviausią",
+		"negyviausius",
+		"negyviausiu",
+		"negyviausiais",
+		"negyviausiomis",
+		"negyviausiame",
+		"negyviausiuose",
+		"negyviausioje",
+		"negyviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "negyviáusiomis",
 					"locative": "negyviáusiose",
 					"vocative": "negyviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "negyvas",
+					"genitive": "negyvo",
+					"dative": "negyvam",
+					"accusative": "negyvą",
+					"instrumental": "negyvu",
+					"locative": "negyvame",
+					"vocative": "negyvas"
+				},
+				"masculine.plural": {
+					"nominative": "negyvi",
+					"genitive": "negyvų",
+					"dative": "negyviems",
+					"accusative": "negyvus",
+					"instrumental": "negyvais",
+					"locative": "negyvuose",
+					"vocative": "negyvi"
+				},
+				"feminine.singular": {
+					"nominative": "negyva",
+					"genitive": "negyvos",
+					"dative": "negyvai",
+					"accusative": "negyvą",
+					"instrumental": "negyva",
+					"locative": "negyvoje",
+					"vocative": "negyva"
+				},
+				"feminine.plural": {
+					"nominative": "negyvos",
+					"genitive": "negyvų",
+					"dative": "negyvoms",
+					"accusative": "negyvas",
+					"instrumental": "negyvomis",
+					"locative": "negyvose",
+					"vocative": "negyvos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "negyvasis",
+					"genitive": "negyvojo",
+					"dative": "negyvajam",
+					"accusative": "negyvąjį",
+					"instrumental": "negyvuoju",
+					"locative": "negyvajame",
+					"vocative": "negyvasis"
+				},
+				"masculine.plural": {
+					"nominative": "negyvieji",
+					"genitive": "negyvųjų",
+					"dative": "negyviesiems",
+					"accusative": "negyvuosius",
+					"instrumental": "negyvaisiais",
+					"locative": "negyvuosiuose",
+					"vocative": "negyvieji"
+				},
+				"feminine.singular": {
+					"nominative": "negyvoji",
+					"genitive": "negyvosios",
+					"dative": "negyvajai",
+					"accusative": "negyvąją",
+					"instrumental": "negyvąja",
+					"locative": "negyvojoje",
+					"vocative": "negyvoji"
+				},
+				"feminine.plural": {
+					"nominative": "negyvosios",
+					"genitive": "negyvųjų",
+					"dative": "negyvosioms",
+					"accusative": "negyvąsias",
+					"instrumental": "negyvosiomis",
+					"locative": "negyvosiose",
+					"vocative": "negyvosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "negyvesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "negyvesnis",
+					"genitive": "negyvesnio",
+					"dative": "negyvesniam",
+					"accusative": "negyvesnį",
+					"instrumental": "negyvesniu",
+					"locative": "negyvesniame",
+					"vocative": "negyvesnis"
+				},
+				"masculine.plural": {
+					"nominative": "negyvesni",
+					"genitive": "negyvesnių",
+					"dative": "negyvesniems",
+					"accusative": "negyvesnius",
+					"instrumental": "negyvesniais",
+					"locative": "negyvesniuose",
+					"vocative": "negyvesni"
+				},
+				"feminine.singular": {
+					"nominative": "negyvesnė",
+					"genitive": "negyvesnės",
+					"dative": "negyvesnei",
+					"accusative": "negyvesnę",
+					"instrumental": "negyvesne",
+					"locative": "negyvesnėje",
+					"vocative": "negyvesnė"
+				},
+				"feminine.plural": {
+					"nominative": "negyvesnės",
+					"genitive": "negyvesnių",
+					"dative": "negyvesnėms",
+					"accusative": "negyvesnes",
+					"instrumental": "negyvesnėmis",
+					"locative": "negyvesnėse",
+					"vocative": "negyvesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "negyviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "negyviausias",
+					"genitive": "negyviausio",
+					"dative": "negyviausiam",
+					"accusative": "negyviausią",
+					"instrumental": "negyviausiu",
+					"locative": "negyviausiame",
+					"vocative": "negyviausias"
+				},
+				"masculine.plural": {
+					"nominative": "negyviausi",
+					"genitive": "negyviausių",
+					"dative": "negyviausiems",
+					"accusative": "negyviausius",
+					"instrumental": "negyviausiais",
+					"locative": "negyviausiuose",
+					"vocative": "negyviausi"
+				},
+				"feminine.singular": {
+					"nominative": "negyviausia",
+					"genitive": "negyviausios",
+					"dative": "negyviausiai",
+					"accusative": "negyviausią",
+					"instrumental": "negyviausia",
+					"locative": "negyviausioje",
+					"vocative": "negyviausia"
+				},
+				"feminine.plural": {
+					"nominative": "negyviausios",
+					"genitive": "negyviausių",
+					"dative": "negyviausioms",
+					"accusative": "negyviausias",
+					"instrumental": "negyviausiomis",
+					"locative": "negyviausiose",
+					"vocative": "negyviausios"
 				}
 			}
 		}

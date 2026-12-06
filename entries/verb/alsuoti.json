@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "alsúoti",
 	"plain": "alsuoti",
+	"stressedForms": [
+		"alsúoti"
+	],
+	"plainForms": [
+		"alsuoti",
+		"alsuoju",
+		"alsavau",
+		"alsuodavau",
+		"alsuosiu",
+		"alsuočiau",
+		"alsuoji",
+		"alsavai",
+		"alsuodavai",
+		"alsuosi",
+		"alsuotum",
+		"alsuotumei",
+		"alsuoja",
+		"alsavo",
+		"alsuodavo",
+		"alsuos",
+		"alsuotų",
+		"alsuojame",
+		"alsuojam",
+		"alsavome",
+		"alsavom",
+		"alsuodavome",
+		"alsuodavom",
+		"alsuosime",
+		"alsuosim",
+		"alsuotumėme",
+		"alsuotumėm",
+		"alsuotume",
+		"alsuojate",
+		"alsuojat",
+		"alsavote",
+		"alsavot",
+		"alsuodavote",
+		"alsuodavot",
+		"alsuosite",
+		"alsuosit",
+		"alsuotumėte",
+		"alsuotumėt",
+		"alsuok",
+		"alsuoki",
+		"alsuokime",
+		"alsuokim",
+		"alsuokite",
+		"alsuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "alsúok, alsúoki",
 					"secondPlural": "alsúokite, alsúokit",
 					"firstPlural": "alsúokime, alsúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "alsuoju",
+					"secondSingular": "alsuoji",
+					"thirdSingular": "alsuoja",
+					"firstPlural": "alsuojame, alsuojam",
+					"secondPlural": "alsuojate, alsuojat",
+					"thirdPlural": "alsuoja"
+				},
+				"past": {
+					"firstSingular": "alsavau",
+					"secondSingular": "alsavai",
+					"thirdSingular": "alsavo",
+					"firstPlural": "alsavome, alsavom",
+					"secondPlural": "alsavote, alsavot",
+					"thirdPlural": "alsavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "alsuodavau",
+					"secondSingular": "alsuodavai",
+					"thirdSingular": "alsuodavo",
+					"firstPlural": "alsuodavome, alsuodavom",
+					"secondPlural": "alsuodavote, alsuodavot",
+					"thirdPlural": "alsuodavo"
+				},
+				"future": {
+					"firstSingular": "alsuosiu",
+					"secondSingular": "alsuosi",
+					"thirdSingular": "alsuos",
+					"firstPlural": "alsuosime, alsuosim",
+					"secondPlural": "alsuosite, alsuosit",
+					"thirdPlural": "alsuos"
+				},
+				"conditional": {
+					"firstSingular": "alsuočiau",
+					"secondSingular": "alsuotum, alsuotumei",
+					"thirdSingular": "alsuotų",
+					"firstPlural": "alsuotumėme, alsuotumėm, alsuotume",
+					"secondPlural": "alsuotumėte, alsuotumėt",
+					"thirdPlural": "alsuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "alsuok, alsuoki",
+					"secondPlural": "alsuokite, alsuokit",
+					"firstPlural": "alsuokime, alsuokim"
 				}
 			}
 		}

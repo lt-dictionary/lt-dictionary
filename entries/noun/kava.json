@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kavà",
 	"plain": "kava",
+	"stressedForms": [
+		"kavà"
+	],
+	"plainForms": [
+		"kava",
+		"kavos",
+		"kavų",
+		"kavai",
+		"kavoms",
+		"kavą",
+		"kavas",
+		"kavomis",
+		"kavoje",
+		"kavose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kãvomis",
 					"locative": "kãvose",
 					"vocative": "kãvos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kava",
+					"genitive": "kavos",
+					"dative": "kavai",
+					"accusative": "kavą",
+					"instrumental": "kava",
+					"locative": "kavoje",
+					"vocative": "kava"
+				},
+				"plural": {
+					"nominative": "kavos",
+					"genitive": "kavų",
+					"dative": "kavoms",
+					"accusative": "kavas",
+					"instrumental": "kavomis",
+					"locative": "kavose",
+					"vocative": "kavos"
 				}
 			}
 		}

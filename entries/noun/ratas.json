@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rãtas",
 	"plain": "ratas",
+	"stressedForms": [
+		"rãtas"
+	],
+	"plainForms": [
+		"ratas",
+		"ratai",
+		"rato",
+		"ratų",
+		"ratui",
+		"ratams",
+		"ratą",
+		"ratus",
+		"ratu",
+		"ratais",
+		"rate",
+		"ratuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rãtais",
 					"locative": "rãtuose",
 					"vocative": "rãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ratas",
+					"genitive": "rato",
+					"dative": "ratui",
+					"accusative": "ratą",
+					"instrumental": "ratu",
+					"locative": "rate",
+					"vocative": "rate"
+				},
+				"plural": {
+					"nominative": "ratai",
+					"genitive": "ratų",
+					"dative": "ratams",
+					"accusative": "ratus",
+					"instrumental": "ratais",
+					"locative": "ratuose",
+					"vocative": "ratai"
 				}
 			}
 		}

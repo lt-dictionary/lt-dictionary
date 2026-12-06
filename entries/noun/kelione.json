@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "keliõnė",
 	"plain": "kelionė",
+	"stressedForms": [
+		"keliõnė"
+	],
+	"plainForms": [
+		"kelionė",
+		"kelionės",
+		"kelionių",
+		"kelionei",
+		"kelionėms",
+		"kelionę",
+		"keliones",
+		"kelione",
+		"kelionėmis",
+		"kelionėje",
+		"kelionėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "keliõnėmis",
 					"locative": "keliõnėse",
 					"vocative": "keliõnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kelionė",
+					"genitive": "kelionės",
+					"dative": "kelionei",
+					"accusative": "kelionę",
+					"instrumental": "kelione",
+					"locative": "kelionėje",
+					"vocative": "kelione"
+				},
+				"plural": {
+					"nominative": "kelionės",
+					"genitive": "kelionių",
+					"dative": "kelionėms",
+					"accusative": "keliones",
+					"instrumental": "kelionėmis",
+					"locative": "kelionėse",
+					"vocative": "kelionės"
 				}
 			}
 		}

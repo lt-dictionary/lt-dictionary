@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "teritòrija",
 	"plain": "teritorija",
+	"stressedForms": [
+		"teritòrija"
+	],
+	"plainForms": [
+		"teritorija",
+		"teritorijos",
+		"teritorijų",
+		"teritorijai",
+		"teritorijoms",
+		"teritoriją",
+		"teritorijas",
+		"teritorijomis",
+		"teritorijoje",
+		"teritorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "teritòrijomis",
 					"locative": "teritòrijose",
 					"vocative": "teritòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teritorija",
+					"genitive": "teritorijos",
+					"dative": "teritorijai",
+					"accusative": "teritoriją",
+					"instrumental": "teritorija",
+					"locative": "teritorijoje",
+					"vocative": "teritorija"
+				},
+				"plural": {
+					"nominative": "teritorijos",
+					"genitive": "teritorijų",
+					"dative": "teritorijoms",
+					"accusative": "teritorijas",
+					"instrumental": "teritorijomis",
+					"locative": "teritorijose",
+					"vocative": "teritorijos"
 				}
 			}
 		}

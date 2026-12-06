@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "evangelìstas",
 	"plain": "evangelistas",
+	"stressedForms": [
+		"evangelìstas"
+	],
+	"plainForms": [
+		"evangelistas",
+		"evangelistai",
+		"evangelisto",
+		"evangelistų",
+		"evangelistui",
+		"evangelistams",
+		"evangelistą",
+		"evangelistus",
+		"evangelistu",
+		"evangelistais",
+		"evangeliste",
+		"evangelistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "evangelìstais",
 					"locative": "evangelìstuose",
 					"vocative": "evangelìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "evangelistas",
+					"genitive": "evangelisto",
+					"dative": "evangelistui",
+					"accusative": "evangelistą",
+					"instrumental": "evangelistu",
+					"locative": "evangeliste",
+					"vocative": "evangeliste"
+				},
+				"plural": {
+					"nominative": "evangelistai",
+					"genitive": "evangelistų",
+					"dative": "evangelistams",
+					"accusative": "evangelistus",
+					"instrumental": "evangelistais",
+					"locative": "evangelistuose",
+					"vocative": "evangelistai"
 				}
 			}
 		}

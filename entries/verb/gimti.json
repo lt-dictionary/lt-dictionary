@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gim̃ti",
 	"plain": "gimti",
+	"stressedForms": [
+		"gim̃ti"
+	],
+	"plainForms": [
+		"gimti",
+		"gimstu",
+		"gimiau",
+		"gimdavau",
+		"gimsiu",
+		"gimčiau",
+		"gimsti",
+		"gimei",
+		"gimdavai",
+		"gimsi",
+		"gimtum",
+		"gimtumei",
+		"gimsta",
+		"gimė",
+		"gimdavo",
+		"gims",
+		"gimtų",
+		"gimstame",
+		"gimstam",
+		"gimėme",
+		"gimėm",
+		"gimdavome",
+		"gimdavom",
+		"gimsime",
+		"gimsim",
+		"gimtumėme",
+		"gimtumėm",
+		"gimtume",
+		"gimstate",
+		"gimstat",
+		"gimėte",
+		"gimėt",
+		"gimdavote",
+		"gimdavot",
+		"gimsite",
+		"gimsit",
+		"gimtumėte",
+		"gimtumėt",
+		"gimk",
+		"gimki",
+		"gimkime",
+		"gimkim",
+		"gimkite",
+		"gimkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gim̃k, gim̃ki",
 					"secondPlural": "gim̃kite, gim̃kit",
 					"firstPlural": "gim̃kime, gim̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gimstu",
+					"secondSingular": "gimsti",
+					"thirdSingular": "gimsta",
+					"firstPlural": "gimstame, gimstam",
+					"secondPlural": "gimstate, gimstat",
+					"thirdPlural": "gimsta"
+				},
+				"past": {
+					"firstSingular": "gimiau",
+					"secondSingular": "gimei",
+					"thirdSingular": "gimė",
+					"firstPlural": "gimėme, gimėm",
+					"secondPlural": "gimėte, gimėt",
+					"thirdPlural": "gimė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gimdavau",
+					"secondSingular": "gimdavai",
+					"thirdSingular": "gimdavo",
+					"firstPlural": "gimdavome, gimdavom",
+					"secondPlural": "gimdavote, gimdavot",
+					"thirdPlural": "gimdavo"
+				},
+				"future": {
+					"firstSingular": "gimsiu",
+					"secondSingular": "gimsi",
+					"thirdSingular": "gims",
+					"firstPlural": "gimsime, gimsim",
+					"secondPlural": "gimsite, gimsit",
+					"thirdPlural": "gims"
+				},
+				"conditional": {
+					"firstSingular": "gimčiau",
+					"secondSingular": "gimtum, gimtumei",
+					"thirdSingular": "gimtų",
+					"firstPlural": "gimtumėme, gimtumėm, gimtume",
+					"secondPlural": "gimtumėte, gimtumėt",
+					"thirdPlural": "gimtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gimk, gimki",
+					"secondPlural": "gimkite, gimkit",
+					"firstPlural": "gimkime, gimkim"
 				}
 			}
 		}

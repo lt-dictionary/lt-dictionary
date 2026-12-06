@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kilogrãmas",
 	"plain": "kilogramas",
+	"stressedForms": [
+		"kilogrãmas"
+	],
+	"plainForms": [
+		"kilogramas",
+		"kilogramai",
+		"kilogramo",
+		"kilogramų",
+		"kilogramui",
+		"kilogramams",
+		"kilogramą",
+		"kilogramus",
+		"kilogramu",
+		"kilogramais",
+		"kilograme",
+		"kilogramuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kilogrãmais",
 					"locative": "kilogrãmuose",
 					"vocative": "kilogrãmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kilogramas",
+					"genitive": "kilogramo",
+					"dative": "kilogramui",
+					"accusative": "kilogramą",
+					"instrumental": "kilogramu",
+					"locative": "kilograme",
+					"vocative": "kilograme"
+				},
+				"plural": {
+					"nominative": "kilogramai",
+					"genitive": "kilogramų",
+					"dative": "kilogramams",
+					"accusative": "kilogramus",
+					"instrumental": "kilogramais",
+					"locative": "kilogramuose",
+					"vocative": "kilogramai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atkalbė́ti",
 	"plain": "atkalbėti",
+	"stressedForms": [
+		"atkalbė́ti"
+	],
+	"plainForms": [
+		"atkalbėti",
+		"atkalbu",
+		"atkalbėjau",
+		"atkalbėdavau",
+		"atkalbėsiu",
+		"atkalbėčiau",
+		"atkalbi",
+		"atkalbėjai",
+		"atkalbėdavai",
+		"atkalbėsi",
+		"atkalbėtum",
+		"atkalbėtumei",
+		"atkalba",
+		"atkalbėjo",
+		"atkalbėdavo",
+		"atkalbės",
+		"atkalbėtų",
+		"atkalbame",
+		"atkalbam",
+		"atkalbėjome",
+		"atkalbėjom",
+		"atkalbėdavome",
+		"atkalbėdavom",
+		"atkalbėsime",
+		"atkalbėsim",
+		"atkalbėtumėme",
+		"atkalbėtumėm",
+		"atkalbėtume",
+		"atkalbate",
+		"atkalbat",
+		"atkalbėjote",
+		"atkalbėjot",
+		"atkalbėdavote",
+		"atkalbėdavot",
+		"atkalbėsite",
+		"atkalbėsit",
+		"atkalbėtumėte",
+		"atkalbėtumėt",
+		"atkalbėk",
+		"atkalbėki",
+		"atkalbėkime",
+		"atkalbėkim",
+		"atkalbėkite",
+		"atkalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atkalbė́k, atkalbė́ki",
 					"secondPlural": "atkalbė́kite, atkalbė́kit",
 					"firstPlural": "atkalbė́kime, atkalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atkalbu",
+					"secondSingular": "atkalbi",
+					"thirdSingular": "atkalba",
+					"firstPlural": "atkalbame, atkalbam",
+					"secondPlural": "atkalbate, atkalbat",
+					"thirdPlural": "atkalba"
+				},
+				"past": {
+					"firstSingular": "atkalbėjau",
+					"secondSingular": "atkalbėjai",
+					"thirdSingular": "atkalbėjo",
+					"firstPlural": "atkalbėjome, atkalbėjom",
+					"secondPlural": "atkalbėjote, atkalbėjot",
+					"thirdPlural": "atkalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atkalbėdavau",
+					"secondSingular": "atkalbėdavai",
+					"thirdSingular": "atkalbėdavo",
+					"firstPlural": "atkalbėdavome, atkalbėdavom",
+					"secondPlural": "atkalbėdavote, atkalbėdavot",
+					"thirdPlural": "atkalbėdavo"
+				},
+				"future": {
+					"firstSingular": "atkalbėsiu",
+					"secondSingular": "atkalbėsi",
+					"thirdSingular": "atkalbės",
+					"firstPlural": "atkalbėsime, atkalbėsim",
+					"secondPlural": "atkalbėsite, atkalbėsit",
+					"thirdPlural": "atkalbės"
+				},
+				"conditional": {
+					"firstSingular": "atkalbėčiau",
+					"secondSingular": "atkalbėtum, atkalbėtumei",
+					"thirdSingular": "atkalbėtų",
+					"firstPlural": "atkalbėtumėme, atkalbėtumėm, atkalbėtume",
+					"secondPlural": "atkalbėtumėte, atkalbėtumėt",
+					"thirdPlural": "atkalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atkalbėk, atkalbėki",
+					"secondPlural": "atkalbėkite, atkalbėkit",
+					"firstPlural": "atkalbėkime, atkalbėkim"
 				}
 			}
 		}

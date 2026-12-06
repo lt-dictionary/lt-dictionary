@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vokatỹvas",
 	"plain": "vokatyvas",
+	"stressedForms": [
+		"vokatỹvas"
+	],
+	"plainForms": [
+		"vokatyvas",
+		"vokatyvai",
+		"vokatyvo",
+		"vokatyvų",
+		"vokatyvui",
+		"vokatyvams",
+		"vokatyvą",
+		"vokatyvus",
+		"vokatyvu",
+		"vokatyvais",
+		"vokatyve",
+		"vokatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vokatỹvais",
 					"locative": "vokatỹvuose",
 					"vocative": "vokatỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vokatyvas",
+					"genitive": "vokatyvo",
+					"dative": "vokatyvui",
+					"accusative": "vokatyvą",
+					"instrumental": "vokatyvu",
+					"locative": "vokatyve",
+					"vocative": "vokatyve"
+				},
+				"plural": {
+					"nominative": "vokatyvai",
+					"genitive": "vokatyvų",
+					"dative": "vokatyvams",
+					"accusative": "vokatyvus",
+					"instrumental": "vokatyvais",
+					"locative": "vokatyvuose",
+					"vocative": "vokatyvai"
 				}
 			}
 		}

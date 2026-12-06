@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vasãris",
 	"plain": "vasaris",
+	"stressedForms": [
+		"vasãris"
+	],
+	"plainForms": [
+		"vasaris",
+		"vasariai",
+		"vasario",
+		"vasarių",
+		"vasariui",
+		"vasariams",
+		"vasarį",
+		"vasarius",
+		"vasariu",
+		"vasariais",
+		"vasaryje",
+		"vasariuose",
+		"vasari"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vasãriais",
 					"locative": "vasãriuose",
 					"vocative": "vasãriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vasaris",
+					"genitive": "vasario",
+					"dative": "vasariui",
+					"accusative": "vasarį",
+					"instrumental": "vasariu",
+					"locative": "vasaryje",
+					"vocative": "vasari"
+				},
+				"plural": {
+					"nominative": "vasariai",
+					"genitive": "vasarių",
+					"dative": "vasariams",
+					"accusative": "vasarius",
+					"instrumental": "vasariais",
+					"locative": "vasariuose",
+					"vocative": "vasariai"
 				}
 			}
 		}

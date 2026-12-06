@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "šáltas",
 	"plain": "šaltas",
+	"stressedForms": [
+		"šáltas"
+	],
+	"plainForms": [
+		"šaltas",
+		"šalti",
+		"šalta",
+		"šaltos",
+		"šalto",
+		"šaltų",
+		"šaltam",
+		"šaltiems",
+		"šaltai",
+		"šaltoms",
+		"šaltą",
+		"šaltus",
+		"šaltu",
+		"šaltais",
+		"šaltomis",
+		"šaltame",
+		"šaltuose",
+		"šaltoje",
+		"šaltose",
+		"šaltasis",
+		"šaltieji",
+		"šaltoji",
+		"šaltosios",
+		"šaltojo",
+		"šaltųjų",
+		"šaltajam",
+		"šaltiesiems",
+		"šaltajai",
+		"šaltosioms",
+		"šaltąjį",
+		"šaltuosius",
+		"šaltąją",
+		"šaltąsias",
+		"šaltuoju",
+		"šaltaisiais",
+		"šaltąja",
+		"šaltosiomis",
+		"šaltajame",
+		"šaltuosiuose",
+		"šaltojoje",
+		"šaltosiose",
+		"šaltesnis",
+		"šaltesni",
+		"šaltesnė",
+		"šaltesnės",
+		"šaltesnio",
+		"šaltesnių",
+		"šaltesniam",
+		"šaltesniems",
+		"šaltesnei",
+		"šaltesnėms",
+		"šaltesnį",
+		"šaltesnius",
+		"šaltesnę",
+		"šaltesnes",
+		"šaltesniu",
+		"šaltesniais",
+		"šaltesne",
+		"šaltesnėmis",
+		"šaltesniame",
+		"šaltesniuose",
+		"šaltesnėje",
+		"šaltesnėse",
+		"šalčiausias",
+		"šalčiausi",
+		"šalčiausia",
+		"šalčiausios",
+		"šalčiausio",
+		"šalčiausių",
+		"šalčiausiam",
+		"šalčiausiems",
+		"šalčiausiai",
+		"šalčiausioms",
+		"šalčiausią",
+		"šalčiausius",
+		"šalčiausiu",
+		"šalčiausiais",
+		"šalčiausiomis",
+		"šalčiausiame",
+		"šalčiausiuose",
+		"šalčiausioje",
+		"šalčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "šalčiáusiomis",
 					"locative": "šalčiáusiose",
 					"vocative": "šalčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šaltas",
+					"genitive": "šalto",
+					"dative": "šaltam",
+					"accusative": "šaltą",
+					"instrumental": "šaltu",
+					"locative": "šaltame",
+					"vocative": "šaltas"
+				},
+				"masculine.plural": {
+					"nominative": "šalti",
+					"genitive": "šaltų",
+					"dative": "šaltiems",
+					"accusative": "šaltus",
+					"instrumental": "šaltais",
+					"locative": "šaltuose",
+					"vocative": "šalti"
+				},
+				"feminine.singular": {
+					"nominative": "šalta",
+					"genitive": "šaltos",
+					"dative": "šaltai",
+					"accusative": "šaltą",
+					"instrumental": "šalta",
+					"locative": "šaltoje",
+					"vocative": "šalta"
+				},
+				"feminine.plural": {
+					"nominative": "šaltos",
+					"genitive": "šaltų",
+					"dative": "šaltoms",
+					"accusative": "šaltas",
+					"instrumental": "šaltomis",
+					"locative": "šaltose",
+					"vocative": "šaltos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šaltasis",
+					"genitive": "šaltojo",
+					"dative": "šaltajam",
+					"accusative": "šaltąjį",
+					"instrumental": "šaltuoju",
+					"locative": "šaltajame",
+					"vocative": "šaltasis"
+				},
+				"masculine.plural": {
+					"nominative": "šaltieji",
+					"genitive": "šaltųjų",
+					"dative": "šaltiesiems",
+					"accusative": "šaltuosius",
+					"instrumental": "šaltaisiais",
+					"locative": "šaltuosiuose",
+					"vocative": "šaltieji"
+				},
+				"feminine.singular": {
+					"nominative": "šaltoji",
+					"genitive": "šaltosios",
+					"dative": "šaltajai",
+					"accusative": "šaltąją",
+					"instrumental": "šaltąja",
+					"locative": "šaltojoje",
+					"vocative": "šaltoji"
+				},
+				"feminine.plural": {
+					"nominative": "šaltosios",
+					"genitive": "šaltųjų",
+					"dative": "šaltosioms",
+					"accusative": "šaltąsias",
+					"instrumental": "šaltosiomis",
+					"locative": "šaltosiose",
+					"vocative": "šaltosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "šaltesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šaltesnis",
+					"genitive": "šaltesnio",
+					"dative": "šaltesniam",
+					"accusative": "šaltesnį",
+					"instrumental": "šaltesniu",
+					"locative": "šaltesniame",
+					"vocative": "šaltesnis"
+				},
+				"masculine.plural": {
+					"nominative": "šaltesni",
+					"genitive": "šaltesnių",
+					"dative": "šaltesniems",
+					"accusative": "šaltesnius",
+					"instrumental": "šaltesniais",
+					"locative": "šaltesniuose",
+					"vocative": "šaltesni"
+				},
+				"feminine.singular": {
+					"nominative": "šaltesnė",
+					"genitive": "šaltesnės",
+					"dative": "šaltesnei",
+					"accusative": "šaltesnę",
+					"instrumental": "šaltesne",
+					"locative": "šaltesnėje",
+					"vocative": "šaltesnė"
+				},
+				"feminine.plural": {
+					"nominative": "šaltesnės",
+					"genitive": "šaltesnių",
+					"dative": "šaltesnėms",
+					"accusative": "šaltesnes",
+					"instrumental": "šaltesnėmis",
+					"locative": "šaltesnėse",
+					"vocative": "šaltesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "šalčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šalčiausias",
+					"genitive": "šalčiausio",
+					"dative": "šalčiausiam",
+					"accusative": "šalčiausią",
+					"instrumental": "šalčiausiu",
+					"locative": "šalčiausiame",
+					"vocative": "šalčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "šalčiausi",
+					"genitive": "šalčiausių",
+					"dative": "šalčiausiems",
+					"accusative": "šalčiausius",
+					"instrumental": "šalčiausiais",
+					"locative": "šalčiausiuose",
+					"vocative": "šalčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "šalčiausia",
+					"genitive": "šalčiausios",
+					"dative": "šalčiausiai",
+					"accusative": "šalčiausią",
+					"instrumental": "šalčiausia",
+					"locative": "šalčiausioje",
+					"vocative": "šalčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "šalčiausios",
+					"genitive": "šalčiausių",
+					"dative": "šalčiausioms",
+					"accusative": "šalčiausias",
+					"instrumental": "šalčiausiomis",
+					"locative": "šalčiausiose",
+					"vocative": "šalčiausios"
 				}
 			}
 		}

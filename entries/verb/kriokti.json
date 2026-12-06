@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kriõkti",
 	"plain": "kriokti",
+	"stressedForms": [
+		"kriõkti"
+	],
+	"plainForms": [
+		"kriokti",
+		"kriokiu",
+		"kriokiau",
+		"kriokdavau",
+		"krioksiu",
+		"kriokčiau",
+		"krioki",
+		"kriokei",
+		"kriokdavai",
+		"krioksi",
+		"krioktum",
+		"krioktumei",
+		"kriokia",
+		"kriokė",
+		"kriokdavo",
+		"krioks",
+		"krioktų",
+		"kriokiame",
+		"kriokiam",
+		"kriokėme",
+		"kriokėm",
+		"kriokdavome",
+		"kriokdavom",
+		"krioksime",
+		"krioksim",
+		"krioktumėme",
+		"krioktumėm",
+		"krioktume",
+		"kriokiate",
+		"kriokiat",
+		"kriokėte",
+		"kriokėt",
+		"kriokdavote",
+		"kriokdavot",
+		"krioksite",
+		"krioksit",
+		"krioktumėte",
+		"krioktumėt",
+		"kriok",
+		"kriokime",
+		"kriokim",
+		"kriokite",
+		"kriokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kriõk, kriõki",
 					"secondPlural": "kriõkite, kriõkit",
 					"firstPlural": "kriõkime, kriõkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kriokiu",
+					"secondSingular": "krioki",
+					"thirdSingular": "kriokia",
+					"firstPlural": "kriokiame, kriokiam",
+					"secondPlural": "kriokiate, kriokiat",
+					"thirdPlural": "kriokia"
+				},
+				"past": {
+					"firstSingular": "kriokiau",
+					"secondSingular": "kriokei",
+					"thirdSingular": "kriokė",
+					"firstPlural": "kriokėme, kriokėm",
+					"secondPlural": "kriokėte, kriokėt",
+					"thirdPlural": "kriokė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kriokdavau",
+					"secondSingular": "kriokdavai",
+					"thirdSingular": "kriokdavo",
+					"firstPlural": "kriokdavome, kriokdavom",
+					"secondPlural": "kriokdavote, kriokdavot",
+					"thirdPlural": "kriokdavo"
+				},
+				"future": {
+					"firstSingular": "krioksiu",
+					"secondSingular": "krioksi",
+					"thirdSingular": "krioks",
+					"firstPlural": "krioksime, krioksim",
+					"secondPlural": "krioksite, krioksit",
+					"thirdPlural": "krioks"
+				},
+				"conditional": {
+					"firstSingular": "kriokčiau",
+					"secondSingular": "krioktum, krioktumei",
+					"thirdSingular": "krioktų",
+					"firstPlural": "krioktumėme, krioktumėm, krioktume",
+					"secondPlural": "krioktumėte, krioktumėt",
+					"thirdPlural": "krioktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kriok, krioki",
+					"secondPlural": "kriokite, kriokit",
+					"firstPlural": "kriokime, kriokim"
 				}
 			}
 		}

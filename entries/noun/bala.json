@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "balà",
 	"plain": "bala",
+	"stressedForms": [
+		"balà"
+	],
+	"plainForms": [
+		"bala",
+		"balos",
+		"balų",
+		"balai",
+		"baloms",
+		"balą",
+		"balas",
+		"balomis",
+		"baloje",
+		"balose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "balomìs",
 					"locative": "balosè",
 					"vocative": "bãlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bala",
+					"genitive": "balos",
+					"dative": "balai",
+					"accusative": "balą",
+					"instrumental": "bala",
+					"locative": "baloje",
+					"vocative": "bala"
+				},
+				"plural": {
+					"nominative": "balos",
+					"genitive": "balų",
+					"dative": "baloms",
+					"accusative": "balas",
+					"instrumental": "balomis",
+					"locative": "balose",
+					"vocative": "balos"
 				}
 			}
 		}

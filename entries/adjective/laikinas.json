@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "laikìnas",
 	"plain": "laikinas",
+	"stressedForms": [
+		"laikìnas"
+	],
+	"plainForms": [
+		"laikinas",
+		"laikini",
+		"laikina",
+		"laikinos",
+		"laikino",
+		"laikinų",
+		"laikinam",
+		"laikiniems",
+		"laikinai",
+		"laikinoms",
+		"laikiną",
+		"laikinus",
+		"laikinu",
+		"laikinais",
+		"laikinomis",
+		"laikiname",
+		"laikinuose",
+		"laikinoje",
+		"laikinose",
+		"laikinasis",
+		"laikinieji",
+		"laikinoji",
+		"laikinosios",
+		"laikinojo",
+		"laikinųjų",
+		"laikinajam",
+		"laikiniesiems",
+		"laikinajai",
+		"laikinosioms",
+		"laikinąjį",
+		"laikinuosius",
+		"laikinąją",
+		"laikinąsias",
+		"laikinuoju",
+		"laikinaisiais",
+		"laikinąja",
+		"laikinosiomis",
+		"laikinajame",
+		"laikinuosiuose",
+		"laikinojoje",
+		"laikinosiose",
+		"laikinesnis",
+		"laikinesni",
+		"laikinesnė",
+		"laikinesnės",
+		"laikinesnio",
+		"laikinesnių",
+		"laikinesniam",
+		"laikinesniems",
+		"laikinesnei",
+		"laikinesnėms",
+		"laikinesnį",
+		"laikinesnius",
+		"laikinesnę",
+		"laikinesnes",
+		"laikinesniu",
+		"laikinesniais",
+		"laikinesne",
+		"laikinesnėmis",
+		"laikinesniame",
+		"laikinesniuose",
+		"laikinesnėje",
+		"laikinesnėse",
+		"laikiniausias",
+		"laikiniausi",
+		"laikiniausia",
+		"laikiniausios",
+		"laikiniausio",
+		"laikiniausių",
+		"laikiniausiam",
+		"laikiniausiems",
+		"laikiniausiai",
+		"laikiniausioms",
+		"laikiniausią",
+		"laikiniausius",
+		"laikiniausiu",
+		"laikiniausiais",
+		"laikiniausiomis",
+		"laikiniausiame",
+		"laikiniausiuose",
+		"laikiniausioje",
+		"laikiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "laikiniáusiomis",
 					"locative": "laikiniáusiose",
 					"vocative": "laikiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "laikinas",
+					"genitive": "laikino",
+					"dative": "laikinam",
+					"accusative": "laikiną",
+					"instrumental": "laikinu",
+					"locative": "laikiname",
+					"vocative": "laikinas"
+				},
+				"masculine.plural": {
+					"nominative": "laikini",
+					"genitive": "laikinų",
+					"dative": "laikiniems",
+					"accusative": "laikinus",
+					"instrumental": "laikinais",
+					"locative": "laikinuose",
+					"vocative": "laikini"
+				},
+				"feminine.singular": {
+					"nominative": "laikina",
+					"genitive": "laikinos",
+					"dative": "laikinai",
+					"accusative": "laikiną",
+					"instrumental": "laikina",
+					"locative": "laikinoje",
+					"vocative": "laikina"
+				},
+				"feminine.plural": {
+					"nominative": "laikinos",
+					"genitive": "laikinų",
+					"dative": "laikinoms",
+					"accusative": "laikinas",
+					"instrumental": "laikinomis",
+					"locative": "laikinose",
+					"vocative": "laikinos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "laikinasis",
+					"genitive": "laikinojo",
+					"dative": "laikinajam",
+					"accusative": "laikinąjį",
+					"instrumental": "laikinuoju",
+					"locative": "laikinajame",
+					"vocative": "laikinasis"
+				},
+				"masculine.plural": {
+					"nominative": "laikinieji",
+					"genitive": "laikinųjų",
+					"dative": "laikiniesiems",
+					"accusative": "laikinuosius",
+					"instrumental": "laikinaisiais",
+					"locative": "laikinuosiuose",
+					"vocative": "laikinieji"
+				},
+				"feminine.singular": {
+					"nominative": "laikinoji",
+					"genitive": "laikinosios",
+					"dative": "laikinajai",
+					"accusative": "laikinąją",
+					"instrumental": "laikinąja",
+					"locative": "laikinojoje",
+					"vocative": "laikinoji"
+				},
+				"feminine.plural": {
+					"nominative": "laikinosios",
+					"genitive": "laikinųjų",
+					"dative": "laikinosioms",
+					"accusative": "laikinąsias",
+					"instrumental": "laikinosiomis",
+					"locative": "laikinosiose",
+					"vocative": "laikinosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "laikinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "laikinesnis",
+					"genitive": "laikinesnio",
+					"dative": "laikinesniam",
+					"accusative": "laikinesnį",
+					"instrumental": "laikinesniu",
+					"locative": "laikinesniame",
+					"vocative": "laikinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "laikinesni",
+					"genitive": "laikinesnių",
+					"dative": "laikinesniems",
+					"accusative": "laikinesnius",
+					"instrumental": "laikinesniais",
+					"locative": "laikinesniuose",
+					"vocative": "laikinesni"
+				},
+				"feminine.singular": {
+					"nominative": "laikinesnė",
+					"genitive": "laikinesnės",
+					"dative": "laikinesnei",
+					"accusative": "laikinesnę",
+					"instrumental": "laikinesne",
+					"locative": "laikinesnėje",
+					"vocative": "laikinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "laikinesnės",
+					"genitive": "laikinesnių",
+					"dative": "laikinesnėms",
+					"accusative": "laikinesnes",
+					"instrumental": "laikinesnėmis",
+					"locative": "laikinesnėse",
+					"vocative": "laikinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "laikiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "laikiniausias",
+					"genitive": "laikiniausio",
+					"dative": "laikiniausiam",
+					"accusative": "laikiniausią",
+					"instrumental": "laikiniausiu",
+					"locative": "laikiniausiame",
+					"vocative": "laikiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "laikiniausi",
+					"genitive": "laikiniausių",
+					"dative": "laikiniausiems",
+					"accusative": "laikiniausius",
+					"instrumental": "laikiniausiais",
+					"locative": "laikiniausiuose",
+					"vocative": "laikiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "laikiniausia",
+					"genitive": "laikiniausios",
+					"dative": "laikiniausiai",
+					"accusative": "laikiniausią",
+					"instrumental": "laikiniausia",
+					"locative": "laikiniausioje",
+					"vocative": "laikiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "laikiniausios",
+					"genitive": "laikiniausių",
+					"dative": "laikiniausioms",
+					"accusative": "laikiniausias",
+					"instrumental": "laikiniausiomis",
+					"locative": "laikiniausiose",
+					"vocative": "laikiniausios"
 				}
 			}
 		}

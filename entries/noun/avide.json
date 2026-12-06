@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "avìdė",
 	"plain": "avidė",
+	"stressedForms": [
+		"avìdė"
+	],
+	"plainForms": [
+		"avidė",
+		"avidės",
+		"avidžių",
+		"avidei",
+		"avidėms",
+		"avidę",
+		"avides",
+		"avide",
+		"avidėmis",
+		"avidėje",
+		"avidėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "avìdėmis",
 					"locative": "avìdėse",
 					"vocative": "avìdės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avidė",
+					"genitive": "avidės",
+					"dative": "avidei",
+					"accusative": "avidę",
+					"instrumental": "avide",
+					"locative": "avidėje",
+					"vocative": "avide"
+				},
+				"plural": {
+					"nominative": "avidės",
+					"genitive": "avidžių",
+					"dative": "avidėms",
+					"accusative": "avides",
+					"instrumental": "avidėmis",
+					"locative": "avidėse",
+					"vocative": "avidės"
 				}
 			}
 		}

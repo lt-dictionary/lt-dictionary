@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "islãmas",
 	"plain": "islamas",
+	"stressedForms": [
+		"islãmas"
+	],
+	"plainForms": [
+		"islamas",
+		"islamai",
+		"islamo",
+		"islamų",
+		"islamui",
+		"islamams",
+		"islamą",
+		"islamus",
+		"islamu",
+		"islamais",
+		"islame",
+		"islamuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "islãmais",
 					"locative": "islãmuose",
 					"vocative": "islãmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "islamas",
+					"genitive": "islamo",
+					"dative": "islamui",
+					"accusative": "islamą",
+					"instrumental": "islamu",
+					"locative": "islame",
+					"vocative": "islame"
+				},
+				"plural": {
+					"nominative": "islamai",
+					"genitive": "islamų",
+					"dative": "islamams",
+					"accusative": "islamus",
+					"instrumental": "islamais",
+					"locative": "islamuose",
+					"vocative": "islamai"
 				}
 			}
 		}

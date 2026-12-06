@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nukariáuti",
 	"plain": "nukariauti",
+	"stressedForms": [
+		"nukariáuti"
+	],
+	"plainForms": [
+		"nukariauti",
+		"nukariauju",
+		"nukariavau",
+		"nukariaudavau",
+		"nukariausiu",
+		"nukariaučiau",
+		"nukariauji",
+		"nukariavai",
+		"nukariaudavai",
+		"nukariausi",
+		"nukariautum",
+		"nukariautumei",
+		"nukariauja",
+		"nukariavo",
+		"nukariaudavo",
+		"nukariaus",
+		"nukariautų",
+		"nukariaujame",
+		"nukariaujam",
+		"nukariavome",
+		"nukariavom",
+		"nukariaudavome",
+		"nukariaudavom",
+		"nukariausime",
+		"nukariausim",
+		"nukariautumėme",
+		"nukariautumėm",
+		"nukariautume",
+		"nukariaujate",
+		"nukariaujat",
+		"nukariavote",
+		"nukariavot",
+		"nukariaudavote",
+		"nukariaudavot",
+		"nukariausite",
+		"nukariausit",
+		"nukariautumėte",
+		"nukariautumėt",
+		"nukariauk",
+		"nukariauki",
+		"nukariaukime",
+		"nukariaukim",
+		"nukariaukite",
+		"nukariaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nukariáuk, nukariáuki",
 					"secondPlural": "nukariáukite, nukariáukit",
 					"firstPlural": "nukariáukime, nukariáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nukariauju",
+					"secondSingular": "nukariauji",
+					"thirdSingular": "nukariauja",
+					"firstPlural": "nukariaujame, nukariaujam",
+					"secondPlural": "nukariaujate, nukariaujat",
+					"thirdPlural": "nukariauja"
+				},
+				"past": {
+					"firstSingular": "nukariavau",
+					"secondSingular": "nukariavai",
+					"thirdSingular": "nukariavo",
+					"firstPlural": "nukariavome, nukariavom",
+					"secondPlural": "nukariavote, nukariavot",
+					"thirdPlural": "nukariavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nukariaudavau",
+					"secondSingular": "nukariaudavai",
+					"thirdSingular": "nukariaudavo",
+					"firstPlural": "nukariaudavome, nukariaudavom",
+					"secondPlural": "nukariaudavote, nukariaudavot",
+					"thirdPlural": "nukariaudavo"
+				},
+				"future": {
+					"firstSingular": "nukariausiu",
+					"secondSingular": "nukariausi",
+					"thirdSingular": "nukariaus",
+					"firstPlural": "nukariausime, nukariausim",
+					"secondPlural": "nukariausite, nukariausit",
+					"thirdPlural": "nukariaus"
+				},
+				"conditional": {
+					"firstSingular": "nukariaučiau",
+					"secondSingular": "nukariautum, nukariautumei",
+					"thirdSingular": "nukariautų",
+					"firstPlural": "nukariautumėme, nukariautumėm, nukariautume",
+					"secondPlural": "nukariautumėte, nukariautumėt",
+					"thirdPlural": "nukariautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nukariauk, nukariauki",
+					"secondPlural": "nukariaukite, nukariaukit",
+					"firstPlural": "nukariaukime, nukariaukim"
 				}
 			}
 		}

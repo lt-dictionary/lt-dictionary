@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "strãzdas",
 	"plain": "strazdas",
+	"stressedForms": [
+		"strãzdas"
+	],
+	"plainForms": [
+		"strazdas",
+		"strazdai",
+		"strazdo",
+		"strazdų",
+		"strazdui",
+		"strazdams",
+		"strazdą",
+		"strazdus",
+		"strazdu",
+		"strazdais",
+		"strazde",
+		"strazduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "strazdaĩs",
 					"locative": "strazduosè",
 					"vocative": "strazdaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "strazdas",
+					"genitive": "strazdo",
+					"dative": "strazdui",
+					"accusative": "strazdą",
+					"instrumental": "strazdu",
+					"locative": "strazde",
+					"vocative": "strazde"
+				},
+				"plural": {
+					"nominative": "strazdai",
+					"genitive": "strazdų",
+					"dative": "strazdams",
+					"accusative": "strazdus",
+					"instrumental": "strazdais",
+					"locative": "strazduose",
+					"vocative": "strazdai"
 				}
 			}
 		}

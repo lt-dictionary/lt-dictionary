@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kulkà",
 	"plain": "kulka",
+	"stressedForms": [
+		"kulkà"
+	],
+	"plainForms": [
+		"kulka",
+		"kulkos",
+		"kulkų",
+		"kulkai",
+		"kulkoms",
+		"kulką",
+		"kulkas",
+		"kulkomis",
+		"kulkoje",
+		"kulkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kulkomìs",
 					"locative": "kulkosè",
 					"vocative": "kul̃kos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kulka",
+					"genitive": "kulkos",
+					"dative": "kulkai",
+					"accusative": "kulką",
+					"instrumental": "kulka",
+					"locative": "kulkoje",
+					"vocative": "kulka"
+				},
+				"plural": {
+					"nominative": "kulkos",
+					"genitive": "kulkų",
+					"dative": "kulkoms",
+					"accusative": "kulkas",
+					"instrumental": "kulkomis",
+					"locative": "kulkose",
+					"vocative": "kulkos"
 				}
 			}
 		}

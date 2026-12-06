@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pìnigas",
 	"plain": "pinigas",
+	"stressedForms": [
+		"pìnigas"
+	],
+	"plainForms": [
+		"pinigas",
+		"pinigai",
+		"pinigo",
+		"pinigų",
+		"pinigui",
+		"pinigams",
+		"pinigą",
+		"pinigus",
+		"pinigu",
+		"pinigais",
+		"pinige",
+		"piniguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pinigaĩs",
 					"locative": "piniguosè",
 					"vocative": "pinigaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pinigas",
+					"genitive": "pinigo",
+					"dative": "pinigui",
+					"accusative": "pinigą",
+					"instrumental": "pinigu",
+					"locative": "pinige",
+					"vocative": "pinige"
+				},
+				"plural": {
+					"nominative": "pinigai",
+					"genitive": "pinigų",
+					"dative": "pinigams",
+					"accusative": "pinigus",
+					"instrumental": "pinigais",
+					"locative": "piniguose",
+					"vocative": "pinigai"
 				}
 			}
 		}

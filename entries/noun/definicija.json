@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "definìcija",
 	"plain": "definicija",
+	"stressedForms": [
+		"definìcija"
+	],
+	"plainForms": [
+		"definicija",
+		"definicijos",
+		"definicijų",
+		"definicijai",
+		"definicijoms",
+		"definiciją",
+		"definicijas",
+		"definicijomis",
+		"definicijoje",
+		"definicijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "definìcijomis",
 					"locative": "definìcijose",
 					"vocative": "definìcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "definicija",
+					"genitive": "definicijos",
+					"dative": "definicijai",
+					"accusative": "definiciją",
+					"instrumental": "definicija",
+					"locative": "definicijoje",
+					"vocative": "definicija"
+				},
+				"plural": {
+					"nominative": "definicijos",
+					"genitive": "definicijų",
+					"dative": "definicijoms",
+					"accusative": "definicijas",
+					"instrumental": "definicijomis",
+					"locative": "definicijose",
+					"vocative": "definicijos"
 				}
 			}
 		}

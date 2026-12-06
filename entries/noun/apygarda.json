@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãpygarda",
 	"plain": "apygarda",
+	"stressedForms": [
+		"ãpygarda"
+	],
+	"plainForms": [
+		"apygarda",
+		"apygardos",
+		"apygardų",
+		"apygardai",
+		"apygardoms",
+		"apygardą",
+		"apygardas",
+		"apygardomis",
+		"apygardoje",
+		"apygardose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãpygardomis",
 					"locative": "ãpygardose",
 					"vocative": "ãpygardos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apygarda",
+					"genitive": "apygardos",
+					"dative": "apygardai",
+					"accusative": "apygardą",
+					"instrumental": "apygarda",
+					"locative": "apygardoje",
+					"vocative": "apygarda"
+				},
+				"plural": {
+					"nominative": "apygardos",
+					"genitive": "apygardų",
+					"dative": "apygardoms",
+					"accusative": "apygardas",
+					"instrumental": "apygardomis",
+					"locative": "apygardose",
+					"vocative": "apygardos"
 				}
 			}
 		}

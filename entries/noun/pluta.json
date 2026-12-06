@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "plutà",
 	"plain": "pluta",
+	"stressedForms": [
+		"plutà"
+	],
+	"plainForms": [
+		"pluta",
+		"plutos",
+		"plutų",
+		"plutai",
+		"plutoms",
+		"plutą",
+		"plutas",
+		"plutomis",
+		"plutoje",
+		"plutose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "plùtomis",
 					"locative": "plùtose",
 					"vocative": "plùtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pluta",
+					"genitive": "plutos",
+					"dative": "plutai",
+					"accusative": "plutą",
+					"instrumental": "pluta",
+					"locative": "plutoje",
+					"vocative": "pluta"
+				},
+				"plural": {
+					"nominative": "plutos",
+					"genitive": "plutų",
+					"dative": "plutoms",
+					"accusative": "plutas",
+					"instrumental": "plutomis",
+					"locative": "plutose",
+					"vocative": "plutos"
 				}
 			}
 		}

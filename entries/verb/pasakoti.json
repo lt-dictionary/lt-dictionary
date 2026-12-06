@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasakóti",
 	"plain": "pasakoti",
+	"stressedForms": [
+		"pasakóti"
+	],
+	"plainForms": [
+		"pasakoti",
+		"pasakoju",
+		"pasakojau",
+		"pasakodavau",
+		"pasakosiu",
+		"pasakočiau",
+		"pasakoji",
+		"pasakojai",
+		"pasakodavai",
+		"pasakosi",
+		"pasakotum",
+		"pasakotumei",
+		"pasakoja",
+		"pasakojo",
+		"pasakodavo",
+		"pasakos",
+		"pasakotų",
+		"pasakojame",
+		"pasakojam",
+		"pasakojome",
+		"pasakojom",
+		"pasakodavome",
+		"pasakodavom",
+		"pasakosime",
+		"pasakosim",
+		"pasakotumėme",
+		"pasakotumėm",
+		"pasakotume",
+		"pasakojate",
+		"pasakojat",
+		"pasakojote",
+		"pasakojot",
+		"pasakodavote",
+		"pasakodavot",
+		"pasakosite",
+		"pasakosit",
+		"pasakotumėte",
+		"pasakotumėt",
+		"pasakok",
+		"pasakoki",
+		"pasakokime",
+		"pasakokim",
+		"pasakokite",
+		"pasakokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasakók, pasakóki",
 					"secondPlural": "pasakókite, pasakókit",
 					"firstPlural": "pasakókime, pasakókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasakoju",
+					"secondSingular": "pasakoji",
+					"thirdSingular": "pasakoja",
+					"firstPlural": "pasakojame, pasakojam",
+					"secondPlural": "pasakojate, pasakojat",
+					"thirdPlural": "pasakoja"
+				},
+				"past": {
+					"firstSingular": "pasakojau",
+					"secondSingular": "pasakojai",
+					"thirdSingular": "pasakojo",
+					"firstPlural": "pasakojome, pasakojom",
+					"secondPlural": "pasakojote, pasakojot",
+					"thirdPlural": "pasakojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasakodavau",
+					"secondSingular": "pasakodavai",
+					"thirdSingular": "pasakodavo",
+					"firstPlural": "pasakodavome, pasakodavom",
+					"secondPlural": "pasakodavote, pasakodavot",
+					"thirdPlural": "pasakodavo"
+				},
+				"future": {
+					"firstSingular": "pasakosiu",
+					"secondSingular": "pasakosi",
+					"thirdSingular": "pasakos",
+					"firstPlural": "pasakosime, pasakosim",
+					"secondPlural": "pasakosite, pasakosit",
+					"thirdPlural": "pasakos"
+				},
+				"conditional": {
+					"firstSingular": "pasakočiau",
+					"secondSingular": "pasakotum, pasakotumei",
+					"thirdSingular": "pasakotų",
+					"firstPlural": "pasakotumėme, pasakotumėm, pasakotume",
+					"secondPlural": "pasakotumėte, pasakotumėt",
+					"thirdPlural": "pasakotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasakok, pasakoki",
+					"secondPlural": "pasakokite, pasakokit",
+					"firstPlural": "pasakokime, pasakokim"
 				}
 			}
 		}

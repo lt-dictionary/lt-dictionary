@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "slaugýti",
 	"plain": "slaugyti",
+	"stressedForms": [
+		"slaugýti"
+	],
+	"plainForms": [
+		"slaugyti",
+		"slaugau",
+		"slaugiau",
+		"slaugydavau",
+		"slaugysiu",
+		"slaugyčiau",
+		"slaugai",
+		"slaugei",
+		"slaugydavai",
+		"slaugysi",
+		"slaugytum",
+		"slaugytumei",
+		"slaugo",
+		"slaugė",
+		"slaugydavo",
+		"slaugys",
+		"slaugytų",
+		"slaugome",
+		"slaugom",
+		"slaugėme",
+		"slaugėm",
+		"slaugydavome",
+		"slaugydavom",
+		"slaugysime",
+		"slaugysim",
+		"slaugytumėme",
+		"slaugytumėm",
+		"slaugytume",
+		"slaugote",
+		"slaugot",
+		"slaugėte",
+		"slaugėt",
+		"slaugydavote",
+		"slaugydavot",
+		"slaugysite",
+		"slaugysit",
+		"slaugytumėte",
+		"slaugytumėt",
+		"slaugyk",
+		"slaugyki",
+		"slaugykime",
+		"slaugykim",
+		"slaugykite",
+		"slaugykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "slaugýk, slaugýki",
 					"secondPlural": "slaugýkite, slaugýkit",
 					"firstPlural": "slaugýkime, slaugýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "slaugau",
+					"secondSingular": "slaugai",
+					"thirdSingular": "slaugo",
+					"firstPlural": "slaugome, slaugom",
+					"secondPlural": "slaugote, slaugot",
+					"thirdPlural": "slaugo"
+				},
+				"past": {
+					"firstSingular": "slaugiau",
+					"secondSingular": "slaugei",
+					"thirdSingular": "slaugė",
+					"firstPlural": "slaugėme, slaugėm",
+					"secondPlural": "slaugėte, slaugėt",
+					"thirdPlural": "slaugė"
+				},
+				"pastFrequent": {
+					"firstSingular": "slaugydavau",
+					"secondSingular": "slaugydavai",
+					"thirdSingular": "slaugydavo",
+					"firstPlural": "slaugydavome, slaugydavom",
+					"secondPlural": "slaugydavote, slaugydavot",
+					"thirdPlural": "slaugydavo"
+				},
+				"future": {
+					"firstSingular": "slaugysiu",
+					"secondSingular": "slaugysi",
+					"thirdSingular": "slaugys",
+					"firstPlural": "slaugysime, slaugysim",
+					"secondPlural": "slaugysite, slaugysit",
+					"thirdPlural": "slaugys"
+				},
+				"conditional": {
+					"firstSingular": "slaugyčiau",
+					"secondSingular": "slaugytum, slaugytumei",
+					"thirdSingular": "slaugytų",
+					"firstPlural": "slaugytumėme, slaugytumėm, slaugytume",
+					"secondPlural": "slaugytumėte, slaugytumėt",
+					"thirdPlural": "slaugytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "slaugyk, slaugyki",
+					"secondPlural": "slaugykite, slaugykit",
+					"firstPlural": "slaugykime, slaugykim"
 				}
 			}
 		}

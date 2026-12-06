@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "biudžètas",
 	"plain": "biudžetas",
+	"stressedForms": [
+		"biudžètas"
+	],
+	"plainForms": [
+		"biudžetas",
+		"biudžetai",
+		"biudžeto",
+		"biudžetų",
+		"biudžetui",
+		"biudžetams",
+		"biudžetą",
+		"biudžetus",
+		"biudžetu",
+		"biudžetais",
+		"biudžete",
+		"biudžetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "biudžètais",
 					"locative": "biudžètuose",
 					"vocative": "biudžètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "biudžetas",
+					"genitive": "biudžeto",
+					"dative": "biudžetui",
+					"accusative": "biudžetą",
+					"instrumental": "biudžetu",
+					"locative": "biudžete",
+					"vocative": "biudžete"
+				},
+				"plural": {
+					"nominative": "biudžetai",
+					"genitive": "biudžetų",
+					"dative": "biudžetams",
+					"accusative": "biudžetus",
+					"instrumental": "biudžetais",
+					"locative": "biudžetuose",
+					"vocative": "biudžetai"
 				}
 			}
 		}

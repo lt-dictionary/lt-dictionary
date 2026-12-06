@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ištìkti",
 	"plain": "ištikti",
+	"stressedForms": [
+		"ištìkti"
+	],
+	"plainForms": [
+		"ištikti",
+		"ištinku",
+		"ištikau",
+		"ištikdavau",
+		"ištiksiu",
+		"ištikčiau",
+		"ištinki",
+		"ištikai",
+		"ištikdavai",
+		"ištiksi",
+		"ištiktum",
+		"ištiktumei",
+		"ištinka",
+		"ištiko",
+		"ištikdavo",
+		"ištiks",
+		"ištiktų",
+		"ištinkame",
+		"ištinkam",
+		"ištikome",
+		"ištikom",
+		"ištikdavome",
+		"ištikdavom",
+		"ištiksime",
+		"ištiksim",
+		"ištiktumėme",
+		"ištiktumėm",
+		"ištiktume",
+		"ištinkate",
+		"ištinkat",
+		"ištikote",
+		"ištikot",
+		"ištikdavote",
+		"ištikdavot",
+		"ištiksite",
+		"ištiksit",
+		"ištiktumėte",
+		"ištiktumėt",
+		"ištik",
+		"ištiki",
+		"ištikime",
+		"ištikim",
+		"ištikite",
+		"ištikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ištìk, ištìki",
 					"secondPlural": "ištìkite, ištìkit",
 					"firstPlural": "ištìkime, ištìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ištinku",
+					"secondSingular": "ištinki",
+					"thirdSingular": "ištinka",
+					"firstPlural": "ištinkame, ištinkam",
+					"secondPlural": "ištinkate, ištinkat",
+					"thirdPlural": "ištinka"
+				},
+				"past": {
+					"firstSingular": "ištikau",
+					"secondSingular": "ištikai",
+					"thirdSingular": "ištiko",
+					"firstPlural": "ištikome, ištikom",
+					"secondPlural": "ištikote, ištikot",
+					"thirdPlural": "ištiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "ištikdavau",
+					"secondSingular": "ištikdavai",
+					"thirdSingular": "ištikdavo",
+					"firstPlural": "ištikdavome, ištikdavom",
+					"secondPlural": "ištikdavote, ištikdavot",
+					"thirdPlural": "ištikdavo"
+				},
+				"future": {
+					"firstSingular": "ištiksiu",
+					"secondSingular": "ištiksi",
+					"thirdSingular": "ištiks",
+					"firstPlural": "ištiksime, ištiksim",
+					"secondPlural": "ištiksite, ištiksit",
+					"thirdPlural": "ištiks"
+				},
+				"conditional": {
+					"firstSingular": "ištikčiau",
+					"secondSingular": "ištiktum, ištiktumei",
+					"thirdSingular": "ištiktų",
+					"firstPlural": "ištiktumėme, ištiktumėm, ištiktume",
+					"secondPlural": "ištiktumėte, ištiktumėt",
+					"thirdPlural": "ištiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ištik, ištiki",
+					"secondPlural": "ištikite, ištikit",
+					"firstPlural": "ištikime, ištikim"
 				}
 			}
 		}

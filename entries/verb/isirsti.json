@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "įšir̃sti",
 	"plain": "įširsti",
+	"stressedForms": [
+		"įšir̃sti"
+	],
+	"plainForms": [
+		"įširsti",
+		"įširstu",
+		"įširdau",
+		"įširsdavau",
+		"įširsiu",
+		"įširsčiau",
+		"įširdai",
+		"įširsdavai",
+		"įširsi",
+		"įširstum",
+		"įširstumei",
+		"įširsta",
+		"įširdo",
+		"įširsdavo",
+		"įširs",
+		"įširstų",
+		"įširstame",
+		"įširstam",
+		"įširdome",
+		"įširdom",
+		"įširsdavome",
+		"įširsdavom",
+		"įširsime",
+		"įširsim",
+		"įširstumėme",
+		"įširstumėm",
+		"įširstume",
+		"įširstate",
+		"įširstat",
+		"įširdote",
+		"įširdot",
+		"įširsdavote",
+		"įširsdavot",
+		"įširsite",
+		"įširsit",
+		"įširstumėte",
+		"įširstumėt",
+		"įširsk",
+		"įširski",
+		"įširskime",
+		"įširskim",
+		"įširskite",
+		"įširskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "įšir̃sk, įšir̃ski",
 					"secondPlural": "įšir̃skite, įšir̃skit",
 					"firstPlural": "įšir̃skime, įšir̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įširstu",
+					"secondSingular": "įširsti",
+					"thirdSingular": "įširsta",
+					"firstPlural": "įširstame, įširstam",
+					"secondPlural": "įširstate, įširstat",
+					"thirdPlural": "įširsta"
+				},
+				"past": {
+					"firstSingular": "įširdau",
+					"secondSingular": "įširdai",
+					"thirdSingular": "įširdo",
+					"firstPlural": "įširdome, įširdom",
+					"secondPlural": "įširdote, įširdot",
+					"thirdPlural": "įširdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "įširsdavau",
+					"secondSingular": "įširsdavai",
+					"thirdSingular": "įširsdavo",
+					"firstPlural": "įširsdavome, įširsdavom",
+					"secondPlural": "įširsdavote, įširsdavot",
+					"thirdPlural": "įširsdavo"
+				},
+				"future": {
+					"firstSingular": "įširsiu",
+					"secondSingular": "įširsi",
+					"thirdSingular": "įširs",
+					"firstPlural": "įširsime, įširsim",
+					"secondPlural": "įširsite, įširsit",
+					"thirdPlural": "įširs"
+				},
+				"conditional": {
+					"firstSingular": "įširsčiau",
+					"secondSingular": "įširstum, įširstumei",
+					"thirdSingular": "įširstų",
+					"firstPlural": "įširstumėme, įširstumėm, įširstume",
+					"secondPlural": "įširstumėte, įširstumėt",
+					"thirdPlural": "įširstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įširsk, įširski",
+					"secondPlural": "įširskite, įširskit",
+					"firstPlural": "įširskime, įširskim"
 				}
 			}
 		}

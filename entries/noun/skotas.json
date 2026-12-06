@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "škòtas",
 	"plain": "škotas",
+	"stressedForms": [
+		"škòtas"
+	],
+	"plainForms": [
+		"škotas",
+		"škotai",
+		"škoto",
+		"škotų",
+		"škotui",
+		"škotams",
+		"škotą",
+		"škotus",
+		"škotu",
+		"škotais",
+		"škote",
+		"škotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "škòtais",
 					"locative": "škòtuose",
 					"vocative": "škòtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "škotas",
+					"genitive": "škoto",
+					"dative": "škotui",
+					"accusative": "škotą",
+					"instrumental": "škotu",
+					"locative": "škote",
+					"vocative": "škote"
+				},
+				"plural": {
+					"nominative": "škotai",
+					"genitive": "škotų",
+					"dative": "škotams",
+					"accusative": "škotus",
+					"instrumental": "škotais",
+					"locative": "škotuose",
+					"vocative": "škotai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gą̃sdinti",
 	"plain": "gąsdinti",
+	"stressedForms": [
+		"gą̃sdinti"
+	],
+	"plainForms": [
+		"gąsdinti",
+		"gąsdinu",
+		"gąsdinau",
+		"gąsdindavau",
+		"gąsdinsiu",
+		"gąsdinčiau",
+		"gąsdini",
+		"gąsdinai",
+		"gąsdindavai",
+		"gąsdinsi",
+		"gąsdintum",
+		"gąsdintumei",
+		"gąsdina",
+		"gąsdino",
+		"gąsdindavo",
+		"gąsdins",
+		"gąsdintų",
+		"gąsdiname",
+		"gąsdinam",
+		"gąsdinome",
+		"gąsdinom",
+		"gąsdindavome",
+		"gąsdindavom",
+		"gąsdinsime",
+		"gąsdinsim",
+		"gąsdintumėme",
+		"gąsdintumėm",
+		"gąsdintume",
+		"gąsdinate",
+		"gąsdinat",
+		"gąsdinote",
+		"gąsdinot",
+		"gąsdindavote",
+		"gąsdindavot",
+		"gąsdinsite",
+		"gąsdinsit",
+		"gąsdintumėte",
+		"gąsdintumėt",
+		"gąsdink",
+		"gąsdinki",
+		"gąsdinkime",
+		"gąsdinkim",
+		"gąsdinkite",
+		"gąsdinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gą̃sdink, gą̃sdinki",
 					"secondPlural": "gą̃sdinkite, gą̃sdinkit",
 					"firstPlural": "gą̃sdinkime, gą̃sdinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gąsdinu",
+					"secondSingular": "gąsdini",
+					"thirdSingular": "gąsdina",
+					"firstPlural": "gąsdiname, gąsdinam",
+					"secondPlural": "gąsdinate, gąsdinat",
+					"thirdPlural": "gąsdina"
+				},
+				"past": {
+					"firstSingular": "gąsdinau",
+					"secondSingular": "gąsdinai",
+					"thirdSingular": "gąsdino",
+					"firstPlural": "gąsdinome, gąsdinom",
+					"secondPlural": "gąsdinote, gąsdinot",
+					"thirdPlural": "gąsdino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gąsdindavau",
+					"secondSingular": "gąsdindavai",
+					"thirdSingular": "gąsdindavo",
+					"firstPlural": "gąsdindavome, gąsdindavom",
+					"secondPlural": "gąsdindavote, gąsdindavot",
+					"thirdPlural": "gąsdindavo"
+				},
+				"future": {
+					"firstSingular": "gąsdinsiu",
+					"secondSingular": "gąsdinsi",
+					"thirdSingular": "gąsdins",
+					"firstPlural": "gąsdinsime, gąsdinsim",
+					"secondPlural": "gąsdinsite, gąsdinsit",
+					"thirdPlural": "gąsdins"
+				},
+				"conditional": {
+					"firstSingular": "gąsdinčiau",
+					"secondSingular": "gąsdintum, gąsdintumei",
+					"thirdSingular": "gąsdintų",
+					"firstPlural": "gąsdintumėme, gąsdintumėm, gąsdintume",
+					"secondPlural": "gąsdintumėte, gąsdintumėt",
+					"thirdPlural": "gąsdintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gąsdink, gąsdinki",
+					"secondPlural": "gąsdinkite, gąsdinkit",
+					"firstPlural": "gąsdinkime, gąsdinkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãvininkas",
 	"plain": "avininkas",
+	"stressedForms": [
+		"ãvininkas"
+	],
+	"plainForms": [
+		"avininkas",
+		"avininkai",
+		"avininko",
+		"avininkų",
+		"avininkui",
+		"avininkams",
+		"avininką",
+		"avininkus",
+		"avininku",
+		"avininkais",
+		"avininke",
+		"avininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ãvininkais",
 					"locative": "ãvininkuose",
 					"vocative": "ãvininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avininkas",
+					"genitive": "avininko",
+					"dative": "avininkui",
+					"accusative": "avininką",
+					"instrumental": "avininku",
+					"locative": "avininke",
+					"vocative": "avininke"
+				},
+				"plural": {
+					"nominative": "avininkai",
+					"genitive": "avininkų",
+					"dative": "avininkams",
+					"accusative": "avininkus",
+					"instrumental": "avininkais",
+					"locative": "avininkuose",
+					"vocative": "avininkai"
 				}
 			}
 		}

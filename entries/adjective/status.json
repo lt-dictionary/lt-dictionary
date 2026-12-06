@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "statùs",
 	"plain": "status",
+	"stressedForms": [
+		"statùs"
+	],
+	"plainForms": [
+		"status",
+		"statūs",
+		"stati",
+		"stačios",
+		"stataus",
+		"stačių",
+		"stačiam",
+		"statiems",
+		"stačiai",
+		"stačioms",
+		"statų",
+		"stačius",
+		"stačią",
+		"stačias",
+		"stačiu",
+		"stačiais",
+		"stačia",
+		"stačiomis",
+		"stačiame",
+		"stačiuose",
+		"stačioje",
+		"stačiose",
+		"statusis",
+		"statieji",
+		"stačioji",
+		"stačiosios",
+		"stačiojo",
+		"stačiųjų",
+		"stačiajam",
+		"statiesiems",
+		"stačiajai",
+		"stačiosioms",
+		"statųjį",
+		"stačiuosius",
+		"stačiąją",
+		"stačiąsias",
+		"stačiuoju",
+		"stačiaisiais",
+		"stačiąja",
+		"stačiosiomis",
+		"stačiajame",
+		"stačiuosiuose",
+		"stačiojoje",
+		"stačiosiose",
+		"statesnis",
+		"statesni",
+		"statesnė",
+		"statesnės",
+		"statesnio",
+		"statesnių",
+		"statesniam",
+		"statesniems",
+		"statesnei",
+		"statesnėms",
+		"statesnį",
+		"statesnius",
+		"statesnę",
+		"statesnes",
+		"statesniu",
+		"statesniais",
+		"statesne",
+		"statesnėmis",
+		"statesniame",
+		"statesniuose",
+		"statesnėje",
+		"statesnėse",
+		"stačiausias",
+		"stačiausi",
+		"stačiausia",
+		"stačiausios",
+		"stačiausio",
+		"stačiausių",
+		"stačiausiam",
+		"stačiausiems",
+		"stačiausiai",
+		"stačiausioms",
+		"stačiausią",
+		"stačiausius",
+		"stačiausiu",
+		"stačiausiais",
+		"stačiausiomis",
+		"stačiausiame",
+		"stačiausiuose",
+		"stačiausioje",
+		"stačiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "stačiáusiomis",
 					"locative": "stačiáusiose",
 					"vocative": "stačiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "status",
+					"genitive": "stataus",
+					"dative": "stačiam",
+					"accusative": "statų",
+					"instrumental": "stačiu",
+					"locative": "stačiame",
+					"vocative": "status"
+				},
+				"masculine.plural": {
+					"nominative": "statūs",
+					"genitive": "stačių",
+					"dative": "statiems",
+					"accusative": "stačius",
+					"instrumental": "stačiais",
+					"locative": "stačiuose",
+					"vocative": "statūs"
+				},
+				"feminine.singular": {
+					"nominative": "stati",
+					"genitive": "stačios",
+					"dative": "stačiai",
+					"accusative": "stačią",
+					"instrumental": "stačia",
+					"locative": "stačioje",
+					"vocative": "stati"
+				},
+				"feminine.plural": {
+					"nominative": "stačios",
+					"genitive": "stačių",
+					"dative": "stačioms",
+					"accusative": "stačias",
+					"instrumental": "stačiomis",
+					"locative": "stačiose",
+					"vocative": "stačios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "statusis",
+					"genitive": "stačiojo",
+					"dative": "stačiajam",
+					"accusative": "statųjį",
+					"instrumental": "stačiuoju",
+					"locative": "stačiajame",
+					"vocative": "statusis"
+				},
+				"masculine.plural": {
+					"nominative": "statieji",
+					"genitive": "stačiųjų",
+					"dative": "statiesiems",
+					"accusative": "stačiuosius",
+					"instrumental": "stačiaisiais",
+					"locative": "stačiuosiuose",
+					"vocative": "statieji"
+				},
+				"feminine.singular": {
+					"nominative": "stačioji",
+					"genitive": "stačiosios",
+					"dative": "stačiajai",
+					"accusative": "stačiąją",
+					"instrumental": "stačiąja",
+					"locative": "stačiojoje",
+					"vocative": "stačioji"
+				},
+				"feminine.plural": {
+					"nominative": "stačiosios",
+					"genitive": "stačiųjų",
+					"dative": "stačiosioms",
+					"accusative": "stačiąsias",
+					"instrumental": "stačiosiomis",
+					"locative": "stačiosiose",
+					"vocative": "stačiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "statesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "statesnis",
+					"genitive": "statesnio",
+					"dative": "statesniam",
+					"accusative": "statesnį",
+					"instrumental": "statesniu",
+					"locative": "statesniame",
+					"vocative": "statesnis"
+				},
+				"masculine.plural": {
+					"nominative": "statesni",
+					"genitive": "statesnių",
+					"dative": "statesniems",
+					"accusative": "statesnius",
+					"instrumental": "statesniais",
+					"locative": "statesniuose",
+					"vocative": "statesni"
+				},
+				"feminine.singular": {
+					"nominative": "statesnė",
+					"genitive": "statesnės",
+					"dative": "statesnei",
+					"accusative": "statesnę",
+					"instrumental": "statesne",
+					"locative": "statesnėje",
+					"vocative": "statesnė"
+				},
+				"feminine.plural": {
+					"nominative": "statesnės",
+					"genitive": "statesnių",
+					"dative": "statesnėms",
+					"accusative": "statesnes",
+					"instrumental": "statesnėmis",
+					"locative": "statesnėse",
+					"vocative": "statesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "stačiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "stačiausias",
+					"genitive": "stačiausio",
+					"dative": "stačiausiam",
+					"accusative": "stačiausią",
+					"instrumental": "stačiausiu",
+					"locative": "stačiausiame",
+					"vocative": "stačiausias"
+				},
+				"masculine.plural": {
+					"nominative": "stačiausi",
+					"genitive": "stačiausių",
+					"dative": "stačiausiems",
+					"accusative": "stačiausius",
+					"instrumental": "stačiausiais",
+					"locative": "stačiausiuose",
+					"vocative": "stačiausi"
+				},
+				"feminine.singular": {
+					"nominative": "stačiausia",
+					"genitive": "stačiausios",
+					"dative": "stačiausiai",
+					"accusative": "stačiausią",
+					"instrumental": "stačiausia",
+					"locative": "stačiausioje",
+					"vocative": "stačiausia"
+				},
+				"feminine.plural": {
+					"nominative": "stačiausios",
+					"genitive": "stačiausių",
+					"dative": "stačiausioms",
+					"accusative": "stačiausias",
+					"instrumental": "stačiausiomis",
+					"locative": "stačiausiose",
+					"vocative": "stačiausios"
 				}
 			}
 		}

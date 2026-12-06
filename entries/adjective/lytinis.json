@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "lytìnis",
 	"plain": "lytinis",
+	"stressedForms": [
+		"lytìnis"
+	],
+	"plainForms": [
+		"lytinis",
+		"lytiniai",
+		"lytinė",
+		"lytinės",
+		"lytinio",
+		"lytinių",
+		"lytiniam",
+		"lytiniams",
+		"lytinei",
+		"lytinėms",
+		"lytinį",
+		"lytinius",
+		"lytinę",
+		"lytines",
+		"lytiniu",
+		"lytiniais",
+		"lytine",
+		"lytinėmis",
+		"lytiniame",
+		"lytiniuose",
+		"lytinėje",
+		"lytinėse",
+		"lytinysis",
+		"lytinieji",
+		"lytinioji",
+		"lytiniosios",
+		"lytiniojo",
+		"lytiniųjų",
+		"lytiniajam",
+		"lytiniesiems",
+		"lytiniajai",
+		"lytiniosioms",
+		"lytinįjį",
+		"lytiniuosius",
+		"lytiniąją",
+		"lytiniąsias",
+		"lytiniuoju",
+		"lytiniaisiais",
+		"lytiniąja",
+		"lytiniosiomis",
+		"lytiniajame",
+		"lytiniuosiuose",
+		"lytiniojoje",
+		"lytiniosiose",
+		"lytinesnis",
+		"lytinesni",
+		"lytinesnė",
+		"lytinesnės",
+		"lytinesnio",
+		"lytinesnių",
+		"lytinesniam",
+		"lytinesniems",
+		"lytinesnei",
+		"lytinesnėms",
+		"lytinesnį",
+		"lytinesnius",
+		"lytinesnę",
+		"lytinesnes",
+		"lytinesniu",
+		"lytinesniais",
+		"lytinesne",
+		"lytinesnėmis",
+		"lytinesniame",
+		"lytinesniuose",
+		"lytinesnėje",
+		"lytinesnėse",
+		"lytiniausias",
+		"lytiniausi",
+		"lytiniausia",
+		"lytiniausios",
+		"lytiniausio",
+		"lytiniausių",
+		"lytiniausiam",
+		"lytiniausiems",
+		"lytiniausiai",
+		"lytiniausioms",
+		"lytiniausią",
+		"lytiniausius",
+		"lytiniausiu",
+		"lytiniausiais",
+		"lytiniausiomis",
+		"lytiniausiame",
+		"lytiniausiuose",
+		"lytiniausioje",
+		"lytiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "lytiniáusiomis",
 					"locative": "lytiniáusiose",
 					"vocative": "lytiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lytinis",
+					"genitive": "lytinio",
+					"dative": "lytiniam",
+					"accusative": "lytinį",
+					"instrumental": "lytiniu",
+					"locative": "lytiniame",
+					"vocative": "lytinis"
+				},
+				"masculine.plural": {
+					"nominative": "lytiniai",
+					"genitive": "lytinių",
+					"dative": "lytiniams",
+					"accusative": "lytinius",
+					"instrumental": "lytiniais",
+					"locative": "lytiniuose",
+					"vocative": "lytiniai"
+				},
+				"feminine.singular": {
+					"nominative": "lytinė",
+					"genitive": "lytinės",
+					"dative": "lytinei",
+					"accusative": "lytinę",
+					"instrumental": "lytine",
+					"locative": "lytinėje",
+					"vocative": "lytinė"
+				},
+				"feminine.plural": {
+					"nominative": "lytinės",
+					"genitive": "lytinių",
+					"dative": "lytinėms",
+					"accusative": "lytines",
+					"instrumental": "lytinėmis",
+					"locative": "lytinėse",
+					"vocative": "lytinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lytinysis",
+					"genitive": "lytiniojo",
+					"dative": "lytiniajam",
+					"accusative": "lytinįjį",
+					"instrumental": "lytiniuoju",
+					"locative": "lytiniajame",
+					"vocative": "lytinysis"
+				},
+				"masculine.plural": {
+					"nominative": "lytinieji",
+					"genitive": "lytiniųjų",
+					"dative": "lytiniesiems",
+					"accusative": "lytiniuosius",
+					"instrumental": "lytiniaisiais",
+					"locative": "lytiniuosiuose",
+					"vocative": "lytinieji"
+				},
+				"feminine.singular": {
+					"nominative": "lytinioji",
+					"genitive": "lytiniosios",
+					"dative": "lytiniajai",
+					"accusative": "lytiniąją",
+					"instrumental": "lytiniąja",
+					"locative": "lytiniojoje",
+					"vocative": "lytinioji"
+				},
+				"feminine.plural": {
+					"nominative": "lytiniosios",
+					"genitive": "lytiniųjų",
+					"dative": "lytiniosioms",
+					"accusative": "lytiniąsias",
+					"instrumental": "lytiniosiomis",
+					"locative": "lytiniosiose",
+					"vocative": "lytiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lytinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lytinesnis",
+					"genitive": "lytinesnio",
+					"dative": "lytinesniam",
+					"accusative": "lytinesnį",
+					"instrumental": "lytinesniu",
+					"locative": "lytinesniame",
+					"vocative": "lytinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lytinesni",
+					"genitive": "lytinesnių",
+					"dative": "lytinesniems",
+					"accusative": "lytinesnius",
+					"instrumental": "lytinesniais",
+					"locative": "lytinesniuose",
+					"vocative": "lytinesni"
+				},
+				"feminine.singular": {
+					"nominative": "lytinesnė",
+					"genitive": "lytinesnės",
+					"dative": "lytinesnei",
+					"accusative": "lytinesnę",
+					"instrumental": "lytinesne",
+					"locative": "lytinesnėje",
+					"vocative": "lytinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lytinesnės",
+					"genitive": "lytinesnių",
+					"dative": "lytinesnėms",
+					"accusative": "lytinesnes",
+					"instrumental": "lytinesnėmis",
+					"locative": "lytinesnėse",
+					"vocative": "lytinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lytiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lytiniausias",
+					"genitive": "lytiniausio",
+					"dative": "lytiniausiam",
+					"accusative": "lytiniausią",
+					"instrumental": "lytiniausiu",
+					"locative": "lytiniausiame",
+					"vocative": "lytiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "lytiniausi",
+					"genitive": "lytiniausių",
+					"dative": "lytiniausiems",
+					"accusative": "lytiniausius",
+					"instrumental": "lytiniausiais",
+					"locative": "lytiniausiuose",
+					"vocative": "lytiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "lytiniausia",
+					"genitive": "lytiniausios",
+					"dative": "lytiniausiai",
+					"accusative": "lytiniausią",
+					"instrumental": "lytiniausia",
+					"locative": "lytiniausioje",
+					"vocative": "lytiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "lytiniausios",
+					"genitive": "lytiniausių",
+					"dative": "lytiniausioms",
+					"accusative": "lytiniausias",
+					"instrumental": "lytiniausiomis",
+					"locative": "lytiniausiose",
+					"vocative": "lytiniausios"
 				}
 			}
 		}

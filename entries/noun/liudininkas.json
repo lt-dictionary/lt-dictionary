@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "liùdininkas",
 	"plain": "liudininkas",
+	"stressedForms": [
+		"liùdininkas"
+	],
+	"plainForms": [
+		"liudininkas",
+		"liudininkai",
+		"liudininko",
+		"liudininkų",
+		"liudininkui",
+		"liudininkams",
+		"liudininką",
+		"liudininkus",
+		"liudininku",
+		"liudininkais",
+		"liudininke",
+		"liudininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "liùdininkais",
 					"locative": "liùdininkuose",
 					"vocative": "liùdininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liudininkas",
+					"genitive": "liudininko",
+					"dative": "liudininkui",
+					"accusative": "liudininką",
+					"instrumental": "liudininku",
+					"locative": "liudininke",
+					"vocative": "liudininke"
+				},
+				"plural": {
+					"nominative": "liudininkai",
+					"genitive": "liudininkų",
+					"dative": "liudininkams",
+					"accusative": "liudininkus",
+					"instrumental": "liudininkais",
+					"locative": "liudininkuose",
+					"vocative": "liudininkai"
 				}
 			}
 		}

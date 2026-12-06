@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "terminològija",
 	"plain": "terminologija",
+	"stressedForms": [
+		"terminològija"
+	],
+	"plainForms": [
+		"terminologija",
+		"terminologijos",
+		"terminologijų",
+		"terminologijai",
+		"terminologijoms",
+		"terminologiją",
+		"terminologijas",
+		"terminologijomis",
+		"terminologijoje",
+		"terminologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "terminològijomis",
 					"locative": "terminològijose",
 					"vocative": "terminològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "terminologija",
+					"genitive": "terminologijos",
+					"dative": "terminologijai",
+					"accusative": "terminologiją",
+					"instrumental": "terminologija",
+					"locative": "terminologijoje",
+					"vocative": "terminologija"
+				},
+				"plural": {
+					"nominative": "terminologijos",
+					"genitive": "terminologijų",
+					"dative": "terminologijoms",
+					"accusative": "terminologijas",
+					"instrumental": "terminologijomis",
+					"locative": "terminologijose",
+					"vocative": "terminologijos"
 				}
 			}
 		}

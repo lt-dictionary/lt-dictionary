@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vaivõras",
 	"plain": "vaivoras",
+	"stressedForms": [
+		"vaivõras"
+	],
+	"plainForms": [
+		"vaivoras",
+		"vaivorai",
+		"vaivoro",
+		"vaivorų",
+		"vaivorui",
+		"vaivorams",
+		"vaivorą",
+		"vaivorus",
+		"vaivoru",
+		"vaivorais",
+		"vaivore",
+		"vaivoruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaivõrais",
 					"locative": "vaivõruose",
 					"vocative": "vaivõrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaivoras",
+					"genitive": "vaivoro",
+					"dative": "vaivorui",
+					"accusative": "vaivorą",
+					"instrumental": "vaivoru",
+					"locative": "vaivore",
+					"vocative": "vaivore"
+				},
+				"plural": {
+					"nominative": "vaivorai",
+					"genitive": "vaivorų",
+					"dative": "vaivorams",
+					"accusative": "vaivorus",
+					"instrumental": "vaivorais",
+					"locative": "vaivoruose",
+					"vocative": "vaivorai"
 				}
 			}
 		}

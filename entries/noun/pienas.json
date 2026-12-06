@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "píenas",
 	"plain": "pienas",
+	"stressedForms": [
+		"píenas"
+	],
+	"plainForms": [
+		"pienas",
+		"pienai",
+		"pieno",
+		"pienų",
+		"pienui",
+		"pienams",
+		"pieną",
+		"pienus",
+		"pienu",
+		"pienais",
+		"piene",
+		"pienuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "píenais",
 					"locative": "píenuose",
 					"vocative": "píenai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pienas",
+					"genitive": "pieno",
+					"dative": "pienui",
+					"accusative": "pieną",
+					"instrumental": "pienu",
+					"locative": "piene",
+					"vocative": "piene"
+				},
+				"plural": {
+					"nominative": "pienai",
+					"genitive": "pienų",
+					"dative": "pienams",
+					"accusative": "pienus",
+					"instrumental": "pienais",
+					"locative": "pienuose",
+					"vocative": "pienai"
 				}
 			}
 		}

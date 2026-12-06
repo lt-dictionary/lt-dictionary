@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nuálpti",
 	"plain": "nualpti",
+	"stressedForms": [
+		"nuálpti"
+	],
+	"plainForms": [
+		"nualpti",
+		"nualpstu",
+		"nualpau",
+		"nualpdavau",
+		"nualpsiu",
+		"nualpčiau",
+		"nualpsti",
+		"nualpai",
+		"nualpdavai",
+		"nualpsi",
+		"nualptum",
+		"nualptumei",
+		"nualpsta",
+		"nualpo",
+		"nualpdavo",
+		"nualps",
+		"nualptų",
+		"nualpstame",
+		"nualpstam",
+		"nualpome",
+		"nualpom",
+		"nualpdavome",
+		"nualpdavom",
+		"nualpsime",
+		"nualpsim",
+		"nualptumėme",
+		"nualptumėm",
+		"nualptume",
+		"nualpstate",
+		"nualpstat",
+		"nualpote",
+		"nualpot",
+		"nualpdavote",
+		"nualpdavot",
+		"nualpsite",
+		"nualpsit",
+		"nualptumėte",
+		"nualptumėt",
+		"nualpk",
+		"nualpki",
+		"nualpkime",
+		"nualpkim",
+		"nualpkite",
+		"nualpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nuálpk, nuálpki",
 					"secondPlural": "nuálpkite, nuálpkit",
 					"firstPlural": "nuálpkime, nuálpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nualpstu",
+					"secondSingular": "nualpsti",
+					"thirdSingular": "nualpsta",
+					"firstPlural": "nualpstame, nualpstam",
+					"secondPlural": "nualpstate, nualpstat",
+					"thirdPlural": "nualpsta"
+				},
+				"past": {
+					"firstSingular": "nualpau",
+					"secondSingular": "nualpai",
+					"thirdSingular": "nualpo",
+					"firstPlural": "nualpome, nualpom",
+					"secondPlural": "nualpote, nualpot",
+					"thirdPlural": "nualpo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nualpdavau",
+					"secondSingular": "nualpdavai",
+					"thirdSingular": "nualpdavo",
+					"firstPlural": "nualpdavome, nualpdavom",
+					"secondPlural": "nualpdavote, nualpdavot",
+					"thirdPlural": "nualpdavo"
+				},
+				"future": {
+					"firstSingular": "nualpsiu",
+					"secondSingular": "nualpsi",
+					"thirdSingular": "nualps",
+					"firstPlural": "nualpsime, nualpsim",
+					"secondPlural": "nualpsite, nualpsit",
+					"thirdPlural": "nualps"
+				},
+				"conditional": {
+					"firstSingular": "nualpčiau",
+					"secondSingular": "nualptum, nualptumei",
+					"thirdSingular": "nualptų",
+					"firstPlural": "nualptumėme, nualptumėm, nualptume",
+					"secondPlural": "nualptumėte, nualptumėt",
+					"thirdPlural": "nualptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nualpk, nualpki",
+					"secondPlural": "nualpkite, nualpkit",
+					"firstPlural": "nualpkime, nualpkim"
 				}
 			}
 		}

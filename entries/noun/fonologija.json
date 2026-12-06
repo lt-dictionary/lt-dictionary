@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fonològija",
 	"plain": "fonologija",
+	"stressedForms": [
+		"fonològija"
+	],
+	"plainForms": [
+		"fonologija",
+		"fonologijos",
+		"fonologijų",
+		"fonologijai",
+		"fonologijoms",
+		"fonologiją",
+		"fonologijas",
+		"fonologijomis",
+		"fonologijoje",
+		"fonologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fonològijomis",
 					"locative": "fonològijose",
 					"vocative": "fonològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fonologija",
+					"genitive": "fonologijos",
+					"dative": "fonologijai",
+					"accusative": "fonologiją",
+					"instrumental": "fonologija",
+					"locative": "fonologijoje",
+					"vocative": "fonologija"
+				},
+				"plural": {
+					"nominative": "fonologijos",
+					"genitive": "fonologijų",
+					"dative": "fonologijoms",
+					"accusative": "fonologijas",
+					"instrumental": "fonologijomis",
+					"locative": "fonologijose",
+					"vocative": "fonologijos"
 				}
 			}
 		}

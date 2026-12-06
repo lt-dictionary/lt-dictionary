@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kònsulas",
 	"plain": "konsulas",
+	"stressedForms": [
+		"kònsulas"
+	],
+	"plainForms": [
+		"konsulas",
+		"konsulai",
+		"konsulo",
+		"konsulų",
+		"konsului",
+		"konsulams",
+		"konsulą",
+		"konsulus",
+		"konsulu",
+		"konsulais",
+		"konsule",
+		"konsuluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kònsulais",
 					"locative": "kònsuluose",
 					"vocative": "kònsulai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konsulas",
+					"genitive": "konsulo",
+					"dative": "konsului",
+					"accusative": "konsulą",
+					"instrumental": "konsulu",
+					"locative": "konsule",
+					"vocative": "konsule"
+				},
+				"plural": {
+					"nominative": "konsulai",
+					"genitive": "konsulų",
+					"dative": "konsulams",
+					"accusative": "konsulus",
+					"instrumental": "konsulais",
+					"locative": "konsuluose",
+					"vocative": "konsulai"
 				}
 			}
 		}

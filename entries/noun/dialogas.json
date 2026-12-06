@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dialògas",
 	"plain": "dialogas",
+	"stressedForms": [
+		"dialògas"
+	],
+	"plainForms": [
+		"dialogas",
+		"dialogai",
+		"dialogo",
+		"dialogų",
+		"dialogui",
+		"dialogams",
+		"dialogą",
+		"dialogus",
+		"dialogu",
+		"dialogais",
+		"dialoge",
+		"dialoguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dialògais",
 					"locative": "dialòguose",
 					"vocative": "dialògai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dialogas",
+					"genitive": "dialogo",
+					"dative": "dialogui",
+					"accusative": "dialogą",
+					"instrumental": "dialogu",
+					"locative": "dialoge",
+					"vocative": "dialoge"
+				},
+				"plural": {
+					"nominative": "dialogai",
+					"genitive": "dialogų",
+					"dative": "dialogams",
+					"accusative": "dialogus",
+					"instrumental": "dialogais",
+					"locative": "dialoguose",
+					"vocative": "dialogai"
 				}
 			}
 		}

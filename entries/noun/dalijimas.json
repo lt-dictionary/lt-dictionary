@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dalijìmas",
 	"plain": "dalijimas",
+	"stressedForms": [
+		"dalijìmas"
+	],
+	"plainForms": [
+		"dalijimas",
+		"dalijimai",
+		"dalijimo",
+		"dalijimų",
+		"dalijimui",
+		"dalijimams",
+		"dalijimą",
+		"dalijimus",
+		"dalijimu",
+		"dalijimais",
+		"dalijime",
+		"dalijimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dalijìmais",
 					"locative": "dalijìmuose",
 					"vocative": "dalijìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dalijimas",
+					"genitive": "dalijimo",
+					"dative": "dalijimui",
+					"accusative": "dalijimą",
+					"instrumental": "dalijimu",
+					"locative": "dalijime",
+					"vocative": "dalijime"
+				},
+				"plural": {
+					"nominative": "dalijimai",
+					"genitive": "dalijimų",
+					"dative": "dalijimams",
+					"accusative": "dalijimus",
+					"instrumental": "dalijimais",
+					"locative": "dalijimuose",
+					"vocative": "dalijimai"
 				}
 			}
 		}

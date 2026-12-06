@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "teòrija",
 	"plain": "teorija",
+	"stressedForms": [
+		"teòrija"
+	],
+	"plainForms": [
+		"teorija",
+		"teorijos",
+		"teorijų",
+		"teorijai",
+		"teorijoms",
+		"teoriją",
+		"teorijas",
+		"teorijomis",
+		"teorijoje",
+		"teorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "teòrijomis",
 					"locative": "teòrijose",
 					"vocative": "teòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teorija",
+					"genitive": "teorijos",
+					"dative": "teorijai",
+					"accusative": "teoriją",
+					"instrumental": "teorija",
+					"locative": "teorijoje",
+					"vocative": "teorija"
+				},
+				"plural": {
+					"nominative": "teorijos",
+					"genitive": "teorijų",
+					"dative": "teorijoms",
+					"accusative": "teorijas",
+					"instrumental": "teorijomis",
+					"locative": "teorijose",
+					"vocative": "teorijos"
 				}
 			}
 		}

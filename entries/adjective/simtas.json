@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "šim̃tas",
 	"plain": "šimtas",
+	"stressedForms": [
+		"šim̃tas"
+	],
+	"plainForms": [
+		"šimtas",
+		"šimti",
+		"šimta",
+		"šimtos",
+		"šimto",
+		"šimtų",
+		"šimtam",
+		"šimtiems",
+		"šimtai",
+		"šimtoms",
+		"šimtą",
+		"šimtus",
+		"šimtu",
+		"šimtais",
+		"šimtomis",
+		"šimtame",
+		"šimtuose",
+		"šimtoje",
+		"šimtose",
+		"šimtasis",
+		"šimtieji",
+		"šimtoji",
+		"šimtosios",
+		"šimtojo",
+		"šimtųjų",
+		"šimtajam",
+		"šimtiesiems",
+		"šimtajai",
+		"šimtosioms",
+		"šimtąjį",
+		"šimtuosius",
+		"šimtąją",
+		"šimtąsias",
+		"šimtuoju",
+		"šimtaisiais",
+		"šimtąja",
+		"šimtosiomis",
+		"šimtajame",
+		"šimtuosiuose",
+		"šimtojoje",
+		"šimtosiose",
+		"šimtesnis",
+		"šimtesni",
+		"šimtesnė",
+		"šimtesnės",
+		"šimtesnio",
+		"šimtesnių",
+		"šimtesniam",
+		"šimtesniems",
+		"šimtesnei",
+		"šimtesnėms",
+		"šimtesnį",
+		"šimtesnius",
+		"šimtesnę",
+		"šimtesnes",
+		"šimtesniu",
+		"šimtesniais",
+		"šimtesne",
+		"šimtesnėmis",
+		"šimtesniame",
+		"šimtesniuose",
+		"šimtesnėje",
+		"šimtesnėse",
+		"šimčiausias",
+		"šimčiausi",
+		"šimčiausia",
+		"šimčiausios",
+		"šimčiausio",
+		"šimčiausių",
+		"šimčiausiam",
+		"šimčiausiems",
+		"šimčiausiai",
+		"šimčiausioms",
+		"šimčiausią",
+		"šimčiausius",
+		"šimčiausiu",
+		"šimčiausiais",
+		"šimčiausiomis",
+		"šimčiausiame",
+		"šimčiausiuose",
+		"šimčiausioje",
+		"šimčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "šimčiáusiomis",
 					"locative": "šimčiáusiose",
 					"vocative": "šimčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šimtas",
+					"genitive": "šimto",
+					"dative": "šimtam",
+					"accusative": "šimtą",
+					"instrumental": "šimtu",
+					"locative": "šimtame",
+					"vocative": "šimtas"
+				},
+				"masculine.plural": {
+					"nominative": "šimti",
+					"genitive": "šimtų",
+					"dative": "šimtiems",
+					"accusative": "šimtus",
+					"instrumental": "šimtais",
+					"locative": "šimtuose",
+					"vocative": "šimti"
+				},
+				"feminine.singular": {
+					"nominative": "šimta",
+					"genitive": "šimtos",
+					"dative": "šimtai",
+					"accusative": "šimtą",
+					"instrumental": "šimta",
+					"locative": "šimtoje",
+					"vocative": "šimta"
+				},
+				"feminine.plural": {
+					"nominative": "šimtos",
+					"genitive": "šimtų",
+					"dative": "šimtoms",
+					"accusative": "šimtas",
+					"instrumental": "šimtomis",
+					"locative": "šimtose",
+					"vocative": "šimtos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šimtasis",
+					"genitive": "šimtojo",
+					"dative": "šimtajam",
+					"accusative": "šimtąjį",
+					"instrumental": "šimtuoju",
+					"locative": "šimtajame",
+					"vocative": "šimtasis"
+				},
+				"masculine.plural": {
+					"nominative": "šimtieji",
+					"genitive": "šimtųjų",
+					"dative": "šimtiesiems",
+					"accusative": "šimtuosius",
+					"instrumental": "šimtaisiais",
+					"locative": "šimtuosiuose",
+					"vocative": "šimtieji"
+				},
+				"feminine.singular": {
+					"nominative": "šimtoji",
+					"genitive": "šimtosios",
+					"dative": "šimtajai",
+					"accusative": "šimtąją",
+					"instrumental": "šimtąja",
+					"locative": "šimtojoje",
+					"vocative": "šimtoji"
+				},
+				"feminine.plural": {
+					"nominative": "šimtosios",
+					"genitive": "šimtųjų",
+					"dative": "šimtosioms",
+					"accusative": "šimtąsias",
+					"instrumental": "šimtosiomis",
+					"locative": "šimtosiose",
+					"vocative": "šimtosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "šimtesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šimtesnis",
+					"genitive": "šimtesnio",
+					"dative": "šimtesniam",
+					"accusative": "šimtesnį",
+					"instrumental": "šimtesniu",
+					"locative": "šimtesniame",
+					"vocative": "šimtesnis"
+				},
+				"masculine.plural": {
+					"nominative": "šimtesni",
+					"genitive": "šimtesnių",
+					"dative": "šimtesniems",
+					"accusative": "šimtesnius",
+					"instrumental": "šimtesniais",
+					"locative": "šimtesniuose",
+					"vocative": "šimtesni"
+				},
+				"feminine.singular": {
+					"nominative": "šimtesnė",
+					"genitive": "šimtesnės",
+					"dative": "šimtesnei",
+					"accusative": "šimtesnę",
+					"instrumental": "šimtesne",
+					"locative": "šimtesnėje",
+					"vocative": "šimtesnė"
+				},
+				"feminine.plural": {
+					"nominative": "šimtesnės",
+					"genitive": "šimtesnių",
+					"dative": "šimtesnėms",
+					"accusative": "šimtesnes",
+					"instrumental": "šimtesnėmis",
+					"locative": "šimtesnėse",
+					"vocative": "šimtesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "šimčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šimčiausias",
+					"genitive": "šimčiausio",
+					"dative": "šimčiausiam",
+					"accusative": "šimčiausią",
+					"instrumental": "šimčiausiu",
+					"locative": "šimčiausiame",
+					"vocative": "šimčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "šimčiausi",
+					"genitive": "šimčiausių",
+					"dative": "šimčiausiems",
+					"accusative": "šimčiausius",
+					"instrumental": "šimčiausiais",
+					"locative": "šimčiausiuose",
+					"vocative": "šimčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "šimčiausia",
+					"genitive": "šimčiausios",
+					"dative": "šimčiausiai",
+					"accusative": "šimčiausią",
+					"instrumental": "šimčiausia",
+					"locative": "šimčiausioje",
+					"vocative": "šimčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "šimčiausios",
+					"genitive": "šimčiausių",
+					"dative": "šimčiausioms",
+					"accusative": "šimčiausias",
+					"instrumental": "šimčiausiomis",
+					"locative": "šimčiausiose",
+					"vocative": "šimčiausios"
 				}
 			}
 		}

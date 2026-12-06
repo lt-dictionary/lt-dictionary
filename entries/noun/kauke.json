@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "káukė",
 	"plain": "kaukė",
+	"stressedForms": [
+		"káukė"
+	],
+	"plainForms": [
+		"kaukė",
+		"kaukės",
+		"kaukių",
+		"kaukei",
+		"kaukėms",
+		"kaukę",
+		"kaukes",
+		"kauke",
+		"kaukėmis",
+		"kaukėje",
+		"kaukėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "káukėmis",
 					"locative": "káukėse",
 					"vocative": "káukės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaukė",
+					"genitive": "kaukės",
+					"dative": "kaukei",
+					"accusative": "kaukę",
+					"instrumental": "kauke",
+					"locative": "kaukėje",
+					"vocative": "kauke"
+				},
+				"plural": {
+					"nominative": "kaukės",
+					"genitive": "kaukių",
+					"dative": "kaukėms",
+					"accusative": "kaukes",
+					"instrumental": "kaukėmis",
+					"locative": "kaukėse",
+					"vocative": "kaukės"
 				}
 			}
 		}

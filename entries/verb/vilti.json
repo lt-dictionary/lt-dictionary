@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vìlti",
 	"plain": "vilti",
+	"stressedForms": [
+		"vìlti"
+	],
+	"plainForms": [
+		"vilti",
+		"viliu",
+		"vyliau",
+		"vildavau",
+		"vilsiu",
+		"vilčiau",
+		"vili",
+		"vylei",
+		"vildavai",
+		"vilsi",
+		"viltum",
+		"viltumei",
+		"vilia",
+		"vylė",
+		"vildavo",
+		"vils",
+		"viltų",
+		"viliame",
+		"viliam",
+		"vylėme",
+		"vylėm",
+		"vildavome",
+		"vildavom",
+		"vilsime",
+		"vilsim",
+		"viltumėme",
+		"viltumėm",
+		"viltume",
+		"viliate",
+		"viliat",
+		"vylėte",
+		"vylėt",
+		"vildavote",
+		"vildavot",
+		"vilsite",
+		"vilsit",
+		"viltumėte",
+		"viltumėt",
+		"vilk",
+		"vilki",
+		"vilkime",
+		"vilkim",
+		"vilkite",
+		"vilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vìlk, vìlki",
 					"secondPlural": "vìlkite, vìlkit",
 					"firstPlural": "vìlkime, vìlkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "viliu",
+					"secondSingular": "vili",
+					"thirdSingular": "vilia",
+					"firstPlural": "viliame, viliam",
+					"secondPlural": "viliate, viliat",
+					"thirdPlural": "vilia"
+				},
+				"past": {
+					"firstSingular": "vyliau",
+					"secondSingular": "vylei",
+					"thirdSingular": "vylė",
+					"firstPlural": "vylėme, vylėm",
+					"secondPlural": "vylėte, vylėt",
+					"thirdPlural": "vylė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vildavau",
+					"secondSingular": "vildavai",
+					"thirdSingular": "vildavo",
+					"firstPlural": "vildavome, vildavom",
+					"secondPlural": "vildavote, vildavot",
+					"thirdPlural": "vildavo"
+				},
+				"future": {
+					"firstSingular": "vilsiu",
+					"secondSingular": "vilsi",
+					"thirdSingular": "vils",
+					"firstPlural": "vilsime, vilsim",
+					"secondPlural": "vilsite, vilsit",
+					"thirdPlural": "vils"
+				},
+				"conditional": {
+					"firstSingular": "vilčiau",
+					"secondSingular": "viltum, viltumei",
+					"thirdSingular": "viltų",
+					"firstPlural": "viltumėme, viltumėm, viltume",
+					"secondPlural": "viltumėte, viltumėt",
+					"thirdPlural": "viltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vilk, vilki",
+					"secondPlural": "vilkite, vilkit",
+					"firstPlural": "vilkime, vilkim"
 				}
 			}
 		}

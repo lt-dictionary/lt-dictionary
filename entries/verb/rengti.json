@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "reñgti",
 	"plain": "rengti",
+	"stressedForms": [
+		"reñgti"
+	],
+	"plainForms": [
+		"rengti",
+		"rengiu",
+		"rengiau",
+		"rengdavau",
+		"rengsiu",
+		"rengčiau",
+		"rengi",
+		"rengei",
+		"rengdavai",
+		"rengsi",
+		"rengtum",
+		"rengtumei",
+		"rengia",
+		"rengė",
+		"rengdavo",
+		"rengs",
+		"rengtų",
+		"rengiame",
+		"rengiam",
+		"rengėme",
+		"rengėm",
+		"rengdavome",
+		"rengdavom",
+		"rengsime",
+		"rengsim",
+		"rengtumėme",
+		"rengtumėm",
+		"rengtume",
+		"rengiate",
+		"rengiat",
+		"rengėte",
+		"rengėt",
+		"rengdavote",
+		"rengdavot",
+		"rengsite",
+		"rengsit",
+		"rengtumėte",
+		"rengtumėt",
+		"renk",
+		"renki",
+		"renkime",
+		"renkim",
+		"renkite",
+		"renkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "reñk, reñki",
 					"secondPlural": "reñkite, reñkit",
 					"firstPlural": "reñkime, reñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rengiu",
+					"secondSingular": "rengi",
+					"thirdSingular": "rengia",
+					"firstPlural": "rengiame, rengiam",
+					"secondPlural": "rengiate, rengiat",
+					"thirdPlural": "rengia"
+				},
+				"past": {
+					"firstSingular": "rengiau",
+					"secondSingular": "rengei",
+					"thirdSingular": "rengė",
+					"firstPlural": "rengėme, rengėm",
+					"secondPlural": "rengėte, rengėt",
+					"thirdPlural": "rengė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rengdavau",
+					"secondSingular": "rengdavai",
+					"thirdSingular": "rengdavo",
+					"firstPlural": "rengdavome, rengdavom",
+					"secondPlural": "rengdavote, rengdavot",
+					"thirdPlural": "rengdavo"
+				},
+				"future": {
+					"firstSingular": "rengsiu",
+					"secondSingular": "rengsi",
+					"thirdSingular": "rengs",
+					"firstPlural": "rengsime, rengsim",
+					"secondPlural": "rengsite, rengsit",
+					"thirdPlural": "rengs"
+				},
+				"conditional": {
+					"firstSingular": "rengčiau",
+					"secondSingular": "rengtum, rengtumei",
+					"thirdSingular": "rengtų",
+					"firstPlural": "rengtumėme, rengtumėm, rengtume",
+					"secondPlural": "rengtumėte, rengtumėt",
+					"thirdPlural": "rengtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "renk, renki",
+					"secondPlural": "renkite, renkit",
+					"firstPlural": "renkime, renkim"
 				}
 			}
 		}

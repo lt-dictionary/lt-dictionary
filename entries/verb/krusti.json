@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "krùšti",
 	"plain": "krušti",
+	"stressedForms": [
+		"krùšti"
+	],
+	"plainForms": [
+		"krušti",
+		"krušu",
+		"krušau",
+		"krušdavau",
+		"krušiu",
+		"kruščiau",
+		"kruši",
+		"krušai",
+		"krušdavai",
+		"kruštum",
+		"kruštumei",
+		"kruša",
+		"krušo",
+		"krušdavo",
+		"kruš",
+		"kruštų",
+		"krušame",
+		"krušam",
+		"krušome",
+		"krušom",
+		"krušdavome",
+		"krušdavom",
+		"krušime",
+		"krušim",
+		"kruštumėme",
+		"kruštumėm",
+		"kruštume",
+		"krušate",
+		"krušat",
+		"krušote",
+		"krušot",
+		"krušdavote",
+		"krušdavot",
+		"krušite",
+		"krušit",
+		"kruštumėte",
+		"kruštumėt",
+		"krušk",
+		"kruški",
+		"kruškime",
+		"kruškim",
+		"kruškite",
+		"kruškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "krùšk, krùški",
 					"secondPlural": "krùškite, krùškit",
 					"firstPlural": "krùškime, krùškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krušu",
+					"secondSingular": "kruši",
+					"thirdSingular": "kruša",
+					"firstPlural": "krušame, krušam",
+					"secondPlural": "krušate, krušat",
+					"thirdPlural": "kruša"
+				},
+				"past": {
+					"firstSingular": "krušau",
+					"secondSingular": "krušai",
+					"thirdSingular": "krušo",
+					"firstPlural": "krušome, krušom",
+					"secondPlural": "krušote, krušot",
+					"thirdPlural": "krušo"
+				},
+				"pastFrequent": {
+					"firstSingular": "krušdavau",
+					"secondSingular": "krušdavai",
+					"thirdSingular": "krušdavo",
+					"firstPlural": "krušdavome, krušdavom",
+					"secondPlural": "krušdavote, krušdavot",
+					"thirdPlural": "krušdavo"
+				},
+				"future": {
+					"firstSingular": "krušiu",
+					"secondSingular": "kruši",
+					"thirdSingular": "kruš",
+					"firstPlural": "krušime, krušim",
+					"secondPlural": "krušite, krušit",
+					"thirdPlural": "kruš"
+				},
+				"conditional": {
+					"firstSingular": "kruščiau",
+					"secondSingular": "kruštum, kruštumei",
+					"thirdSingular": "kruštų",
+					"firstPlural": "kruštumėme, kruštumėm, kruštume",
+					"secondPlural": "kruštumėte, kruštumėt",
+					"thirdPlural": "kruštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krušk, kruški",
+					"secondPlural": "kruškite, kruškit",
+					"firstPlural": "kruškime, kruškim"
 				}
 			}
 		}

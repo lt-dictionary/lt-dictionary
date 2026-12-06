@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "organizúoti",
 	"plain": "organizuoti",
+	"stressedForms": [
+		"organizúoti"
+	],
+	"plainForms": [
+		"organizuoti",
+		"organizuoju",
+		"organizavau",
+		"organizuodavau",
+		"organizuosiu",
+		"organizuočiau",
+		"organizuoji",
+		"organizavai",
+		"organizuodavai",
+		"organizuosi",
+		"organizuotum",
+		"organizuotumei",
+		"organizuoja",
+		"organizavo",
+		"organizuodavo",
+		"organizuos",
+		"organizuotų",
+		"organizuojame",
+		"organizuojam",
+		"organizavome",
+		"organizavom",
+		"organizuodavome",
+		"organizuodavom",
+		"organizuosime",
+		"organizuosim",
+		"organizuotumėme",
+		"organizuotumėm",
+		"organizuotume",
+		"organizuojate",
+		"organizuojat",
+		"organizavote",
+		"organizavot",
+		"organizuodavote",
+		"organizuodavot",
+		"organizuosite",
+		"organizuosit",
+		"organizuotumėte",
+		"organizuotumėt",
+		"organizuok",
+		"organizuoki",
+		"organizuokime",
+		"organizuokim",
+		"organizuokite",
+		"organizuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "organizúok, organizúoki",
 					"secondPlural": "organizúokite, organizúokit",
 					"firstPlural": "organizúokime, organizúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "organizuoju",
+					"secondSingular": "organizuoji",
+					"thirdSingular": "organizuoja",
+					"firstPlural": "organizuojame, organizuojam",
+					"secondPlural": "organizuojate, organizuojat",
+					"thirdPlural": "organizuoja"
+				},
+				"past": {
+					"firstSingular": "organizavau",
+					"secondSingular": "organizavai",
+					"thirdSingular": "organizavo",
+					"firstPlural": "organizavome, organizavom",
+					"secondPlural": "organizavote, organizavot",
+					"thirdPlural": "organizavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "organizuodavau",
+					"secondSingular": "organizuodavai",
+					"thirdSingular": "organizuodavo",
+					"firstPlural": "organizuodavome, organizuodavom",
+					"secondPlural": "organizuodavote, organizuodavot",
+					"thirdPlural": "organizuodavo"
+				},
+				"future": {
+					"firstSingular": "organizuosiu",
+					"secondSingular": "organizuosi",
+					"thirdSingular": "organizuos",
+					"firstPlural": "organizuosime, organizuosim",
+					"secondPlural": "organizuosite, organizuosit",
+					"thirdPlural": "organizuos"
+				},
+				"conditional": {
+					"firstSingular": "organizuočiau",
+					"secondSingular": "organizuotum, organizuotumei",
+					"thirdSingular": "organizuotų",
+					"firstPlural": "organizuotumėme, organizuotumėm, organizuotume",
+					"secondPlural": "organizuotumėte, organizuotumėt",
+					"thirdPlural": "organizuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "organizuok, organizuoki",
+					"secondPlural": "organizuokite, organizuokit",
+					"firstPlural": "organizuokime, organizuokim"
 				}
 			}
 		}

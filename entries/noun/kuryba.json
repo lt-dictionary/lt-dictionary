@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kūrýba",
 	"plain": "kūryba",
+	"stressedForms": [
+		"kūrýba"
+	],
+	"plainForms": [
+		"kūryba",
+		"kūrybos",
+		"kūrybų",
+		"kūrybai",
+		"kūryboms",
+		"kūrybą",
+		"kūrybas",
+		"kūrybomis",
+		"kūryboje",
+		"kūrybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kūrýbomis",
 					"locative": "kūrýbose",
 					"vocative": "kūrýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kūryba",
+					"genitive": "kūrybos",
+					"dative": "kūrybai",
+					"accusative": "kūrybą",
+					"instrumental": "kūryba",
+					"locative": "kūryboje",
+					"vocative": "kūryba"
+				},
+				"plural": {
+					"nominative": "kūrybos",
+					"genitive": "kūrybų",
+					"dative": "kūryboms",
+					"accusative": "kūrybas",
+					"instrumental": "kūrybomis",
+					"locative": "kūrybose",
+					"vocative": "kūrybos"
 				}
 			}
 		}

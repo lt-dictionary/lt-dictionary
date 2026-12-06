@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nutarìmas",
 	"plain": "nutarimas",
+	"stressedForms": [
+		"nutarìmas"
+	],
+	"plainForms": [
+		"nutarimas",
+		"nutarimai",
+		"nutarimo",
+		"nutarimų",
+		"nutarimui",
+		"nutarimams",
+		"nutarimą",
+		"nutarimus",
+		"nutarimu",
+		"nutarimais",
+		"nutarime",
+		"nutarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nutarìmais",
 					"locative": "nutarìmuose",
 					"vocative": "nutarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nutarimas",
+					"genitive": "nutarimo",
+					"dative": "nutarimui",
+					"accusative": "nutarimą",
+					"instrumental": "nutarimu",
+					"locative": "nutarime",
+					"vocative": "nutarime"
+				},
+				"plural": {
+					"nominative": "nutarimai",
+					"genitive": "nutarimų",
+					"dative": "nutarimams",
+					"accusative": "nutarimus",
+					"instrumental": "nutarimais",
+					"locative": "nutarimuose",
+					"vocative": "nutarimai"
 				}
 			}
 		}

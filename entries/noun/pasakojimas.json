@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pasakójimas",
 	"plain": "pasakojimas",
+	"stressedForms": [
+		"pasakójimas"
+	],
+	"plainForms": [
+		"pasakojimas",
+		"pasakojimai",
+		"pasakojimo",
+		"pasakojimų",
+		"pasakojimui",
+		"pasakojimams",
+		"pasakojimą",
+		"pasakojimus",
+		"pasakojimu",
+		"pasakojimais",
+		"pasakojime",
+		"pasakojimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pasakójimais",
 					"locative": "pasakójimuose",
 					"vocative": "pasakójimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pasakojimas",
+					"genitive": "pasakojimo",
+					"dative": "pasakojimui",
+					"accusative": "pasakojimą",
+					"instrumental": "pasakojimu",
+					"locative": "pasakojime",
+					"vocative": "pasakojime"
+				},
+				"plural": {
+					"nominative": "pasakojimai",
+					"genitive": "pasakojimų",
+					"dative": "pasakojimams",
+					"accusative": "pasakojimus",
+					"instrumental": "pasakojimais",
+					"locative": "pasakojimuose",
+					"vocative": "pasakojimai"
 				}
 			}
 		}

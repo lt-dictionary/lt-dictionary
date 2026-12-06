@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "patikė́ti",
 	"plain": "patikėti",
+	"stressedForms": [
+		"patikė́ti"
+	],
+	"plainForms": [
+		"patikėti",
+		"patikiu",
+		"patikėjau",
+		"patikėdavau",
+		"patikėsiu",
+		"patikėčiau",
+		"patiki",
+		"patikėjai",
+		"patikėdavai",
+		"patikėsi",
+		"patikėtum",
+		"patikėtumei",
+		"patikėjo",
+		"patikėdavo",
+		"patikės",
+		"patikėtų",
+		"patikime",
+		"patikim",
+		"patikėjome",
+		"patikėjom",
+		"patikėdavome",
+		"patikėdavom",
+		"patikėsime",
+		"patikėsim",
+		"patikėtumėme",
+		"patikėtumėm",
+		"patikėtume",
+		"patikite",
+		"patikit",
+		"patikėjote",
+		"patikėjot",
+		"patikėdavote",
+		"patikėdavot",
+		"patikėsite",
+		"patikėsit",
+		"patikėtumėte",
+		"patikėtumėt",
+		"patikėk",
+		"patikėki",
+		"patikėkime",
+		"patikėkim",
+		"patikėkite",
+		"patikėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "patikė́k, patikė́ki",
 					"secondPlural": "patikė́kite, patikė́kit",
 					"firstPlural": "patikė́kime, patikė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patikiu",
+					"secondSingular": "patiki",
+					"thirdSingular": "patiki",
+					"firstPlural": "patikime, patikim",
+					"secondPlural": "patikite, patikit",
+					"thirdPlural": "patiki"
+				},
+				"past": {
+					"firstSingular": "patikėjau",
+					"secondSingular": "patikėjai",
+					"thirdSingular": "patikėjo",
+					"firstPlural": "patikėjome, patikėjom",
+					"secondPlural": "patikėjote, patikėjot",
+					"thirdPlural": "patikėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "patikėdavau",
+					"secondSingular": "patikėdavai",
+					"thirdSingular": "patikėdavo",
+					"firstPlural": "patikėdavome, patikėdavom",
+					"secondPlural": "patikėdavote, patikėdavot",
+					"thirdPlural": "patikėdavo"
+				},
+				"future": {
+					"firstSingular": "patikėsiu",
+					"secondSingular": "patikėsi",
+					"thirdSingular": "patikės",
+					"firstPlural": "patikėsime, patikėsim",
+					"secondPlural": "patikėsite, patikėsit",
+					"thirdPlural": "patikės"
+				},
+				"conditional": {
+					"firstSingular": "patikėčiau",
+					"secondSingular": "patikėtum, patikėtumei",
+					"thirdSingular": "patikėtų",
+					"firstPlural": "patikėtumėme, patikėtumėm, patikėtume",
+					"secondPlural": "patikėtumėte, patikėtumėt",
+					"thirdPlural": "patikėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patikėk, patikėki",
+					"secondPlural": "patikėkite, patikėkit",
+					"firstPlural": "patikėkime, patikėkim"
 				}
 			}
 		}

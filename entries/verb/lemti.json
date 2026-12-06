@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lem̃ti",
 	"plain": "lemti",
+	"stressedForms": [
+		"lem̃ti"
+	],
+	"plainForms": [
+		"lemti",
+		"lemiu",
+		"lėmiau",
+		"lemdavau",
+		"lemsiu",
+		"lemčiau",
+		"lemi",
+		"lėmei",
+		"lemdavai",
+		"lemsi",
+		"lemtum",
+		"lemtumei",
+		"lemia",
+		"lėmė",
+		"lemdavo",
+		"lems",
+		"lemtų",
+		"lemiame",
+		"lemiam",
+		"lėmėme",
+		"lėmėm",
+		"lemdavome",
+		"lemdavom",
+		"lemsime",
+		"lemsim",
+		"lemtumėme",
+		"lemtumėm",
+		"lemtume",
+		"lemiate",
+		"lemiat",
+		"lėmėte",
+		"lėmėt",
+		"lemdavote",
+		"lemdavot",
+		"lemsite",
+		"lemsit",
+		"lemtumėte",
+		"lemtumėt",
+		"lemk",
+		"lemki",
+		"lemkime",
+		"lemkim",
+		"lemkite",
+		"lemkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lem̃k, lem̃ki",
 					"secondPlural": "lem̃kite, lem̃kit",
 					"firstPlural": "lem̃kime, lem̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lemiu",
+					"secondSingular": "lemi",
+					"thirdSingular": "lemia",
+					"firstPlural": "lemiame, lemiam",
+					"secondPlural": "lemiate, lemiat",
+					"thirdPlural": "lemia"
+				},
+				"past": {
+					"firstSingular": "lėmiau",
+					"secondSingular": "lėmei",
+					"thirdSingular": "lėmė",
+					"firstPlural": "lėmėme, lėmėm",
+					"secondPlural": "lėmėte, lėmėt",
+					"thirdPlural": "lėmė"
+				},
+				"pastFrequent": {
+					"firstSingular": "lemdavau",
+					"secondSingular": "lemdavai",
+					"thirdSingular": "lemdavo",
+					"firstPlural": "lemdavome, lemdavom",
+					"secondPlural": "lemdavote, lemdavot",
+					"thirdPlural": "lemdavo"
+				},
+				"future": {
+					"firstSingular": "lemsiu",
+					"secondSingular": "lemsi",
+					"thirdSingular": "lems",
+					"firstPlural": "lemsime, lemsim",
+					"secondPlural": "lemsite, lemsit",
+					"thirdPlural": "lems"
+				},
+				"conditional": {
+					"firstSingular": "lemčiau",
+					"secondSingular": "lemtum, lemtumei",
+					"thirdSingular": "lemtų",
+					"firstPlural": "lemtumėme, lemtumėm, lemtume",
+					"secondPlural": "lemtumėte, lemtumėt",
+					"thirdPlural": "lemtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lemk, lemki",
+					"secondPlural": "lemkite, lemkit",
+					"firstPlural": "lemkime, lemkim"
 				}
 			}
 		}

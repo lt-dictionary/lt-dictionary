@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "abseñtas",
 	"plain": "absentas",
+	"stressedForms": [
+		"abseñtas"
+	],
+	"plainForms": [
+		"absentas",
+		"absentai",
+		"absento",
+		"absentų",
+		"absentui",
+		"absentams",
+		"absentą",
+		"absentus",
+		"absentu",
+		"absentais",
+		"absente",
+		"absentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "abseñtais",
 					"locative": "abseñtuose",
 					"vocative": "abseñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "absentas",
+					"genitive": "absento",
+					"dative": "absentui",
+					"accusative": "absentą",
+					"instrumental": "absentu",
+					"locative": "absente",
+					"vocative": "absente"
+				},
+				"plural": {
+					"nominative": "absentai",
+					"genitive": "absentų",
+					"dative": "absentams",
+					"accusative": "absentus",
+					"instrumental": "absentais",
+					"locative": "absentuose",
+					"vocative": "absentai"
 				}
 			}
 		}

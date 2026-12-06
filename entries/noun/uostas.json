@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "úostas",
 	"plain": "uostas",
+	"stressedForms": [
+		"úostas"
+	],
+	"plainForms": [
+		"uostas",
+		"uostai",
+		"uosto",
+		"uostų",
+		"uostui",
+		"uostams",
+		"uostą",
+		"uostus",
+		"uostu",
+		"uostais",
+		"uoste",
+		"uostuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "úostais",
 					"locative": "úostuose",
 					"vocative": "úostai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "uostas",
+					"genitive": "uosto",
+					"dative": "uostui",
+					"accusative": "uostą",
+					"instrumental": "uostu",
+					"locative": "uoste",
+					"vocative": "uoste"
+				},
+				"plural": {
+					"nominative": "uostai",
+					"genitive": "uostų",
+					"dative": "uostams",
+					"accusative": "uostus",
+					"instrumental": "uostais",
+					"locative": "uostuose",
+					"vocative": "uostai"
 				}
 			}
 		}

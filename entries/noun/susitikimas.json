@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "susitikìmas",
 	"plain": "susitikimas",
+	"stressedForms": [
+		"susitikìmas"
+	],
+	"plainForms": [
+		"susitikimas",
+		"susitikimai",
+		"susitikimo",
+		"susitikimų",
+		"susitikimui",
+		"susitikimams",
+		"susitikimą",
+		"susitikimus",
+		"susitikimu",
+		"susitikimais",
+		"susitikime",
+		"susitikimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "susitikìmais",
 					"locative": "susitikìmuose",
 					"vocative": "susitikìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "susitikimas",
+					"genitive": "susitikimo",
+					"dative": "susitikimui",
+					"accusative": "susitikimą",
+					"instrumental": "susitikimu",
+					"locative": "susitikime",
+					"vocative": "susitikime"
+				},
+				"plural": {
+					"nominative": "susitikimai",
+					"genitive": "susitikimų",
+					"dative": "susitikimams",
+					"accusative": "susitikimus",
+					"instrumental": "susitikimais",
+					"locative": "susitikimuose",
+					"vocative": "susitikimai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Portugãlija",
 	"plain": "Portugalija",
+	"stressedForms": [
+		"Portugãlija"
+	],
+	"plainForms": [
+		"Portugalija",
+		"Portugalijos",
+		"Portugalijų",
+		"Portugalijai",
+		"Portugalijoms",
+		"Portugaliją",
+		"Portugalijas",
+		"Portugalijomis",
+		"Portugalijoje",
+		"Portugalijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Portugãlijomis",
 					"locative": "Portugãlijose",
 					"vocative": "Portugãlijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Portugalija",
+					"genitive": "Portugalijos",
+					"dative": "Portugalijai",
+					"accusative": "Portugaliją",
+					"instrumental": "Portugalija",
+					"locative": "Portugalijoje",
+					"vocative": "Portugalija"
+				},
+				"plural": {
+					"nominative": "Portugalijos",
+					"genitive": "Portugalijų",
+					"dative": "Portugalijoms",
+					"accusative": "Portugalijas",
+					"instrumental": "Portugalijomis",
+					"locative": "Portugalijose",
+					"vocative": "Portugalijos"
 				}
 			}
 		}

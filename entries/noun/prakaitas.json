@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prãkaitas",
 	"plain": "prakaitas",
+	"stressedForms": [
+		"prãkaitas"
+	],
+	"plainForms": [
+		"prakaitas",
+		"prakaitai",
+		"prakaito",
+		"prakaitų",
+		"prakaitui",
+		"prakaitams",
+		"prakaitą",
+		"prakaitus",
+		"prakaitu",
+		"prakaitais",
+		"prakaite",
+		"prakaituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prakaitaĩs",
 					"locative": "prakaituosè",
 					"vocative": "prakaitaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prakaitas",
+					"genitive": "prakaito",
+					"dative": "prakaitui",
+					"accusative": "prakaitą",
+					"instrumental": "prakaitu",
+					"locative": "prakaite",
+					"vocative": "prakaite"
+				},
+				"plural": {
+					"nominative": "prakaitai",
+					"genitive": "prakaitų",
+					"dative": "prakaitams",
+					"accusative": "prakaitus",
+					"instrumental": "prakaitais",
+					"locative": "prakaituose",
+					"vocative": "prakaitai"
 				}
 			}
 		}

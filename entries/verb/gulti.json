@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gul̃ti",
 	"plain": "gulti",
+	"stressedForms": [
+		"gul̃ti"
+	],
+	"plainForms": [
+		"gulti",
+		"gulu",
+		"guliau",
+		"guldavau",
+		"gulsiu",
+		"gulčiau",
+		"guli",
+		"gulei",
+		"guldavai",
+		"gulsi",
+		"gultum",
+		"gultumei",
+		"gula",
+		"gulė",
+		"guldavo",
+		"guls",
+		"gultų",
+		"gulame",
+		"gulam",
+		"gulėme",
+		"gulėm",
+		"guldavome",
+		"guldavom",
+		"gulsime",
+		"gulsim",
+		"gultumėme",
+		"gultumėm",
+		"gultume",
+		"gulate",
+		"gulat",
+		"gulėte",
+		"gulėt",
+		"guldavote",
+		"guldavot",
+		"gulsite",
+		"gulsit",
+		"gultumėte",
+		"gultumėt",
+		"gulk",
+		"gulki",
+		"gulkime",
+		"gulkim",
+		"gulkite",
+		"gulkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gul̃k, gul̃ki",
 					"secondPlural": "gul̃kite, gul̃kit",
 					"firstPlural": "gul̃kime, gul̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gulu",
+					"secondSingular": "guli",
+					"thirdSingular": "gula",
+					"firstPlural": "gulame, gulam",
+					"secondPlural": "gulate, gulat",
+					"thirdPlural": "gula"
+				},
+				"past": {
+					"firstSingular": "guliau",
+					"secondSingular": "gulei",
+					"thirdSingular": "gulė",
+					"firstPlural": "gulėme, gulėm",
+					"secondPlural": "gulėte, gulėt",
+					"thirdPlural": "gulė"
+				},
+				"pastFrequent": {
+					"firstSingular": "guldavau",
+					"secondSingular": "guldavai",
+					"thirdSingular": "guldavo",
+					"firstPlural": "guldavome, guldavom",
+					"secondPlural": "guldavote, guldavot",
+					"thirdPlural": "guldavo"
+				},
+				"future": {
+					"firstSingular": "gulsiu",
+					"secondSingular": "gulsi",
+					"thirdSingular": "guls",
+					"firstPlural": "gulsime, gulsim",
+					"secondPlural": "gulsite, gulsit",
+					"thirdPlural": "guls"
+				},
+				"conditional": {
+					"firstSingular": "gulčiau",
+					"secondSingular": "gultum, gultumei",
+					"thirdSingular": "gultų",
+					"firstPlural": "gultumėme, gultumėm, gultume",
+					"secondPlural": "gultumėte, gultumėt",
+					"thirdPlural": "gultų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gulk, gulki",
+					"secondPlural": "gulkite, gulkit",
+					"firstPlural": "gulkime, gulkim"
 				}
 			}
 		}

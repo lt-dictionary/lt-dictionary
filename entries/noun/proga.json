@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "progà",
 	"plain": "proga",
+	"stressedForms": [
+		"progà"
+	],
+	"plainForms": [
+		"proga",
+		"progos",
+		"progų",
+		"progai",
+		"progoms",
+		"progą",
+		"progas",
+		"progomis",
+		"progoje",
+		"progose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "progomìs",
 					"locative": "progosè",
 					"vocative": "prõgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "proga",
+					"genitive": "progos",
+					"dative": "progai",
+					"accusative": "progą",
+					"instrumental": "proga",
+					"locative": "progoje",
+					"vocative": "proga"
+				},
+				"plural": {
+					"nominative": "progos",
+					"genitive": "progų",
+					"dative": "progoms",
+					"accusative": "progas",
+					"instrumental": "progomis",
+					"locative": "progose",
+					"vocative": "progos"
 				}
 			}
 		}

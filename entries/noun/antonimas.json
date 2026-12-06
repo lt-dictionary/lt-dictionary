@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "antonìmas",
 	"plain": "antonimas",
+	"stressedForms": [
+		"antonìmas"
+	],
+	"plainForms": [
+		"antonimas",
+		"antonimai",
+		"antonimo",
+		"antonimų",
+		"antonimui",
+		"antonimams",
+		"antonimą",
+		"antonimus",
+		"antonimu",
+		"antonimais",
+		"antonime",
+		"antonimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "antonìmais",
 					"locative": "antonìmuose",
 					"vocative": "antonìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "antonimas",
+					"genitive": "antonimo",
+					"dative": "antonimui",
+					"accusative": "antonimą",
+					"instrumental": "antonimu",
+					"locative": "antonime",
+					"vocative": "antonime"
+				},
+				"plural": {
+					"nominative": "antonimai",
+					"genitive": "antonimų",
+					"dative": "antonimams",
+					"accusative": "antonimus",
+					"instrumental": "antonimais",
+					"locative": "antonimuose",
+					"vocative": "antonimai"
 				}
 			}
 		}

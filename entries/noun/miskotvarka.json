@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "miškótvarka",
 	"plain": "miškotvarka",
+	"stressedForms": [
+		"miškótvarka"
+	],
+	"plainForms": [
+		"miškotvarka",
+		"miškotvarkos",
+		"miškotvarkų",
+		"miškotvarkai",
+		"miškotvarkoms",
+		"miškotvarką",
+		"miškotvarkas",
+		"miškotvarkomis",
+		"miškotvarkoje",
+		"miškotvarkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "miškótvarkomis",
 					"locative": "miškótvarkose",
 					"vocative": "miškótvarkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "miškotvarka",
+					"genitive": "miškotvarkos",
+					"dative": "miškotvarkai",
+					"accusative": "miškotvarką",
+					"instrumental": "miškotvarka",
+					"locative": "miškotvarkoje",
+					"vocative": "miškotvarka"
+				},
+				"plural": {
+					"nominative": "miškotvarkos",
+					"genitive": "miškotvarkų",
+					"dative": "miškotvarkoms",
+					"accusative": "miškotvarkas",
+					"instrumental": "miškotvarkomis",
+					"locative": "miškotvarkose",
+					"vocative": "miškotvarkos"
 				}
 			}
 		}

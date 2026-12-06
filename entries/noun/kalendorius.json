@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kalendõrius",
 	"plain": "kalendorius",
+	"stressedForms": [
+		"kalendõrius"
+	],
+	"plainForms": [
+		"kalendorius",
+		"kalendoriai",
+		"kalendoriaus",
+		"kalendorių",
+		"kalendoriui",
+		"kalendoriams",
+		"kalendoriumi",
+		"kalendoriais",
+		"kalendoriuje",
+		"kalendoriuose",
+		"kalendoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "kalendõriais",
 					"locative": "kalendõriuose",
 					"vocative": "kalendõriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalendorius",
+					"genitive": "kalendoriaus",
+					"dative": "kalendoriui",
+					"accusative": "kalendorių",
+					"instrumental": "kalendoriumi",
+					"locative": "kalendoriuje",
+					"vocative": "kalendoriau"
+				},
+				"plural": {
+					"nominative": "kalendoriai",
+					"genitive": "kalendorių",
+					"dative": "kalendoriams",
+					"accusative": "kalendorius",
+					"instrumental": "kalendoriais",
+					"locative": "kalendoriuose",
+					"vocative": "kalendoriai"
 				}
 			}
 		}

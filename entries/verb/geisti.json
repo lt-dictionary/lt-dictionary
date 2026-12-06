@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "geĩsti",
 	"plain": "geisti",
+	"stressedForms": [
+		"geĩsti"
+	],
+	"plainForms": [
+		"geisti",
+		"geidžiu",
+		"geidžiau",
+		"geisdavau",
+		"geisiu",
+		"geisčiau",
+		"geidi",
+		"geidei",
+		"geisdavai",
+		"geisi",
+		"geistum",
+		"geistumei",
+		"geidžia",
+		"geidė",
+		"geisdavo",
+		"geis",
+		"geistų",
+		"geidžiame",
+		"geidžiam",
+		"geidėme",
+		"geidėm",
+		"geisdavome",
+		"geisdavom",
+		"geisime",
+		"geisim",
+		"geistumėme",
+		"geistumėm",
+		"geistume",
+		"geidžiate",
+		"geidžiat",
+		"geidėte",
+		"geidėt",
+		"geisdavote",
+		"geisdavot",
+		"geisite",
+		"geisit",
+		"geistumėte",
+		"geistumėt",
+		"geisk",
+		"geiski",
+		"geiskime",
+		"geiskim",
+		"geiskite",
+		"geiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "geĩsk, geĩski",
 					"secondPlural": "geĩskite, geĩskit",
 					"firstPlural": "geĩskime, geĩskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "geidžiu",
+					"secondSingular": "geidi",
+					"thirdSingular": "geidžia",
+					"firstPlural": "geidžiame, geidžiam",
+					"secondPlural": "geidžiate, geidžiat",
+					"thirdPlural": "geidžia"
+				},
+				"past": {
+					"firstSingular": "geidžiau",
+					"secondSingular": "geidei",
+					"thirdSingular": "geidė",
+					"firstPlural": "geidėme, geidėm",
+					"secondPlural": "geidėte, geidėt",
+					"thirdPlural": "geidė"
+				},
+				"pastFrequent": {
+					"firstSingular": "geisdavau",
+					"secondSingular": "geisdavai",
+					"thirdSingular": "geisdavo",
+					"firstPlural": "geisdavome, geisdavom",
+					"secondPlural": "geisdavote, geisdavot",
+					"thirdPlural": "geisdavo"
+				},
+				"future": {
+					"firstSingular": "geisiu",
+					"secondSingular": "geisi",
+					"thirdSingular": "geis",
+					"firstPlural": "geisime, geisim",
+					"secondPlural": "geisite, geisit",
+					"thirdPlural": "geis"
+				},
+				"conditional": {
+					"firstSingular": "geisčiau",
+					"secondSingular": "geistum, geistumei",
+					"thirdSingular": "geistų",
+					"firstPlural": "geistumėme, geistumėm, geistume",
+					"secondPlural": "geistumėte, geistumėt",
+					"thirdPlural": "geistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "geisk, geiski",
+					"secondPlural": "geiskite, geiskit",
+					"firstPlural": "geiskime, geiskim"
 				}
 			}
 		}

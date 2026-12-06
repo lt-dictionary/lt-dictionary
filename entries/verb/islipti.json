@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išlìpti",
 	"plain": "išlipti",
+	"stressedForms": [
+		"išlìpti"
+	],
+	"plainForms": [
+		"išlipti",
+		"išlipu",
+		"išlipau",
+		"išlipdavau",
+		"išlipsiu",
+		"išlipčiau",
+		"išlipi",
+		"išlipai",
+		"išlipdavai",
+		"išlipsi",
+		"išliptum",
+		"išliptumei",
+		"išlipa",
+		"išlipo",
+		"išlipdavo",
+		"išlips",
+		"išliptų",
+		"išlipame",
+		"išlipam",
+		"išlipome",
+		"išlipom",
+		"išlipdavome",
+		"išlipdavom",
+		"išlipsime",
+		"išlipsim",
+		"išliptumėme",
+		"išliptumėm",
+		"išliptume",
+		"išlipate",
+		"išlipat",
+		"išlipote",
+		"išlipot",
+		"išlipdavote",
+		"išlipdavot",
+		"išlipsite",
+		"išlipsit",
+		"išliptumėte",
+		"išliptumėt",
+		"išlipk",
+		"išlipki",
+		"išlipkime",
+		"išlipkim",
+		"išlipkite",
+		"išlipkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išlìpk, išlìpki",
 					"secondPlural": "išlìpkite, išlìpkit",
 					"firstPlural": "išlìpkime, išlìpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išlipu",
+					"secondSingular": "išlipi",
+					"thirdSingular": "išlipa",
+					"firstPlural": "išlipame, išlipam",
+					"secondPlural": "išlipate, išlipat",
+					"thirdPlural": "išlipa"
+				},
+				"past": {
+					"firstSingular": "išlipau",
+					"secondSingular": "išlipai",
+					"thirdSingular": "išlipo",
+					"firstPlural": "išlipome, išlipom",
+					"secondPlural": "išlipote, išlipot",
+					"thirdPlural": "išlipo"
+				},
+				"pastFrequent": {
+					"firstSingular": "išlipdavau",
+					"secondSingular": "išlipdavai",
+					"thirdSingular": "išlipdavo",
+					"firstPlural": "išlipdavome, išlipdavom",
+					"secondPlural": "išlipdavote, išlipdavot",
+					"thirdPlural": "išlipdavo"
+				},
+				"future": {
+					"firstSingular": "išlipsiu",
+					"secondSingular": "išlipsi",
+					"thirdSingular": "išlips",
+					"firstPlural": "išlipsime, išlipsim",
+					"secondPlural": "išlipsite, išlipsit",
+					"thirdPlural": "išlips"
+				},
+				"conditional": {
+					"firstSingular": "išlipčiau",
+					"secondSingular": "išliptum, išliptumei",
+					"thirdSingular": "išliptų",
+					"firstPlural": "išliptumėme, išliptumėm, išliptume",
+					"secondPlural": "išliptumėte, išliptumėt",
+					"thirdPlural": "išliptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išlipk, išlipki",
+					"secondPlural": "išlipkite, išlipkit",
+					"firstPlural": "išlipkime, išlipkim"
 				}
 			}
 		}

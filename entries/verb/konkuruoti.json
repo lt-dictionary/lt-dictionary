@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "konkurúoti",
 	"plain": "konkuruoti",
+	"stressedForms": [
+		"konkurúoti"
+	],
+	"plainForms": [
+		"konkuruoti",
+		"konkuruoju",
+		"konkuravau",
+		"konkuruodavau",
+		"konkuruosiu",
+		"konkuruočiau",
+		"konkuruoji",
+		"konkuravai",
+		"konkuruodavai",
+		"konkuruosi",
+		"konkuruotum",
+		"konkuruotumei",
+		"konkuruoja",
+		"konkuravo",
+		"konkuruodavo",
+		"konkuruos",
+		"konkuruotų",
+		"konkuruojame",
+		"konkuruojam",
+		"konkuravome",
+		"konkuravom",
+		"konkuruodavome",
+		"konkuruodavom",
+		"konkuruosime",
+		"konkuruosim",
+		"konkuruotumėme",
+		"konkuruotumėm",
+		"konkuruotume",
+		"konkuruojate",
+		"konkuruojat",
+		"konkuravote",
+		"konkuravot",
+		"konkuruodavote",
+		"konkuruodavot",
+		"konkuruosite",
+		"konkuruosit",
+		"konkuruotumėte",
+		"konkuruotumėt",
+		"konkuruok",
+		"konkuruoki",
+		"konkuruokime",
+		"konkuruokim",
+		"konkuruokite",
+		"konkuruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "konkurúok, konkurúoki",
 					"secondPlural": "konkurúokite, konkurúokit",
 					"firstPlural": "konkurúokime, konkurúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "konkuruoju",
+					"secondSingular": "konkuruoji",
+					"thirdSingular": "konkuruoja",
+					"firstPlural": "konkuruojame, konkuruojam",
+					"secondPlural": "konkuruojate, konkuruojat",
+					"thirdPlural": "konkuruoja"
+				},
+				"past": {
+					"firstSingular": "konkuravau",
+					"secondSingular": "konkuravai",
+					"thirdSingular": "konkuravo",
+					"firstPlural": "konkuravome, konkuravom",
+					"secondPlural": "konkuravote, konkuravot",
+					"thirdPlural": "konkuravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "konkuruodavau",
+					"secondSingular": "konkuruodavai",
+					"thirdSingular": "konkuruodavo",
+					"firstPlural": "konkuruodavome, konkuruodavom",
+					"secondPlural": "konkuruodavote, konkuruodavot",
+					"thirdPlural": "konkuruodavo"
+				},
+				"future": {
+					"firstSingular": "konkuruosiu",
+					"secondSingular": "konkuruosi",
+					"thirdSingular": "konkuruos",
+					"firstPlural": "konkuruosime, konkuruosim",
+					"secondPlural": "konkuruosite, konkuruosit",
+					"thirdPlural": "konkuruos"
+				},
+				"conditional": {
+					"firstSingular": "konkuruočiau",
+					"secondSingular": "konkuruotum, konkuruotumei",
+					"thirdSingular": "konkuruotų",
+					"firstPlural": "konkuruotumėme, konkuruotumėm, konkuruotume",
+					"secondPlural": "konkuruotumėte, konkuruotumėt",
+					"thirdPlural": "konkuruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "konkuruok, konkuruoki",
+					"secondPlural": "konkuruokite, konkuruokit",
+					"firstPlural": "konkuruokime, konkuruokim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "añtakis",
 	"plain": "antakis",
+	"stressedForms": [
+		"añtakis"
+	],
+	"plainForms": [
+		"antakis",
+		"antakiai",
+		"antakio",
+		"antakių",
+		"antakiui",
+		"antakiams",
+		"antakį",
+		"antakius",
+		"antakiu",
+		"antakiais",
+		"antakyje",
+		"antakiuose",
+		"antaki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "añtakiais",
 					"locative": "añtakiuose",
 					"vocative": "añtakiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "antakis",
+					"genitive": "antakio",
+					"dative": "antakiui",
+					"accusative": "antakį",
+					"instrumental": "antakiu",
+					"locative": "antakyje",
+					"vocative": "antaki"
+				},
+				"plural": {
+					"nominative": "antakiai",
+					"genitive": "antakių",
+					"dative": "antakiams",
+					"accusative": "antakius",
+					"instrumental": "antakiais",
+					"locative": "antakiuose",
+					"vocative": "antakiai"
 				}
 			}
 		}

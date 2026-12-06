@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "apãštalas",
 	"plain": "apaštalas",
+	"stressedForms": [
+		"apãštalas"
+	],
+	"plainForms": [
+		"apaštalas",
+		"apaštalai",
+		"apaštalo",
+		"apaštalų",
+		"apaštalui",
+		"apaštalams",
+		"apaštalą",
+		"apaštalus",
+		"apaštalu",
+		"apaštalais",
+		"apaštale",
+		"apaštaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apaštalaĩs",
 					"locative": "apaštaluosè",
 					"vocative": "apaštalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apaštalas",
+					"genitive": "apaštalo",
+					"dative": "apaštalui",
+					"accusative": "apaštalą",
+					"instrumental": "apaštalu",
+					"locative": "apaštale",
+					"vocative": "apaštale"
+				},
+				"plural": {
+					"nominative": "apaštalai",
+					"genitive": "apaštalų",
+					"dative": "apaštalams",
+					"accusative": "apaštalus",
+					"instrumental": "apaštalais",
+					"locative": "apaštaluose",
+					"vocative": "apaštalai"
 				}
 			}
 		}

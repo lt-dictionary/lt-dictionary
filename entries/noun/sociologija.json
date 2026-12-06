@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sociològija",
 	"plain": "sociologija",
+	"stressedForms": [
+		"sociològija"
+	],
+	"plainForms": [
+		"sociologija",
+		"sociologijos",
+		"sociologijų",
+		"sociologijai",
+		"sociologijoms",
+		"sociologiją",
+		"sociologijas",
+		"sociologijomis",
+		"sociologijoje",
+		"sociologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sociològijomis",
 					"locative": "sociològijose",
 					"vocative": "sociològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sociologija",
+					"genitive": "sociologijos",
+					"dative": "sociologijai",
+					"accusative": "sociologiją",
+					"instrumental": "sociologija",
+					"locative": "sociologijoje",
+					"vocative": "sociologija"
+				},
+				"plural": {
+					"nominative": "sociologijos",
+					"genitive": "sociologijų",
+					"dative": "sociologijoms",
+					"accusative": "sociologijas",
+					"instrumental": "sociologijomis",
+					"locative": "sociologijose",
+					"vocative": "sociologijos"
 				}
 			}
 		}

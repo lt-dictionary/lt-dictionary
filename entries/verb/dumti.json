@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dum̃ti",
 	"plain": "dumti",
+	"stressedForms": [
+		"dum̃ti"
+	],
+	"plainForms": [
+		"dumti",
+		"dumiu",
+		"dumiau",
+		"dumdavau",
+		"dumsiu",
+		"dumčiau",
+		"dumi",
+		"dumei",
+		"dumdavai",
+		"dumsi",
+		"dumtum",
+		"dumtumei",
+		"dumia",
+		"dumė",
+		"dumdavo",
+		"dums",
+		"dumtų",
+		"dumiame",
+		"dumiam",
+		"dumėme",
+		"dumėm",
+		"dumdavome",
+		"dumdavom",
+		"dumsime",
+		"dumsim",
+		"dumtumėme",
+		"dumtumėm",
+		"dumtume",
+		"dumiate",
+		"dumiat",
+		"dumėte",
+		"dumėt",
+		"dumdavote",
+		"dumdavot",
+		"dumsite",
+		"dumsit",
+		"dumtumėte",
+		"dumtumėt",
+		"dumk",
+		"dumki",
+		"dumkime",
+		"dumkim",
+		"dumkite",
+		"dumkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dum̃k, dum̃ki",
 					"secondPlural": "dum̃kite, dum̃kit",
 					"firstPlural": "dum̃kime, dum̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dumiu",
+					"secondSingular": "dumi",
+					"thirdSingular": "dumia",
+					"firstPlural": "dumiame, dumiam",
+					"secondPlural": "dumiate, dumiat",
+					"thirdPlural": "dumia"
+				},
+				"past": {
+					"firstSingular": "dumiau",
+					"secondSingular": "dumei",
+					"thirdSingular": "dumė",
+					"firstPlural": "dumėme, dumėm",
+					"secondPlural": "dumėte, dumėt",
+					"thirdPlural": "dumė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dumdavau",
+					"secondSingular": "dumdavai",
+					"thirdSingular": "dumdavo",
+					"firstPlural": "dumdavome, dumdavom",
+					"secondPlural": "dumdavote, dumdavot",
+					"thirdPlural": "dumdavo"
+				},
+				"future": {
+					"firstSingular": "dumsiu",
+					"secondSingular": "dumsi",
+					"thirdSingular": "dums",
+					"firstPlural": "dumsime, dumsim",
+					"secondPlural": "dumsite, dumsit",
+					"thirdPlural": "dums"
+				},
+				"conditional": {
+					"firstSingular": "dumčiau",
+					"secondSingular": "dumtum, dumtumei",
+					"thirdSingular": "dumtų",
+					"firstPlural": "dumtumėme, dumtumėm, dumtume",
+					"secondPlural": "dumtumėte, dumtumėt",
+					"thirdPlural": "dumtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dumk, dumki",
+					"secondPlural": "dumkite, dumkit",
+					"firstPlural": "dumkime, dumkim"
 				}
 			}
 		}

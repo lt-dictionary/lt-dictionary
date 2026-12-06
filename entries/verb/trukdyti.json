@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trukdýti",
 	"plain": "trukdyti",
+	"stressedForms": [
+		"trukdýti"
+	],
+	"plainForms": [
+		"trukdyti",
+		"trukdau",
+		"trukdžiau",
+		"trukdydavau",
+		"trukdysiu",
+		"trukdyčiau",
+		"trukdai",
+		"trukdei",
+		"trukdydavai",
+		"trukdysi",
+		"trukdytum",
+		"trukdytumei",
+		"trukdo",
+		"trukdė",
+		"trukdydavo",
+		"trukdys",
+		"trukdytų",
+		"trukdome",
+		"trukdom",
+		"trukdėme",
+		"trukdėm",
+		"trukdydavome",
+		"trukdydavom",
+		"trukdysime",
+		"trukdysim",
+		"trukdytumėme",
+		"trukdytumėm",
+		"trukdytume",
+		"trukdote",
+		"trukdot",
+		"trukdėte",
+		"trukdėt",
+		"trukdydavote",
+		"trukdydavot",
+		"trukdysite",
+		"trukdysit",
+		"trukdytumėte",
+		"trukdytumėt",
+		"trukdyk",
+		"trukdyki",
+		"trukdykime",
+		"trukdykim",
+		"trukdykite",
+		"trukdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trukdýk, trukdýki",
 					"secondPlural": "trukdýkite, trukdýkit",
 					"firstPlural": "trukdýkime, trukdýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trukdau",
+					"secondSingular": "trukdai",
+					"thirdSingular": "trukdo",
+					"firstPlural": "trukdome, trukdom",
+					"secondPlural": "trukdote, trukdot",
+					"thirdPlural": "trukdo"
+				},
+				"past": {
+					"firstSingular": "trukdžiau",
+					"secondSingular": "trukdei",
+					"thirdSingular": "trukdė",
+					"firstPlural": "trukdėme, trukdėm",
+					"secondPlural": "trukdėte, trukdėt",
+					"thirdPlural": "trukdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "trukdydavau",
+					"secondSingular": "trukdydavai",
+					"thirdSingular": "trukdydavo",
+					"firstPlural": "trukdydavome, trukdydavom",
+					"secondPlural": "trukdydavote, trukdydavot",
+					"thirdPlural": "trukdydavo"
+				},
+				"future": {
+					"firstSingular": "trukdysiu",
+					"secondSingular": "trukdysi",
+					"thirdSingular": "trukdys",
+					"firstPlural": "trukdysime, trukdysim",
+					"secondPlural": "trukdysite, trukdysit",
+					"thirdPlural": "trukdys"
+				},
+				"conditional": {
+					"firstSingular": "trukdyčiau",
+					"secondSingular": "trukdytum, trukdytumei",
+					"thirdSingular": "trukdytų",
+					"firstPlural": "trukdytumėme, trukdytumėm, trukdytume",
+					"secondPlural": "trukdytumėte, trukdytumėt",
+					"thirdPlural": "trukdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trukdyk, trukdyki",
+					"secondPlural": "trukdykite, trukdykit",
+					"firstPlural": "trukdykime, trukdykim"
 				}
 			}
 		}

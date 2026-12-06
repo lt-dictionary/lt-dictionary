@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tautà",
 	"plain": "tauta",
+	"stressedForms": [
+		"tautà"
+	],
+	"plainForms": [
+		"tauta",
+		"tautos",
+		"tautų",
+		"tautai",
+		"tautoms",
+		"tautą",
+		"tautas",
+		"tautomis",
+		"tautoje",
+		"tautose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tautomìs",
 					"locative": "tautosè",
 					"vocative": "táutos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tauta",
+					"genitive": "tautos",
+					"dative": "tautai",
+					"accusative": "tautą",
+					"instrumental": "tauta",
+					"locative": "tautoje",
+					"vocative": "tauta"
+				},
+				"plural": {
+					"nominative": "tautos",
+					"genitive": "tautų",
+					"dative": "tautoms",
+					"accusative": "tautas",
+					"instrumental": "tautomis",
+					"locative": "tautose",
+					"vocative": "tautos"
 				}
 			}
 		}

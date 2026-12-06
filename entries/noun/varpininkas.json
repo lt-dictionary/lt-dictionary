@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃pininkas",
 	"plain": "varpininkas",
+	"stressedForms": [
+		"var̃pininkas"
+	],
+	"plainForms": [
+		"varpininkas",
+		"varpininkai",
+		"varpininko",
+		"varpininkų",
+		"varpininkui",
+		"varpininkams",
+		"varpininką",
+		"varpininkus",
+		"varpininku",
+		"varpininkais",
+		"varpininke",
+		"varpininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "var̃pininkais",
 					"locative": "var̃pininkuose",
 					"vocative": "var̃pininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varpininkas",
+					"genitive": "varpininko",
+					"dative": "varpininkui",
+					"accusative": "varpininką",
+					"instrumental": "varpininku",
+					"locative": "varpininke",
+					"vocative": "varpininke"
+				},
+				"plural": {
+					"nominative": "varpininkai",
+					"genitive": "varpininkų",
+					"dative": "varpininkams",
+					"accusative": "varpininkus",
+					"instrumental": "varpininkais",
+					"locative": "varpininkuose",
+					"vocative": "varpininkai"
 				}
 			}
 		}

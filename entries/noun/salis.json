@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šalìs",
 	"plain": "šalis",
+	"stressedForms": [
+		"šalìs"
+	],
+	"plainForms": [
+		"šalis",
+		"šalys",
+		"šalies",
+		"šalių",
+		"šaliai",
+		"šalims",
+		"šalį",
+		"šalimi",
+		"šalimis",
+		"šalyje",
+		"šalyse",
+		"šalie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "šalimìs",
 					"locative": "šalysè",
 					"vocative": "šãlys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šalis",
+					"genitive": "šalies",
+					"dative": "šaliai",
+					"accusative": "šalį",
+					"instrumental": "šalimi",
+					"locative": "šalyje",
+					"vocative": "šalie"
+				},
+				"plural": {
+					"nominative": "šalys",
+					"genitive": "šalių",
+					"dative": "šalims",
+					"accusative": "šalis",
+					"instrumental": "šalimis",
+					"locative": "šalyse",
+					"vocative": "šalys"
 				}
 			}
 		}

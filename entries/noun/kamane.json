@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kãmanė",
 	"plain": "kamanė",
+	"stressedForms": [
+		"kãmanė"
+	],
+	"plainForms": [
+		"kamanė",
+		"kamanės",
+		"kamanių",
+		"kamanei",
+		"kamanėms",
+		"kamanę",
+		"kamanes",
+		"kamane",
+		"kamanėmis",
+		"kamanėje",
+		"kamanėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kãmanėmis",
 					"locative": "kãmanėse",
 					"vocative": "kãmanės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kamanė",
+					"genitive": "kamanės",
+					"dative": "kamanei",
+					"accusative": "kamanę",
+					"instrumental": "kamane",
+					"locative": "kamanėje",
+					"vocative": "kamane"
+				},
+				"plural": {
+					"nominative": "kamanės",
+					"genitive": "kamanių",
+					"dative": "kamanėms",
+					"accusative": "kamanes",
+					"instrumental": "kamanėmis",
+					"locative": "kamanėse",
+					"vocative": "kamanės"
 				}
 			}
 		}

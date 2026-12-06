@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pralį̃sti",
 	"plain": "pralįsti",
+	"stressedForms": [
+		"pralį̃sti"
+	],
+	"plainForms": [
+		"pralįsti",
+		"pralendu",
+		"pralindau",
+		"pralįsdavau",
+		"pralįsiu",
+		"pralįsčiau",
+		"pralendi",
+		"pralindai",
+		"pralįsdavai",
+		"pralįsi",
+		"pralįstum",
+		"pralįstumei",
+		"pralenda",
+		"pralindo",
+		"pralįsdavo",
+		"pralįs",
+		"pralįstų",
+		"pralendame",
+		"pralendam",
+		"pralindome",
+		"pralindom",
+		"pralįsdavome",
+		"pralįsdavom",
+		"pralįsime",
+		"pralįsim",
+		"pralįstumėme",
+		"pralįstumėm",
+		"pralįstume",
+		"pralendate",
+		"pralendat",
+		"pralindote",
+		"pralindot",
+		"pralįsdavote",
+		"pralįsdavot",
+		"pralįsite",
+		"pralįsit",
+		"pralįstumėte",
+		"pralįstumėt",
+		"pralįsk",
+		"pralįski",
+		"pralįskime",
+		"pralįskim",
+		"pralįskite",
+		"pralįskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pralį̃sk, pralį̃ski",
 					"secondPlural": "pralį̃skite, pralį̃skit",
 					"firstPlural": "pralį̃skime, pralį̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pralendu",
+					"secondSingular": "pralendi",
+					"thirdSingular": "pralenda",
+					"firstPlural": "pralendame, pralendam",
+					"secondPlural": "pralendate, pralendat",
+					"thirdPlural": "pralenda"
+				},
+				"past": {
+					"firstSingular": "pralindau",
+					"secondSingular": "pralindai",
+					"thirdSingular": "pralindo",
+					"firstPlural": "pralindome, pralindom",
+					"secondPlural": "pralindote, pralindot",
+					"thirdPlural": "pralindo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pralįsdavau",
+					"secondSingular": "pralįsdavai",
+					"thirdSingular": "pralįsdavo",
+					"firstPlural": "pralįsdavome, pralįsdavom",
+					"secondPlural": "pralįsdavote, pralįsdavot",
+					"thirdPlural": "pralįsdavo"
+				},
+				"future": {
+					"firstSingular": "pralįsiu",
+					"secondSingular": "pralįsi",
+					"thirdSingular": "pralįs",
+					"firstPlural": "pralįsime, pralįsim",
+					"secondPlural": "pralįsite, pralįsit",
+					"thirdPlural": "pralįs"
+				},
+				"conditional": {
+					"firstSingular": "pralįsčiau",
+					"secondSingular": "pralįstum, pralįstumei",
+					"thirdSingular": "pralįstų",
+					"firstPlural": "pralįstumėme, pralįstumėm, pralįstume",
+					"secondPlural": "pralįstumėte, pralįstumėt",
+					"thirdPlural": "pralįstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pralįsk, pralįski",
+					"secondPlural": "pralįskite, pralįskit",
+					"firstPlural": "pralįskime, pralįskim"
 				}
 			}
 		}

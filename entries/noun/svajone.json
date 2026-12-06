@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "svajõnė",
 	"plain": "svajonė",
+	"stressedForms": [
+		"svajõnė"
+	],
+	"plainForms": [
+		"svajonė",
+		"svajonės",
+		"svajonių",
+		"svajonei",
+		"svajonėms",
+		"svajonę",
+		"svajones",
+		"svajone",
+		"svajonėmis",
+		"svajonėje",
+		"svajonėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "svajõnėmis",
 					"locative": "svajõnėse",
 					"vocative": "svajõnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "svajonė",
+					"genitive": "svajonės",
+					"dative": "svajonei",
+					"accusative": "svajonę",
+					"instrumental": "svajone",
+					"locative": "svajonėje",
+					"vocative": "svajone"
+				},
+				"plural": {
+					"nominative": "svajonės",
+					"genitive": "svajonių",
+					"dative": "svajonėms",
+					"accusative": "svajones",
+					"instrumental": "svajonėmis",
+					"locative": "svajonėse",
+					"vocative": "svajonės"
 				}
 			}
 		}

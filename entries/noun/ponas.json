@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "põnas",
 	"plain": "ponas",
+	"stressedForms": [
+		"põnas"
+	],
+	"plainForms": [
+		"ponas",
+		"ponai",
+		"pono",
+		"ponų",
+		"ponui",
+		"ponams",
+		"poną",
+		"ponus",
+		"ponu",
+		"ponais",
+		"pone",
+		"ponuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "põnais",
 					"locative": "põnuose",
 					"vocative": "põnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ponas",
+					"genitive": "pono",
+					"dative": "ponui",
+					"accusative": "poną",
+					"instrumental": "ponu",
+					"locative": "pone",
+					"vocative": "pone"
+				},
+				"plural": {
+					"nominative": "ponai",
+					"genitive": "ponų",
+					"dative": "ponams",
+					"accusative": "ponus",
+					"instrumental": "ponais",
+					"locative": "ponuose",
+					"vocative": "ponai"
 				}
 			}
 		}

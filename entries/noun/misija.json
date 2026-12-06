@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mìsija",
 	"plain": "misija",
+	"stressedForms": [
+		"mìsija"
+	],
+	"plainForms": [
+		"misija",
+		"misijos",
+		"misijų",
+		"misijai",
+		"misijoms",
+		"misiją",
+		"misijas",
+		"misijomis",
+		"misijoje",
+		"misijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mìsijomis",
 					"locative": "mìsijose",
 					"vocative": "mìsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "misija",
+					"genitive": "misijos",
+					"dative": "misijai",
+					"accusative": "misiją",
+					"instrumental": "misija",
+					"locative": "misijoje",
+					"vocative": "misija"
+				},
+				"plural": {
+					"nominative": "misijos",
+					"genitive": "misijų",
+					"dative": "misijoms",
+					"accusative": "misijas",
+					"instrumental": "misijomis",
+					"locative": "misijose",
+					"vocative": "misijos"
 				}
 			}
 		}

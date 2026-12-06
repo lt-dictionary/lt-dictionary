@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stadiònas",
 	"plain": "stadionas",
+	"stressedForms": [
+		"stadiònas"
+	],
+	"plainForms": [
+		"stadionas",
+		"stadionai",
+		"stadiono",
+		"stadionų",
+		"stadionui",
+		"stadionams",
+		"stadioną",
+		"stadionus",
+		"stadionu",
+		"stadionais",
+		"stadione",
+		"stadionuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stadiònais",
 					"locative": "stadiònuose",
 					"vocative": "stadiònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stadionas",
+					"genitive": "stadiono",
+					"dative": "stadionui",
+					"accusative": "stadioną",
+					"instrumental": "stadionu",
+					"locative": "stadione",
+					"vocative": "stadione"
+				},
+				"plural": {
+					"nominative": "stadionai",
+					"genitive": "stadionų",
+					"dative": "stadionams",
+					"accusative": "stadionus",
+					"instrumental": "stadionais",
+					"locative": "stadionuose",
+					"vocative": "stadionai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "paukštíena",
 	"plain": "paukštiena",
+	"stressedForms": [
+		"paukštíena"
+	],
+	"plainForms": [
+		"paukštiena",
+		"paukštienos",
+		"paukštienų",
+		"paukštienai",
+		"paukštienoms",
+		"paukštieną",
+		"paukštienas",
+		"paukštienomis",
+		"paukštienoje",
+		"paukštienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "paukštíenomis",
 					"locative": "paukštíenose",
 					"vocative": "paukštíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paukštiena",
+					"genitive": "paukštienos",
+					"dative": "paukštienai",
+					"accusative": "paukštieną",
+					"instrumental": "paukštiena",
+					"locative": "paukštienoje",
+					"vocative": "paukštiena"
+				},
+				"plural": {
+					"nominative": "paukštienos",
+					"genitive": "paukštienų",
+					"dative": "paukštienoms",
+					"accusative": "paukštienas",
+					"instrumental": "paukštienomis",
+					"locative": "paukštienose",
+					"vocative": "paukštienos"
 				}
 			}
 		}

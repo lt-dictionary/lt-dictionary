@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lingvìstas",
 	"plain": "lingvistas",
+	"stressedForms": [
+		"lingvìstas"
+	],
+	"plainForms": [
+		"lingvistas",
+		"lingvistai",
+		"lingvisto",
+		"lingvistų",
+		"lingvistui",
+		"lingvistams",
+		"lingvistą",
+		"lingvistus",
+		"lingvistu",
+		"lingvistais",
+		"lingviste",
+		"lingvistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lingvìstais",
 					"locative": "lingvìstuose",
 					"vocative": "lingvìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lingvistas",
+					"genitive": "lingvisto",
+					"dative": "lingvistui",
+					"accusative": "lingvistą",
+					"instrumental": "lingvistu",
+					"locative": "lingviste",
+					"vocative": "lingviste"
+				},
+				"plural": {
+					"nominative": "lingvistai",
+					"genitive": "lingvistų",
+					"dative": "lingvistams",
+					"accusative": "lingvistus",
+					"instrumental": "lingvistais",
+					"locative": "lingvistuose",
+					"vocative": "lingvistai"
 				}
 			}
 		}

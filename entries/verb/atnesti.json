@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "atnèšti",
 	"plain": "atnešti",
+	"stressedForms": [
+		"atnèšti"
+	],
+	"plainForms": [
+		"atnešti",
+		"atnešu",
+		"atnešiau",
+		"atnešdavau",
+		"atnešiu",
+		"atneščiau",
+		"atneši",
+		"atnešei",
+		"atnešdavai",
+		"atneštum",
+		"atneštumei",
+		"atneša",
+		"atnešė",
+		"atnešdavo",
+		"atneš",
+		"atneštų",
+		"atnešame",
+		"atnešam",
+		"atnešėme",
+		"atnešėm",
+		"atnešdavome",
+		"atnešdavom",
+		"atnešime",
+		"atnešim",
+		"atneštumėme",
+		"atneštumėm",
+		"atneštume",
+		"atnešate",
+		"atnešat",
+		"atnešėte",
+		"atnešėt",
+		"atnešdavote",
+		"atnešdavot",
+		"atnešite",
+		"atnešit",
+		"atneštumėte",
+		"atneštumėt",
+		"atnešk",
+		"atneški",
+		"atneškime",
+		"atneškim",
+		"atneškite",
+		"atneškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "atnèšk, atnèški",
 					"secondPlural": "atnèškite, atnèškit",
 					"firstPlural": "atnèškime, atnèškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atnešu",
+					"secondSingular": "atneši",
+					"thirdSingular": "atneša",
+					"firstPlural": "atnešame, atnešam",
+					"secondPlural": "atnešate, atnešat",
+					"thirdPlural": "atneša"
+				},
+				"past": {
+					"firstSingular": "atnešiau",
+					"secondSingular": "atnešei",
+					"thirdSingular": "atnešė",
+					"firstPlural": "atnešėme, atnešėm",
+					"secondPlural": "atnešėte, atnešėt",
+					"thirdPlural": "atnešė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atnešdavau",
+					"secondSingular": "atnešdavai",
+					"thirdSingular": "atnešdavo",
+					"firstPlural": "atnešdavome, atnešdavom",
+					"secondPlural": "atnešdavote, atnešdavot",
+					"thirdPlural": "atnešdavo"
+				},
+				"future": {
+					"firstSingular": "atnešiu",
+					"secondSingular": "atneši",
+					"thirdSingular": "atneš",
+					"firstPlural": "atnešime, atnešim",
+					"secondPlural": "atnešite, atnešit",
+					"thirdPlural": "atneš"
+				},
+				"conditional": {
+					"firstSingular": "atneščiau",
+					"secondSingular": "atneštum, atneštumei",
+					"thirdSingular": "atneštų",
+					"firstPlural": "atneštumėme, atneštumėm, atneštume",
+					"secondPlural": "atneštumėte, atneštumėt",
+					"thirdPlural": "atneštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atnešk, atneški",
+					"secondPlural": "atneškite, atneškit",
+					"firstPlural": "atneškime, atneškim"
 				}
 			}
 		}

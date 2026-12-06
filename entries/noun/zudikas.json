@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žudìkas",
 	"plain": "žudikas",
+	"stressedForms": [
+		"žudìkas"
+	],
+	"plainForms": [
+		"žudikas",
+		"žudikai",
+		"žudiko",
+		"žudikų",
+		"žudikui",
+		"žudikams",
+		"žudiką",
+		"žudikus",
+		"žudiku",
+		"žudikais",
+		"žudike",
+		"žudikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žudìkais",
 					"locative": "žudìkuose",
 					"vocative": "žudìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žudikas",
+					"genitive": "žudiko",
+					"dative": "žudikui",
+					"accusative": "žudiką",
+					"instrumental": "žudiku",
+					"locative": "žudike",
+					"vocative": "žudike"
+				},
+				"plural": {
+					"nominative": "žudikai",
+					"genitive": "žudikų",
+					"dative": "žudikams",
+					"accusative": "žudikus",
+					"instrumental": "žudikais",
+					"locative": "žudikuose",
+					"vocative": "žudikai"
 				}
 			}
 		}

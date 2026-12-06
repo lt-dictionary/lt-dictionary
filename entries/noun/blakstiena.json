@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "blakstíena",
 	"plain": "blakstiena",
+	"stressedForms": [
+		"blakstíena"
+	],
+	"plainForms": [
+		"blakstiena",
+		"blakstienos",
+		"blakstienų",
+		"blakstienai",
+		"blakstienoms",
+		"blakstieną",
+		"blakstienas",
+		"blakstienomis",
+		"blakstienoje",
+		"blakstienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "blakstíenomis",
 					"locative": "blakstíenose",
 					"vocative": "blakstíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "blakstiena",
+					"genitive": "blakstienos",
+					"dative": "blakstienai",
+					"accusative": "blakstieną",
+					"instrumental": "blakstiena",
+					"locative": "blakstienoje",
+					"vocative": "blakstiena"
+				},
+				"plural": {
+					"nominative": "blakstienos",
+					"genitive": "blakstienų",
+					"dative": "blakstienoms",
+					"accusative": "blakstienas",
+					"instrumental": "blakstienomis",
+					"locative": "blakstienose",
+					"vocative": "blakstienos"
 				}
 			}
 		}

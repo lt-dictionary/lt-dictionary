@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "abuojùmas",
 	"plain": "abuojumas",
+	"stressedForms": [
+		"abuojùmas"
+	],
+	"plainForms": [
+		"abuojumas",
+		"abuojumai",
+		"abuojumo",
+		"abuojumų",
+		"abuojumui",
+		"abuojumams",
+		"abuojumą",
+		"abuojumus",
+		"abuojumu",
+		"abuojumais",
+		"abuojume",
+		"abuojumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "abuojùmais",
 					"locative": "abuojùmuose",
 					"vocative": "abuojùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abuojumas",
+					"genitive": "abuojumo",
+					"dative": "abuojumui",
+					"accusative": "abuojumą",
+					"instrumental": "abuojumu",
+					"locative": "abuojume",
+					"vocative": "abuojume"
+				},
+				"plural": {
+					"nominative": "abuojumai",
+					"genitive": "abuojumų",
+					"dative": "abuojumams",
+					"accusative": "abuojumus",
+					"instrumental": "abuojumais",
+					"locative": "abuojumuose",
+					"vocative": "abuojumai"
 				}
 			}
 		}

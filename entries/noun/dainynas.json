@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dainýnas",
 	"plain": "dainynas",
+	"stressedForms": [
+		"dainýnas"
+	],
+	"plainForms": [
+		"dainynas",
+		"dainynai",
+		"dainyno",
+		"dainynų",
+		"dainynui",
+		"dainynams",
+		"dainyną",
+		"dainynus",
+		"dainynu",
+		"dainynais",
+		"dainyne",
+		"dainynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dainýnais",
 					"locative": "dainýnuose",
 					"vocative": "dainýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dainynas",
+					"genitive": "dainyno",
+					"dative": "dainynui",
+					"accusative": "dainyną",
+					"instrumental": "dainynu",
+					"locative": "dainyne",
+					"vocative": "dainyne"
+				},
+				"plural": {
+					"nominative": "dainynai",
+					"genitive": "dainynų",
+					"dative": "dainynams",
+					"accusative": "dainynus",
+					"instrumental": "dainynais",
+					"locative": "dainynuose",
+					"vocative": "dainynai"
 				}
 			}
 		}

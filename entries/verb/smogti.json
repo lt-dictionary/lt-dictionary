@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "smõgti",
 	"plain": "smogti",
+	"stressedForms": [
+		"smõgti"
+	],
+	"plainForms": [
+		"smogti",
+		"smogiu",
+		"smogiau",
+		"smogdavau",
+		"smogsiu",
+		"smogčiau",
+		"smogi",
+		"smogei",
+		"smogdavai",
+		"smogsi",
+		"smogtum",
+		"smogtumei",
+		"smogia",
+		"smogė",
+		"smogdavo",
+		"smogs",
+		"smogtų",
+		"smogiame",
+		"smogiam",
+		"smogėme",
+		"smogėm",
+		"smogdavome",
+		"smogdavom",
+		"smogsime",
+		"smogsim",
+		"smogtumėme",
+		"smogtumėm",
+		"smogtume",
+		"smogiate",
+		"smogiat",
+		"smogėte",
+		"smogėt",
+		"smogdavote",
+		"smogdavot",
+		"smogsite",
+		"smogsit",
+		"smogtumėte",
+		"smogtumėt",
+		"smok",
+		"smoki",
+		"smokime",
+		"smokim",
+		"smokite",
+		"smokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "smõk, smõki",
 					"secondPlural": "smõkite, smõkit",
 					"firstPlural": "smõkime, smõkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "smogiu",
+					"secondSingular": "smogi",
+					"thirdSingular": "smogia",
+					"firstPlural": "smogiame, smogiam",
+					"secondPlural": "smogiate, smogiat",
+					"thirdPlural": "smogia"
+				},
+				"past": {
+					"firstSingular": "smogiau",
+					"secondSingular": "smogei",
+					"thirdSingular": "smogė",
+					"firstPlural": "smogėme, smogėm",
+					"secondPlural": "smogėte, smogėt",
+					"thirdPlural": "smogė"
+				},
+				"pastFrequent": {
+					"firstSingular": "smogdavau",
+					"secondSingular": "smogdavai",
+					"thirdSingular": "smogdavo",
+					"firstPlural": "smogdavome, smogdavom",
+					"secondPlural": "smogdavote, smogdavot",
+					"thirdPlural": "smogdavo"
+				},
+				"future": {
+					"firstSingular": "smogsiu",
+					"secondSingular": "smogsi",
+					"thirdSingular": "smogs",
+					"firstPlural": "smogsime, smogsim",
+					"secondPlural": "smogsite, smogsit",
+					"thirdPlural": "smogs"
+				},
+				"conditional": {
+					"firstSingular": "smogčiau",
+					"secondSingular": "smogtum, smogtumei",
+					"thirdSingular": "smogtų",
+					"firstPlural": "smogtumėme, smogtumėm, smogtume",
+					"secondPlural": "smogtumėte, smogtumėt",
+					"thirdPlural": "smogtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "smok, smoki",
+					"secondPlural": "smokite, smokit",
+					"firstPlural": "smokime, smokim"
 				}
 			}
 		}

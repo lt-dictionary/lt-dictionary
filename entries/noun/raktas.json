@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rãktas",
 	"plain": "raktas",
+	"stressedForms": [
+		"rãktas"
+	],
+	"plainForms": [
+		"raktas",
+		"raktai",
+		"rakto",
+		"raktų",
+		"raktui",
+		"raktams",
+		"raktą",
+		"raktus",
+		"raktu",
+		"raktais",
+		"rakte",
+		"raktuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "raktaĩs",
 					"locative": "raktuosè",
 					"vocative": "raktaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "raktas",
+					"genitive": "rakto",
+					"dative": "raktui",
+					"accusative": "raktą",
+					"instrumental": "raktu",
+					"locative": "rakte",
+					"vocative": "rakte"
+				},
+				"plural": {
+					"nominative": "raktai",
+					"genitive": "raktų",
+					"dative": "raktams",
+					"accusative": "raktus",
+					"instrumental": "raktais",
+					"locative": "raktuose",
+					"vocative": "raktai"
 				}
 			}
 		}

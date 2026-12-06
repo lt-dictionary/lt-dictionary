@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mėlyniáuti",
 	"plain": "mėlyniauti",
+	"stressedForms": [
+		"mėlyniáuti"
+	],
+	"plainForms": [
+		"mėlyniauti",
+		"mėlyniauju",
+		"mėlyniavau",
+		"mėlyniaudavau",
+		"mėlyniausiu",
+		"mėlyniaučiau",
+		"mėlyniauji",
+		"mėlyniavai",
+		"mėlyniaudavai",
+		"mėlyniausi",
+		"mėlyniautum",
+		"mėlyniautumei",
+		"mėlyniauja",
+		"mėlyniavo",
+		"mėlyniaudavo",
+		"mėlyniaus",
+		"mėlyniautų",
+		"mėlyniaujame",
+		"mėlyniaujam",
+		"mėlyniavome",
+		"mėlyniavom",
+		"mėlyniaudavome",
+		"mėlyniaudavom",
+		"mėlyniausime",
+		"mėlyniausim",
+		"mėlyniautumėme",
+		"mėlyniautumėm",
+		"mėlyniautume",
+		"mėlyniaujate",
+		"mėlyniaujat",
+		"mėlyniavote",
+		"mėlyniavot",
+		"mėlyniaudavote",
+		"mėlyniaudavot",
+		"mėlyniausite",
+		"mėlyniausit",
+		"mėlyniautumėte",
+		"mėlyniautumėt",
+		"mėlyniauk",
+		"mėlyniauki",
+		"mėlyniaukime",
+		"mėlyniaukim",
+		"mėlyniaukite",
+		"mėlyniaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mėlyniáuk, mėlyniáuki",
 					"secondPlural": "mėlyniáukite, mėlyniáukit",
 					"firstPlural": "mėlyniáukime, mėlyniáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mėlyniauju",
+					"secondSingular": "mėlyniauji",
+					"thirdSingular": "mėlyniauja",
+					"firstPlural": "mėlyniaujame, mėlyniaujam",
+					"secondPlural": "mėlyniaujate, mėlyniaujat",
+					"thirdPlural": "mėlyniauja"
+				},
+				"past": {
+					"firstSingular": "mėlyniavau",
+					"secondSingular": "mėlyniavai",
+					"thirdSingular": "mėlyniavo",
+					"firstPlural": "mėlyniavome, mėlyniavom",
+					"secondPlural": "mėlyniavote, mėlyniavot",
+					"thirdPlural": "mėlyniavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mėlyniaudavau",
+					"secondSingular": "mėlyniaudavai",
+					"thirdSingular": "mėlyniaudavo",
+					"firstPlural": "mėlyniaudavome, mėlyniaudavom",
+					"secondPlural": "mėlyniaudavote, mėlyniaudavot",
+					"thirdPlural": "mėlyniaudavo"
+				},
+				"future": {
+					"firstSingular": "mėlyniausiu",
+					"secondSingular": "mėlyniausi",
+					"thirdSingular": "mėlyniaus",
+					"firstPlural": "mėlyniausime, mėlyniausim",
+					"secondPlural": "mėlyniausite, mėlyniausit",
+					"thirdPlural": "mėlyniaus"
+				},
+				"conditional": {
+					"firstSingular": "mėlyniaučiau",
+					"secondSingular": "mėlyniautum, mėlyniautumei",
+					"thirdSingular": "mėlyniautų",
+					"firstPlural": "mėlyniautumėme, mėlyniautumėm, mėlyniautume",
+					"secondPlural": "mėlyniautumėte, mėlyniautumėt",
+					"thirdPlural": "mėlyniautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mėlyniauk, mėlyniauki",
+					"secondPlural": "mėlyniaukite, mėlyniaukit",
+					"firstPlural": "mėlyniaukime, mėlyniaukim"
 				}
 			}
 		}

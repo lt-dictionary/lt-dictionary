@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lokatỹvas",
 	"plain": "lokatyvas",
+	"stressedForms": [
+		"lokatỹvas"
+	],
+	"plainForms": [
+		"lokatyvas",
+		"lokatyvai",
+		"lokatyvo",
+		"lokatyvų",
+		"lokatyvui",
+		"lokatyvams",
+		"lokatyvą",
+		"lokatyvus",
+		"lokatyvu",
+		"lokatyvais",
+		"lokatyve",
+		"lokatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lokatỹvais",
 					"locative": "lokatỹvuose",
 					"vocative": "lokatỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lokatyvas",
+					"genitive": "lokatyvo",
+					"dative": "lokatyvui",
+					"accusative": "lokatyvą",
+					"instrumental": "lokatyvu",
+					"locative": "lokatyve",
+					"vocative": "lokatyve"
+				},
+				"plural": {
+					"nominative": "lokatyvai",
+					"genitive": "lokatyvų",
+					"dative": "lokatyvams",
+					"accusative": "lokatyvus",
+					"instrumental": "lokatyvais",
+					"locative": "lokatyvuose",
+					"vocative": "lokatyvai"
 				}
 			}
 		}

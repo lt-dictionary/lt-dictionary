@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ganýti",
 	"plain": "ganyti",
+	"stressedForms": [
+		"ganýti"
+	],
+	"plainForms": [
+		"ganyti",
+		"ganau",
+		"ganiau",
+		"ganydavau",
+		"ganysiu",
+		"ganyčiau",
+		"ganai",
+		"ganei",
+		"ganydavai",
+		"ganysi",
+		"ganytum",
+		"ganytumei",
+		"gano",
+		"ganė",
+		"ganydavo",
+		"ganys",
+		"ganytų",
+		"ganome",
+		"ganom",
+		"ganėme",
+		"ganėm",
+		"ganydavome",
+		"ganydavom",
+		"ganysime",
+		"ganysim",
+		"ganytumėme",
+		"ganytumėm",
+		"ganytume",
+		"ganote",
+		"ganot",
+		"ganėte",
+		"ganėt",
+		"ganydavote",
+		"ganydavot",
+		"ganysite",
+		"ganysit",
+		"ganytumėte",
+		"ganytumėt",
+		"ganyk",
+		"ganyki",
+		"ganykime",
+		"ganykim",
+		"ganykite",
+		"ganykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ganýk, ganýki",
 					"secondPlural": "ganýkite, ganýkit",
 					"firstPlural": "ganýkime, ganýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ganau",
+					"secondSingular": "ganai",
+					"thirdSingular": "gano",
+					"firstPlural": "ganome, ganom",
+					"secondPlural": "ganote, ganot",
+					"thirdPlural": "gano"
+				},
+				"past": {
+					"firstSingular": "ganiau",
+					"secondSingular": "ganei",
+					"thirdSingular": "ganė",
+					"firstPlural": "ganėme, ganėm",
+					"secondPlural": "ganėte, ganėt",
+					"thirdPlural": "ganė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ganydavau",
+					"secondSingular": "ganydavai",
+					"thirdSingular": "ganydavo",
+					"firstPlural": "ganydavome, ganydavom",
+					"secondPlural": "ganydavote, ganydavot",
+					"thirdPlural": "ganydavo"
+				},
+				"future": {
+					"firstSingular": "ganysiu",
+					"secondSingular": "ganysi",
+					"thirdSingular": "ganys",
+					"firstPlural": "ganysime, ganysim",
+					"secondPlural": "ganysite, ganysit",
+					"thirdPlural": "ganys"
+				},
+				"conditional": {
+					"firstSingular": "ganyčiau",
+					"secondSingular": "ganytum, ganytumei",
+					"thirdSingular": "ganytų",
+					"firstPlural": "ganytumėme, ganytumėm, ganytume",
+					"secondPlural": "ganytumėte, ganytumėt",
+					"thirdPlural": "ganytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ganyk, ganyki",
+					"secondPlural": "ganykite, ganykit",
+					"firstPlural": "ganykime, ganykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pjáustymas",
 	"plain": "pjaustymas",
+	"stressedForms": [
+		"pjáustymas"
+	],
+	"plainForms": [
+		"pjaustymas",
+		"pjaustymai",
+		"pjaustymo",
+		"pjaustymų",
+		"pjaustymui",
+		"pjaustymams",
+		"pjaustymą",
+		"pjaustymus",
+		"pjaustymu",
+		"pjaustymais",
+		"pjaustyme",
+		"pjaustymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pjáustymais",
 					"locative": "pjáustymuose",
 					"vocative": "pjáustymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pjaustymas",
+					"genitive": "pjaustymo",
+					"dative": "pjaustymui",
+					"accusative": "pjaustymą",
+					"instrumental": "pjaustymu",
+					"locative": "pjaustyme",
+					"vocative": "pjaustyme"
+				},
+				"plural": {
+					"nominative": "pjaustymai",
+					"genitive": "pjaustymų",
+					"dative": "pjaustymams",
+					"accusative": "pjaustymus",
+					"instrumental": "pjaustymais",
+					"locative": "pjaustymuose",
+					"vocative": "pjaustymai"
 				}
 			}
 		}

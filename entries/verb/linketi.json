@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "linkė́ti",
 	"plain": "linkėti",
+	"stressedForms": [
+		"linkė́ti"
+	],
+	"plainForms": [
+		"linkėti",
+		"linkiu",
+		"linkėjau",
+		"linkėdavau",
+		"linkėsiu",
+		"linkėčiau",
+		"linki",
+		"linkėjai",
+		"linkėdavai",
+		"linkėsi",
+		"linkėtum",
+		"linkėtumei",
+		"linkėjo",
+		"linkėdavo",
+		"linkės",
+		"linkėtų",
+		"linkime",
+		"linkim",
+		"linkėjome",
+		"linkėjom",
+		"linkėdavome",
+		"linkėdavom",
+		"linkėsime",
+		"linkėsim",
+		"linkėtumėme",
+		"linkėtumėm",
+		"linkėtume",
+		"linkite",
+		"linkit",
+		"linkėjote",
+		"linkėjot",
+		"linkėdavote",
+		"linkėdavot",
+		"linkėsite",
+		"linkėsit",
+		"linkėtumėte",
+		"linkėtumėt",
+		"linkėk",
+		"linkėki",
+		"linkėkime",
+		"linkėkim",
+		"linkėkite",
+		"linkėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "linkė́k, linkė́ki",
 					"secondPlural": "linkė́kite, linkė́kit",
 					"firstPlural": "linkė́kime, linkė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "linkiu",
+					"secondSingular": "linki",
+					"thirdSingular": "linki",
+					"firstPlural": "linkime, linkim",
+					"secondPlural": "linkite, linkit",
+					"thirdPlural": "linki"
+				},
+				"past": {
+					"firstSingular": "linkėjau",
+					"secondSingular": "linkėjai",
+					"thirdSingular": "linkėjo",
+					"firstPlural": "linkėjome, linkėjom",
+					"secondPlural": "linkėjote, linkėjot",
+					"thirdPlural": "linkėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "linkėdavau",
+					"secondSingular": "linkėdavai",
+					"thirdSingular": "linkėdavo",
+					"firstPlural": "linkėdavome, linkėdavom",
+					"secondPlural": "linkėdavote, linkėdavot",
+					"thirdPlural": "linkėdavo"
+				},
+				"future": {
+					"firstSingular": "linkėsiu",
+					"secondSingular": "linkėsi",
+					"thirdSingular": "linkės",
+					"firstPlural": "linkėsime, linkėsim",
+					"secondPlural": "linkėsite, linkėsit",
+					"thirdPlural": "linkės"
+				},
+				"conditional": {
+					"firstSingular": "linkėčiau",
+					"secondSingular": "linkėtum, linkėtumei",
+					"thirdSingular": "linkėtų",
+					"firstPlural": "linkėtumėme, linkėtumėm, linkėtume",
+					"secondPlural": "linkėtumėte, linkėtumėt",
+					"thirdPlural": "linkėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "linkėk, linkėki",
+					"secondPlural": "linkėkite, linkėkit",
+					"firstPlural": "linkėkime, linkėkim"
 				}
 			}
 		}

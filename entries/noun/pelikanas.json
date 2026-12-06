@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pelikãnas",
 	"plain": "pelikanas",
+	"stressedForms": [
+		"pelikãnas"
+	],
+	"plainForms": [
+		"pelikanas",
+		"pelikanai",
+		"pelikano",
+		"pelikanų",
+		"pelikanui",
+		"pelikanams",
+		"pelikaną",
+		"pelikanus",
+		"pelikanu",
+		"pelikanais",
+		"pelikane",
+		"pelikanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pelikãnais",
 					"locative": "pelikãnuose",
 					"vocative": "pelikãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pelikanas",
+					"genitive": "pelikano",
+					"dative": "pelikanui",
+					"accusative": "pelikaną",
+					"instrumental": "pelikanu",
+					"locative": "pelikane",
+					"vocative": "pelikane"
+				},
+				"plural": {
+					"nominative": "pelikanai",
+					"genitive": "pelikanų",
+					"dative": "pelikanams",
+					"accusative": "pelikanus",
+					"instrumental": "pelikanais",
+					"locative": "pelikanuose",
+					"vocative": "pelikanai"
 				}
 			}
 		}

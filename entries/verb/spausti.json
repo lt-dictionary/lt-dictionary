@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "spáusti",
 	"plain": "spausti",
+	"stressedForms": [
+		"spáusti"
+	],
+	"plainForms": [
+		"spausti",
+		"spaudžiu",
+		"spaudžiau",
+		"spausdavau",
+		"spausiu",
+		"spausčiau",
+		"spaudi",
+		"spaudei",
+		"spausdavai",
+		"spausi",
+		"spaustum",
+		"spaustumei",
+		"spaudžia",
+		"spaudė",
+		"spausdavo",
+		"spaus",
+		"spaustų",
+		"spaudžiame",
+		"spaudžiam",
+		"spaudėme",
+		"spaudėm",
+		"spausdavome",
+		"spausdavom",
+		"spausime",
+		"spausim",
+		"spaustumėme",
+		"spaustumėm",
+		"spaustume",
+		"spaudžiate",
+		"spaudžiat",
+		"spaudėte",
+		"spaudėt",
+		"spausdavote",
+		"spausdavot",
+		"spausite",
+		"spausit",
+		"spaustumėte",
+		"spaustumėt",
+		"spausk",
+		"spauski",
+		"spauskime",
+		"spauskim",
+		"spauskite",
+		"spauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "spáusk, spáuski",
 					"secondPlural": "spáuskite, spáuskit",
 					"firstPlural": "spáuskime, spáuskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "spaudžiu",
+					"secondSingular": "spaudi",
+					"thirdSingular": "spaudžia",
+					"firstPlural": "spaudžiame, spaudžiam",
+					"secondPlural": "spaudžiate, spaudžiat",
+					"thirdPlural": "spaudžia"
+				},
+				"past": {
+					"firstSingular": "spaudžiau",
+					"secondSingular": "spaudei",
+					"thirdSingular": "spaudė",
+					"firstPlural": "spaudėme, spaudėm",
+					"secondPlural": "spaudėte, spaudėt",
+					"thirdPlural": "spaudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "spausdavau",
+					"secondSingular": "spausdavai",
+					"thirdSingular": "spausdavo",
+					"firstPlural": "spausdavome, spausdavom",
+					"secondPlural": "spausdavote, spausdavot",
+					"thirdPlural": "spausdavo"
+				},
+				"future": {
+					"firstSingular": "spausiu",
+					"secondSingular": "spausi",
+					"thirdSingular": "spaus",
+					"firstPlural": "spausime, spausim",
+					"secondPlural": "spausite, spausit",
+					"thirdPlural": "spaus"
+				},
+				"conditional": {
+					"firstSingular": "spausčiau",
+					"secondSingular": "spaustum, spaustumei",
+					"thirdSingular": "spaustų",
+					"firstPlural": "spaustumėme, spaustumėm, spaustume",
+					"secondPlural": "spaustumėte, spaustumėt",
+					"thirdPlural": "spaustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "spausk, spauski",
+					"secondPlural": "spauskite, spauskit",
+					"firstPlural": "spauskime, spauskim"
 				}
 			}
 		}

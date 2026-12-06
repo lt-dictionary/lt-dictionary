@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "organizãcija",
 	"plain": "organizacija",
+	"stressedForms": [
+		"organizãcija"
+	],
+	"plainForms": [
+		"organizacija",
+		"organizacijos",
+		"organizacijų",
+		"organizacijai",
+		"organizacijoms",
+		"organizaciją",
+		"organizacijas",
+		"organizacijomis",
+		"organizacijoje",
+		"organizacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "organizãcijomis",
 					"locative": "organizãcijose",
 					"vocative": "organizãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "organizacija",
+					"genitive": "organizacijos",
+					"dative": "organizacijai",
+					"accusative": "organizaciją",
+					"instrumental": "organizacija",
+					"locative": "organizacijoje",
+					"vocative": "organizacija"
+				},
+				"plural": {
+					"nominative": "organizacijos",
+					"genitive": "organizacijų",
+					"dative": "organizacijoms",
+					"accusative": "organizacijas",
+					"instrumental": "organizacijomis",
+					"locative": "organizacijose",
+					"vocative": "organizacijos"
 				}
 			}
 		}

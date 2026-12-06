@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "komentãras",
 	"plain": "komentaras",
+	"stressedForms": [
+		"komentãras"
+	],
+	"plainForms": [
+		"komentaras",
+		"komentarai",
+		"komentaro",
+		"komentarų",
+		"komentarui",
+		"komentarams",
+		"komentarą",
+		"komentarus",
+		"komentaru",
+		"komentarais",
+		"komentare",
+		"komentaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "komentãrais",
 					"locative": "komentãruose",
 					"vocative": "komentãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komentaras",
+					"genitive": "komentaro",
+					"dative": "komentarui",
+					"accusative": "komentarą",
+					"instrumental": "komentaru",
+					"locative": "komentare",
+					"vocative": "komentare"
+				},
+				"plural": {
+					"nominative": "komentarai",
+					"genitive": "komentarų",
+					"dative": "komentarams",
+					"accusative": "komentarus",
+					"instrumental": "komentarais",
+					"locative": "komentaruose",
+					"vocative": "komentarai"
 				}
 			}
 		}

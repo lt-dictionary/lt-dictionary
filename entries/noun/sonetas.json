@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sonètas",
 	"plain": "sonetas",
+	"stressedForms": [
+		"sonètas"
+	],
+	"plainForms": [
+		"sonetas",
+		"sonetai",
+		"soneto",
+		"sonetų",
+		"sonetui",
+		"sonetams",
+		"sonetą",
+		"sonetus",
+		"sonetu",
+		"sonetais",
+		"sonete",
+		"sonetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sonètais",
 					"locative": "sonètuose",
 					"vocative": "sonètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sonetas",
+					"genitive": "soneto",
+					"dative": "sonetui",
+					"accusative": "sonetą",
+					"instrumental": "sonetu",
+					"locative": "sonete",
+					"vocative": "sonete"
+				},
+				"plural": {
+					"nominative": "sonetai",
+					"genitive": "sonetų",
+					"dative": "sonetams",
+					"accusative": "sonetus",
+					"instrumental": "sonetais",
+					"locative": "sonetuose",
+					"vocative": "sonetai"
 				}
 			}
 		}

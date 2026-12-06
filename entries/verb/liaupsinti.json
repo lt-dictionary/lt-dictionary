@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "liaupsiñti",
 	"plain": "liaupsinti",
+	"stressedForms": [
+		"liaupsiñti"
+	],
+	"plainForms": [
+		"liaupsinti",
+		"liaupsinu",
+		"liaupsinau",
+		"liaupsindavau",
+		"liaupsinsiu",
+		"liaupsinčiau",
+		"liaupsini",
+		"liaupsinai",
+		"liaupsindavai",
+		"liaupsinsi",
+		"liaupsintum",
+		"liaupsintumei",
+		"liaupsina",
+		"liaupsino",
+		"liaupsindavo",
+		"liaupsins",
+		"liaupsintų",
+		"liaupsiname",
+		"liaupsinam",
+		"liaupsinome",
+		"liaupsinom",
+		"liaupsindavome",
+		"liaupsindavom",
+		"liaupsinsime",
+		"liaupsinsim",
+		"liaupsintumėme",
+		"liaupsintumėm",
+		"liaupsintume",
+		"liaupsinate",
+		"liaupsinat",
+		"liaupsinote",
+		"liaupsinot",
+		"liaupsindavote",
+		"liaupsindavot",
+		"liaupsinsite",
+		"liaupsinsit",
+		"liaupsintumėte",
+		"liaupsintumėt",
+		"liaupsink",
+		"liaupsinki",
+		"liaupsinkime",
+		"liaupsinkim",
+		"liaupsinkite",
+		"liaupsinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "liaupsiñk, liaupsiñki",
 					"secondPlural": "liaupsiñkite, liaupsiñkit",
 					"firstPlural": "liaupsiñkime, liaupsiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "liaupsinu",
+					"secondSingular": "liaupsini",
+					"thirdSingular": "liaupsina",
+					"firstPlural": "liaupsiname, liaupsinam",
+					"secondPlural": "liaupsinate, liaupsinat",
+					"thirdPlural": "liaupsina"
+				},
+				"past": {
+					"firstSingular": "liaupsinau",
+					"secondSingular": "liaupsinai",
+					"thirdSingular": "liaupsino",
+					"firstPlural": "liaupsinome, liaupsinom",
+					"secondPlural": "liaupsinote, liaupsinot",
+					"thirdPlural": "liaupsino"
+				},
+				"pastFrequent": {
+					"firstSingular": "liaupsindavau",
+					"secondSingular": "liaupsindavai",
+					"thirdSingular": "liaupsindavo",
+					"firstPlural": "liaupsindavome, liaupsindavom",
+					"secondPlural": "liaupsindavote, liaupsindavot",
+					"thirdPlural": "liaupsindavo"
+				},
+				"future": {
+					"firstSingular": "liaupsinsiu",
+					"secondSingular": "liaupsinsi",
+					"thirdSingular": "liaupsins",
+					"firstPlural": "liaupsinsime, liaupsinsim",
+					"secondPlural": "liaupsinsite, liaupsinsit",
+					"thirdPlural": "liaupsins"
+				},
+				"conditional": {
+					"firstSingular": "liaupsinčiau",
+					"secondSingular": "liaupsintum, liaupsintumei",
+					"thirdSingular": "liaupsintų",
+					"firstPlural": "liaupsintumėme, liaupsintumėm, liaupsintume",
+					"secondPlural": "liaupsintumėte, liaupsintumėt",
+					"thirdPlural": "liaupsintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liaupsink, liaupsinki",
+					"secondPlural": "liaupsinkite, liaupsinkit",
+					"firstPlural": "liaupsinkime, liaupsinkim"
 				}
 			}
 		}

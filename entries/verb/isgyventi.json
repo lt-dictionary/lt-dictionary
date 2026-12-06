@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išgyvénti",
 	"plain": "išgyventi",
+	"stressedForms": [
+		"išgyvénti"
+	],
+	"plainForms": [
+		"išgyventi",
+		"išgyvenu",
+		"išgyvenau",
+		"išgyvendavau",
+		"išgyvensiu",
+		"išgyvenčiau",
+		"išgyveni",
+		"išgyvenai",
+		"išgyvendavai",
+		"išgyvensi",
+		"išgyventum",
+		"išgyventumei",
+		"išgyvena",
+		"išgyveno",
+		"išgyvendavo",
+		"išgyvens",
+		"išgyventų",
+		"išgyvename",
+		"išgyvenam",
+		"išgyvenome",
+		"išgyvenom",
+		"išgyvendavome",
+		"išgyvendavom",
+		"išgyvensime",
+		"išgyvensim",
+		"išgyventumėme",
+		"išgyventumėm",
+		"išgyventume",
+		"išgyvenate",
+		"išgyvenat",
+		"išgyvenote",
+		"išgyvenot",
+		"išgyvendavote",
+		"išgyvendavot",
+		"išgyvensite",
+		"išgyvensit",
+		"išgyventumėte",
+		"išgyventumėt",
+		"išgyvenk",
+		"išgyvenki",
+		"išgyvenkime",
+		"išgyvenkim",
+		"išgyvenkite",
+		"išgyvenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išgyvénk, išgyvénki",
 					"secondPlural": "išgyvénkite, išgyvénkit",
 					"firstPlural": "išgyvénkime, išgyvénkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išgyvenu",
+					"secondSingular": "išgyveni",
+					"thirdSingular": "išgyvena",
+					"firstPlural": "išgyvename, išgyvenam",
+					"secondPlural": "išgyvenate, išgyvenat",
+					"thirdPlural": "išgyvena"
+				},
+				"past": {
+					"firstSingular": "išgyvenau",
+					"secondSingular": "išgyvenai",
+					"thirdSingular": "išgyveno",
+					"firstPlural": "išgyvenome, išgyvenom",
+					"secondPlural": "išgyvenote, išgyvenot",
+					"thirdPlural": "išgyveno"
+				},
+				"pastFrequent": {
+					"firstSingular": "išgyvendavau",
+					"secondSingular": "išgyvendavai",
+					"thirdSingular": "išgyvendavo",
+					"firstPlural": "išgyvendavome, išgyvendavom",
+					"secondPlural": "išgyvendavote, išgyvendavot",
+					"thirdPlural": "išgyvendavo"
+				},
+				"future": {
+					"firstSingular": "išgyvensiu",
+					"secondSingular": "išgyvensi",
+					"thirdSingular": "išgyvens",
+					"firstPlural": "išgyvensime, išgyvensim",
+					"secondPlural": "išgyvensite, išgyvensit",
+					"thirdPlural": "išgyvens"
+				},
+				"conditional": {
+					"firstSingular": "išgyvenčiau",
+					"secondSingular": "išgyventum, išgyventumei",
+					"thirdSingular": "išgyventų",
+					"firstPlural": "išgyventumėme, išgyventumėm, išgyventume",
+					"secondPlural": "išgyventumėte, išgyventumėt",
+					"thirdPlural": "išgyventų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išgyvenk, išgyvenki",
+					"secondPlural": "išgyvenkite, išgyvenkit",
+					"firstPlural": "išgyvenkime, išgyvenkim"
 				}
 			}
 		}

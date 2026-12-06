@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "viceminìstras",
 	"plain": "viceministras",
+	"stressedForms": [
+		"viceminìstras"
+	],
+	"plainForms": [
+		"viceministras",
+		"viceministrai",
+		"viceministro",
+		"viceministrų",
+		"viceministrui",
+		"viceministrams",
+		"viceministrą",
+		"viceministrus",
+		"viceministru",
+		"viceministrais",
+		"viceministre",
+		"viceministruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "viceminìstrais",
 					"locative": "viceminìstruose",
 					"vocative": "viceminìstrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "viceministras",
+					"genitive": "viceministro",
+					"dative": "viceministrui",
+					"accusative": "viceministrą",
+					"instrumental": "viceministru",
+					"locative": "viceministre",
+					"vocative": "viceministre"
+				},
+				"plural": {
+					"nominative": "viceministrai",
+					"genitive": "viceministrų",
+					"dative": "viceministrams",
+					"accusative": "viceministrus",
+					"instrumental": "viceministrais",
+					"locative": "viceministruose",
+					"vocative": "viceministrai"
 				}
 			}
 		}

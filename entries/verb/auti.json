@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aũti",
 	"plain": "auti",
+	"stressedForms": [
+		"aũti"
+	],
+	"plainForms": [
+		"auti",
+		"aunu",
+		"aviau",
+		"audavau",
+		"ausiu",
+		"aučiau",
+		"auni",
+		"avei",
+		"audavai",
+		"ausi",
+		"autum",
+		"autumei",
+		"auna",
+		"avė",
+		"audavo",
+		"aus",
+		"autų",
+		"auname",
+		"aunam",
+		"avėme",
+		"avėm",
+		"audavome",
+		"audavom",
+		"ausime",
+		"ausim",
+		"autumėme",
+		"autumėm",
+		"autume",
+		"aunate",
+		"aunat",
+		"avėte",
+		"avėt",
+		"audavote",
+		"audavot",
+		"ausite",
+		"ausit",
+		"autumėte",
+		"autumėt",
+		"auk",
+		"auki",
+		"aukime",
+		"aukim",
+		"aukite",
+		"aukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aũk, aũki",
 					"secondPlural": "aũkite, aũkit",
 					"firstPlural": "aũkime, aũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aunu",
+					"secondSingular": "auni",
+					"thirdSingular": "auna",
+					"firstPlural": "auname, aunam",
+					"secondPlural": "aunate, aunat",
+					"thirdPlural": "auna"
+				},
+				"past": {
+					"firstSingular": "aviau",
+					"secondSingular": "avei",
+					"thirdSingular": "avė",
+					"firstPlural": "avėme, avėm",
+					"secondPlural": "avėte, avėt",
+					"thirdPlural": "avė"
+				},
+				"pastFrequent": {
+					"firstSingular": "audavau",
+					"secondSingular": "audavai",
+					"thirdSingular": "audavo",
+					"firstPlural": "audavome, audavom",
+					"secondPlural": "audavote, audavot",
+					"thirdPlural": "audavo"
+				},
+				"future": {
+					"firstSingular": "ausiu",
+					"secondSingular": "ausi",
+					"thirdSingular": "aus",
+					"firstPlural": "ausime, ausim",
+					"secondPlural": "ausite, ausit",
+					"thirdPlural": "aus"
+				},
+				"conditional": {
+					"firstSingular": "aučiau",
+					"secondSingular": "autum, autumei",
+					"thirdSingular": "autų",
+					"firstPlural": "autumėme, autumėm, autume",
+					"secondPlural": "autumėte, autumėt",
+					"thirdPlural": "autų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "auk, auki",
+					"secondPlural": "aukite, aukit",
+					"firstPlural": "aukime, aukim"
 				}
 			}
 		}

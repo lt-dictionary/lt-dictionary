@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "áiškinti",
 	"plain": "aiškinti",
+	"stressedForms": [
+		"áiškinti"
+	],
+	"plainForms": [
+		"aiškinti",
+		"aiškinu",
+		"aiškinau",
+		"aiškindavau",
+		"aiškinsiu",
+		"aiškinčiau",
+		"aiškini",
+		"aiškinai",
+		"aiškindavai",
+		"aiškinsi",
+		"aiškintum",
+		"aiškintumei",
+		"aiškina",
+		"aiškino",
+		"aiškindavo",
+		"aiškins",
+		"aiškintų",
+		"aiškiname",
+		"aiškinam",
+		"aiškinome",
+		"aiškinom",
+		"aiškindavome",
+		"aiškindavom",
+		"aiškinsime",
+		"aiškinsim",
+		"aiškintumėme",
+		"aiškintumėm",
+		"aiškintume",
+		"aiškinate",
+		"aiškinat",
+		"aiškinote",
+		"aiškinot",
+		"aiškindavote",
+		"aiškindavot",
+		"aiškinsite",
+		"aiškinsit",
+		"aiškintumėte",
+		"aiškintumėt",
+		"aiškink",
+		"aiškinki",
+		"aiškinkime",
+		"aiškinkim",
+		"aiškinkite",
+		"aiškinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "áiškink, áiškinki",
 					"secondPlural": "áiškinkite, áiškinkit",
 					"firstPlural": "áiškinkime, áiškinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aiškinu",
+					"secondSingular": "aiškini",
+					"thirdSingular": "aiškina",
+					"firstPlural": "aiškiname, aiškinam",
+					"secondPlural": "aiškinate, aiškinat",
+					"thirdPlural": "aiškina"
+				},
+				"past": {
+					"firstSingular": "aiškinau",
+					"secondSingular": "aiškinai",
+					"thirdSingular": "aiškino",
+					"firstPlural": "aiškinome, aiškinom",
+					"secondPlural": "aiškinote, aiškinot",
+					"thirdPlural": "aiškino"
+				},
+				"pastFrequent": {
+					"firstSingular": "aiškindavau",
+					"secondSingular": "aiškindavai",
+					"thirdSingular": "aiškindavo",
+					"firstPlural": "aiškindavome, aiškindavom",
+					"secondPlural": "aiškindavote, aiškindavot",
+					"thirdPlural": "aiškindavo"
+				},
+				"future": {
+					"firstSingular": "aiškinsiu",
+					"secondSingular": "aiškinsi",
+					"thirdSingular": "aiškins",
+					"firstPlural": "aiškinsime, aiškinsim",
+					"secondPlural": "aiškinsite, aiškinsit",
+					"thirdPlural": "aiškins"
+				},
+				"conditional": {
+					"firstSingular": "aiškinčiau",
+					"secondSingular": "aiškintum, aiškintumei",
+					"thirdSingular": "aiškintų",
+					"firstPlural": "aiškintumėme, aiškintumėm, aiškintume",
+					"secondPlural": "aiškintumėte, aiškintumėt",
+					"thirdPlural": "aiškintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aiškink, aiškinki",
+					"secondPlural": "aiškinkite, aiškinkit",
+					"firstPlural": "aiškinkime, aiškinkim"
 				}
 			}
 		}

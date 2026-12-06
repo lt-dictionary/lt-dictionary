@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "reĩkalas",
 	"plain": "reikalas",
+	"stressedForms": [
+		"reĩkalas"
+	],
+	"plainForms": [
+		"reikalas",
+		"reikalai",
+		"reikalo",
+		"reikalų",
+		"reikalui",
+		"reikalams",
+		"reikalą",
+		"reikalus",
+		"reikalu",
+		"reikalais",
+		"reikale",
+		"reikaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "reikalaĩs",
 					"locative": "reikaluosè",
 					"vocative": "reikalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "reikalas",
+					"genitive": "reikalo",
+					"dative": "reikalui",
+					"accusative": "reikalą",
+					"instrumental": "reikalu",
+					"locative": "reikale",
+					"vocative": "reikale"
+				},
+				"plural": {
+					"nominative": "reikalai",
+					"genitive": "reikalų",
+					"dative": "reikalams",
+					"accusative": "reikalus",
+					"instrumental": "reikalais",
+					"locative": "reikaluose",
+					"vocative": "reikalai"
 				}
 			}
 		}

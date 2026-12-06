@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kompãnija",
 	"plain": "kompanija",
+	"stressedForms": [
+		"kompãnija"
+	],
+	"plainForms": [
+		"kompanija",
+		"kompanijos",
+		"kompanijų",
+		"kompanijai",
+		"kompanijoms",
+		"kompaniją",
+		"kompanijas",
+		"kompanijomis",
+		"kompanijoje",
+		"kompanijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kompãnijomis",
 					"locative": "kompãnijose",
 					"vocative": "kompãnijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kompanija",
+					"genitive": "kompanijos",
+					"dative": "kompanijai",
+					"accusative": "kompaniją",
+					"instrumental": "kompanija",
+					"locative": "kompanijoje",
+					"vocative": "kompanija"
+				},
+				"plural": {
+					"nominative": "kompanijos",
+					"genitive": "kompanijų",
+					"dative": "kompanijoms",
+					"accusative": "kompanijas",
+					"instrumental": "kompanijomis",
+					"locative": "kompanijose",
+					"vocative": "kompanijos"
 				}
 			}
 		}

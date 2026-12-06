@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ištatuirúoti",
 	"plain": "ištatuiruoti",
+	"stressedForms": [
+		"ištatuirúoti"
+	],
+	"plainForms": [
+		"ištatuiruoti",
+		"ištatuiruoju",
+		"ištatuiravau",
+		"ištatuiruodavau",
+		"ištatuiruosiu",
+		"ištatuiruočiau",
+		"ištatuiruoji",
+		"ištatuiravai",
+		"ištatuiruodavai",
+		"ištatuiruosi",
+		"ištatuiruotum",
+		"ištatuiruotumei",
+		"ištatuiruoja",
+		"ištatuiravo",
+		"ištatuiruodavo",
+		"ištatuiruos",
+		"ištatuiruotų",
+		"ištatuiruojame",
+		"ištatuiruojam",
+		"ištatuiravome",
+		"ištatuiravom",
+		"ištatuiruodavome",
+		"ištatuiruodavom",
+		"ištatuiruosime",
+		"ištatuiruosim",
+		"ištatuiruotumėme",
+		"ištatuiruotumėm",
+		"ištatuiruotume",
+		"ištatuiruojate",
+		"ištatuiruojat",
+		"ištatuiravote",
+		"ištatuiravot",
+		"ištatuiruodavote",
+		"ištatuiruodavot",
+		"ištatuiruosite",
+		"ištatuiruosit",
+		"ištatuiruotumėte",
+		"ištatuiruotumėt",
+		"ištatuiruok",
+		"ištatuiruoki",
+		"ištatuiruokime",
+		"ištatuiruokim",
+		"ištatuiruokite",
+		"ištatuiruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ištatuirúok, ištatuirúoki",
 					"secondPlural": "ištatuirúokite, ištatuirúokit",
 					"firstPlural": "ištatuirúokime, ištatuirúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ištatuiruoju",
+					"secondSingular": "ištatuiruoji",
+					"thirdSingular": "ištatuiruoja",
+					"firstPlural": "ištatuiruojame, ištatuiruojam",
+					"secondPlural": "ištatuiruojate, ištatuiruojat",
+					"thirdPlural": "ištatuiruoja"
+				},
+				"past": {
+					"firstSingular": "ištatuiravau",
+					"secondSingular": "ištatuiravai",
+					"thirdSingular": "ištatuiravo",
+					"firstPlural": "ištatuiravome, ištatuiravom",
+					"secondPlural": "ištatuiravote, ištatuiravot",
+					"thirdPlural": "ištatuiravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ištatuiruodavau",
+					"secondSingular": "ištatuiruodavai",
+					"thirdSingular": "ištatuiruodavo",
+					"firstPlural": "ištatuiruodavome, ištatuiruodavom",
+					"secondPlural": "ištatuiruodavote, ištatuiruodavot",
+					"thirdPlural": "ištatuiruodavo"
+				},
+				"future": {
+					"firstSingular": "ištatuiruosiu",
+					"secondSingular": "ištatuiruosi",
+					"thirdSingular": "ištatuiruos",
+					"firstPlural": "ištatuiruosime, ištatuiruosim",
+					"secondPlural": "ištatuiruosite, ištatuiruosit",
+					"thirdPlural": "ištatuiruos"
+				},
+				"conditional": {
+					"firstSingular": "ištatuiruočiau",
+					"secondSingular": "ištatuiruotum, ištatuiruotumei",
+					"thirdSingular": "ištatuiruotų",
+					"firstPlural": "ištatuiruotumėme, ištatuiruotumėm, ištatuiruotume",
+					"secondPlural": "ištatuiruotumėte, ištatuiruotumėt",
+					"thirdPlural": "ištatuiruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ištatuiruok, ištatuiruoki",
+					"secondPlural": "ištatuiruokite, ištatuiruokit",
+					"firstPlural": "ištatuiruokime, ištatuiruokim"
 				}
 			}
 		}

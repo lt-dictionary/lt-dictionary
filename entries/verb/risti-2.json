@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "rìšti",
 	"plain": "rišti",
+	"stressedForms": [
+		"rìšti"
+	],
+	"plainForms": [
+		"rišti",
+		"rišu",
+		"rišau",
+		"rišdavau",
+		"rišiu",
+		"riščiau",
+		"riši",
+		"rišai",
+		"rišdavai",
+		"rištum",
+		"rištumei",
+		"riša",
+		"rišo",
+		"rišdavo",
+		"riš",
+		"rištų",
+		"rišame",
+		"rišam",
+		"rišome",
+		"rišom",
+		"rišdavome",
+		"rišdavom",
+		"rišime",
+		"rišim",
+		"rištumėme",
+		"rištumėm",
+		"rištume",
+		"rišate",
+		"rišat",
+		"rišote",
+		"rišot",
+		"rišdavote",
+		"rišdavot",
+		"rišite",
+		"rišit",
+		"rištumėte",
+		"rištumėt",
+		"rišk",
+		"riški",
+		"riškime",
+		"riškim",
+		"riškite",
+		"riškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "rìšk, rìški",
 					"secondPlural": "rìškite, rìškit",
 					"firstPlural": "rìškime, rìškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rišu",
+					"secondSingular": "riši",
+					"thirdSingular": "riša",
+					"firstPlural": "rišame, rišam",
+					"secondPlural": "rišate, rišat",
+					"thirdPlural": "riša"
+				},
+				"past": {
+					"firstSingular": "rišau",
+					"secondSingular": "rišai",
+					"thirdSingular": "rišo",
+					"firstPlural": "rišome, rišom",
+					"secondPlural": "rišote, rišot",
+					"thirdPlural": "rišo"
+				},
+				"pastFrequent": {
+					"firstSingular": "rišdavau",
+					"secondSingular": "rišdavai",
+					"thirdSingular": "rišdavo",
+					"firstPlural": "rišdavome, rišdavom",
+					"secondPlural": "rišdavote, rišdavot",
+					"thirdPlural": "rišdavo"
+				},
+				"future": {
+					"firstSingular": "rišiu",
+					"secondSingular": "riši",
+					"thirdSingular": "riš",
+					"firstPlural": "rišime, rišim",
+					"secondPlural": "rišite, rišit",
+					"thirdPlural": "riš"
+				},
+				"conditional": {
+					"firstSingular": "riščiau",
+					"secondSingular": "rištum, rištumei",
+					"thirdSingular": "rištų",
+					"firstPlural": "rištumėme, rištumėm, rištume",
+					"secondPlural": "rištumėte, rištumėt",
+					"thirdPlural": "rištų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rišk, riški",
+					"secondPlural": "riškite, riškit",
+					"firstPlural": "riškime, riškim"
 				}
 			}
 		}

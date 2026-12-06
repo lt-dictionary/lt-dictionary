@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ispãniškas",
 	"plain": "ispaniškas",
+	"stressedForms": [
+		"ispãniškas"
+	],
+	"plainForms": [
+		"ispaniškas",
+		"ispaniški",
+		"ispaniška",
+		"ispaniškos",
+		"ispaniško",
+		"ispaniškų",
+		"ispaniškam",
+		"ispaniškiems",
+		"ispaniškai",
+		"ispaniškoms",
+		"ispanišką",
+		"ispaniškus",
+		"ispanišku",
+		"ispaniškais",
+		"ispaniškomis",
+		"ispaniškame",
+		"ispaniškuose",
+		"ispaniškoje",
+		"ispaniškose",
+		"ispaniškasis",
+		"ispaniškieji",
+		"ispaniškoji",
+		"ispaniškosios",
+		"ispaniškojo",
+		"ispaniškųjų",
+		"ispaniškajam",
+		"ispaniškiesiems",
+		"ispaniškajai",
+		"ispaniškosioms",
+		"ispaniškąjį",
+		"ispaniškuosius",
+		"ispaniškąją",
+		"ispaniškąsias",
+		"ispaniškuoju",
+		"ispaniškaisiais",
+		"ispaniškąja",
+		"ispaniškosiomis",
+		"ispaniškajame",
+		"ispaniškuosiuose",
+		"ispaniškojoje",
+		"ispaniškosiose",
+		"ispaniškesnis",
+		"ispaniškesni",
+		"ispaniškesnė",
+		"ispaniškesnės",
+		"ispaniškesnio",
+		"ispaniškesnių",
+		"ispaniškesniam",
+		"ispaniškesniems",
+		"ispaniškesnei",
+		"ispaniškesnėms",
+		"ispaniškesnį",
+		"ispaniškesnius",
+		"ispaniškesnę",
+		"ispaniškesnes",
+		"ispaniškesniu",
+		"ispaniškesniais",
+		"ispaniškesne",
+		"ispaniškesnėmis",
+		"ispaniškesniame",
+		"ispaniškesniuose",
+		"ispaniškesnėje",
+		"ispaniškesnėse",
+		"ispaniškiausias",
+		"ispaniškiausi",
+		"ispaniškiausia",
+		"ispaniškiausios",
+		"ispaniškiausio",
+		"ispaniškiausių",
+		"ispaniškiausiam",
+		"ispaniškiausiems",
+		"ispaniškiausiai",
+		"ispaniškiausioms",
+		"ispaniškiausią",
+		"ispaniškiausius",
+		"ispaniškiausiu",
+		"ispaniškiausiais",
+		"ispaniškiausiomis",
+		"ispaniškiausiame",
+		"ispaniškiausiuose",
+		"ispaniškiausioje",
+		"ispaniškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "ispaniškiáusiomis",
 					"locative": "ispaniškiáusiose",
 					"vocative": "ispaniškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ispaniškas",
+					"genitive": "ispaniško",
+					"dative": "ispaniškam",
+					"accusative": "ispanišką",
+					"instrumental": "ispanišku",
+					"locative": "ispaniškame",
+					"vocative": "ispaniškas"
+				},
+				"masculine.plural": {
+					"nominative": "ispaniški",
+					"genitive": "ispaniškų",
+					"dative": "ispaniškiems",
+					"accusative": "ispaniškus",
+					"instrumental": "ispaniškais",
+					"locative": "ispaniškuose",
+					"vocative": "ispaniški"
+				},
+				"feminine.singular": {
+					"nominative": "ispaniška",
+					"genitive": "ispaniškos",
+					"dative": "ispaniškai",
+					"accusative": "ispanišką",
+					"instrumental": "ispaniška",
+					"locative": "ispaniškoje",
+					"vocative": "ispaniška"
+				},
+				"feminine.plural": {
+					"nominative": "ispaniškos",
+					"genitive": "ispaniškų",
+					"dative": "ispaniškoms",
+					"accusative": "ispaniškas",
+					"instrumental": "ispaniškomis",
+					"locative": "ispaniškose",
+					"vocative": "ispaniškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ispaniškasis",
+					"genitive": "ispaniškojo",
+					"dative": "ispaniškajam",
+					"accusative": "ispaniškąjį",
+					"instrumental": "ispaniškuoju",
+					"locative": "ispaniškajame",
+					"vocative": "ispaniškasis"
+				},
+				"masculine.plural": {
+					"nominative": "ispaniškieji",
+					"genitive": "ispaniškųjų",
+					"dative": "ispaniškiesiems",
+					"accusative": "ispaniškuosius",
+					"instrumental": "ispaniškaisiais",
+					"locative": "ispaniškuosiuose",
+					"vocative": "ispaniškieji"
+				},
+				"feminine.singular": {
+					"nominative": "ispaniškoji",
+					"genitive": "ispaniškosios",
+					"dative": "ispaniškajai",
+					"accusative": "ispaniškąją",
+					"instrumental": "ispaniškąja",
+					"locative": "ispaniškojoje",
+					"vocative": "ispaniškoji"
+				},
+				"feminine.plural": {
+					"nominative": "ispaniškosios",
+					"genitive": "ispaniškųjų",
+					"dative": "ispaniškosioms",
+					"accusative": "ispaniškąsias",
+					"instrumental": "ispaniškosiomis",
+					"locative": "ispaniškosiose",
+					"vocative": "ispaniškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ispaniškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ispaniškesnis",
+					"genitive": "ispaniškesnio",
+					"dative": "ispaniškesniam",
+					"accusative": "ispaniškesnį",
+					"instrumental": "ispaniškesniu",
+					"locative": "ispaniškesniame",
+					"vocative": "ispaniškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ispaniškesni",
+					"genitive": "ispaniškesnių",
+					"dative": "ispaniškesniems",
+					"accusative": "ispaniškesnius",
+					"instrumental": "ispaniškesniais",
+					"locative": "ispaniškesniuose",
+					"vocative": "ispaniškesni"
+				},
+				"feminine.singular": {
+					"nominative": "ispaniškesnė",
+					"genitive": "ispaniškesnės",
+					"dative": "ispaniškesnei",
+					"accusative": "ispaniškesnę",
+					"instrumental": "ispaniškesne",
+					"locative": "ispaniškesnėje",
+					"vocative": "ispaniškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ispaniškesnės",
+					"genitive": "ispaniškesnių",
+					"dative": "ispaniškesnėms",
+					"accusative": "ispaniškesnes",
+					"instrumental": "ispaniškesnėmis",
+					"locative": "ispaniškesnėse",
+					"vocative": "ispaniškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ispaniškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ispaniškiausias",
+					"genitive": "ispaniškiausio",
+					"dative": "ispaniškiausiam",
+					"accusative": "ispaniškiausią",
+					"instrumental": "ispaniškiausiu",
+					"locative": "ispaniškiausiame",
+					"vocative": "ispaniškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ispaniškiausi",
+					"genitive": "ispaniškiausių",
+					"dative": "ispaniškiausiems",
+					"accusative": "ispaniškiausius",
+					"instrumental": "ispaniškiausiais",
+					"locative": "ispaniškiausiuose",
+					"vocative": "ispaniškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ispaniškiausia",
+					"genitive": "ispaniškiausios",
+					"dative": "ispaniškiausiai",
+					"accusative": "ispaniškiausią",
+					"instrumental": "ispaniškiausia",
+					"locative": "ispaniškiausioje",
+					"vocative": "ispaniškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ispaniškiausios",
+					"genitive": "ispaniškiausių",
+					"dative": "ispaniškiausioms",
+					"accusative": "ispaniškiausias",
+					"instrumental": "ispaniškiausiomis",
+					"locative": "ispaniškiausiose",
+					"vocative": "ispaniškiausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "diftòngas",
 	"plain": "diftongas",
+	"stressedForms": [
+		"diftòngas"
+	],
+	"plainForms": [
+		"diftongas",
+		"diftongai",
+		"diftongo",
+		"diftongų",
+		"diftongui",
+		"diftongams",
+		"diftongą",
+		"diftongus",
+		"diftongu",
+		"diftongais",
+		"diftonge",
+		"diftonguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "diftòngais",
 					"locative": "diftònguose",
 					"vocative": "diftòngai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "diftongas",
+					"genitive": "diftongo",
+					"dative": "diftongui",
+					"accusative": "diftongą",
+					"instrumental": "diftongu",
+					"locative": "diftonge",
+					"vocative": "diftonge"
+				},
+				"plural": {
+					"nominative": "diftongai",
+					"genitive": "diftongų",
+					"dative": "diftongams",
+					"accusative": "diftongus",
+					"instrumental": "diftongais",
+					"locative": "diftonguose",
+					"vocative": "diftongai"
 				}
 			}
 		}

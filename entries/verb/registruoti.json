@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "registrúoti",
 	"plain": "registruoti",
+	"stressedForms": [
+		"registrúoti"
+	],
+	"plainForms": [
+		"registruoti",
+		"registruoju",
+		"registravau",
+		"registruodavau",
+		"registruosiu",
+		"registruočiau",
+		"registruoji",
+		"registravai",
+		"registruodavai",
+		"registruosi",
+		"registruotum",
+		"registruotumei",
+		"registruoja",
+		"registravo",
+		"registruodavo",
+		"registruos",
+		"registruotų",
+		"registruojame",
+		"registruojam",
+		"registravome",
+		"registravom",
+		"registruodavome",
+		"registruodavom",
+		"registruosime",
+		"registruosim",
+		"registruotumėme",
+		"registruotumėm",
+		"registruotume",
+		"registruojate",
+		"registruojat",
+		"registravote",
+		"registravot",
+		"registruodavote",
+		"registruodavot",
+		"registruosite",
+		"registruosit",
+		"registruotumėte",
+		"registruotumėt",
+		"registruok",
+		"registruoki",
+		"registruokime",
+		"registruokim",
+		"registruokite",
+		"registruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "registrúok, registrúoki",
 					"secondPlural": "registrúokite, registrúokit",
 					"firstPlural": "registrúokime, registrúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "registruoju",
+					"secondSingular": "registruoji",
+					"thirdSingular": "registruoja",
+					"firstPlural": "registruojame, registruojam",
+					"secondPlural": "registruojate, registruojat",
+					"thirdPlural": "registruoja"
+				},
+				"past": {
+					"firstSingular": "registravau",
+					"secondSingular": "registravai",
+					"thirdSingular": "registravo",
+					"firstPlural": "registravome, registravom",
+					"secondPlural": "registravote, registravot",
+					"thirdPlural": "registravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "registruodavau",
+					"secondSingular": "registruodavai",
+					"thirdSingular": "registruodavo",
+					"firstPlural": "registruodavome, registruodavom",
+					"secondPlural": "registruodavote, registruodavot",
+					"thirdPlural": "registruodavo"
+				},
+				"future": {
+					"firstSingular": "registruosiu",
+					"secondSingular": "registruosi",
+					"thirdSingular": "registruos",
+					"firstPlural": "registruosime, registruosim",
+					"secondPlural": "registruosite, registruosit",
+					"thirdPlural": "registruos"
+				},
+				"conditional": {
+					"firstSingular": "registruočiau",
+					"secondSingular": "registruotum, registruotumei",
+					"thirdSingular": "registruotų",
+					"firstPlural": "registruotumėme, registruotumėm, registruotume",
+					"secondPlural": "registruotumėte, registruotumėt",
+					"thirdPlural": "registruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "registruok, registruoki",
+					"secondPlural": "registruokite, registruokit",
+					"firstPlural": "registruokime, registruokim"
 				}
 			}
 		}

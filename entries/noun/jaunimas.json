@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "jaunìmas",
 	"plain": "jaunimas",
+	"stressedForms": [
+		"jaunìmas"
+	],
+	"plainForms": [
+		"jaunimas",
+		"jaunimai",
+		"jaunimo",
+		"jaunimų",
+		"jaunimui",
+		"jaunimams",
+		"jaunimą",
+		"jaunimus",
+		"jaunimu",
+		"jaunimais",
+		"jaunime",
+		"jaunimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "jaunìmais",
 					"locative": "jaunìmuose",
 					"vocative": "jaunìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "jaunimas",
+					"genitive": "jaunimo",
+					"dative": "jaunimui",
+					"accusative": "jaunimą",
+					"instrumental": "jaunimu",
+					"locative": "jaunime",
+					"vocative": "jaunime"
+				},
+				"plural": {
+					"nominative": "jaunimai",
+					"genitive": "jaunimų",
+					"dative": "jaunimams",
+					"accusative": "jaunimus",
+					"instrumental": "jaunimais",
+					"locative": "jaunimuose",
+					"vocative": "jaunimai"
 				}
 			}
 		}

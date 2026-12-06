@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "laikýti",
 	"plain": "laikyti",
+	"stressedForms": [
+		"laikýti"
+	],
+	"plainForms": [
+		"laikyti",
+		"laikau",
+		"laikiau",
+		"laikydavau",
+		"laikysiu",
+		"laikyčiau",
+		"laikai",
+		"laikei",
+		"laikydavai",
+		"laikysi",
+		"laikytum",
+		"laikytumei",
+		"laiko",
+		"laikė",
+		"laikydavo",
+		"laikys",
+		"laikytų",
+		"laikome",
+		"laikom",
+		"laikėme",
+		"laikėm",
+		"laikydavome",
+		"laikydavom",
+		"laikysime",
+		"laikysim",
+		"laikytumėme",
+		"laikytumėm",
+		"laikytume",
+		"laikote",
+		"laikot",
+		"laikėte",
+		"laikėt",
+		"laikydavote",
+		"laikydavot",
+		"laikysite",
+		"laikysit",
+		"laikytumėte",
+		"laikytumėt",
+		"laikyk",
+		"laikyki",
+		"laikykime",
+		"laikykim",
+		"laikykite",
+		"laikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "laikýk, laikýki",
 					"secondPlural": "laikýkite, laikýkit",
 					"firstPlural": "laikýkime, laikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laikau",
+					"secondSingular": "laikai",
+					"thirdSingular": "laiko",
+					"firstPlural": "laikome, laikom",
+					"secondPlural": "laikote, laikot",
+					"thirdPlural": "laiko"
+				},
+				"past": {
+					"firstSingular": "laikiau",
+					"secondSingular": "laikei",
+					"thirdSingular": "laikė",
+					"firstPlural": "laikėme, laikėm",
+					"secondPlural": "laikėte, laikėt",
+					"thirdPlural": "laikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "laikydavau",
+					"secondSingular": "laikydavai",
+					"thirdSingular": "laikydavo",
+					"firstPlural": "laikydavome, laikydavom",
+					"secondPlural": "laikydavote, laikydavot",
+					"thirdPlural": "laikydavo"
+				},
+				"future": {
+					"firstSingular": "laikysiu",
+					"secondSingular": "laikysi",
+					"thirdSingular": "laikys",
+					"firstPlural": "laikysime, laikysim",
+					"secondPlural": "laikysite, laikysit",
+					"thirdPlural": "laikys"
+				},
+				"conditional": {
+					"firstSingular": "laikyčiau",
+					"secondSingular": "laikytum, laikytumei",
+					"thirdSingular": "laikytų",
+					"firstPlural": "laikytumėme, laikytumėm, laikytume",
+					"secondPlural": "laikytumėte, laikytumėt",
+					"thirdPlural": "laikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laikyk, laikyki",
+					"secondPlural": "laikykite, laikykit",
+					"firstPlural": "laikykime, laikykim"
 				}
 			}
 		}

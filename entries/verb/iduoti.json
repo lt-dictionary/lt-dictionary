@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įdúoti",
 	"plain": "įduoti",
+	"stressedForms": [
+		"įdúoti"
+	],
+	"plainForms": [
+		"įduoti",
+		"įduodu",
+		"įdaviau",
+		"įduodavau",
+		"įduosiu",
+		"įduočiau",
+		"įduodi",
+		"įdavei",
+		"įduodavai",
+		"įduosi",
+		"įduotum",
+		"įduotumei",
+		"įduoda",
+		"įdavė",
+		"įduodavo",
+		"įduos",
+		"įduotų",
+		"įduodame",
+		"įduodam",
+		"įdavėme",
+		"įdavėm",
+		"įduodavome",
+		"įduodavom",
+		"įduosime",
+		"įduosim",
+		"įduotumėme",
+		"įduotumėm",
+		"įduotume",
+		"įduodate",
+		"įduodat",
+		"įdavėte",
+		"įdavėt",
+		"įduodavote",
+		"įduodavot",
+		"įduosite",
+		"įduosit",
+		"įduotumėte",
+		"įduotumėt",
+		"įduok",
+		"įduoki",
+		"įduokime",
+		"įduokim",
+		"įduokite",
+		"įduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įdúok, įdúoki",
 					"secondPlural": "įdúokite, įdúokit",
 					"firstPlural": "įdúokime, įdúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įduodu",
+					"secondSingular": "įduodi",
+					"thirdSingular": "įduoda",
+					"firstPlural": "įduodame, įduodam",
+					"secondPlural": "įduodate, įduodat",
+					"thirdPlural": "įduoda"
+				},
+				"past": {
+					"firstSingular": "įdaviau",
+					"secondSingular": "įdavei",
+					"thirdSingular": "įdavė",
+					"firstPlural": "įdavėme, įdavėm",
+					"secondPlural": "įdavėte, įdavėt",
+					"thirdPlural": "įdavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įduodavau",
+					"secondSingular": "įduodavai",
+					"thirdSingular": "įduodavo",
+					"firstPlural": "įduodavome, įduodavom",
+					"secondPlural": "įduodavote, įduodavot",
+					"thirdPlural": "įduodavo"
+				},
+				"future": {
+					"firstSingular": "įduosiu",
+					"secondSingular": "įduosi",
+					"thirdSingular": "įduos",
+					"firstPlural": "įduosime, įduosim",
+					"secondPlural": "įduosite, įduosit",
+					"thirdPlural": "įduos"
+				},
+				"conditional": {
+					"firstSingular": "įduočiau",
+					"secondSingular": "įduotum, įduotumei",
+					"thirdSingular": "įduotų",
+					"firstPlural": "įduotumėme, įduotumėm, įduotume",
+					"secondPlural": "įduotumėte, įduotumėt",
+					"thirdPlural": "įduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įduok, įduoki",
+					"secondPlural": "įduokite, įduokit",
+					"firstPlural": "įduokime, įduokim"
 				}
 			}
 		}

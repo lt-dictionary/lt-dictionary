@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įsakýti",
 	"plain": "įsakyti",
+	"stressedForms": [
+		"įsakýti"
+	],
+	"plainForms": [
+		"įsakyti",
+		"įsakau",
+		"įsakiau",
+		"įsakydavau",
+		"įsakysiu",
+		"įsakyčiau",
+		"įsakai",
+		"įsakei",
+		"įsakydavai",
+		"įsakysi",
+		"įsakytum",
+		"įsakytumei",
+		"įsako",
+		"įsakė",
+		"įsakydavo",
+		"įsakys",
+		"įsakytų",
+		"įsakome",
+		"įsakom",
+		"įsakėme",
+		"įsakėm",
+		"įsakydavome",
+		"įsakydavom",
+		"įsakysime",
+		"įsakysim",
+		"įsakytumėme",
+		"įsakytumėm",
+		"įsakytume",
+		"įsakote",
+		"įsakot",
+		"įsakėte",
+		"įsakėt",
+		"įsakydavote",
+		"įsakydavot",
+		"įsakysite",
+		"įsakysit",
+		"įsakytumėte",
+		"įsakytumėt",
+		"įsakyk",
+		"įsakyki",
+		"įsakykime",
+		"įsakykim",
+		"įsakykite",
+		"įsakykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įsakýk, įsakýki",
 					"secondPlural": "įsakýkite, įsakýkit",
 					"firstPlural": "įsakýkime, įsakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įsakau",
+					"secondSingular": "įsakai",
+					"thirdSingular": "įsako",
+					"firstPlural": "įsakome, įsakom",
+					"secondPlural": "įsakote, įsakot",
+					"thirdPlural": "įsako"
+				},
+				"past": {
+					"firstSingular": "įsakiau",
+					"secondSingular": "įsakei",
+					"thirdSingular": "įsakė",
+					"firstPlural": "įsakėme, įsakėm",
+					"secondPlural": "įsakėte, įsakėt",
+					"thirdPlural": "įsakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įsakydavau",
+					"secondSingular": "įsakydavai",
+					"thirdSingular": "įsakydavo",
+					"firstPlural": "įsakydavome, įsakydavom",
+					"secondPlural": "įsakydavote, įsakydavot",
+					"thirdPlural": "įsakydavo"
+				},
+				"future": {
+					"firstSingular": "įsakysiu",
+					"secondSingular": "įsakysi",
+					"thirdSingular": "įsakys",
+					"firstPlural": "įsakysime, įsakysim",
+					"secondPlural": "įsakysite, įsakysit",
+					"thirdPlural": "įsakys"
+				},
+				"conditional": {
+					"firstSingular": "įsakyčiau",
+					"secondSingular": "įsakytum, įsakytumei",
+					"thirdSingular": "įsakytų",
+					"firstPlural": "įsakytumėme, įsakytumėm, įsakytume",
+					"secondPlural": "įsakytumėte, įsakytumėt",
+					"thirdPlural": "įsakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įsakyk, įsakyki",
+					"secondPlural": "įsakykite, įsakykit",
+					"firstPlural": "įsakykime, įsakykim"
 				}
 			}
 		}

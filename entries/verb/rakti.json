@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "ràkti",
 	"plain": "rakti",
+	"stressedForms": [
+		"ràkti"
+	],
+	"plainForms": [
+		"rakti",
+		"raku",
+		"rakiau",
+		"rakdavau",
+		"raksiu",
+		"rakčiau",
+		"raki",
+		"rakei",
+		"rakdavai",
+		"raksi",
+		"raktum",
+		"raktumei",
+		"raka",
+		"rakė",
+		"rakdavo",
+		"raks",
+		"raktų",
+		"rakame",
+		"rakam",
+		"rakėme",
+		"rakėm",
+		"rakdavome",
+		"rakdavom",
+		"raksime",
+		"raksim",
+		"raktumėme",
+		"raktumėm",
+		"raktume",
+		"rakate",
+		"rakat",
+		"rakėte",
+		"rakėt",
+		"rakdavote",
+		"rakdavot",
+		"raksite",
+		"raksit",
+		"raktumėte",
+		"raktumėt",
+		"rak",
+		"rakime",
+		"rakim",
+		"rakite",
+		"rakit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "ràk, ràki",
 					"secondPlural": "ràkite, ràkit",
 					"firstPlural": "ràkime, ràkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "raku",
+					"secondSingular": "raki",
+					"thirdSingular": "raka",
+					"firstPlural": "rakame, rakam",
+					"secondPlural": "rakate, rakat",
+					"thirdPlural": "raka"
+				},
+				"past": {
+					"firstSingular": "rakiau",
+					"secondSingular": "rakei",
+					"thirdSingular": "rakė",
+					"firstPlural": "rakėme, rakėm",
+					"secondPlural": "rakėte, rakėt",
+					"thirdPlural": "rakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rakdavau",
+					"secondSingular": "rakdavai",
+					"thirdSingular": "rakdavo",
+					"firstPlural": "rakdavome, rakdavom",
+					"secondPlural": "rakdavote, rakdavot",
+					"thirdPlural": "rakdavo"
+				},
+				"future": {
+					"firstSingular": "raksiu",
+					"secondSingular": "raksi",
+					"thirdSingular": "raks",
+					"firstPlural": "raksime, raksim",
+					"secondPlural": "raksite, raksit",
+					"thirdPlural": "raks"
+				},
+				"conditional": {
+					"firstSingular": "rakčiau",
+					"secondSingular": "raktum, raktumei",
+					"thirdSingular": "raktų",
+					"firstPlural": "raktumėme, raktumėm, raktume",
+					"secondPlural": "raktumėte, raktumėt",
+					"thirdPlural": "raktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rak, raki",
+					"secondPlural": "rakite, rakit",
+					"firstPlural": "rakime, rakim"
 				}
 			}
 		}

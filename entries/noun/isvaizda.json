@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ìšvaizda",
 	"plain": "išvaizda",
+	"stressedForms": [
+		"ìšvaizda"
+	],
+	"plainForms": [
+		"išvaizda",
+		"išvaizdos",
+		"išvaizdų",
+		"išvaizdai",
+		"išvaizdoms",
+		"išvaizdą",
+		"išvaizdas",
+		"išvaizdomis",
+		"išvaizdoje",
+		"išvaizdose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ìšvaizdomis",
 					"locative": "ìšvaizdose",
 					"vocative": "ìšvaizdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "išvaizda",
+					"genitive": "išvaizdos",
+					"dative": "išvaizdai",
+					"accusative": "išvaizdą",
+					"instrumental": "išvaizda",
+					"locative": "išvaizdoje",
+					"vocative": "išvaizda"
+				},
+				"plural": {
+					"nominative": "išvaizdos",
+					"genitive": "išvaizdų",
+					"dative": "išvaizdoms",
+					"accusative": "išvaizdas",
+					"instrumental": "išvaizdomis",
+					"locative": "išvaizdose",
+					"vocative": "išvaizdos"
 				}
 			}
 		}

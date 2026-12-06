@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žãdinti",
 	"plain": "žadinti",
+	"stressedForms": [
+		"žãdinti"
+	],
+	"plainForms": [
+		"žadinti",
+		"žadinu",
+		"žadinau",
+		"žadindavau",
+		"žadinsiu",
+		"žadinčiau",
+		"žadini",
+		"žadinai",
+		"žadindavai",
+		"žadinsi",
+		"žadintum",
+		"žadintumei",
+		"žadina",
+		"žadino",
+		"žadindavo",
+		"žadins",
+		"žadintų",
+		"žadiname",
+		"žadinam",
+		"žadinome",
+		"žadinom",
+		"žadindavome",
+		"žadindavom",
+		"žadinsime",
+		"žadinsim",
+		"žadintumėme",
+		"žadintumėm",
+		"žadintume",
+		"žadinate",
+		"žadinat",
+		"žadinote",
+		"žadinot",
+		"žadindavote",
+		"žadindavot",
+		"žadinsite",
+		"žadinsit",
+		"žadintumėte",
+		"žadintumėt",
+		"žadink",
+		"žadinki",
+		"žadinkime",
+		"žadinkim",
+		"žadinkite",
+		"žadinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žãdink, žãdinki",
 					"secondPlural": "žãdinkite, žãdinkit",
 					"firstPlural": "žãdinkime, žãdinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žadinu",
+					"secondSingular": "žadini",
+					"thirdSingular": "žadina",
+					"firstPlural": "žadiname, žadinam",
+					"secondPlural": "žadinate, žadinat",
+					"thirdPlural": "žadina"
+				},
+				"past": {
+					"firstSingular": "žadinau",
+					"secondSingular": "žadinai",
+					"thirdSingular": "žadino",
+					"firstPlural": "žadinome, žadinom",
+					"secondPlural": "žadinote, žadinot",
+					"thirdPlural": "žadino"
+				},
+				"pastFrequent": {
+					"firstSingular": "žadindavau",
+					"secondSingular": "žadindavai",
+					"thirdSingular": "žadindavo",
+					"firstPlural": "žadindavome, žadindavom",
+					"secondPlural": "žadindavote, žadindavot",
+					"thirdPlural": "žadindavo"
+				},
+				"future": {
+					"firstSingular": "žadinsiu",
+					"secondSingular": "žadinsi",
+					"thirdSingular": "žadins",
+					"firstPlural": "žadinsime, žadinsim",
+					"secondPlural": "žadinsite, žadinsit",
+					"thirdPlural": "žadins"
+				},
+				"conditional": {
+					"firstSingular": "žadinčiau",
+					"secondSingular": "žadintum, žadintumei",
+					"thirdSingular": "žadintų",
+					"firstPlural": "žadintumėme, žadintumėm, žadintume",
+					"secondPlural": "žadintumėte, žadintumėt",
+					"thirdPlural": "žadintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žadink, žadinki",
+					"secondPlural": "žadinkite, žadinkit",
+					"firstPlural": "žadinkime, žadinkim"
 				}
 			}
 		}

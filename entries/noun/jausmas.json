@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "jaũsmas",
 	"plain": "jausmas",
+	"stressedForms": [
+		"jaũsmas"
+	],
+	"plainForms": [
+		"jausmas",
+		"jausmai",
+		"jausmo",
+		"jausmų",
+		"jausmui",
+		"jausmams",
+		"jausmą",
+		"jausmus",
+		"jausmu",
+		"jausmais",
+		"jausme",
+		"jausmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "jausmaĩs",
 					"locative": "jausmuosè",
 					"vocative": "jausmaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "jausmas",
+					"genitive": "jausmo",
+					"dative": "jausmui",
+					"accusative": "jausmą",
+					"instrumental": "jausmu",
+					"locative": "jausme",
+					"vocative": "jausme"
+				},
+				"plural": {
+					"nominative": "jausmai",
+					"genitive": "jausmų",
+					"dative": "jausmams",
+					"accusative": "jausmus",
+					"instrumental": "jausmais",
+					"locative": "jausmuose",
+					"vocative": "jausmai"
 				}
 			}
 		}

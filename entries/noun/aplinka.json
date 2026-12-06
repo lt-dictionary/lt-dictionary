@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ãplinka",
 	"plain": "aplinka",
+	"stressedForms": [
+		"ãplinka"
+	],
+	"plainForms": [
+		"aplinka",
+		"aplinkos",
+		"aplinkų",
+		"aplinkai",
+		"aplinkoms",
+		"aplinką",
+		"aplinkas",
+		"aplinkomis",
+		"aplinkoje",
+		"aplinkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ãplinkomis",
 					"locative": "ãplinkose",
 					"vocative": "ãplinkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aplinka",
+					"genitive": "aplinkos",
+					"dative": "aplinkai",
+					"accusative": "aplinką",
+					"instrumental": "aplinka",
+					"locative": "aplinkoje",
+					"vocative": "aplinka"
+				},
+				"plural": {
+					"nominative": "aplinkos",
+					"genitive": "aplinkų",
+					"dative": "aplinkoms",
+					"accusative": "aplinkas",
+					"instrumental": "aplinkomis",
+					"locative": "aplinkose",
+					"vocative": "aplinkos"
 				}
 			}
 		}

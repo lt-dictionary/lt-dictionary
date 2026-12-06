@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "áutorius",
 	"plain": "autorius",
+	"stressedForms": [
+		"áutorius"
+	],
+	"plainForms": [
+		"autorius",
+		"autoriai",
+		"autoriaus",
+		"autorių",
+		"autoriui",
+		"autoriams",
+		"autoriumi",
+		"autoriais",
+		"autoriuje",
+		"autoriuose",
+		"autoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "áutoriais",
 					"locative": "áutoriuose",
 					"vocative": "áutoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "autorius",
+					"genitive": "autoriaus",
+					"dative": "autoriui",
+					"accusative": "autorių",
+					"instrumental": "autoriumi",
+					"locative": "autoriuje",
+					"vocative": "autoriau"
+				},
+				"plural": {
+					"nominative": "autoriai",
+					"genitive": "autorių",
+					"dative": "autoriams",
+					"accusative": "autorius",
+					"instrumental": "autoriais",
+					"locative": "autoriuose",
+					"vocative": "autoriai"
 				}
 			}
 		}

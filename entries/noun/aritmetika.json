@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "aritmètika",
 	"plain": "aritmetika",
+	"stressedForms": [
+		"aritmètika"
+	],
+	"plainForms": [
+		"aritmetika",
+		"aritmetikos",
+		"aritmetikų",
+		"aritmetikai",
+		"aritmetikoms",
+		"aritmetiką",
+		"aritmetikas",
+		"aritmetikomis",
+		"aritmetikoje",
+		"aritmetikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "aritmètikomis",
 					"locative": "aritmètikose",
 					"vocative": "aritmètikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aritmetika",
+					"genitive": "aritmetikos",
+					"dative": "aritmetikai",
+					"accusative": "aritmetiką",
+					"instrumental": "aritmetika",
+					"locative": "aritmetikoje",
+					"vocative": "aritmetika"
+				},
+				"plural": {
+					"nominative": "aritmetikos",
+					"genitive": "aritmetikų",
+					"dative": "aritmetikoms",
+					"accusative": "aritmetikas",
+					"instrumental": "aritmetikomis",
+					"locative": "aritmetikose",
+					"vocative": "aritmetikos"
 				}
 			}
 		}

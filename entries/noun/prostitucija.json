@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "prostitùcija",
 	"plain": "prostitucija",
+	"stressedForms": [
+		"prostitùcija"
+	],
+	"plainForms": [
+		"prostitucija",
+		"prostitucijos",
+		"prostitucijų",
+		"prostitucijai",
+		"prostitucijoms",
+		"prostituciją",
+		"prostitucijas",
+		"prostitucijomis",
+		"prostitucijoje",
+		"prostitucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "prostitùcijomis",
 					"locative": "prostitùcijose",
 					"vocative": "prostitùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prostitucija",
+					"genitive": "prostitucijos",
+					"dative": "prostitucijai",
+					"accusative": "prostituciją",
+					"instrumental": "prostitucija",
+					"locative": "prostitucijoje",
+					"vocative": "prostitucija"
+				},
+				"plural": {
+					"nominative": "prostitucijos",
+					"genitive": "prostitucijų",
+					"dative": "prostitucijoms",
+					"accusative": "prostitucijas",
+					"instrumental": "prostitucijomis",
+					"locative": "prostitucijose",
+					"vocative": "prostitucijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "baũsti",
 	"plain": "bausti",
+	"stressedForms": [
+		"baũsti"
+	],
+	"plainForms": [
+		"bausti",
+		"baudžiu",
+		"baudžiau",
+		"bausdavau",
+		"bausiu",
+		"bausčiau",
+		"baudi",
+		"baudei",
+		"bausdavai",
+		"bausi",
+		"baustum",
+		"baustumei",
+		"baudžia",
+		"baudė",
+		"bausdavo",
+		"baus",
+		"baustų",
+		"baudžiame",
+		"baudžiam",
+		"baudėme",
+		"baudėm",
+		"bausdavome",
+		"bausdavom",
+		"bausime",
+		"bausim",
+		"baustumėme",
+		"baustumėm",
+		"baustume",
+		"baudžiate",
+		"baudžiat",
+		"baudėte",
+		"baudėt",
+		"bausdavote",
+		"bausdavot",
+		"bausite",
+		"bausit",
+		"baustumėte",
+		"baustumėt",
+		"bausk",
+		"bauski",
+		"bauskime",
+		"bauskim",
+		"bauskite",
+		"bauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "baũsk, baũski",
 					"secondPlural": "baũskite, baũskit",
 					"firstPlural": "baũskime, baũskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "baudžiu",
+					"secondSingular": "baudi",
+					"thirdSingular": "baudžia",
+					"firstPlural": "baudžiame, baudžiam",
+					"secondPlural": "baudžiate, baudžiat",
+					"thirdPlural": "baudžia"
+				},
+				"past": {
+					"firstSingular": "baudžiau",
+					"secondSingular": "baudei",
+					"thirdSingular": "baudė",
+					"firstPlural": "baudėme, baudėm",
+					"secondPlural": "baudėte, baudėt",
+					"thirdPlural": "baudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bausdavau",
+					"secondSingular": "bausdavai",
+					"thirdSingular": "bausdavo",
+					"firstPlural": "bausdavome, bausdavom",
+					"secondPlural": "bausdavote, bausdavot",
+					"thirdPlural": "bausdavo"
+				},
+				"future": {
+					"firstSingular": "bausiu",
+					"secondSingular": "bausi",
+					"thirdSingular": "baus",
+					"firstPlural": "bausime, bausim",
+					"secondPlural": "bausite, bausit",
+					"thirdPlural": "baus"
+				},
+				"conditional": {
+					"firstSingular": "bausčiau",
+					"secondSingular": "baustum, baustumei",
+					"thirdSingular": "baustų",
+					"firstPlural": "baustumėme, baustumėm, baustume",
+					"secondPlural": "baustumėte, baustumėt",
+					"thirdPlural": "baustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bausk, bauski",
+					"secondPlural": "bauskite, bauskit",
+					"firstPlural": "bauskime, bauskim"
 				}
 			}
 		}

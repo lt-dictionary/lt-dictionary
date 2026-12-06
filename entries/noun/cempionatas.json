@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "čempionãtas",
 	"plain": "čempionatas",
+	"stressedForms": [
+		"čempionãtas"
+	],
+	"plainForms": [
+		"čempionatas",
+		"čempionatai",
+		"čempionato",
+		"čempionatų",
+		"čempionatui",
+		"čempionatams",
+		"čempionatą",
+		"čempionatus",
+		"čempionatu",
+		"čempionatais",
+		"čempionate",
+		"čempionatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "čempionãtais",
 					"locative": "čempionãtuose",
 					"vocative": "čempionãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "čempionatas",
+					"genitive": "čempionato",
+					"dative": "čempionatui",
+					"accusative": "čempionatą",
+					"instrumental": "čempionatu",
+					"locative": "čempionate",
+					"vocative": "čempionate"
+				},
+				"plural": {
+					"nominative": "čempionatai",
+					"genitive": "čempionatų",
+					"dative": "čempionatams",
+					"accusative": "čempionatus",
+					"instrumental": "čempionatais",
+					"locative": "čempionatuose",
+					"vocative": "čempionatai"
 				}
 			}
 		}

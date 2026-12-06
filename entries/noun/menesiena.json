@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mėnesíena",
 	"plain": "mėnesiena",
+	"stressedForms": [
+		"mėnesíena"
+	],
+	"plainForms": [
+		"mėnesiena",
+		"mėnesienos",
+		"mėnesienų",
+		"mėnesienai",
+		"mėnesienoms",
+		"mėnesieną",
+		"mėnesienas",
+		"mėnesienomis",
+		"mėnesienoje",
+		"mėnesienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mėnesíenomis",
 					"locative": "mėnesíenose",
 					"vocative": "mėnesíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mėnesiena",
+					"genitive": "mėnesienos",
+					"dative": "mėnesienai",
+					"accusative": "mėnesieną",
+					"instrumental": "mėnesiena",
+					"locative": "mėnesienoje",
+					"vocative": "mėnesiena"
+				},
+				"plural": {
+					"nominative": "mėnesienos",
+					"genitive": "mėnesienų",
+					"dative": "mėnesienoms",
+					"accusative": "mėnesienas",
+					"instrumental": "mėnesienomis",
+					"locative": "mėnesienose",
+					"vocative": "mėnesienos"
 				}
 			}
 		}

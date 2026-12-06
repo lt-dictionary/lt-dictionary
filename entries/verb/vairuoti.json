@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vairúoti",
 	"plain": "vairuoti",
+	"stressedForms": [
+		"vairúoti"
+	],
+	"plainForms": [
+		"vairuoti",
+		"vairuoju",
+		"nairavau",
+		"vairuodavau",
+		"vairuosiu",
+		"vairuočiau",
+		"vairuoji",
+		"nairavai",
+		"vairuodavai",
+		"vairuosi",
+		"vairuotum",
+		"vairuotumei",
+		"vairuoja",
+		"nairavo",
+		"vairuodavo",
+		"vairuos",
+		"vairuotų",
+		"vairuojame",
+		"vairuojam",
+		"nairavome",
+		"nairavom",
+		"vairuodavome",
+		"vairuodavom",
+		"vairuosime",
+		"vairuosim",
+		"vairuotumėme",
+		"vairuotumėm",
+		"vairuotume",
+		"vairuojate",
+		"vairuojat",
+		"nairavote",
+		"nairavot",
+		"vairuodavote",
+		"vairuodavot",
+		"vairuosite",
+		"vairuosit",
+		"vairuotumėte",
+		"vairuotumėt",
+		"vairuok",
+		"vairuoki",
+		"vairuokime",
+		"vairuokim",
+		"vairuokite",
+		"vairuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vairúok, vairúoki",
 					"secondPlural": "vairúokite, vairúokit",
 					"firstPlural": "vairúokime, vairúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vairuoju",
+					"secondSingular": "vairuoji",
+					"thirdSingular": "vairuoja",
+					"firstPlural": "vairuojame, vairuojam",
+					"secondPlural": "vairuojate, vairuojat",
+					"thirdPlural": "vairuoja"
+				},
+				"past": {
+					"firstSingular": "nairavau",
+					"secondSingular": "nairavai",
+					"thirdSingular": "nairavo",
+					"firstPlural": "nairavome, nairavom",
+					"secondPlural": "nairavote, nairavot",
+					"thirdPlural": "nairavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vairuodavau",
+					"secondSingular": "vairuodavai",
+					"thirdSingular": "vairuodavo",
+					"firstPlural": "vairuodavome, vairuodavom",
+					"secondPlural": "vairuodavote, vairuodavot",
+					"thirdPlural": "vairuodavo"
+				},
+				"future": {
+					"firstSingular": "vairuosiu",
+					"secondSingular": "vairuosi",
+					"thirdSingular": "vairuos",
+					"firstPlural": "vairuosime, vairuosim",
+					"secondPlural": "vairuosite, vairuosit",
+					"thirdPlural": "vairuos"
+				},
+				"conditional": {
+					"firstSingular": "vairuočiau",
+					"secondSingular": "vairuotum, vairuotumei",
+					"thirdSingular": "vairuotų",
+					"firstPlural": "vairuotumėme, vairuotumėm, vairuotume",
+					"secondPlural": "vairuotumėte, vairuotumėt",
+					"thirdPlural": "vairuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vairuok, vairuoki",
+					"secondPlural": "vairuokite, vairuokit",
+					"firstPlural": "vairuokime, vairuokim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "abúoja",
 	"plain": "abuoja",
+	"stressedForms": [
+		"abúoja"
+	],
+	"plainForms": [
+		"abuoja",
+		"abuojos",
+		"abuojų",
+		"abuojai",
+		"abuojoms",
+		"abuoją",
+		"abuojas",
+		"abuojomis",
+		"abuojoje",
+		"abuojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "abúojomis",
 					"locative": "abúojose",
 					"vocative": "abúojos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abuoja",
+					"genitive": "abuojos",
+					"dative": "abuojai",
+					"accusative": "abuoją",
+					"instrumental": "abuoja",
+					"locative": "abuojoje",
+					"vocative": "abuoja"
+				},
+				"plural": {
+					"nominative": "abuojos",
+					"genitive": "abuojų",
+					"dative": "abuojoms",
+					"accusative": "abuojas",
+					"instrumental": "abuojomis",
+					"locative": "abuojose",
+					"vocative": "abuojos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rakštìs",
 	"plain": "rakštis",
+	"stressedForms": [
+		"rakštìs"
+	],
+	"plainForms": [
+		"rakštis",
+		"rakštys",
+		"rakšties",
+		"rakščių",
+		"rakščiai",
+		"rakštims",
+		"rakštį",
+		"rakštimi",
+		"rakštimis",
+		"rakštyje",
+		"rakštyse",
+		"rakštie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "rakštimìs",
 					"locative": "rakštysè",
 					"vocative": "rãkštys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rakštis",
+					"genitive": "rakšties",
+					"dative": "rakščiai",
+					"accusative": "rakštį",
+					"instrumental": "rakštimi",
+					"locative": "rakštyje",
+					"vocative": "rakštie"
+				},
+				"plural": {
+					"nominative": "rakštys",
+					"genitive": "rakščių",
+					"dative": "rakštims",
+					"accusative": "rakštis",
+					"instrumental": "rakštimis",
+					"locative": "rakštyse",
+					"vocative": "rakštys"
 				}
 			}
 		}

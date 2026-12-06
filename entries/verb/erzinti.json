@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "er̃zinti",
 	"plain": "erzinti",
+	"stressedForms": [
+		"er̃zinti"
+	],
+	"plainForms": [
+		"erzinti",
+		"erzinu",
+		"erzinau",
+		"erzindavau",
+		"erzinsiu",
+		"erzinčiau",
+		"erzini",
+		"erzinai",
+		"erzindavai",
+		"erzinsi",
+		"erzintum",
+		"erzintumei",
+		"erzina",
+		"erzino",
+		"erzindavo",
+		"erzins",
+		"erzintų",
+		"erziname",
+		"erzinam",
+		"erzinome",
+		"erzinom",
+		"erzindavome",
+		"erzindavom",
+		"erzinsime",
+		"erzinsim",
+		"erzintumėme",
+		"erzintumėm",
+		"erzintume",
+		"erzinate",
+		"erzinat",
+		"erzinote",
+		"erzinot",
+		"erzindavote",
+		"erzindavot",
+		"erzinsite",
+		"erzinsit",
+		"erzintumėte",
+		"erzintumėt",
+		"erzink",
+		"erzinki",
+		"erzinkime",
+		"erzinkim",
+		"erzinkite",
+		"erzinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "er̃zink, er̃zinki",
 					"secondPlural": "er̃zinkite, er̃zinkit",
 					"firstPlural": "er̃zinkime, er̃zinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "erzinu",
+					"secondSingular": "erzini",
+					"thirdSingular": "erzina",
+					"firstPlural": "erziname, erzinam",
+					"secondPlural": "erzinate, erzinat",
+					"thirdPlural": "erzina"
+				},
+				"past": {
+					"firstSingular": "erzinau",
+					"secondSingular": "erzinai",
+					"thirdSingular": "erzino",
+					"firstPlural": "erzinome, erzinom",
+					"secondPlural": "erzinote, erzinot",
+					"thirdPlural": "erzino"
+				},
+				"pastFrequent": {
+					"firstSingular": "erzindavau",
+					"secondSingular": "erzindavai",
+					"thirdSingular": "erzindavo",
+					"firstPlural": "erzindavome, erzindavom",
+					"secondPlural": "erzindavote, erzindavot",
+					"thirdPlural": "erzindavo"
+				},
+				"future": {
+					"firstSingular": "erzinsiu",
+					"secondSingular": "erzinsi",
+					"thirdSingular": "erzins",
+					"firstPlural": "erzinsime, erzinsim",
+					"secondPlural": "erzinsite, erzinsit",
+					"thirdPlural": "erzins"
+				},
+				"conditional": {
+					"firstSingular": "erzinčiau",
+					"secondSingular": "erzintum, erzintumei",
+					"thirdSingular": "erzintų",
+					"firstPlural": "erzintumėme, erzintumėm, erzintume",
+					"secondPlural": "erzintumėte, erzintumėt",
+					"thirdPlural": "erzintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "erzink, erzinki",
+					"secondPlural": "erzinkite, erzinkit",
+					"firstPlural": "erzinkime, erzinkim"
 				}
 			}
 		}

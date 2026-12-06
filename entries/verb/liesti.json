@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "liẽsti",
 	"plain": "liesti",
+	"stressedForms": [
+		"liẽsti"
+	],
+	"plainForms": [
+		"liesti",
+		"liečiu",
+		"liečiau",
+		"liesdavau",
+		"liesiu",
+		"liesčiau",
+		"lieti",
+		"lietei",
+		"liesdavai",
+		"liesi",
+		"liestum",
+		"liestumei",
+		"liečia",
+		"lietė",
+		"liesdavo",
+		"lies",
+		"liestų",
+		"liečiame",
+		"liečiam",
+		"lietėme",
+		"lietėm",
+		"liesdavome",
+		"liesdavom",
+		"liesime",
+		"liesim",
+		"liestumėme",
+		"liestumėm",
+		"liestume",
+		"liečiate",
+		"liečiat",
+		"lietėte",
+		"lietėt",
+		"liesdavote",
+		"liesdavot",
+		"liesite",
+		"liesit",
+		"liestumėte",
+		"liestumėt",
+		"liesk",
+		"lieski",
+		"lieskime",
+		"lieskim",
+		"lieskite",
+		"lieskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "liẽsk, liẽski",
 					"secondPlural": "liẽskite, liẽskit",
 					"firstPlural": "liẽskime, liẽskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "liečiu",
+					"secondSingular": "lieti",
+					"thirdSingular": "liečia",
+					"firstPlural": "liečiame, liečiam",
+					"secondPlural": "liečiate, liečiat",
+					"thirdPlural": "liečia"
+				},
+				"past": {
+					"firstSingular": "liečiau",
+					"secondSingular": "lietei",
+					"thirdSingular": "lietė",
+					"firstPlural": "lietėme, lietėm",
+					"secondPlural": "lietėte, lietėt",
+					"thirdPlural": "lietė"
+				},
+				"pastFrequent": {
+					"firstSingular": "liesdavau",
+					"secondSingular": "liesdavai",
+					"thirdSingular": "liesdavo",
+					"firstPlural": "liesdavome, liesdavom",
+					"secondPlural": "liesdavote, liesdavot",
+					"thirdPlural": "liesdavo"
+				},
+				"future": {
+					"firstSingular": "liesiu",
+					"secondSingular": "liesi",
+					"thirdSingular": "lies",
+					"firstPlural": "liesime, liesim",
+					"secondPlural": "liesite, liesit",
+					"thirdPlural": "lies"
+				},
+				"conditional": {
+					"firstSingular": "liesčiau",
+					"secondSingular": "liestum, liestumei",
+					"thirdSingular": "liestų",
+					"firstPlural": "liestumėme, liestumėm, liestume",
+					"secondPlural": "liestumėte, liestumėt",
+					"thirdPlural": "liestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liesk, lieski",
+					"secondPlural": "lieskite, lieskit",
+					"firstPlural": "lieskime, lieskim"
 				}
 			}
 		}

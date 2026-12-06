@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "pùdelis",
 	"plain": "pudelis",
+	"stressedForms": [
+		"pùdelis"
+	],
+	"plainForms": [
+		"pudelis",
+		"pudeliai",
+		"pudelio",
+		"pudelių",
+		"pudeliui",
+		"pudeliams",
+		"pudelį",
+		"pudelius",
+		"pudeliu",
+		"pudeliais",
+		"pudelyje",
+		"pudeliuose",
+		"pudeli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "pùdeliais",
 					"locative": "pùdeliuose",
 					"vocative": "pùdeliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pudelis",
+					"genitive": "pudelio",
+					"dative": "pudeliui",
+					"accusative": "pudelį",
+					"instrumental": "pudeliu",
+					"locative": "pudelyje",
+					"vocative": "pudeli"
+				},
+				"plural": {
+					"nominative": "pudeliai",
+					"genitive": "pudelių",
+					"dative": "pudeliams",
+					"accusative": "pudelius",
+					"instrumental": "pudeliais",
+					"locative": "pudeliuose",
+					"vocative": "pudeliai"
 				}
 			}
 		}

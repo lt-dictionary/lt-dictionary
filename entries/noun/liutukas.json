@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "liūtùkas",
 	"plain": "liūtukas",
+	"stressedForms": [
+		"liūtùkas"
+	],
+	"plainForms": [
+		"liūtukas",
+		"liūtukai",
+		"liūtuko",
+		"liūtukų",
+		"liūtukui",
+		"liūtukams",
+		"liūtuką",
+		"liūtukus",
+		"liūtuku",
+		"liūtukais",
+		"liūtuke",
+		"liūtukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "liūtùkais",
 					"locative": "liūtùkuose",
 					"vocative": "liūtùkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liūtukas",
+					"genitive": "liūtuko",
+					"dative": "liūtukui",
+					"accusative": "liūtuką",
+					"instrumental": "liūtuku",
+					"locative": "liūtuke",
+					"vocative": "liūtuke"
+				},
+				"plural": {
+					"nominative": "liūtukai",
+					"genitive": "liūtukų",
+					"dative": "liūtukams",
+					"accusative": "liūtukus",
+					"instrumental": "liūtukais",
+					"locative": "liūtukuose",
+					"vocative": "liūtukai"
 				}
 			}
 		}

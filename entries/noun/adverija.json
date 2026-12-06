@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "advẽrija",
 	"plain": "adverija",
+	"stressedForms": [
+		"advẽrija"
+	],
+	"plainForms": [
+		"adverija",
+		"adverijos",
+		"adverijų",
+		"adverijai",
+		"adverijoms",
+		"adveriją",
+		"adverijas",
+		"adverijomis",
+		"adverijoje",
+		"adverijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "advẽrijomis",
 					"locative": "advẽrijose",
 					"vocative": "advẽrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adverija",
+					"genitive": "adverijos",
+					"dative": "adverijai",
+					"accusative": "adveriją",
+					"instrumental": "adverija",
+					"locative": "adverijoje",
+					"vocative": "adverija"
+				},
+				"plural": {
+					"nominative": "adverijos",
+					"genitive": "adverijų",
+					"dative": "adverijoms",
+					"accusative": "adverijas",
+					"instrumental": "adverijomis",
+					"locative": "adverijose",
+					"vocative": "adverijos"
 				}
 			}
 		}

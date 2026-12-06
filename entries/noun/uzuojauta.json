@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "užúojauta",
 	"plain": "užuojauta",
+	"stressedForms": [
+		"užúojauta"
+	],
+	"plainForms": [
+		"užuojauta",
+		"užuojautos",
+		"užuojautų",
+		"užuojautai",
+		"užuojautoms",
+		"užuojautą",
+		"užuojautas",
+		"užuojautomis",
+		"užuojautoje",
+		"užuojautose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "užúojautomis",
 					"locative": "užúojautose",
 					"vocative": "užúojautos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "užuojauta",
+					"genitive": "užuojautos",
+					"dative": "užuojautai",
+					"accusative": "užuojautą",
+					"instrumental": "užuojauta",
+					"locative": "užuojautoje",
+					"vocative": "užuojauta"
+				},
+				"plural": {
+					"nominative": "užuojautos",
+					"genitive": "užuojautų",
+					"dative": "užuojautoms",
+					"accusative": "užuojautas",
+					"instrumental": "užuojautomis",
+					"locative": "užuojautose",
+					"vocative": "užuojautos"
 				}
 			}
 		}

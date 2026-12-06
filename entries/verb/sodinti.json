@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sodiñti",
 	"plain": "sodinti",
+	"stressedForms": [
+		"sodiñti"
+	],
+	"plainForms": [
+		"sodinti",
+		"sodinu",
+		"sodinau",
+		"sodindavau",
+		"sodinsiu",
+		"sodinčiau",
+		"sodini",
+		"sodinai",
+		"sodindavai",
+		"sodinsi",
+		"sodintum",
+		"sodintumei",
+		"sodina",
+		"sodino",
+		"sodindavo",
+		"sodins",
+		"sodintų",
+		"sodiname",
+		"sodinam",
+		"sodinome",
+		"sodinom",
+		"sodindavome",
+		"sodindavom",
+		"sodinsime",
+		"sodinsim",
+		"sodintumėme",
+		"sodintumėm",
+		"sodintume",
+		"sodinate",
+		"sodinat",
+		"sodinote",
+		"sodinot",
+		"sodindavote",
+		"sodindavot",
+		"sodinsite",
+		"sodinsit",
+		"sodintumėte",
+		"sodintumėt",
+		"sodink",
+		"sodinki",
+		"sodinkime",
+		"sodinkim",
+		"sodinkite",
+		"sodinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sodiñk, sodiñki",
 					"secondPlural": "sodiñkite, sodiñkit",
 					"firstPlural": "sodiñkime, sodiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sodinu",
+					"secondSingular": "sodini",
+					"thirdSingular": "sodina",
+					"firstPlural": "sodiname, sodinam",
+					"secondPlural": "sodinate, sodinat",
+					"thirdPlural": "sodina"
+				},
+				"past": {
+					"firstSingular": "sodinau",
+					"secondSingular": "sodinai",
+					"thirdSingular": "sodino",
+					"firstPlural": "sodinome, sodinom",
+					"secondPlural": "sodinote, sodinot",
+					"thirdPlural": "sodino"
+				},
+				"pastFrequent": {
+					"firstSingular": "sodindavau",
+					"secondSingular": "sodindavai",
+					"thirdSingular": "sodindavo",
+					"firstPlural": "sodindavome, sodindavom",
+					"secondPlural": "sodindavote, sodindavot",
+					"thirdPlural": "sodindavo"
+				},
+				"future": {
+					"firstSingular": "sodinsiu",
+					"secondSingular": "sodinsi",
+					"thirdSingular": "sodins",
+					"firstPlural": "sodinsime, sodinsim",
+					"secondPlural": "sodinsite, sodinsit",
+					"thirdPlural": "sodins"
+				},
+				"conditional": {
+					"firstSingular": "sodinčiau",
+					"secondSingular": "sodintum, sodintumei",
+					"thirdSingular": "sodintų",
+					"firstPlural": "sodintumėme, sodintumėm, sodintume",
+					"secondPlural": "sodintumėte, sodintumėt",
+					"thirdPlural": "sodintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sodink, sodinki",
+					"secondPlural": "sodinkite, sodinkit",
+					"firstPlural": "sodinkime, sodinkim"
 				}
 			}
 		}

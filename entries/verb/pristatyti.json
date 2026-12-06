@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pristatýti",
 	"plain": "pristatyti",
+	"stressedForms": [
+		"pristatýti"
+	],
+	"plainForms": [
+		"pristatyti",
+		"pristatau",
+		"pristačiau",
+		"pristatydavau",
+		"pristatysiu",
+		"pristatyčiau",
+		"pristatai",
+		"pristatei",
+		"pristatydavai",
+		"pristatysi",
+		"pristatytum",
+		"pristatytumei",
+		"pristato",
+		"pristatė",
+		"pristatydavo",
+		"pristatys",
+		"pristatytų",
+		"pristatome",
+		"pristatom",
+		"pristatėme",
+		"pristatėm",
+		"pristatydavome",
+		"pristatydavom",
+		"pristatysime",
+		"pristatysim",
+		"pristatytumėme",
+		"pristatytumėm",
+		"pristatytume",
+		"pristatote",
+		"pristatot",
+		"pristatėte",
+		"pristatėt",
+		"pristatydavote",
+		"pristatydavot",
+		"pristatysite",
+		"pristatysit",
+		"pristatytumėte",
+		"pristatytumėt",
+		"pristatyk",
+		"pristatyki",
+		"pristatykime",
+		"pristatykim",
+		"pristatykite",
+		"pristatykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pristatýk, pristatýki",
 					"secondPlural": "pristatýkite, pristatýkit",
 					"firstPlural": "pristatýkime, pristatýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pristatau",
+					"secondSingular": "pristatai",
+					"thirdSingular": "pristato",
+					"firstPlural": "pristatome, pristatom",
+					"secondPlural": "pristatote, pristatot",
+					"thirdPlural": "pristato"
+				},
+				"past": {
+					"firstSingular": "pristačiau",
+					"secondSingular": "pristatei",
+					"thirdSingular": "pristatė",
+					"firstPlural": "pristatėme, pristatėm",
+					"secondPlural": "pristatėte, pristatėt",
+					"thirdPlural": "pristatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pristatydavau",
+					"secondSingular": "pristatydavai",
+					"thirdSingular": "pristatydavo",
+					"firstPlural": "pristatydavome, pristatydavom",
+					"secondPlural": "pristatydavote, pristatydavot",
+					"thirdPlural": "pristatydavo"
+				},
+				"future": {
+					"firstSingular": "pristatysiu",
+					"secondSingular": "pristatysi",
+					"thirdSingular": "pristatys",
+					"firstPlural": "pristatysime, pristatysim",
+					"secondPlural": "pristatysite, pristatysit",
+					"thirdPlural": "pristatys"
+				},
+				"conditional": {
+					"firstSingular": "pristatyčiau",
+					"secondSingular": "pristatytum, pristatytumei",
+					"thirdSingular": "pristatytų",
+					"firstPlural": "pristatytumėme, pristatytumėm, pristatytume",
+					"secondPlural": "pristatytumėte, pristatytumėt",
+					"thirdPlural": "pristatytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pristatyk, pristatyki",
+					"secondPlural": "pristatykite, pristatykit",
+					"firstPlural": "pristatykime, pristatykim"
 				}
 			}
 		}

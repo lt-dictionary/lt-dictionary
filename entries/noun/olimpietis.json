@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "olimpíetis",
 	"plain": "olimpietis",
+	"stressedForms": [
+		"olimpíetis"
+	],
+	"plainForms": [
+		"olimpietis",
+		"olimpiečiai",
+		"olimpiečio",
+		"olimpiečių",
+		"olimpiečiui",
+		"olimpiečiams",
+		"olimpietį",
+		"olimpiečius",
+		"olimpiečiu",
+		"olimpiečiais",
+		"olimpietyje",
+		"olimpiečiuose",
+		"olimpieti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "olimpíečiais",
 					"locative": "olimpíečiuose",
 					"vocative": "olimpíečiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "olimpietis",
+					"genitive": "olimpiečio",
+					"dative": "olimpiečiui",
+					"accusative": "olimpietį",
+					"instrumental": "olimpiečiu",
+					"locative": "olimpietyje",
+					"vocative": "olimpieti"
+				},
+				"plural": {
+					"nominative": "olimpiečiai",
+					"genitive": "olimpiečių",
+					"dative": "olimpiečiams",
+					"accusative": "olimpiečius",
+					"instrumental": "olimpiečiais",
+					"locative": "olimpiečiuose",
+					"vocative": "olimpiečiai"
 				}
 			}
 		}

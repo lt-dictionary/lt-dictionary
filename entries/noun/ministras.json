@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "minìstras",
 	"plain": "ministras",
+	"stressedForms": [
+		"minìstras"
+	],
+	"plainForms": [
+		"ministras",
+		"ministrai",
+		"ministro",
+		"ministrų",
+		"ministrui",
+		"ministrams",
+		"ministrą",
+		"ministrus",
+		"ministru",
+		"ministrais",
+		"ministre",
+		"ministruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "minìstrais",
 					"locative": "minìstruose",
 					"vocative": "minìstrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ministras",
+					"genitive": "ministro",
+					"dative": "ministrui",
+					"accusative": "ministrą",
+					"instrumental": "ministru",
+					"locative": "ministre",
+					"vocative": "ministre"
+				},
+				"plural": {
+					"nominative": "ministrai",
+					"genitive": "ministrų",
+					"dative": "ministrams",
+					"accusative": "ministrus",
+					"instrumental": "ministrais",
+					"locative": "ministruose",
+					"vocative": "ministrai"
 				}
 			}
 		}

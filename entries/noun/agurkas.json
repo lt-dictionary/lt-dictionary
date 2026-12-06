@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "agur̃kas",
 	"plain": "agurkas",
+	"stressedForms": [
+		"agur̃kas"
+	],
+	"plainForms": [
+		"agurkas",
+		"agurkai",
+		"agurko",
+		"agurkų",
+		"agurkui",
+		"agurkams",
+		"agurką",
+		"agurkus",
+		"agurku",
+		"agurkais",
+		"agurke",
+		"agurkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "agur̃kais",
 					"locative": "agur̃kuose",
 					"vocative": "agur̃kai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "agurkas",
+					"genitive": "agurko",
+					"dative": "agurkui",
+					"accusative": "agurką",
+					"instrumental": "agurku",
+					"locative": "agurke",
+					"vocative": "agurke"
+				},
+				"plural": {
+					"nominative": "agurkai",
+					"genitive": "agurkų",
+					"dative": "agurkams",
+					"accusative": "agurkus",
+					"instrumental": "agurkais",
+					"locative": "agurkuose",
+					"vocative": "agurkai"
 				}
 			}
 		}

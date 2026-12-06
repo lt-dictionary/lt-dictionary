@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vaidmuõ",
 	"plain": "vaidmuo",
+	"stressedForms": [
+		"vaidmuõ"
+	],
+	"plainForms": [
+		"vaidmuo",
+		"vaidmenys",
+		"vaidmens",
+		"vaidmenų",
+		"vaidmeniui",
+		"vaidmenims",
+		"vaidmenį",
+		"vaidmenis",
+		"vaidmeniu",
+		"vaidmenimis",
+		"vaidmenyje",
+		"vaidmenyse",
+		"vaidmenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vaidmenimìs",
 					"locative": "vaidmenysè",
 					"vocative": "vaĩdmenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaidmuo",
+					"genitive": "vaidmens",
+					"dative": "vaidmeniui",
+					"accusative": "vaidmenį",
+					"instrumental": "vaidmeniu",
+					"locative": "vaidmenyje",
+					"vocative": "vaidmenie"
+				},
+				"plural": {
+					"nominative": "vaidmenys",
+					"genitive": "vaidmenų",
+					"dative": "vaidmenims",
+					"accusative": "vaidmenis",
+					"instrumental": "vaidmenimis",
+					"locative": "vaidmenyse",
+					"vocative": "vaidmenys"
 				}
 			}
 		}

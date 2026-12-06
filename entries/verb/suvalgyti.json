@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "suválgyti",
 	"plain": "suvalgyti",
+	"stressedForms": [
+		"suválgyti"
+	],
+	"plainForms": [
+		"suvalgyti",
+		"suvalgau",
+		"suvalgiau",
+		"suvalgydavau",
+		"suvalgysiu",
+		"suvalgyčiau",
+		"suvalgai",
+		"suvalgei",
+		"suvalgydavai",
+		"suvalgysi",
+		"suvalgytum",
+		"suvalgytumei",
+		"suvalgo",
+		"suvalgė",
+		"suvalgydavo",
+		"suvalgys",
+		"suvalgytų",
+		"suvalgome",
+		"suvalgom",
+		"suvalgėme",
+		"suvalgėm",
+		"suvalgydavome",
+		"suvalgydavom",
+		"suvalgysime",
+		"suvalgysim",
+		"suvalgytumėme",
+		"suvalgytumėm",
+		"suvalgytume",
+		"suvalgote",
+		"suvalgot",
+		"suvalgėte",
+		"suvalgėt",
+		"suvalgydavote",
+		"suvalgydavot",
+		"suvalgysite",
+		"suvalgysit",
+		"suvalgytumėte",
+		"suvalgytumėt",
+		"suvalgyk",
+		"suvalgyki",
+		"suvalgykime",
+		"suvalgykim",
+		"suvalgykite",
+		"suvalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "suválgyk, suválgyki",
 					"secondPlural": "suválgykite, suválgykit",
 					"firstPlural": "suválgykime, suválgykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suvalgau",
+					"secondSingular": "suvalgai",
+					"thirdSingular": "suvalgo",
+					"firstPlural": "suvalgome, suvalgom",
+					"secondPlural": "suvalgote, suvalgot",
+					"thirdPlural": "suvalgo"
+				},
+				"past": {
+					"firstSingular": "suvalgiau",
+					"secondSingular": "suvalgei",
+					"thirdSingular": "suvalgė",
+					"firstPlural": "suvalgėme, suvalgėm",
+					"secondPlural": "suvalgėte, suvalgėt",
+					"thirdPlural": "suvalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suvalgydavau",
+					"secondSingular": "suvalgydavai",
+					"thirdSingular": "suvalgydavo",
+					"firstPlural": "suvalgydavome, suvalgydavom",
+					"secondPlural": "suvalgydavote, suvalgydavot",
+					"thirdPlural": "suvalgydavo"
+				},
+				"future": {
+					"firstSingular": "suvalgysiu",
+					"secondSingular": "suvalgysi",
+					"thirdSingular": "suvalgys",
+					"firstPlural": "suvalgysime, suvalgysim",
+					"secondPlural": "suvalgysite, suvalgysit",
+					"thirdPlural": "suvalgys"
+				},
+				"conditional": {
+					"firstSingular": "suvalgyčiau",
+					"secondSingular": "suvalgytum, suvalgytumei",
+					"thirdSingular": "suvalgytų",
+					"firstPlural": "suvalgytumėme, suvalgytumėm, suvalgytume",
+					"secondPlural": "suvalgytumėte, suvalgytumėt",
+					"thirdPlural": "suvalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suvalgyk, suvalgyki",
+					"secondPlural": "suvalgykite, suvalgykit",
+					"firstPlural": "suvalgykime, suvalgykim"
 				}
 			}
 		}

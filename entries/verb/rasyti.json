@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rašýti",
 	"plain": "rašyti",
+	"stressedForms": [
+		"rašýti"
+	],
+	"plainForms": [
+		"rašyti",
+		"rašau",
+		"rašiau",
+		"rašydavau",
+		"rašysiu",
+		"rašyčiau",
+		"rašai",
+		"rašei",
+		"rašydavai",
+		"rašysi",
+		"rašytum",
+		"rašytumei",
+		"rašo",
+		"rašė",
+		"rašydavo",
+		"rašys",
+		"rašytų",
+		"rašome",
+		"rašom",
+		"rašėme",
+		"rašėm",
+		"rašydavome",
+		"rašydavom",
+		"rašysime",
+		"rašysim",
+		"rašytumėme",
+		"rašytumėm",
+		"rašytume",
+		"rašote",
+		"rašot",
+		"rašėte",
+		"rašėt",
+		"rašydavote",
+		"rašydavot",
+		"rašysite",
+		"rašysit",
+		"rašytumėte",
+		"rašytumėt",
+		"rašyk",
+		"rašyki",
+		"rašykime",
+		"rašykim",
+		"rašykite",
+		"rašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rašýk, rašýki",
 					"secondPlural": "rašýkite, rašýkit",
 					"firstPlural": "rašýkime, rašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rašau",
+					"secondSingular": "rašai",
+					"thirdSingular": "rašo",
+					"firstPlural": "rašome, rašom",
+					"secondPlural": "rašote, rašot",
+					"thirdPlural": "rašo"
+				},
+				"past": {
+					"firstSingular": "rašiau",
+					"secondSingular": "rašei",
+					"thirdSingular": "rašė",
+					"firstPlural": "rašėme, rašėm",
+					"secondPlural": "rašėte, rašėt",
+					"thirdPlural": "rašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rašydavau",
+					"secondSingular": "rašydavai",
+					"thirdSingular": "rašydavo",
+					"firstPlural": "rašydavome, rašydavom",
+					"secondPlural": "rašydavote, rašydavot",
+					"thirdPlural": "rašydavo"
+				},
+				"future": {
+					"firstSingular": "rašysiu",
+					"secondSingular": "rašysi",
+					"thirdSingular": "rašys",
+					"firstPlural": "rašysime, rašysim",
+					"secondPlural": "rašysite, rašysit",
+					"thirdPlural": "rašys"
+				},
+				"conditional": {
+					"firstSingular": "rašyčiau",
+					"secondSingular": "rašytum, rašytumei",
+					"thirdSingular": "rašytų",
+					"firstPlural": "rašytumėme, rašytumėm, rašytume",
+					"secondPlural": "rašytumėte, rašytumėt",
+					"thirdPlural": "rašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rašyk, rašyki",
+					"secondPlural": "rašykite, rašykit",
+					"firstPlural": "rašykime, rašykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "advokãtas",
 	"plain": "advokatas",
+	"stressedForms": [
+		"advokãtas"
+	],
+	"plainForms": [
+		"advokatas",
+		"advokatai",
+		"advokato",
+		"advokatų",
+		"advokatui",
+		"advokatams",
+		"advokatą",
+		"advokatus",
+		"advokatu",
+		"advokatais",
+		"advokate",
+		"advokatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "advokãtais",
 					"locative": "advokãtuose",
 					"vocative": "advokãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "advokatas",
+					"genitive": "advokato",
+					"dative": "advokatui",
+					"accusative": "advokatą",
+					"instrumental": "advokatu",
+					"locative": "advokate",
+					"vocative": "advokate"
+				},
+				"plural": {
+					"nominative": "advokatai",
+					"genitive": "advokatų",
+					"dative": "advokatams",
+					"accusative": "advokatus",
+					"instrumental": "advokatais",
+					"locative": "advokatuose",
+					"vocative": "advokatai"
 				}
 			}
 		}

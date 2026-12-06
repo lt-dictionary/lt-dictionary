@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "par̃kas",
 	"plain": "parkas",
+	"stressedForms": [
+		"par̃kas"
+	],
+	"plainForms": [
+		"parkas",
+		"parkai",
+		"parko",
+		"parkų",
+		"parkui",
+		"parkams",
+		"parką",
+		"parkus",
+		"parku",
+		"parkais",
+		"parke",
+		"parkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "par̃kais",
 					"locative": "par̃kuose",
 					"vocative": "par̃kai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "parkas",
+					"genitive": "parko",
+					"dative": "parkui",
+					"accusative": "parką",
+					"instrumental": "parku",
+					"locative": "parke",
+					"vocative": "parke"
+				},
+				"plural": {
+					"nominative": "parkai",
+					"genitive": "parkų",
+					"dative": "parkams",
+					"accusative": "parkus",
+					"instrumental": "parkais",
+					"locative": "parkuose",
+					"vocative": "parkai"
 				}
 			}
 		}

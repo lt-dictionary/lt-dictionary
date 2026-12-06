@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩvas",
 	"plain": "laivas",
+	"stressedForms": [
+		"laĩvas"
+	],
+	"plainForms": [
+		"laivas",
+		"laivai",
+		"laivo",
+		"laivų",
+		"laivui",
+		"laivams",
+		"laivą",
+		"laivus",
+		"laivu",
+		"laivais",
+		"laive",
+		"laivuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laivaĩs",
 					"locative": "laivuosè",
 					"vocative": "laivaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laivas",
+					"genitive": "laivo",
+					"dative": "laivui",
+					"accusative": "laivą",
+					"instrumental": "laivu",
+					"locative": "laive",
+					"vocative": "laive"
+				},
+				"plural": {
+					"nominative": "laivai",
+					"genitive": "laivų",
+					"dative": "laivams",
+					"accusative": "laivus",
+					"instrumental": "laivais",
+					"locative": "laivuose",
+					"vocative": "laivai"
 				}
 			}
 		}

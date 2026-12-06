@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "atlètas",
 	"plain": "atletas",
+	"stressedForms": [
+		"atlètas"
+	],
+	"plainForms": [
+		"atletas",
+		"atletai",
+		"atleto",
+		"atletų",
+		"atletui",
+		"atletams",
+		"atletą",
+		"atletus",
+		"atletu",
+		"atletais",
+		"atlete",
+		"atletuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atlètais",
 					"locative": "atlètuose",
 					"vocative": "atlètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atletas",
+					"genitive": "atleto",
+					"dative": "atletui",
+					"accusative": "atletą",
+					"instrumental": "atletu",
+					"locative": "atlete",
+					"vocative": "atlete"
+				},
+				"plural": {
+					"nominative": "atletai",
+					"genitive": "atletų",
+					"dative": "atletams",
+					"accusative": "atletus",
+					"instrumental": "atletais",
+					"locative": "atletuose",
+					"vocative": "atletai"
 				}
 			}
 		}

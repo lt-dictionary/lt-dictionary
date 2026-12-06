@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lìnija",
 	"plain": "linija",
+	"stressedForms": [
+		"lìnija"
+	],
+	"plainForms": [
+		"linija",
+		"linijos",
+		"linijų",
+		"linijai",
+		"linijoms",
+		"liniją",
+		"linijas",
+		"linijomis",
+		"linijoje",
+		"linijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lìnijomis",
 					"locative": "lìnijose",
 					"vocative": "lìnijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "linija",
+					"genitive": "linijos",
+					"dative": "linijai",
+					"accusative": "liniją",
+					"instrumental": "linija",
+					"locative": "linijoje",
+					"vocative": "linija"
+				},
+				"plural": {
+					"nominative": "linijos",
+					"genitive": "linijų",
+					"dative": "linijoms",
+					"accusative": "linijas",
+					"instrumental": "linijomis",
+					"locative": "linijose",
+					"vocative": "linijos"
 				}
 			}
 		}

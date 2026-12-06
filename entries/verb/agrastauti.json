@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "agrastáuti",
 	"plain": "agrastauti",
+	"stressedForms": [
+		"agrastáuti"
+	],
+	"plainForms": [
+		"agrastauti",
+		"agrastauju",
+		"agrastavau",
+		"agrastaudavau",
+		"agrastausiu",
+		"agrastaučiau",
+		"agrastauji",
+		"agrastavai",
+		"agrastaudavai",
+		"agrastausi",
+		"agrastautum",
+		"agrastautumei",
+		"agrastauja",
+		"agrastavo",
+		"agrastaudavo",
+		"agrastaus",
+		"agrastautų",
+		"agrastaujame",
+		"agrastaujam",
+		"agrastavome",
+		"agrastavom",
+		"agrastaudavome",
+		"agrastaudavom",
+		"agrastausime",
+		"agrastausim",
+		"agrastautumėme",
+		"agrastautumėm",
+		"agrastautume",
+		"agrastaujate",
+		"agrastaujat",
+		"agrastavote",
+		"agrastavot",
+		"agrastaudavote",
+		"agrastaudavot",
+		"agrastausite",
+		"agrastausit",
+		"agrastautumėte",
+		"agrastautumėt",
+		"agrastauk",
+		"agrastauki",
+		"agrastaukime",
+		"agrastaukim",
+		"agrastaukite",
+		"agrastaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "agrastáuk, agrastáuki",
 					"secondPlural": "agrastáukite, agrastáukit",
 					"firstPlural": "agrastáukime, agrastáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "agrastauju",
+					"secondSingular": "agrastauji",
+					"thirdSingular": "agrastauja",
+					"firstPlural": "agrastaujame, agrastaujam",
+					"secondPlural": "agrastaujate, agrastaujat",
+					"thirdPlural": "agrastauja"
+				},
+				"past": {
+					"firstSingular": "agrastavau",
+					"secondSingular": "agrastavai",
+					"thirdSingular": "agrastavo",
+					"firstPlural": "agrastavome, agrastavom",
+					"secondPlural": "agrastavote, agrastavot",
+					"thirdPlural": "agrastavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "agrastaudavau",
+					"secondSingular": "agrastaudavai",
+					"thirdSingular": "agrastaudavo",
+					"firstPlural": "agrastaudavome, agrastaudavom",
+					"secondPlural": "agrastaudavote, agrastaudavot",
+					"thirdPlural": "agrastaudavo"
+				},
+				"future": {
+					"firstSingular": "agrastausiu",
+					"secondSingular": "agrastausi",
+					"thirdSingular": "agrastaus",
+					"firstPlural": "agrastausime, agrastausim",
+					"secondPlural": "agrastausite, agrastausit",
+					"thirdPlural": "agrastaus"
+				},
+				"conditional": {
+					"firstSingular": "agrastaučiau",
+					"secondSingular": "agrastautum, agrastautumei",
+					"thirdSingular": "agrastautų",
+					"firstPlural": "agrastautumėme, agrastautumėm, agrastautume",
+					"secondPlural": "agrastautumėte, agrastautumėt",
+					"thirdPlural": "agrastautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "agrastauk, agrastauki",
+					"secondPlural": "agrastaukite, agrastaukit",
+					"firstPlural": "agrastaukime, agrastaukim"
 				}
 			}
 		}

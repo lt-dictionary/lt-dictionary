@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "globà",
 	"plain": "globa",
+	"stressedForms": [
+		"globà"
+	],
+	"plainForms": [
+		"globa",
+		"globos",
+		"globų",
+		"globai",
+		"globoms",
+		"globą",
+		"globas",
+		"globomis",
+		"globoje",
+		"globose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "globomìs",
 					"locative": "globosè",
 					"vocative": "glõbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "globa",
+					"genitive": "globos",
+					"dative": "globai",
+					"accusative": "globą",
+					"instrumental": "globa",
+					"locative": "globoje",
+					"vocative": "globa"
+				},
+				"plural": {
+					"nominative": "globos",
+					"genitive": "globų",
+					"dative": "globoms",
+					"accusative": "globas",
+					"instrumental": "globomis",
+					"locative": "globose",
+					"vocative": "globos"
 				}
 			}
 		}

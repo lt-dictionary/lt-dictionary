@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "treñkti",
 	"plain": "trenkti",
+	"stressedForms": [
+		"treñkti"
+	],
+	"plainForms": [
+		"trenkti",
+		"trenkiu",
+		"trenkiau",
+		"trenkdavau",
+		"trenksiu",
+		"trenkčiau",
+		"trenki",
+		"trenkei",
+		"trenkdavai",
+		"trenksi",
+		"trenktum",
+		"trenktumei",
+		"trenkia",
+		"trenkė",
+		"trenkdavo",
+		"trenks",
+		"trenktų",
+		"trenkiame",
+		"trenkiam",
+		"trenkėme",
+		"trenkėm",
+		"trenkdavome",
+		"trenkdavom",
+		"trenksime",
+		"trenksim",
+		"trenktumėme",
+		"trenktumėm",
+		"trenktume",
+		"trenkiate",
+		"trenkiat",
+		"trenkėte",
+		"trenkėt",
+		"trenkdavote",
+		"trenkdavot",
+		"trenksite",
+		"trenksit",
+		"trenktumėte",
+		"trenktumėt",
+		"trenk",
+		"trenkime",
+		"trenkim",
+		"trenkite",
+		"trenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "treñk, treñki",
 					"secondPlural": "treñkite, treñkit",
 					"firstPlural": "treñkime, treñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trenkiu",
+					"secondSingular": "trenki",
+					"thirdSingular": "trenkia",
+					"firstPlural": "trenkiame, trenkiam",
+					"secondPlural": "trenkiate, trenkiat",
+					"thirdPlural": "trenkia"
+				},
+				"past": {
+					"firstSingular": "trenkiau",
+					"secondSingular": "trenkei",
+					"thirdSingular": "trenkė",
+					"firstPlural": "trenkėme, trenkėm",
+					"secondPlural": "trenkėte, trenkėt",
+					"thirdPlural": "trenkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "trenkdavau",
+					"secondSingular": "trenkdavai",
+					"thirdSingular": "trenkdavo",
+					"firstPlural": "trenkdavome, trenkdavom",
+					"secondPlural": "trenkdavote, trenkdavot",
+					"thirdPlural": "trenkdavo"
+				},
+				"future": {
+					"firstSingular": "trenksiu",
+					"secondSingular": "trenksi",
+					"thirdSingular": "trenks",
+					"firstPlural": "trenksime, trenksim",
+					"secondPlural": "trenksite, trenksit",
+					"thirdPlural": "trenks"
+				},
+				"conditional": {
+					"firstSingular": "trenkčiau",
+					"secondSingular": "trenktum, trenktumei",
+					"thirdSingular": "trenktų",
+					"firstPlural": "trenktumėme, trenktumėm, trenktume",
+					"secondPlural": "trenktumėte, trenktumėt",
+					"thirdPlural": "trenktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trenk, trenki",
+					"secondPlural": "trenkite, trenkit",
+					"firstPlural": "trenkime, trenkim"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "draũgiškas",
 	"plain": "draugiškas",
+	"stressedForms": [
+		"draũgiškas"
+	],
+	"plainForms": [
+		"draugiškas",
+		"draugiški",
+		"draugiška",
+		"draugiškos",
+		"draugiško",
+		"draugiškų",
+		"draugiškam",
+		"draugiškiems",
+		"draugiškai",
+		"draugiškoms",
+		"draugišką",
+		"draugiškus",
+		"draugišku",
+		"draugiškais",
+		"draugiškomis",
+		"draugiškame",
+		"draugiškuose",
+		"draugiškoje",
+		"draugiškose",
+		"draugiškasis",
+		"draugiškieji",
+		"draugiškoji",
+		"draugiškosios",
+		"draugiškojo",
+		"draugiškųjų",
+		"draugiškajam",
+		"draugiškiesiems",
+		"draugiškajai",
+		"draugiškosioms",
+		"draugiškąjį",
+		"draugiškuosius",
+		"draugiškąją",
+		"draugiškąsias",
+		"draugiškuoju",
+		"draugiškaisiais",
+		"draugiškąja",
+		"draugiškosiomis",
+		"draugiškajame",
+		"draugiškuosiuose",
+		"draugiškojoje",
+		"draugiškosiose",
+		"draugiškesnis",
+		"draugiškesni",
+		"draugiškesnė",
+		"draugiškesnės",
+		"draugiškesnio",
+		"draugiškesnių",
+		"draugiškesniam",
+		"draugiškesniems",
+		"draugiškesnei",
+		"draugiškesnėms",
+		"draugiškesnį",
+		"draugiškesnius",
+		"draugiškesnę",
+		"draugiškesnes",
+		"draugiškesniu",
+		"draugiškesniais",
+		"draugiškesne",
+		"draugiškesnėmis",
+		"draugiškesniame",
+		"draugiškesniuose",
+		"draugiškesnėje",
+		"draugiškesnėse",
+		"draugiškiausias",
+		"draugiškiausi",
+		"draugiškiausia",
+		"draugiškiausios",
+		"draugiškiausio",
+		"draugiškiausių",
+		"draugiškiausiam",
+		"draugiškiausiems",
+		"draugiškiausiai",
+		"draugiškiausioms",
+		"draugiškiausią",
+		"draugiškiausius",
+		"draugiškiausiu",
+		"draugiškiausiais",
+		"draugiškiausiomis",
+		"draugiškiausiame",
+		"draugiškiausiuose",
+		"draugiškiausioje",
+		"draugiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "draugiškiáusiomis",
 					"locative": "draugiškiáusiose",
 					"vocative": "draugiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "draugiškas",
+					"genitive": "draugiško",
+					"dative": "draugiškam",
+					"accusative": "draugišką",
+					"instrumental": "draugišku",
+					"locative": "draugiškame",
+					"vocative": "draugiškas"
+				},
+				"masculine.plural": {
+					"nominative": "draugiški",
+					"genitive": "draugiškų",
+					"dative": "draugiškiems",
+					"accusative": "draugiškus",
+					"instrumental": "draugiškais",
+					"locative": "draugiškuose",
+					"vocative": "draugiški"
+				},
+				"feminine.singular": {
+					"nominative": "draugiška",
+					"genitive": "draugiškos",
+					"dative": "draugiškai",
+					"accusative": "draugišką",
+					"instrumental": "draugiška",
+					"locative": "draugiškoje",
+					"vocative": "draugiška"
+				},
+				"feminine.plural": {
+					"nominative": "draugiškos",
+					"genitive": "draugiškų",
+					"dative": "draugiškoms",
+					"accusative": "draugiškas",
+					"instrumental": "draugiškomis",
+					"locative": "draugiškose",
+					"vocative": "draugiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "draugiškasis",
+					"genitive": "draugiškojo",
+					"dative": "draugiškajam",
+					"accusative": "draugiškąjį",
+					"instrumental": "draugiškuoju",
+					"locative": "draugiškajame",
+					"vocative": "draugiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "draugiškieji",
+					"genitive": "draugiškųjų",
+					"dative": "draugiškiesiems",
+					"accusative": "draugiškuosius",
+					"instrumental": "draugiškaisiais",
+					"locative": "draugiškuosiuose",
+					"vocative": "draugiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "draugiškoji",
+					"genitive": "draugiškosios",
+					"dative": "draugiškajai",
+					"accusative": "draugiškąją",
+					"instrumental": "draugiškąja",
+					"locative": "draugiškojoje",
+					"vocative": "draugiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "draugiškosios",
+					"genitive": "draugiškųjų",
+					"dative": "draugiškosioms",
+					"accusative": "draugiškąsias",
+					"instrumental": "draugiškosiomis",
+					"locative": "draugiškosiose",
+					"vocative": "draugiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "draugiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "draugiškesnis",
+					"genitive": "draugiškesnio",
+					"dative": "draugiškesniam",
+					"accusative": "draugiškesnį",
+					"instrumental": "draugiškesniu",
+					"locative": "draugiškesniame",
+					"vocative": "draugiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "draugiškesni",
+					"genitive": "draugiškesnių",
+					"dative": "draugiškesniems",
+					"accusative": "draugiškesnius",
+					"instrumental": "draugiškesniais",
+					"locative": "draugiškesniuose",
+					"vocative": "draugiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "draugiškesnė",
+					"genitive": "draugiškesnės",
+					"dative": "draugiškesnei",
+					"accusative": "draugiškesnę",
+					"instrumental": "draugiškesne",
+					"locative": "draugiškesnėje",
+					"vocative": "draugiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "draugiškesnės",
+					"genitive": "draugiškesnių",
+					"dative": "draugiškesnėms",
+					"accusative": "draugiškesnes",
+					"instrumental": "draugiškesnėmis",
+					"locative": "draugiškesnėse",
+					"vocative": "draugiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "draugiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "draugiškiausias",
+					"genitive": "draugiškiausio",
+					"dative": "draugiškiausiam",
+					"accusative": "draugiškiausią",
+					"instrumental": "draugiškiausiu",
+					"locative": "draugiškiausiame",
+					"vocative": "draugiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "draugiškiausi",
+					"genitive": "draugiškiausių",
+					"dative": "draugiškiausiems",
+					"accusative": "draugiškiausius",
+					"instrumental": "draugiškiausiais",
+					"locative": "draugiškiausiuose",
+					"vocative": "draugiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "draugiškiausia",
+					"genitive": "draugiškiausios",
+					"dative": "draugiškiausiai",
+					"accusative": "draugiškiausią",
+					"instrumental": "draugiškiausia",
+					"locative": "draugiškiausioje",
+					"vocative": "draugiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "draugiškiausios",
+					"genitive": "draugiškiausių",
+					"dative": "draugiškiausioms",
+					"accusative": "draugiškiausias",
+					"instrumental": "draugiškiausiomis",
+					"locative": "draugiškiausiose",
+					"vocative": "draugiškiausios"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "eròtika",
 	"plain": "erotika",
+	"stressedForms": [
+		"eròtika"
+	],
+	"plainForms": [
+		"erotika",
+		"erotikos",
+		"erotikų",
+		"erotikai",
+		"erotikoms",
+		"erotiką",
+		"erotikas",
+		"erotikomis",
+		"erotikoje",
+		"erotikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "eròtikomis",
 					"locative": "eròtikose",
 					"vocative": "eròtikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "erotika",
+					"genitive": "erotikos",
+					"dative": "erotikai",
+					"accusative": "erotiką",
+					"instrumental": "erotika",
+					"locative": "erotikoje",
+					"vocative": "erotika"
+				},
+				"plural": {
+					"nominative": "erotikos",
+					"genitive": "erotikų",
+					"dative": "erotikoms",
+					"accusative": "erotikas",
+					"instrumental": "erotikomis",
+					"locative": "erotikose",
+					"vocative": "erotikos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "plaukyklà",
 	"plain": "plaukykla",
+	"stressedForms": [
+		"plaukyklà"
+	],
+	"plainForms": [
+		"plaukykla",
+		"plaukyklos",
+		"plaukyklų",
+		"plaukyklai",
+		"plaukykloms",
+		"plaukyklą",
+		"plaukyklas",
+		"plaukyklomis",
+		"plaukykloje",
+		"plaukyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "plaukỹklomis",
 					"locative": "plaukỹklose",
 					"vocative": "plaukỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plaukykla",
+					"genitive": "plaukyklos",
+					"dative": "plaukyklai",
+					"accusative": "plaukyklą",
+					"instrumental": "plaukykla",
+					"locative": "plaukykloje",
+					"vocative": "plaukykla"
+				},
+				"plural": {
+					"nominative": "plaukyklos",
+					"genitive": "plaukyklų",
+					"dative": "plaukykloms",
+					"accusative": "plaukyklas",
+					"instrumental": "plaukyklomis",
+					"locative": "plaukyklose",
+					"vocative": "plaukyklos"
 				}
 			}
 		}

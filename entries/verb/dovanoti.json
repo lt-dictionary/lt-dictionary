@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dovanóti",
 	"plain": "dovanoti",
+	"stressedForms": [
+		"dovanóti"
+	],
+	"plainForms": [
+		"dovanoti",
+		"dovanoju",
+		"dovanojau",
+		"dovanodavau",
+		"dovanosiu",
+		"dovanočiau",
+		"dovanoji",
+		"dovanojai",
+		"dovanodavai",
+		"dovanosi",
+		"dovanotum",
+		"dovanotumei",
+		"dovanoja",
+		"dovanojo",
+		"dovanodavo",
+		"dovanos",
+		"dovanotų",
+		"dovanojame",
+		"dovanojam",
+		"dovanojome",
+		"dovanojom",
+		"dovanodavome",
+		"dovanodavom",
+		"dovanosime",
+		"dovanosim",
+		"dovanotumėme",
+		"dovanotumėm",
+		"dovanotume",
+		"dovanojate",
+		"dovanojat",
+		"dovanojote",
+		"dovanojot",
+		"dovanodavote",
+		"dovanodavot",
+		"dovanosite",
+		"dovanosit",
+		"dovanotumėte",
+		"dovanotumėt",
+		"dovanok",
+		"dovanoki",
+		"dovanokime",
+		"dovanokim",
+		"dovanokite",
+		"dovanokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dovanók, dovanóki",
 					"secondPlural": "dovanókite, dovanókit",
 					"firstPlural": "dovanókime, dovanókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dovanoju",
+					"secondSingular": "dovanoji",
+					"thirdSingular": "dovanoja",
+					"firstPlural": "dovanojame, dovanojam",
+					"secondPlural": "dovanojate, dovanojat",
+					"thirdPlural": "dovanoja"
+				},
+				"past": {
+					"firstSingular": "dovanojau",
+					"secondSingular": "dovanojai",
+					"thirdSingular": "dovanojo",
+					"firstPlural": "dovanojome, dovanojom",
+					"secondPlural": "dovanojote, dovanojot",
+					"thirdPlural": "dovanojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dovanodavau",
+					"secondSingular": "dovanodavai",
+					"thirdSingular": "dovanodavo",
+					"firstPlural": "dovanodavome, dovanodavom",
+					"secondPlural": "dovanodavote, dovanodavot",
+					"thirdPlural": "dovanodavo"
+				},
+				"future": {
+					"firstSingular": "dovanosiu",
+					"secondSingular": "dovanosi",
+					"thirdSingular": "dovanos",
+					"firstPlural": "dovanosime, dovanosim",
+					"secondPlural": "dovanosite, dovanosit",
+					"thirdPlural": "dovanos"
+				},
+				"conditional": {
+					"firstSingular": "dovanočiau",
+					"secondSingular": "dovanotum, dovanotumei",
+					"thirdSingular": "dovanotų",
+					"firstPlural": "dovanotumėme, dovanotumėm, dovanotume",
+					"secondPlural": "dovanotumėte, dovanotumėt",
+					"thirdPlural": "dovanotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dovanok, dovanoki",
+					"secondPlural": "dovanokite, dovanokit",
+					"firstPlural": "dovanokime, dovanokim"
 				}
 			}
 		}

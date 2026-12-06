@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "departameñtas",
 	"plain": "departamentas",
+	"stressedForms": [
+		"departameñtas"
+	],
+	"plainForms": [
+		"departamentas",
+		"departamentai",
+		"departamento",
+		"departamentų",
+		"departamentui",
+		"departamentams",
+		"departamentą",
+		"departamentus",
+		"departamentu",
+		"departamentais",
+		"departamente",
+		"departamentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "departameñtais",
 					"locative": "departameñtuose",
 					"vocative": "departameñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "departamentas",
+					"genitive": "departamento",
+					"dative": "departamentui",
+					"accusative": "departamentą",
+					"instrumental": "departamentu",
+					"locative": "departamente",
+					"vocative": "departamente"
+				},
+				"plural": {
+					"nominative": "departamentai",
+					"genitive": "departamentų",
+					"dative": "departamentams",
+					"accusative": "departamentus",
+					"instrumental": "departamentais",
+					"locative": "departamentuose",
+					"vocative": "departamentai"
 				}
 			}
 		}

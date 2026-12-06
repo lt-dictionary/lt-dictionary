@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šeimà",
 	"plain": "šeima",
+	"stressedForms": [
+		"šeimà"
+	],
+	"plainForms": [
+		"šeima",
+		"šeimos",
+		"šeimų",
+		"šeimai",
+		"šeimoms",
+		"šeimą",
+		"šeimas",
+		"šeimomis",
+		"šeimoje",
+		"šeimose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šeimomìs",
 					"locative": "šeimosè",
 					"vocative": "šeĩmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šeima",
+					"genitive": "šeimos",
+					"dative": "šeimai",
+					"accusative": "šeimą",
+					"instrumental": "šeima",
+					"locative": "šeimoje",
+					"vocative": "šeima"
+				},
+				"plural": {
+					"nominative": "šeimos",
+					"genitive": "šeimų",
+					"dative": "šeimoms",
+					"accusative": "šeimas",
+					"instrumental": "šeimomis",
+					"locative": "šeimose",
+					"vocative": "šeimos"
 				}
 			}
 		}

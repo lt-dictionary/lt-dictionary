@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kabóti",
 	"plain": "kaboti",
+	"stressedForms": [
+		"kabóti"
+	],
+	"plainForms": [
+		"kaboti",
+		"kabau",
+		"kabojau",
+		"kabodavau",
+		"kabosiu",
+		"kabočiau",
+		"kabai",
+		"kabojai",
+		"kabodavai",
+		"kabosi",
+		"kabotum",
+		"kabotumei",
+		"kabo",
+		"kabojo",
+		"kabodavo",
+		"kabos",
+		"kabotų",
+		"kabome",
+		"kabom",
+		"kabojome",
+		"kabojom",
+		"kabodavome",
+		"kabodavom",
+		"kabosime",
+		"kabosim",
+		"kabotumėme",
+		"kabotumėm",
+		"kabotume",
+		"kabote",
+		"kabot",
+		"kabojote",
+		"kabojot",
+		"kabodavote",
+		"kabodavot",
+		"kabosite",
+		"kabosit",
+		"kabotumėte",
+		"kabotumėt",
+		"kabok",
+		"kaboki",
+		"kabokime",
+		"kabokim",
+		"kabokite",
+		"kabokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kabók, kabóki",
 					"secondPlural": "kabókite, kabókit",
 					"firstPlural": "kabókime, kabókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kabau",
+					"secondSingular": "kabai",
+					"thirdSingular": "kabo",
+					"firstPlural": "kabome, kabom",
+					"secondPlural": "kabote, kabot",
+					"thirdPlural": "kabo"
+				},
+				"past": {
+					"firstSingular": "kabojau",
+					"secondSingular": "kabojai",
+					"thirdSingular": "kabojo",
+					"firstPlural": "kabojome, kabojom",
+					"secondPlural": "kabojote, kabojot",
+					"thirdPlural": "kabojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kabodavau",
+					"secondSingular": "kabodavai",
+					"thirdSingular": "kabodavo",
+					"firstPlural": "kabodavome, kabodavom",
+					"secondPlural": "kabodavote, kabodavot",
+					"thirdPlural": "kabodavo"
+				},
+				"future": {
+					"firstSingular": "kabosiu",
+					"secondSingular": "kabosi",
+					"thirdSingular": "kabos",
+					"firstPlural": "kabosime, kabosim",
+					"secondPlural": "kabosite, kabosit",
+					"thirdPlural": "kabos"
+				},
+				"conditional": {
+					"firstSingular": "kabočiau",
+					"secondSingular": "kabotum, kabotumei",
+					"thirdSingular": "kabotų",
+					"firstPlural": "kabotumėme, kabotumėm, kabotume",
+					"secondPlural": "kabotumėte, kabotumėt",
+					"thirdPlural": "kabotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kabok, kaboki",
+					"secondPlural": "kabokite, kabokit",
+					"firstPlural": "kabokime, kabokim"
 				}
 			}
 		}

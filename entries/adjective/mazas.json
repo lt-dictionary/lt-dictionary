@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "mãžas",
 	"plain": "mažas",
+	"stressedForms": [
+		"mãžas"
+	],
+	"plainForms": [
+		"mažas",
+		"maži",
+		"maža",
+		"mažos",
+		"mažo",
+		"mažų",
+		"mažam",
+		"mažiems",
+		"mažai",
+		"mažoms",
+		"mažą",
+		"mažus",
+		"mažu",
+		"mažais",
+		"mažomis",
+		"mažame",
+		"mažuose",
+		"mažoje",
+		"mažose",
+		"mažasis",
+		"mažieji",
+		"mažoji",
+		"mažosios",
+		"mažojo",
+		"mažųjų",
+		"mažajam",
+		"mažiesiems",
+		"mažajai",
+		"mažosioms",
+		"mažąjį",
+		"mažuosius",
+		"mažąją",
+		"mažąsias",
+		"mažuoju",
+		"mažaisiais",
+		"mažąja",
+		"mažosiomis",
+		"mažajame",
+		"mažuosiuose",
+		"mažojoje",
+		"mažosiose",
+		"mažesnis",
+		"mažesni",
+		"mažesnė",
+		"mažesnės",
+		"mažesnio",
+		"mažesnių",
+		"mažesniam",
+		"mažesniems",
+		"mažesnei",
+		"mažesnėms",
+		"mažesnį",
+		"mažesnius",
+		"mažesnę",
+		"mažesnes",
+		"mažesniu",
+		"mažesniais",
+		"mažesne",
+		"mažesnėmis",
+		"mažesniame",
+		"mažesniuose",
+		"mažesnėje",
+		"mažesnėse",
+		"mažiausias",
+		"mažiausi",
+		"mažiausia",
+		"mažiausios",
+		"mažiausio",
+		"mažiausių",
+		"mažiausiam",
+		"mažiausiems",
+		"mažiausiai",
+		"mažiausioms",
+		"mažiausią",
+		"mažiausius",
+		"mažiausiu",
+		"mažiausiais",
+		"mažiausiomis",
+		"mažiausiame",
+		"mažiausiuose",
+		"mažiausioje",
+		"mažiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "mažiáusiomis",
 					"locative": "mažiáusiose",
 					"vocative": "mažiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mažas",
+					"genitive": "mažo",
+					"dative": "mažam",
+					"accusative": "mažą",
+					"instrumental": "mažu",
+					"locative": "mažame",
+					"vocative": "mažas"
+				},
+				"masculine.plural": {
+					"nominative": "maži",
+					"genitive": "mažų",
+					"dative": "mažiems",
+					"accusative": "mažus",
+					"instrumental": "mažais",
+					"locative": "mažuose",
+					"vocative": "maži"
+				},
+				"feminine.singular": {
+					"nominative": "maža",
+					"genitive": "mažos",
+					"dative": "mažai",
+					"accusative": "mažą",
+					"instrumental": "maža",
+					"locative": "mažoje",
+					"vocative": "maža"
+				},
+				"feminine.plural": {
+					"nominative": "mažos",
+					"genitive": "mažų",
+					"dative": "mažoms",
+					"accusative": "mažas",
+					"instrumental": "mažomis",
+					"locative": "mažose",
+					"vocative": "mažos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mažasis",
+					"genitive": "mažojo",
+					"dative": "mažajam",
+					"accusative": "mažąjį",
+					"instrumental": "mažuoju",
+					"locative": "mažajame",
+					"vocative": "mažasis"
+				},
+				"masculine.plural": {
+					"nominative": "mažieji",
+					"genitive": "mažųjų",
+					"dative": "mažiesiems",
+					"accusative": "mažuosius",
+					"instrumental": "mažaisiais",
+					"locative": "mažuosiuose",
+					"vocative": "mažieji"
+				},
+				"feminine.singular": {
+					"nominative": "mažoji",
+					"genitive": "mažosios",
+					"dative": "mažajai",
+					"accusative": "mažąją",
+					"instrumental": "mažąja",
+					"locative": "mažojoje",
+					"vocative": "mažoji"
+				},
+				"feminine.plural": {
+					"nominative": "mažosios",
+					"genitive": "mažųjų",
+					"dative": "mažosioms",
+					"accusative": "mažąsias",
+					"instrumental": "mažosiomis",
+					"locative": "mažosiose",
+					"vocative": "mažosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "mažesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mažesnis",
+					"genitive": "mažesnio",
+					"dative": "mažesniam",
+					"accusative": "mažesnį",
+					"instrumental": "mažesniu",
+					"locative": "mažesniame",
+					"vocative": "mažesnis"
+				},
+				"masculine.plural": {
+					"nominative": "mažesni",
+					"genitive": "mažesnių",
+					"dative": "mažesniems",
+					"accusative": "mažesnius",
+					"instrumental": "mažesniais",
+					"locative": "mažesniuose",
+					"vocative": "mažesni"
+				},
+				"feminine.singular": {
+					"nominative": "mažesnė",
+					"genitive": "mažesnės",
+					"dative": "mažesnei",
+					"accusative": "mažesnę",
+					"instrumental": "mažesne",
+					"locative": "mažesnėje",
+					"vocative": "mažesnė"
+				},
+				"feminine.plural": {
+					"nominative": "mažesnės",
+					"genitive": "mažesnių",
+					"dative": "mažesnėms",
+					"accusative": "mažesnes",
+					"instrumental": "mažesnėmis",
+					"locative": "mažesnėse",
+					"vocative": "mažesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "mažiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mažiausias",
+					"genitive": "mažiausio",
+					"dative": "mažiausiam",
+					"accusative": "mažiausią",
+					"instrumental": "mažiausiu",
+					"locative": "mažiausiame",
+					"vocative": "mažiausias"
+				},
+				"masculine.plural": {
+					"nominative": "mažiausi",
+					"genitive": "mažiausių",
+					"dative": "mažiausiems",
+					"accusative": "mažiausius",
+					"instrumental": "mažiausiais",
+					"locative": "mažiausiuose",
+					"vocative": "mažiausi"
+				},
+				"feminine.singular": {
+					"nominative": "mažiausia",
+					"genitive": "mažiausios",
+					"dative": "mažiausiai",
+					"accusative": "mažiausią",
+					"instrumental": "mažiausia",
+					"locative": "mažiausioje",
+					"vocative": "mažiausia"
+				},
+				"feminine.plural": {
+					"nominative": "mažiausios",
+					"genitive": "mažiausių",
+					"dative": "mažiausioms",
+					"accusative": "mažiausias",
+					"instrumental": "mažiausiomis",
+					"locative": "mažiausiose",
+					"vocative": "mažiausios"
 				}
 			}
 		}

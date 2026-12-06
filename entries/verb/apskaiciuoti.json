@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apskaičiúoti",
 	"plain": "apskaičiuoti",
+	"stressedForms": [
+		"apskaičiúoti"
+	],
+	"plainForms": [
+		"apskaičiuoti",
+		"apskaičiuoju",
+		"apskaičiavau",
+		"apskaičiuodavau",
+		"apskaičiuosiu",
+		"apskaičiuočiau",
+		"apskaičiuoji",
+		"apskaičiavai",
+		"apskaičiuodavai",
+		"apskaičiuosi",
+		"apskaičiuotum",
+		"apskaičiuotumei",
+		"apskaičiuoja",
+		"apskaičiavo",
+		"apskaičiuodavo",
+		"apskaičiuos",
+		"apskaičiuotų",
+		"apskaičiuojame",
+		"apskaičiuojam",
+		"apskaičiavome",
+		"apskaičiavom",
+		"apskaičiuodavome",
+		"apskaičiuodavom",
+		"apskaičiuosime",
+		"apskaičiuosim",
+		"apskaičiuotumėme",
+		"apskaičiuotumėm",
+		"apskaičiuotume",
+		"apskaičiuojate",
+		"apskaičiuojat",
+		"apskaičiavote",
+		"apskaičiavot",
+		"apskaičiuodavote",
+		"apskaičiuodavot",
+		"apskaičiuosite",
+		"apskaičiuosit",
+		"apskaičiuotumėte",
+		"apskaičiuotumėt",
+		"apskaičiuok",
+		"apskaičiuoki",
+		"apskaičiuokime",
+		"apskaičiuokim",
+		"apskaičiuokite",
+		"apskaičiuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apskaičiúok, apskaičiúoki",
 					"secondPlural": "apskaičiúokite, apskaičiúokit",
 					"firstPlural": "apskaičiúokime, apskaičiúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apskaičiuoju",
+					"secondSingular": "apskaičiuoji",
+					"thirdSingular": "apskaičiuoja",
+					"firstPlural": "apskaičiuojame, apskaičiuojam",
+					"secondPlural": "apskaičiuojate, apskaičiuojat",
+					"thirdPlural": "apskaičiuoja"
+				},
+				"past": {
+					"firstSingular": "apskaičiavau",
+					"secondSingular": "apskaičiavai",
+					"thirdSingular": "apskaičiavo",
+					"firstPlural": "apskaičiavome, apskaičiavom",
+					"secondPlural": "apskaičiavote, apskaičiavot",
+					"thirdPlural": "apskaičiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apskaičiuodavau",
+					"secondSingular": "apskaičiuodavai",
+					"thirdSingular": "apskaičiuodavo",
+					"firstPlural": "apskaičiuodavome, apskaičiuodavom",
+					"secondPlural": "apskaičiuodavote, apskaičiuodavot",
+					"thirdPlural": "apskaičiuodavo"
+				},
+				"future": {
+					"firstSingular": "apskaičiuosiu",
+					"secondSingular": "apskaičiuosi",
+					"thirdSingular": "apskaičiuos",
+					"firstPlural": "apskaičiuosime, apskaičiuosim",
+					"secondPlural": "apskaičiuosite, apskaičiuosit",
+					"thirdPlural": "apskaičiuos"
+				},
+				"conditional": {
+					"firstSingular": "apskaičiuočiau",
+					"secondSingular": "apskaičiuotum, apskaičiuotumei",
+					"thirdSingular": "apskaičiuotų",
+					"firstPlural": "apskaičiuotumėme, apskaičiuotumėm, apskaičiuotume",
+					"secondPlural": "apskaičiuotumėte, apskaičiuotumėt",
+					"thirdPlural": "apskaičiuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apskaičiuok, apskaičiuoki",
+					"secondPlural": "apskaičiuokite, apskaičiuokit",
+					"firstPlural": "apskaičiuokime, apskaičiuokim"
 				}
 			}
 		}

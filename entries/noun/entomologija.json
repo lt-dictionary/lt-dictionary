@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "entomològija",
 	"plain": "entomologija",
+	"stressedForms": [
+		"entomològija"
+	],
+	"plainForms": [
+		"entomologija",
+		"entomologijos",
+		"entomologijų",
+		"entomologijai",
+		"entomologijoms",
+		"entomologiją",
+		"entomologijas",
+		"entomologijomis",
+		"entomologijoje",
+		"entomologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "entomològijomis",
 					"locative": "entomològijose",
 					"vocative": "entomològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "entomologija",
+					"genitive": "entomologijos",
+					"dative": "entomologijai",
+					"accusative": "entomologiją",
+					"instrumental": "entomologija",
+					"locative": "entomologijoje",
+					"vocative": "entomologija"
+				},
+				"plural": {
+					"nominative": "entomologijos",
+					"genitive": "entomologijų",
+					"dative": "entomologijoms",
+					"accusative": "entomologijas",
+					"instrumental": "entomologijomis",
+					"locative": "entomologijose",
+					"vocative": "entomologijos"
 				}
 			}
 		}

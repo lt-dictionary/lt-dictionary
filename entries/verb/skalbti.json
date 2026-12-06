@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skal̃bti",
 	"plain": "skalbti",
+	"stressedForms": [
+		"skal̃bti"
+	],
+	"plainForms": [
+		"skalbti",
+		"skalbiu",
+		"skalbiau",
+		"skalbdavau",
+		"skalbsiu",
+		"skalbčiau",
+		"skalbi",
+		"skalbei",
+		"skalbdavai",
+		"skalbsi",
+		"skalbtum",
+		"skalbtumei",
+		"skalbia",
+		"skalbė",
+		"skalbdavo",
+		"skalbs",
+		"skalbtų",
+		"skalbiame",
+		"skalbiam",
+		"skalbėme",
+		"skalbėm",
+		"skalbdavome",
+		"skalbdavom",
+		"skalbsime",
+		"skalbsim",
+		"skalbtumėme",
+		"skalbtumėm",
+		"skalbtume",
+		"skalbiate",
+		"skalbiat",
+		"skalbėte",
+		"skalbėt",
+		"skalbdavote",
+		"skalbdavot",
+		"skalbsite",
+		"skalbsit",
+		"skalbtumėte",
+		"skalbtumėt",
+		"skalbk",
+		"skalbki",
+		"skalbkime",
+		"skalbkim",
+		"skalbkite",
+		"skalbkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skal̃bk, skal̃bki",
 					"secondPlural": "skal̃bkite, skal̃bkit",
 					"firstPlural": "skal̃bkime, skal̃bkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skalbiu",
+					"secondSingular": "skalbi",
+					"thirdSingular": "skalbia",
+					"firstPlural": "skalbiame, skalbiam",
+					"secondPlural": "skalbiate, skalbiat",
+					"thirdPlural": "skalbia"
+				},
+				"past": {
+					"firstSingular": "skalbiau",
+					"secondSingular": "skalbei",
+					"thirdSingular": "skalbė",
+					"firstPlural": "skalbėme, skalbėm",
+					"secondPlural": "skalbėte, skalbėt",
+					"thirdPlural": "skalbė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skalbdavau",
+					"secondSingular": "skalbdavai",
+					"thirdSingular": "skalbdavo",
+					"firstPlural": "skalbdavome, skalbdavom",
+					"secondPlural": "skalbdavote, skalbdavot",
+					"thirdPlural": "skalbdavo"
+				},
+				"future": {
+					"firstSingular": "skalbsiu",
+					"secondSingular": "skalbsi",
+					"thirdSingular": "skalbs",
+					"firstPlural": "skalbsime, skalbsim",
+					"secondPlural": "skalbsite, skalbsit",
+					"thirdPlural": "skalbs"
+				},
+				"conditional": {
+					"firstSingular": "skalbčiau",
+					"secondSingular": "skalbtum, skalbtumei",
+					"thirdSingular": "skalbtų",
+					"firstPlural": "skalbtumėme, skalbtumėm, skalbtume",
+					"secondPlural": "skalbtumėte, skalbtumėt",
+					"thirdPlural": "skalbtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skalbk, skalbki",
+					"secondPlural": "skalbkite, skalbkit",
+					"firstPlural": "skalbkime, skalbkim"
 				}
 			}
 		}

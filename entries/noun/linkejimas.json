@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "linkė́jimas",
 	"plain": "linkėjimas",
+	"stressedForms": [
+		"linkė́jimas"
+	],
+	"plainForms": [
+		"linkėjimas",
+		"linkėjimai",
+		"linkėjimo",
+		"linkėjimų",
+		"linkėjimui",
+		"linkėjimams",
+		"linkėjimą",
+		"linkėjimus",
+		"linkėjimu",
+		"linkėjimais",
+		"linkėjime",
+		"linkėjimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "linkė́jimais",
 					"locative": "linkė́jimuose",
 					"vocative": "linkė́jimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "linkėjimas",
+					"genitive": "linkėjimo",
+					"dative": "linkėjimui",
+					"accusative": "linkėjimą",
+					"instrumental": "linkėjimu",
+					"locative": "linkėjime",
+					"vocative": "linkėjime"
+				},
+				"plural": {
+					"nominative": "linkėjimai",
+					"genitive": "linkėjimų",
+					"dative": "linkėjimams",
+					"accusative": "linkėjimus",
+					"instrumental": "linkėjimais",
+					"locative": "linkėjimuose",
+					"vocative": "linkėjimai"
 				}
 			}
 		}

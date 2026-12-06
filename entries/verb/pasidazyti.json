@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasidažýti",
 	"plain": "pasidažyti",
+	"stressedForms": [
+		"pasidažýti"
+	],
+	"plainForms": [
+		"pasidažyti",
+		"pasidažau",
+		"pasidažiau",
+		"pasidažydavau",
+		"pasidažysiu",
+		"pasidažyčiau",
+		"pasidažai",
+		"pasidažei",
+		"pasidažydavai",
+		"pasidažysi",
+		"pasidažytum",
+		"pasidažytumei",
+		"pasidažo",
+		"pasidažė",
+		"pasidažydavo",
+		"pasidažys",
+		"pasidažytų",
+		"pasidažome",
+		"pasidažom",
+		"pasidažėme",
+		"pasidažėm",
+		"pasidažydavome",
+		"pasidažydavom",
+		"pasidažysime",
+		"pasidažysim",
+		"pasidažytumėme",
+		"pasidažytumėm",
+		"pasidažytume",
+		"pasidažote",
+		"pasidažot",
+		"pasidažėte",
+		"pasidažėt",
+		"pasidažydavote",
+		"pasidažydavot",
+		"pasidažysite",
+		"pasidažysit",
+		"pasidažytumėte",
+		"pasidažytumėt",
+		"pasidažyk",
+		"pasidažyki",
+		"pasidažykime",
+		"pasidažykim",
+		"pasidažykite",
+		"pasidažykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasidažýk, pasidažýki",
 					"secondPlural": "pasidažýkite, pasidažýkit",
 					"firstPlural": "pasidažýkime, pasidažýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasidažau",
+					"secondSingular": "pasidažai",
+					"thirdSingular": "pasidažo",
+					"firstPlural": "pasidažome, pasidažom",
+					"secondPlural": "pasidažote, pasidažot",
+					"thirdPlural": "pasidažo"
+				},
+				"past": {
+					"firstSingular": "pasidažiau",
+					"secondSingular": "pasidažei",
+					"thirdSingular": "pasidažė",
+					"firstPlural": "pasidažėme, pasidažėm",
+					"secondPlural": "pasidažėte, pasidažėt",
+					"thirdPlural": "pasidažė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasidažydavau",
+					"secondSingular": "pasidažydavai",
+					"thirdSingular": "pasidažydavo",
+					"firstPlural": "pasidažydavome, pasidažydavom",
+					"secondPlural": "pasidažydavote, pasidažydavot",
+					"thirdPlural": "pasidažydavo"
+				},
+				"future": {
+					"firstSingular": "pasidažysiu",
+					"secondSingular": "pasidažysi",
+					"thirdSingular": "pasidažys",
+					"firstPlural": "pasidažysime, pasidažysim",
+					"secondPlural": "pasidažysite, pasidažysit",
+					"thirdPlural": "pasidažys"
+				},
+				"conditional": {
+					"firstSingular": "pasidažyčiau",
+					"secondSingular": "pasidažytum, pasidažytumei",
+					"thirdSingular": "pasidažytų",
+					"firstPlural": "pasidažytumėme, pasidažytumėm, pasidažytume",
+					"secondPlural": "pasidažytumėte, pasidažytumėt",
+					"thirdPlural": "pasidažytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasidažyk, pasidažyki",
+					"secondPlural": "pasidažykite, pasidažykit",
+					"firstPlural": "pasidažykime, pasidažykim"
 				}
 			}
 		}

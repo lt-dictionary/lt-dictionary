@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "reĩkšti",
 	"plain": "reikšti",
+	"stressedForms": [
+		"reĩkšti"
+	],
+	"plainForms": [
+		"reikšti",
+		"reiškiu",
+		"reiškiau",
+		"reikšdavau",
+		"reikšiu",
+		"reikščiau",
+		"reiški",
+		"reiškei",
+		"reikšdavai",
+		"reikši",
+		"reikštum",
+		"reikštumei",
+		"reiškia",
+		"reiškė",
+		"reikšdavo",
+		"reikš",
+		"reikštų",
+		"reiškiame",
+		"reiškiam",
+		"reiškėme",
+		"reiškėm",
+		"reikšdavome",
+		"reikšdavom",
+		"reikšime",
+		"reikšim",
+		"reikštumėme",
+		"reikštumėm",
+		"reikštume",
+		"reiškiate",
+		"reiškiat",
+		"reiškėte",
+		"reiškėt",
+		"reikšdavote",
+		"reikšdavot",
+		"reikšite",
+		"reikšit",
+		"reikštumėte",
+		"reikštumėt",
+		"reikšk",
+		"reikški",
+		"reikškime",
+		"reikškim",
+		"reikškite",
+		"reikškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "reĩkšk, reĩkški",
 					"secondPlural": "reĩkškite, reĩkškit",
 					"firstPlural": "reĩkškime, reĩkškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "reiškiu",
+					"secondSingular": "reiški",
+					"thirdSingular": "reiškia",
+					"firstPlural": "reiškiame, reiškiam",
+					"secondPlural": "reiškiate, reiškiat",
+					"thirdPlural": "reiškia"
+				},
+				"past": {
+					"firstSingular": "reiškiau",
+					"secondSingular": "reiškei",
+					"thirdSingular": "reiškė",
+					"firstPlural": "reiškėme, reiškėm",
+					"secondPlural": "reiškėte, reiškėt",
+					"thirdPlural": "reiškė"
+				},
+				"pastFrequent": {
+					"firstSingular": "reikšdavau",
+					"secondSingular": "reikšdavai",
+					"thirdSingular": "reikšdavo",
+					"firstPlural": "reikšdavome, reikšdavom",
+					"secondPlural": "reikšdavote, reikšdavot",
+					"thirdPlural": "reikšdavo"
+				},
+				"future": {
+					"firstSingular": "reikšiu",
+					"secondSingular": "reikši",
+					"thirdSingular": "reikš",
+					"firstPlural": "reikšime, reikšim",
+					"secondPlural": "reikšite, reikšit",
+					"thirdPlural": "reikš"
+				},
+				"conditional": {
+					"firstSingular": "reikščiau",
+					"secondSingular": "reikštum, reikštumei",
+					"thirdSingular": "reikštų",
+					"firstPlural": "reikštumėme, reikštumėm, reikštume",
+					"secondPlural": "reikštumėte, reikštumėt",
+					"thirdPlural": "reikštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "reikšk, reikški",
+					"secondPlural": "reikškite, reikškit",
+					"firstPlural": "reikškime, reikškim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "varvẽklis",
 	"plain": "varveklis",
+	"stressedForms": [
+		"varvẽklis"
+	],
+	"plainForms": [
+		"varveklis",
+		"varvekliai",
+		"varveklio",
+		"varveklių",
+		"varvekliui",
+		"varvekliams",
+		"varveklį",
+		"varveklius",
+		"varvekliu",
+		"varvekliais",
+		"varveklyje",
+		"varvekliuose",
+		"varvekli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "varvẽkliais",
 					"locative": "varvẽkliuose",
 					"vocative": "varvẽkliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varveklis",
+					"genitive": "varveklio",
+					"dative": "varvekliui",
+					"accusative": "varveklį",
+					"instrumental": "varvekliu",
+					"locative": "varveklyje",
+					"vocative": "varvekli"
+				},
+				"plural": {
+					"nominative": "varvekliai",
+					"genitive": "varveklių",
+					"dative": "varvekliams",
+					"accusative": "varveklius",
+					"instrumental": "varvekliais",
+					"locative": "varvekliuose",
+					"vocative": "varvekliai"
 				}
 			}
 		}

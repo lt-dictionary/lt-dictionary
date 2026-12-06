@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lémpa",
 	"plain": "lempa",
+	"stressedForms": [
+		"lémpa"
+	],
+	"plainForms": [
+		"lempa",
+		"lempos",
+		"lempų",
+		"lempai",
+		"lempoms",
+		"lempą",
+		"lempas",
+		"lempomis",
+		"lempoje",
+		"lempose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lémpomis",
 					"locative": "lémpose",
 					"vocative": "lémpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lempa",
+					"genitive": "lempos",
+					"dative": "lempai",
+					"accusative": "lempą",
+					"instrumental": "lempa",
+					"locative": "lempoje",
+					"vocative": "lempa"
+				},
+				"plural": {
+					"nominative": "lempos",
+					"genitive": "lempų",
+					"dative": "lempoms",
+					"accusative": "lempas",
+					"instrumental": "lempomis",
+					"locative": "lempose",
+					"vocative": "lempos"
 				}
 			}
 		}

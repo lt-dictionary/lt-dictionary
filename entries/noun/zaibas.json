@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žaĩbas",
 	"plain": "žaibas",
+	"stressedForms": [
+		"žaĩbas"
+	],
+	"plainForms": [
+		"žaibas",
+		"žaibai",
+		"žaibo",
+		"žaibų",
+		"žaibui",
+		"žaibams",
+		"žaibą",
+		"žaibus",
+		"žaibu",
+		"žaibais",
+		"žaibe",
+		"žaibuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žaibaĩs",
 					"locative": "žaibuosè",
 					"vocative": "žaibaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žaibas",
+					"genitive": "žaibo",
+					"dative": "žaibui",
+					"accusative": "žaibą",
+					"instrumental": "žaibu",
+					"locative": "žaibe",
+					"vocative": "žaibe"
+				},
+				"plural": {
+					"nominative": "žaibai",
+					"genitive": "žaibų",
+					"dative": "žaibams",
+					"accusative": "žaibus",
+					"instrumental": "žaibais",
+					"locative": "žaibuose",
+					"vocative": "žaibai"
 				}
 			}
 		}

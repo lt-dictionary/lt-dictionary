@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "heroìzmas",
 	"plain": "heroizmas",
+	"stressedForms": [
+		"heroìzmas"
+	],
+	"plainForms": [
+		"heroizmas",
+		"heroizmai",
+		"heroizmo",
+		"heroizmų",
+		"heroizmui",
+		"heroizmams",
+		"heroizmą",
+		"heroizmus",
+		"heroizmu",
+		"heroizmais",
+		"heroizme",
+		"heroizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "heroìzmais",
 					"locative": "heroìzmuose",
 					"vocative": "heroìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "heroizmas",
+					"genitive": "heroizmo",
+					"dative": "heroizmui",
+					"accusative": "heroizmą",
+					"instrumental": "heroizmu",
+					"locative": "heroizme",
+					"vocative": "heroizme"
+				},
+				"plural": {
+					"nominative": "heroizmai",
+					"genitive": "heroizmų",
+					"dative": "heroizmams",
+					"accusative": "heroizmus",
+					"instrumental": "heroizmais",
+					"locative": "heroizmuose",
+					"vocative": "heroizmai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "snìgti",
 	"plain": "snigti",
+	"stressedForms": [
+		"snìgti"
+	],
+	"plainForms": [
+		"snigti",
+		"sningu",
+		"snigau",
+		"snigdavau",
+		"snigsiu",
+		"snigčiau",
+		"sningi",
+		"snigai",
+		"snigdavai",
+		"snigsi",
+		"snigtum",
+		"snigtumei",
+		"sninga",
+		"snigo",
+		"snigdavo",
+		"snigs",
+		"snigtų",
+		"sningame",
+		"sningam",
+		"snigome",
+		"snigom",
+		"snigdavome",
+		"snigdavom",
+		"snigsime",
+		"snigsim",
+		"snigtumėme",
+		"snigtumėm",
+		"snigtume",
+		"sningate",
+		"sningat",
+		"snigote",
+		"snigot",
+		"snigdavote",
+		"snigdavot",
+		"snigsite",
+		"snigsit",
+		"snigtumėte",
+		"snigtumėt",
+		"snik",
+		"sniki",
+		"snikime",
+		"snikim",
+		"snikite",
+		"snikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "snìk, snìki",
 					"secondPlural": "snìkite, snìkit",
 					"firstPlural": "snìkime, snìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sningu",
+					"secondSingular": "sningi",
+					"thirdSingular": "sninga",
+					"firstPlural": "sningame, sningam",
+					"secondPlural": "sningate, sningat",
+					"thirdPlural": "sninga"
+				},
+				"past": {
+					"firstSingular": "snigau",
+					"secondSingular": "snigai",
+					"thirdSingular": "snigo",
+					"firstPlural": "snigome, snigom",
+					"secondPlural": "snigote, snigot",
+					"thirdPlural": "snigo"
+				},
+				"pastFrequent": {
+					"firstSingular": "snigdavau",
+					"secondSingular": "snigdavai",
+					"thirdSingular": "snigdavo",
+					"firstPlural": "snigdavome, snigdavom",
+					"secondPlural": "snigdavote, snigdavot",
+					"thirdPlural": "snigdavo"
+				},
+				"future": {
+					"firstSingular": "snigsiu",
+					"secondSingular": "snigsi",
+					"thirdSingular": "snigs",
+					"firstPlural": "snigsime, snigsim",
+					"secondPlural": "snigsite, snigsit",
+					"thirdPlural": "snigs"
+				},
+				"conditional": {
+					"firstSingular": "snigčiau",
+					"secondSingular": "snigtum, snigtumei",
+					"thirdSingular": "snigtų",
+					"firstPlural": "snigtumėme, snigtumėm, snigtume",
+					"secondPlural": "snigtumėte, snigtumėt",
+					"thirdPlural": "snigtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "snik, sniki",
+					"secondPlural": "snikite, snikit",
+					"firstPlural": "snikime, snikim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šlamė́ti",
 	"plain": "šlamėti",
+	"stressedForms": [
+		"šlamė́ti"
+	],
+	"plainForms": [
+		"šlamėti",
+		"šlamu",
+		"šlamėjau",
+		"šlamėdavau",
+		"šlamėsiu",
+		"šlamėčiau",
+		"šlami",
+		"šlamėjai",
+		"šlamėdavai",
+		"šlamėsi",
+		"šlamėtum",
+		"šlamėtumei",
+		"šlama",
+		"šlamėjo",
+		"šlamėdavo",
+		"šlamės",
+		"šlamėtų",
+		"šlamame",
+		"šlamam",
+		"šlamėjome",
+		"šlamėjom",
+		"šlamėdavome",
+		"šlamėdavom",
+		"šlamėsime",
+		"šlamėsim",
+		"šlamėtumėme",
+		"šlamėtumėm",
+		"šlamėtume",
+		"šlamate",
+		"šlamat",
+		"šlamėjote",
+		"šlamėjot",
+		"šlamėdavote",
+		"šlamėdavot",
+		"šlamėsite",
+		"šlamėsit",
+		"šlamėtumėte",
+		"šlamėtumėt",
+		"šlamėk",
+		"šlamėki",
+		"šlamėkime",
+		"šlamėkim",
+		"šlamėkite",
+		"šlamėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šlamė́k, šlamė́ki",
 					"secondPlural": "šlamė́kite, šlamė́kit",
 					"firstPlural": "šlamė́kime, šlamė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šlamu",
+					"secondSingular": "šlami",
+					"thirdSingular": "šlama",
+					"firstPlural": "šlamame, šlamam",
+					"secondPlural": "šlamate, šlamat",
+					"thirdPlural": "šlama"
+				},
+				"past": {
+					"firstSingular": "šlamėjau",
+					"secondSingular": "šlamėjai",
+					"thirdSingular": "šlamėjo",
+					"firstPlural": "šlamėjome, šlamėjom",
+					"secondPlural": "šlamėjote, šlamėjot",
+					"thirdPlural": "šlamėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "šlamėdavau",
+					"secondSingular": "šlamėdavai",
+					"thirdSingular": "šlamėdavo",
+					"firstPlural": "šlamėdavome, šlamėdavom",
+					"secondPlural": "šlamėdavote, šlamėdavot",
+					"thirdPlural": "šlamėdavo"
+				},
+				"future": {
+					"firstSingular": "šlamėsiu",
+					"secondSingular": "šlamėsi",
+					"thirdSingular": "šlamės",
+					"firstPlural": "šlamėsime, šlamėsim",
+					"secondPlural": "šlamėsite, šlamėsit",
+					"thirdPlural": "šlamės"
+				},
+				"conditional": {
+					"firstSingular": "šlamėčiau",
+					"secondSingular": "šlamėtum, šlamėtumei",
+					"thirdSingular": "šlamėtų",
+					"firstPlural": "šlamėtumėme, šlamėtumėm, šlamėtume",
+					"secondPlural": "šlamėtumėte, šlamėtumėt",
+					"thirdPlural": "šlamėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šlamėk, šlamėki",
+					"secondPlural": "šlamėkite, šlamėkit",
+					"firstPlural": "šlamėkime, šlamėkim"
 				}
 			}
 		}

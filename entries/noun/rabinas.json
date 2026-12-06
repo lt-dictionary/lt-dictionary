@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rabìnas",
 	"plain": "rabinas",
+	"stressedForms": [
+		"rabìnas"
+	],
+	"plainForms": [
+		"rabinas",
+		"rabinai",
+		"rabino",
+		"rabinų",
+		"rabinui",
+		"rabinams",
+		"rabiną",
+		"rabinus",
+		"rabinu",
+		"rabinais",
+		"rabine",
+		"rabinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rabìnais",
 					"locative": "rabìnuose",
 					"vocative": "rabìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rabinas",
+					"genitive": "rabino",
+					"dative": "rabinui",
+					"accusative": "rabiną",
+					"instrumental": "rabinu",
+					"locative": "rabine",
+					"vocative": "rabine"
+				},
+				"plural": {
+					"nominative": "rabinai",
+					"genitive": "rabinų",
+					"dative": "rabinams",
+					"accusative": "rabinus",
+					"instrumental": "rabinais",
+					"locative": "rabinuose",
+					"vocative": "rabinai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aukciònas",
 	"plain": "aukcionas",
+	"stressedForms": [
+		"aukciònas"
+	],
+	"plainForms": [
+		"aukcionas",
+		"aukcionai",
+		"aukciono",
+		"aukcionų",
+		"aukcionui",
+		"aukcionams",
+		"aukcioną",
+		"aukcionus",
+		"aukcionu",
+		"aukcionais",
+		"aukcione",
+		"aukcionuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aukciònais",
 					"locative": "aukciònuose",
 					"vocative": "aukciònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aukcionas",
+					"genitive": "aukciono",
+					"dative": "aukcionui",
+					"accusative": "aukcioną",
+					"instrumental": "aukcionu",
+					"locative": "aukcione",
+					"vocative": "aukcione"
+				},
+				"plural": {
+					"nominative": "aukcionai",
+					"genitive": "aukcionų",
+					"dative": "aukcionams",
+					"accusative": "aukcionus",
+					"instrumental": "aukcionais",
+					"locative": "aukcionuose",
+					"vocative": "aukcionai"
 				}
 			}
 		}

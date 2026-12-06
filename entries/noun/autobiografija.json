@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "autobiogrãfija",
 	"plain": "autobiografija",
+	"stressedForms": [
+		"autobiogrãfija"
+	],
+	"plainForms": [
+		"autobiografija",
+		"autobiografijos",
+		"autobiografijų",
+		"autobiografijai",
+		"autobiografijoms",
+		"autobiografiją",
+		"autobiografijas",
+		"autobiografijomis",
+		"autobiografijoje",
+		"autobiografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "autobiogrãfijomis",
 					"locative": "autobiogrãfijose",
 					"vocative": "autobiogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "autobiografija",
+					"genitive": "autobiografijos",
+					"dative": "autobiografijai",
+					"accusative": "autobiografiją",
+					"instrumental": "autobiografija",
+					"locative": "autobiografijoje",
+					"vocative": "autobiografija"
+				},
+				"plural": {
+					"nominative": "autobiografijos",
+					"genitive": "autobiografijų",
+					"dative": "autobiografijoms",
+					"accusative": "autobiografijas",
+					"instrumental": "autobiografijomis",
+					"locative": "autobiografijose",
+					"vocative": "autobiografijos"
 				}
 			}
 		}

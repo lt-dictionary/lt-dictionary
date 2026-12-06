@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kàsti",
 	"plain": "kasti",
+	"stressedForms": [
+		"kàsti"
+	],
+	"plainForms": [
+		"kasti",
+		"kasu",
+		"kasiau",
+		"kasdavau",
+		"kasiu",
+		"kasčiau",
+		"kasi",
+		"kasei",
+		"kasdavai",
+		"kastum",
+		"kastumei",
+		"kasa",
+		"kasė",
+		"kasdavo",
+		"kas",
+		"kastų",
+		"kasame",
+		"kasam",
+		"kasėme",
+		"kasėm",
+		"kasdavome",
+		"kasdavom",
+		"kasime",
+		"kasim",
+		"kastumėme",
+		"kastumėm",
+		"kastume",
+		"kasate",
+		"kasat",
+		"kasėte",
+		"kasėt",
+		"kasdavote",
+		"kasdavot",
+		"kasite",
+		"kasit",
+		"kastumėte",
+		"kastumėt",
+		"kask",
+		"kaski",
+		"kaskime",
+		"kaskim",
+		"kaskite",
+		"kaskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kàsk, kàski",
 					"secondPlural": "kàskite, kàskit",
 					"firstPlural": "kàskime, kàskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kasu",
+					"secondSingular": "kasi",
+					"thirdSingular": "kasa",
+					"firstPlural": "kasame, kasam",
+					"secondPlural": "kasate, kasat",
+					"thirdPlural": "kasa"
+				},
+				"past": {
+					"firstSingular": "kasiau",
+					"secondSingular": "kasei",
+					"thirdSingular": "kasė",
+					"firstPlural": "kasėme, kasėm",
+					"secondPlural": "kasėte, kasėt",
+					"thirdPlural": "kasė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kasdavau",
+					"secondSingular": "kasdavai",
+					"thirdSingular": "kasdavo",
+					"firstPlural": "kasdavome, kasdavom",
+					"secondPlural": "kasdavote, kasdavot",
+					"thirdPlural": "kasdavo"
+				},
+				"future": {
+					"firstSingular": "kasiu",
+					"secondSingular": "kasi",
+					"thirdSingular": "kas",
+					"firstPlural": "kasime, kasim",
+					"secondPlural": "kasite, kasit",
+					"thirdPlural": "kas"
+				},
+				"conditional": {
+					"firstSingular": "kasčiau",
+					"secondSingular": "kastum, kastumei",
+					"thirdSingular": "kastų",
+					"firstPlural": "kastumėme, kastumėm, kastume",
+					"secondPlural": "kastumėte, kastumėt",
+					"thirdPlural": "kastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kask, kaski",
+					"secondPlural": "kaskite, kaskit",
+					"firstPlural": "kaskime, kaskim"
 				}
 			}
 		}

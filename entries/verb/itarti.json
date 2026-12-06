@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įtar̃ti",
 	"plain": "įtarti",
+	"stressedForms": [
+		"įtar̃ti"
+	],
+	"plainForms": [
+		"įtarti",
+		"įtariu",
+		"įtariau",
+		"įtardavau",
+		"įtarsiu",
+		"įtarčiau",
+		"įtari",
+		"įtarei",
+		"įtardavai",
+		"įtarsi",
+		"įtartum",
+		"įtartumei",
+		"įtaria",
+		"įtarė",
+		"įtardavo",
+		"įtars",
+		"įtartų",
+		"įtariame",
+		"įtariam",
+		"įtarėme",
+		"įtarėm",
+		"įtardavome",
+		"įtardavom",
+		"įtarsime",
+		"įtarsim",
+		"įtartumėme",
+		"įtartumėm",
+		"įtartume",
+		"įtariate",
+		"įtariat",
+		"įtarėte",
+		"įtarėt",
+		"įtardavote",
+		"įtardavot",
+		"įtarsite",
+		"įtarsit",
+		"įtartumėte",
+		"įtartumėt",
+		"įtark",
+		"įtarki",
+		"įtarkime",
+		"įtarkim",
+		"įtarkite",
+		"įtarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įtar̃k, įtar̃ki",
 					"secondPlural": "įtar̃kite, įtar̃kit",
 					"firstPlural": "įtar̃kime, įtar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įtariu",
+					"secondSingular": "įtari",
+					"thirdSingular": "įtaria",
+					"firstPlural": "įtariame, įtariam",
+					"secondPlural": "įtariate, įtariat",
+					"thirdPlural": "įtaria"
+				},
+				"past": {
+					"firstSingular": "įtariau",
+					"secondSingular": "įtarei",
+					"thirdSingular": "įtarė",
+					"firstPlural": "įtarėme, įtarėm",
+					"secondPlural": "įtarėte, įtarėt",
+					"thirdPlural": "įtarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įtardavau",
+					"secondSingular": "įtardavai",
+					"thirdSingular": "įtardavo",
+					"firstPlural": "įtardavome, įtardavom",
+					"secondPlural": "įtardavote, įtardavot",
+					"thirdPlural": "įtardavo"
+				},
+				"future": {
+					"firstSingular": "įtarsiu",
+					"secondSingular": "įtarsi",
+					"thirdSingular": "įtars",
+					"firstPlural": "įtarsime, įtarsim",
+					"secondPlural": "įtarsite, įtarsit",
+					"thirdPlural": "įtars"
+				},
+				"conditional": {
+					"firstSingular": "įtarčiau",
+					"secondSingular": "įtartum, įtartumei",
+					"thirdSingular": "įtartų",
+					"firstPlural": "įtartumėme, įtartumėm, įtartume",
+					"secondPlural": "įtartumėte, įtartumėt",
+					"thirdPlural": "įtartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įtark, įtarki",
+					"secondPlural": "įtarkite, įtarkit",
+					"firstPlural": "įtarkime, įtarkim"
 				}
 			}
 		}

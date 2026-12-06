@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "imlùs",
 	"plain": "imlus",
+	"stressedForms": [
+		"imlùs"
+	],
+	"plainForms": [
+		"imlus",
+		"imlūs",
+		"imli",
+		"imlios",
+		"imlaus",
+		"imlių",
+		"imliam",
+		"imliems",
+		"imliai",
+		"imlioms",
+		"imlų",
+		"imlius",
+		"imlią",
+		"imlias",
+		"imliu",
+		"imliais",
+		"imlia",
+		"imliomis",
+		"imliame",
+		"imliuose",
+		"imlioje",
+		"imliose",
+		"imlusis",
+		"imlieji",
+		"imlioji",
+		"imliosios",
+		"imliojo",
+		"imliųjų",
+		"imliajam",
+		"imliesiems",
+		"imliajai",
+		"imliosioms",
+		"imlųjį",
+		"imliuosius",
+		"imliąją",
+		"imliąsias",
+		"imliuoju",
+		"imliaisiais",
+		"imliąja",
+		"imliosiomis",
+		"imliajame",
+		"imliuosiuose",
+		"imliojoje",
+		"imliosiose",
+		"imlesnis",
+		"imlesni",
+		"imlesnė",
+		"imlesnės",
+		"imlesnio",
+		"imlesnių",
+		"imlesniam",
+		"imlesniems",
+		"imlesnei",
+		"imlesnėms",
+		"imlesnį",
+		"imlesnius",
+		"imlesnę",
+		"imlesnes",
+		"imlesniu",
+		"imlesniais",
+		"imlesne",
+		"imlesnėmis",
+		"imlesniame",
+		"imlesniuose",
+		"imlesnėje",
+		"imlesnėse",
+		"imliausias",
+		"imliausi",
+		"imliausia",
+		"imliausios",
+		"imliausio",
+		"imliausių",
+		"imliausiam",
+		"imliausiems",
+		"imliausiai",
+		"imliausioms",
+		"imliausią",
+		"imliausius",
+		"imliausiu",
+		"imliausiais",
+		"imliausiomis",
+		"imliausiame",
+		"imliausiuose",
+		"imliausioje",
+		"imliausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "imliáusiomis",
 					"locative": "imliáusiose",
 					"vocative": "imliáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "imlus",
+					"genitive": "imlaus",
+					"dative": "imliam",
+					"accusative": "imlų",
+					"instrumental": "imliu",
+					"locative": "imliame",
+					"vocative": "imlus"
+				},
+				"masculine.plural": {
+					"nominative": "imlūs",
+					"genitive": "imlių",
+					"dative": "imliems",
+					"accusative": "imlius",
+					"instrumental": "imliais",
+					"locative": "imliuose",
+					"vocative": "imlūs"
+				},
+				"feminine.singular": {
+					"nominative": "imli",
+					"genitive": "imlios",
+					"dative": "imliai",
+					"accusative": "imlią",
+					"instrumental": "imlia",
+					"locative": "imlioje",
+					"vocative": "imli"
+				},
+				"feminine.plural": {
+					"nominative": "imlios",
+					"genitive": "imlių",
+					"dative": "imlioms",
+					"accusative": "imlias",
+					"instrumental": "imliomis",
+					"locative": "imliose",
+					"vocative": "imlios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "imlusis",
+					"genitive": "imliojo",
+					"dative": "imliajam",
+					"accusative": "imlųjį",
+					"instrumental": "imliuoju",
+					"locative": "imliajame",
+					"vocative": "imlusis"
+				},
+				"masculine.plural": {
+					"nominative": "imlieji",
+					"genitive": "imliųjų",
+					"dative": "imliesiems",
+					"accusative": "imliuosius",
+					"instrumental": "imliaisiais",
+					"locative": "imliuosiuose",
+					"vocative": "imlieji"
+				},
+				"feminine.singular": {
+					"nominative": "imlioji",
+					"genitive": "imliosios",
+					"dative": "imliajai",
+					"accusative": "imliąją",
+					"instrumental": "imliąja",
+					"locative": "imliojoje",
+					"vocative": "imlioji"
+				},
+				"feminine.plural": {
+					"nominative": "imliosios",
+					"genitive": "imliųjų",
+					"dative": "imliosioms",
+					"accusative": "imliąsias",
+					"instrumental": "imliosiomis",
+					"locative": "imliosiose",
+					"vocative": "imliosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "imlesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "imlesnis",
+					"genitive": "imlesnio",
+					"dative": "imlesniam",
+					"accusative": "imlesnį",
+					"instrumental": "imlesniu",
+					"locative": "imlesniame",
+					"vocative": "imlesnis"
+				},
+				"masculine.plural": {
+					"nominative": "imlesni",
+					"genitive": "imlesnių",
+					"dative": "imlesniems",
+					"accusative": "imlesnius",
+					"instrumental": "imlesniais",
+					"locative": "imlesniuose",
+					"vocative": "imlesni"
+				},
+				"feminine.singular": {
+					"nominative": "imlesnė",
+					"genitive": "imlesnės",
+					"dative": "imlesnei",
+					"accusative": "imlesnę",
+					"instrumental": "imlesne",
+					"locative": "imlesnėje",
+					"vocative": "imlesnė"
+				},
+				"feminine.plural": {
+					"nominative": "imlesnės",
+					"genitive": "imlesnių",
+					"dative": "imlesnėms",
+					"accusative": "imlesnes",
+					"instrumental": "imlesnėmis",
+					"locative": "imlesnėse",
+					"vocative": "imlesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "imliausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "imliausias",
+					"genitive": "imliausio",
+					"dative": "imliausiam",
+					"accusative": "imliausią",
+					"instrumental": "imliausiu",
+					"locative": "imliausiame",
+					"vocative": "imliausias"
+				},
+				"masculine.plural": {
+					"nominative": "imliausi",
+					"genitive": "imliausių",
+					"dative": "imliausiems",
+					"accusative": "imliausius",
+					"instrumental": "imliausiais",
+					"locative": "imliausiuose",
+					"vocative": "imliausi"
+				},
+				"feminine.singular": {
+					"nominative": "imliausia",
+					"genitive": "imliausios",
+					"dative": "imliausiai",
+					"accusative": "imliausią",
+					"instrumental": "imliausia",
+					"locative": "imliausioje",
+					"vocative": "imliausia"
+				},
+				"feminine.plural": {
+					"nominative": "imliausios",
+					"genitive": "imliausių",
+					"dative": "imliausioms",
+					"accusative": "imliausias",
+					"instrumental": "imliausiomis",
+					"locative": "imliausiose",
+					"vocative": "imliausios"
 				}
 			}
 		}

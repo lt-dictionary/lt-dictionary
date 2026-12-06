@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "veikà",
 	"plain": "veika",
+	"stressedForms": [
+		"veikà"
+	],
+	"plainForms": [
+		"veika",
+		"veikos",
+		"veikų",
+		"veikai",
+		"veikoms",
+		"veiką",
+		"veikas",
+		"veikomis",
+		"veikoje",
+		"veikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "veikomìs",
 					"locative": "veikosè",
 					"vocative": "veĩkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veika",
+					"genitive": "veikos",
+					"dative": "veikai",
+					"accusative": "veiką",
+					"instrumental": "veika",
+					"locative": "veikoje",
+					"vocative": "veika"
+				},
+				"plural": {
+					"nominative": "veikos",
+					"genitive": "veikų",
+					"dative": "veikoms",
+					"accusative": "veikas",
+					"instrumental": "veikomis",
+					"locative": "veikose",
+					"vocative": "veikos"
 				}
 			}
 		}

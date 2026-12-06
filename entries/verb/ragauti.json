@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ragáuti",
 	"plain": "ragauti",
+	"stressedForms": [
+		"ragáuti"
+	],
+	"plainForms": [
+		"ragauti",
+		"ragauju",
+		"ragavau",
+		"ragaudavau",
+		"ragausiu",
+		"ragaučiau",
+		"ragauji",
+		"ragavai",
+		"ragaudavai",
+		"ragausi",
+		"ragautum",
+		"ragautumei",
+		"ragauja",
+		"ragavo",
+		"ragaudavo",
+		"ragaus",
+		"ragautų",
+		"ragaujame",
+		"ragaujam",
+		"ragavome",
+		"ragavom",
+		"ragaudavome",
+		"ragaudavom",
+		"ragausime",
+		"ragausim",
+		"ragautumėme",
+		"ragautumėm",
+		"ragautume",
+		"ragaujate",
+		"ragaujat",
+		"ragavote",
+		"ragavot",
+		"ragaudavote",
+		"ragaudavot",
+		"ragausite",
+		"ragausit",
+		"ragautumėte",
+		"ragautumėt",
+		"ragauk",
+		"ragauki",
+		"ragaukime",
+		"ragaukim",
+		"ragaukite",
+		"ragaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ragáuk, ragáuki",
 					"secondPlural": "ragáukite, ragáukit",
 					"firstPlural": "ragáukime, ragáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ragauju",
+					"secondSingular": "ragauji",
+					"thirdSingular": "ragauja",
+					"firstPlural": "ragaujame, ragaujam",
+					"secondPlural": "ragaujate, ragaujat",
+					"thirdPlural": "ragauja"
+				},
+				"past": {
+					"firstSingular": "ragavau",
+					"secondSingular": "ragavai",
+					"thirdSingular": "ragavo",
+					"firstPlural": "ragavome, ragavom",
+					"secondPlural": "ragavote, ragavot",
+					"thirdPlural": "ragavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ragaudavau",
+					"secondSingular": "ragaudavai",
+					"thirdSingular": "ragaudavo",
+					"firstPlural": "ragaudavome, ragaudavom",
+					"secondPlural": "ragaudavote, ragaudavot",
+					"thirdPlural": "ragaudavo"
+				},
+				"future": {
+					"firstSingular": "ragausiu",
+					"secondSingular": "ragausi",
+					"thirdSingular": "ragaus",
+					"firstPlural": "ragausime, ragausim",
+					"secondPlural": "ragausite, ragausit",
+					"thirdPlural": "ragaus"
+				},
+				"conditional": {
+					"firstSingular": "ragaučiau",
+					"secondSingular": "ragautum, ragautumei",
+					"thirdSingular": "ragautų",
+					"firstPlural": "ragautumėme, ragautumėm, ragautume",
+					"secondPlural": "ragautumėte, ragautumėt",
+					"thirdPlural": "ragautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ragauk, ragauki",
+					"secondPlural": "ragaukite, ragaukit",
+					"firstPlural": "ragaukime, ragaukim"
 				}
 			}
 		}

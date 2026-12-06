@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "profesionãlas",
 	"plain": "profesionalas",
+	"stressedForms": [
+		"profesionãlas"
+	],
+	"plainForms": [
+		"profesionalas",
+		"profesionalai",
+		"profesionalo",
+		"profesionalų",
+		"profesionalui",
+		"profesionalams",
+		"profesionalą",
+		"profesionalus",
+		"profesionalu",
+		"profesionalais",
+		"profesionale",
+		"profesionaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "profesionãlais",
 					"locative": "profesionãluose",
 					"vocative": "profesionãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "profesionalas",
+					"genitive": "profesionalo",
+					"dative": "profesionalui",
+					"accusative": "profesionalą",
+					"instrumental": "profesionalu",
+					"locative": "profesionale",
+					"vocative": "profesionale"
+				},
+				"plural": {
+					"nominative": "profesionalai",
+					"genitive": "profesionalų",
+					"dative": "profesionalams",
+					"accusative": "profesionalus",
+					"instrumental": "profesionalais",
+					"locative": "profesionaluose",
+					"vocative": "profesionalai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pakètas",
 	"plain": "paketas",
+	"stressedForms": [
+		"pakètas"
+	],
+	"plainForms": [
+		"paketas",
+		"paketai",
+		"paketo",
+		"paketų",
+		"paketui",
+		"paketams",
+		"paketą",
+		"paketus",
+		"paketu",
+		"paketais",
+		"pakete",
+		"paketuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pakètais",
 					"locative": "pakètuose",
 					"vocative": "pakètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paketas",
+					"genitive": "paketo",
+					"dative": "paketui",
+					"accusative": "paketą",
+					"instrumental": "paketu",
+					"locative": "pakete",
+					"vocative": "pakete"
+				},
+				"plural": {
+					"nominative": "paketai",
+					"genitive": "paketų",
+					"dative": "paketams",
+					"accusative": "paketus",
+					"instrumental": "paketais",
+					"locative": "paketuose",
+					"vocative": "paketai"
 				}
 			}
 		}

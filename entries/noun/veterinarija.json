@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "veterinãrija",
 	"plain": "veterinarija",
+	"stressedForms": [
+		"veterinãrija"
+	],
+	"plainForms": [
+		"veterinarija",
+		"veterinarijos",
+		"veterinarijų",
+		"veterinarijai",
+		"veterinarijoms",
+		"veterinariją",
+		"veterinarijas",
+		"veterinarijomis",
+		"veterinarijoje",
+		"veterinarijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "veterinãrijomis",
 					"locative": "veterinãrijose",
 					"vocative": "veterinãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veterinarija",
+					"genitive": "veterinarijos",
+					"dative": "veterinarijai",
+					"accusative": "veterinariją",
+					"instrumental": "veterinarija",
+					"locative": "veterinarijoje",
+					"vocative": "veterinarija"
+				},
+				"plural": {
+					"nominative": "veterinarijos",
+					"genitive": "veterinarijų",
+					"dative": "veterinarijoms",
+					"accusative": "veterinarijas",
+					"instrumental": "veterinarijomis",
+					"locative": "veterinarijose",
+					"vocative": "veterinarijos"
 				}
 			}
 		}

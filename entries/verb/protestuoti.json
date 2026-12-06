@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "protestúoti",
 	"plain": "protestuoti",
+	"stressedForms": [
+		"protestúoti"
+	],
+	"plainForms": [
+		"protestuoti",
+		"protestuoju",
+		"protestavau",
+		"protestuodavau",
+		"protestuosiu",
+		"protestuočiau",
+		"protestuoji",
+		"protestavai",
+		"protestuodavai",
+		"protestuosi",
+		"protestuotum",
+		"protestuotumei",
+		"protestuoja",
+		"protestavo",
+		"protestuodavo",
+		"protestuos",
+		"protestuotų",
+		"protestuojame",
+		"protestuojam",
+		"protestavome",
+		"protestavom",
+		"protestuodavome",
+		"protestuodavom",
+		"protestuosime",
+		"protestuosim",
+		"protestuotumėme",
+		"protestuotumėm",
+		"protestuotume",
+		"protestuojate",
+		"protestuojat",
+		"protestavote",
+		"protestavot",
+		"protestuodavote",
+		"protestuodavot",
+		"protestuosite",
+		"protestuosit",
+		"protestuotumėte",
+		"protestuotumėt",
+		"protestuok",
+		"protestuoki",
+		"protestuokime",
+		"protestuokim",
+		"protestuokite",
+		"protestuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "protestúok, protestúoki",
 					"secondPlural": "protestúokite, protestúokit",
 					"firstPlural": "protestúokime, protestúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "protestuoju",
+					"secondSingular": "protestuoji",
+					"thirdSingular": "protestuoja",
+					"firstPlural": "protestuojame, protestuojam",
+					"secondPlural": "protestuojate, protestuojat",
+					"thirdPlural": "protestuoja"
+				},
+				"past": {
+					"firstSingular": "protestavau",
+					"secondSingular": "protestavai",
+					"thirdSingular": "protestavo",
+					"firstPlural": "protestavome, protestavom",
+					"secondPlural": "protestavote, protestavot",
+					"thirdPlural": "protestavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "protestuodavau",
+					"secondSingular": "protestuodavai",
+					"thirdSingular": "protestuodavo",
+					"firstPlural": "protestuodavome, protestuodavom",
+					"secondPlural": "protestuodavote, protestuodavot",
+					"thirdPlural": "protestuodavo"
+				},
+				"future": {
+					"firstSingular": "protestuosiu",
+					"secondSingular": "protestuosi",
+					"thirdSingular": "protestuos",
+					"firstPlural": "protestuosime, protestuosim",
+					"secondPlural": "protestuosite, protestuosit",
+					"thirdPlural": "protestuos"
+				},
+				"conditional": {
+					"firstSingular": "protestuočiau",
+					"secondSingular": "protestuotum, protestuotumei",
+					"thirdSingular": "protestuotų",
+					"firstPlural": "protestuotumėme, protestuotumėm, protestuotume",
+					"secondPlural": "protestuotumėte, protestuotumėt",
+					"thirdPlural": "protestuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "protestuok, protestuoki",
+					"secondPlural": "protestuokite, protestuokit",
+					"firstPlural": "protestuokime, protestuokim"
 				}
 			}
 		}

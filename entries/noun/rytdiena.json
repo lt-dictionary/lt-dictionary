@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rýtdiena",
 	"plain": "rytdiena",
+	"stressedForms": [
+		"rýtdiena"
+	],
+	"plainForms": [
+		"rytdiena",
+		"rytdienos",
+		"rytdienų",
+		"rytdienai",
+		"rytdienoms",
+		"rytdieną",
+		"rytdienas",
+		"rytdienomis",
+		"rytdienoje",
+		"rytdienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rýtdienomis",
 					"locative": "rýtdienose",
 					"vocative": "rýtdienos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rytdiena",
+					"genitive": "rytdienos",
+					"dative": "rytdienai",
+					"accusative": "rytdieną",
+					"instrumental": "rytdiena",
+					"locative": "rytdienoje",
+					"vocative": "rytdiena"
+				},
+				"plural": {
+					"nominative": "rytdienos",
+					"genitive": "rytdienų",
+					"dative": "rytdienoms",
+					"accusative": "rytdienas",
+					"instrumental": "rytdienomis",
+					"locative": "rytdienose",
+					"vocative": "rytdienos"
 				}
 			}
 		}

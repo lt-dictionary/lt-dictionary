@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prodùktas",
 	"plain": "produktas",
+	"stressedForms": [
+		"prodùktas"
+	],
+	"plainForms": [
+		"produktas",
+		"produktai",
+		"produkto",
+		"produktų",
+		"produktui",
+		"produktams",
+		"produktą",
+		"produktus",
+		"produktu",
+		"produktais",
+		"produkte",
+		"produktuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prodùktais",
 					"locative": "prodùktuose",
 					"vocative": "prodùktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "produktas",
+					"genitive": "produkto",
+					"dative": "produktui",
+					"accusative": "produktą",
+					"instrumental": "produktu",
+					"locative": "produkte",
+					"vocative": "produkte"
+				},
+				"plural": {
+					"nominative": "produktai",
+					"genitive": "produktų",
+					"dative": "produktams",
+					"accusative": "produktus",
+					"instrumental": "produktais",
+					"locative": "produktuose",
+					"vocative": "produktai"
 				}
 			}
 		}

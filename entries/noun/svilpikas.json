@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "švilpìkas",
 	"plain": "švilpikas",
+	"stressedForms": [
+		"švilpìkas"
+	],
+	"plainForms": [
+		"švilpikas",
+		"švilpikai",
+		"švilpiko",
+		"švilpikų",
+		"švilpikui",
+		"švilpikams",
+		"švilpiką",
+		"švilpikus",
+		"švilpiku",
+		"švilpikais",
+		"švilpike",
+		"švilpikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "švilpìkais",
 					"locative": "švilpìkuose",
 					"vocative": "švilpìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "švilpikas",
+					"genitive": "švilpiko",
+					"dative": "švilpikui",
+					"accusative": "švilpiką",
+					"instrumental": "švilpiku",
+					"locative": "švilpike",
+					"vocative": "švilpike"
+				},
+				"plural": {
+					"nominative": "švilpikai",
+					"genitive": "švilpikų",
+					"dative": "švilpikams",
+					"accusative": "švilpikus",
+					"instrumental": "švilpikais",
+					"locative": "švilpikuose",
+					"vocative": "švilpikai"
 				}
 			}
 		}

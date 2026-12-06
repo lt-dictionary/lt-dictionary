@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kinkãnas",
 	"plain": "kinkanas",
+	"stressedForms": [
+		"kinkãnas"
+	],
+	"plainForms": [
+		"kinkanas",
+		"kinkanai",
+		"kinkano",
+		"kinkanų",
+		"kinkanui",
+		"kinkanams",
+		"kinkaną",
+		"kinkanus",
+		"kinkanu",
+		"kinkanais",
+		"kinkane",
+		"kinkanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kinkãnais",
 					"locative": "kinkãnuose",
 					"vocative": "kinkãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kinkanas",
+					"genitive": "kinkano",
+					"dative": "kinkanui",
+					"accusative": "kinkaną",
+					"instrumental": "kinkanu",
+					"locative": "kinkane",
+					"vocative": "kinkane"
+				},
+				"plural": {
+					"nominative": "kinkanai",
+					"genitive": "kinkanų",
+					"dative": "kinkanams",
+					"accusative": "kinkanus",
+					"instrumental": "kinkanais",
+					"locative": "kinkanuose",
+					"vocative": "kinkanai"
 				}
 			}
 		}

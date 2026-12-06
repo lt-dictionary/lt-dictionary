@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "guñdyti",
 	"plain": "gundyti",
+	"stressedForms": [
+		"guñdyti"
+	],
+	"plainForms": [
+		"gundyti",
+		"gundau",
+		"gundžiau",
+		"gundydavau",
+		"gundysiu",
+		"gundyčiau",
+		"gundai",
+		"gundei",
+		"gundydavai",
+		"gundysi",
+		"gundytum",
+		"gundytumei",
+		"gundo",
+		"gundė",
+		"gundydavo",
+		"gundys",
+		"gundytų",
+		"gundome",
+		"gundom",
+		"gundėme",
+		"gundėm",
+		"gundydavome",
+		"gundydavom",
+		"gundysime",
+		"gundysim",
+		"gundytumėme",
+		"gundytumėm",
+		"gundytume",
+		"gundote",
+		"gundot",
+		"gundėte",
+		"gundėt",
+		"gundydavote",
+		"gundydavot",
+		"gundysite",
+		"gundysit",
+		"gundytumėte",
+		"gundytumėt",
+		"gundyk",
+		"gundyki",
+		"gundykime",
+		"gundykim",
+		"gundykite",
+		"gundykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "guñdyk, guñdyki",
 					"secondPlural": "guñdykite, guñdykit",
 					"firstPlural": "guñdykime, guñdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gundau",
+					"secondSingular": "gundai",
+					"thirdSingular": "gundo",
+					"firstPlural": "gundome, gundom",
+					"secondPlural": "gundote, gundot",
+					"thirdPlural": "gundo"
+				},
+				"past": {
+					"firstSingular": "gundžiau",
+					"secondSingular": "gundei",
+					"thirdSingular": "gundė",
+					"firstPlural": "gundėme, gundėm",
+					"secondPlural": "gundėte, gundėt",
+					"thirdPlural": "gundė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gundydavau",
+					"secondSingular": "gundydavai",
+					"thirdSingular": "gundydavo",
+					"firstPlural": "gundydavome, gundydavom",
+					"secondPlural": "gundydavote, gundydavot",
+					"thirdPlural": "gundydavo"
+				},
+				"future": {
+					"firstSingular": "gundysiu",
+					"secondSingular": "gundysi",
+					"thirdSingular": "gundys",
+					"firstPlural": "gundysime, gundysim",
+					"secondPlural": "gundysite, gundysit",
+					"thirdPlural": "gundys"
+				},
+				"conditional": {
+					"firstSingular": "gundyčiau",
+					"secondSingular": "gundytum, gundytumei",
+					"thirdSingular": "gundytų",
+					"firstPlural": "gundytumėme, gundytumėm, gundytume",
+					"secondPlural": "gundytumėte, gundytumėt",
+					"thirdPlural": "gundytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gundyk, gundyki",
+					"secondPlural": "gundykite, gundykit",
+					"firstPlural": "gundykime, gundykim"
 				}
 			}
 		}

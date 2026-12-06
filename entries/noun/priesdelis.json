@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "príešdėlis",
 	"plain": "priešdėlis",
+	"stressedForms": [
+		"príešdėlis"
+	],
+	"plainForms": [
+		"priešdėlis",
+		"priešdėliai",
+		"priešdėlio",
+		"priešdėlių",
+		"priešdėliui",
+		"priešdėliams",
+		"priešdėlį",
+		"priešdėlius",
+		"priešdėliu",
+		"priešdėliais",
+		"priešdėlyje",
+		"priešdėliuose",
+		"priešdėli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "príešdėliais",
 					"locative": "príešdėliuose",
 					"vocative": "príešdėliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priešdėlis",
+					"genitive": "priešdėlio",
+					"dative": "priešdėliui",
+					"accusative": "priešdėlį",
+					"instrumental": "priešdėliu",
+					"locative": "priešdėlyje",
+					"vocative": "priešdėli"
+				},
+				"plural": {
+					"nominative": "priešdėliai",
+					"genitive": "priešdėlių",
+					"dative": "priešdėliams",
+					"accusative": "priešdėlius",
+					"instrumental": "priešdėliais",
+					"locative": "priešdėliuose",
+					"vocative": "priešdėliai"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "administrãtorius",
 	"plain": "administratorius",
+	"stressedForms": [
+		"administrãtorius"
+	],
+	"plainForms": [
+		"administratorius",
+		"administratoriai",
+		"administratoriaus",
+		"administratorių",
+		"administratoriui",
+		"administratoriams",
+		"administratoriumi",
+		"administratoriais",
+		"administratoriuje",
+		"administratoriuose",
+		"administratoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "administrãtoriais",
 					"locative": "administrãtoriuose",
 					"vocative": "administrãtoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "administratorius",
+					"genitive": "administratoriaus",
+					"dative": "administratoriui",
+					"accusative": "administratorių",
+					"instrumental": "administratoriumi",
+					"locative": "administratoriuje",
+					"vocative": "administratoriau"
+				},
+				"plural": {
+					"nominative": "administratoriai",
+					"genitive": "administratorių",
+					"dative": "administratoriams",
+					"accusative": "administratorius",
+					"instrumental": "administratoriais",
+					"locative": "administratoriuose",
+					"vocative": "administratoriai"
 				}
 			}
 		}

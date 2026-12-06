@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fjòrdas",
 	"plain": "fjordas",
+	"stressedForms": [
+		"fjòrdas"
+	],
+	"plainForms": [
+		"fjordas",
+		"fjordai",
+		"fjordo",
+		"fjordų",
+		"fjordui",
+		"fjordams",
+		"fjordą",
+		"fjordus",
+		"fjordu",
+		"fjordais",
+		"fjorde",
+		"fjorduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fjòrdais",
 					"locative": "fjòrduose",
 					"vocative": "fjòrdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fjordas",
+					"genitive": "fjordo",
+					"dative": "fjordui",
+					"accusative": "fjordą",
+					"instrumental": "fjordu",
+					"locative": "fjorde",
+					"vocative": "fjorde"
+				},
+				"plural": {
+					"nominative": "fjordai",
+					"genitive": "fjordų",
+					"dative": "fjordams",
+					"accusative": "fjordus",
+					"instrumental": "fjordais",
+					"locative": "fjorduose",
+					"vocative": "fjordai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lýti",
 	"plain": "lyti",
+	"stressedForms": [
+		"lýti"
+	],
+	"plainForms": [
+		"lyti",
+		"lyju",
+		"lijau",
+		"lydavau",
+		"lysiu",
+		"lyčiau",
+		"lyji",
+		"lijai",
+		"lydavai",
+		"lysi",
+		"lytum",
+		"lytumei",
+		"lyja",
+		"lijo",
+		"lydavo",
+		"lys",
+		"lytų",
+		"lyjame",
+		"lyjam",
+		"lijome",
+		"lijom",
+		"lydavome",
+		"lydavom",
+		"lysime",
+		"lysim",
+		"lytumėme",
+		"lytumėm",
+		"lytume",
+		"lyjate",
+		"lyjat",
+		"lijote",
+		"lijot",
+		"lydavote",
+		"lydavot",
+		"lysite",
+		"lysit",
+		"lytumėte",
+		"lytumėt",
+		"lyk",
+		"lyki",
+		"lykime",
+		"lykim",
+		"lykite",
+		"lykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lýk, lýki",
 					"secondPlural": "lýkite, lýkit",
 					"firstPlural": "lýkime, lýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lyju",
+					"secondSingular": "lyji",
+					"thirdSingular": "lyja",
+					"firstPlural": "lyjame, lyjam",
+					"secondPlural": "lyjate, lyjat",
+					"thirdPlural": "lyja"
+				},
+				"past": {
+					"firstSingular": "lijau",
+					"secondSingular": "lijai",
+					"thirdSingular": "lijo",
+					"firstPlural": "lijome, lijom",
+					"secondPlural": "lijote, lijot",
+					"thirdPlural": "lijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lydavau",
+					"secondSingular": "lydavai",
+					"thirdSingular": "lydavo",
+					"firstPlural": "lydavome, lydavom",
+					"secondPlural": "lydavote, lydavot",
+					"thirdPlural": "lydavo"
+				},
+				"future": {
+					"firstSingular": "lysiu",
+					"secondSingular": "lysi",
+					"thirdSingular": "lys",
+					"firstPlural": "lysime, lysim",
+					"secondPlural": "lysite, lysit",
+					"thirdPlural": "lys"
+				},
+				"conditional": {
+					"firstSingular": "lyčiau",
+					"secondSingular": "lytum, lytumei",
+					"thirdSingular": "lytų",
+					"firstPlural": "lytumėme, lytumėm, lytume",
+					"secondPlural": "lytumėte, lytumėt",
+					"thirdPlural": "lytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lyk, lyki",
+					"secondPlural": "lykite, lykit",
+					"firstPlural": "lykime, lykim"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "minùtė",
 	"plain": "minutė",
+	"stressedForms": [
+		"minùtė"
+	],
+	"plainForms": [
+		"minutė",
+		"minutės",
+		"minučių",
+		"minutei",
+		"minutėms",
+		"minutę",
+		"minutes",
+		"minute",
+		"minutėmis",
+		"minutėje",
+		"minutėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "minùtėmis",
 					"locative": "minùtėse",
 					"vocative": "minùtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "minutė",
+					"genitive": "minutės",
+					"dative": "minutei",
+					"accusative": "minutę",
+					"instrumental": "minute",
+					"locative": "minutėje",
+					"vocative": "minute"
+				},
+				"plural": {
+					"nominative": "minutės",
+					"genitive": "minučių",
+					"dative": "minutėms",
+					"accusative": "minutes",
+					"instrumental": "minutėmis",
+					"locative": "minutėse",
+					"vocative": "minutės"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lìtas",
 	"plain": "litas",
+	"stressedForms": [
+		"lìtas"
+	],
+	"plainForms": [
+		"litas",
+		"litai",
+		"lito",
+		"litų",
+		"litui",
+		"litams",
+		"litą",
+		"litus",
+		"litu",
+		"litais",
+		"lite",
+		"lituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lìtais",
 					"locative": "lìtuose",
 					"vocative": "lìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "litas",
+					"genitive": "lito",
+					"dative": "litui",
+					"accusative": "litą",
+					"instrumental": "litu",
+					"locative": "lite",
+					"vocative": "lite"
+				},
+				"plural": {
+					"nominative": "litai",
+					"genitive": "litų",
+					"dative": "litams",
+					"accusative": "litus",
+					"instrumental": "litais",
+					"locative": "lituose",
+					"vocative": "litai"
 				}
 			}
 		}

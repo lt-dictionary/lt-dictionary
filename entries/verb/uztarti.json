@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užtar̃ti",
 	"plain": "užtarti",
+	"stressedForms": [
+		"užtar̃ti"
+	],
+	"plainForms": [
+		"užtarti",
+		"užtariu",
+		"užtariau",
+		"užtardavau",
+		"užtarsiu",
+		"užtarčiau",
+		"užtari",
+		"užtarei",
+		"užtardavai",
+		"užtarsi",
+		"užtartum",
+		"užtartumei",
+		"užtaria",
+		"užtarė",
+		"užtardavo",
+		"užtars",
+		"užtartų",
+		"užtariame",
+		"užtariam",
+		"užtarėme",
+		"užtarėm",
+		"užtardavome",
+		"užtardavom",
+		"užtarsime",
+		"užtarsim",
+		"užtartumėme",
+		"užtartumėm",
+		"užtartume",
+		"užtariate",
+		"užtariat",
+		"užtarėte",
+		"užtarėt",
+		"užtardavote",
+		"užtardavot",
+		"užtarsite",
+		"užtarsit",
+		"užtartumėte",
+		"užtartumėt",
+		"užtark",
+		"užtarki",
+		"užtarkime",
+		"užtarkim",
+		"užtarkite",
+		"užtarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užtar̃k, užtar̃ki",
 					"secondPlural": "užtar̃kite, užtar̃kit",
 					"firstPlural": "užtar̃kime, užtar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užtariu",
+					"secondSingular": "užtari",
+					"thirdSingular": "užtaria",
+					"firstPlural": "užtariame, užtariam",
+					"secondPlural": "užtariate, užtariat",
+					"thirdPlural": "užtaria"
+				},
+				"past": {
+					"firstSingular": "užtariau",
+					"secondSingular": "užtarei",
+					"thirdSingular": "užtarė",
+					"firstPlural": "užtarėme, užtarėm",
+					"secondPlural": "užtarėte, užtarėt",
+					"thirdPlural": "užtarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užtardavau",
+					"secondSingular": "užtardavai",
+					"thirdSingular": "užtardavo",
+					"firstPlural": "užtardavome, užtardavom",
+					"secondPlural": "užtardavote, užtardavot",
+					"thirdPlural": "užtardavo"
+				},
+				"future": {
+					"firstSingular": "užtarsiu",
+					"secondSingular": "užtarsi",
+					"thirdSingular": "užtars",
+					"firstPlural": "užtarsime, užtarsim",
+					"secondPlural": "užtarsite, užtarsit",
+					"thirdPlural": "užtars"
+				},
+				"conditional": {
+					"firstSingular": "užtarčiau",
+					"secondSingular": "užtartum, užtartumei",
+					"thirdSingular": "užtartų",
+					"firstPlural": "užtartumėme, užtartumėm, užtartume",
+					"secondPlural": "užtartumėte, užtartumėt",
+					"thirdPlural": "užtartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užtark, užtarki",
+					"secondPlural": "užtarkite, užtarkit",
+					"firstPlural": "užtarkime, užtarkim"
 				}
 			}
 		}

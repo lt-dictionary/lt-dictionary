@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vỹkdytojas",
 	"plain": "vykdytojas",
+	"stressedForms": [
+		"vỹkdytojas"
+	],
+	"plainForms": [
+		"vykdytojas",
+		"vykdytojai",
+		"vykdytojo",
+		"vykdytojų",
+		"vykdytojui",
+		"vykdytojams",
+		"vykdytoją",
+		"vykdytojus",
+		"vykdytoju",
+		"vykdytojais",
+		"vykdytojuje",
+		"vykdytojuose",
+		"vykdytojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vỹkdytojais",
 					"locative": "vỹkdytojuose",
 					"vocative": "vỹkdytojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vykdytojas",
+					"genitive": "vykdytojo",
+					"dative": "vykdytojui",
+					"accusative": "vykdytoją",
+					"instrumental": "vykdytoju",
+					"locative": "vykdytojuje",
+					"vocative": "vykdytojau"
+				},
+				"plural": {
+					"nominative": "vykdytojai",
+					"genitive": "vykdytojų",
+					"dative": "vykdytojams",
+					"accusative": "vykdytojus",
+					"instrumental": "vykdytojais",
+					"locative": "vykdytojuose",
+					"vocative": "vykdytojai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vištíena",
 	"plain": "vištiena",
+	"stressedForms": [
+		"vištíena"
+	],
+	"plainForms": [
+		"vištiena",
+		"vištienos",
+		"vištienų",
+		"vištienai",
+		"vištienoms",
+		"vištieną",
+		"vištienas",
+		"vištienomis",
+		"vištienoje",
+		"vištienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vištíenomis",
 					"locative": "vištíenose",
 					"vocative": "vištíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vištiena",
+					"genitive": "vištienos",
+					"dative": "vištienai",
+					"accusative": "vištieną",
+					"instrumental": "vištiena",
+					"locative": "vištienoje",
+					"vocative": "vištiena"
+				},
+				"plural": {
+					"nominative": "vištienos",
+					"genitive": "vištienų",
+					"dative": "vištienoms",
+					"accusative": "vištienas",
+					"instrumental": "vištienomis",
+					"locative": "vištienose",
+					"vocative": "vištienos"
 				}
 			}
 		}

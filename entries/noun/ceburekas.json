@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "čeburèkas",
 	"plain": "čeburekas",
+	"stressedForms": [
+		"čeburèkas"
+	],
+	"plainForms": [
+		"čeburekas",
+		"čeburekai",
+		"čebureko",
+		"čeburekų",
+		"čeburekui",
+		"čeburekams",
+		"čebureką",
+		"čeburekus",
+		"čebureku",
+		"čeburekais",
+		"čebureke",
+		"čeburekuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "čeburèkais",
 					"locative": "čeburèkuose",
 					"vocative": "čeburèkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "čeburekas",
+					"genitive": "čebureko",
+					"dative": "čeburekui",
+					"accusative": "čebureką",
+					"instrumental": "čebureku",
+					"locative": "čebureke",
+					"vocative": "čebureke"
+				},
+				"plural": {
+					"nominative": "čeburekai",
+					"genitive": "čeburekų",
+					"dative": "čeburekams",
+					"accusative": "čeburekus",
+					"instrumental": "čeburekais",
+					"locative": "čeburekuose",
+					"vocative": "čeburekai"
 				}
 			}
 		}

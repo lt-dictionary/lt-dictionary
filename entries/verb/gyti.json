@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gýti",
 	"plain": "gyti",
+	"stressedForms": [
+		"gýti"
+	],
+	"plainForms": [
+		"gyti",
+		"gyju",
+		"gijau",
+		"gydavau",
+		"gysiu",
+		"gyčiau",
+		"gyji",
+		"gijai",
+		"gydavai",
+		"gysi",
+		"gytum",
+		"gytumei",
+		"gyja",
+		"gijo",
+		"gydavo",
+		"gys",
+		"gytų",
+		"gyjame",
+		"gyjam",
+		"gijome",
+		"gijom",
+		"gydavome",
+		"gydavom",
+		"gysime",
+		"gysim",
+		"gytumėme",
+		"gytumėm",
+		"gytume",
+		"gyjate",
+		"gyjat",
+		"gijote",
+		"gijot",
+		"gydavote",
+		"gydavot",
+		"gysite",
+		"gysit",
+		"gytumėte",
+		"gytumėt",
+		"gyk",
+		"gyki",
+		"gykime",
+		"gykim",
+		"gykite",
+		"gykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gýk, gýki",
 					"secondPlural": "gýkite, gýkit",
 					"firstPlural": "gýkime, gýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gyju",
+					"secondSingular": "gyji",
+					"thirdSingular": "gyja",
+					"firstPlural": "gyjame, gyjam",
+					"secondPlural": "gyjate, gyjat",
+					"thirdPlural": "gyja"
+				},
+				"past": {
+					"firstSingular": "gijau",
+					"secondSingular": "gijai",
+					"thirdSingular": "gijo",
+					"firstPlural": "gijome, gijom",
+					"secondPlural": "gijote, gijot",
+					"thirdPlural": "gijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gydavau",
+					"secondSingular": "gydavai",
+					"thirdSingular": "gydavo",
+					"firstPlural": "gydavome, gydavom",
+					"secondPlural": "gydavote, gydavot",
+					"thirdPlural": "gydavo"
+				},
+				"future": {
+					"firstSingular": "gysiu",
+					"secondSingular": "gysi",
+					"thirdSingular": "gys",
+					"firstPlural": "gysime, gysim",
+					"secondPlural": "gysite, gysit",
+					"thirdPlural": "gys"
+				},
+				"conditional": {
+					"firstSingular": "gyčiau",
+					"secondSingular": "gytum, gytumei",
+					"thirdSingular": "gytų",
+					"firstPlural": "gytumėme, gytumėm, gytume",
+					"secondPlural": "gytumėte, gytumėt",
+					"thirdPlural": "gytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gyk, gyki",
+					"secondPlural": "gykite, gykit",
+					"firstPlural": "gykime, gykim"
 				}
 			}
 		}

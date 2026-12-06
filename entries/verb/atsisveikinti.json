@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsisveĩkinti",
 	"plain": "atsisveikinti",
+	"stressedForms": [
+		"atsisveĩkinti"
+	],
+	"plainForms": [
+		"atsisveikinti",
+		"atsisveikinu",
+		"atsisveikinau",
+		"atsisveikindavau",
+		"atsisveikinsiu",
+		"atsisveikinčiau",
+		"atsisveikini",
+		"atsisveikinai",
+		"atsisveikindavai",
+		"atsisveikinsi",
+		"atsisveikintum",
+		"atsisveikintumei",
+		"atsisveikina",
+		"atsisveikino",
+		"atsisveikindavo",
+		"atsisveikins",
+		"atsisveikintų",
+		"atsisveikiname",
+		"atsisveikinam",
+		"atsisveikinome",
+		"atsisveikinom",
+		"atsisveikindavome",
+		"atsisveikindavom",
+		"atsisveikinsime",
+		"atsisveikinsim",
+		"atsisveikintumėme",
+		"atsisveikintumėm",
+		"atsisveikintume",
+		"atsisveikinate",
+		"atsisveikinat",
+		"atsisveikinote",
+		"atsisveikinot",
+		"atsisveikindavote",
+		"atsisveikindavot",
+		"atsisveikinsite",
+		"atsisveikinsit",
+		"atsisveikintumėte",
+		"atsisveikintumėt",
+		"atsisveikink",
+		"atsisveikinki",
+		"atsisveikinkime",
+		"atsisveikinkim",
+		"atsisveikinkite",
+		"atsisveikinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsisveĩkink, atsisveĩkinki",
 					"secondPlural": "atsisveĩkinkite, atsisveĩkinkit",
 					"firstPlural": "atsisveĩkinkime, atsisveĩkinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsisveikinu",
+					"secondSingular": "atsisveikini",
+					"thirdSingular": "atsisveikina",
+					"firstPlural": "atsisveikiname, atsisveikinam",
+					"secondPlural": "atsisveikinate, atsisveikinat",
+					"thirdPlural": "atsisveikina"
+				},
+				"past": {
+					"firstSingular": "atsisveikinau",
+					"secondSingular": "atsisveikinai",
+					"thirdSingular": "atsisveikino",
+					"firstPlural": "atsisveikinome, atsisveikinom",
+					"secondPlural": "atsisveikinote, atsisveikinot",
+					"thirdPlural": "atsisveikino"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsisveikindavau",
+					"secondSingular": "atsisveikindavai",
+					"thirdSingular": "atsisveikindavo",
+					"firstPlural": "atsisveikindavome, atsisveikindavom",
+					"secondPlural": "atsisveikindavote, atsisveikindavot",
+					"thirdPlural": "atsisveikindavo"
+				},
+				"future": {
+					"firstSingular": "atsisveikinsiu",
+					"secondSingular": "atsisveikinsi",
+					"thirdSingular": "atsisveikins",
+					"firstPlural": "atsisveikinsime, atsisveikinsim",
+					"secondPlural": "atsisveikinsite, atsisveikinsit",
+					"thirdPlural": "atsisveikins"
+				},
+				"conditional": {
+					"firstSingular": "atsisveikinčiau",
+					"secondSingular": "atsisveikintum, atsisveikintumei",
+					"thirdSingular": "atsisveikintų",
+					"firstPlural": "atsisveikintumėme, atsisveikintumėm, atsisveikintume",
+					"secondPlural": "atsisveikintumėte, atsisveikintumėt",
+					"thirdPlural": "atsisveikintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsisveikink, atsisveikinki",
+					"secondPlural": "atsisveikinkite, atsisveikinkit",
+					"firstPlural": "atsisveikinkime, atsisveikinkim"
 				}
 			}
 		}

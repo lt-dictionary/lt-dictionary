@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "akãcija",
 	"plain": "akacija",
+	"stressedForms": [
+		"akãcija"
+	],
+	"plainForms": [
+		"akacija",
+		"akacijos",
+		"akacijų",
+		"akacijai",
+		"akacijoms",
+		"akaciją",
+		"akacijas",
+		"akacijomis",
+		"akacijoje",
+		"akacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "akãcijomis",
 					"locative": "akãcijose",
 					"vocative": "akãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akacija",
+					"genitive": "akacijos",
+					"dative": "akacijai",
+					"accusative": "akaciją",
+					"instrumental": "akacija",
+					"locative": "akacijoje",
+					"vocative": "akacija"
+				},
+				"plural": {
+					"nominative": "akacijos",
+					"genitive": "akacijų",
+					"dative": "akacijoms",
+					"accusative": "akacijas",
+					"instrumental": "akacijomis",
+					"locative": "akacijose",
+					"vocative": "akacijos"
 				}
 			}
 		}

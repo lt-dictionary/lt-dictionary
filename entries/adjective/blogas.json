@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "blõgas",
 	"plain": "blogas",
+	"stressedForms": [
+		"blõgas"
+	],
+	"plainForms": [
+		"blogas",
+		"blogi",
+		"bloga",
+		"blogos",
+		"blogo",
+		"blogų",
+		"blogam",
+		"blogiems",
+		"blogai",
+		"blogoms",
+		"blogą",
+		"blogus",
+		"blogu",
+		"blogais",
+		"blogomis",
+		"blogame",
+		"bloguose",
+		"blogoje",
+		"blogose",
+		"blogasis",
+		"blogieji",
+		"blogoji",
+		"blogosios",
+		"blogojo",
+		"blogųjų",
+		"blogajam",
+		"blogiesiems",
+		"blogajai",
+		"blogosioms",
+		"blogąjį",
+		"bloguosius",
+		"blogąją",
+		"blogąsias",
+		"bloguoju",
+		"blogaisiais",
+		"blogąja",
+		"blogosiomis",
+		"blogajame",
+		"bloguosiuose",
+		"blogojoje",
+		"blogosiose",
+		"blogesnis",
+		"blogesni",
+		"blogesnė",
+		"blogesnės",
+		"blogesnio",
+		"blogesnių",
+		"blogesniam",
+		"blogesniems",
+		"blogesnei",
+		"blogesnėms",
+		"blogesnį",
+		"blogesnius",
+		"blogesnę",
+		"blogesnes",
+		"blogesniu",
+		"blogesniais",
+		"blogesne",
+		"blogesnėmis",
+		"blogesniame",
+		"blogesniuose",
+		"blogesnėje",
+		"blogesnėse",
+		"blogiausias",
+		"blogiausi",
+		"blogiausia",
+		"blogiausios",
+		"blogiausio",
+		"blogiausių",
+		"blogiausiam",
+		"blogiausiems",
+		"blogiausiai",
+		"blogiausioms",
+		"blogiausią",
+		"blogiausius",
+		"blogiausiu",
+		"blogiausiais",
+		"blogiausiomis",
+		"blogiausiame",
+		"blogiausiuose",
+		"blogiausioje",
+		"blogiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "blogiáusiomis",
 					"locative": "blogiáusiose",
 					"vocative": "blogiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "blogas",
+					"genitive": "blogo",
+					"dative": "blogam",
+					"accusative": "blogą",
+					"instrumental": "blogu",
+					"locative": "blogame",
+					"vocative": "blogas"
+				},
+				"masculine.plural": {
+					"nominative": "blogi",
+					"genitive": "blogų",
+					"dative": "blogiems",
+					"accusative": "blogus",
+					"instrumental": "blogais",
+					"locative": "bloguose",
+					"vocative": "blogi"
+				},
+				"feminine.singular": {
+					"nominative": "bloga",
+					"genitive": "blogos",
+					"dative": "blogai",
+					"accusative": "blogą",
+					"instrumental": "bloga",
+					"locative": "blogoje",
+					"vocative": "bloga"
+				},
+				"feminine.plural": {
+					"nominative": "blogos",
+					"genitive": "blogų",
+					"dative": "blogoms",
+					"accusative": "blogas",
+					"instrumental": "blogomis",
+					"locative": "blogose",
+					"vocative": "blogos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "blogasis",
+					"genitive": "blogojo",
+					"dative": "blogajam",
+					"accusative": "blogąjį",
+					"instrumental": "bloguoju",
+					"locative": "blogajame",
+					"vocative": "blogasis"
+				},
+				"masculine.plural": {
+					"nominative": "blogieji",
+					"genitive": "blogųjų",
+					"dative": "blogiesiems",
+					"accusative": "bloguosius",
+					"instrumental": "blogaisiais",
+					"locative": "bloguosiuose",
+					"vocative": "blogieji"
+				},
+				"feminine.singular": {
+					"nominative": "blogoji",
+					"genitive": "blogosios",
+					"dative": "blogajai",
+					"accusative": "blogąją",
+					"instrumental": "blogąja",
+					"locative": "blogojoje",
+					"vocative": "blogoji"
+				},
+				"feminine.plural": {
+					"nominative": "blogosios",
+					"genitive": "blogųjų",
+					"dative": "blogosioms",
+					"accusative": "blogąsias",
+					"instrumental": "blogosiomis",
+					"locative": "blogosiose",
+					"vocative": "blogosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "blogesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "blogesnis",
+					"genitive": "blogesnio",
+					"dative": "blogesniam",
+					"accusative": "blogesnį",
+					"instrumental": "blogesniu",
+					"locative": "blogesniame",
+					"vocative": "blogesnis"
+				},
+				"masculine.plural": {
+					"nominative": "blogesni",
+					"genitive": "blogesnių",
+					"dative": "blogesniems",
+					"accusative": "blogesnius",
+					"instrumental": "blogesniais",
+					"locative": "blogesniuose",
+					"vocative": "blogesni"
+				},
+				"feminine.singular": {
+					"nominative": "blogesnė",
+					"genitive": "blogesnės",
+					"dative": "blogesnei",
+					"accusative": "blogesnę",
+					"instrumental": "blogesne",
+					"locative": "blogesnėje",
+					"vocative": "blogesnė"
+				},
+				"feminine.plural": {
+					"nominative": "blogesnės",
+					"genitive": "blogesnių",
+					"dative": "blogesnėms",
+					"accusative": "blogesnes",
+					"instrumental": "blogesnėmis",
+					"locative": "blogesnėse",
+					"vocative": "blogesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "blogiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "blogiausias",
+					"genitive": "blogiausio",
+					"dative": "blogiausiam",
+					"accusative": "blogiausią",
+					"instrumental": "blogiausiu",
+					"locative": "blogiausiame",
+					"vocative": "blogiausias"
+				},
+				"masculine.plural": {
+					"nominative": "blogiausi",
+					"genitive": "blogiausių",
+					"dative": "blogiausiems",
+					"accusative": "blogiausius",
+					"instrumental": "blogiausiais",
+					"locative": "blogiausiuose",
+					"vocative": "blogiausi"
+				},
+				"feminine.singular": {
+					"nominative": "blogiausia",
+					"genitive": "blogiausios",
+					"dative": "blogiausiai",
+					"accusative": "blogiausią",
+					"instrumental": "blogiausia",
+					"locative": "blogiausioje",
+					"vocative": "blogiausia"
+				},
+				"feminine.plural": {
+					"nominative": "blogiausios",
+					"genitive": "blogiausių",
+					"dative": "blogiausioms",
+					"accusative": "blogiausias",
+					"instrumental": "blogiausiomis",
+					"locative": "blogiausiose",
+					"vocative": "blogiausios"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fràkcija",
 	"plain": "frakcija",
+	"stressedForms": [
+		"fràkcija"
+	],
+	"plainForms": [
+		"frakcija",
+		"frakcijos",
+		"frakcijų",
+		"frakcijai",
+		"frakcijoms",
+		"frakciją",
+		"frakcijas",
+		"frakcijomis",
+		"frakcijoje",
+		"frakcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fràkcijomis",
 					"locative": "fràkcijose",
 					"vocative": "fràkcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "frakcija",
+					"genitive": "frakcijos",
+					"dative": "frakcijai",
+					"accusative": "frakciją",
+					"instrumental": "frakcija",
+					"locative": "frakcijoje",
+					"vocative": "frakcija"
+				},
+				"plural": {
+					"nominative": "frakcijos",
+					"genitive": "frakcijų",
+					"dative": "frakcijoms",
+					"accusative": "frakcijas",
+					"instrumental": "frakcijomis",
+					"locative": "frakcijose",
+					"vocative": "frakcijos"
 				}
 			}
 		}

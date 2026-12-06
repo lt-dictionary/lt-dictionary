@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užtìkrinti",
 	"plain": "užtikrinti",
+	"stressedForms": [
+		"užtìkrinti"
+	],
+	"plainForms": [
+		"užtikrinti",
+		"užtikrinu",
+		"užtikrinau",
+		"užtikrindavau",
+		"užtikrinsiu",
+		"užtikrinčiau",
+		"užtikrini",
+		"užtikrinai",
+		"užtikrindavai",
+		"užtikrinsi",
+		"užtikrintum",
+		"užtikrintumei",
+		"užtikrina",
+		"užtikrino",
+		"užtikrindavo",
+		"užtikrins",
+		"užtikrintų",
+		"užtikriname",
+		"užtikrinam",
+		"užtikrinome",
+		"užtikrinom",
+		"užtikrindavome",
+		"užtikrindavom",
+		"užtikrinsime",
+		"užtikrinsim",
+		"užtikrintumėme",
+		"užtikrintumėm",
+		"užtikrintume",
+		"užtikrinate",
+		"užtikrinat",
+		"užtikrinote",
+		"užtikrinot",
+		"užtikrindavote",
+		"užtikrindavot",
+		"užtikrinsite",
+		"užtikrinsit",
+		"užtikrintumėte",
+		"užtikrintumėt",
+		"užtikrink",
+		"užtikrinki",
+		"užtikrinkime",
+		"užtikrinkim",
+		"užtikrinkite",
+		"užtikrinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užtìkrink, užtìkrinki",
 					"secondPlural": "užtìkrinkite, užtìkrinkit",
 					"firstPlural": "užtìkrinkime, užtìkrinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užtikrinu",
+					"secondSingular": "užtikrini",
+					"thirdSingular": "užtikrina",
+					"firstPlural": "užtikriname, užtikrinam",
+					"secondPlural": "užtikrinate, užtikrinat",
+					"thirdPlural": "užtikrina"
+				},
+				"past": {
+					"firstSingular": "užtikrinau",
+					"secondSingular": "užtikrinai",
+					"thirdSingular": "užtikrino",
+					"firstPlural": "užtikrinome, užtikrinom",
+					"secondPlural": "užtikrinote, užtikrinot",
+					"thirdPlural": "užtikrino"
+				},
+				"pastFrequent": {
+					"firstSingular": "užtikrindavau",
+					"secondSingular": "užtikrindavai",
+					"thirdSingular": "užtikrindavo",
+					"firstPlural": "užtikrindavome, užtikrindavom",
+					"secondPlural": "užtikrindavote, užtikrindavot",
+					"thirdPlural": "užtikrindavo"
+				},
+				"future": {
+					"firstSingular": "užtikrinsiu",
+					"secondSingular": "užtikrinsi",
+					"thirdSingular": "užtikrins",
+					"firstPlural": "užtikrinsime, užtikrinsim",
+					"secondPlural": "užtikrinsite, užtikrinsit",
+					"thirdPlural": "užtikrins"
+				},
+				"conditional": {
+					"firstSingular": "užtikrinčiau",
+					"secondSingular": "užtikrintum, užtikrintumei",
+					"thirdSingular": "užtikrintų",
+					"firstPlural": "užtikrintumėme, užtikrintumėm, užtikrintume",
+					"secondPlural": "užtikrintumėte, užtikrintumėt",
+					"thirdPlural": "užtikrintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užtikrink, užtikrinki",
+					"secondPlural": "užtikrinkite, užtikrinkit",
+					"firstPlural": "užtikrinkime, užtikrinkim"
 				}
 			}
 		}

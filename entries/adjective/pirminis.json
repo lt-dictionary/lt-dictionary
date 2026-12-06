@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "pìrminis",
 	"plain": "pirminis",
+	"stressedForms": [
+		"pìrminis"
+	],
+	"plainForms": [
+		"pirminis",
+		"pirminiai",
+		"pirminė",
+		"pirminės",
+		"pirminio",
+		"pirminių",
+		"pirminiam",
+		"pirminiams",
+		"pirminei",
+		"pirminėms",
+		"pirminį",
+		"pirminius",
+		"pirminę",
+		"pirmines",
+		"pirminiu",
+		"pirminiais",
+		"pirmine",
+		"pirminėmis",
+		"pirminiame",
+		"pirminiuose",
+		"pirminėje",
+		"pirminėse",
+		"pirminysis",
+		"pirminieji",
+		"pirminioji",
+		"pirminiosios",
+		"pirminiojo",
+		"pirminiųjų",
+		"pirminiajam",
+		"pirminiesiems",
+		"pirminiajai",
+		"pirminiosioms",
+		"pirminįjį",
+		"pirminiuosius",
+		"pirminiąją",
+		"pirminiąsias",
+		"pirminiuoju",
+		"pirminiaisiais",
+		"pirminiąja",
+		"pirminiosiomis",
+		"pirminiajame",
+		"pirminiuosiuose",
+		"pirminiojoje",
+		"pirminiosiose",
+		"pirminesnis",
+		"pirminesni",
+		"pirminesnė",
+		"pirminesnės",
+		"pirminesnio",
+		"pirminesnių",
+		"pirminesniam",
+		"pirminesniems",
+		"pirminesnei",
+		"pirminesnėms",
+		"pirminesnį",
+		"pirminesnius",
+		"pirminesnę",
+		"pirminesnes",
+		"pirminesniu",
+		"pirminesniais",
+		"pirminesne",
+		"pirminesnėmis",
+		"pirminesniame",
+		"pirminesniuose",
+		"pirminesnėje",
+		"pirminesnėse",
+		"pirminiausias",
+		"pirminiausi",
+		"pirminiausia",
+		"pirminiausios",
+		"pirminiausio",
+		"pirminiausių",
+		"pirminiausiam",
+		"pirminiausiems",
+		"pirminiausiai",
+		"pirminiausioms",
+		"pirminiausią",
+		"pirminiausius",
+		"pirminiausiu",
+		"pirminiausiais",
+		"pirminiausiomis",
+		"pirminiausiame",
+		"pirminiausiuose",
+		"pirminiausioje",
+		"pirminiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "pirminiáusiomis",
 					"locative": "pirminiáusiose",
 					"vocative": "pirminiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirminis",
+					"genitive": "pirminio",
+					"dative": "pirminiam",
+					"accusative": "pirminį",
+					"instrumental": "pirminiu",
+					"locative": "pirminiame",
+					"vocative": "pirminis"
+				},
+				"masculine.plural": {
+					"nominative": "pirminiai",
+					"genitive": "pirminių",
+					"dative": "pirminiams",
+					"accusative": "pirminius",
+					"instrumental": "pirminiais",
+					"locative": "pirminiuose",
+					"vocative": "pirminiai"
+				},
+				"feminine.singular": {
+					"nominative": "pirminė",
+					"genitive": "pirminės",
+					"dative": "pirminei",
+					"accusative": "pirminę",
+					"instrumental": "pirmine",
+					"locative": "pirminėje",
+					"vocative": "pirminė"
+				},
+				"feminine.plural": {
+					"nominative": "pirminės",
+					"genitive": "pirminių",
+					"dative": "pirminėms",
+					"accusative": "pirmines",
+					"instrumental": "pirminėmis",
+					"locative": "pirminėse",
+					"vocative": "pirminės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirminysis",
+					"genitive": "pirminiojo",
+					"dative": "pirminiajam",
+					"accusative": "pirminįjį",
+					"instrumental": "pirminiuoju",
+					"locative": "pirminiajame",
+					"vocative": "pirminysis"
+				},
+				"masculine.plural": {
+					"nominative": "pirminieji",
+					"genitive": "pirminiųjų",
+					"dative": "pirminiesiems",
+					"accusative": "pirminiuosius",
+					"instrumental": "pirminiaisiais",
+					"locative": "pirminiuosiuose",
+					"vocative": "pirminieji"
+				},
+				"feminine.singular": {
+					"nominative": "pirminioji",
+					"genitive": "pirminiosios",
+					"dative": "pirminiajai",
+					"accusative": "pirminiąją",
+					"instrumental": "pirminiąja",
+					"locative": "pirminiojoje",
+					"vocative": "pirminioji"
+				},
+				"feminine.plural": {
+					"nominative": "pirminiosios",
+					"genitive": "pirminiųjų",
+					"dative": "pirminiosioms",
+					"accusative": "pirminiąsias",
+					"instrumental": "pirminiosiomis",
+					"locative": "pirminiosiose",
+					"vocative": "pirminiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pirminesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirminesnis",
+					"genitive": "pirminesnio",
+					"dative": "pirminesniam",
+					"accusative": "pirminesnį",
+					"instrumental": "pirminesniu",
+					"locative": "pirminesniame",
+					"vocative": "pirminesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pirminesni",
+					"genitive": "pirminesnių",
+					"dative": "pirminesniems",
+					"accusative": "pirminesnius",
+					"instrumental": "pirminesniais",
+					"locative": "pirminesniuose",
+					"vocative": "pirminesni"
+				},
+				"feminine.singular": {
+					"nominative": "pirminesnė",
+					"genitive": "pirminesnės",
+					"dative": "pirminesnei",
+					"accusative": "pirminesnę",
+					"instrumental": "pirminesne",
+					"locative": "pirminesnėje",
+					"vocative": "pirminesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pirminesnės",
+					"genitive": "pirminesnių",
+					"dative": "pirminesnėms",
+					"accusative": "pirminesnes",
+					"instrumental": "pirminesnėmis",
+					"locative": "pirminesnėse",
+					"vocative": "pirminesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pirminiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirminiausias",
+					"genitive": "pirminiausio",
+					"dative": "pirminiausiam",
+					"accusative": "pirminiausią",
+					"instrumental": "pirminiausiu",
+					"locative": "pirminiausiame",
+					"vocative": "pirminiausias"
+				},
+				"masculine.plural": {
+					"nominative": "pirminiausi",
+					"genitive": "pirminiausių",
+					"dative": "pirminiausiems",
+					"accusative": "pirminiausius",
+					"instrumental": "pirminiausiais",
+					"locative": "pirminiausiuose",
+					"vocative": "pirminiausi"
+				},
+				"feminine.singular": {
+					"nominative": "pirminiausia",
+					"genitive": "pirminiausios",
+					"dative": "pirminiausiai",
+					"accusative": "pirminiausią",
+					"instrumental": "pirminiausia",
+					"locative": "pirminiausioje",
+					"vocative": "pirminiausia"
+				},
+				"feminine.plural": {
+					"nominative": "pirminiausios",
+					"genitive": "pirminiausių",
+					"dative": "pirminiausioms",
+					"accusative": "pirminiausias",
+					"instrumental": "pirminiausiomis",
+					"locative": "pirminiausiose",
+					"vocative": "pirminiausios"
 				}
 			}
 		}

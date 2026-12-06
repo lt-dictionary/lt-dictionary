@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãmatas",
 	"plain": "pamatas",
+	"stressedForms": [
+		"pãmatas"
+	],
+	"plainForms": [
+		"pamatas",
+		"pamatai",
+		"pamato",
+		"pamatų",
+		"pamatui",
+		"pamatams",
+		"pamatą",
+		"pamatus",
+		"pamatu",
+		"pamatais",
+		"pamate",
+		"pamatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pamataĩs",
 					"locative": "pamatuosè",
 					"vocative": "pamataĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pamatas",
+					"genitive": "pamato",
+					"dative": "pamatui",
+					"accusative": "pamatą",
+					"instrumental": "pamatu",
+					"locative": "pamate",
+					"vocative": "pamate"
+				},
+				"plural": {
+					"nominative": "pamatai",
+					"genitive": "pamatų",
+					"dative": "pamatams",
+					"accusative": "pamatus",
+					"instrumental": "pamatais",
+					"locative": "pamatuose",
+					"vocative": "pamatai"
 				}
 			}
 		}

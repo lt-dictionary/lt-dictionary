@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "var̃das",
 	"plain": "vardas",
+	"stressedForms": [
+		"var̃das"
+	],
+	"plainForms": [
+		"vardas",
+		"vardai",
+		"vardo",
+		"vardų",
+		"vardui",
+		"vardams",
+		"vardą",
+		"vardus",
+		"vardu",
+		"vardais",
+		"varde",
+		"varduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vardaĩs",
 					"locative": "varduosè",
 					"vocative": "vardaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vardas",
+					"genitive": "vardo",
+					"dative": "vardui",
+					"accusative": "vardą",
+					"instrumental": "vardu",
+					"locative": "varde",
+					"vocative": "varde"
+				},
+				"plural": {
+					"nominative": "vardai",
+					"genitive": "vardų",
+					"dative": "vardams",
+					"accusative": "vardus",
+					"instrumental": "vardais",
+					"locative": "varduose",
+					"vocative": "vardai"
 				}
 			}
 		}

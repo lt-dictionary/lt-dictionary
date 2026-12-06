@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Bulgãrija",
 	"plain": "Bulgarija",
+	"stressedForms": [
+		"Bulgãrija"
+	],
+	"plainForms": [
+		"Bulgarija",
+		"Bulgarijos",
+		"Bulgarijų",
+		"Bulgarijai",
+		"Bulgarijoms",
+		"Bulgariją",
+		"Bulgarijas",
+		"Bulgarijomis",
+		"Bulgarijoje",
+		"Bulgarijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Bulgãrijomis",
 					"locative": "Bulgãrijose",
 					"vocative": "Bulgãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Bulgarija",
+					"genitive": "Bulgarijos",
+					"dative": "Bulgarijai",
+					"accusative": "Bulgariją",
+					"instrumental": "Bulgarija",
+					"locative": "Bulgarijoje",
+					"vocative": "Bulgarija"
+				},
+				"plural": {
+					"nominative": "Bulgarijos",
+					"genitive": "Bulgarijų",
+					"dative": "Bulgarijoms",
+					"accusative": "Bulgarijas",
+					"instrumental": "Bulgarijomis",
+					"locative": "Bulgarijose",
+					"vocative": "Bulgarijos"
 				}
 			}
 		}

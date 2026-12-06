@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "vienkartìnis",
 	"plain": "vienkartinis",
+	"stressedForms": [
+		"vienkartìnis"
+	],
+	"plainForms": [
+		"vienkartinis",
+		"vienkartiniai",
+		"vienkartinė",
+		"vienkartinės",
+		"vienkartinio",
+		"vienkartinių",
+		"vienkartiniam",
+		"vienkartiniams",
+		"vienkartinei",
+		"vienkartinėms",
+		"vienkartinį",
+		"vienkartinius",
+		"vienkartinę",
+		"vienkartines",
+		"vienkartiniu",
+		"vienkartiniais",
+		"vienkartine",
+		"vienkartinėmis",
+		"vienkartiniame",
+		"vienkartiniuose",
+		"vienkartinėje",
+		"vienkartinėse",
+		"vienkartinysis",
+		"vienkartinieji",
+		"vienkartinioji",
+		"vienkartiniosios",
+		"vienkartiniojo",
+		"vienkartiniųjų",
+		"vienkartiniajam",
+		"vienkartiniesiems",
+		"vienkartiniajai",
+		"vienkartiniosioms",
+		"vienkartinįjį",
+		"vienkartiniuosius",
+		"vienkartiniąją",
+		"vienkartiniąsias",
+		"vienkartiniuoju",
+		"vienkartiniaisiais",
+		"vienkartiniąja",
+		"vienkartiniosiomis",
+		"vienkartiniajame",
+		"vienkartiniuosiuose",
+		"vienkartiniojoje",
+		"vienkartiniosiose",
+		"vienkartinesnis",
+		"vienkartinesni",
+		"vienkartinesnė",
+		"vienkartinesnės",
+		"vienkartinesnio",
+		"vienkartinesnių",
+		"vienkartinesniam",
+		"vienkartinesniems",
+		"vienkartinesnei",
+		"vienkartinesnėms",
+		"vienkartinesnį",
+		"vienkartinesnius",
+		"vienkartinesnę",
+		"vienkartinesnes",
+		"vienkartinesniu",
+		"vienkartinesniais",
+		"vienkartinesne",
+		"vienkartinesnėmis",
+		"vienkartinesniame",
+		"vienkartinesniuose",
+		"vienkartinesnėje",
+		"vienkartinesnėse",
+		"vienkartiniausias",
+		"vienkartiniausi",
+		"vienkartiniausia",
+		"vienkartiniausios",
+		"vienkartiniausio",
+		"vienkartiniausių",
+		"vienkartiniausiam",
+		"vienkartiniausiems",
+		"vienkartiniausiai",
+		"vienkartiniausioms",
+		"vienkartiniausią",
+		"vienkartiniausius",
+		"vienkartiniausiu",
+		"vienkartiniausiais",
+		"vienkartiniausiomis",
+		"vienkartiniausiame",
+		"vienkartiniausiuose",
+		"vienkartiniausioje",
+		"vienkartiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "vienkartiniáusiomis",
 					"locative": "vienkartiniáusiose",
 					"vocative": "vienkartiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienkartinis",
+					"genitive": "vienkartinio",
+					"dative": "vienkartiniam",
+					"accusative": "vienkartinį",
+					"instrumental": "vienkartiniu",
+					"locative": "vienkartiniame",
+					"vocative": "vienkartinis"
+				},
+				"masculine.plural": {
+					"nominative": "vienkartiniai",
+					"genitive": "vienkartinių",
+					"dative": "vienkartiniams",
+					"accusative": "vienkartinius",
+					"instrumental": "vienkartiniais",
+					"locative": "vienkartiniuose",
+					"vocative": "vienkartiniai"
+				},
+				"feminine.singular": {
+					"nominative": "vienkartinė",
+					"genitive": "vienkartinės",
+					"dative": "vienkartinei",
+					"accusative": "vienkartinę",
+					"instrumental": "vienkartine",
+					"locative": "vienkartinėje",
+					"vocative": "vienkartinė"
+				},
+				"feminine.plural": {
+					"nominative": "vienkartinės",
+					"genitive": "vienkartinių",
+					"dative": "vienkartinėms",
+					"accusative": "vienkartines",
+					"instrumental": "vienkartinėmis",
+					"locative": "vienkartinėse",
+					"vocative": "vienkartinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienkartinysis",
+					"genitive": "vienkartiniojo",
+					"dative": "vienkartiniajam",
+					"accusative": "vienkartinįjį",
+					"instrumental": "vienkartiniuoju",
+					"locative": "vienkartiniajame",
+					"vocative": "vienkartinysis"
+				},
+				"masculine.plural": {
+					"nominative": "vienkartinieji",
+					"genitive": "vienkartiniųjų",
+					"dative": "vienkartiniesiems",
+					"accusative": "vienkartiniuosius",
+					"instrumental": "vienkartiniaisiais",
+					"locative": "vienkartiniuosiuose",
+					"vocative": "vienkartinieji"
+				},
+				"feminine.singular": {
+					"nominative": "vienkartinioji",
+					"genitive": "vienkartiniosios",
+					"dative": "vienkartiniajai",
+					"accusative": "vienkartiniąją",
+					"instrumental": "vienkartiniąja",
+					"locative": "vienkartiniojoje",
+					"vocative": "vienkartinioji"
+				},
+				"feminine.plural": {
+					"nominative": "vienkartiniosios",
+					"genitive": "vienkartiniųjų",
+					"dative": "vienkartiniosioms",
+					"accusative": "vienkartiniąsias",
+					"instrumental": "vienkartiniosiomis",
+					"locative": "vienkartiniosiose",
+					"vocative": "vienkartiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vienkartinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienkartinesnis",
+					"genitive": "vienkartinesnio",
+					"dative": "vienkartinesniam",
+					"accusative": "vienkartinesnį",
+					"instrumental": "vienkartinesniu",
+					"locative": "vienkartinesniame",
+					"vocative": "vienkartinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vienkartinesni",
+					"genitive": "vienkartinesnių",
+					"dative": "vienkartinesniems",
+					"accusative": "vienkartinesnius",
+					"instrumental": "vienkartinesniais",
+					"locative": "vienkartinesniuose",
+					"vocative": "vienkartinesni"
+				},
+				"feminine.singular": {
+					"nominative": "vienkartinesnė",
+					"genitive": "vienkartinesnės",
+					"dative": "vienkartinesnei",
+					"accusative": "vienkartinesnę",
+					"instrumental": "vienkartinesne",
+					"locative": "vienkartinesnėje",
+					"vocative": "vienkartinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vienkartinesnės",
+					"genitive": "vienkartinesnių",
+					"dative": "vienkartinesnėms",
+					"accusative": "vienkartinesnes",
+					"instrumental": "vienkartinesnėmis",
+					"locative": "vienkartinesnėse",
+					"vocative": "vienkartinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vienkartiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vienkartiniausias",
+					"genitive": "vienkartiniausio",
+					"dative": "vienkartiniausiam",
+					"accusative": "vienkartiniausią",
+					"instrumental": "vienkartiniausiu",
+					"locative": "vienkartiniausiame",
+					"vocative": "vienkartiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "vienkartiniausi",
+					"genitive": "vienkartiniausių",
+					"dative": "vienkartiniausiems",
+					"accusative": "vienkartiniausius",
+					"instrumental": "vienkartiniausiais",
+					"locative": "vienkartiniausiuose",
+					"vocative": "vienkartiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "vienkartiniausia",
+					"genitive": "vienkartiniausios",
+					"dative": "vienkartiniausiai",
+					"accusative": "vienkartiniausią",
+					"instrumental": "vienkartiniausia",
+					"locative": "vienkartiniausioje",
+					"vocative": "vienkartiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "vienkartiniausios",
+					"genitive": "vienkartiniausių",
+					"dative": "vienkartiniausioms",
+					"accusative": "vienkartiniausias",
+					"instrumental": "vienkartiniausiomis",
+					"locative": "vienkartiniausiose",
+					"vocative": "vienkartiniausios"
 				}
 			}
 		}

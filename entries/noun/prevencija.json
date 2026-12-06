@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "prevéncija",
 	"plain": "prevencija",
+	"stressedForms": [
+		"prevéncija"
+	],
+	"plainForms": [
+		"prevencija",
+		"prevencijos",
+		"prevencijų",
+		"prevencijai",
+		"prevencijoms",
+		"prevenciją",
+		"prevencijas",
+		"prevencijomis",
+		"prevencijoje",
+		"prevencijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "prevéncijomis",
 					"locative": "prevéncijose",
 					"vocative": "prevéncijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prevencija",
+					"genitive": "prevencijos",
+					"dative": "prevencijai",
+					"accusative": "prevenciją",
+					"instrumental": "prevencija",
+					"locative": "prevencijoje",
+					"vocative": "prevencija"
+				},
+				"plural": {
+					"nominative": "prevencijos",
+					"genitive": "prevencijų",
+					"dative": "prevencijoms",
+					"accusative": "prevencijas",
+					"instrumental": "prevencijomis",
+					"locative": "prevencijose",
+					"vocative": "prevencijos"
 				}
 			}
 		}

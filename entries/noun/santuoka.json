@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sántuoka",
 	"plain": "santuoka",
+	"stressedForms": [
+		"sántuoka"
+	],
+	"plainForms": [
+		"santuoka",
+		"santuokos",
+		"santuokų",
+		"santuokai",
+		"santuokoms",
+		"santuoką",
+		"santuokas",
+		"santuokomis",
+		"santuokoje",
+		"santuokose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sántuokomis",
 					"locative": "sántuokose",
 					"vocative": "sántuokos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "santuoka",
+					"genitive": "santuokos",
+					"dative": "santuokai",
+					"accusative": "santuoką",
+					"instrumental": "santuoka",
+					"locative": "santuokoje",
+					"vocative": "santuoka"
+				},
+				"plural": {
+					"nominative": "santuokos",
+					"genitive": "santuokų",
+					"dative": "santuokoms",
+					"accusative": "santuokas",
+					"instrumental": "santuokomis",
+					"locative": "santuokose",
+					"vocative": "santuokos"
 				}
 			}
 		}

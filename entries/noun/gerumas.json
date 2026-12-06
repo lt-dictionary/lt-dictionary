@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gerùmas",
 	"plain": "gerumas",
+	"stressedForms": [
+		"gerùmas"
+	],
+	"plainForms": [
+		"gerumas",
+		"gerumai",
+		"gerumo",
+		"gerumų",
+		"gerumui",
+		"gerumams",
+		"gerumą",
+		"gerumus",
+		"gerumu",
+		"gerumais",
+		"gerume",
+		"gerumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gerùmais",
 					"locative": "gerùmuose",
 					"vocative": "gerùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gerumas",
+					"genitive": "gerumo",
+					"dative": "gerumui",
+					"accusative": "gerumą",
+					"instrumental": "gerumu",
+					"locative": "gerume",
+					"vocative": "gerume"
+				},
+				"plural": {
+					"nominative": "gerumai",
+					"genitive": "gerumų",
+					"dative": "gerumams",
+					"accusative": "gerumus",
+					"instrumental": "gerumais",
+					"locative": "gerumuose",
+					"vocative": "gerumai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dògas",
 	"plain": "dogas",
+	"stressedForms": [
+		"dògas"
+	],
+	"plainForms": [
+		"dogas",
+		"dogai",
+		"dogo",
+		"dogų",
+		"dogui",
+		"dogams",
+		"dogą",
+		"dogus",
+		"dogu",
+		"dogais",
+		"doge",
+		"doguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dògais",
 					"locative": "dòguose",
 					"vocative": "dògai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dogas",
+					"genitive": "dogo",
+					"dative": "dogui",
+					"accusative": "dogą",
+					"instrumental": "dogu",
+					"locative": "doge",
+					"vocative": "doge"
+				},
+				"plural": {
+					"nominative": "dogai",
+					"genitive": "dogų",
+					"dative": "dogams",
+					"accusative": "dogus",
+					"instrumental": "dogais",
+					"locative": "doguose",
+					"vocative": "dogai"
 				}
 			}
 		}

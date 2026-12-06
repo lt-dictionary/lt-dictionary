@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lėktùvas",
 	"plain": "lėktuvas",
+	"stressedForms": [
+		"lėktùvas"
+	],
+	"plainForms": [
+		"lėktuvas",
+		"lėktuvai",
+		"lėktuvo",
+		"lėktuvų",
+		"lėktuvui",
+		"lėktuvams",
+		"lėktuvą",
+		"lėktuvus",
+		"lėktuvu",
+		"lėktuvais",
+		"lėktuve",
+		"lėktuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lėktùvais",
 					"locative": "lėktùvuose",
 					"vocative": "lėktùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lėktuvas",
+					"genitive": "lėktuvo",
+					"dative": "lėktuvui",
+					"accusative": "lėktuvą",
+					"instrumental": "lėktuvu",
+					"locative": "lėktuve",
+					"vocative": "lėktuve"
+				},
+				"plural": {
+					"nominative": "lėktuvai",
+					"genitive": "lėktuvų",
+					"dative": "lėktuvams",
+					"accusative": "lėktuvus",
+					"instrumental": "lėktuvais",
+					"locative": "lėktuvuose",
+					"vocative": "lėktuvai"
 				}
 			}
 		}

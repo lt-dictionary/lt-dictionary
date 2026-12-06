@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kùnigas",
 	"plain": "kunigas",
+	"stressedForms": [
+		"kùnigas"
+	],
+	"plainForms": [
+		"kunigas",
+		"kunigai",
+		"kunigo",
+		"kunigų",
+		"kunigui",
+		"kunigams",
+		"kunigą",
+		"kunigus",
+		"kunigu",
+		"kunigais",
+		"kunige",
+		"kuniguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kùnigais",
 					"locative": "kùniguose",
 					"vocative": "kùnigai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kunigas",
+					"genitive": "kunigo",
+					"dative": "kunigui",
+					"accusative": "kunigą",
+					"instrumental": "kunigu",
+					"locative": "kunige",
+					"vocative": "kunige"
+				},
+				"plural": {
+					"nominative": "kunigai",
+					"genitive": "kunigų",
+					"dative": "kunigams",
+					"accusative": "kunigus",
+					"instrumental": "kunigais",
+					"locative": "kuniguose",
+					"vocative": "kunigai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lẽdas",
 	"plain": "ledas",
+	"stressedForms": [
+		"lẽdas"
+	],
+	"plainForms": [
+		"ledas",
+		"ledai",
+		"ledo",
+		"ledų",
+		"ledui",
+		"ledams",
+		"ledą",
+		"ledus",
+		"ledu",
+		"ledais",
+		"lede",
+		"leduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ledaĩs",
 					"locative": "leduosè",
 					"vocative": "ledaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ledas",
+					"genitive": "ledo",
+					"dative": "ledui",
+					"accusative": "ledą",
+					"instrumental": "ledu",
+					"locative": "lede",
+					"vocative": "lede"
+				},
+				"plural": {
+					"nominative": "ledai",
+					"genitive": "ledų",
+					"dative": "ledams",
+					"accusative": "ledus",
+					"instrumental": "ledais",
+					"locative": "leduose",
+					"vocative": "ledai"
 				}
 			}
 		}

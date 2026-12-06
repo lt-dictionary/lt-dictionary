@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nusprę̃sti",
 	"plain": "nuspręsti",
+	"stressedForms": [
+		"nusprę̃sti"
+	],
+	"plainForms": [
+		"nuspręsti",
+		"nusprendžiu",
+		"nusprendžiau",
+		"nuspręsdavau",
+		"nuspręsiu",
+		"nuspręsčiau",
+		"nusprendi",
+		"nusprendei",
+		"nuspręsdavai",
+		"nuspręsi",
+		"nuspręstum",
+		"nuspręstumei",
+		"nusprendžia",
+		"nusprendė",
+		"nuspręsdavo",
+		"nuspręs",
+		"nuspręstų",
+		"nusprendžiame",
+		"nusprendžiam",
+		"nusprendėme",
+		"nusprendėm",
+		"nuspręsdavome",
+		"nuspręsdavom",
+		"nuspręsime",
+		"nuspręsim",
+		"nuspręstumėme",
+		"nuspręstumėm",
+		"nuspręstume",
+		"nusprendžiate",
+		"nusprendžiat",
+		"nusprendėte",
+		"nusprendėt",
+		"nuspręsdavote",
+		"nuspręsdavot",
+		"nuspręsite",
+		"nuspręsit",
+		"nuspręstumėte",
+		"nuspręstumėt",
+		"nuspręsk",
+		"nuspręski",
+		"nuspręskime",
+		"nuspręskim",
+		"nuspręskite",
+		"nuspręskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nusprę̃sk, nusprę̃ski",
 					"secondPlural": "nusprę̃skite, nusprę̃skit",
 					"firstPlural": "nusprę̃skime, nusprę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nusprendžiu",
+					"secondSingular": "nusprendi",
+					"thirdSingular": "nusprendžia",
+					"firstPlural": "nusprendžiame, nusprendžiam",
+					"secondPlural": "nusprendžiate, nusprendžiat",
+					"thirdPlural": "nusprendžia"
+				},
+				"past": {
+					"firstSingular": "nusprendžiau",
+					"secondSingular": "nusprendei",
+					"thirdSingular": "nusprendė",
+					"firstPlural": "nusprendėme, nusprendėm",
+					"secondPlural": "nusprendėte, nusprendėt",
+					"thirdPlural": "nusprendė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuspręsdavau",
+					"secondSingular": "nuspręsdavai",
+					"thirdSingular": "nuspręsdavo",
+					"firstPlural": "nuspręsdavome, nuspręsdavom",
+					"secondPlural": "nuspręsdavote, nuspręsdavot",
+					"thirdPlural": "nuspręsdavo"
+				},
+				"future": {
+					"firstSingular": "nuspręsiu",
+					"secondSingular": "nuspręsi",
+					"thirdSingular": "nuspręs",
+					"firstPlural": "nuspręsime, nuspręsim",
+					"secondPlural": "nuspręsite, nuspręsit",
+					"thirdPlural": "nuspręs"
+				},
+				"conditional": {
+					"firstSingular": "nuspręsčiau",
+					"secondSingular": "nuspręstum, nuspręstumei",
+					"thirdSingular": "nuspręstų",
+					"firstPlural": "nuspręstumėme, nuspręstumėm, nuspręstume",
+					"secondPlural": "nuspręstumėte, nuspręstumėt",
+					"thirdPlural": "nuspręstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuspręsk, nuspręski",
+					"secondPlural": "nuspręskite, nuspręskit",
+					"firstPlural": "nuspręskime, nuspręskim"
 				}
 			}
 		}

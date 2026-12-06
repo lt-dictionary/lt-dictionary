@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "peršálti",
 	"plain": "peršalti",
+	"stressedForms": [
+		"peršálti"
+	],
+	"plainForms": [
+		"peršalti",
+		"peršąlu",
+		"peršalau",
+		"peršaldavau",
+		"peršalsiu",
+		"peršalčiau",
+		"peršąli",
+		"peršalai",
+		"peršaldavai",
+		"peršalsi",
+		"peršaltum",
+		"peršaltumei",
+		"peršąla",
+		"peršalo",
+		"peršaldavo",
+		"peršals",
+		"peršaltų",
+		"peršąlame",
+		"peršąlam",
+		"peršalome",
+		"peršalom",
+		"peršaldavome",
+		"peršaldavom",
+		"peršalsime",
+		"peršalsim",
+		"peršaltumėme",
+		"peršaltumėm",
+		"peršaltume",
+		"peršąlate",
+		"peršąlat",
+		"peršalote",
+		"peršalot",
+		"peršaldavote",
+		"peršaldavot",
+		"peršalsite",
+		"peršalsit",
+		"peršaltumėte",
+		"peršaltumėt",
+		"peršalk",
+		"peršalki",
+		"peršalkime",
+		"peršalkim",
+		"peršalkite",
+		"peršalkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "peršálk, peršálki",
 					"secondPlural": "peršálkite, peršálkit",
 					"firstPlural": "peršálkime, peršálkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "peršąlu",
+					"secondSingular": "peršąli",
+					"thirdSingular": "peršąla",
+					"firstPlural": "peršąlame, peršąlam",
+					"secondPlural": "peršąlate, peršąlat",
+					"thirdPlural": "peršąla"
+				},
+				"past": {
+					"firstSingular": "peršalau",
+					"secondSingular": "peršalai",
+					"thirdSingular": "peršalo",
+					"firstPlural": "peršalome, peršalom",
+					"secondPlural": "peršalote, peršalot",
+					"thirdPlural": "peršalo"
+				},
+				"pastFrequent": {
+					"firstSingular": "peršaldavau",
+					"secondSingular": "peršaldavai",
+					"thirdSingular": "peršaldavo",
+					"firstPlural": "peršaldavome, peršaldavom",
+					"secondPlural": "peršaldavote, peršaldavot",
+					"thirdPlural": "peršaldavo"
+				},
+				"future": {
+					"firstSingular": "peršalsiu",
+					"secondSingular": "peršalsi",
+					"thirdSingular": "peršals",
+					"firstPlural": "peršalsime, peršalsim",
+					"secondPlural": "peršalsite, peršalsit",
+					"thirdPlural": "peršals"
+				},
+				"conditional": {
+					"firstSingular": "peršalčiau",
+					"secondSingular": "peršaltum, peršaltumei",
+					"thirdSingular": "peršaltų",
+					"firstPlural": "peršaltumėme, peršaltumėm, peršaltume",
+					"secondPlural": "peršaltumėte, peršaltumėt",
+					"thirdPlural": "peršaltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "peršalk, peršalki",
+					"secondPlural": "peršalkite, peršalkit",
+					"firstPlural": "peršalkime, peršalkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prãšymas",
 	"plain": "prašymas",
+	"stressedForms": [
+		"prãšymas"
+	],
+	"plainForms": [
+		"prašymas",
+		"prašymai",
+		"prašymo",
+		"prašymų",
+		"prašymui",
+		"prašymams",
+		"prašymą",
+		"prašymus",
+		"prašymu",
+		"prašymais",
+		"prašyme",
+		"prašymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prãšymais",
 					"locative": "prãšymuose",
 					"vocative": "prãšymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prašymas",
+					"genitive": "prašymo",
+					"dative": "prašymui",
+					"accusative": "prašymą",
+					"instrumental": "prašymu",
+					"locative": "prašyme",
+					"vocative": "prašyme"
+				},
+				"plural": {
+					"nominative": "prašymai",
+					"genitive": "prašymų",
+					"dative": "prašymams",
+					"accusative": "prašymus",
+					"instrumental": "prašymais",
+					"locative": "prašymuose",
+					"vocative": "prašymai"
 				}
 			}
 		}

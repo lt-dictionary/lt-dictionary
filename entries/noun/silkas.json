@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šil̃kas",
 	"plain": "šilkas",
+	"stressedForms": [
+		"šil̃kas"
+	],
+	"plainForms": [
+		"šilkas",
+		"šilkai",
+		"šilko",
+		"šilkų",
+		"šilkui",
+		"šilkams",
+		"šilką",
+		"šilkus",
+		"šilku",
+		"šilkais",
+		"šilke",
+		"šilkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šilkaĩs",
 					"locative": "šilkuosè",
 					"vocative": "šilkaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šilkas",
+					"genitive": "šilko",
+					"dative": "šilkui",
+					"accusative": "šilką",
+					"instrumental": "šilku",
+					"locative": "šilke",
+					"vocative": "šilke"
+				},
+				"plural": {
+					"nominative": "šilkai",
+					"genitive": "šilkų",
+					"dative": "šilkams",
+					"accusative": "šilkus",
+					"instrumental": "šilkais",
+					"locative": "šilkuose",
+					"vocative": "šilkai"
 				}
 			}
 		}

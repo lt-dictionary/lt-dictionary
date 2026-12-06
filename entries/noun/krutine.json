@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "krūtìnė",
 	"plain": "krūtinė",
+	"stressedForms": [
+		"krūtìnė"
+	],
+	"plainForms": [
+		"krūtinė",
+		"krūtinės",
+		"krūtinių",
+		"krūtinei",
+		"krūtinėms",
+		"krūtinę",
+		"krūtines",
+		"krūtine",
+		"krūtinėmis",
+		"krūtinėje",
+		"krūtinėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "krūtìnėmis",
 					"locative": "krūtìnėse",
 					"vocative": "krūtìnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krūtinė",
+					"genitive": "krūtinės",
+					"dative": "krūtinei",
+					"accusative": "krūtinę",
+					"instrumental": "krūtine",
+					"locative": "krūtinėje",
+					"vocative": "krūtine"
+				},
+				"plural": {
+					"nominative": "krūtinės",
+					"genitive": "krūtinių",
+					"dative": "krūtinėms",
+					"accusative": "krūtines",
+					"instrumental": "krūtinėmis",
+					"locative": "krūtinėse",
+					"vocative": "krūtinės"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "knygýnas",
 	"plain": "knygynas",
+	"stressedForms": [
+		"knygýnas"
+	],
+	"plainForms": [
+		"knygynas",
+		"knygynai",
+		"knygyno",
+		"knygynų",
+		"knygynui",
+		"knygynams",
+		"knygyną",
+		"knygynus",
+		"knygynu",
+		"knygynais",
+		"knygyne",
+		"knygynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "knygýnais",
 					"locative": "knygýnuose",
 					"vocative": "knygýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "knygynas",
+					"genitive": "knygyno",
+					"dative": "knygynui",
+					"accusative": "knygyną",
+					"instrumental": "knygynu",
+					"locative": "knygyne",
+					"vocative": "knygyne"
+				},
+				"plural": {
+					"nominative": "knygynai",
+					"genitive": "knygynų",
+					"dative": "knygynams",
+					"accusative": "knygynus",
+					"instrumental": "knygynais",
+					"locative": "knygynuose",
+					"vocative": "knygynai"
 				}
 			}
 		}

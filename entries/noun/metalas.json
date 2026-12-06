@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "metãlas",
 	"plain": "metalas",
+	"stressedForms": [
+		"metãlas"
+	],
+	"plainForms": [
+		"metalas",
+		"metalai",
+		"metalo",
+		"metalų",
+		"metalui",
+		"metalams",
+		"metalą",
+		"metalus",
+		"metalu",
+		"metalais",
+		"metale",
+		"metaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "metãlais",
 					"locative": "metãluose",
 					"vocative": "metãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "metalas",
+					"genitive": "metalo",
+					"dative": "metalui",
+					"accusative": "metalą",
+					"instrumental": "metalu",
+					"locative": "metale",
+					"vocative": "metale"
+				},
+				"plural": {
+					"nominative": "metalai",
+					"genitive": "metalų",
+					"dative": "metalams",
+					"accusative": "metalus",
+					"instrumental": "metalais",
+					"locative": "metaluose",
+					"vocative": "metalai"
 				}
 			}
 		}

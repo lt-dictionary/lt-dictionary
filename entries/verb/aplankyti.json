@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aplankýti",
 	"plain": "aplankyti",
+	"stressedForms": [
+		"aplankýti"
+	],
+	"plainForms": [
+		"aplankyti",
+		"aplankau",
+		"aplankiau",
+		"aplankydavau",
+		"aplankysiu",
+		"aplankyčiau",
+		"aplankai",
+		"aplankei",
+		"aplankydavai",
+		"aplankysi",
+		"aplankytum",
+		"aplankytumei",
+		"aplanko",
+		"aplankė",
+		"aplankydavo",
+		"aplankys",
+		"aplankytų",
+		"aplankome",
+		"aplankom",
+		"aplankėme",
+		"aplankėm",
+		"aplankydavome",
+		"aplankydavom",
+		"aplankysime",
+		"aplankysim",
+		"aplankytumėme",
+		"aplankytumėm",
+		"aplankytume",
+		"aplankote",
+		"aplankot",
+		"aplankėte",
+		"aplankėt",
+		"aplankydavote",
+		"aplankydavot",
+		"aplankysite",
+		"aplankysit",
+		"aplankytumėte",
+		"aplankytumėt",
+		"aplankyk",
+		"aplankyki",
+		"aplankykime",
+		"aplankykim",
+		"aplankykite",
+		"aplankykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aplankýk, aplankýki",
 					"secondPlural": "aplankýkite, aplankýkit",
 					"firstPlural": "aplankýkime, aplankýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aplankau",
+					"secondSingular": "aplankai",
+					"thirdSingular": "aplanko",
+					"firstPlural": "aplankome, aplankom",
+					"secondPlural": "aplankote, aplankot",
+					"thirdPlural": "aplanko"
+				},
+				"past": {
+					"firstSingular": "aplankiau",
+					"secondSingular": "aplankei",
+					"thirdSingular": "aplankė",
+					"firstPlural": "aplankėme, aplankėm",
+					"secondPlural": "aplankėte, aplankėt",
+					"thirdPlural": "aplankė"
+				},
+				"pastFrequent": {
+					"firstSingular": "aplankydavau",
+					"secondSingular": "aplankydavai",
+					"thirdSingular": "aplankydavo",
+					"firstPlural": "aplankydavome, aplankydavom",
+					"secondPlural": "aplankydavote, aplankydavot",
+					"thirdPlural": "aplankydavo"
+				},
+				"future": {
+					"firstSingular": "aplankysiu",
+					"secondSingular": "aplankysi",
+					"thirdSingular": "aplankys",
+					"firstPlural": "aplankysime, aplankysim",
+					"secondPlural": "aplankysite, aplankysit",
+					"thirdPlural": "aplankys"
+				},
+				"conditional": {
+					"firstSingular": "aplankyčiau",
+					"secondSingular": "aplankytum, aplankytumei",
+					"thirdSingular": "aplankytų",
+					"firstPlural": "aplankytumėme, aplankytumėm, aplankytume",
+					"secondPlural": "aplankytumėte, aplankytumėt",
+					"thirdPlural": "aplankytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aplankyk, aplankyki",
+					"secondPlural": "aplankykite, aplankykit",
+					"firstPlural": "aplankykime, aplankykim"
 				}
 			}
 		}

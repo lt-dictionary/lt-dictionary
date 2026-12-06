@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "koplýčia",
 	"plain": "koplyčia",
+	"stressedForms": [
+		"koplýčia"
+	],
+	"plainForms": [
+		"koplyčia",
+		"koplyčios",
+		"koplyčių",
+		"koplyčiai",
+		"koplyčioms",
+		"koplyčią",
+		"koplyčias",
+		"koplyčiomis",
+		"koplyčioje",
+		"koplyčiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "koplýčiomis",
 					"locative": "koplýčiose",
 					"vocative": "koplýčios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "koplyčia",
+					"genitive": "koplyčios",
+					"dative": "koplyčiai",
+					"accusative": "koplyčią",
+					"instrumental": "koplyčia",
+					"locative": "koplyčioje",
+					"vocative": "koplyčia"
+				},
+				"plural": {
+					"nominative": "koplyčios",
+					"genitive": "koplyčių",
+					"dative": "koplyčioms",
+					"accusative": "koplyčias",
+					"instrumental": "koplyčiomis",
+					"locative": "koplyčiose",
+					"vocative": "koplyčios"
 				}
 			}
 		}

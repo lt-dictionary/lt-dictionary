@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "ateĩvis",
 	"plain": "ateivis",
+	"stressedForms": [
+		"ateĩvis"
+	],
+	"plainForms": [
+		"ateivis",
+		"ateiviai",
+		"ateivio",
+		"ateivių",
+		"ateiviui",
+		"ateiviams",
+		"ateivį",
+		"ateivius",
+		"ateiviu",
+		"ateiviais",
+		"ateivyje",
+		"ateiviuose",
+		"ateivi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "ateĩviais",
 					"locative": "ateĩviuose",
 					"vocative": "ateĩviai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ateivis",
+					"genitive": "ateivio",
+					"dative": "ateiviui",
+					"accusative": "ateivį",
+					"instrumental": "ateiviu",
+					"locative": "ateivyje",
+					"vocative": "ateivi"
+				},
+				"plural": {
+					"nominative": "ateiviai",
+					"genitive": "ateivių",
+					"dative": "ateiviams",
+					"accusative": "ateivius",
+					"instrumental": "ateiviais",
+					"locative": "ateiviuose",
+					"vocative": "ateiviai"
 				}
 			}
 		}

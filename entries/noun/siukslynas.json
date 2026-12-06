@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šiukšlýnas",
 	"plain": "šiukšlynas",
+	"stressedForms": [
+		"šiukšlýnas"
+	],
+	"plainForms": [
+		"šiukšlynas",
+		"šiukšlynai",
+		"šiukšlyno",
+		"šiukšlynų",
+		"šiukšlynui",
+		"šiukšlynams",
+		"šiukšlyną",
+		"šiukšlynus",
+		"šiukšlynu",
+		"šiukšlynais",
+		"šiukšlyne",
+		"šiukšlynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šiukšlýnais",
 					"locative": "šiukšlýnuose",
 					"vocative": "šiukšlýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiukšlynas",
+					"genitive": "šiukšlyno",
+					"dative": "šiukšlynui",
+					"accusative": "šiukšlyną",
+					"instrumental": "šiukšlynu",
+					"locative": "šiukšlyne",
+					"vocative": "šiukšlyne"
+				},
+				"plural": {
+					"nominative": "šiukšlynai",
+					"genitive": "šiukšlynų",
+					"dative": "šiukšlynams",
+					"accusative": "šiukšlynus",
+					"instrumental": "šiukšlynais",
+					"locative": "šiukšlynuose",
+					"vocative": "šiukšlynai"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ekonòminis",
 	"plain": "ekonominis",
+	"stressedForms": [
+		"ekonòminis"
+	],
+	"plainForms": [
+		"ekonominis",
+		"ekonominiai",
+		"ekonominė",
+		"ekonominės",
+		"ekonominio",
+		"ekonominių",
+		"ekonominiam",
+		"ekonominiams",
+		"ekonominei",
+		"ekonominėms",
+		"ekonominį",
+		"ekonominius",
+		"ekonominę",
+		"ekonomines",
+		"ekonominiu",
+		"ekonominiais",
+		"ekonomine",
+		"ekonominėmis",
+		"ekonominiame",
+		"ekonominiuose",
+		"ekonominėje",
+		"ekonominėse",
+		"ekonominysis",
+		"ekonominieji",
+		"ekonominioji",
+		"ekonominiosios",
+		"ekonominiojo",
+		"ekonominiųjų",
+		"ekonominiajam",
+		"ekonominiesiems",
+		"ekonominiajai",
+		"ekonominiosioms",
+		"ekonominįjį",
+		"ekonominiuosius",
+		"ekonominiąją",
+		"ekonominiąsias",
+		"ekonominiuoju",
+		"ekonominiaisiais",
+		"ekonominiąja",
+		"ekonominiosiomis",
+		"ekonominiajame",
+		"ekonominiuosiuose",
+		"ekonominiojoje",
+		"ekonominiosiose",
+		"ekonominesnis",
+		"ekonominesni",
+		"ekonominesnė",
+		"ekonominesnės",
+		"ekonominesnio",
+		"ekonominesnių",
+		"ekonominesniam",
+		"ekonominesniems",
+		"ekonominesnei",
+		"ekonominesnėms",
+		"ekonominesnį",
+		"ekonominesnius",
+		"ekonominesnę",
+		"ekonominesnes",
+		"ekonominesniu",
+		"ekonominesniais",
+		"ekonominesne",
+		"ekonominesnėmis",
+		"ekonominesniame",
+		"ekonominesniuose",
+		"ekonominesnėje",
+		"ekonominesnėse",
+		"ekonominiausias",
+		"ekonominiausi",
+		"ekonominiausia",
+		"ekonominiausios",
+		"ekonominiausio",
+		"ekonominiausių",
+		"ekonominiausiam",
+		"ekonominiausiems",
+		"ekonominiausiai",
+		"ekonominiausioms",
+		"ekonominiausią",
+		"ekonominiausius",
+		"ekonominiausiu",
+		"ekonominiausiais",
+		"ekonominiausiomis",
+		"ekonominiausiame",
+		"ekonominiausiuose",
+		"ekonominiausioje",
+		"ekonominiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "ekonominiáusiomis",
 					"locative": "ekonominiáusiose",
 					"vocative": "ekonominiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekonominis",
+					"genitive": "ekonominio",
+					"dative": "ekonominiam",
+					"accusative": "ekonominį",
+					"instrumental": "ekonominiu",
+					"locative": "ekonominiame",
+					"vocative": "ekonominis"
+				},
+				"masculine.plural": {
+					"nominative": "ekonominiai",
+					"genitive": "ekonominių",
+					"dative": "ekonominiams",
+					"accusative": "ekonominius",
+					"instrumental": "ekonominiais",
+					"locative": "ekonominiuose",
+					"vocative": "ekonominiai"
+				},
+				"feminine.singular": {
+					"nominative": "ekonominė",
+					"genitive": "ekonominės",
+					"dative": "ekonominei",
+					"accusative": "ekonominę",
+					"instrumental": "ekonomine",
+					"locative": "ekonominėje",
+					"vocative": "ekonominė"
+				},
+				"feminine.plural": {
+					"nominative": "ekonominės",
+					"genitive": "ekonominių",
+					"dative": "ekonominėms",
+					"accusative": "ekonomines",
+					"instrumental": "ekonominėmis",
+					"locative": "ekonominėse",
+					"vocative": "ekonominės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekonominysis",
+					"genitive": "ekonominiojo",
+					"dative": "ekonominiajam",
+					"accusative": "ekonominįjį",
+					"instrumental": "ekonominiuoju",
+					"locative": "ekonominiajame",
+					"vocative": "ekonominysis"
+				},
+				"masculine.plural": {
+					"nominative": "ekonominieji",
+					"genitive": "ekonominiųjų",
+					"dative": "ekonominiesiems",
+					"accusative": "ekonominiuosius",
+					"instrumental": "ekonominiaisiais",
+					"locative": "ekonominiuosiuose",
+					"vocative": "ekonominieji"
+				},
+				"feminine.singular": {
+					"nominative": "ekonominioji",
+					"genitive": "ekonominiosios",
+					"dative": "ekonominiajai",
+					"accusative": "ekonominiąją",
+					"instrumental": "ekonominiąja",
+					"locative": "ekonominiojoje",
+					"vocative": "ekonominioji"
+				},
+				"feminine.plural": {
+					"nominative": "ekonominiosios",
+					"genitive": "ekonominiųjų",
+					"dative": "ekonominiosioms",
+					"accusative": "ekonominiąsias",
+					"instrumental": "ekonominiosiomis",
+					"locative": "ekonominiosiose",
+					"vocative": "ekonominiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ekonominesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekonominesnis",
+					"genitive": "ekonominesnio",
+					"dative": "ekonominesniam",
+					"accusative": "ekonominesnį",
+					"instrumental": "ekonominesniu",
+					"locative": "ekonominesniame",
+					"vocative": "ekonominesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ekonominesni",
+					"genitive": "ekonominesnių",
+					"dative": "ekonominesniems",
+					"accusative": "ekonominesnius",
+					"instrumental": "ekonominesniais",
+					"locative": "ekonominesniuose",
+					"vocative": "ekonominesni"
+				},
+				"feminine.singular": {
+					"nominative": "ekonominesnė",
+					"genitive": "ekonominesnės",
+					"dative": "ekonominesnei",
+					"accusative": "ekonominesnę",
+					"instrumental": "ekonominesne",
+					"locative": "ekonominesnėje",
+					"vocative": "ekonominesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ekonominesnės",
+					"genitive": "ekonominesnių",
+					"dative": "ekonominesnėms",
+					"accusative": "ekonominesnes",
+					"instrumental": "ekonominesnėmis",
+					"locative": "ekonominesnėse",
+					"vocative": "ekonominesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ekonominiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ekonominiausias",
+					"genitive": "ekonominiausio",
+					"dative": "ekonominiausiam",
+					"accusative": "ekonominiausią",
+					"instrumental": "ekonominiausiu",
+					"locative": "ekonominiausiame",
+					"vocative": "ekonominiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ekonominiausi",
+					"genitive": "ekonominiausių",
+					"dative": "ekonominiausiems",
+					"accusative": "ekonominiausius",
+					"instrumental": "ekonominiausiais",
+					"locative": "ekonominiausiuose",
+					"vocative": "ekonominiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ekonominiausia",
+					"genitive": "ekonominiausios",
+					"dative": "ekonominiausiai",
+					"accusative": "ekonominiausią",
+					"instrumental": "ekonominiausia",
+					"locative": "ekonominiausioje",
+					"vocative": "ekonominiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ekonominiausios",
+					"genitive": "ekonominiausių",
+					"dative": "ekonominiausioms",
+					"accusative": "ekonominiausias",
+					"instrumental": "ekonominiausiomis",
+					"locative": "ekonominiausiose",
+					"vocative": "ekonominiausios"
 				}
 			}
 		}

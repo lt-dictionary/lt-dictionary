@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kalbė́ti",
 	"plain": "kalbėti",
+	"stressedForms": [
+		"kalbė́ti"
+	],
+	"plainForms": [
+		"kalbėti",
+		"kalbu",
+		"kalbėjau",
+		"kalbėdavau",
+		"kalbėsiu",
+		"kalbėčiau",
+		"kalbi",
+		"kalbėjai",
+		"kalbėdavai",
+		"kalbėsi",
+		"kalbėtum",
+		"kalbėtumei",
+		"kalba",
+		"kalbėjo",
+		"kalbėdavo",
+		"kalbės",
+		"kalbėtų",
+		"kalbame",
+		"kalbam",
+		"kalbėjome",
+		"kalbėjom",
+		"kalbėdavome",
+		"kalbėdavom",
+		"kalbėsime",
+		"kalbėsim",
+		"kalbėtumėme",
+		"kalbėtumėm",
+		"kalbėtume",
+		"kalbate",
+		"kalbat",
+		"kalbėjote",
+		"kalbėjot",
+		"kalbėdavote",
+		"kalbėdavot",
+		"kalbėsite",
+		"kalbėsit",
+		"kalbėtumėte",
+		"kalbėtumėt",
+		"kalbėk",
+		"kalbėki",
+		"kalbėkime",
+		"kalbėkim",
+		"kalbėkite",
+		"kalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kalbė́k, kalbė́ki",
 					"secondPlural": "kalbė́kite, kalbė́kit",
 					"firstPlural": "kalbė́kime, kalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kalbu",
+					"secondSingular": "kalbi",
+					"thirdSingular": "kalba",
+					"firstPlural": "kalbame, kalbam",
+					"secondPlural": "kalbate, kalbat",
+					"thirdPlural": "kalba"
+				},
+				"past": {
+					"firstSingular": "kalbėjau",
+					"secondSingular": "kalbėjai",
+					"thirdSingular": "kalbėjo",
+					"firstPlural": "kalbėjome, kalbėjom",
+					"secondPlural": "kalbėjote, kalbėjot",
+					"thirdPlural": "kalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kalbėdavau",
+					"secondSingular": "kalbėdavai",
+					"thirdSingular": "kalbėdavo",
+					"firstPlural": "kalbėdavome, kalbėdavom",
+					"secondPlural": "kalbėdavote, kalbėdavot",
+					"thirdPlural": "kalbėdavo"
+				},
+				"future": {
+					"firstSingular": "kalbėsiu",
+					"secondSingular": "kalbėsi",
+					"thirdSingular": "kalbės",
+					"firstPlural": "kalbėsime, kalbėsim",
+					"secondPlural": "kalbėsite, kalbėsit",
+					"thirdPlural": "kalbės"
+				},
+				"conditional": {
+					"firstSingular": "kalbėčiau",
+					"secondSingular": "kalbėtum, kalbėtumei",
+					"thirdSingular": "kalbėtų",
+					"firstPlural": "kalbėtumėme, kalbėtumėm, kalbėtume",
+					"secondPlural": "kalbėtumėte, kalbėtumėt",
+					"thirdPlural": "kalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kalbėk, kalbėki",
+					"secondPlural": "kalbėkite, kalbėkit",
+					"firstPlural": "kalbėkime, kalbėkim"
 				}
 			}
 		}

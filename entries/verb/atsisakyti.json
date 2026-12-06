@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsisakýti",
 	"plain": "atsisakyti",
+	"stressedForms": [
+		"atsisakýti"
+	],
+	"plainForms": [
+		"atsisakyti",
+		"atsisakau",
+		"atsisakiau",
+		"atsisakydavau",
+		"atsisakysiu",
+		"atsisakyčiau",
+		"atsisakai",
+		"atsisakei",
+		"atsisakydavai",
+		"atsisakysi",
+		"atsisakytum",
+		"atsisakytumei",
+		"atsisako",
+		"atsisakė",
+		"atsisakydavo",
+		"atsisakys",
+		"atsisakytų",
+		"atsisakome",
+		"atsisakom",
+		"atsisakėme",
+		"atsisakėm",
+		"atsisakydavome",
+		"atsisakydavom",
+		"atsisakysime",
+		"atsisakysim",
+		"atsisakytumėme",
+		"atsisakytumėm",
+		"atsisakytume",
+		"atsisakote",
+		"atsisakot",
+		"atsisakėte",
+		"atsisakėt",
+		"atsisakydavote",
+		"atsisakydavot",
+		"atsisakysite",
+		"atsisakysit",
+		"atsisakytumėte",
+		"atsisakytumėt",
+		"atsisakyk",
+		"atsisakyki",
+		"atsisakykime",
+		"atsisakykim",
+		"atsisakykite",
+		"atsisakykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsisakýk, atsisakýki",
 					"secondPlural": "atsisakýkite, atsisakýkit",
 					"firstPlural": "atsisakýkime, atsisakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsisakau",
+					"secondSingular": "atsisakai",
+					"thirdSingular": "atsisako",
+					"firstPlural": "atsisakome, atsisakom",
+					"secondPlural": "atsisakote, atsisakot",
+					"thirdPlural": "atsisako"
+				},
+				"past": {
+					"firstSingular": "atsisakiau",
+					"secondSingular": "atsisakei",
+					"thirdSingular": "atsisakė",
+					"firstPlural": "atsisakėme, atsisakėm",
+					"secondPlural": "atsisakėte, atsisakėt",
+					"thirdPlural": "atsisakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsisakydavau",
+					"secondSingular": "atsisakydavai",
+					"thirdSingular": "atsisakydavo",
+					"firstPlural": "atsisakydavome, atsisakydavom",
+					"secondPlural": "atsisakydavote, atsisakydavot",
+					"thirdPlural": "atsisakydavo"
+				},
+				"future": {
+					"firstSingular": "atsisakysiu",
+					"secondSingular": "atsisakysi",
+					"thirdSingular": "atsisakys",
+					"firstPlural": "atsisakysime, atsisakysim",
+					"secondPlural": "atsisakysite, atsisakysit",
+					"thirdPlural": "atsisakys"
+				},
+				"conditional": {
+					"firstSingular": "atsisakyčiau",
+					"secondSingular": "atsisakytum, atsisakytumei",
+					"thirdSingular": "atsisakytų",
+					"firstPlural": "atsisakytumėme, atsisakytumėm, atsisakytume",
+					"secondPlural": "atsisakytumėte, atsisakytumėt",
+					"thirdPlural": "atsisakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsisakyk, atsisakyki",
+					"secondPlural": "atsisakykite, atsisakykit",
+					"firstPlural": "atsisakykime, atsisakykim"
 				}
 			}
 		}

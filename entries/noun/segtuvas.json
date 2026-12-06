@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "segtùvas",
 	"plain": "segtuvas",
+	"stressedForms": [
+		"segtùvas"
+	],
+	"plainForms": [
+		"segtuvas",
+		"segtuvai",
+		"segtuvo",
+		"segtuvų",
+		"segtuvui",
+		"segtuvams",
+		"segtuvą",
+		"segtuvus",
+		"segtuvu",
+		"segtuvais",
+		"segtuve",
+		"segtuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "segtùvais",
 					"locative": "segtùvuose",
 					"vocative": "segtùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "segtuvas",
+					"genitive": "segtuvo",
+					"dative": "segtuvui",
+					"accusative": "segtuvą",
+					"instrumental": "segtuvu",
+					"locative": "segtuve",
+					"vocative": "segtuve"
+				},
+				"plural": {
+					"nominative": "segtuvai",
+					"genitive": "segtuvų",
+					"dative": "segtuvams",
+					"accusative": "segtuvus",
+					"instrumental": "segtuvais",
+					"locative": "segtuvuose",
+					"vocative": "segtuvai"
 				}
 			}
 		}

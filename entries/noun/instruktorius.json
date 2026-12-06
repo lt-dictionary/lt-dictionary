@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "instrùktorius",
 	"plain": "instruktorius",
+	"stressedForms": [
+		"instrùktorius"
+	],
+	"plainForms": [
+		"instruktorius",
+		"instruktoriai",
+		"instruktoriaus",
+		"instruktorių",
+		"instruktoriui",
+		"instruktoriams",
+		"instruktoriumi",
+		"instruktoriais",
+		"instruktoriuje",
+		"instruktoriuose",
+		"instruktoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "instrùktoriais",
 					"locative": "instrùktoriuose",
 					"vocative": "instrùktoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "instruktorius",
+					"genitive": "instruktoriaus",
+					"dative": "instruktoriui",
+					"accusative": "instruktorių",
+					"instrumental": "instruktoriumi",
+					"locative": "instruktoriuje",
+					"vocative": "instruktoriau"
+				},
+				"plural": {
+					"nominative": "instruktoriai",
+					"genitive": "instruktorių",
+					"dative": "instruktoriams",
+					"accusative": "instruktorius",
+					"instrumental": "instruktoriais",
+					"locative": "instruktoriuose",
+					"vocative": "instruktoriai"
 				}
 			}
 		}

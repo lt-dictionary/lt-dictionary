@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "leñkas",
 	"plain": "lenkas",
+	"stressedForms": [
+		"leñkas"
+	],
+	"plainForms": [
+		"lenkas",
+		"lenkai",
+		"lenko",
+		"lenkų",
+		"lenkui",
+		"lenkams",
+		"lenką",
+		"lenkus",
+		"lenku",
+		"lenkais",
+		"lenke",
+		"lenkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "leñkais",
 					"locative": "leñkuose",
 					"vocative": "leñkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lenkas",
+					"genitive": "lenko",
+					"dative": "lenkui",
+					"accusative": "lenką",
+					"instrumental": "lenku",
+					"locative": "lenke",
+					"vocative": "lenke"
+				},
+				"plural": {
+					"nominative": "lenkai",
+					"genitive": "lenkų",
+					"dative": "lenkams",
+					"accusative": "lenkus",
+					"instrumental": "lenkais",
+					"locative": "lenkuose",
+					"vocative": "lenkai"
 				}
 			}
 		}

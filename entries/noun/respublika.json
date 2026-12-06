@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "respùblika",
 	"plain": "respublika",
+	"stressedForms": [
+		"respùblika"
+	],
+	"plainForms": [
+		"respublika",
+		"respublikos",
+		"respublikų",
+		"respublikai",
+		"respublikoms",
+		"respubliką",
+		"respublikas",
+		"respublikomis",
+		"respublikoje",
+		"respublikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "respùblikomis",
 					"locative": "respùblikose",
 					"vocative": "respùblikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "respublika",
+					"genitive": "respublikos",
+					"dative": "respublikai",
+					"accusative": "respubliką",
+					"instrumental": "respublika",
+					"locative": "respublikoje",
+					"vocative": "respublika"
+				},
+				"plural": {
+					"nominative": "respublikos",
+					"genitive": "respublikų",
+					"dative": "respublikoms",
+					"accusative": "respublikas",
+					"instrumental": "respublikomis",
+					"locative": "respublikose",
+					"vocative": "respublikos"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "medžiótojas",
 	"plain": "medžiotojas",
+	"stressedForms": [
+		"medžiótojas"
+	],
+	"plainForms": [
+		"medžiotojas",
+		"medžiotojai",
+		"medžiotojo",
+		"medžiotojų",
+		"medžiotojui",
+		"medžiotojams",
+		"medžiotoją",
+		"medžiotojus",
+		"medžiotoju",
+		"medžiotojais",
+		"medžiotojuje",
+		"medžiotojuose",
+		"medžiotojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "medžiótojais",
 					"locative": "medžiótojuose",
 					"vocative": "medžiótojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "medžiotojas",
+					"genitive": "medžiotojo",
+					"dative": "medžiotojui",
+					"accusative": "medžiotoją",
+					"instrumental": "medžiotoju",
+					"locative": "medžiotojuje",
+					"vocative": "medžiotojau"
+				},
+				"plural": {
+					"nominative": "medžiotojai",
+					"genitive": "medžiotojų",
+					"dative": "medžiotojams",
+					"accusative": "medžiotojus",
+					"instrumental": "medžiotojais",
+					"locative": "medžiotojuose",
+					"vocative": "medžiotojai"
 				}
 			}
 		}

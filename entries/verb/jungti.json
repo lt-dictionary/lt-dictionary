@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "juñgti",
 	"plain": "jungti",
+	"stressedForms": [
+		"juñgti"
+	],
+	"plainForms": [
+		"jungti",
+		"jungiu",
+		"jungiau",
+		"jungdavau",
+		"jungsiu",
+		"jungčiau",
+		"jungi",
+		"jungei",
+		"jungdavai",
+		"jungsi",
+		"jungtum",
+		"jungtumei",
+		"jungia",
+		"jungė",
+		"jungdavo",
+		"jungs",
+		"jungtų",
+		"jungiame",
+		"jungiam",
+		"jungėme",
+		"jungėm",
+		"jungdavome",
+		"jungdavom",
+		"jungsime",
+		"jungsim",
+		"jungtumėme",
+		"jungtumėm",
+		"jungtume",
+		"jungiate",
+		"jungiat",
+		"jungėte",
+		"jungėt",
+		"jungdavote",
+		"jungdavot",
+		"jungsite",
+		"jungsit",
+		"jungtumėte",
+		"jungtumėt",
+		"junk",
+		"junki",
+		"junkime",
+		"junkim",
+		"junkite",
+		"junkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "juñk, juñki",
 					"secondPlural": "juñkite, juñkit",
 					"firstPlural": "juñkime, juñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "jungiu",
+					"secondSingular": "jungi",
+					"thirdSingular": "jungia",
+					"firstPlural": "jungiame, jungiam",
+					"secondPlural": "jungiate, jungiat",
+					"thirdPlural": "jungia"
+				},
+				"past": {
+					"firstSingular": "jungiau",
+					"secondSingular": "jungei",
+					"thirdSingular": "jungė",
+					"firstPlural": "jungėme, jungėm",
+					"secondPlural": "jungėte, jungėt",
+					"thirdPlural": "jungė"
+				},
+				"pastFrequent": {
+					"firstSingular": "jungdavau",
+					"secondSingular": "jungdavai",
+					"thirdSingular": "jungdavo",
+					"firstPlural": "jungdavome, jungdavom",
+					"secondPlural": "jungdavote, jungdavot",
+					"thirdPlural": "jungdavo"
+				},
+				"future": {
+					"firstSingular": "jungsiu",
+					"secondSingular": "jungsi",
+					"thirdSingular": "jungs",
+					"firstPlural": "jungsime, jungsim",
+					"secondPlural": "jungsite, jungsit",
+					"thirdPlural": "jungs"
+				},
+				"conditional": {
+					"firstSingular": "jungčiau",
+					"secondSingular": "jungtum, jungtumei",
+					"thirdSingular": "jungtų",
+					"firstPlural": "jungtumėme, jungtumėm, jungtume",
+					"secondPlural": "jungtumėte, jungtumėt",
+					"thirdPlural": "jungtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "junk, junki",
+					"secondPlural": "junkite, junkit",
+					"firstPlural": "junkime, junkim"
 				}
 			}
 		}

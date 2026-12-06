@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "datỹvas",
 	"plain": "datyvas",
+	"stressedForms": [
+		"datỹvas"
+	],
+	"plainForms": [
+		"datyvas",
+		"datyvai",
+		"datyvo",
+		"datyvų",
+		"datyvui",
+		"datyvams",
+		"datyvą",
+		"datyvus",
+		"datyvu",
+		"datyvais",
+		"datyve",
+		"datyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "datỹvais",
 					"locative": "datỹvuose",
 					"vocative": "datỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "datyvas",
+					"genitive": "datyvo",
+					"dative": "datyvui",
+					"accusative": "datyvą",
+					"instrumental": "datyvu",
+					"locative": "datyve",
+					"vocative": "datyve"
+				},
+				"plural": {
+					"nominative": "datyvai",
+					"genitive": "datyvų",
+					"dative": "datyvams",
+					"accusative": "datyvus",
+					"instrumental": "datyvais",
+					"locative": "datyvuose",
+					"vocative": "datyvai"
 				}
 			}
 		}

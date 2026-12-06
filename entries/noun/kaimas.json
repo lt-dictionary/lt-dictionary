@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "káimas",
 	"plain": "kaimas",
+	"stressedForms": [
+		"káimas"
+	],
+	"plainForms": [
+		"kaimas",
+		"kaimai",
+		"kaimo",
+		"kaimų",
+		"kaimui",
+		"kaimams",
+		"kaimą",
+		"kaimus",
+		"kaimu",
+		"kaimais",
+		"kaime",
+		"kaimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "káimais",
 					"locative": "káimuose",
 					"vocative": "káimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaimas",
+					"genitive": "kaimo",
+					"dative": "kaimui",
+					"accusative": "kaimą",
+					"instrumental": "kaimu",
+					"locative": "kaime",
+					"vocative": "kaime"
+				},
+				"plural": {
+					"nominative": "kaimai",
+					"genitive": "kaimų",
+					"dative": "kaimams",
+					"accusative": "kaimus",
+					"instrumental": "kaimais",
+					"locative": "kaimuose",
+					"vocative": "kaimai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "filmúoti",
 	"plain": "filmuoti",
+	"stressedForms": [
+		"filmúoti"
+	],
+	"plainForms": [
+		"filmuoti",
+		"filmuoju",
+		"filmavau",
+		"filmuodavau",
+		"filmuosiu",
+		"filmuočiau",
+		"filmuoji",
+		"filmavai",
+		"filmuodavai",
+		"filmuosi",
+		"filmuotum",
+		"filmuotumei",
+		"filmuoja",
+		"filmavo",
+		"filmuodavo",
+		"filmuos",
+		"filmuotų",
+		"filmuojame",
+		"filmuojam",
+		"filmavome",
+		"filmavom",
+		"filmuodavome",
+		"filmuodavom",
+		"filmuosime",
+		"filmuosim",
+		"filmuotumėme",
+		"filmuotumėm",
+		"filmuotume",
+		"filmuojate",
+		"filmuojat",
+		"filmavote",
+		"filmavot",
+		"filmuodavote",
+		"filmuodavot",
+		"filmuosite",
+		"filmuosit",
+		"filmuotumėte",
+		"filmuotumėt",
+		"filmuok",
+		"filmuoki",
+		"filmuokime",
+		"filmuokim",
+		"filmuokite",
+		"filmuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "filmúok, filmúoki",
 					"secondPlural": "filmúokite, filmúokit",
 					"firstPlural": "filmúokime, filmúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "filmuoju",
+					"secondSingular": "filmuoji",
+					"thirdSingular": "filmuoja",
+					"firstPlural": "filmuojame, filmuojam",
+					"secondPlural": "filmuojate, filmuojat",
+					"thirdPlural": "filmuoja"
+				},
+				"past": {
+					"firstSingular": "filmavau",
+					"secondSingular": "filmavai",
+					"thirdSingular": "filmavo",
+					"firstPlural": "filmavome, filmavom",
+					"secondPlural": "filmavote, filmavot",
+					"thirdPlural": "filmavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "filmuodavau",
+					"secondSingular": "filmuodavai",
+					"thirdSingular": "filmuodavo",
+					"firstPlural": "filmuodavome, filmuodavom",
+					"secondPlural": "filmuodavote, filmuodavot",
+					"thirdPlural": "filmuodavo"
+				},
+				"future": {
+					"firstSingular": "filmuosiu",
+					"secondSingular": "filmuosi",
+					"thirdSingular": "filmuos",
+					"firstPlural": "filmuosime, filmuosim",
+					"secondPlural": "filmuosite, filmuosit",
+					"thirdPlural": "filmuos"
+				},
+				"conditional": {
+					"firstSingular": "filmuočiau",
+					"secondSingular": "filmuotum, filmuotumei",
+					"thirdSingular": "filmuotų",
+					"firstPlural": "filmuotumėme, filmuotumėm, filmuotume",
+					"secondPlural": "filmuotumėte, filmuotumėt",
+					"thirdPlural": "filmuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "filmuok, filmuoki",
+					"secondPlural": "filmuokite, filmuokit",
+					"firstPlural": "filmuokime, filmuokim"
 				}
 			}
 		}

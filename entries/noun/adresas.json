@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãdresas",
 	"plain": "adresas",
+	"stressedForms": [
+		"ãdresas"
+	],
+	"plainForms": [
+		"adresas",
+		"adresai",
+		"adreso",
+		"adresų",
+		"adresui",
+		"adresams",
+		"adresą",
+		"adresus",
+		"adresu",
+		"adresais",
+		"adrese",
+		"adresuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "adresaĩs",
 					"locative": "adresuosè",
 					"vocative": "adresaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adresas",
+					"genitive": "adreso",
+					"dative": "adresui",
+					"accusative": "adresą",
+					"instrumental": "adresu",
+					"locative": "adrese",
+					"vocative": "adrese"
+				},
+				"plural": {
+					"nominative": "adresai",
+					"genitive": "adresų",
+					"dative": "adresams",
+					"accusative": "adresus",
+					"instrumental": "adresais",
+					"locative": "adresuose",
+					"vocative": "adresai"
 				}
 			}
 		}

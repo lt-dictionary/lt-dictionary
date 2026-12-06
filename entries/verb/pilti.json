@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pil̃ti",
 	"plain": "pilti",
+	"stressedForms": [
+		"pil̃ti"
+	],
+	"plainForms": [
+		"pilti",
+		"pilu",
+		"pyliau",
+		"pildavau",
+		"pilsiu",
+		"pilčiau",
+		"pili",
+		"pylei",
+		"pildavai",
+		"pilsi",
+		"piltum",
+		"piltumei",
+		"pila",
+		"pylė",
+		"pildavo",
+		"pils",
+		"piltų",
+		"pilame",
+		"pilam",
+		"pylėme",
+		"pylėm",
+		"pildavome",
+		"pildavom",
+		"pilsime",
+		"pilsim",
+		"piltumėme",
+		"piltumėm",
+		"piltume",
+		"pilate",
+		"pilat",
+		"pylėte",
+		"pylėt",
+		"pildavote",
+		"pildavot",
+		"pilsite",
+		"pilsit",
+		"piltumėte",
+		"piltumėt",
+		"pilk",
+		"pilki",
+		"pilkime",
+		"pilkim",
+		"pilkite",
+		"pilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pil̃k, pil̃ki",
 					"secondPlural": "pil̃kite, pil̃kit",
 					"firstPlural": "pil̃kime, pil̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pilu",
+					"secondSingular": "pili",
+					"thirdSingular": "pila",
+					"firstPlural": "pilame, pilam",
+					"secondPlural": "pilate, pilat",
+					"thirdPlural": "pila"
+				},
+				"past": {
+					"firstSingular": "pyliau",
+					"secondSingular": "pylei",
+					"thirdSingular": "pylė",
+					"firstPlural": "pylėme, pylėm",
+					"secondPlural": "pylėte, pylėt",
+					"thirdPlural": "pylė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pildavau",
+					"secondSingular": "pildavai",
+					"thirdSingular": "pildavo",
+					"firstPlural": "pildavome, pildavom",
+					"secondPlural": "pildavote, pildavot",
+					"thirdPlural": "pildavo"
+				},
+				"future": {
+					"firstSingular": "pilsiu",
+					"secondSingular": "pilsi",
+					"thirdSingular": "pils",
+					"firstPlural": "pilsime, pilsim",
+					"secondPlural": "pilsite, pilsit",
+					"thirdPlural": "pils"
+				},
+				"conditional": {
+					"firstSingular": "pilčiau",
+					"secondSingular": "piltum, piltumei",
+					"thirdSingular": "piltų",
+					"firstPlural": "piltumėme, piltumėm, piltume",
+					"secondPlural": "piltumėte, piltumėt",
+					"thirdPlural": "piltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pilk, pilki",
+					"secondPlural": "pilkite, pilkit",
+					"firstPlural": "pilkime, pilkim"
 				}
 			}
 		}

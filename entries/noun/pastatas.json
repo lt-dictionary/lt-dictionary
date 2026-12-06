@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãstatas",
 	"plain": "pastatas",
+	"stressedForms": [
+		"pãstatas"
+	],
+	"plainForms": [
+		"pastatas",
+		"pastatai",
+		"pastato",
+		"pastatų",
+		"pastatui",
+		"pastatams",
+		"pastatą",
+		"pastatus",
+		"pastatu",
+		"pastatais",
+		"pastate",
+		"pastatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pastataĩs",
 					"locative": "pastatuosè",
 					"vocative": "pastataĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pastatas",
+					"genitive": "pastato",
+					"dative": "pastatui",
+					"accusative": "pastatą",
+					"instrumental": "pastatu",
+					"locative": "pastate",
+					"vocative": "pastate"
+				},
+				"plural": {
+					"nominative": "pastatai",
+					"genitive": "pastatų",
+					"dative": "pastatams",
+					"accusative": "pastatus",
+					"instrumental": "pastatais",
+					"locative": "pastatuose",
+					"vocative": "pastatai"
 				}
 			}
 		}

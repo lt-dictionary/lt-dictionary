@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ginekològija",
 	"plain": "ginekologija",
+	"stressedForms": [
+		"ginekològija"
+	],
+	"plainForms": [
+		"ginekologija",
+		"ginekologijos",
+		"ginekologijų",
+		"ginekologijai",
+		"ginekologijoms",
+		"ginekologiją",
+		"ginekologijas",
+		"ginekologijomis",
+		"ginekologijoje",
+		"ginekologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ginekològijomis",
 					"locative": "ginekològijose",
 					"vocative": "ginekològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ginekologija",
+					"genitive": "ginekologijos",
+					"dative": "ginekologijai",
+					"accusative": "ginekologiją",
+					"instrumental": "ginekologija",
+					"locative": "ginekologijoje",
+					"vocative": "ginekologija"
+				},
+				"plural": {
+					"nominative": "ginekologijos",
+					"genitive": "ginekologijų",
+					"dative": "ginekologijoms",
+					"accusative": "ginekologijas",
+					"instrumental": "ginekologijomis",
+					"locative": "ginekologijose",
+					"vocative": "ginekologijos"
 				}
 			}
 		}

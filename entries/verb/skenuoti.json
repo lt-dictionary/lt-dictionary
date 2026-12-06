@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skenúoti",
 	"plain": "skenuoti",
+	"stressedForms": [
+		"skenúoti"
+	],
+	"plainForms": [
+		"skenuoti",
+		"skenuoju",
+		"skenavau",
+		"skenuodavau",
+		"skenuosiu",
+		"skenuočiau",
+		"skenuoji",
+		"skenavai",
+		"skenuodavai",
+		"skenuosi",
+		"skenuotum",
+		"skenuotumei",
+		"skenuoja",
+		"skenavo",
+		"skenuodavo",
+		"skenuos",
+		"skenuotų",
+		"skenuojame",
+		"skenuojam",
+		"skenavome",
+		"skenavom",
+		"skenuodavome",
+		"skenuodavom",
+		"skenuosime",
+		"skenuosim",
+		"skenuotumėme",
+		"skenuotumėm",
+		"skenuotume",
+		"skenuojate",
+		"skenuojat",
+		"skenavote",
+		"skenavot",
+		"skenuodavote",
+		"skenuodavot",
+		"skenuosite",
+		"skenuosit",
+		"skenuotumėte",
+		"skenuotumėt",
+		"skenuok",
+		"skenuoki",
+		"skenuokime",
+		"skenuokim",
+		"skenuokite",
+		"skenuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skenúok, skenúoki",
 					"secondPlural": "skenúokite, skenúokit",
 					"firstPlural": "skenúokime, skenúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skenuoju",
+					"secondSingular": "skenuoji",
+					"thirdSingular": "skenuoja",
+					"firstPlural": "skenuojame, skenuojam",
+					"secondPlural": "skenuojate, skenuojat",
+					"thirdPlural": "skenuoja"
+				},
+				"past": {
+					"firstSingular": "skenavau",
+					"secondSingular": "skenavai",
+					"thirdSingular": "skenavo",
+					"firstPlural": "skenavome, skenavom",
+					"secondPlural": "skenavote, skenavot",
+					"thirdPlural": "skenavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skenuodavau",
+					"secondSingular": "skenuodavai",
+					"thirdSingular": "skenuodavo",
+					"firstPlural": "skenuodavome, skenuodavom",
+					"secondPlural": "skenuodavote, skenuodavot",
+					"thirdPlural": "skenuodavo"
+				},
+				"future": {
+					"firstSingular": "skenuosiu",
+					"secondSingular": "skenuosi",
+					"thirdSingular": "skenuos",
+					"firstPlural": "skenuosime, skenuosim",
+					"secondPlural": "skenuosite, skenuosit",
+					"thirdPlural": "skenuos"
+				},
+				"conditional": {
+					"firstSingular": "skenuočiau",
+					"secondSingular": "skenuotum, skenuotumei",
+					"thirdSingular": "skenuotų",
+					"firstPlural": "skenuotumėme, skenuotumėm, skenuotume",
+					"secondPlural": "skenuotumėte, skenuotumėt",
+					"thirdPlural": "skenuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skenuok, skenuoki",
+					"secondPlural": "skenuokite, skenuokit",
+					"firstPlural": "skenuokime, skenuokim"
 				}
 			}
 		}

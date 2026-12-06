@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "biològija",
 	"plain": "biologija",
+	"stressedForms": [
+		"biològija"
+	],
+	"plainForms": [
+		"biologija",
+		"biologijos",
+		"biologijų",
+		"biologijai",
+		"biologijoms",
+		"biologiją",
+		"biologijas",
+		"biologijomis",
+		"biologijoje",
+		"biologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "biològijomis",
 					"locative": "biològijose",
 					"vocative": "biològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "biologija",
+					"genitive": "biologijos",
+					"dative": "biologijai",
+					"accusative": "biologiją",
+					"instrumental": "biologija",
+					"locative": "biologijoje",
+					"vocative": "biologija"
+				},
+				"plural": {
+					"nominative": "biologijos",
+					"genitive": "biologijų",
+					"dative": "biologijoms",
+					"accusative": "biologijas",
+					"instrumental": "biologijomis",
+					"locative": "biologijose",
+					"vocative": "biologijos"
 				}
 			}
 		}

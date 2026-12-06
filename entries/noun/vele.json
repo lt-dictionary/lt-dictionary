@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vėlė̃",
 	"plain": "vėlė",
+	"stressedForms": [
+		"vėlė̃"
+	],
+	"plainForms": [
+		"vėlė",
+		"vėlės",
+		"vėlių",
+		"vėlei",
+		"vėlėms",
+		"vėlę",
+		"vėles",
+		"vėle",
+		"vėlėmis",
+		"vėlėje",
+		"vėlėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vėlėmìs",
 					"locative": "vėlėsè",
 					"vocative": "vė̃lės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vėlė",
+					"genitive": "vėlės",
+					"dative": "vėlei",
+					"accusative": "vėlę",
+					"instrumental": "vėle",
+					"locative": "vėlėje",
+					"vocative": "vėle"
+				},
+				"plural": {
+					"nominative": "vėlės",
+					"genitive": "vėlių",
+					"dative": "vėlėms",
+					"accusative": "vėles",
+					"instrumental": "vėlėmis",
+					"locative": "vėlėse",
+					"vocative": "vėlės"
 				}
 			}
 		}

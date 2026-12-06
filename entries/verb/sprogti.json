@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sprógti",
 	"plain": "sprogti",
+	"stressedForms": [
+		"sprógti"
+	],
+	"plainForms": [
+		"sprogti",
+		"sprogstu",
+		"sprogau",
+		"sprogdavau",
+		"sprogsiu",
+		"sprogčiau",
+		"sprogsti",
+		"sprogai",
+		"sprogdavai",
+		"sprogsi",
+		"sprogtum",
+		"sprogtumei",
+		"sprogsta",
+		"sprogo",
+		"sprogdavo",
+		"sprogs",
+		"sprogtų",
+		"sprogstame",
+		"sprogstam",
+		"sprogome",
+		"sprogom",
+		"sprogdavome",
+		"sprogdavom",
+		"sprogsime",
+		"sprogsim",
+		"sprogtumėme",
+		"sprogtumėm",
+		"sprogtume",
+		"sprogstate",
+		"sprogstat",
+		"sprogote",
+		"sprogot",
+		"sprogdavote",
+		"sprogdavot",
+		"sprogsite",
+		"sprogsit",
+		"sprogtumėte",
+		"sprogtumėt",
+		"sprok",
+		"sproki",
+		"sprokime",
+		"sprokim",
+		"sprokite",
+		"sprokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sprók, spróki",
 					"secondPlural": "sprókite, sprókit",
 					"firstPlural": "sprókime, sprókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sprogstu",
+					"secondSingular": "sprogsti",
+					"thirdSingular": "sprogsta",
+					"firstPlural": "sprogstame, sprogstam",
+					"secondPlural": "sprogstate, sprogstat",
+					"thirdPlural": "sprogsta"
+				},
+				"past": {
+					"firstSingular": "sprogau",
+					"secondSingular": "sprogai",
+					"thirdSingular": "sprogo",
+					"firstPlural": "sprogome, sprogom",
+					"secondPlural": "sprogote, sprogot",
+					"thirdPlural": "sprogo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sprogdavau",
+					"secondSingular": "sprogdavai",
+					"thirdSingular": "sprogdavo",
+					"firstPlural": "sprogdavome, sprogdavom",
+					"secondPlural": "sprogdavote, sprogdavot",
+					"thirdPlural": "sprogdavo"
+				},
+				"future": {
+					"firstSingular": "sprogsiu",
+					"secondSingular": "sprogsi",
+					"thirdSingular": "sprogs",
+					"firstPlural": "sprogsime, sprogsim",
+					"secondPlural": "sprogsite, sprogsit",
+					"thirdPlural": "sprogs"
+				},
+				"conditional": {
+					"firstSingular": "sprogčiau",
+					"secondSingular": "sprogtum, sprogtumei",
+					"thirdSingular": "sprogtų",
+					"firstPlural": "sprogtumėme, sprogtumėm, sprogtume",
+					"secondPlural": "sprogtumėte, sprogtumėt",
+					"thirdPlural": "sprogtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sprok, sproki",
+					"secondPlural": "sprokite, sprokit",
+					"firstPlural": "sprokime, sprokim"
 				}
 			}
 		}

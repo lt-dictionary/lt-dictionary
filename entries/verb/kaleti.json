@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kalė́ti",
 	"plain": "kalėti",
+	"stressedForms": [
+		"kalė́ti"
+	],
+	"plainForms": [
+		"kalėti",
+		"kaliu",
+		"kalėjau",
+		"kalėdavau",
+		"kalėsiu",
+		"kalėčiau",
+		"kali",
+		"kalėjai",
+		"kalėdavai",
+		"kalėsi",
+		"kalėtum",
+		"kalėtumei",
+		"kalėjo",
+		"kalėdavo",
+		"kalės",
+		"kalėtų",
+		"kalime",
+		"kalim",
+		"kalėjome",
+		"kalėjom",
+		"kalėdavome",
+		"kalėdavom",
+		"kalėsime",
+		"kalėsim",
+		"kalėtumėme",
+		"kalėtumėm",
+		"kalėtume",
+		"kalite",
+		"kalit",
+		"kalėjote",
+		"kalėjot",
+		"kalėdavote",
+		"kalėdavot",
+		"kalėsite",
+		"kalėsit",
+		"kalėtumėte",
+		"kalėtumėt",
+		"kalėk",
+		"kalėki",
+		"kalėkime",
+		"kalėkim",
+		"kalėkite",
+		"kalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kalė́k, kalė́ki",
 					"secondPlural": "kalė́kite, kalė́kit",
 					"firstPlural": "kalė́kime, kalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaliu",
+					"secondSingular": "kali",
+					"thirdSingular": "kali",
+					"firstPlural": "kalime, kalim",
+					"secondPlural": "kalite, kalit",
+					"thirdPlural": "kali"
+				},
+				"past": {
+					"firstSingular": "kalėjau",
+					"secondSingular": "kalėjai",
+					"thirdSingular": "kalėjo",
+					"firstPlural": "kalėjome, kalėjom",
+					"secondPlural": "kalėjote, kalėjot",
+					"thirdPlural": "kalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kalėdavau",
+					"secondSingular": "kalėdavai",
+					"thirdSingular": "kalėdavo",
+					"firstPlural": "kalėdavome, kalėdavom",
+					"secondPlural": "kalėdavote, kalėdavot",
+					"thirdPlural": "kalėdavo"
+				},
+				"future": {
+					"firstSingular": "kalėsiu",
+					"secondSingular": "kalėsi",
+					"thirdSingular": "kalės",
+					"firstPlural": "kalėsime, kalėsim",
+					"secondPlural": "kalėsite, kalėsit",
+					"thirdPlural": "kalės"
+				},
+				"conditional": {
+					"firstSingular": "kalėčiau",
+					"secondSingular": "kalėtum, kalėtumei",
+					"thirdSingular": "kalėtų",
+					"firstPlural": "kalėtumėme, kalėtumėm, kalėtume",
+					"secondPlural": "kalėtumėte, kalėtumėt",
+					"thirdPlural": "kalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kalėk, kalėki",
+					"secondPlural": "kalėkite, kalėkit",
+					"firstPlural": "kalėkime, kalėkim"
 				}
 			}
 		}

@@ -4,6 +4,52 @@
 	"pos": "participle",
 	"baseForm": "áiškintas",
 	"plain": "aiškintas",
+	"stressedForms": [
+		"áiškintas"
+	],
+	"plainForms": [
+		"aiškintas",
+		"aiškinti",
+		"aiškinta",
+		"aiškintos",
+		"aiškinto",
+		"aiškintų",
+		"aiškintam",
+		"aiškintiems",
+		"aiškintai",
+		"aiškintoms",
+		"aiškintą",
+		"aiškintus",
+		"aiškintu",
+		"aiškintais",
+		"aiškintomis",
+		"aiškintame",
+		"aiškintuose",
+		"aiškintoje",
+		"aiškintose",
+		"aiškintasis",
+		"aiškintieji",
+		"aiškintoji",
+		"aiškintosios",
+		"aiškintojo",
+		"aiškintųjų",
+		"aiškintajam",
+		"aiškintiesiems",
+		"aiškintajai",
+		"aiškintosioms",
+		"aiškintąjį",
+		"aiškintuosius",
+		"aiškintąją",
+		"aiškintąsias",
+		"aiškintuoju",
+		"aiškintaisiais",
+		"aiškintąja",
+		"aiškintosiomis",
+		"aiškintajame",
+		"aiškintuosiuose",
+		"aiškintojoje",
+		"aiškintosiose"
+	],
 	"facts": [
 		{
 			"key": "past-passive"
@@ -126,6 +172,122 @@
 					"instrumental": "áiškintosiomis",
 					"locative": "áiškintosiose",
 					"vocative": "áiškintosios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aiškintas",
+					"genitive": "aiškinto",
+					"dative": "aiškintam",
+					"accusative": "aiškintą",
+					"instrumental": "aiškintu",
+					"locative": "aiškintame",
+					"vocative": "aiškintas"
+				},
+				"masculine.plural": {
+					"nominative": "aiškinti",
+					"genitive": "aiškintų",
+					"dative": "aiškintiems",
+					"accusative": "aiškintus",
+					"instrumental": "aiškintais",
+					"locative": "aiškintuose",
+					"vocative": "aiškinti"
+				},
+				"feminine.singular": {
+					"nominative": "aiškinta",
+					"genitive": "aiškintos",
+					"dative": "aiškintai",
+					"accusative": "aiškintą",
+					"instrumental": "aiškinta",
+					"locative": "aiškintoje",
+					"vocative": "aiškinta"
+				},
+				"feminine.plural": {
+					"nominative": "aiškintos",
+					"genitive": "aiškintų",
+					"dative": "aiškintoms",
+					"accusative": "aiškintas",
+					"instrumental": "aiškintomis",
+					"locative": "aiškintose",
+					"vocative": "aiškintos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aiškintasis",
+					"genitive": "aiškintojo",
+					"dative": "aiškintajam",
+					"accusative": "aiškintąjį",
+					"instrumental": "aiškintuoju",
+					"locative": "aiškintajame",
+					"vocative": "aiškintasis"
+				},
+				"masculine.plural": {
+					"nominative": "aiškintieji",
+					"genitive": "aiškintųjų",
+					"dative": "aiškintiesiems",
+					"accusative": "aiškintuosius",
+					"instrumental": "aiškintaisiais",
+					"locative": "aiškintuosiuose",
+					"vocative": "aiškintieji"
+				},
+				"feminine.singular": {
+					"nominative": "aiškintoji",
+					"genitive": "aiškintosios",
+					"dative": "aiškintajai",
+					"accusative": "aiškintąją",
+					"instrumental": "aiškintąja",
+					"locative": "aiškintojoje",
+					"vocative": "aiškintoji"
+				},
+				"feminine.plural": {
+					"nominative": "aiškintosios",
+					"genitive": "aiškintųjų",
+					"dative": "aiškintosioms",
+					"accusative": "aiškintąsias",
+					"instrumental": "aiškintosiomis",
+					"locative": "aiškintosiose",
+					"vocative": "aiškintosios"
 				}
 			}
 		}

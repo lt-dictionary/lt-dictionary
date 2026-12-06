@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "svérti",
 	"plain": "sverti",
+	"stressedForms": [
+		"svérti"
+	],
+	"plainForms": [
+		"sverti",
+		"sveriu",
+		"svėriau",
+		"sverdavau",
+		"sversiu",
+		"sverčiau",
+		"sveri",
+		"svėrei",
+		"sverdavai",
+		"sversi",
+		"svertum",
+		"svertumei",
+		"sveria",
+		"svėrė",
+		"sverdavo",
+		"svers",
+		"svertų",
+		"sveriame",
+		"sveriam",
+		"svėrėme",
+		"svėrėm",
+		"sverdavome",
+		"sverdavom",
+		"sversime",
+		"sversim",
+		"svertumėme",
+		"svertumėm",
+		"svertume",
+		"sveriate",
+		"sveriat",
+		"svėrėte",
+		"svėrėt",
+		"sverdavote",
+		"sverdavot",
+		"sversite",
+		"sversit",
+		"svertumėte",
+		"svertumėt",
+		"sverk",
+		"sverki",
+		"sverkime",
+		"sverkim",
+		"sverkite",
+		"sverkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "svérk, svérki",
 					"secondPlural": "svérkite, svérkit",
 					"firstPlural": "svérkime, svérkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sveriu",
+					"secondSingular": "sveri",
+					"thirdSingular": "sveria",
+					"firstPlural": "sveriame, sveriam",
+					"secondPlural": "sveriate, sveriat",
+					"thirdPlural": "sveria"
+				},
+				"past": {
+					"firstSingular": "svėriau",
+					"secondSingular": "svėrei",
+					"thirdSingular": "svėrė",
+					"firstPlural": "svėrėme, svėrėm",
+					"secondPlural": "svėrėte, svėrėt",
+					"thirdPlural": "svėrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sverdavau",
+					"secondSingular": "sverdavai",
+					"thirdSingular": "sverdavo",
+					"firstPlural": "sverdavome, sverdavom",
+					"secondPlural": "sverdavote, sverdavot",
+					"thirdPlural": "sverdavo"
+				},
+				"future": {
+					"firstSingular": "sversiu",
+					"secondSingular": "sversi",
+					"thirdSingular": "svers",
+					"firstPlural": "sversime, sversim",
+					"secondPlural": "sversite, sversit",
+					"thirdPlural": "svers"
+				},
+				"conditional": {
+					"firstSingular": "sverčiau",
+					"secondSingular": "svertum, svertumei",
+					"thirdSingular": "svertų",
+					"firstPlural": "svertumėme, svertumėm, svertume",
+					"secondPlural": "svertumėte, svertumėt",
+					"thirdPlural": "svertų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sverk, sverki",
+					"secondPlural": "sverkite, sverkit",
+					"firstPlural": "sverkime, sverkim"
 				}
 			}
 		}

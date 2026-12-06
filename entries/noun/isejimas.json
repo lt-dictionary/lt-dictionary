@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "išėjìmas",
 	"plain": "išėjimas",
+	"stressedForms": [
+		"išėjìmas"
+	],
+	"plainForms": [
+		"išėjimas",
+		"išėjimai",
+		"išėjimo",
+		"išėjimų",
+		"išėjimui",
+		"išėjimams",
+		"išėjimą",
+		"išėjimus",
+		"išėjimu",
+		"išėjimais",
+		"išėjime",
+		"išėjimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "išėjìmais",
 					"locative": "išėjìmuose",
 					"vocative": "išėjìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "išėjimas",
+					"genitive": "išėjimo",
+					"dative": "išėjimui",
+					"accusative": "išėjimą",
+					"instrumental": "išėjimu",
+					"locative": "išėjime",
+					"vocative": "išėjime"
+				},
+				"plural": {
+					"nominative": "išėjimai",
+					"genitive": "išėjimų",
+					"dative": "išėjimams",
+					"accusative": "išėjimus",
+					"instrumental": "išėjimais",
+					"locative": "išėjimuose",
+					"vocative": "išėjimai"
 				}
 			}
 		}

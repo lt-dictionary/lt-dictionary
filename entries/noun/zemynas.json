@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žemýnas",
 	"plain": "žemynas",
+	"stressedForms": [
+		"žemýnas"
+	],
+	"plainForms": [
+		"žemynas",
+		"žemynai",
+		"žemyno",
+		"žemynų",
+		"žemynui",
+		"žemynams",
+		"žemyną",
+		"žemynus",
+		"žemynu",
+		"žemynais",
+		"žemyne",
+		"žemynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žemýnais",
 					"locative": "žemýnuose",
 					"vocative": "žemýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemynas",
+					"genitive": "žemyno",
+					"dative": "žemynui",
+					"accusative": "žemyną",
+					"instrumental": "žemynu",
+					"locative": "žemyne",
+					"vocative": "žemyne"
+				},
+				"plural": {
+					"nominative": "žemynai",
+					"genitive": "žemynų",
+					"dative": "žemynams",
+					"accusative": "žemynus",
+					"instrumental": "žemynais",
+					"locative": "žemynuose",
+					"vocative": "žemynai"
 				}
 			}
 		}

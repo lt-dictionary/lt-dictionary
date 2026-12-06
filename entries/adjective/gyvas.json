@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "gývas",
 	"plain": "gyvas",
+	"stressedForms": [
+		"gývas"
+	],
+	"plainForms": [
+		"gyvas",
+		"gyvi",
+		"gyva",
+		"gyvos",
+		"gyvo",
+		"gyvų",
+		"gyvam",
+		"gyviems",
+		"gyvai",
+		"gyvoms",
+		"gyvą",
+		"gyvus",
+		"gyvu",
+		"gyvais",
+		"gyvomis",
+		"gyvame",
+		"gyvuose",
+		"gyvoje",
+		"gyvose",
+		"gyvasis",
+		"gyvieji",
+		"gyvoji",
+		"gyvosios",
+		"gyvojo",
+		"gyvųjų",
+		"gyvajam",
+		"gyviesiems",
+		"gyvajai",
+		"gyvosioms",
+		"gyvąjį",
+		"gyvuosius",
+		"gyvąją",
+		"gyvąsias",
+		"gyvuoju",
+		"gyvaisiais",
+		"gyvąja",
+		"gyvosiomis",
+		"gyvajame",
+		"gyvuosiuose",
+		"gyvojoje",
+		"gyvosiose",
+		"gyvesnis",
+		"gyvesni",
+		"gyvesnė",
+		"gyvesnės",
+		"gyvesnio",
+		"gyvesnių",
+		"gyvesniam",
+		"gyvesniems",
+		"gyvesnei",
+		"gyvesnėms",
+		"gyvesnį",
+		"gyvesnius",
+		"gyvesnę",
+		"gyvesnes",
+		"gyvesniu",
+		"gyvesniais",
+		"gyvesne",
+		"gyvesnėmis",
+		"gyvesniame",
+		"gyvesniuose",
+		"gyvesnėje",
+		"gyvesnėse",
+		"gyviausias",
+		"gyviausi",
+		"gyviausia",
+		"gyviausios",
+		"gyviausio",
+		"gyviausių",
+		"gyviausiam",
+		"gyviausiems",
+		"gyviausiai",
+		"gyviausioms",
+		"gyviausią",
+		"gyviausius",
+		"gyviausiu",
+		"gyviausiais",
+		"gyviausiomis",
+		"gyviausiame",
+		"gyviausiuose",
+		"gyviausioje",
+		"gyviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "gyviáusiomis",
 					"locative": "gyviáusiose",
 					"vocative": "gyviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gyvas",
+					"genitive": "gyvo",
+					"dative": "gyvam",
+					"accusative": "gyvą",
+					"instrumental": "gyvu",
+					"locative": "gyvame",
+					"vocative": "gyvas"
+				},
+				"masculine.plural": {
+					"nominative": "gyvi",
+					"genitive": "gyvų",
+					"dative": "gyviems",
+					"accusative": "gyvus",
+					"instrumental": "gyvais",
+					"locative": "gyvuose",
+					"vocative": "gyvi"
+				},
+				"feminine.singular": {
+					"nominative": "gyva",
+					"genitive": "gyvos",
+					"dative": "gyvai",
+					"accusative": "gyvą",
+					"instrumental": "gyva",
+					"locative": "gyvoje",
+					"vocative": "gyva"
+				},
+				"feminine.plural": {
+					"nominative": "gyvos",
+					"genitive": "gyvų",
+					"dative": "gyvoms",
+					"accusative": "gyvas",
+					"instrumental": "gyvomis",
+					"locative": "gyvose",
+					"vocative": "gyvos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gyvasis",
+					"genitive": "gyvojo",
+					"dative": "gyvajam",
+					"accusative": "gyvąjį",
+					"instrumental": "gyvuoju",
+					"locative": "gyvajame",
+					"vocative": "gyvasis"
+				},
+				"masculine.plural": {
+					"nominative": "gyvieji",
+					"genitive": "gyvųjų",
+					"dative": "gyviesiems",
+					"accusative": "gyvuosius",
+					"instrumental": "gyvaisiais",
+					"locative": "gyvuosiuose",
+					"vocative": "gyvieji"
+				},
+				"feminine.singular": {
+					"nominative": "gyvoji",
+					"genitive": "gyvosios",
+					"dative": "gyvajai",
+					"accusative": "gyvąją",
+					"instrumental": "gyvąja",
+					"locative": "gyvojoje",
+					"vocative": "gyvoji"
+				},
+				"feminine.plural": {
+					"nominative": "gyvosios",
+					"genitive": "gyvųjų",
+					"dative": "gyvosioms",
+					"accusative": "gyvąsias",
+					"instrumental": "gyvosiomis",
+					"locative": "gyvosiose",
+					"vocative": "gyvosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "gyvesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gyvesnis",
+					"genitive": "gyvesnio",
+					"dative": "gyvesniam",
+					"accusative": "gyvesnį",
+					"instrumental": "gyvesniu",
+					"locative": "gyvesniame",
+					"vocative": "gyvesnis"
+				},
+				"masculine.plural": {
+					"nominative": "gyvesni",
+					"genitive": "gyvesnių",
+					"dative": "gyvesniems",
+					"accusative": "gyvesnius",
+					"instrumental": "gyvesniais",
+					"locative": "gyvesniuose",
+					"vocative": "gyvesni"
+				},
+				"feminine.singular": {
+					"nominative": "gyvesnė",
+					"genitive": "gyvesnės",
+					"dative": "gyvesnei",
+					"accusative": "gyvesnę",
+					"instrumental": "gyvesne",
+					"locative": "gyvesnėje",
+					"vocative": "gyvesnė"
+				},
+				"feminine.plural": {
+					"nominative": "gyvesnės",
+					"genitive": "gyvesnių",
+					"dative": "gyvesnėms",
+					"accusative": "gyvesnes",
+					"instrumental": "gyvesnėmis",
+					"locative": "gyvesnėse",
+					"vocative": "gyvesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "gyviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gyviausias",
+					"genitive": "gyviausio",
+					"dative": "gyviausiam",
+					"accusative": "gyviausią",
+					"instrumental": "gyviausiu",
+					"locative": "gyviausiame",
+					"vocative": "gyviausias"
+				},
+				"masculine.plural": {
+					"nominative": "gyviausi",
+					"genitive": "gyviausių",
+					"dative": "gyviausiems",
+					"accusative": "gyviausius",
+					"instrumental": "gyviausiais",
+					"locative": "gyviausiuose",
+					"vocative": "gyviausi"
+				},
+				"feminine.singular": {
+					"nominative": "gyviausia",
+					"genitive": "gyviausios",
+					"dative": "gyviausiai",
+					"accusative": "gyviausią",
+					"instrumental": "gyviausia",
+					"locative": "gyviausioje",
+					"vocative": "gyviausia"
+				},
+				"feminine.plural": {
+					"nominative": "gyviausios",
+					"genitive": "gyviausių",
+					"dative": "gyviausioms",
+					"accusative": "gyviausias",
+					"instrumental": "gyviausiomis",
+					"locative": "gyviausiose",
+					"vocative": "gyviausios"
 				}
 			}
 		}

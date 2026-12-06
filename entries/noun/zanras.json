@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žánras",
 	"plain": "žanras",
+	"stressedForms": [
+		"žánras"
+	],
+	"plainForms": [
+		"žanras",
+		"žanrai",
+		"žanro",
+		"žanrų",
+		"žanrui",
+		"žanrams",
+		"žanrą",
+		"žanrus",
+		"žanru",
+		"žanrais",
+		"žanre",
+		"žanruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žánrais",
 					"locative": "žánruose",
 					"vocative": "žánrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žanras",
+					"genitive": "žanro",
+					"dative": "žanrui",
+					"accusative": "žanrą",
+					"instrumental": "žanru",
+					"locative": "žanre",
+					"vocative": "žanre"
+				},
+				"plural": {
+					"nominative": "žanrai",
+					"genitive": "žanrų",
+					"dative": "žanrams",
+					"accusative": "žanrus",
+					"instrumental": "žanrais",
+					"locative": "žanruose",
+					"vocative": "žanrai"
 				}
 			}
 		}

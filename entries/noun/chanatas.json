@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "chanãtas",
 	"plain": "chanatas",
+	"stressedForms": [
+		"chanãtas"
+	],
+	"plainForms": [
+		"chanatas",
+		"chanatai",
+		"chanato",
+		"chanatų",
+		"chanatui",
+		"chanatams",
+		"chanatą",
+		"chanatus",
+		"chanatu",
+		"chanatais",
+		"chanate",
+		"chanatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "chanãtais",
 					"locative": "chanãtuose",
 					"vocative": "chanãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "chanatas",
+					"genitive": "chanato",
+					"dative": "chanatui",
+					"accusative": "chanatą",
+					"instrumental": "chanatu",
+					"locative": "chanate",
+					"vocative": "chanate"
+				},
+				"plural": {
+					"nominative": "chanatai",
+					"genitive": "chanatų",
+					"dative": "chanatams",
+					"accusative": "chanatus",
+					"instrumental": "chanatais",
+					"locative": "chanatuose",
+					"vocative": "chanatai"
 				}
 			}
 		}

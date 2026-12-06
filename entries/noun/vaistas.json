@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vaĩstas",
 	"plain": "vaistas",
+	"stressedForms": [
+		"vaĩstas"
+	],
+	"plainForms": [
+		"vaistas",
+		"vaistai",
+		"vaisto",
+		"vaistų",
+		"vaistui",
+		"vaistams",
+		"vaistą",
+		"vaistus",
+		"vaistu",
+		"vaistais",
+		"vaiste",
+		"vaistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaistaĩs",
 					"locative": "vaistuosè",
 					"vocative": "vaistaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaistas",
+					"genitive": "vaisto",
+					"dative": "vaistui",
+					"accusative": "vaistą",
+					"instrumental": "vaistu",
+					"locative": "vaiste",
+					"vocative": "vaiste"
+				},
+				"plural": {
+					"nominative": "vaistai",
+					"genitive": "vaistų",
+					"dative": "vaistams",
+					"accusative": "vaistus",
+					"instrumental": "vaistais",
+					"locative": "vaistuose",
+					"vocative": "vaistai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bajõras",
 	"plain": "bajoras",
+	"stressedForms": [
+		"bajõras"
+	],
+	"plainForms": [
+		"bajoras",
+		"bajorai",
+		"bajoro",
+		"bajorų",
+		"bajorui",
+		"bajorams",
+		"bajorą",
+		"bajorus",
+		"bajoru",
+		"bajorais",
+		"bajore",
+		"bajoruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bajõrais",
 					"locative": "bajõruose",
 					"vocative": "bajõrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bajoras",
+					"genitive": "bajoro",
+					"dative": "bajorui",
+					"accusative": "bajorą",
+					"instrumental": "bajoru",
+					"locative": "bajore",
+					"vocative": "bajore"
+				},
+				"plural": {
+					"nominative": "bajorai",
+					"genitive": "bajorų",
+					"dative": "bajorams",
+					"accusative": "bajorus",
+					"instrumental": "bajorais",
+					"locative": "bajoruose",
+					"vocative": "bajorai"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "patíekti",
 	"plain": "patiekti",
+	"stressedForms": [
+		"patíekti"
+	],
+	"plainForms": [
+		"patiekti",
+		"patiekiu",
+		"patiekiau",
+		"patiekdavau",
+		"patieksiu",
+		"patiekčiau",
+		"patieki",
+		"patiekei",
+		"patiekdavai",
+		"patieksi",
+		"patiektum",
+		"patiektumei",
+		"patiekia",
+		"patiekė",
+		"patiekdavo",
+		"patieks",
+		"patiektų",
+		"patiekiame",
+		"patiekiam",
+		"patiekėme",
+		"patiekėm",
+		"patiekdavome",
+		"patiekdavom",
+		"patieksime",
+		"patieksim",
+		"patiektumėme",
+		"patiektumėm",
+		"patiektume",
+		"patiekiate",
+		"patiekiat",
+		"patiekėte",
+		"patiekėt",
+		"patiekdavote",
+		"patiekdavot",
+		"patieksite",
+		"patieksit",
+		"patiektumėte",
+		"patiektumėt",
+		"patiek",
+		"patiekime",
+		"patiekim",
+		"patiekite",
+		"patiekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "patíek, patíeki",
 					"secondPlural": "patíekite, patíekit",
 					"firstPlural": "patíekime, patíekim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patiekiu",
+					"secondSingular": "patieki",
+					"thirdSingular": "patiekia",
+					"firstPlural": "patiekiame, patiekiam",
+					"secondPlural": "patiekiate, patiekiat",
+					"thirdPlural": "patiekia"
+				},
+				"past": {
+					"firstSingular": "patiekiau",
+					"secondSingular": "patiekei",
+					"thirdSingular": "patiekė",
+					"firstPlural": "patiekėme, patiekėm",
+					"secondPlural": "patiekėte, patiekėt",
+					"thirdPlural": "patiekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "patiekdavau",
+					"secondSingular": "patiekdavai",
+					"thirdSingular": "patiekdavo",
+					"firstPlural": "patiekdavome, patiekdavom",
+					"secondPlural": "patiekdavote, patiekdavot",
+					"thirdPlural": "patiekdavo"
+				},
+				"future": {
+					"firstSingular": "patieksiu",
+					"secondSingular": "patieksi",
+					"thirdSingular": "patieks",
+					"firstPlural": "patieksime, patieksim",
+					"secondPlural": "patieksite, patieksit",
+					"thirdPlural": "patieks"
+				},
+				"conditional": {
+					"firstSingular": "patiekčiau",
+					"secondSingular": "patiektum, patiektumei",
+					"thirdSingular": "patiektų",
+					"firstPlural": "patiektumėme, patiektumėm, patiektume",
+					"secondPlural": "patiektumėte, patiektumėt",
+					"thirdPlural": "patiektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patiek, patieki",
+					"secondPlural": "patiekite, patiekit",
+					"firstPlural": "patiekime, patiekim"
 				}
 			}
 		}

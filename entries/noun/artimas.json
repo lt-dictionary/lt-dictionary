@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ar̃timas",
 	"plain": "artimas",
+	"stressedForms": [
+		"ar̃timas"
+	],
+	"plainForms": [
+		"artimas",
+		"artimai",
+		"artimo",
+		"artimų",
+		"artimui",
+		"artimams",
+		"artimą",
+		"artimus",
+		"artimu",
+		"artimais",
+		"artime",
+		"artimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "artimaĩs",
 					"locative": "artimuosè",
 					"vocative": "artimaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "artimas",
+					"genitive": "artimo",
+					"dative": "artimui",
+					"accusative": "artimą",
+					"instrumental": "artimu",
+					"locative": "artime",
+					"vocative": "artime"
+				},
+				"plural": {
+					"nominative": "artimai",
+					"genitive": "artimų",
+					"dative": "artimams",
+					"accusative": "artimus",
+					"instrumental": "artimais",
+					"locative": "artimuose",
+					"vocative": "artimai"
 				}
 			}
 		}

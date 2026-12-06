@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "žiūrė́ti",
 	"plain": "žiūrėti",
+	"stressedForms": [
+		"žiūrė́ti"
+	],
+	"plainForms": [
+		"žiūrėti",
+		"žiūriu",
+		"žiūrėjau",
+		"žiūrėdavau",
+		"žiūrėsiu",
+		"žiūrėčiau",
+		"žiūri",
+		"žiūrėjai",
+		"žiūrėdavai",
+		"žiūrėsi",
+		"žiūrėtum",
+		"žiūrėtumei",
+		"žiūrėjo",
+		"žiūrėdavo",
+		"žiūrės",
+		"žiūrėtų",
+		"žiūrime",
+		"žiūrim",
+		"žiūrėjome",
+		"žiūrėjom",
+		"žiūrėdavome",
+		"žiūrėdavom",
+		"žiūrėsime",
+		"žiūrėsim",
+		"žiūrėtumėme",
+		"žiūrėtumėm",
+		"žiūrėtume",
+		"žiūrite",
+		"žiūrit",
+		"žiūrėjote",
+		"žiūrėjot",
+		"žiūrėdavote",
+		"žiūrėdavot",
+		"žiūrėsite",
+		"žiūrėsit",
+		"žiūrėtumėte",
+		"žiūrėtumėt",
+		"žiūrėk",
+		"žiūrėki",
+		"žiūrėkime",
+		"žiūrėkim",
+		"žiūrėkite",
+		"žiūrėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "žiūrė́k, žiūrė́ki",
 					"secondPlural": "žiūrė́kite, žiūrė́kit",
 					"firstPlural": "žiūrė́kime, žiūrė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žiūriu",
+					"secondSingular": "žiūri",
+					"thirdSingular": "žiūri",
+					"firstPlural": "žiūrime, žiūrim",
+					"secondPlural": "žiūrite, žiūrit",
+					"thirdPlural": "žiūri"
+				},
+				"past": {
+					"firstSingular": "žiūrėjau",
+					"secondSingular": "žiūrėjai",
+					"thirdSingular": "žiūrėjo",
+					"firstPlural": "žiūrėjome, žiūrėjom",
+					"secondPlural": "žiūrėjote, žiūrėjot",
+					"thirdPlural": "žiūrėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žiūrėdavau",
+					"secondSingular": "žiūrėdavai",
+					"thirdSingular": "žiūrėdavo",
+					"firstPlural": "žiūrėdavome, žiūrėdavom",
+					"secondPlural": "žiūrėdavote, žiūrėdavot",
+					"thirdPlural": "žiūrėdavo"
+				},
+				"future": {
+					"firstSingular": "žiūrėsiu",
+					"secondSingular": "žiūrėsi",
+					"thirdSingular": "žiūrės",
+					"firstPlural": "žiūrėsime, žiūrėsim",
+					"secondPlural": "žiūrėsite, žiūrėsit",
+					"thirdPlural": "žiūrės"
+				},
+				"conditional": {
+					"firstSingular": "žiūrėčiau",
+					"secondSingular": "žiūrėtum, žiūrėtumei",
+					"thirdSingular": "žiūrėtų",
+					"firstPlural": "žiūrėtumėme, žiūrėtumėm, žiūrėtume",
+					"secondPlural": "žiūrėtumėte, žiūrėtumėt",
+					"thirdPlural": "žiūrėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žiūrėk, žiūrėki",
+					"secondPlural": "žiūrėkite, žiūrėkit",
+					"firstPlural": "žiūrėkime, žiūrėkim"
 				}
 			}
 		}

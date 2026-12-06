@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mìgti",
 	"plain": "migti",
+	"stressedForms": [
+		"mìgti"
+	],
+	"plainForms": [
+		"migti",
+		"mingu",
+		"migau",
+		"migdavau",
+		"migsiu",
+		"migčiau",
+		"mingi",
+		"migai",
+		"migdavai",
+		"migsi",
+		"migtum",
+		"migtumei",
+		"minga",
+		"migo",
+		"migdavo",
+		"migs",
+		"migtų",
+		"mingame",
+		"mingam",
+		"migome",
+		"migom",
+		"migdavome",
+		"migdavom",
+		"migsime",
+		"migsim",
+		"migtumėme",
+		"migtumėm",
+		"migtume",
+		"mingate",
+		"mingat",
+		"migote",
+		"migot",
+		"migdavote",
+		"migdavot",
+		"migsite",
+		"migsit",
+		"migtumėte",
+		"migtumėt",
+		"mik",
+		"miki",
+		"mikime",
+		"mikim",
+		"mikite",
+		"mikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mìk, mìki",
 					"secondPlural": "mìkite, mìkit",
 					"firstPlural": "mìkime, mìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mingu",
+					"secondSingular": "mingi",
+					"thirdSingular": "minga",
+					"firstPlural": "mingame, mingam",
+					"secondPlural": "mingate, mingat",
+					"thirdPlural": "minga"
+				},
+				"past": {
+					"firstSingular": "migau",
+					"secondSingular": "migai",
+					"thirdSingular": "migo",
+					"firstPlural": "migome, migom",
+					"secondPlural": "migote, migot",
+					"thirdPlural": "migo"
+				},
+				"pastFrequent": {
+					"firstSingular": "migdavau",
+					"secondSingular": "migdavai",
+					"thirdSingular": "migdavo",
+					"firstPlural": "migdavome, migdavom",
+					"secondPlural": "migdavote, migdavot",
+					"thirdPlural": "migdavo"
+				},
+				"future": {
+					"firstSingular": "migsiu",
+					"secondSingular": "migsi",
+					"thirdSingular": "migs",
+					"firstPlural": "migsime, migsim",
+					"secondPlural": "migsite, migsit",
+					"thirdPlural": "migs"
+				},
+				"conditional": {
+					"firstSingular": "migčiau",
+					"secondSingular": "migtum, migtumei",
+					"thirdSingular": "migtų",
+					"firstPlural": "migtumėme, migtumėm, migtume",
+					"secondPlural": "migtumėte, migtumėt",
+					"thirdPlural": "migtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mik, miki",
+					"secondPlural": "mikite, mikit",
+					"firstPlural": "mikime, mikim"
 				}
 			}
 		}

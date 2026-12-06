@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvietìmas",
 	"plain": "kvietimas",
+	"stressedForms": [
+		"kvietìmas"
+	],
+	"plainForms": [
+		"kvietimas",
+		"kvietimai",
+		"kvietimo",
+		"kvietimų",
+		"kvietimui",
+		"kvietimams",
+		"kvietimą",
+		"kvietimus",
+		"kvietimu",
+		"kvietimais",
+		"kvietime",
+		"kvietimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvietìmais",
 					"locative": "kvietìmuose",
 					"vocative": "kvietìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvietimas",
+					"genitive": "kvietimo",
+					"dative": "kvietimui",
+					"accusative": "kvietimą",
+					"instrumental": "kvietimu",
+					"locative": "kvietime",
+					"vocative": "kvietime"
+				},
+				"plural": {
+					"nominative": "kvietimai",
+					"genitive": "kvietimų",
+					"dative": "kvietimams",
+					"accusative": "kvietimus",
+					"instrumental": "kvietimais",
+					"locative": "kvietimuose",
+					"vocative": "kvietimai"
 				}
 			}
 		}

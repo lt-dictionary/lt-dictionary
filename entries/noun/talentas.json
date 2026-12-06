@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "taleñtas",
 	"plain": "talentas",
+	"stressedForms": [
+		"taleñtas"
+	],
+	"plainForms": [
+		"talentas",
+		"talentai",
+		"talento",
+		"talentų",
+		"talentui",
+		"talentams",
+		"talentą",
+		"talentus",
+		"talentu",
+		"talentais",
+		"talente",
+		"talentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "taleñtais",
 					"locative": "taleñtuose",
 					"vocative": "taleñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "talentas",
+					"genitive": "talento",
+					"dative": "talentui",
+					"accusative": "talentą",
+					"instrumental": "talentu",
+					"locative": "talente",
+					"vocative": "talente"
+				},
+				"plural": {
+					"nominative": "talentai",
+					"genitive": "talentų",
+					"dative": "talentams",
+					"accusative": "talentus",
+					"instrumental": "talentais",
+					"locative": "talentuose",
+					"vocative": "talentai"
 				}
 			}
 		}

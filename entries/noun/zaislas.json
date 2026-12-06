@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žaĩslas",
 	"plain": "žaislas",
+	"stressedForms": [
+		"žaĩslas"
+	],
+	"plainForms": [
+		"žaislas",
+		"žaislai",
+		"žaislo",
+		"žaislų",
+		"žaislui",
+		"žaislams",
+		"žaislą",
+		"žaislus",
+		"žaislu",
+		"žaislais",
+		"žaisle",
+		"žaisluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žaislaĩs",
 					"locative": "žaisluosè",
 					"vocative": "žaislaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žaislas",
+					"genitive": "žaislo",
+					"dative": "žaislui",
+					"accusative": "žaislą",
+					"instrumental": "žaislu",
+					"locative": "žaisle",
+					"vocative": "žaisle"
+				},
+				"plural": {
+					"nominative": "žaislai",
+					"genitive": "žaislų",
+					"dative": "žaislams",
+					"accusative": "žaislus",
+					"instrumental": "žaislais",
+					"locative": "žaisluose",
+					"vocative": "žaislai"
 				}
 			}
 		}

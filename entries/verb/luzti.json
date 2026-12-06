@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "lū̃žti",
 	"plain": "lūžti",
+	"stressedForms": [
+		"lū̃žti"
+	],
+	"plainForms": [
+		"lūžti",
+		"lūžtu",
+		"lūžau",
+		"lūždavau",
+		"lūšiu",
+		"lūžčiau",
+		"lūžai",
+		"lūždavai",
+		"lūši",
+		"lūžtum",
+		"lūžtumei",
+		"lūžta",
+		"lūžo",
+		"lūždavo",
+		"lūš",
+		"lūžtų",
+		"lūžtame",
+		"lūžtam",
+		"lūžome",
+		"lūžom",
+		"lūždavome",
+		"lūždavom",
+		"lūšime",
+		"lūšim",
+		"lūžtumėme",
+		"lūžtumėm",
+		"lūžtume",
+		"lūžtate",
+		"lūžtat",
+		"lūžote",
+		"lūžot",
+		"lūždavote",
+		"lūždavot",
+		"lūšite",
+		"lūšit",
+		"lūžtumėte",
+		"lūžtumėt",
+		"lūžk",
+		"lūžki",
+		"lūžkime",
+		"lūžkim",
+		"lūžkite",
+		"lūžkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "lū̃žk, lū̃žki",
 					"secondPlural": "lū̃žkite, lū̃žkit",
 					"firstPlural": "lū̃žkime, lū̃žkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lūžtu",
+					"secondSingular": "lūžti",
+					"thirdSingular": "lūžta",
+					"firstPlural": "lūžtame, lūžtam",
+					"secondPlural": "lūžtate, lūžtat",
+					"thirdPlural": "lūžta"
+				},
+				"past": {
+					"firstSingular": "lūžau",
+					"secondSingular": "lūžai",
+					"thirdSingular": "lūžo",
+					"firstPlural": "lūžome, lūžom",
+					"secondPlural": "lūžote, lūžot",
+					"thirdPlural": "lūžo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lūždavau",
+					"secondSingular": "lūždavai",
+					"thirdSingular": "lūždavo",
+					"firstPlural": "lūždavome, lūždavom",
+					"secondPlural": "lūždavote, lūždavot",
+					"thirdPlural": "lūždavo"
+				},
+				"future": {
+					"firstSingular": "lūšiu",
+					"secondSingular": "lūši",
+					"thirdSingular": "lūš",
+					"firstPlural": "lūšime, lūšim",
+					"secondPlural": "lūšite, lūšit",
+					"thirdPlural": "lūš"
+				},
+				"conditional": {
+					"firstSingular": "lūžčiau",
+					"secondSingular": "lūžtum, lūžtumei",
+					"thirdSingular": "lūžtų",
+					"firstPlural": "lūžtumėme, lūžtumėm, lūžtume",
+					"secondPlural": "lūžtumėte, lūžtumėt",
+					"thirdPlural": "lūžtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lūžk, lūžki",
+					"secondPlural": "lūžkite, lūžkit",
+					"firstPlural": "lūžkime, lūžkim"
 				}
 			}
 		}

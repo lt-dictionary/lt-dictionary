@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užkariáuti",
 	"plain": "užkariauti",
+	"stressedForms": [
+		"užkariáuti"
+	],
+	"plainForms": [
+		"užkariauti",
+		"užkariauju",
+		"užkariavau",
+		"užkariaudavau",
+		"užkariausiu",
+		"užkariaučiau",
+		"užkariauji",
+		"užkariavai",
+		"užkariaudavai",
+		"užkariausi",
+		"užkariautum",
+		"užkariautumei",
+		"užkariauja",
+		"užkariavo",
+		"užkariaudavo",
+		"užkariaus",
+		"užkariautų",
+		"užkariaujame",
+		"užkariaujam",
+		"užkariavome",
+		"užkariavom",
+		"užkariaudavome",
+		"užkariaudavom",
+		"užkariausime",
+		"užkariausim",
+		"užkariautumėme",
+		"užkariautumėm",
+		"užkariautume",
+		"užkariaujate",
+		"užkariaujat",
+		"užkariavote",
+		"užkariavot",
+		"užkariaudavote",
+		"užkariaudavot",
+		"užkariausite",
+		"užkariausit",
+		"užkariautumėte",
+		"užkariautumėt",
+		"užkariauk",
+		"užkariauki",
+		"užkariaukime",
+		"užkariaukim",
+		"užkariaukite",
+		"užkariaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užkariáuk, užkariáuki",
 					"secondPlural": "užkariáukite, užkariáukit",
 					"firstPlural": "užkariáukime, užkariáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užkariauju",
+					"secondSingular": "užkariauji",
+					"thirdSingular": "užkariauja",
+					"firstPlural": "užkariaujame, užkariaujam",
+					"secondPlural": "užkariaujate, užkariaujat",
+					"thirdPlural": "užkariauja"
+				},
+				"past": {
+					"firstSingular": "užkariavau",
+					"secondSingular": "užkariavai",
+					"thirdSingular": "užkariavo",
+					"firstPlural": "užkariavome, užkariavom",
+					"secondPlural": "užkariavote, užkariavot",
+					"thirdPlural": "užkariavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "užkariaudavau",
+					"secondSingular": "užkariaudavai",
+					"thirdSingular": "užkariaudavo",
+					"firstPlural": "užkariaudavome, užkariaudavom",
+					"secondPlural": "užkariaudavote, užkariaudavot",
+					"thirdPlural": "užkariaudavo"
+				},
+				"future": {
+					"firstSingular": "užkariausiu",
+					"secondSingular": "užkariausi",
+					"thirdSingular": "užkariaus",
+					"firstPlural": "užkariausime, užkariausim",
+					"secondPlural": "užkariausite, užkariausit",
+					"thirdPlural": "užkariaus"
+				},
+				"conditional": {
+					"firstSingular": "užkariaučiau",
+					"secondSingular": "užkariautum, užkariautumei",
+					"thirdSingular": "užkariautų",
+					"firstPlural": "užkariautumėme, užkariautumėm, užkariautume",
+					"secondPlural": "užkariautumėte, užkariautumėt",
+					"thirdPlural": "užkariautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užkariauk, užkariauki",
+					"secondPlural": "užkariaukite, užkariaukit",
+					"firstPlural": "užkariaukime, užkariaukim"
 				}
 			}
 		}

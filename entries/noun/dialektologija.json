@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dialektològija",
 	"plain": "dialektologija",
+	"stressedForms": [
+		"dialektològija"
+	],
+	"plainForms": [
+		"dialektologija",
+		"dialektologijos",
+		"dialektologijų",
+		"dialektologijai",
+		"dialektologijoms",
+		"dialektologiją",
+		"dialektologijas",
+		"dialektologijomis",
+		"dialektologijoje",
+		"dialektologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dialektològijomis",
 					"locative": "dialektològijose",
 					"vocative": "dialektològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dialektologija",
+					"genitive": "dialektologijos",
+					"dative": "dialektologijai",
+					"accusative": "dialektologiją",
+					"instrumental": "dialektologija",
+					"locative": "dialektologijoje",
+					"vocative": "dialektologija"
+				},
+				"plural": {
+					"nominative": "dialektologijos",
+					"genitive": "dialektologijų",
+					"dative": "dialektologijoms",
+					"accusative": "dialektologijas",
+					"instrumental": "dialektologijomis",
+					"locative": "dialektologijose",
+					"vocative": "dialektologijos"
 				}
 			}
 		}

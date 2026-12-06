@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sferà",
 	"plain": "sfera",
+	"stressedForms": [
+		"sferà"
+	],
+	"plainForms": [
+		"sfera",
+		"sferos",
+		"sferų",
+		"sferai",
+		"sferoms",
+		"sferą",
+		"sferas",
+		"sferomis",
+		"sferoje",
+		"sferose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sfẽromis",
 					"locative": "sfẽrose",
 					"vocative": "sfẽros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sfera",
+					"genitive": "sferos",
+					"dative": "sferai",
+					"accusative": "sferą",
+					"instrumental": "sfera",
+					"locative": "sferoje",
+					"vocative": "sfera"
+				},
+				"plural": {
+					"nominative": "sferos",
+					"genitive": "sferų",
+					"dative": "sferoms",
+					"accusative": "sferas",
+					"instrumental": "sferomis",
+					"locative": "sferose",
+					"vocative": "sferos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "deprèsija",
 	"plain": "depresija",
+	"stressedForms": [
+		"deprèsija"
+	],
+	"plainForms": [
+		"depresija",
+		"depresijos",
+		"depresijų",
+		"depresijai",
+		"depresijoms",
+		"depresiją",
+		"depresijas",
+		"depresijomis",
+		"depresijoje",
+		"depresijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "deprèsijomis",
 					"locative": "deprèsijose",
 					"vocative": "deprèsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "depresija",
+					"genitive": "depresijos",
+					"dative": "depresijai",
+					"accusative": "depresiją",
+					"instrumental": "depresija",
+					"locative": "depresijoje",
+					"vocative": "depresija"
+				},
+				"plural": {
+					"nominative": "depresijos",
+					"genitive": "depresijų",
+					"dative": "depresijoms",
+					"accusative": "depresijas",
+					"instrumental": "depresijomis",
+					"locative": "depresijose",
+					"vocative": "depresijos"
 				}
 			}
 		}

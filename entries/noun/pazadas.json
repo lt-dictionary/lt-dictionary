@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãžadas",
 	"plain": "pažadas",
+	"stressedForms": [
+		"pãžadas"
+	],
+	"plainForms": [
+		"pažadas",
+		"pažadai",
+		"pažado",
+		"pažadų",
+		"pažadui",
+		"pažadams",
+		"pažadą",
+		"pažadus",
+		"pažadu",
+		"pažadais",
+		"pažade",
+		"pažaduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pažadaĩs",
 					"locative": "pažaduosè",
 					"vocative": "pažadaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pažadas",
+					"genitive": "pažado",
+					"dative": "pažadui",
+					"accusative": "pažadą",
+					"instrumental": "pažadu",
+					"locative": "pažade",
+					"vocative": "pažade"
+				},
+				"plural": {
+					"nominative": "pažadai",
+					"genitive": "pažadų",
+					"dative": "pažadams",
+					"accusative": "pažadus",
+					"instrumental": "pažadais",
+					"locative": "pažaduose",
+					"vocative": "pažadai"
 				}
 			}
 		}

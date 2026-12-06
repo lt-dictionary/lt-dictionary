@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mèsti",
 	"plain": "mesti",
+	"stressedForms": [
+		"mèsti"
+	],
+	"plainForms": [
+		"mesti",
+		"metu",
+		"mečiau",
+		"mesdavau",
+		"mesiu",
+		"mesčiau",
+		"meti",
+		"metei",
+		"mesdavai",
+		"mesi",
+		"mestum",
+		"mestumei",
+		"meta",
+		"metė",
+		"mesdavo",
+		"mes",
+		"mestų",
+		"metame",
+		"metam",
+		"metėme",
+		"metėm",
+		"mesdavome",
+		"mesdavom",
+		"mesime",
+		"mesim",
+		"mestumėme",
+		"mestumėm",
+		"mestume",
+		"metate",
+		"metat",
+		"metėte",
+		"metėt",
+		"mesdavote",
+		"mesdavot",
+		"mesite",
+		"mesit",
+		"mestumėte",
+		"mestumėt",
+		"mesk",
+		"meski",
+		"meskime",
+		"meskim",
+		"meskite",
+		"meskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mèsk, mèski",
 					"secondPlural": "mèskite, mèskit",
 					"firstPlural": "mèskime, mèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "metu",
+					"secondSingular": "meti",
+					"thirdSingular": "meta",
+					"firstPlural": "metame, metam",
+					"secondPlural": "metate, metat",
+					"thirdPlural": "meta"
+				},
+				"past": {
+					"firstSingular": "mečiau",
+					"secondSingular": "metei",
+					"thirdSingular": "metė",
+					"firstPlural": "metėme, metėm",
+					"secondPlural": "metėte, metėt",
+					"thirdPlural": "metė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mesdavau",
+					"secondSingular": "mesdavai",
+					"thirdSingular": "mesdavo",
+					"firstPlural": "mesdavome, mesdavom",
+					"secondPlural": "mesdavote, mesdavot",
+					"thirdPlural": "mesdavo"
+				},
+				"future": {
+					"firstSingular": "mesiu",
+					"secondSingular": "mesi",
+					"thirdSingular": "mes",
+					"firstPlural": "mesime, mesim",
+					"secondPlural": "mesite, mesit",
+					"thirdPlural": "mes"
+				},
+				"conditional": {
+					"firstSingular": "mesčiau",
+					"secondSingular": "mestum, mestumei",
+					"thirdSingular": "mestų",
+					"firstPlural": "mestumėme, mestumėm, mestume",
+					"secondPlural": "mestumėte, mestumėt",
+					"thirdPlural": "mestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mesk, meski",
+					"secondPlural": "meskite, meskit",
+					"firstPlural": "meskime, meskim"
 				}
 			}
 		}

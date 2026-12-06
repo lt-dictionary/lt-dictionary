@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "analizúoti",
 	"plain": "analizuoti",
+	"stressedForms": [
+		"analizúoti"
+	],
+	"plainForms": [
+		"analizuoti",
+		"analizuoju",
+		"analizavau",
+		"analizuodavau",
+		"analizuosiu",
+		"analizuočiau",
+		"analizuoji",
+		"analizavai",
+		"analizuodavai",
+		"analizuosi",
+		"analizuotum",
+		"analizuotumei",
+		"analizuoja",
+		"analizavo",
+		"analizuodavo",
+		"analizuos",
+		"analizuotų",
+		"analizuojame",
+		"analizuojam",
+		"analizavome",
+		"analizavom",
+		"analizuodavome",
+		"analizuodavom",
+		"analizuosime",
+		"analizuosim",
+		"analizuotumėme",
+		"analizuotumėm",
+		"analizuotume",
+		"analizuojate",
+		"analizuojat",
+		"analizavote",
+		"analizavot",
+		"analizuodavote",
+		"analizuodavot",
+		"analizuosite",
+		"analizuosit",
+		"analizuotumėte",
+		"analizuotumėt",
+		"analizuok",
+		"analizuoki",
+		"analizuokime",
+		"analizuokim",
+		"analizuokite",
+		"analizuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "analizúok, analizúoki",
 					"secondPlural": "analizúokite, analizúokit",
 					"firstPlural": "analizúokime, analizúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "analizuoju",
+					"secondSingular": "analizuoji",
+					"thirdSingular": "analizuoja",
+					"firstPlural": "analizuojame, analizuojam",
+					"secondPlural": "analizuojate, analizuojat",
+					"thirdPlural": "analizuoja"
+				},
+				"past": {
+					"firstSingular": "analizavau",
+					"secondSingular": "analizavai",
+					"thirdSingular": "analizavo",
+					"firstPlural": "analizavome, analizavom",
+					"secondPlural": "analizavote, analizavot",
+					"thirdPlural": "analizavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "analizuodavau",
+					"secondSingular": "analizuodavai",
+					"thirdSingular": "analizuodavo",
+					"firstPlural": "analizuodavome, analizuodavom",
+					"secondPlural": "analizuodavote, analizuodavot",
+					"thirdPlural": "analizuodavo"
+				},
+				"future": {
+					"firstSingular": "analizuosiu",
+					"secondSingular": "analizuosi",
+					"thirdSingular": "analizuos",
+					"firstPlural": "analizuosime, analizuosim",
+					"secondPlural": "analizuosite, analizuosit",
+					"thirdPlural": "analizuos"
+				},
+				"conditional": {
+					"firstSingular": "analizuočiau",
+					"secondSingular": "analizuotum, analizuotumei",
+					"thirdSingular": "analizuotų",
+					"firstPlural": "analizuotumėme, analizuotumėm, analizuotume",
+					"secondPlural": "analizuotumėte, analizuotumėt",
+					"thirdPlural": "analizuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "analizuok, analizuoki",
+					"secondPlural": "analizuokite, analizuokit",
+					"firstPlural": "analizuokime, analizuokim"
 				}
 			}
 		}

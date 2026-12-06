@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "pakláusti",
 	"plain": "paklausti",
+	"stressedForms": [
+		"pakláusti"
+	],
+	"plainForms": [
+		"paklausti",
+		"paklausiu",
+		"paklausiau",
+		"paklausdavau",
+		"paklausčiau",
+		"paklausi",
+		"paklausei",
+		"paklausdavai",
+		"paklaustum",
+		"paklaustumei",
+		"paklausia",
+		"paklausė",
+		"paklausdavo",
+		"paklaus",
+		"paklaustų",
+		"paklausiame",
+		"paklausiam",
+		"paklausėme",
+		"paklausėm",
+		"paklausdavome",
+		"paklausdavom",
+		"paklausime",
+		"paklausim",
+		"paklaustumėme",
+		"paklaustumėm",
+		"paklaustume",
+		"paklausiate",
+		"paklausiat",
+		"paklausėte",
+		"paklausėt",
+		"paklausdavote",
+		"paklausdavot",
+		"paklausite",
+		"paklausit",
+		"paklaustumėte",
+		"paklaustumėt",
+		"paklausk",
+		"paklauski",
+		"paklauskime",
+		"paklauskim",
+		"paklauskite",
+		"paklauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "pakláusk, pakláuski",
 					"secondPlural": "pakláuskite, pakláuskit",
 					"firstPlural": "pakláuskime, pakláuskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "paklausiu",
+					"secondSingular": "paklausi",
+					"thirdSingular": "paklausia",
+					"firstPlural": "paklausiame, paklausiam",
+					"secondPlural": "paklausiate, paklausiat",
+					"thirdPlural": "paklausia"
+				},
+				"past": {
+					"firstSingular": "paklausiau",
+					"secondSingular": "paklausei",
+					"thirdSingular": "paklausė",
+					"firstPlural": "paklausėme, paklausėm",
+					"secondPlural": "paklausėte, paklausėt",
+					"thirdPlural": "paklausė"
+				},
+				"pastFrequent": {
+					"firstSingular": "paklausdavau",
+					"secondSingular": "paklausdavai",
+					"thirdSingular": "paklausdavo",
+					"firstPlural": "paklausdavome, paklausdavom",
+					"secondPlural": "paklausdavote, paklausdavot",
+					"thirdPlural": "paklausdavo"
+				},
+				"future": {
+					"firstSingular": "paklausiu",
+					"secondSingular": "paklausi",
+					"thirdSingular": "paklaus",
+					"firstPlural": "paklausime, paklausim",
+					"secondPlural": "paklausite, paklausit",
+					"thirdPlural": "paklaus"
+				},
+				"conditional": {
+					"firstSingular": "paklausčiau",
+					"secondSingular": "paklaustum, paklaustumei",
+					"thirdSingular": "paklaustų",
+					"firstPlural": "paklaustumėme, paklaustumėm, paklaustume",
+					"secondPlural": "paklaustumėte, paklaustumėt",
+					"thirdPlural": "paklaustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "paklausk, paklauski",
+					"secondPlural": "paklauskite, paklauskit",
+					"firstPlural": "paklauskime, paklauskim"
 				}
 			}
 		}

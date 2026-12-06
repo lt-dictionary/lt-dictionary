@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "bendrìnis",
 	"plain": "bendrinis",
+	"stressedForms": [
+		"bendrìnis"
+	],
+	"plainForms": [
+		"bendrinis",
+		"bendriniai",
+		"bendrinė",
+		"bendrinės",
+		"bendrinio",
+		"bendrinių",
+		"bendriniam",
+		"bendriniams",
+		"bendrinei",
+		"bendrinėms",
+		"bendrinį",
+		"bendrinius",
+		"bendrinę",
+		"bendrines",
+		"bendriniu",
+		"bendriniais",
+		"bendrine",
+		"bendrinėmis",
+		"bendriniame",
+		"bendriniuose",
+		"bendrinėje",
+		"bendrinėse",
+		"bendrinysis",
+		"bendrinieji",
+		"bendrinioji",
+		"bendriniosios",
+		"bendriniojo",
+		"bendriniųjų",
+		"bendriniajam",
+		"bendriniesiems",
+		"bendriniajai",
+		"bendriniosioms",
+		"bendrinįjį",
+		"bendriniuosius",
+		"bendriniąją",
+		"bendriniąsias",
+		"bendriniuoju",
+		"bendriniaisiais",
+		"bendriniąja",
+		"bendriniosiomis",
+		"bendriniajame",
+		"bendriniuosiuose",
+		"bendriniojoje",
+		"bendriniosiose",
+		"bendrinesnis",
+		"bendrinesni",
+		"bendrinesnė",
+		"bendrinesnės",
+		"bendrinesnio",
+		"bendrinesnių",
+		"bendrinesniam",
+		"bendrinesniems",
+		"bendrinesnei",
+		"bendrinesnėms",
+		"bendrinesnį",
+		"bendrinesnius",
+		"bendrinesnę",
+		"bendrinesnes",
+		"bendrinesniu",
+		"bendrinesniais",
+		"bendrinesne",
+		"bendrinesnėmis",
+		"bendrinesniame",
+		"bendrinesniuose",
+		"bendrinesnėje",
+		"bendrinesnėse",
+		"bendriniausias",
+		"bendriniausi",
+		"bendriniausia",
+		"bendriniausios",
+		"bendriniausio",
+		"bendriniausių",
+		"bendriniausiam",
+		"bendriniausiems",
+		"bendriniausiai",
+		"bendriniausioms",
+		"bendriniausią",
+		"bendriniausius",
+		"bendriniausiu",
+		"bendriniausiais",
+		"bendriniausiomis",
+		"bendriniausiame",
+		"bendriniausiuose",
+		"bendriniausioje",
+		"bendriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "bendriniáusiomis",
 					"locative": "bendriniáusiose",
 					"vocative": "bendriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "bendrinis",
+					"genitive": "bendrinio",
+					"dative": "bendriniam",
+					"accusative": "bendrinį",
+					"instrumental": "bendriniu",
+					"locative": "bendriniame",
+					"vocative": "bendrinis"
+				},
+				"masculine.plural": {
+					"nominative": "bendriniai",
+					"genitive": "bendrinių",
+					"dative": "bendriniams",
+					"accusative": "bendrinius",
+					"instrumental": "bendriniais",
+					"locative": "bendriniuose",
+					"vocative": "bendriniai"
+				},
+				"feminine.singular": {
+					"nominative": "bendrinė",
+					"genitive": "bendrinės",
+					"dative": "bendrinei",
+					"accusative": "bendrinę",
+					"instrumental": "bendrine",
+					"locative": "bendrinėje",
+					"vocative": "bendrinė"
+				},
+				"feminine.plural": {
+					"nominative": "bendrinės",
+					"genitive": "bendrinių",
+					"dative": "bendrinėms",
+					"accusative": "bendrines",
+					"instrumental": "bendrinėmis",
+					"locative": "bendrinėse",
+					"vocative": "bendrinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "bendrinysis",
+					"genitive": "bendriniojo",
+					"dative": "bendriniajam",
+					"accusative": "bendrinįjį",
+					"instrumental": "bendriniuoju",
+					"locative": "bendriniajame",
+					"vocative": "bendrinysis"
+				},
+				"masculine.plural": {
+					"nominative": "bendrinieji",
+					"genitive": "bendriniųjų",
+					"dative": "bendriniesiems",
+					"accusative": "bendriniuosius",
+					"instrumental": "bendriniaisiais",
+					"locative": "bendriniuosiuose",
+					"vocative": "bendrinieji"
+				},
+				"feminine.singular": {
+					"nominative": "bendrinioji",
+					"genitive": "bendriniosios",
+					"dative": "bendriniajai",
+					"accusative": "bendriniąją",
+					"instrumental": "bendriniąja",
+					"locative": "bendriniojoje",
+					"vocative": "bendrinioji"
+				},
+				"feminine.plural": {
+					"nominative": "bendriniosios",
+					"genitive": "bendriniųjų",
+					"dative": "bendriniosioms",
+					"accusative": "bendriniąsias",
+					"instrumental": "bendriniosiomis",
+					"locative": "bendriniosiose",
+					"vocative": "bendriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "bendrinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "bendrinesnis",
+					"genitive": "bendrinesnio",
+					"dative": "bendrinesniam",
+					"accusative": "bendrinesnį",
+					"instrumental": "bendrinesniu",
+					"locative": "bendrinesniame",
+					"vocative": "bendrinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "bendrinesni",
+					"genitive": "bendrinesnių",
+					"dative": "bendrinesniems",
+					"accusative": "bendrinesnius",
+					"instrumental": "bendrinesniais",
+					"locative": "bendrinesniuose",
+					"vocative": "bendrinesni"
+				},
+				"feminine.singular": {
+					"nominative": "bendrinesnė",
+					"genitive": "bendrinesnės",
+					"dative": "bendrinesnei",
+					"accusative": "bendrinesnę",
+					"instrumental": "bendrinesne",
+					"locative": "bendrinesnėje",
+					"vocative": "bendrinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "bendrinesnės",
+					"genitive": "bendrinesnių",
+					"dative": "bendrinesnėms",
+					"accusative": "bendrinesnes",
+					"instrumental": "bendrinesnėmis",
+					"locative": "bendrinesnėse",
+					"vocative": "bendrinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "bendriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "bendriniausias",
+					"genitive": "bendriniausio",
+					"dative": "bendriniausiam",
+					"accusative": "bendriniausią",
+					"instrumental": "bendriniausiu",
+					"locative": "bendriniausiame",
+					"vocative": "bendriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "bendriniausi",
+					"genitive": "bendriniausių",
+					"dative": "bendriniausiems",
+					"accusative": "bendriniausius",
+					"instrumental": "bendriniausiais",
+					"locative": "bendriniausiuose",
+					"vocative": "bendriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "bendriniausia",
+					"genitive": "bendriniausios",
+					"dative": "bendriniausiai",
+					"accusative": "bendriniausią",
+					"instrumental": "bendriniausia",
+					"locative": "bendriniausioje",
+					"vocative": "bendriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "bendriniausios",
+					"genitive": "bendriniausių",
+					"dative": "bendriniausioms",
+					"accusative": "bendriniausias",
+					"instrumental": "bendriniausiomis",
+					"locative": "bendriniausiose",
+					"vocative": "bendriniausios"
 				}
 			}
 		}

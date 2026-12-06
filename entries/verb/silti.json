@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šil̃ti",
 	"plain": "šilti",
+	"stressedForms": [
+		"šil̃ti"
+	],
+	"plainForms": [
+		"šilti",
+		"šylu",
+		"šilau",
+		"šildavau",
+		"šilsiu",
+		"šilčiau",
+		"šyli",
+		"šilai",
+		"šildavai",
+		"šilsi",
+		"šiltum",
+		"šiltumei",
+		"šyla",
+		"šilo",
+		"šildavo",
+		"šils",
+		"šiltų",
+		"šylame",
+		"šylam",
+		"šilome",
+		"šilom",
+		"šildavome",
+		"šildavom",
+		"šilsime",
+		"šilsim",
+		"šiltumėme",
+		"šiltumėm",
+		"šiltume",
+		"šylate",
+		"šylat",
+		"šilote",
+		"šilot",
+		"šildavote",
+		"šildavot",
+		"šilsite",
+		"šilsit",
+		"šiltumėte",
+		"šiltumėt",
+		"šilk",
+		"šilki",
+		"šilkime",
+		"šilkim",
+		"šilkite",
+		"šilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šil̃k, šil̃ki",
 					"secondPlural": "šil̃kite, šil̃kit",
 					"firstPlural": "šil̃kime, šil̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šylu",
+					"secondSingular": "šyli",
+					"thirdSingular": "šyla",
+					"firstPlural": "šylame, šylam",
+					"secondPlural": "šylate, šylat",
+					"thirdPlural": "šyla"
+				},
+				"past": {
+					"firstSingular": "šilau",
+					"secondSingular": "šilai",
+					"thirdSingular": "šilo",
+					"firstPlural": "šilome, šilom",
+					"secondPlural": "šilote, šilot",
+					"thirdPlural": "šilo"
+				},
+				"pastFrequent": {
+					"firstSingular": "šildavau",
+					"secondSingular": "šildavai",
+					"thirdSingular": "šildavo",
+					"firstPlural": "šildavome, šildavom",
+					"secondPlural": "šildavote, šildavot",
+					"thirdPlural": "šildavo"
+				},
+				"future": {
+					"firstSingular": "šilsiu",
+					"secondSingular": "šilsi",
+					"thirdSingular": "šils",
+					"firstPlural": "šilsime, šilsim",
+					"secondPlural": "šilsite, šilsit",
+					"thirdPlural": "šils"
+				},
+				"conditional": {
+					"firstSingular": "šilčiau",
+					"secondSingular": "šiltum, šiltumei",
+					"thirdSingular": "šiltų",
+					"firstPlural": "šiltumėme, šiltumėm, šiltume",
+					"secondPlural": "šiltumėte, šiltumėt",
+					"thirdPlural": "šiltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šilk, šilki",
+					"secondPlural": "šilkite, šilkit",
+					"firstPlural": "šilkime, šilkim"
 				}
 			}
 		}

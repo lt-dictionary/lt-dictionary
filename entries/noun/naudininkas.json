@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "naũdininkas",
 	"plain": "naudininkas",
+	"stressedForms": [
+		"naũdininkas"
+	],
+	"plainForms": [
+		"naudininkas",
+		"naudininkai",
+		"naudininko",
+		"naudininkų",
+		"naudininkui",
+		"naudininkams",
+		"naudininką",
+		"naudininkus",
+		"naudininku",
+		"naudininkais",
+		"naudininke",
+		"naudininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "naũdininkais",
 					"locative": "naũdininkuose",
 					"vocative": "naũdininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "naudininkas",
+					"genitive": "naudininko",
+					"dative": "naudininkui",
+					"accusative": "naudininką",
+					"instrumental": "naudininku",
+					"locative": "naudininke",
+					"vocative": "naudininke"
+				},
+				"plural": {
+					"nominative": "naudininkai",
+					"genitive": "naudininkų",
+					"dative": "naudininkams",
+					"accusative": "naudininkus",
+					"instrumental": "naudininkais",
+					"locative": "naudininkuose",
+					"vocative": "naudininkai"
 				}
 			}
 		}

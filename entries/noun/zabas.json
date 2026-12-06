@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žãbas",
 	"plain": "žabas",
+	"stressedForms": [
+		"žãbas"
+	],
+	"plainForms": [
+		"žabas",
+		"žabai",
+		"žabo",
+		"žabų",
+		"žabui",
+		"žabams",
+		"žabą",
+		"žabus",
+		"žabu",
+		"žabais",
+		"žabe",
+		"žabuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žabaĩs",
 					"locative": "žabuosè",
 					"vocative": "žabaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žabas",
+					"genitive": "žabo",
+					"dative": "žabui",
+					"accusative": "žabą",
+					"instrumental": "žabu",
+					"locative": "žabe",
+					"vocative": "žabe"
+				},
+				"plural": {
+					"nominative": "žabai",
+					"genitive": "žabų",
+					"dative": "žabams",
+					"accusative": "žabus",
+					"instrumental": "žabais",
+					"locative": "žabuose",
+					"vocative": "žabai"
 				}
 			}
 		}

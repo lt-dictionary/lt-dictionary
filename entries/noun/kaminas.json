@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kãminas",
 	"plain": "kaminas",
+	"stressedForms": [
+		"kãminas"
+	],
+	"plainForms": [
+		"kaminas",
+		"kaminai",
+		"kamino",
+		"kaminų",
+		"kaminui",
+		"kaminams",
+		"kaminą",
+		"kaminus",
+		"kaminu",
+		"kaminais",
+		"kamine",
+		"kaminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaminaĩs",
 					"locative": "kaminuosè",
 					"vocative": "kaminaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaminas",
+					"genitive": "kamino",
+					"dative": "kaminui",
+					"accusative": "kaminą",
+					"instrumental": "kaminu",
+					"locative": "kamine",
+					"vocative": "kamine"
+				},
+				"plural": {
+					"nominative": "kaminai",
+					"genitive": "kaminų",
+					"dative": "kaminams",
+					"accusative": "kaminus",
+					"instrumental": "kaminais",
+					"locative": "kaminuose",
+					"vocative": "kaminai"
 				}
 			}
 		}

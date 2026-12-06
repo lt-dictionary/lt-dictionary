@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "plíenas",
 	"plain": "plienas",
+	"stressedForms": [
+		"plíenas"
+	],
+	"plainForms": [
+		"plienas",
+		"plienai",
+		"plieno",
+		"plienų",
+		"plienui",
+		"plienams",
+		"plieną",
+		"plienus",
+		"plienu",
+		"plienais",
+		"pliene",
+		"plienuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "plíenais",
 					"locative": "plíenuose",
 					"vocative": "plíenai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plienas",
+					"genitive": "plieno",
+					"dative": "plienui",
+					"accusative": "plieną",
+					"instrumental": "plienu",
+					"locative": "pliene",
+					"vocative": "pliene"
+				},
+				"plural": {
+					"nominative": "plienai",
+					"genitive": "plienų",
+					"dative": "plienams",
+					"accusative": "plienus",
+					"instrumental": "plienais",
+					"locative": "plienuose",
+					"vocative": "plienai"
 				}
 			}
 		}

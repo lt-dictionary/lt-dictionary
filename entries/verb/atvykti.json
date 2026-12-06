@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atvýkti",
 	"plain": "atvykti",
+	"stressedForms": [
+		"atvýkti"
+	],
+	"plainForms": [
+		"atvykti",
+		"atvykstu",
+		"atvykau",
+		"atvykdavau",
+		"atvyksiu",
+		"atvykčiau",
+		"atvyksti",
+		"atvykai",
+		"atvykdavai",
+		"atvyksi",
+		"atvyktum",
+		"atvyktumei",
+		"atvyksta",
+		"atvyko",
+		"atvykdavo",
+		"atvyks",
+		"atvyktų",
+		"atvykstame",
+		"atvykstam",
+		"atvykome",
+		"atvykom",
+		"atvykdavome",
+		"atvykdavom",
+		"atvyksime",
+		"atvyksim",
+		"atvyktumėme",
+		"atvyktumėm",
+		"atvyktume",
+		"atvykstate",
+		"atvykstat",
+		"atvykote",
+		"atvykot",
+		"atvykdavote",
+		"atvykdavot",
+		"atvyksite",
+		"atvyksit",
+		"atvyktumėte",
+		"atvyktumėt",
+		"atvyk",
+		"atvyki",
+		"atvykime",
+		"atvykim",
+		"atvykite",
+		"atvykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atvýk, atvýki",
 					"secondPlural": "atvýkite, atvýkit",
 					"firstPlural": "atvýkime, atvýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atvykstu",
+					"secondSingular": "atvyksti",
+					"thirdSingular": "atvyksta",
+					"firstPlural": "atvykstame, atvykstam",
+					"secondPlural": "atvykstate, atvykstat",
+					"thirdPlural": "atvyksta"
+				},
+				"past": {
+					"firstSingular": "atvykau",
+					"secondSingular": "atvykai",
+					"thirdSingular": "atvyko",
+					"firstPlural": "atvykome, atvykom",
+					"secondPlural": "atvykote, atvykot",
+					"thirdPlural": "atvyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "atvykdavau",
+					"secondSingular": "atvykdavai",
+					"thirdSingular": "atvykdavo",
+					"firstPlural": "atvykdavome, atvykdavom",
+					"secondPlural": "atvykdavote, atvykdavot",
+					"thirdPlural": "atvykdavo"
+				},
+				"future": {
+					"firstSingular": "atvyksiu",
+					"secondSingular": "atvyksi",
+					"thirdSingular": "atvyks",
+					"firstPlural": "atvyksime, atvyksim",
+					"secondPlural": "atvyksite, atvyksit",
+					"thirdPlural": "atvyks"
+				},
+				"conditional": {
+					"firstSingular": "atvykčiau",
+					"secondSingular": "atvyktum, atvyktumei",
+					"thirdSingular": "atvyktų",
+					"firstPlural": "atvyktumėme, atvyktumėm, atvyktume",
+					"secondPlural": "atvyktumėte, atvyktumėt",
+					"thirdPlural": "atvyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atvyk, atvyki",
+					"secondPlural": "atvykite, atvykit",
+					"firstPlural": "atvykime, atvykim"
 				}
 			}
 		}

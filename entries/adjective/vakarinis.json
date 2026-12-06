@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "vakarìnis",
 	"plain": "vakarinis",
+	"stressedForms": [
+		"vakarìnis"
+	],
+	"plainForms": [
+		"vakarinis",
+		"vakariniai",
+		"vakarinė",
+		"vakarinės",
+		"vakarinio",
+		"vakarinių",
+		"vakariniam",
+		"vakariniams",
+		"vakarinei",
+		"vakarinėms",
+		"vakarinį",
+		"vakarinius",
+		"vakarinę",
+		"vakarines",
+		"vakariniu",
+		"vakariniais",
+		"vakarine",
+		"vakarinėmis",
+		"vakariniame",
+		"vakariniuose",
+		"vakarinėje",
+		"vakarinėse",
+		"vakarinysis",
+		"vakarinieji",
+		"vakarinioji",
+		"vakariniosios",
+		"vakariniojo",
+		"vakariniųjų",
+		"vakariniajam",
+		"vakariniesiems",
+		"vakariniajai",
+		"vakariniosioms",
+		"vakarinįjį",
+		"vakariniuosius",
+		"vakariniąją",
+		"vakariniąsias",
+		"vakariniuoju",
+		"vakariniaisiais",
+		"vakariniąja",
+		"vakariniosiomis",
+		"vakariniajame",
+		"vakariniuosiuose",
+		"vakariniojoje",
+		"vakariniosiose",
+		"vakarinesnis",
+		"vakarinesni",
+		"vakarinesnė",
+		"vakarinesnės",
+		"vakarinesnio",
+		"vakarinesnių",
+		"vakarinesniam",
+		"vakarinesniems",
+		"vakarinesnei",
+		"vakarinesnėms",
+		"vakarinesnį",
+		"vakarinesnius",
+		"vakarinesnę",
+		"vakarinesnes",
+		"vakarinesniu",
+		"vakarinesniais",
+		"vakarinesne",
+		"vakarinesnėmis",
+		"vakarinesniame",
+		"vakarinesniuose",
+		"vakarinesnėje",
+		"vakarinesnėse",
+		"vakariniausias",
+		"vakariniausi",
+		"vakariniausia",
+		"vakariniausios",
+		"vakariniausio",
+		"vakariniausių",
+		"vakariniausiam",
+		"vakariniausiems",
+		"vakariniausiai",
+		"vakariniausioms",
+		"vakariniausią",
+		"vakariniausius",
+		"vakariniausiu",
+		"vakariniausiais",
+		"vakariniausiomis",
+		"vakariniausiame",
+		"vakariniausiuose",
+		"vakariniausioje",
+		"vakariniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "vakariniáusiomis",
 					"locative": "vakariniáusiose",
 					"vocative": "vakariniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vakarinis",
+					"genitive": "vakarinio",
+					"dative": "vakariniam",
+					"accusative": "vakarinį",
+					"instrumental": "vakariniu",
+					"locative": "vakariniame",
+					"vocative": "vakarinis"
+				},
+				"masculine.plural": {
+					"nominative": "vakariniai",
+					"genitive": "vakarinių",
+					"dative": "vakariniams",
+					"accusative": "vakarinius",
+					"instrumental": "vakariniais",
+					"locative": "vakariniuose",
+					"vocative": "vakariniai"
+				},
+				"feminine.singular": {
+					"nominative": "vakarinė",
+					"genitive": "vakarinės",
+					"dative": "vakarinei",
+					"accusative": "vakarinę",
+					"instrumental": "vakarine",
+					"locative": "vakarinėje",
+					"vocative": "vakarinė"
+				},
+				"feminine.plural": {
+					"nominative": "vakarinės",
+					"genitive": "vakarinių",
+					"dative": "vakarinėms",
+					"accusative": "vakarines",
+					"instrumental": "vakarinėmis",
+					"locative": "vakarinėse",
+					"vocative": "vakarinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vakarinysis",
+					"genitive": "vakariniojo",
+					"dative": "vakariniajam",
+					"accusative": "vakarinįjį",
+					"instrumental": "vakariniuoju",
+					"locative": "vakariniajame",
+					"vocative": "vakarinysis"
+				},
+				"masculine.plural": {
+					"nominative": "vakarinieji",
+					"genitive": "vakariniųjų",
+					"dative": "vakariniesiems",
+					"accusative": "vakariniuosius",
+					"instrumental": "vakariniaisiais",
+					"locative": "vakariniuosiuose",
+					"vocative": "vakarinieji"
+				},
+				"feminine.singular": {
+					"nominative": "vakarinioji",
+					"genitive": "vakariniosios",
+					"dative": "vakariniajai",
+					"accusative": "vakariniąją",
+					"instrumental": "vakariniąja",
+					"locative": "vakariniojoje",
+					"vocative": "vakarinioji"
+				},
+				"feminine.plural": {
+					"nominative": "vakariniosios",
+					"genitive": "vakariniųjų",
+					"dative": "vakariniosioms",
+					"accusative": "vakariniąsias",
+					"instrumental": "vakariniosiomis",
+					"locative": "vakariniosiose",
+					"vocative": "vakariniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vakarinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vakarinesnis",
+					"genitive": "vakarinesnio",
+					"dative": "vakarinesniam",
+					"accusative": "vakarinesnį",
+					"instrumental": "vakarinesniu",
+					"locative": "vakarinesniame",
+					"vocative": "vakarinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vakarinesni",
+					"genitive": "vakarinesnių",
+					"dative": "vakarinesniems",
+					"accusative": "vakarinesnius",
+					"instrumental": "vakarinesniais",
+					"locative": "vakarinesniuose",
+					"vocative": "vakarinesni"
+				},
+				"feminine.singular": {
+					"nominative": "vakarinesnė",
+					"genitive": "vakarinesnės",
+					"dative": "vakarinesnei",
+					"accusative": "vakarinesnę",
+					"instrumental": "vakarinesne",
+					"locative": "vakarinesnėje",
+					"vocative": "vakarinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vakarinesnės",
+					"genitive": "vakarinesnių",
+					"dative": "vakarinesnėms",
+					"accusative": "vakarinesnes",
+					"instrumental": "vakarinesnėmis",
+					"locative": "vakarinesnėse",
+					"vocative": "vakarinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vakariniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vakariniausias",
+					"genitive": "vakariniausio",
+					"dative": "vakariniausiam",
+					"accusative": "vakariniausią",
+					"instrumental": "vakariniausiu",
+					"locative": "vakariniausiame",
+					"vocative": "vakariniausias"
+				},
+				"masculine.plural": {
+					"nominative": "vakariniausi",
+					"genitive": "vakariniausių",
+					"dative": "vakariniausiems",
+					"accusative": "vakariniausius",
+					"instrumental": "vakariniausiais",
+					"locative": "vakariniausiuose",
+					"vocative": "vakariniausi"
+				},
+				"feminine.singular": {
+					"nominative": "vakariniausia",
+					"genitive": "vakariniausios",
+					"dative": "vakariniausiai",
+					"accusative": "vakariniausią",
+					"instrumental": "vakariniausia",
+					"locative": "vakariniausioje",
+					"vocative": "vakariniausia"
+				},
+				"feminine.plural": {
+					"nominative": "vakariniausios",
+					"genitive": "vakariniausių",
+					"dative": "vakariniausioms",
+					"accusative": "vakariniausias",
+					"instrumental": "vakariniausiomis",
+					"locative": "vakariniausiose",
+					"vocative": "vakariniausios"
 				}
 			}
 		}

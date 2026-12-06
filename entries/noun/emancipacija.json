@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "emancipãcija",
 	"plain": "emancipacija",
+	"stressedForms": [
+		"emancipãcija"
+	],
+	"plainForms": [
+		"emancipacija",
+		"emancipacijos",
+		"emancipacijų",
+		"emancipacijai",
+		"emancipacijoms",
+		"emancipaciją",
+		"emancipacijas",
+		"emancipacijomis",
+		"emancipacijoje",
+		"emancipacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "emancipãcijomis",
 					"locative": "emancipãcijose",
 					"vocative": "emancipãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "emancipacija",
+					"genitive": "emancipacijos",
+					"dative": "emancipacijai",
+					"accusative": "emancipaciją",
+					"instrumental": "emancipacija",
+					"locative": "emancipacijoje",
+					"vocative": "emancipacija"
+				},
+				"plural": {
+					"nominative": "emancipacijos",
+					"genitive": "emancipacijų",
+					"dative": "emancipacijoms",
+					"accusative": "emancipacijas",
+					"instrumental": "emancipacijomis",
+					"locative": "emancipacijose",
+					"vocative": "emancipacijos"
 				}
 			}
 		}

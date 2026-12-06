@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Suomìja",
 	"plain": "Suomija",
+	"stressedForms": [
+		"Suomìja"
+	],
+	"plainForms": [
+		"Suomija",
+		"Suomijos",
+		"Suomijų",
+		"Suomijai",
+		"Suomijoms",
+		"Suomiją",
+		"Suomijas",
+		"Suomijomis",
+		"Suomijoje",
+		"Suomijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Suomìjomis",
 					"locative": "Suomìjose",
 					"vocative": "Suomìjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Suomija",
+					"genitive": "Suomijos",
+					"dative": "Suomijai",
+					"accusative": "Suomiją",
+					"instrumental": "Suomija",
+					"locative": "Suomijoje",
+					"vocative": "Suomija"
+				},
+				"plural": {
+					"nominative": "Suomijos",
+					"genitive": "Suomijų",
+					"dative": "Suomijoms",
+					"accusative": "Suomijas",
+					"instrumental": "Suomijomis",
+					"locative": "Suomijose",
+					"vocative": "Suomijos"
 				}
 			}
 		}

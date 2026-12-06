@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "veñgras",
 	"plain": "vengras",
+	"stressedForms": [
+		"veñgras"
+	],
+	"plainForms": [
+		"vengras",
+		"vengrai",
+		"vengro",
+		"vengrų",
+		"vengrui",
+		"vengrams",
+		"vengrą",
+		"vengrus",
+		"vengru",
+		"vengrais",
+		"vengre",
+		"vengruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veñgrais",
 					"locative": "veñgruose",
 					"vocative": "veñgrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vengras",
+					"genitive": "vengro",
+					"dative": "vengrui",
+					"accusative": "vengrą",
+					"instrumental": "vengru",
+					"locative": "vengre",
+					"vocative": "vengre"
+				},
+				"plural": {
+					"nominative": "vengrai",
+					"genitive": "vengrų",
+					"dative": "vengrams",
+					"accusative": "vengrus",
+					"instrumental": "vengrais",
+					"locative": "vengruose",
+					"vocative": "vengrai"
 				}
 			}
 		}

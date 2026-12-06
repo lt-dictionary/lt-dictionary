@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "eglỹnas",
 	"plain": "eglynas",
+	"stressedForms": [
+		"eglỹnas"
+	],
+	"plainForms": [
+		"eglynas",
+		"eglynai",
+		"eglyno",
+		"eglynų",
+		"eglynui",
+		"eglynams",
+		"eglyną",
+		"eglynus",
+		"eglynu",
+		"eglynais",
+		"eglyne",
+		"eglynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "eglỹnais",
 					"locative": "eglỹnuose",
 					"vocative": "eglỹnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "eglynas",
+					"genitive": "eglyno",
+					"dative": "eglynui",
+					"accusative": "eglyną",
+					"instrumental": "eglynu",
+					"locative": "eglyne",
+					"vocative": "eglyne"
+				},
+				"plural": {
+					"nominative": "eglynai",
+					"genitive": "eglynų",
+					"dative": "eglynams",
+					"accusative": "eglynus",
+					"instrumental": "eglynais",
+					"locative": "eglynuose",
+					"vocative": "eglynai"
 				}
 			}
 		}

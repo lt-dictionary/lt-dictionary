@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "juõdvarnis",
 	"plain": "juodvarnis",
+	"stressedForms": [
+		"juõdvarnis"
+	],
+	"plainForms": [
+		"juodvarnis",
+		"juodvarniai",
+		"juodvarnio",
+		"juodvarnių",
+		"juodvarniui",
+		"juodvarniams",
+		"juodvarnį",
+		"juodvarnius",
+		"juodvarniu",
+		"juodvarniais",
+		"juodvarnyje",
+		"juodvarniuose",
+		"juodvarni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "juõdvarniais",
 					"locative": "juõdvarniuose",
 					"vocative": "juõdvarniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "juodvarnis",
+					"genitive": "juodvarnio",
+					"dative": "juodvarniui",
+					"accusative": "juodvarnį",
+					"instrumental": "juodvarniu",
+					"locative": "juodvarnyje",
+					"vocative": "juodvarni"
+				},
+				"plural": {
+					"nominative": "juodvarniai",
+					"genitive": "juodvarnių",
+					"dative": "juodvarniams",
+					"accusative": "juodvarnius",
+					"instrumental": "juodvarniais",
+					"locative": "juodvarniuose",
+					"vocative": "juodvarniai"
 				}
 			}
 		}

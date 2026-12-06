@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gyvū́nas",
 	"plain": "gyvūnas",
+	"stressedForms": [
+		"gyvū́nas"
+	],
+	"plainForms": [
+		"gyvūnas",
+		"gyvūnai",
+		"gyvūno",
+		"gyvūnų",
+		"gyvūnui",
+		"gyvūnams",
+		"gyvūną",
+		"gyvūnus",
+		"gyvūnu",
+		"gyvūnais",
+		"gyvūne",
+		"gyvūnuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gyvū́nais",
 					"locative": "gyvū́nuose",
 					"vocative": "gyvū́nai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gyvūnas",
+					"genitive": "gyvūno",
+					"dative": "gyvūnui",
+					"accusative": "gyvūną",
+					"instrumental": "gyvūnu",
+					"locative": "gyvūne",
+					"vocative": "gyvūne"
+				},
+				"plural": {
+					"nominative": "gyvūnai",
+					"genitive": "gyvūnų",
+					"dative": "gyvūnams",
+					"accusative": "gyvūnus",
+					"instrumental": "gyvūnais",
+					"locative": "gyvūnuose",
+					"vocative": "gyvūnai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Kroãtija",
 	"plain": "Kroatija",
+	"stressedForms": [
+		"Kroãtija"
+	],
+	"plainForms": [
+		"Kroatija",
+		"Kroatijos",
+		"Kroatijų",
+		"Kroatijai",
+		"Kroatijoms",
+		"Kroatiją",
+		"Kroatijas",
+		"Kroatijomis",
+		"Kroatijoje",
+		"Kroatijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Kroãtijomis",
 					"locative": "Kroãtijose",
 					"vocative": "Kroãtijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Kroatija",
+					"genitive": "Kroatijos",
+					"dative": "Kroatijai",
+					"accusative": "Kroatiją",
+					"instrumental": "Kroatija",
+					"locative": "Kroatijoje",
+					"vocative": "Kroatija"
+				},
+				"plural": {
+					"nominative": "Kroatijos",
+					"genitive": "Kroatijų",
+					"dative": "Kroatijoms",
+					"accusative": "Kroatijas",
+					"instrumental": "Kroatijomis",
+					"locative": "Kroatijose",
+					"vocative": "Kroatijos"
 				}
 			}
 		}

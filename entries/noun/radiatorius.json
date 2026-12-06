@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "radiãtorius",
 	"plain": "radiatorius",
+	"stressedForms": [
+		"radiãtorius"
+	],
+	"plainForms": [
+		"radiatorius",
+		"radiatoriai",
+		"radiatoriaus",
+		"radiatorių",
+		"radiatoriui",
+		"radiatoriams",
+		"radiatoriumi",
+		"radiatoriais",
+		"radiatoriuje",
+		"radiatoriuose",
+		"radiatoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "radiãtoriais",
 					"locative": "radiãtoriuose",
 					"vocative": "radiãtoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "radiatorius",
+					"genitive": "radiatoriaus",
+					"dative": "radiatoriui",
+					"accusative": "radiatorių",
+					"instrumental": "radiatoriumi",
+					"locative": "radiatoriuje",
+					"vocative": "radiatoriau"
+				},
+				"plural": {
+					"nominative": "radiatoriai",
+					"genitive": "radiatorių",
+					"dative": "radiatoriams",
+					"accusative": "radiatorius",
+					"instrumental": "radiatoriais",
+					"locative": "radiatoriuose",
+					"vocative": "radiatoriai"
 				}
 			}
 		}

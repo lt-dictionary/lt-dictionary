@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šar̃vas",
 	"plain": "šarvas",
+	"stressedForms": [
+		"šar̃vas"
+	],
+	"plainForms": [
+		"šarvas",
+		"šarvai",
+		"šarvo",
+		"šarvų",
+		"šarvui",
+		"šarvams",
+		"šarvą",
+		"šarvus",
+		"šarvu",
+		"šarvais",
+		"šarve",
+		"šarvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šarvaĩs",
 					"locative": "šarvuosè",
 					"vocative": "šarvaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šarvas",
+					"genitive": "šarvo",
+					"dative": "šarvui",
+					"accusative": "šarvą",
+					"instrumental": "šarvu",
+					"locative": "šarve",
+					"vocative": "šarve"
+				},
+				"plural": {
+					"nominative": "šarvai",
+					"genitive": "šarvų",
+					"dative": "šarvams",
+					"accusative": "šarvus",
+					"instrumental": "šarvais",
+					"locative": "šarvuose",
+					"vocative": "šarvai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "várpa",
 	"plain": "varpa",
+	"stressedForms": [
+		"várpa"
+	],
+	"plainForms": [
+		"varpa",
+		"varpos",
+		"varpų",
+		"varpai",
+		"varpoms",
+		"varpą",
+		"varpas",
+		"varpomis",
+		"varpoje",
+		"varpose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "várpomis",
 					"locative": "várpose",
 					"vocative": "várpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "varpa",
+					"genitive": "varpos",
+					"dative": "varpai",
+					"accusative": "varpą",
+					"instrumental": "varpa",
+					"locative": "varpoje",
+					"vocative": "varpa"
+				},
+				"plural": {
+					"nominative": "varpos",
+					"genitive": "varpų",
+					"dative": "varpoms",
+					"accusative": "varpas",
+					"instrumental": "varpomis",
+					"locative": "varpose",
+					"vocative": "varpos"
 				}
 			}
 		}

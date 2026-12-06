@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "veterinãras",
 	"plain": "veterinaras",
+	"stressedForms": [
+		"veterinãras"
+	],
+	"plainForms": [
+		"veterinaras",
+		"veterinarai",
+		"veterinaro",
+		"veterinarų",
+		"veterinarui",
+		"veterinarams",
+		"veterinarą",
+		"veterinarus",
+		"veterinaru",
+		"veterinarais",
+		"veterinare",
+		"veterinaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veterinãrais",
 					"locative": "veterinãruose",
 					"vocative": "veterinãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veterinaras",
+					"genitive": "veterinaro",
+					"dative": "veterinarui",
+					"accusative": "veterinarą",
+					"instrumental": "veterinaru",
+					"locative": "veterinare",
+					"vocative": "veterinare"
+				},
+				"plural": {
+					"nominative": "veterinarai",
+					"genitive": "veterinarų",
+					"dative": "veterinarams",
+					"accusative": "veterinarus",
+					"instrumental": "veterinarais",
+					"locative": "veterinaruose",
+					"vocative": "veterinarai"
 				}
 			}
 		}

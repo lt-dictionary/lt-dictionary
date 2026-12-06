@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "soviẽtmetis",
 	"plain": "sovietmetis",
+	"stressedForms": [
+		"soviẽtmetis"
+	],
+	"plainForms": [
+		"sovietmetis",
+		"sovietmečiai",
+		"sovietmečio",
+		"sovietmečių",
+		"sovietmečiui",
+		"sovietmečiams",
+		"sovietmetį",
+		"sovietmečius",
+		"sovietmečiu",
+		"sovietmečiais",
+		"sovietmetyje",
+		"sovietmečiuose",
+		"sovietmeti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "soviẽtmečiais",
 					"locative": "soviẽtmečiuose",
 					"vocative": "soviẽtmečiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sovietmetis",
+					"genitive": "sovietmečio",
+					"dative": "sovietmečiui",
+					"accusative": "sovietmetį",
+					"instrumental": "sovietmečiu",
+					"locative": "sovietmetyje",
+					"vocative": "sovietmeti"
+				},
+				"plural": {
+					"nominative": "sovietmečiai",
+					"genitive": "sovietmečių",
+					"dative": "sovietmečiams",
+					"accusative": "sovietmečius",
+					"instrumental": "sovietmečiais",
+					"locative": "sovietmečiuose",
+					"vocative": "sovietmečiai"
 				}
 			}
 		}

@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "puõšti",
 	"plain": "puošti",
+	"stressedForms": [
+		"puõšti"
+	],
+	"plainForms": [
+		"puošti",
+		"puošiu",
+		"puošiau",
+		"puošdavau",
+		"puoščiau",
+		"puoši",
+		"puošei",
+		"puošdavai",
+		"puoštum",
+		"puoštumei",
+		"puošia",
+		"puošė",
+		"puošdavo",
+		"puoš",
+		"puoštų",
+		"puošiame",
+		"puošiam",
+		"puošėme",
+		"puošėm",
+		"puošdavome",
+		"puošdavom",
+		"puošime",
+		"puošim",
+		"puoštumėme",
+		"puoštumėm",
+		"puoštume",
+		"puošiate",
+		"puošiat",
+		"puošėte",
+		"puošėt",
+		"puošdavote",
+		"puošdavot",
+		"puošite",
+		"puošit",
+		"puoštumėte",
+		"puoštumėt",
+		"puošk",
+		"puoški",
+		"puoškime",
+		"puoškim",
+		"puoškite",
+		"puoškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "puõšk, puõški",
 					"secondPlural": "puõškite, puõškit",
 					"firstPlural": "puõškime, puõškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "puošiu",
+					"secondSingular": "puoši",
+					"thirdSingular": "puošia",
+					"firstPlural": "puošiame, puošiam",
+					"secondPlural": "puošiate, puošiat",
+					"thirdPlural": "puošia"
+				},
+				"past": {
+					"firstSingular": "puošiau",
+					"secondSingular": "puošei",
+					"thirdSingular": "puošė",
+					"firstPlural": "puošėme, puošėm",
+					"secondPlural": "puošėte, puošėt",
+					"thirdPlural": "puošė"
+				},
+				"pastFrequent": {
+					"firstSingular": "puošdavau",
+					"secondSingular": "puošdavai",
+					"thirdSingular": "puošdavo",
+					"firstPlural": "puošdavome, puošdavom",
+					"secondPlural": "puošdavote, puošdavot",
+					"thirdPlural": "puošdavo"
+				},
+				"future": {
+					"firstSingular": "puošiu",
+					"secondSingular": "puoši",
+					"thirdSingular": "puoš",
+					"firstPlural": "puošime, puošim",
+					"secondPlural": "puošite, puošit",
+					"thirdPlural": "puoš"
+				},
+				"conditional": {
+					"firstSingular": "puoščiau",
+					"secondSingular": "puoštum, puoštumei",
+					"thirdSingular": "puoštų",
+					"firstPlural": "puoštumėme, puoštumėm, puoštume",
+					"secondPlural": "puoštumėte, puoštumėt",
+					"thirdPlural": "puoštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "puošk, puoški",
+					"secondPlural": "puoškite, puoškit",
+					"firstPlural": "puoškime, puoškim"
 				}
 			}
 		}

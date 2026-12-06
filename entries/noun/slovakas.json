@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "slovãkas",
 	"plain": "slovakas",
+	"stressedForms": [
+		"slovãkas"
+	],
+	"plainForms": [
+		"slovakas",
+		"slovakai",
+		"slovako",
+		"slovakų",
+		"slovakui",
+		"slovakams",
+		"slovaką",
+		"slovakus",
+		"slovaku",
+		"slovakais",
+		"slovake",
+		"slovakuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "slovãkais",
 					"locative": "slovãkuose",
 					"vocative": "slovãkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "slovakas",
+					"genitive": "slovako",
+					"dative": "slovakui",
+					"accusative": "slovaką",
+					"instrumental": "slovaku",
+					"locative": "slovake",
+					"vocative": "slovake"
+				},
+				"plural": {
+					"nominative": "slovakai",
+					"genitive": "slovakų",
+					"dative": "slovakams",
+					"accusative": "slovakus",
+					"instrumental": "slovakais",
+					"locative": "slovakuose",
+					"vocative": "slovakai"
 				}
 			}
 		}

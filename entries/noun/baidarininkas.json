@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baĩdarininkas",
 	"plain": "baidarininkas",
+	"stressedForms": [
+		"baĩdarininkas"
+	],
+	"plainForms": [
+		"baidarininkas",
+		"baidarininkai",
+		"baidarininko",
+		"baidarininkų",
+		"baidarininkui",
+		"baidarininkams",
+		"baidarininką",
+		"baidarininkus",
+		"baidarininku",
+		"baidarininkais",
+		"baidarininke",
+		"baidarininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baĩdarininkais",
 					"locative": "baĩdarininkuose",
 					"vocative": "baĩdarininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baidarininkas",
+					"genitive": "baidarininko",
+					"dative": "baidarininkui",
+					"accusative": "baidarininką",
+					"instrumental": "baidarininku",
+					"locative": "baidarininke",
+					"vocative": "baidarininke"
+				},
+				"plural": {
+					"nominative": "baidarininkai",
+					"genitive": "baidarininkų",
+					"dative": "baidarininkams",
+					"accusative": "baidarininkus",
+					"instrumental": "baidarininkais",
+					"locative": "baidarininkuose",
+					"vocative": "baidarininkai"
 				}
 			}
 		}

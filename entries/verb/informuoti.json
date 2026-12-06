@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "informúoti",
 	"plain": "informuoti",
+	"stressedForms": [
+		"informúoti"
+	],
+	"plainForms": [
+		"informuoti",
+		"informuoju",
+		"informavau",
+		"informuodavau",
+		"informuosiu",
+		"informuočiau",
+		"informuoji",
+		"informavai",
+		"informuodavai",
+		"informuosi",
+		"informuotum",
+		"informuotumei",
+		"informuoja",
+		"informavo",
+		"informuodavo",
+		"informuos",
+		"informuotų",
+		"informuojame",
+		"informuojam",
+		"informavome",
+		"informavom",
+		"informuodavome",
+		"informuodavom",
+		"informuosime",
+		"informuosim",
+		"informuotumėme",
+		"informuotumėm",
+		"informuotume",
+		"informuojate",
+		"informuojat",
+		"informavote",
+		"informavot",
+		"informuodavote",
+		"informuodavot",
+		"informuosite",
+		"informuosit",
+		"informuotumėte",
+		"informuotumėt",
+		"informuok",
+		"informuoki",
+		"informuokime",
+		"informuokim",
+		"informuokite",
+		"informuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "informúok, informúoki",
 					"secondPlural": "informúokite, informúokit",
 					"firstPlural": "informúokime, informúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "informuoju",
+					"secondSingular": "informuoji",
+					"thirdSingular": "informuoja",
+					"firstPlural": "informuojame, informuojam",
+					"secondPlural": "informuojate, informuojat",
+					"thirdPlural": "informuoja"
+				},
+				"past": {
+					"firstSingular": "informavau",
+					"secondSingular": "informavai",
+					"thirdSingular": "informavo",
+					"firstPlural": "informavome, informavom",
+					"secondPlural": "informavote, informavot",
+					"thirdPlural": "informavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "informuodavau",
+					"secondSingular": "informuodavai",
+					"thirdSingular": "informuodavo",
+					"firstPlural": "informuodavome, informuodavom",
+					"secondPlural": "informuodavote, informuodavot",
+					"thirdPlural": "informuodavo"
+				},
+				"future": {
+					"firstSingular": "informuosiu",
+					"secondSingular": "informuosi",
+					"thirdSingular": "informuos",
+					"firstPlural": "informuosime, informuosim",
+					"secondPlural": "informuosite, informuosit",
+					"thirdPlural": "informuos"
+				},
+				"conditional": {
+					"firstSingular": "informuočiau",
+					"secondSingular": "informuotum, informuotumei",
+					"thirdSingular": "informuotų",
+					"firstPlural": "informuotumėme, informuotumėm, informuotume",
+					"secondPlural": "informuotumėte, informuotumėt",
+					"thirdPlural": "informuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "informuok, informuoki",
+					"secondPlural": "informuokite, informuokit",
+					"firstPlural": "informuokime, informuokim"
 				}
 			}
 		}

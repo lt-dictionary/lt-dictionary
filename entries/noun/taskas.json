@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tãškas",
 	"plain": "taškas",
+	"stressedForms": [
+		"tãškas"
+	],
+	"plainForms": [
+		"taškas",
+		"taškai",
+		"taško",
+		"taškų",
+		"taškui",
+		"taškams",
+		"tašką",
+		"taškus",
+		"tašku",
+		"taškais",
+		"taške",
+		"taškuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tãškais",
 					"locative": "tãškuose",
 					"vocative": "tãškai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "taškas",
+					"genitive": "taško",
+					"dative": "taškui",
+					"accusative": "tašką",
+					"instrumental": "tašku",
+					"locative": "taške",
+					"vocative": "taške"
+				},
+				"plural": {
+					"nominative": "taškai",
+					"genitive": "taškų",
+					"dative": "taškams",
+					"accusative": "taškus",
+					"instrumental": "taškais",
+					"locative": "taškuose",
+					"vocative": "taškai"
 				}
 			}
 		}

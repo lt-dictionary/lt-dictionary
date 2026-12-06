@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tir̃pti",
 	"plain": "tirpti",
+	"stressedForms": [
+		"tir̃pti"
+	],
+	"plainForms": [
+		"tirpti",
+		"tirpstu",
+		"tirpau",
+		"tirpdavau",
+		"tirpsiu",
+		"tirpčiau",
+		"tirpsti",
+		"tirpai",
+		"tirpdavai",
+		"tirpsi",
+		"tirptum",
+		"tirptumei",
+		"tirpsta",
+		"tirpo",
+		"tirpdavo",
+		"tirps",
+		"tirptų",
+		"tirpstame",
+		"tirpstam",
+		"tirpome",
+		"tirpom",
+		"tirpdavome",
+		"tirpdavom",
+		"tirpsime",
+		"tirpsim",
+		"tirptumėme",
+		"tirptumėm",
+		"tirptume",
+		"tirpstate",
+		"tirpstat",
+		"tirpote",
+		"tirpot",
+		"tirpdavote",
+		"tirpdavot",
+		"tirpsite",
+		"tirpsit",
+		"tirptumėte",
+		"tirptumėt",
+		"tirpk",
+		"tirpki",
+		"tirpkime",
+		"tirpkim",
+		"tirpkite",
+		"tirpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tir̃pk, tir̃pki",
 					"secondPlural": "tir̃pkite, tir̃pkit",
 					"firstPlural": "tir̃pkime, tir̃pkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tirpstu",
+					"secondSingular": "tirpsti",
+					"thirdSingular": "tirpsta",
+					"firstPlural": "tirpstame, tirpstam",
+					"secondPlural": "tirpstate, tirpstat",
+					"thirdPlural": "tirpsta"
+				},
+				"past": {
+					"firstSingular": "tirpau",
+					"secondSingular": "tirpai",
+					"thirdSingular": "tirpo",
+					"firstPlural": "tirpome, tirpom",
+					"secondPlural": "tirpote, tirpot",
+					"thirdPlural": "tirpo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tirpdavau",
+					"secondSingular": "tirpdavai",
+					"thirdSingular": "tirpdavo",
+					"firstPlural": "tirpdavome, tirpdavom",
+					"secondPlural": "tirpdavote, tirpdavot",
+					"thirdPlural": "tirpdavo"
+				},
+				"future": {
+					"firstSingular": "tirpsiu",
+					"secondSingular": "tirpsi",
+					"thirdSingular": "tirps",
+					"firstPlural": "tirpsime, tirpsim",
+					"secondPlural": "tirpsite, tirpsit",
+					"thirdPlural": "tirps"
+				},
+				"conditional": {
+					"firstSingular": "tirpčiau",
+					"secondSingular": "tirptum, tirptumei",
+					"thirdSingular": "tirptų",
+					"firstPlural": "tirptumėme, tirptumėm, tirptume",
+					"secondPlural": "tirptumėte, tirptumėt",
+					"thirdPlural": "tirptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tirpk, tirpki",
+					"secondPlural": "tirpkite, tirpkit",
+					"firstPlural": "tirpkime, tirpkim"
 				}
 			}
 		}

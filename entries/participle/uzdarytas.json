@@ -4,6 +4,52 @@
 	"pos": "participle",
 	"baseForm": "uždarýtas",
 	"plain": "uždarytas",
+	"stressedForms": [
+		"uždarýtas"
+	],
+	"plainForms": [
+		"uždarytas",
+		"uždaryti",
+		"uždaryta",
+		"uždarytos",
+		"uždaryto",
+		"uždarytų",
+		"uždarytam",
+		"uždarytiems",
+		"uždarytai",
+		"uždarytoms",
+		"uždarytą",
+		"uždarytus",
+		"uždarytu",
+		"uždarytais",
+		"uždarytomis",
+		"uždarytame",
+		"uždarytuose",
+		"uždarytoje",
+		"uždarytose",
+		"uždarytasis",
+		"uždarytieji",
+		"uždarytoji",
+		"uždarytosios",
+		"uždarytojo",
+		"uždarytųjų",
+		"uždarytajam",
+		"uždarytiesiems",
+		"uždarytajai",
+		"uždarytosioms",
+		"uždarytąjį",
+		"uždarytuosius",
+		"uždarytąją",
+		"uždarytąsias",
+		"uždarytuoju",
+		"uždarytaisiais",
+		"uždarytąja",
+		"uždarytosiomis",
+		"uždarytajame",
+		"uždarytuosiuose",
+		"uždarytojoje",
+		"uždarytosiose"
+	],
 	"facts": [
 		{
 			"key": "past-passive"
@@ -126,6 +172,122 @@
 					"instrumental": "uždarýtosiomis",
 					"locative": "uždarýtosiose",
 					"vocative": "uždarýtosios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "uždarytas",
+					"genitive": "uždaryto",
+					"dative": "uždarytam",
+					"accusative": "uždarytą",
+					"instrumental": "uždarytu",
+					"locative": "uždarytame",
+					"vocative": "uždarytas"
+				},
+				"masculine.plural": {
+					"nominative": "uždaryti",
+					"genitive": "uždarytų",
+					"dative": "uždarytiems",
+					"accusative": "uždarytus",
+					"instrumental": "uždarytais",
+					"locative": "uždarytuose",
+					"vocative": "uždaryti"
+				},
+				"feminine.singular": {
+					"nominative": "uždaryta",
+					"genitive": "uždarytos",
+					"dative": "uždarytai",
+					"accusative": "uždarytą",
+					"instrumental": "uždaryta",
+					"locative": "uždarytoje",
+					"vocative": "uždaryta"
+				},
+				"feminine.plural": {
+					"nominative": "uždarytos",
+					"genitive": "uždarytų",
+					"dative": "uždarytoms",
+					"accusative": "uždarytas",
+					"instrumental": "uždarytomis",
+					"locative": "uždarytose",
+					"vocative": "uždarytos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "uždarytasis",
+					"genitive": "uždarytojo",
+					"dative": "uždarytajam",
+					"accusative": "uždarytąjį",
+					"instrumental": "uždarytuoju",
+					"locative": "uždarytajame",
+					"vocative": "uždarytasis"
+				},
+				"masculine.plural": {
+					"nominative": "uždarytieji",
+					"genitive": "uždarytųjų",
+					"dative": "uždarytiesiems",
+					"accusative": "uždarytuosius",
+					"instrumental": "uždarytaisiais",
+					"locative": "uždarytuosiuose",
+					"vocative": "uždarytieji"
+				},
+				"feminine.singular": {
+					"nominative": "uždarytoji",
+					"genitive": "uždarytosios",
+					"dative": "uždarytajai",
+					"accusative": "uždarytąją",
+					"instrumental": "uždarytąja",
+					"locative": "uždarytojoje",
+					"vocative": "uždarytoji"
+				},
+				"feminine.plural": {
+					"nominative": "uždarytosios",
+					"genitive": "uždarytųjų",
+					"dative": "uždarytosioms",
+					"accusative": "uždarytąsias",
+					"instrumental": "uždarytosiomis",
+					"locative": "uždarytosiose",
+					"vocative": "uždarytosios"
 				}
 			}
 		}

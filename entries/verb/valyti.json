@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "valýti",
 	"plain": "valyti",
+	"stressedForms": [
+		"valýti"
+	],
+	"plainForms": [
+		"valyti",
+		"valau",
+		"valiau",
+		"valydavau",
+		"valysiu",
+		"valyčiau",
+		"valai",
+		"valei",
+		"valydavai",
+		"valysi",
+		"valytum",
+		"valytumei",
+		"valo",
+		"valė",
+		"valydavo",
+		"valys",
+		"valytų",
+		"valome",
+		"valom",
+		"valėme",
+		"valėm",
+		"valydavome",
+		"valydavom",
+		"valysime",
+		"valysim",
+		"valytumėme",
+		"valytumėm",
+		"valytume",
+		"valote",
+		"valot",
+		"valėte",
+		"valėt",
+		"valydavote",
+		"valydavot",
+		"valysite",
+		"valysit",
+		"valytumėte",
+		"valytumėt",
+		"valyk",
+		"valyki",
+		"valykime",
+		"valykim",
+		"valykite",
+		"valykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "valýk, valýki",
 					"secondPlural": "valýkite, valýkit",
 					"firstPlural": "valýkime, valýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valau",
+					"secondSingular": "valai",
+					"thirdSingular": "valo",
+					"firstPlural": "valome, valom",
+					"secondPlural": "valote, valot",
+					"thirdPlural": "valo"
+				},
+				"past": {
+					"firstSingular": "valiau",
+					"secondSingular": "valei",
+					"thirdSingular": "valė",
+					"firstPlural": "valėme, valėm",
+					"secondPlural": "valėte, valėt",
+					"thirdPlural": "valė"
+				},
+				"pastFrequent": {
+					"firstSingular": "valydavau",
+					"secondSingular": "valydavai",
+					"thirdSingular": "valydavo",
+					"firstPlural": "valydavome, valydavom",
+					"secondPlural": "valydavote, valydavot",
+					"thirdPlural": "valydavo"
+				},
+				"future": {
+					"firstSingular": "valysiu",
+					"secondSingular": "valysi",
+					"thirdSingular": "valys",
+					"firstPlural": "valysime, valysim",
+					"secondPlural": "valysite, valysit",
+					"thirdPlural": "valys"
+				},
+				"conditional": {
+					"firstSingular": "valyčiau",
+					"secondSingular": "valytum, valytumei",
+					"thirdSingular": "valytų",
+					"firstPlural": "valytumėme, valytumėm, valytume",
+					"secondPlural": "valytumėte, valytumėt",
+					"thirdPlural": "valytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valyk, valyki",
+					"secondPlural": "valykite, valykit",
+					"firstPlural": "valykime, valykim"
 				}
 			}
 		}

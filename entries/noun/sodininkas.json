@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sõdininkas",
 	"plain": "sodininkas",
+	"stressedForms": [
+		"sõdininkas"
+	],
+	"plainForms": [
+		"sodininkas",
+		"sodininkai",
+		"sodininko",
+		"sodininkų",
+		"sodininkui",
+		"sodininkams",
+		"sodininką",
+		"sodininkus",
+		"sodininku",
+		"sodininkais",
+		"sodininke",
+		"sodininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sõdininkais",
 					"locative": "sõdininkuose",
 					"vocative": "sõdininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sodininkas",
+					"genitive": "sodininko",
+					"dative": "sodininkui",
+					"accusative": "sodininką",
+					"instrumental": "sodininku",
+					"locative": "sodininke",
+					"vocative": "sodininke"
+				},
+				"plural": {
+					"nominative": "sodininkai",
+					"genitive": "sodininkų",
+					"dative": "sodininkams",
+					"accusative": "sodininkus",
+					"instrumental": "sodininkais",
+					"locative": "sodininkuose",
+					"vocative": "sodininkai"
 				}
 			}
 		}

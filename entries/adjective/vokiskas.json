@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "vókiškas",
 	"plain": "vokiškas",
+	"stressedForms": [
+		"vókiškas"
+	],
+	"plainForms": [
+		"vokiškas",
+		"vokiški",
+		"vokiška",
+		"vokiškos",
+		"vokiško",
+		"vokiškų",
+		"vokiškam",
+		"vokiškiems",
+		"vokiškai",
+		"vokiškoms",
+		"vokišką",
+		"vokiškus",
+		"vokišku",
+		"vokiškais",
+		"vokiškomis",
+		"vokiškame",
+		"vokiškuose",
+		"vokiškoje",
+		"vokiškose",
+		"vokiškasis",
+		"vokiškieji",
+		"vokiškoji",
+		"vokiškosios",
+		"vokiškojo",
+		"vokiškųjų",
+		"vokiškajam",
+		"vokiškiesiems",
+		"vokiškajai",
+		"vokiškosioms",
+		"vokiškąjį",
+		"vokiškuosius",
+		"vokiškąją",
+		"vokiškąsias",
+		"vokiškuoju",
+		"vokiškaisiais",
+		"vokiškąja",
+		"vokiškosiomis",
+		"vokiškajame",
+		"vokiškuosiuose",
+		"vokiškojoje",
+		"vokiškosiose",
+		"vokiškesnis",
+		"vokiškesni",
+		"vokiškesnė",
+		"vokiškesnės",
+		"vokiškesnio",
+		"vokiškesnių",
+		"vokiškesniam",
+		"vokiškesniems",
+		"vokiškesnei",
+		"vokiškesnėms",
+		"vokiškesnį",
+		"vokiškesnius",
+		"vokiškesnę",
+		"vokiškesnes",
+		"vokiškesniu",
+		"vokiškesniais",
+		"vokiškesne",
+		"vokiškesnėmis",
+		"vokiškesniame",
+		"vokiškesniuose",
+		"vokiškesnėje",
+		"vokiškesnėse",
+		"vokiškiausias",
+		"vokiškiausi",
+		"vokiškiausia",
+		"vokiškiausios",
+		"vokiškiausio",
+		"vokiškiausių",
+		"vokiškiausiam",
+		"vokiškiausiems",
+		"vokiškiausiai",
+		"vokiškiausioms",
+		"vokiškiausią",
+		"vokiškiausius",
+		"vokiškiausiu",
+		"vokiškiausiais",
+		"vokiškiausiomis",
+		"vokiškiausiame",
+		"vokiškiausiuose",
+		"vokiškiausioje",
+		"vokiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "vokiškiáusiomis",
 					"locative": "vokiškiáusiose",
 					"vocative": "vokiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vokiškas",
+					"genitive": "vokiško",
+					"dative": "vokiškam",
+					"accusative": "vokišką",
+					"instrumental": "vokišku",
+					"locative": "vokiškame",
+					"vocative": "vokiškas"
+				},
+				"masculine.plural": {
+					"nominative": "vokiški",
+					"genitive": "vokiškų",
+					"dative": "vokiškiems",
+					"accusative": "vokiškus",
+					"instrumental": "vokiškais",
+					"locative": "vokiškuose",
+					"vocative": "vokiški"
+				},
+				"feminine.singular": {
+					"nominative": "vokiška",
+					"genitive": "vokiškos",
+					"dative": "vokiškai",
+					"accusative": "vokišką",
+					"instrumental": "vokiška",
+					"locative": "vokiškoje",
+					"vocative": "vokiška"
+				},
+				"feminine.plural": {
+					"nominative": "vokiškos",
+					"genitive": "vokiškų",
+					"dative": "vokiškoms",
+					"accusative": "vokiškas",
+					"instrumental": "vokiškomis",
+					"locative": "vokiškose",
+					"vocative": "vokiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vokiškasis",
+					"genitive": "vokiškojo",
+					"dative": "vokiškajam",
+					"accusative": "vokiškąjį",
+					"instrumental": "vokiškuoju",
+					"locative": "vokiškajame",
+					"vocative": "vokiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "vokiškieji",
+					"genitive": "vokiškųjų",
+					"dative": "vokiškiesiems",
+					"accusative": "vokiškuosius",
+					"instrumental": "vokiškaisiais",
+					"locative": "vokiškuosiuose",
+					"vocative": "vokiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "vokiškoji",
+					"genitive": "vokiškosios",
+					"dative": "vokiškajai",
+					"accusative": "vokiškąją",
+					"instrumental": "vokiškąja",
+					"locative": "vokiškojoje",
+					"vocative": "vokiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "vokiškosios",
+					"genitive": "vokiškųjų",
+					"dative": "vokiškosioms",
+					"accusative": "vokiškąsias",
+					"instrumental": "vokiškosiomis",
+					"locative": "vokiškosiose",
+					"vocative": "vokiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vokiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vokiškesnis",
+					"genitive": "vokiškesnio",
+					"dative": "vokiškesniam",
+					"accusative": "vokiškesnį",
+					"instrumental": "vokiškesniu",
+					"locative": "vokiškesniame",
+					"vocative": "vokiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vokiškesni",
+					"genitive": "vokiškesnių",
+					"dative": "vokiškesniems",
+					"accusative": "vokiškesnius",
+					"instrumental": "vokiškesniais",
+					"locative": "vokiškesniuose",
+					"vocative": "vokiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "vokiškesnė",
+					"genitive": "vokiškesnės",
+					"dative": "vokiškesnei",
+					"accusative": "vokiškesnę",
+					"instrumental": "vokiškesne",
+					"locative": "vokiškesnėje",
+					"vocative": "vokiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vokiškesnės",
+					"genitive": "vokiškesnių",
+					"dative": "vokiškesnėms",
+					"accusative": "vokiškesnes",
+					"instrumental": "vokiškesnėmis",
+					"locative": "vokiškesnėse",
+					"vocative": "vokiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vokiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vokiškiausias",
+					"genitive": "vokiškiausio",
+					"dative": "vokiškiausiam",
+					"accusative": "vokiškiausią",
+					"instrumental": "vokiškiausiu",
+					"locative": "vokiškiausiame",
+					"vocative": "vokiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "vokiškiausi",
+					"genitive": "vokiškiausių",
+					"dative": "vokiškiausiems",
+					"accusative": "vokiškiausius",
+					"instrumental": "vokiškiausiais",
+					"locative": "vokiškiausiuose",
+					"vocative": "vokiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "vokiškiausia",
+					"genitive": "vokiškiausios",
+					"dative": "vokiškiausiai",
+					"accusative": "vokiškiausią",
+					"instrumental": "vokiškiausia",
+					"locative": "vokiškiausioje",
+					"vocative": "vokiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "vokiškiausios",
+					"genitive": "vokiškiausių",
+					"dative": "vokiškiausioms",
+					"accusative": "vokiškiausias",
+					"instrumental": "vokiškiausiomis",
+					"locative": "vokiškiausiose",
+					"vocative": "vokiškiausios"
 				}
 			}
 		}

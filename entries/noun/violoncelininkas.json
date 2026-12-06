@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "violončèlininkas",
 	"plain": "violončelininkas",
+	"stressedForms": [
+		"violončèlininkas"
+	],
+	"plainForms": [
+		"violončelininkas",
+		"violončelininkai",
+		"violončelininko",
+		"violončelininkų",
+		"violončelininkui",
+		"violončelininkams",
+		"violončelininką",
+		"violončelininkus",
+		"violončelininku",
+		"violončelininkais",
+		"violončelininke",
+		"violončelininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "violončèlininkais",
 					"locative": "violončèlininkuose",
 					"vocative": "violončèlininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "violončelininkas",
+					"genitive": "violončelininko",
+					"dative": "violončelininkui",
+					"accusative": "violončelininką",
+					"instrumental": "violončelininku",
+					"locative": "violončelininke",
+					"vocative": "violončelininke"
+				},
+				"plural": {
+					"nominative": "violončelininkai",
+					"genitive": "violončelininkų",
+					"dative": "violončelininkams",
+					"accusative": "violončelininkus",
+					"instrumental": "violončelininkais",
+					"locative": "violončelininkuose",
+					"vocative": "violončelininkai"
 				}
 			}
 		}

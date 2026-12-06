@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "stáinia",
 	"plain": "stainia",
+	"stressedForms": [
+		"stáinia"
+	],
+	"plainForms": [
+		"stainia",
+		"stainios",
+		"stainių",
+		"stainiai",
+		"stainioms",
+		"stainią",
+		"stainias",
+		"stainiomis",
+		"stainioje",
+		"stainiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "stáiniomis",
 					"locative": "stáiniose",
 					"vocative": "stáinios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stainia",
+					"genitive": "stainios",
+					"dative": "stainiai",
+					"accusative": "stainią",
+					"instrumental": "stainia",
+					"locative": "stainioje",
+					"vocative": "stainia"
+				},
+				"plural": {
+					"nominative": "stainios",
+					"genitive": "stainių",
+					"dative": "stainioms",
+					"accusative": "stainias",
+					"instrumental": "stainiomis",
+					"locative": "stainiose",
+					"vocative": "stainios"
 				}
 			}
 		}

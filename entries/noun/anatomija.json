@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "anatòmija",
 	"plain": "anatomija",
+	"stressedForms": [
+		"anatòmija"
+	],
+	"plainForms": [
+		"anatomija",
+		"anatomijos",
+		"anatomijų",
+		"anatomijai",
+		"anatomijoms",
+		"anatomiją",
+		"anatomijas",
+		"anatomijomis",
+		"anatomijoje",
+		"anatomijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "anatòmijomis",
 					"locative": "anatòmijose",
 					"vocative": "anatòmijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "anatomija",
+					"genitive": "anatomijos",
+					"dative": "anatomijai",
+					"accusative": "anatomiją",
+					"instrumental": "anatomija",
+					"locative": "anatomijoje",
+					"vocative": "anatomija"
+				},
+				"plural": {
+					"nominative": "anatomijos",
+					"genitive": "anatomijų",
+					"dative": "anatomijoms",
+					"accusative": "anatomijas",
+					"instrumental": "anatomijomis",
+					"locative": "anatomijose",
+					"vocative": "anatomijos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "patylė́ti",
 	"plain": "patylėti",
+	"stressedForms": [
+		"patylė́ti"
+	],
+	"plainForms": [
+		"patylėti",
+		"patyliu",
+		"patylėjau",
+		"patylėdavau",
+		"patylėsiu",
+		"patylėčiau",
+		"patyli",
+		"patylėjai",
+		"patylėdavai",
+		"patylėsi",
+		"patylėtum",
+		"patylėtumei",
+		"patylėjo",
+		"patylėdavo",
+		"patylės",
+		"patylėtų",
+		"patylime",
+		"patylim",
+		"patylėjome",
+		"patylėjom",
+		"patylėdavome",
+		"patylėdavom",
+		"patylėsime",
+		"patylėsim",
+		"patylėtumėme",
+		"patylėtumėm",
+		"patylėtume",
+		"patylite",
+		"patylit",
+		"patylėjote",
+		"patylėjot",
+		"patylėdavote",
+		"patylėdavot",
+		"patylėsite",
+		"patylėsit",
+		"patylėtumėte",
+		"patylėtumėt",
+		"patylėk",
+		"patylėki",
+		"patylėkime",
+		"patylėkim",
+		"patylėkite",
+		"patylėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "patylė́k, patylė́ki",
 					"secondPlural": "patylė́kite, patylė́kit",
 					"firstPlural": "patylė́kime, patylė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patyliu",
+					"secondSingular": "patyli",
+					"thirdSingular": "patyli",
+					"firstPlural": "patylime, patylim",
+					"secondPlural": "patylite, patylit",
+					"thirdPlural": "patyli"
+				},
+				"past": {
+					"firstSingular": "patylėjau",
+					"secondSingular": "patylėjai",
+					"thirdSingular": "patylėjo",
+					"firstPlural": "patylėjome, patylėjom",
+					"secondPlural": "patylėjote, patylėjot",
+					"thirdPlural": "patylėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "patylėdavau",
+					"secondSingular": "patylėdavai",
+					"thirdSingular": "patylėdavo",
+					"firstPlural": "patylėdavome, patylėdavom",
+					"secondPlural": "patylėdavote, patylėdavot",
+					"thirdPlural": "patylėdavo"
+				},
+				"future": {
+					"firstSingular": "patylėsiu",
+					"secondSingular": "patylėsi",
+					"thirdSingular": "patylės",
+					"firstPlural": "patylėsime, patylėsim",
+					"secondPlural": "patylėsite, patylėsit",
+					"thirdPlural": "patylės"
+				},
+				"conditional": {
+					"firstSingular": "patylėčiau",
+					"secondSingular": "patylėtum, patylėtumei",
+					"thirdSingular": "patylėtų",
+					"firstPlural": "patylėtumėme, patylėtumėm, patylėtume",
+					"secondPlural": "patylėtumėte, patylėtumėt",
+					"thirdPlural": "patylėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patylėk, patylėki",
+					"secondPlural": "patylėkite, patylėkit",
+					"firstPlural": "patylėkime, patylėkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užsisakýti",
 	"plain": "užsisakyti",
+	"stressedForms": [
+		"užsisakýti"
+	],
+	"plainForms": [
+		"užsisakyti",
+		"užsisakau",
+		"užsisakiau",
+		"užsisakydavau",
+		"užsisakysiu",
+		"užsisakyčiau",
+		"užsisakai",
+		"užsisakei",
+		"užsisakydavai",
+		"užsisakysi",
+		"užsisakytum",
+		"užsisakytumei",
+		"užsisako",
+		"užsisakė",
+		"užsisakydavo",
+		"užsisakys",
+		"užsisakytų",
+		"užsisakome",
+		"užsisakom",
+		"užsisakėme",
+		"užsisakėm",
+		"užsisakydavome",
+		"užsisakydavom",
+		"užsisakysime",
+		"užsisakysim",
+		"užsisakytumėme",
+		"užsisakytumėm",
+		"užsisakytume",
+		"užsisakote",
+		"užsisakot",
+		"užsisakėte",
+		"užsisakėt",
+		"užsisakydavote",
+		"užsisakydavot",
+		"užsisakysite",
+		"užsisakysit",
+		"užsisakytumėte",
+		"užsisakytumėt",
+		"užsisakyk",
+		"užsisakyki",
+		"užsisakykime",
+		"užsisakykim",
+		"užsisakykite",
+		"užsisakykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užsisakýk, užsisakýki",
 					"secondPlural": "užsisakýkite, užsisakýkit",
 					"firstPlural": "užsisakýkime, užsisakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užsisakau",
+					"secondSingular": "užsisakai",
+					"thirdSingular": "užsisako",
+					"firstPlural": "užsisakome, užsisakom",
+					"secondPlural": "užsisakote, užsisakot",
+					"thirdPlural": "užsisako"
+				},
+				"past": {
+					"firstSingular": "užsisakiau",
+					"secondSingular": "užsisakei",
+					"thirdSingular": "užsisakė",
+					"firstPlural": "užsisakėme, užsisakėm",
+					"secondPlural": "užsisakėte, užsisakėt",
+					"thirdPlural": "užsisakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užsisakydavau",
+					"secondSingular": "užsisakydavai",
+					"thirdSingular": "užsisakydavo",
+					"firstPlural": "užsisakydavome, užsisakydavom",
+					"secondPlural": "užsisakydavote, užsisakydavot",
+					"thirdPlural": "užsisakydavo"
+				},
+				"future": {
+					"firstSingular": "užsisakysiu",
+					"secondSingular": "užsisakysi",
+					"thirdSingular": "užsisakys",
+					"firstPlural": "užsisakysime, užsisakysim",
+					"secondPlural": "užsisakysite, užsisakysit",
+					"thirdPlural": "užsisakys"
+				},
+				"conditional": {
+					"firstSingular": "užsisakyčiau",
+					"secondSingular": "užsisakytum, užsisakytumei",
+					"thirdSingular": "užsisakytų",
+					"firstPlural": "užsisakytumėme, užsisakytumėm, užsisakytume",
+					"secondPlural": "užsisakytumėte, užsisakytumėt",
+					"thirdPlural": "užsisakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užsisakyk, užsisakyki",
+					"secondPlural": "užsisakykite, užsisakykit",
+					"firstPlural": "užsisakykime, užsisakykim"
 				}
 			}
 		}

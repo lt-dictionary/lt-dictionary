@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "árti",
 	"plain": "arti",
+	"stressedForms": [
+		"árti"
+	],
+	"plainForms": [
+		"arti",
+		"ariu",
+		"ariau",
+		"ardavau",
+		"arsiu",
+		"arčiau",
+		"ari",
+		"arei",
+		"ardavai",
+		"arsi",
+		"artum",
+		"artumei",
+		"aria",
+		"arė",
+		"ardavo",
+		"ars",
+		"artų",
+		"ariame",
+		"ariam",
+		"arėme",
+		"arėm",
+		"ardavome",
+		"ardavom",
+		"arsime",
+		"arsim",
+		"artumėme",
+		"artumėm",
+		"artume",
+		"ariate",
+		"ariat",
+		"arėte",
+		"arėt",
+		"ardavote",
+		"ardavot",
+		"arsite",
+		"arsit",
+		"artumėte",
+		"artumėt",
+		"ark",
+		"arki",
+		"arkime",
+		"arkim",
+		"arkite",
+		"arkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "árk, árki",
 					"secondPlural": "árkite, árkit",
 					"firstPlural": "árkime, árkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ariu",
+					"secondSingular": "ari",
+					"thirdSingular": "aria",
+					"firstPlural": "ariame, ariam",
+					"secondPlural": "ariate, ariat",
+					"thirdPlural": "aria"
+				},
+				"past": {
+					"firstSingular": "ariau",
+					"secondSingular": "arei",
+					"thirdSingular": "arė",
+					"firstPlural": "arėme, arėm",
+					"secondPlural": "arėte, arėt",
+					"thirdPlural": "arė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ardavau",
+					"secondSingular": "ardavai",
+					"thirdSingular": "ardavo",
+					"firstPlural": "ardavome, ardavom",
+					"secondPlural": "ardavote, ardavot",
+					"thirdPlural": "ardavo"
+				},
+				"future": {
+					"firstSingular": "arsiu",
+					"secondSingular": "arsi",
+					"thirdSingular": "ars",
+					"firstPlural": "arsime, arsim",
+					"secondPlural": "arsite, arsit",
+					"thirdPlural": "ars"
+				},
+				"conditional": {
+					"firstSingular": "arčiau",
+					"secondSingular": "artum, artumei",
+					"thirdSingular": "artų",
+					"firstPlural": "artumėme, artumėm, artume",
+					"secondPlural": "artumėte, artumėt",
+					"thirdPlural": "artų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ark, arki",
+					"secondPlural": "arkite, arkit",
+					"firstPlural": "arkime, arkim"
 				}
 			}
 		}

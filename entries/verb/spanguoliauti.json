@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "spangúoliauti",
 	"plain": "spanguoliauti",
+	"stressedForms": [
+		"spangúoliauti"
+	],
+	"plainForms": [
+		"spanguoliauti",
+		"spanguoliauju",
+		"spanguoliavau",
+		"spanguoliaudavau",
+		"spanguoliausiu",
+		"spanguoliaučiau",
+		"spanguoliauji",
+		"spanguoliavai",
+		"spanguoliaudavai",
+		"spanguoliausi",
+		"spanguoliautum",
+		"spanguoliautumei",
+		"spanguoliauja",
+		"spanguoliavo",
+		"spanguoliaudavo",
+		"spanguoliaus",
+		"spanguoliautų",
+		"spanguoliaujame",
+		"spanguoliaujam",
+		"spanguoliavome",
+		"spanguoliavom",
+		"spanguoliaudavome",
+		"spanguoliaudavom",
+		"spanguoliausime",
+		"spanguoliausim",
+		"spanguoliautumėme",
+		"spanguoliautumėm",
+		"spanguoliautume",
+		"spanguoliaujate",
+		"spanguoliaujat",
+		"spanguoliavote",
+		"spanguoliavot",
+		"spanguoliaudavote",
+		"spanguoliaudavot",
+		"spanguoliausite",
+		"spanguoliausit",
+		"spanguoliautumėte",
+		"spanguoliautumėt",
+		"spanguoliauk",
+		"spanguoliauki",
+		"spanguoliaukime",
+		"spanguoliaukim",
+		"spanguoliaukite",
+		"spanguoliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "spangúoliauk, spangúoliauki",
 					"secondPlural": "spangúoliaukite, spangúoliaukit",
 					"firstPlural": "spangúoliaukime, spangúoliaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "spanguoliauju",
+					"secondSingular": "spanguoliauji",
+					"thirdSingular": "spanguoliauja",
+					"firstPlural": "spanguoliaujame, spanguoliaujam",
+					"secondPlural": "spanguoliaujate, spanguoliaujat",
+					"thirdPlural": "spanguoliauja"
+				},
+				"past": {
+					"firstSingular": "spanguoliavau",
+					"secondSingular": "spanguoliavai",
+					"thirdSingular": "spanguoliavo",
+					"firstPlural": "spanguoliavome, spanguoliavom",
+					"secondPlural": "spanguoliavote, spanguoliavot",
+					"thirdPlural": "spanguoliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "spanguoliaudavau",
+					"secondSingular": "spanguoliaudavai",
+					"thirdSingular": "spanguoliaudavo",
+					"firstPlural": "spanguoliaudavome, spanguoliaudavom",
+					"secondPlural": "spanguoliaudavote, spanguoliaudavot",
+					"thirdPlural": "spanguoliaudavo"
+				},
+				"future": {
+					"firstSingular": "spanguoliausiu",
+					"secondSingular": "spanguoliausi",
+					"thirdSingular": "spanguoliaus",
+					"firstPlural": "spanguoliausime, spanguoliausim",
+					"secondPlural": "spanguoliausite, spanguoliausit",
+					"thirdPlural": "spanguoliaus"
+				},
+				"conditional": {
+					"firstSingular": "spanguoliaučiau",
+					"secondSingular": "spanguoliautum, spanguoliautumei",
+					"thirdSingular": "spanguoliautų",
+					"firstPlural": "spanguoliautumėme, spanguoliautumėm, spanguoliautume",
+					"secondPlural": "spanguoliautumėte, spanguoliautumėt",
+					"thirdPlural": "spanguoliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "spanguoliauk, spanguoliauki",
+					"secondPlural": "spanguoliaukite, spanguoliaukit",
+					"firstPlural": "spanguoliaukime, spanguoliaukim"
 				}
 			}
 		}

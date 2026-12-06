@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "ver̃kti",
 	"plain": "verkti",
+	"stressedForms": [
+		"ver̃kti"
+	],
+	"plainForms": [
+		"verkti",
+		"verkiu",
+		"verkiau",
+		"verkdavau",
+		"verksiu",
+		"verkčiau",
+		"verki",
+		"verkei",
+		"verkdavai",
+		"verksi",
+		"verktum",
+		"verktumei",
+		"verkia",
+		"verkė",
+		"verkdavo",
+		"verks",
+		"verktų",
+		"verkiame",
+		"verkiam",
+		"verkėme",
+		"verkėm",
+		"verkdavome",
+		"verkdavom",
+		"verksime",
+		"verksim",
+		"verktumėme",
+		"verktumėm",
+		"verktume",
+		"verkiate",
+		"verkiat",
+		"verkėte",
+		"verkėt",
+		"verkdavote",
+		"verkdavot",
+		"verksite",
+		"verksit",
+		"verktumėte",
+		"verktumėt",
+		"verk",
+		"verkime",
+		"verkim",
+		"verkite",
+		"verkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "ver̃k, ver̃ki",
 					"secondPlural": "ver̃kite, ver̃kit",
 					"firstPlural": "ver̃kime, ver̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "verkiu",
+					"secondSingular": "verki",
+					"thirdSingular": "verkia",
+					"firstPlural": "verkiame, verkiam",
+					"secondPlural": "verkiate, verkiat",
+					"thirdPlural": "verkia"
+				},
+				"past": {
+					"firstSingular": "verkiau",
+					"secondSingular": "verkei",
+					"thirdSingular": "verkė",
+					"firstPlural": "verkėme, verkėm",
+					"secondPlural": "verkėte, verkėt",
+					"thirdPlural": "verkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "verkdavau",
+					"secondSingular": "verkdavai",
+					"thirdSingular": "verkdavo",
+					"firstPlural": "verkdavome, verkdavom",
+					"secondPlural": "verkdavote, verkdavot",
+					"thirdPlural": "verkdavo"
+				},
+				"future": {
+					"firstSingular": "verksiu",
+					"secondSingular": "verksi",
+					"thirdSingular": "verks",
+					"firstPlural": "verksime, verksim",
+					"secondPlural": "verksite, verksit",
+					"thirdPlural": "verks"
+				},
+				"conditional": {
+					"firstSingular": "verkčiau",
+					"secondSingular": "verktum, verktumei",
+					"thirdSingular": "verktų",
+					"firstPlural": "verktumėme, verktumėm, verktume",
+					"secondPlural": "verktumėte, verktumėt",
+					"thirdPlural": "verktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "verk, verki",
+					"secondPlural": "verkite, verkit",
+					"firstPlural": "verkime, verkim"
 				}
 			}
 		}

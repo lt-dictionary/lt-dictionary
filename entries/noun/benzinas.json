@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "benzìnas",
 	"plain": "benzinas",
+	"stressedForms": [
+		"benzìnas"
+	],
+	"plainForms": [
+		"benzinas",
+		"benzinai",
+		"benzino",
+		"benzinų",
+		"benzinui",
+		"benzinams",
+		"benziną",
+		"benzinus",
+		"benzinu",
+		"benzinais",
+		"benzine",
+		"benzinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "benzìnais",
 					"locative": "benzìnuose",
 					"vocative": "benzìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "benzinas",
+					"genitive": "benzino",
+					"dative": "benzinui",
+					"accusative": "benziną",
+					"instrumental": "benzinu",
+					"locative": "benzine",
+					"vocative": "benzine"
+				},
+				"plural": {
+					"nominative": "benzinai",
+					"genitive": "benzinų",
+					"dative": "benzinams",
+					"accusative": "benzinus",
+					"instrumental": "benzinais",
+					"locative": "benzinuose",
+					"vocative": "benzinai"
 				}
 			}
 		}

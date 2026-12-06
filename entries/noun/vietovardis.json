@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vietóvardis",
 	"plain": "vietovardis",
+	"stressedForms": [
+		"vietóvardis"
+	],
+	"plainForms": [
+		"vietovardis",
+		"vietovardžiai",
+		"vietovardžio",
+		"vietovardžių",
+		"vietovardžiui",
+		"vietovardžiams",
+		"vietovardį",
+		"vietovardžius",
+		"vietovardžiu",
+		"vietovardžiais",
+		"vietovardyje",
+		"vietovardžiuose",
+		"vietovardi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vietóvardžiais",
 					"locative": "vietóvardžiuose",
 					"vocative": "vietóvardžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vietovardis",
+					"genitive": "vietovardžio",
+					"dative": "vietovardžiui",
+					"accusative": "vietovardį",
+					"instrumental": "vietovardžiu",
+					"locative": "vietovardyje",
+					"vocative": "vietovardi"
+				},
+				"plural": {
+					"nominative": "vietovardžiai",
+					"genitive": "vietovardžių",
+					"dative": "vietovardžiams",
+					"accusative": "vietovardžius",
+					"instrumental": "vietovardžiais",
+					"locative": "vietovardžiuose",
+					"vocative": "vietovardžiai"
 				}
 			}
 		}

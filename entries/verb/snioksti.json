@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "šniõkšti",
 	"plain": "šniokšti",
+	"stressedForms": [
+		"šniõkšti"
+	],
+	"plainForms": [
+		"šniokšti",
+		"šniokščiu",
+		"šniokščiau",
+		"šniokšdavau",
+		"šniokšiu",
+		"šniokštei",
+		"šniokšdavai",
+		"šniokši",
+		"šniokštum",
+		"šniokštumei",
+		"šniokščia",
+		"šniokštė",
+		"šniokšdavo",
+		"šniokš",
+		"šniokštų",
+		"šniokščiame",
+		"šniokščiam",
+		"šniokštėme",
+		"šniokštėm",
+		"šniokšdavome",
+		"šniokšdavom",
+		"šniokšime",
+		"šniokšim",
+		"šniokštumėme",
+		"šniokštumėm",
+		"šniokštume",
+		"šniokščiate",
+		"šniokščiat",
+		"šniokštėte",
+		"šniokštėt",
+		"šniokšdavote",
+		"šniokšdavot",
+		"šniokšite",
+		"šniokšit",
+		"šniokštumėte",
+		"šniokštumėt",
+		"šniokšk",
+		"šniokški",
+		"šniokškime",
+		"šniokškim",
+		"šniokškite",
+		"šniokškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "šniõkšk, šniõkški",
 					"secondPlural": "šniõkškite, šniõkškit",
 					"firstPlural": "šniõkškime, šniõkškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šniokščiu",
+					"secondSingular": "šniokšti",
+					"thirdSingular": "šniokščia",
+					"firstPlural": "šniokščiame, šniokščiam",
+					"secondPlural": "šniokščiate, šniokščiat",
+					"thirdPlural": "šniokščia"
+				},
+				"past": {
+					"firstSingular": "šniokščiau",
+					"secondSingular": "šniokštei",
+					"thirdSingular": "šniokštė",
+					"firstPlural": "šniokštėme, šniokštėm",
+					"secondPlural": "šniokštėte, šniokštėt",
+					"thirdPlural": "šniokštė"
+				},
+				"pastFrequent": {
+					"firstSingular": "šniokšdavau",
+					"secondSingular": "šniokšdavai",
+					"thirdSingular": "šniokšdavo",
+					"firstPlural": "šniokšdavome, šniokšdavom",
+					"secondPlural": "šniokšdavote, šniokšdavot",
+					"thirdPlural": "šniokšdavo"
+				},
+				"future": {
+					"firstSingular": "šniokšiu",
+					"secondSingular": "šniokši",
+					"thirdSingular": "šniokš",
+					"firstPlural": "šniokšime, šniokšim",
+					"secondPlural": "šniokšite, šniokšit",
+					"thirdPlural": "šniokš"
+				},
+				"conditional": {
+					"firstSingular": "šniokščiau",
+					"secondSingular": "šniokštum, šniokštumei",
+					"thirdSingular": "šniokštų",
+					"firstPlural": "šniokštumėme, šniokštumėm, šniokštume",
+					"secondPlural": "šniokštumėte, šniokštumėt",
+					"thirdPlural": "šniokštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šniokšk, šniokški",
+					"secondPlural": "šniokškite, šniokškit",
+					"firstPlural": "šniokškime, šniokškim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "komisãras",
 	"plain": "komisaras",
+	"stressedForms": [
+		"komisãras"
+	],
+	"plainForms": [
+		"komisaras",
+		"komisarai",
+		"komisaro",
+		"komisarų",
+		"komisarui",
+		"komisarams",
+		"komisarą",
+		"komisarus",
+		"komisaru",
+		"komisarais",
+		"komisare",
+		"komisaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "komisãrais",
 					"locative": "komisãruose",
 					"vocative": "komisãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komisaras",
+					"genitive": "komisaro",
+					"dative": "komisarui",
+					"accusative": "komisarą",
+					"instrumental": "komisaru",
+					"locative": "komisare",
+					"vocative": "komisare"
+				},
+				"plural": {
+					"nominative": "komisarai",
+					"genitive": "komisarų",
+					"dative": "komisarams",
+					"accusative": "komisarus",
+					"instrumental": "komisarais",
+					"locative": "komisaruose",
+					"vocative": "komisarai"
 				}
 			}
 		}

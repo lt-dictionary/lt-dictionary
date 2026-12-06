@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "subrę̃sti",
 	"plain": "subręsti",
+	"stressedForms": [
+		"subrę̃sti"
+	],
+	"plainForms": [
+		"subręsti",
+		"subręstu",
+		"subrendau",
+		"subręsdavau",
+		"subręsiu",
+		"subręsčiau",
+		"subrendai",
+		"subręsdavai",
+		"subręsi",
+		"subręstum",
+		"subręstumei",
+		"subręsta",
+		"subrendo",
+		"subręsdavo",
+		"subręs",
+		"subręstų",
+		"subręstame",
+		"subręstam",
+		"subrendome",
+		"subrendom",
+		"subręsdavome",
+		"subręsdavom",
+		"subręsime",
+		"subręsim",
+		"subręstumėme",
+		"subręstumėm",
+		"subręstume",
+		"subręstate",
+		"subręstat",
+		"subrendote",
+		"subrendot",
+		"subręsdavote",
+		"subręsdavot",
+		"subręsite",
+		"subręsit",
+		"subręstumėte",
+		"subręstumėt",
+		"subręsk",
+		"subręski",
+		"subręskime",
+		"subręskim",
+		"subręskite",
+		"subręskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "subrę̃sk, subrę̃ski",
 					"secondPlural": "subrę̃skite, subrę̃skit",
 					"firstPlural": "subrę̃skime, subrę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "subręstu",
+					"secondSingular": "subręsti",
+					"thirdSingular": "subręsta",
+					"firstPlural": "subręstame, subręstam",
+					"secondPlural": "subręstate, subręstat",
+					"thirdPlural": "subręsta"
+				},
+				"past": {
+					"firstSingular": "subrendau",
+					"secondSingular": "subrendai",
+					"thirdSingular": "subrendo",
+					"firstPlural": "subrendome, subrendom",
+					"secondPlural": "subrendote, subrendot",
+					"thirdPlural": "subrendo"
+				},
+				"pastFrequent": {
+					"firstSingular": "subręsdavau",
+					"secondSingular": "subręsdavai",
+					"thirdSingular": "subręsdavo",
+					"firstPlural": "subręsdavome, subręsdavom",
+					"secondPlural": "subręsdavote, subręsdavot",
+					"thirdPlural": "subręsdavo"
+				},
+				"future": {
+					"firstSingular": "subręsiu",
+					"secondSingular": "subręsi",
+					"thirdSingular": "subręs",
+					"firstPlural": "subręsime, subręsim",
+					"secondPlural": "subręsite, subręsit",
+					"thirdPlural": "subręs"
+				},
+				"conditional": {
+					"firstSingular": "subręsčiau",
+					"secondSingular": "subręstum, subręstumei",
+					"thirdSingular": "subręstų",
+					"firstPlural": "subręstumėme, subręstumėm, subręstume",
+					"secondPlural": "subręstumėte, subręstumėt",
+					"thirdPlural": "subręstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "subręsk, subręski",
+					"secondPlural": "subręskite, subręskit",
+					"firstPlural": "subręskime, subręskim"
 				}
 			}
 		}

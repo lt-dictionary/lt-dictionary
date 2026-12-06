@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "vėsùs",
 	"plain": "vėsus",
+	"stressedForms": [
+		"vėsùs"
+	],
+	"plainForms": [
+		"vėsus",
+		"vėsūs",
+		"vėsi",
+		"vėsios",
+		"vėsaus",
+		"vėsių",
+		"vėsiam",
+		"vėsiems",
+		"vėsiai",
+		"vėsioms",
+		"vėsų",
+		"vėsius",
+		"vėsią",
+		"vėsias",
+		"vėsiu",
+		"vėsiais",
+		"vėsia",
+		"vėsiomis",
+		"vėsiame",
+		"vėsiuose",
+		"vėsioje",
+		"vėsiose",
+		"vėsusis",
+		"vėsieji",
+		"vėsioji",
+		"vėsiosios",
+		"vėsiojo",
+		"vėsiųjų",
+		"vėsiajam",
+		"vėsiesiems",
+		"vėsiajai",
+		"vėsiosioms",
+		"vėsųjį",
+		"vėsiuosius",
+		"vėsiąją",
+		"vėsiąsias",
+		"vėsiuoju",
+		"vėsiaisiais",
+		"vėsiąja",
+		"vėsiosiomis",
+		"vėsiajame",
+		"vėsiuosiuose",
+		"vėsiojoje",
+		"vėsiosiose",
+		"vėsesnis",
+		"vėsesni",
+		"vėsesnė",
+		"vėsesnės",
+		"vėsesnio",
+		"vėsesnių",
+		"vėsesniam",
+		"vėsesniems",
+		"vėsesnei",
+		"vėsesnėms",
+		"vėsesnį",
+		"vėsesnius",
+		"vėsesnę",
+		"vėsesnes",
+		"vėsesniu",
+		"vėsesniais",
+		"vėsesne",
+		"vėsesnėmis",
+		"vėsesniame",
+		"vėsesniuose",
+		"vėsesnėje",
+		"vėsesnėse",
+		"vėsiausias",
+		"vėsiausi",
+		"vėsiausia",
+		"vėsiausios",
+		"vėsiausio",
+		"vėsiausių",
+		"vėsiausiam",
+		"vėsiausiems",
+		"vėsiausiai",
+		"vėsiausioms",
+		"vėsiausią",
+		"vėsiausius",
+		"vėsiausiu",
+		"vėsiausiais",
+		"vėsiausiomis",
+		"vėsiausiame",
+		"vėsiausiuose",
+		"vėsiausioje",
+		"vėsiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "vėsiáusiomis",
 					"locative": "vėsiáusiose",
 					"vocative": "vėsiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėsus",
+					"genitive": "vėsaus",
+					"dative": "vėsiam",
+					"accusative": "vėsų",
+					"instrumental": "vėsiu",
+					"locative": "vėsiame",
+					"vocative": "vėsus"
+				},
+				"masculine.plural": {
+					"nominative": "vėsūs",
+					"genitive": "vėsių",
+					"dative": "vėsiems",
+					"accusative": "vėsius",
+					"instrumental": "vėsiais",
+					"locative": "vėsiuose",
+					"vocative": "vėsūs"
+				},
+				"feminine.singular": {
+					"nominative": "vėsi",
+					"genitive": "vėsios",
+					"dative": "vėsiai",
+					"accusative": "vėsią",
+					"instrumental": "vėsia",
+					"locative": "vėsioje",
+					"vocative": "vėsi"
+				},
+				"feminine.plural": {
+					"nominative": "vėsios",
+					"genitive": "vėsių",
+					"dative": "vėsioms",
+					"accusative": "vėsias",
+					"instrumental": "vėsiomis",
+					"locative": "vėsiose",
+					"vocative": "vėsios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėsusis",
+					"genitive": "vėsiojo",
+					"dative": "vėsiajam",
+					"accusative": "vėsųjį",
+					"instrumental": "vėsiuoju",
+					"locative": "vėsiajame",
+					"vocative": "vėsusis"
+				},
+				"masculine.plural": {
+					"nominative": "vėsieji",
+					"genitive": "vėsiųjų",
+					"dative": "vėsiesiems",
+					"accusative": "vėsiuosius",
+					"instrumental": "vėsiaisiais",
+					"locative": "vėsiuosiuose",
+					"vocative": "vėsieji"
+				},
+				"feminine.singular": {
+					"nominative": "vėsioji",
+					"genitive": "vėsiosios",
+					"dative": "vėsiajai",
+					"accusative": "vėsiąją",
+					"instrumental": "vėsiąja",
+					"locative": "vėsiojoje",
+					"vocative": "vėsioji"
+				},
+				"feminine.plural": {
+					"nominative": "vėsiosios",
+					"genitive": "vėsiųjų",
+					"dative": "vėsiosioms",
+					"accusative": "vėsiąsias",
+					"instrumental": "vėsiosiomis",
+					"locative": "vėsiosiose",
+					"vocative": "vėsiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vėsesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėsesnis",
+					"genitive": "vėsesnio",
+					"dative": "vėsesniam",
+					"accusative": "vėsesnį",
+					"instrumental": "vėsesniu",
+					"locative": "vėsesniame",
+					"vocative": "vėsesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vėsesni",
+					"genitive": "vėsesnių",
+					"dative": "vėsesniems",
+					"accusative": "vėsesnius",
+					"instrumental": "vėsesniais",
+					"locative": "vėsesniuose",
+					"vocative": "vėsesni"
+				},
+				"feminine.singular": {
+					"nominative": "vėsesnė",
+					"genitive": "vėsesnės",
+					"dative": "vėsesnei",
+					"accusative": "vėsesnę",
+					"instrumental": "vėsesne",
+					"locative": "vėsesnėje",
+					"vocative": "vėsesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vėsesnės",
+					"genitive": "vėsesnių",
+					"dative": "vėsesnėms",
+					"accusative": "vėsesnes",
+					"instrumental": "vėsesnėmis",
+					"locative": "vėsesnėse",
+					"vocative": "vėsesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vėsiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėsiausias",
+					"genitive": "vėsiausio",
+					"dative": "vėsiausiam",
+					"accusative": "vėsiausią",
+					"instrumental": "vėsiausiu",
+					"locative": "vėsiausiame",
+					"vocative": "vėsiausias"
+				},
+				"masculine.plural": {
+					"nominative": "vėsiausi",
+					"genitive": "vėsiausių",
+					"dative": "vėsiausiems",
+					"accusative": "vėsiausius",
+					"instrumental": "vėsiausiais",
+					"locative": "vėsiausiuose",
+					"vocative": "vėsiausi"
+				},
+				"feminine.singular": {
+					"nominative": "vėsiausia",
+					"genitive": "vėsiausios",
+					"dative": "vėsiausiai",
+					"accusative": "vėsiausią",
+					"instrumental": "vėsiausia",
+					"locative": "vėsiausioje",
+					"vocative": "vėsiausia"
+				},
+				"feminine.plural": {
+					"nominative": "vėsiausios",
+					"genitive": "vėsiausių",
+					"dative": "vėsiausioms",
+					"accusative": "vėsiausias",
+					"instrumental": "vėsiausiomis",
+					"locative": "vėsiausiose",
+					"vocative": "vėsiausios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šlãpinti",
 	"plain": "šlapinti",
+	"stressedForms": [
+		"šlãpinti"
+	],
+	"plainForms": [
+		"šlapinti",
+		"šlapinu",
+		"šlapinau",
+		"šlapindavau",
+		"šlapinsiu",
+		"šlapinčiau",
+		"šlapini",
+		"šlapinai",
+		"šlapindavai",
+		"šlapinsi",
+		"šlapintum",
+		"šlapintumei",
+		"šlapina",
+		"šlapino",
+		"šlapindavo",
+		"šlapins",
+		"šlapintų",
+		"šlapiname",
+		"šlapinam",
+		"šlapinome",
+		"šlapinom",
+		"šlapindavome",
+		"šlapindavom",
+		"šlapinsime",
+		"šlapinsim",
+		"šlapintumėme",
+		"šlapintumėm",
+		"šlapintume",
+		"šlapinate",
+		"šlapinat",
+		"šlapinote",
+		"šlapinot",
+		"šlapindavote",
+		"šlapindavot",
+		"šlapinsite",
+		"šlapinsit",
+		"šlapintumėte",
+		"šlapintumėt",
+		"šlapink",
+		"šlapinki",
+		"šlapinkime",
+		"šlapinkim",
+		"šlapinkite",
+		"šlapinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šlãpink, šlãpinki",
 					"secondPlural": "šlãpinkite, šlãpinkit",
 					"firstPlural": "šlãpinkime, šlãpinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šlapinu",
+					"secondSingular": "šlapini",
+					"thirdSingular": "šlapina",
+					"firstPlural": "šlapiname, šlapinam",
+					"secondPlural": "šlapinate, šlapinat",
+					"thirdPlural": "šlapina"
+				},
+				"past": {
+					"firstSingular": "šlapinau",
+					"secondSingular": "šlapinai",
+					"thirdSingular": "šlapino",
+					"firstPlural": "šlapinome, šlapinom",
+					"secondPlural": "šlapinote, šlapinot",
+					"thirdPlural": "šlapino"
+				},
+				"pastFrequent": {
+					"firstSingular": "šlapindavau",
+					"secondSingular": "šlapindavai",
+					"thirdSingular": "šlapindavo",
+					"firstPlural": "šlapindavome, šlapindavom",
+					"secondPlural": "šlapindavote, šlapindavot",
+					"thirdPlural": "šlapindavo"
+				},
+				"future": {
+					"firstSingular": "šlapinsiu",
+					"secondSingular": "šlapinsi",
+					"thirdSingular": "šlapins",
+					"firstPlural": "šlapinsime, šlapinsim",
+					"secondPlural": "šlapinsite, šlapinsit",
+					"thirdPlural": "šlapins"
+				},
+				"conditional": {
+					"firstSingular": "šlapinčiau",
+					"secondSingular": "šlapintum, šlapintumei",
+					"thirdSingular": "šlapintų",
+					"firstPlural": "šlapintumėme, šlapintumėm, šlapintume",
+					"secondPlural": "šlapintumėte, šlapintumėt",
+					"thirdPlural": "šlapintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šlapink, šlapinki",
+					"secondPlural": "šlapinkite, šlapinkit",
+					"firstPlural": "šlapinkime, šlapinkim"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "slãptas",
 	"plain": "slaptas",
+	"stressedForms": [
+		"slãptas"
+	],
+	"plainForms": [
+		"slaptas",
+		"slapti",
+		"slapta",
+		"slaptos",
+		"slapto",
+		"slaptų",
+		"slaptam",
+		"slaptiems",
+		"slaptai",
+		"slaptoms",
+		"slaptą",
+		"slaptus",
+		"slaptu",
+		"slaptais",
+		"slaptomis",
+		"slaptame",
+		"slaptuose",
+		"slaptoje",
+		"slaptose",
+		"slaptasis",
+		"slaptieji",
+		"slaptoji",
+		"slaptosios",
+		"slaptojo",
+		"slaptųjų",
+		"slaptajam",
+		"slaptiesiems",
+		"slaptajai",
+		"slaptosioms",
+		"slaptąjį",
+		"slaptuosius",
+		"slaptąją",
+		"slaptąsias",
+		"slaptuoju",
+		"slaptaisiais",
+		"slaptąja",
+		"slaptosiomis",
+		"slaptajame",
+		"slaptuosiuose",
+		"slaptojoje",
+		"slaptosiose",
+		"slaptesnis",
+		"slaptesni",
+		"slaptesnė",
+		"slaptesnės",
+		"slaptesnio",
+		"slaptesnių",
+		"slaptesniam",
+		"slaptesniems",
+		"slaptesnei",
+		"slaptesnėms",
+		"slaptesnį",
+		"slaptesnius",
+		"slaptesnę",
+		"slaptesnes",
+		"slaptesniu",
+		"slaptesniais",
+		"slaptesne",
+		"slaptesnėmis",
+		"slaptesniame",
+		"slaptesniuose",
+		"slaptesnėje",
+		"slaptesnėse",
+		"slapčiausias",
+		"slapčiausi",
+		"slapčiausia",
+		"slapčiausios",
+		"slapčiausio",
+		"slapčiausių",
+		"slapčiausiam",
+		"slapčiausiems",
+		"slapčiausiai",
+		"slapčiausioms",
+		"slapčiausią",
+		"slapčiausius",
+		"slapčiausiu",
+		"slapčiausiais",
+		"slapčiausiomis",
+		"slapčiausiame",
+		"slapčiausiuose",
+		"slapčiausioje",
+		"slapčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "slapčiáusiomis",
 					"locative": "slapčiáusiose",
 					"vocative": "slapčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slaptas",
+					"genitive": "slapto",
+					"dative": "slaptam",
+					"accusative": "slaptą",
+					"instrumental": "slaptu",
+					"locative": "slaptame",
+					"vocative": "slaptas"
+				},
+				"masculine.plural": {
+					"nominative": "slapti",
+					"genitive": "slaptų",
+					"dative": "slaptiems",
+					"accusative": "slaptus",
+					"instrumental": "slaptais",
+					"locative": "slaptuose",
+					"vocative": "slapti"
+				},
+				"feminine.singular": {
+					"nominative": "slapta",
+					"genitive": "slaptos",
+					"dative": "slaptai",
+					"accusative": "slaptą",
+					"instrumental": "slapta",
+					"locative": "slaptoje",
+					"vocative": "slapta"
+				},
+				"feminine.plural": {
+					"nominative": "slaptos",
+					"genitive": "slaptų",
+					"dative": "slaptoms",
+					"accusative": "slaptas",
+					"instrumental": "slaptomis",
+					"locative": "slaptose",
+					"vocative": "slaptos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slaptasis",
+					"genitive": "slaptojo",
+					"dative": "slaptajam",
+					"accusative": "slaptąjį",
+					"instrumental": "slaptuoju",
+					"locative": "slaptajame",
+					"vocative": "slaptasis"
+				},
+				"masculine.plural": {
+					"nominative": "slaptieji",
+					"genitive": "slaptųjų",
+					"dative": "slaptiesiems",
+					"accusative": "slaptuosius",
+					"instrumental": "slaptaisiais",
+					"locative": "slaptuosiuose",
+					"vocative": "slaptieji"
+				},
+				"feminine.singular": {
+					"nominative": "slaptoji",
+					"genitive": "slaptosios",
+					"dative": "slaptajai",
+					"accusative": "slaptąją",
+					"instrumental": "slaptąja",
+					"locative": "slaptojoje",
+					"vocative": "slaptoji"
+				},
+				"feminine.plural": {
+					"nominative": "slaptosios",
+					"genitive": "slaptųjų",
+					"dative": "slaptosioms",
+					"accusative": "slaptąsias",
+					"instrumental": "slaptosiomis",
+					"locative": "slaptosiose",
+					"vocative": "slaptosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "slaptesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slaptesnis",
+					"genitive": "slaptesnio",
+					"dative": "slaptesniam",
+					"accusative": "slaptesnį",
+					"instrumental": "slaptesniu",
+					"locative": "slaptesniame",
+					"vocative": "slaptesnis"
+				},
+				"masculine.plural": {
+					"nominative": "slaptesni",
+					"genitive": "slaptesnių",
+					"dative": "slaptesniems",
+					"accusative": "slaptesnius",
+					"instrumental": "slaptesniais",
+					"locative": "slaptesniuose",
+					"vocative": "slaptesni"
+				},
+				"feminine.singular": {
+					"nominative": "slaptesnė",
+					"genitive": "slaptesnės",
+					"dative": "slaptesnei",
+					"accusative": "slaptesnę",
+					"instrumental": "slaptesne",
+					"locative": "slaptesnėje",
+					"vocative": "slaptesnė"
+				},
+				"feminine.plural": {
+					"nominative": "slaptesnės",
+					"genitive": "slaptesnių",
+					"dative": "slaptesnėms",
+					"accusative": "slaptesnes",
+					"instrumental": "slaptesnėmis",
+					"locative": "slaptesnėse",
+					"vocative": "slaptesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "slapčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slapčiausias",
+					"genitive": "slapčiausio",
+					"dative": "slapčiausiam",
+					"accusative": "slapčiausią",
+					"instrumental": "slapčiausiu",
+					"locative": "slapčiausiame",
+					"vocative": "slapčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "slapčiausi",
+					"genitive": "slapčiausių",
+					"dative": "slapčiausiems",
+					"accusative": "slapčiausius",
+					"instrumental": "slapčiausiais",
+					"locative": "slapčiausiuose",
+					"vocative": "slapčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "slapčiausia",
+					"genitive": "slapčiausios",
+					"dative": "slapčiausiai",
+					"accusative": "slapčiausią",
+					"instrumental": "slapčiausia",
+					"locative": "slapčiausioje",
+					"vocative": "slapčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "slapčiausios",
+					"genitive": "slapčiausių",
+					"dative": "slapčiausioms",
+					"accusative": "slapčiausias",
+					"instrumental": "slapčiausiomis",
+					"locative": "slapčiausiose",
+					"vocative": "slapčiausios"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ilgamẽtis",
 	"plain": "ilgametis",
+	"stressedForms": [
+		"ilgamẽtis"
+	],
+	"plainForms": [
+		"ilgametis",
+		"ilgamečiai",
+		"ilgametė",
+		"ilgametės",
+		"ilgamečio",
+		"ilgamečių",
+		"ilgamečiam",
+		"ilgamečiams",
+		"ilgametei",
+		"ilgametėms",
+		"ilgametį",
+		"ilgamečius",
+		"ilgametę",
+		"ilgametes",
+		"ilgamečiu",
+		"ilgamečiais",
+		"ilgamete",
+		"ilgametėmis",
+		"ilgamečiame",
+		"ilgamečiuose",
+		"ilgametėje",
+		"ilgametėse",
+		"ilgametysis",
+		"ilgametieji",
+		"ilgamečioji",
+		"ilgamečiosios",
+		"ilgamečiojo",
+		"ilgamečiųjų",
+		"ilgamečiajam",
+		"ilgametiesiems",
+		"ilgamečiajai",
+		"ilgamečiosioms",
+		"ilgametįjį",
+		"ilgamečiuosius",
+		"ilgamečiąją",
+		"ilgamečiąsias",
+		"ilgamečiuoju",
+		"ilgamečiaisiais",
+		"ilgamečiąja",
+		"ilgamečiosiomis",
+		"ilgamečiajame",
+		"ilgamečiuosiuose",
+		"ilgamečiojoje",
+		"ilgamečiosiose",
+		"ilgametesnis",
+		"ilgametesni",
+		"ilgametesnė",
+		"ilgametesnės",
+		"ilgametesnio",
+		"ilgametesnių",
+		"ilgametesniam",
+		"ilgametesniems",
+		"ilgametesnei",
+		"ilgametesnėms",
+		"ilgametesnį",
+		"ilgametesnius",
+		"ilgametesnę",
+		"ilgametesnes",
+		"ilgametesniu",
+		"ilgametesniais",
+		"ilgametesne",
+		"ilgametesnėmis",
+		"ilgametesniame",
+		"ilgametesniuose",
+		"ilgametesnėje",
+		"ilgametesnėse",
+		"ilgamečiausias",
+		"ilgamečiausi",
+		"ilgamečiausia",
+		"ilgamečiausios",
+		"ilgamečiausio",
+		"ilgamečiausių",
+		"ilgamečiausiam",
+		"ilgamečiausiems",
+		"ilgamečiausiai",
+		"ilgamečiausioms",
+		"ilgamečiausią",
+		"ilgamečiausius",
+		"ilgamečiausiu",
+		"ilgamečiausiais",
+		"ilgamečiausiomis",
+		"ilgamečiausiame",
+		"ilgamečiausiuose",
+		"ilgamečiausioje",
+		"ilgamečiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "ilgamečiáusiomis",
 					"locative": "ilgamečiáusiose",
 					"vocative": "ilgamečiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgametis",
+					"genitive": "ilgamečio",
+					"dative": "ilgamečiam",
+					"accusative": "ilgametį",
+					"instrumental": "ilgamečiu",
+					"locative": "ilgamečiame",
+					"vocative": "ilgametis"
+				},
+				"masculine.plural": {
+					"nominative": "ilgamečiai",
+					"genitive": "ilgamečių",
+					"dative": "ilgamečiams",
+					"accusative": "ilgamečius",
+					"instrumental": "ilgamečiais",
+					"locative": "ilgamečiuose",
+					"vocative": "ilgamečiai"
+				},
+				"feminine.singular": {
+					"nominative": "ilgametė",
+					"genitive": "ilgametės",
+					"dative": "ilgametei",
+					"accusative": "ilgametę",
+					"instrumental": "ilgamete",
+					"locative": "ilgametėje",
+					"vocative": "ilgametė"
+				},
+				"feminine.plural": {
+					"nominative": "ilgametės",
+					"genitive": "ilgamečių",
+					"dative": "ilgametėms",
+					"accusative": "ilgametes",
+					"instrumental": "ilgametėmis",
+					"locative": "ilgametėse",
+					"vocative": "ilgametės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgametysis",
+					"genitive": "ilgamečiojo",
+					"dative": "ilgamečiajam",
+					"accusative": "ilgametįjį",
+					"instrumental": "ilgamečiuoju",
+					"locative": "ilgamečiajame",
+					"vocative": "ilgametysis"
+				},
+				"masculine.plural": {
+					"nominative": "ilgametieji",
+					"genitive": "ilgamečiųjų",
+					"dative": "ilgametiesiems",
+					"accusative": "ilgamečiuosius",
+					"instrumental": "ilgamečiaisiais",
+					"locative": "ilgamečiuosiuose",
+					"vocative": "ilgametieji"
+				},
+				"feminine.singular": {
+					"nominative": "ilgamečioji",
+					"genitive": "ilgamečiosios",
+					"dative": "ilgamečiajai",
+					"accusative": "ilgamečiąją",
+					"instrumental": "ilgamečiąja",
+					"locative": "ilgamečiojoje",
+					"vocative": "ilgamečioji"
+				},
+				"feminine.plural": {
+					"nominative": "ilgamečiosios",
+					"genitive": "ilgamečiųjų",
+					"dative": "ilgamečiosioms",
+					"accusative": "ilgamečiąsias",
+					"instrumental": "ilgamečiosiomis",
+					"locative": "ilgamečiosiose",
+					"vocative": "ilgamečiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ilgametesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgametesnis",
+					"genitive": "ilgametesnio",
+					"dative": "ilgametesniam",
+					"accusative": "ilgametesnį",
+					"instrumental": "ilgametesniu",
+					"locative": "ilgametesniame",
+					"vocative": "ilgametesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ilgametesni",
+					"genitive": "ilgametesnių",
+					"dative": "ilgametesniems",
+					"accusative": "ilgametesnius",
+					"instrumental": "ilgametesniais",
+					"locative": "ilgametesniuose",
+					"vocative": "ilgametesni"
+				},
+				"feminine.singular": {
+					"nominative": "ilgametesnė",
+					"genitive": "ilgametesnės",
+					"dative": "ilgametesnei",
+					"accusative": "ilgametesnę",
+					"instrumental": "ilgametesne",
+					"locative": "ilgametesnėje",
+					"vocative": "ilgametesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ilgametesnės",
+					"genitive": "ilgametesnių",
+					"dative": "ilgametesnėms",
+					"accusative": "ilgametesnes",
+					"instrumental": "ilgametesnėmis",
+					"locative": "ilgametesnėse",
+					"vocative": "ilgametesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ilgamečiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgamečiausias",
+					"genitive": "ilgamečiausio",
+					"dative": "ilgamečiausiam",
+					"accusative": "ilgamečiausią",
+					"instrumental": "ilgamečiausiu",
+					"locative": "ilgamečiausiame",
+					"vocative": "ilgamečiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ilgamečiausi",
+					"genitive": "ilgamečiausių",
+					"dative": "ilgamečiausiems",
+					"accusative": "ilgamečiausius",
+					"instrumental": "ilgamečiausiais",
+					"locative": "ilgamečiausiuose",
+					"vocative": "ilgamečiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ilgamečiausia",
+					"genitive": "ilgamečiausios",
+					"dative": "ilgamečiausiai",
+					"accusative": "ilgamečiausią",
+					"instrumental": "ilgamečiausia",
+					"locative": "ilgamečiausioje",
+					"vocative": "ilgamečiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ilgamečiausios",
+					"genitive": "ilgamečiausių",
+					"dative": "ilgamečiausioms",
+					"accusative": "ilgamečiausias",
+					"instrumental": "ilgamečiausiomis",
+					"locative": "ilgamečiausiose",
+					"vocative": "ilgamečiausios"
 				}
 			}
 		}

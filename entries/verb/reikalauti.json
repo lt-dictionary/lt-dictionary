@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "reikaláuti",
 	"plain": "reikalauti",
+	"stressedForms": [
+		"reikaláuti"
+	],
+	"plainForms": [
+		"reikalauti",
+		"reikalauju",
+		"reikalavau",
+		"reikalaudavau",
+		"reikalausiu",
+		"reikalaučiau",
+		"reikalauji",
+		"reikalavai",
+		"reikalaudavai",
+		"reikalausi",
+		"reikalautum",
+		"reikalautumei",
+		"reikalauja",
+		"reikalavo",
+		"reikalaudavo",
+		"reikalaus",
+		"reikalautų",
+		"reikalaujame",
+		"reikalaujam",
+		"reikalavome",
+		"reikalavom",
+		"reikalaudavome",
+		"reikalaudavom",
+		"reikalausime",
+		"reikalausim",
+		"reikalautumėme",
+		"reikalautumėm",
+		"reikalautume",
+		"reikalaujate",
+		"reikalaujat",
+		"reikalavote",
+		"reikalavot",
+		"reikalaudavote",
+		"reikalaudavot",
+		"reikalausite",
+		"reikalausit",
+		"reikalautumėte",
+		"reikalautumėt",
+		"reikalauk",
+		"reikalauki",
+		"reikalaukime",
+		"reikalaukim",
+		"reikalaukite",
+		"reikalaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "reikaláuk, reikaláuki",
 					"secondPlural": "reikaláukite, reikaláukit",
 					"firstPlural": "reikaláukime, reikaláukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "reikalauju",
+					"secondSingular": "reikalauji",
+					"thirdSingular": "reikalauja",
+					"firstPlural": "reikalaujame, reikalaujam",
+					"secondPlural": "reikalaujate, reikalaujat",
+					"thirdPlural": "reikalauja"
+				},
+				"past": {
+					"firstSingular": "reikalavau",
+					"secondSingular": "reikalavai",
+					"thirdSingular": "reikalavo",
+					"firstPlural": "reikalavome, reikalavom",
+					"secondPlural": "reikalavote, reikalavot",
+					"thirdPlural": "reikalavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "reikalaudavau",
+					"secondSingular": "reikalaudavai",
+					"thirdSingular": "reikalaudavo",
+					"firstPlural": "reikalaudavome, reikalaudavom",
+					"secondPlural": "reikalaudavote, reikalaudavot",
+					"thirdPlural": "reikalaudavo"
+				},
+				"future": {
+					"firstSingular": "reikalausiu",
+					"secondSingular": "reikalausi",
+					"thirdSingular": "reikalaus",
+					"firstPlural": "reikalausime, reikalausim",
+					"secondPlural": "reikalausite, reikalausit",
+					"thirdPlural": "reikalaus"
+				},
+				"conditional": {
+					"firstSingular": "reikalaučiau",
+					"secondSingular": "reikalautum, reikalautumei",
+					"thirdSingular": "reikalautų",
+					"firstPlural": "reikalautumėme, reikalautumėm, reikalautume",
+					"secondPlural": "reikalautumėte, reikalautumėt",
+					"thirdPlural": "reikalautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "reikalauk, reikalauki",
+					"secondPlural": "reikalaukite, reikalaukit",
+					"firstPlural": "reikalaukime, reikalaukim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "programúoti",
 	"plain": "programuoti",
+	"stressedForms": [
+		"programúoti"
+	],
+	"plainForms": [
+		"programuoti",
+		"programuoju",
+		"programavau",
+		"programuodavau",
+		"programuosiu",
+		"programuočiau",
+		"programuoji",
+		"programavai",
+		"programuodavai",
+		"programuosi",
+		"programuotum",
+		"programuotumei",
+		"programuoja",
+		"programavo",
+		"programuodavo",
+		"programuos",
+		"programuotų",
+		"programuojame",
+		"programuojam",
+		"programavome",
+		"programavom",
+		"programuodavome",
+		"programuodavom",
+		"programuosime",
+		"programuosim",
+		"programuotumėme",
+		"programuotumėm",
+		"programuotume",
+		"programuojate",
+		"programuojat",
+		"programavote",
+		"programavot",
+		"programuodavote",
+		"programuodavot",
+		"programuosite",
+		"programuosit",
+		"programuotumėte",
+		"programuotumėt",
+		"programuok",
+		"programuoki",
+		"programuokime",
+		"programuokim",
+		"programuokite",
+		"programuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "programúok, programúoki",
 					"secondPlural": "programúokite, programúokit",
 					"firstPlural": "programúokime, programúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "programuoju",
+					"secondSingular": "programuoji",
+					"thirdSingular": "programuoja",
+					"firstPlural": "programuojame, programuojam",
+					"secondPlural": "programuojate, programuojat",
+					"thirdPlural": "programuoja"
+				},
+				"past": {
+					"firstSingular": "programavau",
+					"secondSingular": "programavai",
+					"thirdSingular": "programavo",
+					"firstPlural": "programavome, programavom",
+					"secondPlural": "programavote, programavot",
+					"thirdPlural": "programavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "programuodavau",
+					"secondSingular": "programuodavai",
+					"thirdSingular": "programuodavo",
+					"firstPlural": "programuodavome, programuodavom",
+					"secondPlural": "programuodavote, programuodavot",
+					"thirdPlural": "programuodavo"
+				},
+				"future": {
+					"firstSingular": "programuosiu",
+					"secondSingular": "programuosi",
+					"thirdSingular": "programuos",
+					"firstPlural": "programuosime, programuosim",
+					"secondPlural": "programuosite, programuosit",
+					"thirdPlural": "programuos"
+				},
+				"conditional": {
+					"firstSingular": "programuočiau",
+					"secondSingular": "programuotum, programuotumei",
+					"thirdSingular": "programuotų",
+					"firstPlural": "programuotumėme, programuotumėm, programuotume",
+					"secondPlural": "programuotumėte, programuotumėt",
+					"thirdPlural": "programuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "programuok, programuoki",
+					"secondPlural": "programuokite, programuokit",
+					"firstPlural": "programuokime, programuokim"
 				}
 			}
 		}

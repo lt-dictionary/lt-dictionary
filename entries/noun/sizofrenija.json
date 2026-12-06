@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šizofrènija",
 	"plain": "šizofrenija",
+	"stressedForms": [
+		"šizofrènija"
+	],
+	"plainForms": [
+		"šizofrenija",
+		"šizofrenijos",
+		"šizofrenijų",
+		"šizofrenijai",
+		"šizofrenijoms",
+		"šizofreniją",
+		"šizofrenijas",
+		"šizofrenijomis",
+		"šizofrenijoje",
+		"šizofrenijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šizofrènijomis",
 					"locative": "šizofrènijose",
 					"vocative": "šizofrènijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šizofrenija",
+					"genitive": "šizofrenijos",
+					"dative": "šizofrenijai",
+					"accusative": "šizofreniją",
+					"instrumental": "šizofrenija",
+					"locative": "šizofrenijoje",
+					"vocative": "šizofrenija"
+				},
+				"plural": {
+					"nominative": "šizofrenijos",
+					"genitive": "šizofrenijų",
+					"dative": "šizofrenijoms",
+					"accusative": "šizofrenijas",
+					"instrumental": "šizofrenijomis",
+					"locative": "šizofrenijose",
+					"vocative": "šizofrenijos"
 				}
 			}
 		}

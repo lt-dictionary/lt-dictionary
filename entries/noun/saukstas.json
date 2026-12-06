@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šáukštas",
 	"plain": "šaukštas",
+	"stressedForms": [
+		"šáukštas"
+	],
+	"plainForms": [
+		"šaukštas",
+		"šaukštai",
+		"šaukšto",
+		"šaukštų",
+		"šaukštui",
+		"šaukštams",
+		"šaukštą",
+		"šaukštus",
+		"šaukštu",
+		"šaukštais",
+		"šaukšte",
+		"šaukštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šáukštais",
 					"locative": "šáukštuose",
 					"vocative": "šáukštai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šaukštas",
+					"genitive": "šaukšto",
+					"dative": "šaukštui",
+					"accusative": "šaukštą",
+					"instrumental": "šaukštu",
+					"locative": "šaukšte",
+					"vocative": "šaukšte"
+				},
+				"plural": {
+					"nominative": "šaukštai",
+					"genitive": "šaukštų",
+					"dative": "šaukštams",
+					"accusative": "šaukštus",
+					"instrumental": "šaukštais",
+					"locative": "šaukštuose",
+					"vocative": "šaukštai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "padarýti",
 	"plain": "padaryti",
+	"stressedForms": [
+		"padarýti"
+	],
+	"plainForms": [
+		"padaryti",
+		"padarau",
+		"padariau",
+		"padarydavau",
+		"padarysiu",
+		"padaryčiau",
+		"padarai",
+		"padarei",
+		"padarydavai",
+		"padarysi",
+		"padarytum",
+		"padarytumei",
+		"padaro",
+		"padarė",
+		"padarydavo",
+		"padarys",
+		"padarytų",
+		"padarome",
+		"padarom",
+		"padarėme",
+		"padarėm",
+		"padarydavome",
+		"padarydavom",
+		"padarysime",
+		"padarysim",
+		"padarytumėme",
+		"padarytumėm",
+		"padarytume",
+		"padarote",
+		"padarot",
+		"padarėte",
+		"padarėt",
+		"padarydavote",
+		"padarydavot",
+		"padarysite",
+		"padarysit",
+		"padarytumėte",
+		"padarytumėt",
+		"padaryk",
+		"padaryki",
+		"padarykime",
+		"padarykim",
+		"padarykite",
+		"padarykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "padarýk, padarýki",
 					"secondPlural": "padarýkite, padarýkit",
 					"firstPlural": "padarýkime, padarýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "padarau",
+					"secondSingular": "padarai",
+					"thirdSingular": "padaro",
+					"firstPlural": "padarome, padarom",
+					"secondPlural": "padarote, padarot",
+					"thirdPlural": "padaro"
+				},
+				"past": {
+					"firstSingular": "padariau",
+					"secondSingular": "padarei",
+					"thirdSingular": "padarė",
+					"firstPlural": "padarėme, padarėm",
+					"secondPlural": "padarėte, padarėt",
+					"thirdPlural": "padarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "padarydavau",
+					"secondSingular": "padarydavai",
+					"thirdSingular": "padarydavo",
+					"firstPlural": "padarydavome, padarydavom",
+					"secondPlural": "padarydavote, padarydavot",
+					"thirdPlural": "padarydavo"
+				},
+				"future": {
+					"firstSingular": "padarysiu",
+					"secondSingular": "padarysi",
+					"thirdSingular": "padarys",
+					"firstPlural": "padarysime, padarysim",
+					"secondPlural": "padarysite, padarysit",
+					"thirdPlural": "padarys"
+				},
+				"conditional": {
+					"firstSingular": "padaryčiau",
+					"secondSingular": "padarytum, padarytumei",
+					"thirdSingular": "padarytų",
+					"firstPlural": "padarytumėme, padarytumėm, padarytume",
+					"secondPlural": "padarytumėte, padarytumėt",
+					"thirdPlural": "padarytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "padaryk, padaryki",
+					"secondPlural": "padarykite, padarykit",
+					"firstPlural": "padarykime, padarykim"
 				}
 			}
 		}

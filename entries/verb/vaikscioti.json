@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vaikščióti",
 	"plain": "vaikščioti",
+	"stressedForms": [
+		"vaikščióti"
+	],
+	"plainForms": [
+		"vaikščioti",
+		"vaikščioju",
+		"vaikščiojau",
+		"vaikščiodavau",
+		"vaikščiosiu",
+		"vaikščiočiau",
+		"vaikščioji",
+		"vaikščiojai",
+		"vaikščiodavai",
+		"vaikščiosi",
+		"vaikščiotum",
+		"vaikščiotumei",
+		"vaikščioja",
+		"vaikščiojo",
+		"vaikščiodavo",
+		"vaikščios",
+		"vaikščiotų",
+		"vaikščiojame",
+		"vaikščiojam",
+		"vaikščiojome",
+		"vaikščiojom",
+		"vaikščiodavome",
+		"vaikščiodavom",
+		"vaikščiosime",
+		"vaikščiosim",
+		"vaikščiotumėme",
+		"vaikščiotumėm",
+		"vaikščiotume",
+		"vaikščiojate",
+		"vaikščiojat",
+		"vaikščiojote",
+		"vaikščiojot",
+		"vaikščiodavote",
+		"vaikščiodavot",
+		"vaikščiosite",
+		"vaikščiosit",
+		"vaikščiotumėte",
+		"vaikščiotumėt",
+		"vaikščiok",
+		"vaikščioki",
+		"vaikščiokime",
+		"vaikščiokim",
+		"vaikščiokite",
+		"vaikščiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vaikščiók, vaikščióki",
 					"secondPlural": "vaikščiókite, vaikščiókit",
 					"firstPlural": "vaikščiókime, vaikščiókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vaikščioju",
+					"secondSingular": "vaikščioji",
+					"thirdSingular": "vaikščioja",
+					"firstPlural": "vaikščiojame, vaikščiojam",
+					"secondPlural": "vaikščiojate, vaikščiojat",
+					"thirdPlural": "vaikščioja"
+				},
+				"past": {
+					"firstSingular": "vaikščiojau",
+					"secondSingular": "vaikščiojai",
+					"thirdSingular": "vaikščiojo",
+					"firstPlural": "vaikščiojome, vaikščiojom",
+					"secondPlural": "vaikščiojote, vaikščiojot",
+					"thirdPlural": "vaikščiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vaikščiodavau",
+					"secondSingular": "vaikščiodavai",
+					"thirdSingular": "vaikščiodavo",
+					"firstPlural": "vaikščiodavome, vaikščiodavom",
+					"secondPlural": "vaikščiodavote, vaikščiodavot",
+					"thirdPlural": "vaikščiodavo"
+				},
+				"future": {
+					"firstSingular": "vaikščiosiu",
+					"secondSingular": "vaikščiosi",
+					"thirdSingular": "vaikščios",
+					"firstPlural": "vaikščiosime, vaikščiosim",
+					"secondPlural": "vaikščiosite, vaikščiosit",
+					"thirdPlural": "vaikščios"
+				},
+				"conditional": {
+					"firstSingular": "vaikščiočiau",
+					"secondSingular": "vaikščiotum, vaikščiotumei",
+					"thirdSingular": "vaikščiotų",
+					"firstPlural": "vaikščiotumėme, vaikščiotumėm, vaikščiotume",
+					"secondPlural": "vaikščiotumėte, vaikščiotumėt",
+					"thirdPlural": "vaikščiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vaikščiok, vaikščioki",
+					"secondPlural": "vaikščiokite, vaikščiokit",
+					"firstPlural": "vaikščiokime, vaikščiokim"
 				}
 			}
 		}

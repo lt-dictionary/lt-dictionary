@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "véidas",
 	"plain": "veidas",
+	"stressedForms": [
+		"véidas"
+	],
+	"plainForms": [
+		"veidas",
+		"veidai",
+		"veido",
+		"veidų",
+		"veidui",
+		"veidams",
+		"veidą",
+		"veidus",
+		"veidu",
+		"veidais",
+		"veide",
+		"veiduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veidaĩs",
 					"locative": "veiduosè",
 					"vocative": "veidaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veidas",
+					"genitive": "veido",
+					"dative": "veidui",
+					"accusative": "veidą",
+					"instrumental": "veidu",
+					"locative": "veide",
+					"vocative": "veide"
+				},
+				"plural": {
+					"nominative": "veidai",
+					"genitive": "veidų",
+					"dative": "veidams",
+					"accusative": "veidus",
+					"instrumental": "veidais",
+					"locative": "veiduose",
+					"vocative": "veidai"
 				}
 			}
 		}

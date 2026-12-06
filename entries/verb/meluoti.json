@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "melúoti",
 	"plain": "meluoti",
+	"stressedForms": [
+		"melúoti"
+	],
+	"plainForms": [
+		"meluoti",
+		"meluoju",
+		"melavau",
+		"meluodavau",
+		"meluosiu",
+		"meluočiau",
+		"meluoji",
+		"melavai",
+		"meluodavai",
+		"meluosi",
+		"meluotum",
+		"meluotumei",
+		"meluoja",
+		"melavo",
+		"meluodavo",
+		"meluos",
+		"meluotų",
+		"meluojame",
+		"meluojam",
+		"melavome",
+		"melavom",
+		"meluodavome",
+		"meluodavom",
+		"meluosime",
+		"meluosim",
+		"meluotumėme",
+		"meluotumėm",
+		"meluotume",
+		"meluojate",
+		"meluojat",
+		"melavote",
+		"melavot",
+		"meluodavote",
+		"meluodavot",
+		"meluosite",
+		"meluosit",
+		"meluotumėte",
+		"meluotumėt",
+		"meluok",
+		"meluoki",
+		"meluokime",
+		"meluokim",
+		"meluokite",
+		"meluokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "melúok, melúoki",
 					"secondPlural": "melúokite, melúokit",
 					"firstPlural": "melúokime, melúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "meluoju",
+					"secondSingular": "meluoji",
+					"thirdSingular": "meluoja",
+					"firstPlural": "meluojame, meluojam",
+					"secondPlural": "meluojate, meluojat",
+					"thirdPlural": "meluoja"
+				},
+				"past": {
+					"firstSingular": "melavau",
+					"secondSingular": "melavai",
+					"thirdSingular": "melavo",
+					"firstPlural": "melavome, melavom",
+					"secondPlural": "melavote, melavot",
+					"thirdPlural": "melavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "meluodavau",
+					"secondSingular": "meluodavai",
+					"thirdSingular": "meluodavo",
+					"firstPlural": "meluodavome, meluodavom",
+					"secondPlural": "meluodavote, meluodavot",
+					"thirdPlural": "meluodavo"
+				},
+				"future": {
+					"firstSingular": "meluosiu",
+					"secondSingular": "meluosi",
+					"thirdSingular": "meluos",
+					"firstPlural": "meluosime, meluosim",
+					"secondPlural": "meluosite, meluosit",
+					"thirdPlural": "meluos"
+				},
+				"conditional": {
+					"firstSingular": "meluočiau",
+					"secondSingular": "meluotum, meluotumei",
+					"thirdSingular": "meluotų",
+					"firstPlural": "meluotumėme, meluotumėm, meluotume",
+					"secondPlural": "meluotumėte, meluotumėt",
+					"thirdPlural": "meluotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "meluok, meluoki",
+					"secondPlural": "meluokite, meluokit",
+					"firstPlural": "meluokime, meluokim"
 				}
 			}
 		}

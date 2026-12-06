@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "leñgvas",
 	"plain": "lengvas",
+	"stressedForms": [
+		"leñgvas"
+	],
+	"plainForms": [
+		"lengvas",
+		"lengvi",
+		"lengva",
+		"lengvos",
+		"lengvo",
+		"lengvų",
+		"lengvam",
+		"lengviems",
+		"lengvai",
+		"lengvoms",
+		"lengvą",
+		"lengvus",
+		"lengvu",
+		"lengvais",
+		"lengvomis",
+		"lengvame",
+		"lengvuose",
+		"lengvoje",
+		"lengvose",
+		"lengvasis",
+		"lengvieji",
+		"lengvoji",
+		"lengvosios",
+		"lengvojo",
+		"lengvųjų",
+		"lengvajam",
+		"lengviesiems",
+		"lengvajai",
+		"lengvosioms",
+		"lengvąjį",
+		"lengvuosius",
+		"lengvąją",
+		"lengvąsias",
+		"lengvuoju",
+		"lengvaisiais",
+		"lengvąja",
+		"lengvosiomis",
+		"lengvajame",
+		"lengvuosiuose",
+		"lengvojoje",
+		"lengvosiose",
+		"lengvesnis",
+		"lengvesni",
+		"lengvesnė",
+		"lengvesnės",
+		"lengvesnio",
+		"lengvesnių",
+		"lengvesniam",
+		"lengvesniems",
+		"lengvesnei",
+		"lengvesnėms",
+		"lengvesnį",
+		"lengvesnius",
+		"lengvesnę",
+		"lengvesnes",
+		"lengvesniu",
+		"lengvesniais",
+		"lengvesne",
+		"lengvesnėmis",
+		"lengvesniame",
+		"lengvesniuose",
+		"lengvesnėje",
+		"lengvesnėse",
+		"lengviausias",
+		"lengviausi",
+		"lengviausia",
+		"lengviausios",
+		"lengviausio",
+		"lengviausių",
+		"lengviausiam",
+		"lengviausiems",
+		"lengviausiai",
+		"lengviausioms",
+		"lengviausią",
+		"lengviausius",
+		"lengviausiu",
+		"lengviausiais",
+		"lengviausiomis",
+		"lengviausiame",
+		"lengviausiuose",
+		"lengviausioje",
+		"lengviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "lengviáusiomis",
 					"locative": "lengviáusiose",
 					"vocative": "lengviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lengvas",
+					"genitive": "lengvo",
+					"dative": "lengvam",
+					"accusative": "lengvą",
+					"instrumental": "lengvu",
+					"locative": "lengvame",
+					"vocative": "lengvas"
+				},
+				"masculine.plural": {
+					"nominative": "lengvi",
+					"genitive": "lengvų",
+					"dative": "lengviems",
+					"accusative": "lengvus",
+					"instrumental": "lengvais",
+					"locative": "lengvuose",
+					"vocative": "lengvi"
+				},
+				"feminine.singular": {
+					"nominative": "lengva",
+					"genitive": "lengvos",
+					"dative": "lengvai",
+					"accusative": "lengvą",
+					"instrumental": "lengva",
+					"locative": "lengvoje",
+					"vocative": "lengva"
+				},
+				"feminine.plural": {
+					"nominative": "lengvos",
+					"genitive": "lengvų",
+					"dative": "lengvoms",
+					"accusative": "lengvas",
+					"instrumental": "lengvomis",
+					"locative": "lengvose",
+					"vocative": "lengvos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lengvasis",
+					"genitive": "lengvojo",
+					"dative": "lengvajam",
+					"accusative": "lengvąjį",
+					"instrumental": "lengvuoju",
+					"locative": "lengvajame",
+					"vocative": "lengvasis"
+				},
+				"masculine.plural": {
+					"nominative": "lengvieji",
+					"genitive": "lengvųjų",
+					"dative": "lengviesiems",
+					"accusative": "lengvuosius",
+					"instrumental": "lengvaisiais",
+					"locative": "lengvuosiuose",
+					"vocative": "lengvieji"
+				},
+				"feminine.singular": {
+					"nominative": "lengvoji",
+					"genitive": "lengvosios",
+					"dative": "lengvajai",
+					"accusative": "lengvąją",
+					"instrumental": "lengvąja",
+					"locative": "lengvojoje",
+					"vocative": "lengvoji"
+				},
+				"feminine.plural": {
+					"nominative": "lengvosios",
+					"genitive": "lengvųjų",
+					"dative": "lengvosioms",
+					"accusative": "lengvąsias",
+					"instrumental": "lengvosiomis",
+					"locative": "lengvosiose",
+					"vocative": "lengvosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lengvesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lengvesnis",
+					"genitive": "lengvesnio",
+					"dative": "lengvesniam",
+					"accusative": "lengvesnį",
+					"instrumental": "lengvesniu",
+					"locative": "lengvesniame",
+					"vocative": "lengvesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lengvesni",
+					"genitive": "lengvesnių",
+					"dative": "lengvesniems",
+					"accusative": "lengvesnius",
+					"instrumental": "lengvesniais",
+					"locative": "lengvesniuose",
+					"vocative": "lengvesni"
+				},
+				"feminine.singular": {
+					"nominative": "lengvesnė",
+					"genitive": "lengvesnės",
+					"dative": "lengvesnei",
+					"accusative": "lengvesnę",
+					"instrumental": "lengvesne",
+					"locative": "lengvesnėje",
+					"vocative": "lengvesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lengvesnės",
+					"genitive": "lengvesnių",
+					"dative": "lengvesnėms",
+					"accusative": "lengvesnes",
+					"instrumental": "lengvesnėmis",
+					"locative": "lengvesnėse",
+					"vocative": "lengvesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lengviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lengviausias",
+					"genitive": "lengviausio",
+					"dative": "lengviausiam",
+					"accusative": "lengviausią",
+					"instrumental": "lengviausiu",
+					"locative": "lengviausiame",
+					"vocative": "lengviausias"
+				},
+				"masculine.plural": {
+					"nominative": "lengviausi",
+					"genitive": "lengviausių",
+					"dative": "lengviausiems",
+					"accusative": "lengviausius",
+					"instrumental": "lengviausiais",
+					"locative": "lengviausiuose",
+					"vocative": "lengviausi"
+				},
+				"feminine.singular": {
+					"nominative": "lengviausia",
+					"genitive": "lengviausios",
+					"dative": "lengviausiai",
+					"accusative": "lengviausią",
+					"instrumental": "lengviausia",
+					"locative": "lengviausioje",
+					"vocative": "lengviausia"
+				},
+				"feminine.plural": {
+					"nominative": "lengviausios",
+					"genitive": "lengviausių",
+					"dative": "lengviausioms",
+					"accusative": "lengviausias",
+					"instrumental": "lengviausiomis",
+					"locative": "lengviausiose",
+					"vocative": "lengviausios"
 				}
 			}
 		}

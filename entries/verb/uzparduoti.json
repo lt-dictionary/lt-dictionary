@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užpardúoti",
 	"plain": "užparduoti",
+	"stressedForms": [
+		"užpardúoti"
+	],
+	"plainForms": [
+		"užparduoti",
+		"užparduodu",
+		"užpardaviau",
+		"užparduodavau",
+		"užparduosiu",
+		"užparduočiau",
+		"užparduodi",
+		"užpardavei",
+		"užparduodavai",
+		"užparduosi",
+		"užparduotum",
+		"užparduotumei",
+		"užparduoda",
+		"užpardavė",
+		"užparduodavo",
+		"užparduos",
+		"užparduotų",
+		"užparduodame",
+		"užparduodam",
+		"užpardavėme",
+		"užpardavėm",
+		"užparduodavome",
+		"užparduodavom",
+		"užparduosime",
+		"užparduosim",
+		"užparduotumėme",
+		"užparduotumėm",
+		"užparduotume",
+		"užparduodate",
+		"užparduodat",
+		"užpardavėte",
+		"užpardavėt",
+		"užparduodavote",
+		"užparduodavot",
+		"užparduosite",
+		"užparduosit",
+		"užparduotumėte",
+		"užparduotumėt",
+		"užparduok",
+		"užparduoki",
+		"užparduokime",
+		"užparduokim",
+		"užparduokite",
+		"užparduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užpardúok, užpardúoki",
 					"secondPlural": "užpardúokite, užpardúokit",
 					"firstPlural": "užpardúokime, užpardúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užparduodu",
+					"secondSingular": "užparduodi",
+					"thirdSingular": "užparduoda",
+					"firstPlural": "užparduodame, užparduodam",
+					"secondPlural": "užparduodate, užparduodat",
+					"thirdPlural": "užparduoda"
+				},
+				"past": {
+					"firstSingular": "užpardaviau",
+					"secondSingular": "užpardavei",
+					"thirdSingular": "užpardavė",
+					"firstPlural": "užpardavėme, užpardavėm",
+					"secondPlural": "užpardavėte, užpardavėt",
+					"thirdPlural": "užpardavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užparduodavau",
+					"secondSingular": "užparduodavai",
+					"thirdSingular": "užparduodavo",
+					"firstPlural": "užparduodavome, užparduodavom",
+					"secondPlural": "užparduodavote, užparduodavot",
+					"thirdPlural": "užparduodavo"
+				},
+				"future": {
+					"firstSingular": "užparduosiu",
+					"secondSingular": "užparduosi",
+					"thirdSingular": "užparduos",
+					"firstPlural": "užparduosime, užparduosim",
+					"secondPlural": "užparduosite, užparduosit",
+					"thirdPlural": "užparduos"
+				},
+				"conditional": {
+					"firstSingular": "užparduočiau",
+					"secondSingular": "užparduotum, užparduotumei",
+					"thirdSingular": "užparduotų",
+					"firstPlural": "užparduotumėme, užparduotumėm, užparduotume",
+					"secondPlural": "užparduotumėte, užparduotumėt",
+					"thirdPlural": "užparduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užparduok, užparduoki",
+					"secondPlural": "užparduokite, užparduokit",
+					"firstPlural": "užparduokime, užparduokim"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kraujãgyslė",
 	"plain": "kraujagyslė",
+	"stressedForms": [
+		"kraujãgyslė"
+	],
+	"plainForms": [
+		"kraujagyslė",
+		"kraujagyslės",
+		"kraujagyslių",
+		"kraujagyslei",
+		"kraujagyslėms",
+		"kraujagyslę",
+		"kraujagysles",
+		"kraujagysle",
+		"kraujagyslėmis",
+		"kraujagyslėje",
+		"kraujagyslėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kraujãgyslėmis",
 					"locative": "kraujãgyslėse",
 					"vocative": "kraujãgyslės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kraujagyslė",
+					"genitive": "kraujagyslės",
+					"dative": "kraujagyslei",
+					"accusative": "kraujagyslę",
+					"instrumental": "kraujagysle",
+					"locative": "kraujagyslėje",
+					"vocative": "kraujagysle"
+				},
+				"plural": {
+					"nominative": "kraujagyslės",
+					"genitive": "kraujagyslių",
+					"dative": "kraujagyslėms",
+					"accusative": "kraujagysles",
+					"instrumental": "kraujagyslėmis",
+					"locative": "kraujagyslėse",
+					"vocative": "kraujagyslės"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "grýnas",
 	"plain": "grynas",
+	"stressedForms": [
+		"grýnas"
+	],
+	"plainForms": [
+		"grynas",
+		"gryni",
+		"gryna",
+		"grynos",
+		"gryno",
+		"grynų",
+		"grynam",
+		"gryniems",
+		"grynai",
+		"grynoms",
+		"gryną",
+		"grynus",
+		"grynu",
+		"grynais",
+		"grynomis",
+		"gryname",
+		"grynuose",
+		"grynoje",
+		"grynose",
+		"grynasis",
+		"grynieji",
+		"grynoji",
+		"grynosios",
+		"grynojo",
+		"grynųjų",
+		"grynajam",
+		"gryniesiems",
+		"grynajai",
+		"grynosioms",
+		"grynąjį",
+		"grynuosius",
+		"grynąją",
+		"grynąsias",
+		"grynuoju",
+		"grynaisiais",
+		"grynąja",
+		"grynosiomis",
+		"grynajame",
+		"grynuosiuose",
+		"grynojoje",
+		"grynosiose",
+		"grynesnis",
+		"grynesni",
+		"grynesnė",
+		"grynesnės",
+		"grynesnio",
+		"grynesnių",
+		"grynesniam",
+		"grynesniems",
+		"grynesnei",
+		"grynesnėms",
+		"grynesnį",
+		"grynesnius",
+		"grynesnę",
+		"grynesnes",
+		"grynesniu",
+		"grynesniais",
+		"grynesne",
+		"grynesnėmis",
+		"grynesniame",
+		"grynesniuose",
+		"grynesnėje",
+		"grynesnėse",
+		"gryniausias",
+		"gryniausi",
+		"gryniausia",
+		"gryniausios",
+		"gryniausio",
+		"gryniausių",
+		"gryniausiam",
+		"gryniausiems",
+		"gryniausiai",
+		"gryniausioms",
+		"gryniausią",
+		"gryniausius",
+		"gryniausiu",
+		"gryniausiais",
+		"gryniausiomis",
+		"gryniausiame",
+		"gryniausiuose",
+		"gryniausioje",
+		"gryniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "gryniáusiomis",
 					"locative": "gryniáusiose",
 					"vocative": "gryniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "grynas",
+					"genitive": "gryno",
+					"dative": "grynam",
+					"accusative": "gryną",
+					"instrumental": "grynu",
+					"locative": "gryname",
+					"vocative": "grynas"
+				},
+				"masculine.plural": {
+					"nominative": "gryni",
+					"genitive": "grynų",
+					"dative": "gryniems",
+					"accusative": "grynus",
+					"instrumental": "grynais",
+					"locative": "grynuose",
+					"vocative": "gryni"
+				},
+				"feminine.singular": {
+					"nominative": "gryna",
+					"genitive": "grynos",
+					"dative": "grynai",
+					"accusative": "gryną",
+					"instrumental": "gryna",
+					"locative": "grynoje",
+					"vocative": "gryna"
+				},
+				"feminine.plural": {
+					"nominative": "grynos",
+					"genitive": "grynų",
+					"dative": "grynoms",
+					"accusative": "grynas",
+					"instrumental": "grynomis",
+					"locative": "grynose",
+					"vocative": "grynos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "grynasis",
+					"genitive": "grynojo",
+					"dative": "grynajam",
+					"accusative": "grynąjį",
+					"instrumental": "grynuoju",
+					"locative": "grynajame",
+					"vocative": "grynasis"
+				},
+				"masculine.plural": {
+					"nominative": "grynieji",
+					"genitive": "grynųjų",
+					"dative": "gryniesiems",
+					"accusative": "grynuosius",
+					"instrumental": "grynaisiais",
+					"locative": "grynuosiuose",
+					"vocative": "grynieji"
+				},
+				"feminine.singular": {
+					"nominative": "grynoji",
+					"genitive": "grynosios",
+					"dative": "grynajai",
+					"accusative": "grynąją",
+					"instrumental": "grynąja",
+					"locative": "grynojoje",
+					"vocative": "grynoji"
+				},
+				"feminine.plural": {
+					"nominative": "grynosios",
+					"genitive": "grynųjų",
+					"dative": "grynosioms",
+					"accusative": "grynąsias",
+					"instrumental": "grynosiomis",
+					"locative": "grynosiose",
+					"vocative": "grynosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "grynesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "grynesnis",
+					"genitive": "grynesnio",
+					"dative": "grynesniam",
+					"accusative": "grynesnį",
+					"instrumental": "grynesniu",
+					"locative": "grynesniame",
+					"vocative": "grynesnis"
+				},
+				"masculine.plural": {
+					"nominative": "grynesni",
+					"genitive": "grynesnių",
+					"dative": "grynesniems",
+					"accusative": "grynesnius",
+					"instrumental": "grynesniais",
+					"locative": "grynesniuose",
+					"vocative": "grynesni"
+				},
+				"feminine.singular": {
+					"nominative": "grynesnė",
+					"genitive": "grynesnės",
+					"dative": "grynesnei",
+					"accusative": "grynesnę",
+					"instrumental": "grynesne",
+					"locative": "grynesnėje",
+					"vocative": "grynesnė"
+				},
+				"feminine.plural": {
+					"nominative": "grynesnės",
+					"genitive": "grynesnių",
+					"dative": "grynesnėms",
+					"accusative": "grynesnes",
+					"instrumental": "grynesnėmis",
+					"locative": "grynesnėse",
+					"vocative": "grynesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "gryniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gryniausias",
+					"genitive": "gryniausio",
+					"dative": "gryniausiam",
+					"accusative": "gryniausią",
+					"instrumental": "gryniausiu",
+					"locative": "gryniausiame",
+					"vocative": "gryniausias"
+				},
+				"masculine.plural": {
+					"nominative": "gryniausi",
+					"genitive": "gryniausių",
+					"dative": "gryniausiems",
+					"accusative": "gryniausius",
+					"instrumental": "gryniausiais",
+					"locative": "gryniausiuose",
+					"vocative": "gryniausi"
+				},
+				"feminine.singular": {
+					"nominative": "gryniausia",
+					"genitive": "gryniausios",
+					"dative": "gryniausiai",
+					"accusative": "gryniausią",
+					"instrumental": "gryniausia",
+					"locative": "gryniausioje",
+					"vocative": "gryniausia"
+				},
+				"feminine.plural": {
+					"nominative": "gryniausios",
+					"genitive": "gryniausių",
+					"dative": "gryniausioms",
+					"accusative": "gryniausias",
+					"instrumental": "gryniausiomis",
+					"locative": "gryniausiose",
+					"vocative": "gryniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "romãnas",
 	"plain": "romanas",
+	"stressedForms": [
+		"romãnas"
+	],
+	"plainForms": [
+		"romanas",
+		"romanai",
+		"romano",
+		"romanų",
+		"romanui",
+		"romanams",
+		"romaną",
+		"romanus",
+		"romanu",
+		"romanais",
+		"romane",
+		"romanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "romãnais",
 					"locative": "romãnuose",
 					"vocative": "romãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "romanas",
+					"genitive": "romano",
+					"dative": "romanui",
+					"accusative": "romaną",
+					"instrumental": "romanu",
+					"locative": "romane",
+					"vocative": "romane"
+				},
+				"plural": {
+					"nominative": "romanai",
+					"genitive": "romanų",
+					"dative": "romanams",
+					"accusative": "romanus",
+					"instrumental": "romanais",
+					"locative": "romanuose",
+					"vocative": "romanai"
 				}
 			}
 		}

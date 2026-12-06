@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "procèsorius",
 	"plain": "procesorius",
+	"stressedForms": [
+		"procèsorius"
+	],
+	"plainForms": [
+		"procesorius",
+		"procesoriai",
+		"procesoriaus",
+		"procesorių",
+		"procesoriui",
+		"procesoriams",
+		"procesoriumi",
+		"procesoriais",
+		"procesoriuje",
+		"procesoriuose",
+		"procesoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "procèsoriais",
 					"locative": "procèsoriuose",
 					"vocative": "procèsoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "procesorius",
+					"genitive": "procesoriaus",
+					"dative": "procesoriui",
+					"accusative": "procesorių",
+					"instrumental": "procesoriumi",
+					"locative": "procesoriuje",
+					"vocative": "procesoriau"
+				},
+				"plural": {
+					"nominative": "procesoriai",
+					"genitive": "procesorių",
+					"dative": "procesoriams",
+					"accusative": "procesorius",
+					"instrumental": "procesoriais",
+					"locative": "procesoriuose",
+					"vocative": "procesoriai"
 				}
 			}
 		}

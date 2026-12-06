@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baptìstas",
 	"plain": "baptistas",
+	"stressedForms": [
+		"baptìstas"
+	],
+	"plainForms": [
+		"baptistas",
+		"baptistai",
+		"baptisto",
+		"baptistų",
+		"baptistui",
+		"baptistams",
+		"baptistą",
+		"baptistus",
+		"baptistu",
+		"baptistais",
+		"baptiste",
+		"baptistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baptìstais",
 					"locative": "baptìstuose",
 					"vocative": "baptìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baptistas",
+					"genitive": "baptisto",
+					"dative": "baptistui",
+					"accusative": "baptistą",
+					"instrumental": "baptistu",
+					"locative": "baptiste",
+					"vocative": "baptiste"
+				},
+				"plural": {
+					"nominative": "baptistai",
+					"genitive": "baptistų",
+					"dative": "baptistams",
+					"accusative": "baptistus",
+					"instrumental": "baptistais",
+					"locative": "baptistuose",
+					"vocative": "baptistai"
 				}
 			}
 		}

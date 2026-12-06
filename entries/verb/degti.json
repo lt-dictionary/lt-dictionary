@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dègti",
 	"plain": "degti",
+	"stressedForms": [
+		"dègti"
+	],
+	"plainForms": [
+		"degti",
+		"degu",
+		"degiau",
+		"degdavau",
+		"degsiu",
+		"degčiau",
+		"degi",
+		"degei",
+		"degdavai",
+		"degsi",
+		"degtum",
+		"degtumei",
+		"dega",
+		"degė",
+		"degdavo",
+		"degs",
+		"degtų",
+		"degame",
+		"degam",
+		"degėme",
+		"degėm",
+		"degdavome",
+		"degdavom",
+		"degsime",
+		"degsim",
+		"degtumėme",
+		"degtumėm",
+		"degtume",
+		"degate",
+		"degat",
+		"degėte",
+		"degėt",
+		"degdavote",
+		"degdavot",
+		"degsite",
+		"degsit",
+		"degtumėte",
+		"degtumėt",
+		"dek",
+		"deki",
+		"dekime",
+		"dekim",
+		"dekite",
+		"dekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dèk, dèki",
 					"secondPlural": "dèkite, dèkit",
 					"firstPlural": "dèkime, dèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "degu",
+					"secondSingular": "degi",
+					"thirdSingular": "dega",
+					"firstPlural": "degame, degam",
+					"secondPlural": "degate, degat",
+					"thirdPlural": "dega"
+				},
+				"past": {
+					"firstSingular": "degiau",
+					"secondSingular": "degei",
+					"thirdSingular": "degė",
+					"firstPlural": "degėme, degėm",
+					"secondPlural": "degėte, degėt",
+					"thirdPlural": "degė"
+				},
+				"pastFrequent": {
+					"firstSingular": "degdavau",
+					"secondSingular": "degdavai",
+					"thirdSingular": "degdavo",
+					"firstPlural": "degdavome, degdavom",
+					"secondPlural": "degdavote, degdavot",
+					"thirdPlural": "degdavo"
+				},
+				"future": {
+					"firstSingular": "degsiu",
+					"secondSingular": "degsi",
+					"thirdSingular": "degs",
+					"firstPlural": "degsime, degsim",
+					"secondPlural": "degsite, degsit",
+					"thirdPlural": "degs"
+				},
+				"conditional": {
+					"firstSingular": "degčiau",
+					"secondSingular": "degtum, degtumei",
+					"thirdSingular": "degtų",
+					"firstPlural": "degtumėme, degtumėm, degtume",
+					"secondPlural": "degtumėte, degtumėt",
+					"thirdPlural": "degtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dek, deki",
+					"secondPlural": "dekite, dekit",
+					"firstPlural": "dekime, dekim"
 				}
 			}
 		}

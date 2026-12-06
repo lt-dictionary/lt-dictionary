@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tìkrinti",
 	"plain": "tikrinti",
+	"stressedForms": [
+		"tìkrinti"
+	],
+	"plainForms": [
+		"tikrinti",
+		"tikrinu",
+		"tikrinau",
+		"tikrindavau",
+		"tikrinsiu",
+		"tikrinčiau",
+		"tikrini",
+		"tikrinai",
+		"tikrindavai",
+		"tikrinsi",
+		"tikrintum",
+		"tikrintumei",
+		"tikrina",
+		"tikrino",
+		"tikrindavo",
+		"tikrins",
+		"tikrintų",
+		"tikriname",
+		"tikrinam",
+		"tikrinome",
+		"tikrinom",
+		"tikrindavome",
+		"tikrindavom",
+		"tikrinsime",
+		"tikrinsim",
+		"tikrintumėme",
+		"tikrintumėm",
+		"tikrintume",
+		"tikrinate",
+		"tikrinat",
+		"tikrinote",
+		"tikrinot",
+		"tikrindavote",
+		"tikrindavot",
+		"tikrinsite",
+		"tikrinsit",
+		"tikrintumėte",
+		"tikrintumėt",
+		"tikrink",
+		"tikrinki",
+		"tikrinkime",
+		"tikrinkim",
+		"tikrinkite",
+		"tikrinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tìkrink, tìkrinki",
 					"secondPlural": "tìkrinkite, tìkrinkit",
 					"firstPlural": "tìkrinkime, tìkrinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tikrinu",
+					"secondSingular": "tikrini",
+					"thirdSingular": "tikrina",
+					"firstPlural": "tikriname, tikrinam",
+					"secondPlural": "tikrinate, tikrinat",
+					"thirdPlural": "tikrina"
+				},
+				"past": {
+					"firstSingular": "tikrinau",
+					"secondSingular": "tikrinai",
+					"thirdSingular": "tikrino",
+					"firstPlural": "tikrinome, tikrinom",
+					"secondPlural": "tikrinote, tikrinot",
+					"thirdPlural": "tikrino"
+				},
+				"pastFrequent": {
+					"firstSingular": "tikrindavau",
+					"secondSingular": "tikrindavai",
+					"thirdSingular": "tikrindavo",
+					"firstPlural": "tikrindavome, tikrindavom",
+					"secondPlural": "tikrindavote, tikrindavot",
+					"thirdPlural": "tikrindavo"
+				},
+				"future": {
+					"firstSingular": "tikrinsiu",
+					"secondSingular": "tikrinsi",
+					"thirdSingular": "tikrins",
+					"firstPlural": "tikrinsime, tikrinsim",
+					"secondPlural": "tikrinsite, tikrinsit",
+					"thirdPlural": "tikrins"
+				},
+				"conditional": {
+					"firstSingular": "tikrinčiau",
+					"secondSingular": "tikrintum, tikrintumei",
+					"thirdSingular": "tikrintų",
+					"firstPlural": "tikrintumėme, tikrintumėm, tikrintume",
+					"secondPlural": "tikrintumėte, tikrintumėt",
+					"thirdPlural": "tikrintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tikrink, tikrinki",
+					"secondPlural": "tikrinkite, tikrinkit",
+					"firstPlural": "tikrinkime, tikrinkim"
 				}
 			}
 		}

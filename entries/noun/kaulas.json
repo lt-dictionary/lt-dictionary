@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "káulas",
 	"plain": "kaulas",
+	"stressedForms": [
+		"káulas"
+	],
+	"plainForms": [
+		"kaulas",
+		"kaulai",
+		"kaulo",
+		"kaulų",
+		"kaului",
+		"kaulams",
+		"kaulą",
+		"kaulus",
+		"kaulu",
+		"kaulais",
+		"kaule",
+		"kauluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaulaĩs",
 					"locative": "kauluosè",
 					"vocative": "kaulaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaulas",
+					"genitive": "kaulo",
+					"dative": "kaului",
+					"accusative": "kaulą",
+					"instrumental": "kaulu",
+					"locative": "kaule",
+					"vocative": "kaule"
+				},
+				"plural": {
+					"nominative": "kaulai",
+					"genitive": "kaulų",
+					"dative": "kaulams",
+					"accusative": "kaulus",
+					"instrumental": "kaulais",
+					"locative": "kauluose",
+					"vocative": "kaulai"
 				}
 			}
 		}

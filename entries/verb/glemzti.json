@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "glem̃žti",
 	"plain": "glemžti",
+	"stressedForms": [
+		"glem̃žti"
+	],
+	"plainForms": [
+		"glemžti",
+		"glemžiu",
+		"glemžiau",
+		"glemždavau",
+		"glemšiu",
+		"glemžčiau",
+		"glemži",
+		"glemžei",
+		"glemždavai",
+		"glemši",
+		"glemžtum",
+		"glemžtumei",
+		"glemžia",
+		"glemžė",
+		"glemždavo",
+		"glemš",
+		"glemžtų",
+		"glemžiame",
+		"glemžiam",
+		"glemžėme",
+		"glemžėm",
+		"glemždavome",
+		"glemždavom",
+		"glemšime",
+		"glemšim",
+		"glemžtumėme",
+		"glemžtumėm",
+		"glemžtume",
+		"glemžiate",
+		"glemžiat",
+		"glemžėte",
+		"glemžėt",
+		"glemždavote",
+		"glemždavot",
+		"glemšite",
+		"glemšit",
+		"glemžtumėte",
+		"glemžtumėt",
+		"glemžk",
+		"glemžki",
+		"glemžkime",
+		"glemžkim",
+		"glemžkite",
+		"glemžkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "glem̃žk, glem̃žki",
 					"secondPlural": "glem̃žkite, glem̃žkit",
 					"firstPlural": "glem̃žkime, glem̃žkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "glemžiu",
+					"secondSingular": "glemži",
+					"thirdSingular": "glemžia",
+					"firstPlural": "glemžiame, glemžiam",
+					"secondPlural": "glemžiate, glemžiat",
+					"thirdPlural": "glemžia"
+				},
+				"past": {
+					"firstSingular": "glemžiau",
+					"secondSingular": "glemžei",
+					"thirdSingular": "glemžė",
+					"firstPlural": "glemžėme, glemžėm",
+					"secondPlural": "glemžėte, glemžėt",
+					"thirdPlural": "glemžė"
+				},
+				"pastFrequent": {
+					"firstSingular": "glemždavau",
+					"secondSingular": "glemždavai",
+					"thirdSingular": "glemždavo",
+					"firstPlural": "glemždavome, glemždavom",
+					"secondPlural": "glemždavote, glemždavot",
+					"thirdPlural": "glemždavo"
+				},
+				"future": {
+					"firstSingular": "glemšiu",
+					"secondSingular": "glemši",
+					"thirdSingular": "glemš",
+					"firstPlural": "glemšime, glemšim",
+					"secondPlural": "glemšite, glemšit",
+					"thirdPlural": "glemš"
+				},
+				"conditional": {
+					"firstSingular": "glemžčiau",
+					"secondSingular": "glemžtum, glemžtumei",
+					"thirdSingular": "glemžtų",
+					"firstPlural": "glemžtumėme, glemžtumėm, glemžtume",
+					"secondPlural": "glemžtumėte, glemžtumėt",
+					"thirdPlural": "glemžtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "glemžk, glemžki",
+					"secondPlural": "glemžkite, glemžkit",
+					"firstPlural": "glemžkime, glemžkim"
 				}
 			}
 		}

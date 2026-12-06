@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "baisùs",
 	"plain": "baisus",
+	"stressedForms": [
+		"baisùs"
+	],
+	"plainForms": [
+		"baisus",
+		"baisūs",
+		"baisi",
+		"baisios",
+		"baisaus",
+		"baisių",
+		"baisiam",
+		"baisiems",
+		"baisiai",
+		"baisioms",
+		"baisų",
+		"baisius",
+		"baisią",
+		"baisias",
+		"baisiu",
+		"baisiais",
+		"baisia",
+		"baisiomis",
+		"baisiame",
+		"baisiuose",
+		"baisioje",
+		"baisiose",
+		"baisusis",
+		"baisieji",
+		"baisioji",
+		"baisiosios",
+		"baisiojo",
+		"baisiųjų",
+		"baisiajam",
+		"baisiesiems",
+		"baisiajai",
+		"baisiosioms",
+		"baisųjį",
+		"baisiuosius",
+		"baisiąją",
+		"baisiąsias",
+		"baisiuoju",
+		"baisiaisiais",
+		"baisiąja",
+		"baisiosiomis",
+		"baisiajame",
+		"baisiuosiuose",
+		"baisiojoje",
+		"baisiosiose",
+		"baisesnis",
+		"baisesni",
+		"baisesnė",
+		"baisesnės",
+		"baisesnio",
+		"baisesnių",
+		"baisesniam",
+		"baisesniems",
+		"baisesnei",
+		"baisesnėms",
+		"baisesnį",
+		"baisesnius",
+		"baisesnę",
+		"baisesnes",
+		"baisesniu",
+		"baisesniais",
+		"baisesne",
+		"baisesnėmis",
+		"baisesniame",
+		"baisesniuose",
+		"baisesnėje",
+		"baisesnėse",
+		"baisiausias",
+		"baisiausi",
+		"baisiausia",
+		"baisiausios",
+		"baisiausio",
+		"baisiausių",
+		"baisiausiam",
+		"baisiausiems",
+		"baisiausiai",
+		"baisiausioms",
+		"baisiausią",
+		"baisiausius",
+		"baisiausiu",
+		"baisiausiais",
+		"baisiausiomis",
+		"baisiausiame",
+		"baisiausiuose",
+		"baisiausioje",
+		"baisiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "baisiáusiomis",
 					"locative": "baisiáusiose",
 					"vocative": "baisiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baisus",
+					"genitive": "baisaus",
+					"dative": "baisiam",
+					"accusative": "baisų",
+					"instrumental": "baisiu",
+					"locative": "baisiame",
+					"vocative": "baisus"
+				},
+				"masculine.plural": {
+					"nominative": "baisūs",
+					"genitive": "baisių",
+					"dative": "baisiems",
+					"accusative": "baisius",
+					"instrumental": "baisiais",
+					"locative": "baisiuose",
+					"vocative": "baisūs"
+				},
+				"feminine.singular": {
+					"nominative": "baisi",
+					"genitive": "baisios",
+					"dative": "baisiai",
+					"accusative": "baisią",
+					"instrumental": "baisia",
+					"locative": "baisioje",
+					"vocative": "baisi"
+				},
+				"feminine.plural": {
+					"nominative": "baisios",
+					"genitive": "baisių",
+					"dative": "baisioms",
+					"accusative": "baisias",
+					"instrumental": "baisiomis",
+					"locative": "baisiose",
+					"vocative": "baisios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baisusis",
+					"genitive": "baisiojo",
+					"dative": "baisiajam",
+					"accusative": "baisųjį",
+					"instrumental": "baisiuoju",
+					"locative": "baisiajame",
+					"vocative": "baisusis"
+				},
+				"masculine.plural": {
+					"nominative": "baisieji",
+					"genitive": "baisiųjų",
+					"dative": "baisiesiems",
+					"accusative": "baisiuosius",
+					"instrumental": "baisiaisiais",
+					"locative": "baisiuosiuose",
+					"vocative": "baisieji"
+				},
+				"feminine.singular": {
+					"nominative": "baisioji",
+					"genitive": "baisiosios",
+					"dative": "baisiajai",
+					"accusative": "baisiąją",
+					"instrumental": "baisiąja",
+					"locative": "baisiojoje",
+					"vocative": "baisioji"
+				},
+				"feminine.plural": {
+					"nominative": "baisiosios",
+					"genitive": "baisiųjų",
+					"dative": "baisiosioms",
+					"accusative": "baisiąsias",
+					"instrumental": "baisiosiomis",
+					"locative": "baisiosiose",
+					"vocative": "baisiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "baisesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baisesnis",
+					"genitive": "baisesnio",
+					"dative": "baisesniam",
+					"accusative": "baisesnį",
+					"instrumental": "baisesniu",
+					"locative": "baisesniame",
+					"vocative": "baisesnis"
+				},
+				"masculine.plural": {
+					"nominative": "baisesni",
+					"genitive": "baisesnių",
+					"dative": "baisesniems",
+					"accusative": "baisesnius",
+					"instrumental": "baisesniais",
+					"locative": "baisesniuose",
+					"vocative": "baisesni"
+				},
+				"feminine.singular": {
+					"nominative": "baisesnė",
+					"genitive": "baisesnės",
+					"dative": "baisesnei",
+					"accusative": "baisesnę",
+					"instrumental": "baisesne",
+					"locative": "baisesnėje",
+					"vocative": "baisesnė"
+				},
+				"feminine.plural": {
+					"nominative": "baisesnės",
+					"genitive": "baisesnių",
+					"dative": "baisesnėms",
+					"accusative": "baisesnes",
+					"instrumental": "baisesnėmis",
+					"locative": "baisesnėse",
+					"vocative": "baisesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "baisiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "baisiausias",
+					"genitive": "baisiausio",
+					"dative": "baisiausiam",
+					"accusative": "baisiausią",
+					"instrumental": "baisiausiu",
+					"locative": "baisiausiame",
+					"vocative": "baisiausias"
+				},
+				"masculine.plural": {
+					"nominative": "baisiausi",
+					"genitive": "baisiausių",
+					"dative": "baisiausiems",
+					"accusative": "baisiausius",
+					"instrumental": "baisiausiais",
+					"locative": "baisiausiuose",
+					"vocative": "baisiausi"
+				},
+				"feminine.singular": {
+					"nominative": "baisiausia",
+					"genitive": "baisiausios",
+					"dative": "baisiausiai",
+					"accusative": "baisiausią",
+					"instrumental": "baisiausia",
+					"locative": "baisiausioje",
+					"vocative": "baisiausia"
+				},
+				"feminine.plural": {
+					"nominative": "baisiausios",
+					"genitive": "baisiausių",
+					"dative": "baisiausioms",
+					"accusative": "baisiausias",
+					"instrumental": "baisiausiomis",
+					"locative": "baisiausiose",
+					"vocative": "baisiausios"
 				}
 			}
 		}

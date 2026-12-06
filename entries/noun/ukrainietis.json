@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "ukrainíetis",
 	"plain": "ukrainietis",
+	"stressedForms": [
+		"ukrainíetis"
+	],
+	"plainForms": [
+		"ukrainietis",
+		"ukrainiečiai",
+		"ukrainiečio",
+		"ukrainiečių",
+		"ukrainiečiui",
+		"ukrainiečiams",
+		"ukrainietį",
+		"ukrainiečius",
+		"ukrainiečiu",
+		"ukrainiečiais",
+		"ukrainietyje",
+		"ukrainiečiuose",
+		"ukrainieti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "ukrainíečiais",
 					"locative": "ukrainíečiuose",
 					"vocative": "ukrainíečiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ukrainietis",
+					"genitive": "ukrainiečio",
+					"dative": "ukrainiečiui",
+					"accusative": "ukrainietį",
+					"instrumental": "ukrainiečiu",
+					"locative": "ukrainietyje",
+					"vocative": "ukrainieti"
+				},
+				"plural": {
+					"nominative": "ukrainiečiai",
+					"genitive": "ukrainiečių",
+					"dative": "ukrainiečiams",
+					"accusative": "ukrainiečius",
+					"instrumental": "ukrainiečiais",
+					"locative": "ukrainiečiuose",
+					"vocative": "ukrainiečiai"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kanãppienis",
 	"plain": "kanappienis",
+	"stressedForms": [
+		"kanãppienis"
+	],
+	"plainForms": [
+		"kanappienis",
+		"kanappieniai",
+		"kanappienio",
+		"kanappienių",
+		"kanappieniui",
+		"kanappieniams",
+		"kanappienį",
+		"kanappienius",
+		"kanappieniu",
+		"kanappieniais",
+		"kanappienyje",
+		"kanappieniuose",
+		"kanappieni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kanãppieniais",
 					"locative": "kanãppieniuose",
 					"vocative": "kanãppieniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kanappienis",
+					"genitive": "kanappienio",
+					"dative": "kanappieniui",
+					"accusative": "kanappienį",
+					"instrumental": "kanappieniu",
+					"locative": "kanappienyje",
+					"vocative": "kanappieni"
+				},
+				"plural": {
+					"nominative": "kanappieniai",
+					"genitive": "kanappienių",
+					"dative": "kanappieniams",
+					"accusative": "kanappienius",
+					"instrumental": "kanappieniais",
+					"locative": "kanappieniuose",
+					"vocative": "kanappieniai"
 				}
 			}
 		}

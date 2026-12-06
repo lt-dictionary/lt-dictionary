@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "azòtas",
 	"plain": "azotas",
+	"stressedForms": [
+		"azòtas"
+	],
+	"plainForms": [
+		"azotas",
+		"azotai",
+		"azoto",
+		"azotų",
+		"azotui",
+		"azotams",
+		"azotą",
+		"azotus",
+		"azotu",
+		"azotais",
+		"azote",
+		"azotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "azòtais",
 					"locative": "azòtuose",
 					"vocative": "azòtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "azotas",
+					"genitive": "azoto",
+					"dative": "azotui",
+					"accusative": "azotą",
+					"instrumental": "azotu",
+					"locative": "azote",
+					"vocative": "azote"
+				},
+				"plural": {
+					"nominative": "azotai",
+					"genitive": "azotų",
+					"dative": "azotams",
+					"accusative": "azotus",
+					"instrumental": "azotais",
+					"locative": "azotuose",
+					"vocative": "azotai"
 				}
 			}
 		}

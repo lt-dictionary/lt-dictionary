@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "drį́sti",
 	"plain": "drįsti",
+	"stressedForms": [
+		"drį́sti"
+	],
+	"plainForms": [
+		"drįsti",
+		"drįstu",
+		"drįsau",
+		"drįsdavau",
+		"drįsiu",
+		"drįsčiau",
+		"drįsai",
+		"drįsdavai",
+		"drįsi",
+		"drįstum",
+		"drįstumei",
+		"drįsta",
+		"drįso",
+		"drįsdavo",
+		"drįs",
+		"drįstų",
+		"drįstame",
+		"drįstam",
+		"drįsome",
+		"drįsom",
+		"drįsdavome",
+		"drįsdavom",
+		"drįsime",
+		"drįsim",
+		"drįstumėme",
+		"drįstumėm",
+		"drįstume",
+		"drįstate",
+		"drįstat",
+		"drįsote",
+		"drįsot",
+		"drįsdavote",
+		"drįsdavot",
+		"drįsite",
+		"drįsit",
+		"drįstumėte",
+		"drįstumėt",
+		"drįsk",
+		"drįski",
+		"drįskime",
+		"drįskim",
+		"drįskite",
+		"drįskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "drį́sk, drį́ski",
 					"secondPlural": "drį́skite, drį́skit",
 					"firstPlural": "drį́skime, drį́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "drįstu",
+					"secondSingular": "drįsti",
+					"thirdSingular": "drįsta",
+					"firstPlural": "drįstame, drįstam",
+					"secondPlural": "drįstate, drįstat",
+					"thirdPlural": "drįsta"
+				},
+				"past": {
+					"firstSingular": "drįsau",
+					"secondSingular": "drįsai",
+					"thirdSingular": "drįso",
+					"firstPlural": "drįsome, drįsom",
+					"secondPlural": "drįsote, drįsot",
+					"thirdPlural": "drįso"
+				},
+				"pastFrequent": {
+					"firstSingular": "drįsdavau",
+					"secondSingular": "drįsdavai",
+					"thirdSingular": "drįsdavo",
+					"firstPlural": "drįsdavome, drįsdavom",
+					"secondPlural": "drįsdavote, drįsdavot",
+					"thirdPlural": "drįsdavo"
+				},
+				"future": {
+					"firstSingular": "drįsiu",
+					"secondSingular": "drįsi",
+					"thirdSingular": "drįs",
+					"firstPlural": "drįsime, drįsim",
+					"secondPlural": "drįsite, drįsit",
+					"thirdPlural": "drįs"
+				},
+				"conditional": {
+					"firstSingular": "drįsčiau",
+					"secondSingular": "drįstum, drįstumei",
+					"thirdSingular": "drįstų",
+					"firstPlural": "drįstumėme, drįstumėm, drįstume",
+					"secondPlural": "drįstumėte, drįstumėt",
+					"thirdPlural": "drįstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "drįsk, drįski",
+					"secondPlural": "drįskite, drįskit",
+					"firstPlural": "drįskime, drįskim"
 				}
 			}
 		}

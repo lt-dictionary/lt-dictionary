@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "cirkuliãcija",
 	"plain": "cirkuliacija",
+	"stressedForms": [
+		"cirkuliãcija"
+	],
+	"plainForms": [
+		"cirkuliacija",
+		"cirkuliacijos",
+		"cirkuliacijų",
+		"cirkuliacijai",
+		"cirkuliacijoms",
+		"cirkuliaciją",
+		"cirkuliacijas",
+		"cirkuliacijomis",
+		"cirkuliacijoje",
+		"cirkuliacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "cirkuliãcijomis",
 					"locative": "cirkuliãcijose",
 					"vocative": "cirkuliãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "cirkuliacija",
+					"genitive": "cirkuliacijos",
+					"dative": "cirkuliacijai",
+					"accusative": "cirkuliaciją",
+					"instrumental": "cirkuliacija",
+					"locative": "cirkuliacijoje",
+					"vocative": "cirkuliacija"
+				},
+				"plural": {
+					"nominative": "cirkuliacijos",
+					"genitive": "cirkuliacijų",
+					"dative": "cirkuliacijoms",
+					"accusative": "cirkuliacijas",
+					"instrumental": "cirkuliacijomis",
+					"locative": "cirkuliacijose",
+					"vocative": "cirkuliacijos"
 				}
 			}
 		}

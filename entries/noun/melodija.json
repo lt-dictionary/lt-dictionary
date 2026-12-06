@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "melòdija",
 	"plain": "melodija",
+	"stressedForms": [
+		"melòdija"
+	],
+	"plainForms": [
+		"melodija",
+		"melodijos",
+		"melodijų",
+		"melodijai",
+		"melodijoms",
+		"melodiją",
+		"melodijas",
+		"melodijomis",
+		"melodijoje",
+		"melodijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "melòdijomis",
 					"locative": "melòdijose",
 					"vocative": "melòdijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "melodija",
+					"genitive": "melodijos",
+					"dative": "melodijai",
+					"accusative": "melodiją",
+					"instrumental": "melodija",
+					"locative": "melodijoje",
+					"vocative": "melodija"
+				},
+				"plural": {
+					"nominative": "melodijos",
+					"genitive": "melodijų",
+					"dative": "melodijoms",
+					"accusative": "melodijas",
+					"instrumental": "melodijomis",
+					"locative": "melodijose",
+					"vocative": "melodijos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "plaũkti",
 	"plain": "plaukti",
+	"stressedForms": [
+		"plaũkti"
+	],
+	"plainForms": [
+		"plaukti",
+		"plaukiu",
+		"plaukiau",
+		"plaukdavau",
+		"plauksiu",
+		"plaukčiau",
+		"plauki",
+		"plaukei",
+		"plaukdavai",
+		"plauksi",
+		"plauktum",
+		"plauktumei",
+		"plaukia",
+		"plaukė",
+		"plaukdavo",
+		"plauks",
+		"plauktų",
+		"plaukiame",
+		"plaukiam",
+		"plaukėme",
+		"plaukėm",
+		"plaukdavome",
+		"plaukdavom",
+		"plauksime",
+		"plauksim",
+		"plauktumėme",
+		"plauktumėm",
+		"plauktume",
+		"plaukiate",
+		"plaukiat",
+		"plaukėte",
+		"plaukėt",
+		"plaukdavote",
+		"plaukdavot",
+		"plauksite",
+		"plauksit",
+		"plauktumėte",
+		"plauktumėt",
+		"plauk",
+		"plaukime",
+		"plaukim",
+		"plaukite",
+		"plaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "plaũk, plaũki",
 					"secondPlural": "plaũkite, plaũkit",
 					"firstPlural": "plaũkime, plaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "plaukiu",
+					"secondSingular": "plauki",
+					"thirdSingular": "plaukia",
+					"firstPlural": "plaukiame, plaukiam",
+					"secondPlural": "plaukiate, plaukiat",
+					"thirdPlural": "plaukia"
+				},
+				"past": {
+					"firstSingular": "plaukiau",
+					"secondSingular": "plaukei",
+					"thirdSingular": "plaukė",
+					"firstPlural": "plaukėme, plaukėm",
+					"secondPlural": "plaukėte, plaukėt",
+					"thirdPlural": "plaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "plaukdavau",
+					"secondSingular": "plaukdavai",
+					"thirdSingular": "plaukdavo",
+					"firstPlural": "plaukdavome, plaukdavom",
+					"secondPlural": "plaukdavote, plaukdavot",
+					"thirdPlural": "plaukdavo"
+				},
+				"future": {
+					"firstSingular": "plauksiu",
+					"secondSingular": "plauksi",
+					"thirdSingular": "plauks",
+					"firstPlural": "plauksime, plauksim",
+					"secondPlural": "plauksite, plauksit",
+					"thirdPlural": "plauks"
+				},
+				"conditional": {
+					"firstSingular": "plaukčiau",
+					"secondSingular": "plauktum, plauktumei",
+					"thirdSingular": "plauktų",
+					"firstPlural": "plauktumėme, plauktumėm, plauktume",
+					"secondPlural": "plauktumėte, plauktumėt",
+					"thirdPlural": "plauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "plauk, plauki",
+					"secondPlural": "plaukite, plaukit",
+					"firstPlural": "plaukime, plaukim"
 				}
 			}
 		}

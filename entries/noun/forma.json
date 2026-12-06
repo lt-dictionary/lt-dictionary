@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fòrma",
 	"plain": "forma",
+	"stressedForms": [
+		"fòrma"
+	],
+	"plainForms": [
+		"forma",
+		"formos",
+		"formų",
+		"formai",
+		"formoms",
+		"formą",
+		"formas",
+		"formomis",
+		"formoje",
+		"formose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fòrmomis",
 					"locative": "fòrmose",
 					"vocative": "fòrmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "forma",
+					"genitive": "formos",
+					"dative": "formai",
+					"accusative": "formą",
+					"instrumental": "forma",
+					"locative": "formoje",
+					"vocative": "forma"
+				},
+				"plural": {
+					"nominative": "formos",
+					"genitive": "formų",
+					"dative": "formoms",
+					"accusative": "formas",
+					"instrumental": "formomis",
+					"locative": "formose",
+					"vocative": "formos"
 				}
 			}
 		}

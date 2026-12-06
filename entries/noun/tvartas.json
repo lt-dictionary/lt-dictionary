@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tvar̃tas",
 	"plain": "tvartas",
+	"stressedForms": [
+		"tvar̃tas"
+	],
+	"plainForms": [
+		"tvartas",
+		"tvartai",
+		"tvarto",
+		"tvartų",
+		"tvartui",
+		"tvartams",
+		"tvartą",
+		"tvartus",
+		"tvartu",
+		"tvartais",
+		"tvarte",
+		"tvartuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tvar̃tais",
 					"locative": "tvar̃tuose",
 					"vocative": "tvar̃tai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tvartas",
+					"genitive": "tvarto",
+					"dative": "tvartui",
+					"accusative": "tvartą",
+					"instrumental": "tvartu",
+					"locative": "tvarte",
+					"vocative": "tvarte"
+				},
+				"plural": {
+					"nominative": "tvartai",
+					"genitive": "tvartų",
+					"dative": "tvartams",
+					"accusative": "tvartus",
+					"instrumental": "tvartais",
+					"locative": "tvartuose",
+					"vocative": "tvartai"
 				}
 			}
 		}

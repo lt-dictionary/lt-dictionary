@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "daliñti",
 	"plain": "dalinti",
+	"stressedForms": [
+		"daliñti"
+	],
+	"plainForms": [
+		"dalinti",
+		"dalinu",
+		"dalinau",
+		"dalindavau",
+		"dalinsiu",
+		"dalinčiau",
+		"dalini",
+		"dalinai",
+		"dalindavai",
+		"dalinsi",
+		"dalintum",
+		"dalintumei",
+		"dalina",
+		"dalino",
+		"dalindavo",
+		"dalins",
+		"dalintų",
+		"daliname",
+		"dalinam",
+		"dalinome",
+		"dalinom",
+		"dalindavome",
+		"dalindavom",
+		"dalinsime",
+		"dalinsim",
+		"dalintumėme",
+		"dalintumėm",
+		"dalintume",
+		"dalinate",
+		"dalinat",
+		"dalinote",
+		"dalinot",
+		"dalindavote",
+		"dalindavot",
+		"dalinsite",
+		"dalinsit",
+		"dalintumėte",
+		"dalintumėt",
+		"dalink",
+		"dalinki",
+		"dalinkime",
+		"dalinkim",
+		"dalinkite",
+		"dalinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "daliñk, daliñki",
 					"secondPlural": "daliñkite, daliñkit",
 					"firstPlural": "daliñkime, daliñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dalinu",
+					"secondSingular": "dalini",
+					"thirdSingular": "dalina",
+					"firstPlural": "daliname, dalinam",
+					"secondPlural": "dalinate, dalinat",
+					"thirdPlural": "dalina"
+				},
+				"past": {
+					"firstSingular": "dalinau",
+					"secondSingular": "dalinai",
+					"thirdSingular": "dalino",
+					"firstPlural": "dalinome, dalinom",
+					"secondPlural": "dalinote, dalinot",
+					"thirdPlural": "dalino"
+				},
+				"pastFrequent": {
+					"firstSingular": "dalindavau",
+					"secondSingular": "dalindavai",
+					"thirdSingular": "dalindavo",
+					"firstPlural": "dalindavome, dalindavom",
+					"secondPlural": "dalindavote, dalindavot",
+					"thirdPlural": "dalindavo"
+				},
+				"future": {
+					"firstSingular": "dalinsiu",
+					"secondSingular": "dalinsi",
+					"thirdSingular": "dalins",
+					"firstPlural": "dalinsime, dalinsim",
+					"secondPlural": "dalinsite, dalinsit",
+					"thirdPlural": "dalins"
+				},
+				"conditional": {
+					"firstSingular": "dalinčiau",
+					"secondSingular": "dalintum, dalintumei",
+					"thirdSingular": "dalintų",
+					"firstPlural": "dalintumėme, dalintumėm, dalintume",
+					"secondPlural": "dalintumėte, dalintumėt",
+					"thirdPlural": "dalintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dalink, dalinki",
+					"secondPlural": "dalinkite, dalinkit",
+					"firstPlural": "dalinkime, dalinkim"
 				}
 			}
 		}

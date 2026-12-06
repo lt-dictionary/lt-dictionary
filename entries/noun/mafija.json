@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mãfija",
 	"plain": "mafija",
+	"stressedForms": [
+		"mãfija"
+	],
+	"plainForms": [
+		"mafija",
+		"mafijos",
+		"mafijų",
+		"mafijai",
+		"mafijoms",
+		"mafiją",
+		"mafijas",
+		"mafijomis",
+		"mafijoje",
+		"mafijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mãfijomis",
 					"locative": "mãfijose",
 					"vocative": "mãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mafija",
+					"genitive": "mafijos",
+					"dative": "mafijai",
+					"accusative": "mafiją",
+					"instrumental": "mafija",
+					"locative": "mafijoje",
+					"vocative": "mafija"
+				},
+				"plural": {
+					"nominative": "mafijos",
+					"genitive": "mafijų",
+					"dative": "mafijoms",
+					"accusative": "mafijas",
+					"instrumental": "mafijomis",
+					"locative": "mafijose",
+					"vocative": "mafijos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãdargas",
 	"plain": "padargas",
+	"stressedForms": [
+		"pãdargas"
+	],
+	"plainForms": [
+		"padargas",
+		"padargai",
+		"padargo",
+		"padargų",
+		"padargui",
+		"padargams",
+		"padargą",
+		"padargus",
+		"padargu",
+		"padargais",
+		"padarge",
+		"padarguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "padargaĩs",
 					"locative": "padarguosè",
 					"vocative": "padargaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "padargas",
+					"genitive": "padargo",
+					"dative": "padargui",
+					"accusative": "padargą",
+					"instrumental": "padargu",
+					"locative": "padarge",
+					"vocative": "padarge"
+				},
+				"plural": {
+					"nominative": "padargai",
+					"genitive": "padargų",
+					"dative": "padargams",
+					"accusative": "padargus",
+					"instrumental": "padargais",
+					"locative": "padarguose",
+					"vocative": "padargai"
 				}
 			}
 		}

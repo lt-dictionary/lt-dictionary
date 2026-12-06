@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãkcininkas",
 	"plain": "akcininkas",
+	"stressedForms": [
+		"ãkcininkas"
+	],
+	"plainForms": [
+		"akcininkas",
+		"akcininkai",
+		"akcininko",
+		"akcininkų",
+		"akcininkui",
+		"akcininkams",
+		"akcininką",
+		"akcininkus",
+		"akcininku",
+		"akcininkais",
+		"akcininke",
+		"akcininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ãkcininkais",
 					"locative": "ãkcininkuose",
 					"vocative": "ãkcininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akcininkas",
+					"genitive": "akcininko",
+					"dative": "akcininkui",
+					"accusative": "akcininką",
+					"instrumental": "akcininku",
+					"locative": "akcininke",
+					"vocative": "akcininke"
+				},
+				"plural": {
+					"nominative": "akcininkai",
+					"genitive": "akcininkų",
+					"dative": "akcininkams",
+					"accusative": "akcininkus",
+					"instrumental": "akcininkais",
+					"locative": "akcininkuose",
+					"vocative": "akcininkai"
 				}
 			}
 		}

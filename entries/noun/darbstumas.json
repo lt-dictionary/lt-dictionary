@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "darbštùmas",
 	"plain": "darbštumas",
+	"stressedForms": [
+		"darbštùmas"
+	],
+	"plainForms": [
+		"darbštumas",
+		"darbštumai",
+		"darbštumo",
+		"darbštumų",
+		"darbštumui",
+		"darbštumams",
+		"darbštumą",
+		"darbštumus",
+		"darbštumu",
+		"darbštumais",
+		"darbštume",
+		"darbštumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "darbštùmais",
 					"locative": "darbštùmuose",
 					"vocative": "darbštùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "darbštumas",
+					"genitive": "darbštumo",
+					"dative": "darbštumui",
+					"accusative": "darbštumą",
+					"instrumental": "darbštumu",
+					"locative": "darbštume",
+					"vocative": "darbštume"
+				},
+				"plural": {
+					"nominative": "darbštumai",
+					"genitive": "darbštumų",
+					"dative": "darbštumams",
+					"accusative": "darbštumus",
+					"instrumental": "darbštumais",
+					"locative": "darbštumuose",
+					"vocative": "darbštumai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "veiklà",
 	"plain": "veikla",
+	"stressedForms": [
+		"veiklà"
+	],
+	"plainForms": [
+		"veikla",
+		"veiklos",
+		"veiklų",
+		"veiklai",
+		"veikloms",
+		"veiklą",
+		"veiklas",
+		"veiklomis",
+		"veikloje",
+		"veiklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "veiklomìs",
 					"locative": "veiklosè",
 					"vocative": "veĩklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veikla",
+					"genitive": "veiklos",
+					"dative": "veiklai",
+					"accusative": "veiklą",
+					"instrumental": "veikla",
+					"locative": "veikloje",
+					"vocative": "veikla"
+				},
+				"plural": {
+					"nominative": "veiklos",
+					"genitive": "veiklų",
+					"dative": "veikloms",
+					"accusative": "veiklas",
+					"instrumental": "veiklomis",
+					"locative": "veiklose",
+					"vocative": "veiklos"
 				}
 			}
 		}

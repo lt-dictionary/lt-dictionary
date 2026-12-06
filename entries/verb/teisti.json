@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "teĩsti",
 	"plain": "teisti",
+	"stressedForms": [
+		"teĩsti"
+	],
+	"plainForms": [
+		"teisti",
+		"teisiu",
+		"teisiau",
+		"teisdavau",
+		"teisčiau",
+		"teisi",
+		"teisei",
+		"teisdavai",
+		"teistum",
+		"teistumei",
+		"teisia",
+		"teisė",
+		"teisdavo",
+		"teis",
+		"teistų",
+		"teisiame",
+		"teisiam",
+		"teisėme",
+		"teisėm",
+		"teisdavome",
+		"teisdavom",
+		"teisime",
+		"teisim",
+		"teistumėme",
+		"teistumėm",
+		"teistume",
+		"teisiate",
+		"teisiat",
+		"teisėte",
+		"teisėt",
+		"teisdavote",
+		"teisdavot",
+		"teisite",
+		"teisit",
+		"teistumėte",
+		"teistumėt",
+		"teisk",
+		"teiski",
+		"teiskime",
+		"teiskim",
+		"teiskite",
+		"teiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "teĩsk, teĩski",
 					"secondPlural": "teĩskite, teĩskit",
 					"firstPlural": "teĩskime, teĩskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teisiu",
+					"secondSingular": "teisi",
+					"thirdSingular": "teisia",
+					"firstPlural": "teisiame, teisiam",
+					"secondPlural": "teisiate, teisiat",
+					"thirdPlural": "teisia"
+				},
+				"past": {
+					"firstSingular": "teisiau",
+					"secondSingular": "teisei",
+					"thirdSingular": "teisė",
+					"firstPlural": "teisėme, teisėm",
+					"secondPlural": "teisėte, teisėt",
+					"thirdPlural": "teisė"
+				},
+				"pastFrequent": {
+					"firstSingular": "teisdavau",
+					"secondSingular": "teisdavai",
+					"thirdSingular": "teisdavo",
+					"firstPlural": "teisdavome, teisdavom",
+					"secondPlural": "teisdavote, teisdavot",
+					"thirdPlural": "teisdavo"
+				},
+				"future": {
+					"firstSingular": "teisiu",
+					"secondSingular": "teisi",
+					"thirdSingular": "teis",
+					"firstPlural": "teisime, teisim",
+					"secondPlural": "teisite, teisit",
+					"thirdPlural": "teis"
+				},
+				"conditional": {
+					"firstSingular": "teisčiau",
+					"secondSingular": "teistum, teistumei",
+					"thirdSingular": "teistų",
+					"firstPlural": "teistumėme, teistumėm, teistume",
+					"secondPlural": "teistumėte, teistumėt",
+					"thirdPlural": "teistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teisk, teiski",
+					"secondPlural": "teiskite, teiskit",
+					"firstPlural": "teiskime, teiskim"
 				}
 			}
 		}

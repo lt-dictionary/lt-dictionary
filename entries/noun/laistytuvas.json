@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laistytùvas",
 	"plain": "laistytuvas",
+	"stressedForms": [
+		"laistytùvas"
+	],
+	"plainForms": [
+		"laistytuvas",
+		"laistytuvai",
+		"laistytuvo",
+		"laistytuvų",
+		"laistytuvui",
+		"laistytuvams",
+		"laistytuvą",
+		"laistytuvus",
+		"laistytuvu",
+		"laistytuvais",
+		"laistytuve",
+		"laistytuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laistytùvais",
 					"locative": "laistytùvuose",
 					"vocative": "laistytùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laistytuvas",
+					"genitive": "laistytuvo",
+					"dative": "laistytuvui",
+					"accusative": "laistytuvą",
+					"instrumental": "laistytuvu",
+					"locative": "laistytuve",
+					"vocative": "laistytuve"
+				},
+				"plural": {
+					"nominative": "laistytuvai",
+					"genitive": "laistytuvų",
+					"dative": "laistytuvams",
+					"accusative": "laistytuvus",
+					"instrumental": "laistytuvais",
+					"locative": "laistytuvuose",
+					"vocative": "laistytuvai"
 				}
 			}
 		}

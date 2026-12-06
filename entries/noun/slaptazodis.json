@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "slaptãžodis",
 	"plain": "slaptažodis",
+	"stressedForms": [
+		"slaptãžodis"
+	],
+	"plainForms": [
+		"slaptažodis",
+		"slaptažodžiai",
+		"slaptažodžio",
+		"slaptažodžių",
+		"slaptažodžiui",
+		"slaptažodžiams",
+		"slaptažodį",
+		"slaptažodžius",
+		"slaptažodžiu",
+		"slaptažodžiais",
+		"slaptažodyje",
+		"slaptažodžiuose",
+		"slaptažodi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "slaptãžodžiais",
 					"locative": "slaptãžodžiuose",
 					"vocative": "slaptãžodžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "slaptažodis",
+					"genitive": "slaptažodžio",
+					"dative": "slaptažodžiui",
+					"accusative": "slaptažodį",
+					"instrumental": "slaptažodžiu",
+					"locative": "slaptažodyje",
+					"vocative": "slaptažodi"
+				},
+				"plural": {
+					"nominative": "slaptažodžiai",
+					"genitive": "slaptažodžių",
+					"dative": "slaptažodžiams",
+					"accusative": "slaptažodžius",
+					"instrumental": "slaptažodžiais",
+					"locative": "slaptažodžiuose",
+					"vocative": "slaptažodžiai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "val̃dininkas",
 	"plain": "valdininkas",
+	"stressedForms": [
+		"val̃dininkas"
+	],
+	"plainForms": [
+		"valdininkas",
+		"valdininkai",
+		"valdininko",
+		"valdininkų",
+		"valdininkui",
+		"valdininkams",
+		"valdininką",
+		"valdininkus",
+		"valdininku",
+		"valdininkais",
+		"valdininke",
+		"valdininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "val̃dininkais",
 					"locative": "val̃dininkuose",
 					"vocative": "val̃dininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdininkas",
+					"genitive": "valdininko",
+					"dative": "valdininkui",
+					"accusative": "valdininką",
+					"instrumental": "valdininku",
+					"locative": "valdininke",
+					"vocative": "valdininke"
+				},
+				"plural": {
+					"nominative": "valdininkai",
+					"genitive": "valdininkų",
+					"dative": "valdininkams",
+					"accusative": "valdininkus",
+					"instrumental": "valdininkais",
+					"locative": "valdininkuose",
+					"vocative": "valdininkai"
 				}
 			}
 		}

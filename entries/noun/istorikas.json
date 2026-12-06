@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "istòrikas",
 	"plain": "istorikas",
+	"stressedForms": [
+		"istòrikas"
+	],
+	"plainForms": [
+		"istorikas",
+		"istorikai",
+		"istoriko",
+		"istorikų",
+		"istorikui",
+		"istorikams",
+		"istoriką",
+		"istorikus",
+		"istoriku",
+		"istorikais",
+		"istorike",
+		"istorikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "istòrikais",
 					"locative": "istòrikuose",
 					"vocative": "istòrikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "istorikas",
+					"genitive": "istoriko",
+					"dative": "istorikui",
+					"accusative": "istoriką",
+					"instrumental": "istoriku",
+					"locative": "istorike",
+					"vocative": "istorike"
+				},
+				"plural": {
+					"nominative": "istorikai",
+					"genitive": "istorikų",
+					"dative": "istorikams",
+					"accusative": "istorikus",
+					"instrumental": "istorikais",
+					"locative": "istorikuose",
+					"vocative": "istorikai"
 				}
 			}
 		}

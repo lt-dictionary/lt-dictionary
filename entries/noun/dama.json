@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "damà",
 	"plain": "dama",
+	"stressedForms": [
+		"damà"
+	],
+	"plainForms": [
+		"dama",
+		"damos",
+		"damų",
+		"damai",
+		"damoms",
+		"damą",
+		"damas",
+		"damomis",
+		"damoje",
+		"damose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dãmomis",
 					"locative": "dãmose",
 					"vocative": "dãmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dama",
+					"genitive": "damos",
+					"dative": "damai",
+					"accusative": "damą",
+					"instrumental": "dama",
+					"locative": "damoje",
+					"vocative": "dama"
+				},
+				"plural": {
+					"nominative": "damos",
+					"genitive": "damų",
+					"dative": "damoms",
+					"accusative": "damas",
+					"instrumental": "damomis",
+					"locative": "damose",
+					"vocative": "damos"
 				}
 			}
 		}

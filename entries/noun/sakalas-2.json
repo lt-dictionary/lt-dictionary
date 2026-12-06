@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šakãlas",
 	"plain": "šakalas",
+	"stressedForms": [
+		"šakãlas"
+	],
+	"plainForms": [
+		"šakalas",
+		"šakalai",
+		"šakalo",
+		"šakalų",
+		"šakalui",
+		"šakalams",
+		"šakalą",
+		"šakalus",
+		"šakalu",
+		"šakalais",
+		"šakale",
+		"šakaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šakãlais",
 					"locative": "šakãluose",
 					"vocative": "šakãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šakalas",
+					"genitive": "šakalo",
+					"dative": "šakalui",
+					"accusative": "šakalą",
+					"instrumental": "šakalu",
+					"locative": "šakale",
+					"vocative": "šakale"
+				},
+				"plural": {
+					"nominative": "šakalai",
+					"genitive": "šakalų",
+					"dative": "šakalams",
+					"accusative": "šakalus",
+					"instrumental": "šakalais",
+					"locative": "šakaluose",
+					"vocative": "šakalai"
 				}
 			}
 		}

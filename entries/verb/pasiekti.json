@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pasíekti",
 	"plain": "pasiekti",
+	"stressedForms": [
+		"pasíekti"
+	],
+	"plainForms": [
+		"pasiekti",
+		"pasiekiu",
+		"pasiekiau",
+		"pasiekdavau",
+		"pasieksiu",
+		"pasiekčiau",
+		"pasieki",
+		"pasiekei",
+		"pasiekdavai",
+		"pasieksi",
+		"pasiektum",
+		"pasiektumei",
+		"pasiekia",
+		"pasiekė",
+		"pasiekdavo",
+		"pasieks",
+		"pasiektų",
+		"pasiekiame",
+		"pasiekiam",
+		"pasiekėme",
+		"pasiekėm",
+		"pasiekdavome",
+		"pasiekdavom",
+		"pasieksime",
+		"pasieksim",
+		"pasiektumėme",
+		"pasiektumėm",
+		"pasiektume",
+		"pasiekiate",
+		"pasiekiat",
+		"pasiekėte",
+		"pasiekėt",
+		"pasiekdavote",
+		"pasiekdavot",
+		"pasieksite",
+		"pasieksit",
+		"pasiektumėte",
+		"pasiektumėt",
+		"pasiek",
+		"pasiekime",
+		"pasiekim",
+		"pasiekite",
+		"pasiekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pasíek, pasíeki",
 					"secondPlural": "pasíekite, pasíekit",
 					"firstPlural": "pasíekime, pasíekim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasiekiu",
+					"secondSingular": "pasieki",
+					"thirdSingular": "pasiekia",
+					"firstPlural": "pasiekiame, pasiekiam",
+					"secondPlural": "pasiekiate, pasiekiat",
+					"thirdPlural": "pasiekia"
+				},
+				"past": {
+					"firstSingular": "pasiekiau",
+					"secondSingular": "pasiekei",
+					"thirdSingular": "pasiekė",
+					"firstPlural": "pasiekėme, pasiekėm",
+					"secondPlural": "pasiekėte, pasiekėt",
+					"thirdPlural": "pasiekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasiekdavau",
+					"secondSingular": "pasiekdavai",
+					"thirdSingular": "pasiekdavo",
+					"firstPlural": "pasiekdavome, pasiekdavom",
+					"secondPlural": "pasiekdavote, pasiekdavot",
+					"thirdPlural": "pasiekdavo"
+				},
+				"future": {
+					"firstSingular": "pasieksiu",
+					"secondSingular": "pasieksi",
+					"thirdSingular": "pasieks",
+					"firstPlural": "pasieksime, pasieksim",
+					"secondPlural": "pasieksite, pasieksit",
+					"thirdPlural": "pasieks"
+				},
+				"conditional": {
+					"firstSingular": "pasiekčiau",
+					"secondSingular": "pasiektum, pasiektumei",
+					"thirdSingular": "pasiektų",
+					"firstPlural": "pasiektumėme, pasiektumėm, pasiektume",
+					"secondPlural": "pasiektumėte, pasiektumėt",
+					"thirdPlural": "pasiektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasiek, pasieki",
+					"secondPlural": "pasiekite, pasiekit",
+					"firstPlural": "pasiekime, pasiekim"
 				}
 			}
 		}

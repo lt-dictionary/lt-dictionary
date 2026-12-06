@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gir̃ti",
 	"plain": "girti",
+	"stressedForms": [
+		"gir̃ti"
+	],
+	"plainForms": [
+		"girti",
+		"giriu",
+		"gyriau",
+		"girdavau",
+		"girsiu",
+		"girčiau",
+		"giri",
+		"gyrei",
+		"girdavai",
+		"girsi",
+		"girtum",
+		"girtumei",
+		"giria",
+		"gyrė",
+		"girdavo",
+		"girs",
+		"girtų",
+		"giriame",
+		"giriam",
+		"gyrėme",
+		"gyrėm",
+		"girdavome",
+		"girdavom",
+		"girsime",
+		"girsim",
+		"girtumėme",
+		"girtumėm",
+		"girtume",
+		"giriate",
+		"giriat",
+		"gyrėte",
+		"gyrėt",
+		"girdavote",
+		"girdavot",
+		"girsite",
+		"girsit",
+		"girtumėte",
+		"girtumėt",
+		"girk",
+		"girki",
+		"girkime",
+		"girkim",
+		"girkite",
+		"girkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gir̃k, gir̃ki",
 					"secondPlural": "gir̃kite, gir̃kit",
 					"firstPlural": "gir̃kime, gir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "giriu",
+					"secondSingular": "giri",
+					"thirdSingular": "giria",
+					"firstPlural": "giriame, giriam",
+					"secondPlural": "giriate, giriat",
+					"thirdPlural": "giria"
+				},
+				"past": {
+					"firstSingular": "gyriau",
+					"secondSingular": "gyrei",
+					"thirdSingular": "gyrė",
+					"firstPlural": "gyrėme, gyrėm",
+					"secondPlural": "gyrėte, gyrėt",
+					"thirdPlural": "gyrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "girdavau",
+					"secondSingular": "girdavai",
+					"thirdSingular": "girdavo",
+					"firstPlural": "girdavome, girdavom",
+					"secondPlural": "girdavote, girdavot",
+					"thirdPlural": "girdavo"
+				},
+				"future": {
+					"firstSingular": "girsiu",
+					"secondSingular": "girsi",
+					"thirdSingular": "girs",
+					"firstPlural": "girsime, girsim",
+					"secondPlural": "girsite, girsit",
+					"thirdPlural": "girs"
+				},
+				"conditional": {
+					"firstSingular": "girčiau",
+					"secondSingular": "girtum, girtumei",
+					"thirdSingular": "girtų",
+					"firstPlural": "girtumėme, girtumėm, girtume",
+					"secondPlural": "girtumėte, girtumėt",
+					"thirdPlural": "girtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "girk, girki",
+					"secondPlural": "girkite, girkit",
+					"firstPlural": "girkime, girkim"
 				}
 			}
 		}

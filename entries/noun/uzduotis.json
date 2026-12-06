@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "užduotìs",
 	"plain": "užduotis",
+	"stressedForms": [
+		"užduotìs"
+	],
+	"plainForms": [
+		"užduotis",
+		"užduotys",
+		"užduoties",
+		"užduočių",
+		"užduočiai",
+		"užduotims",
+		"užduotį",
+		"užduotimi",
+		"užduotimis",
+		"užduotyje",
+		"užduotyse",
+		"užduotie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "užduotimìs",
 					"locative": "užduotysè",
 					"vocative": "ùžduotys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "užduotis",
+					"genitive": "užduoties",
+					"dative": "užduočiai",
+					"accusative": "užduotį",
+					"instrumental": "užduotimi",
+					"locative": "užduotyje",
+					"vocative": "užduotie"
+				},
+				"plural": {
+					"nominative": "užduotys",
+					"genitive": "užduočių",
+					"dative": "užduotims",
+					"accusative": "užduotis",
+					"instrumental": "užduotimis",
+					"locative": "užduotyse",
+					"vocative": "užduotys"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kalakutíena",
 	"plain": "kalakutiena",
+	"stressedForms": [
+		"kalakutíena"
+	],
+	"plainForms": [
+		"kalakutiena",
+		"kalakutienos",
+		"kalakutienų",
+		"kalakutienai",
+		"kalakutienoms",
+		"kalakutieną",
+		"kalakutienas",
+		"kalakutienomis",
+		"kalakutienoje",
+		"kalakutienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kalakutíenomis",
 					"locative": "kalakutíenose",
 					"vocative": "kalakutíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalakutiena",
+					"genitive": "kalakutienos",
+					"dative": "kalakutienai",
+					"accusative": "kalakutieną",
+					"instrumental": "kalakutiena",
+					"locative": "kalakutienoje",
+					"vocative": "kalakutiena"
+				},
+				"plural": {
+					"nominative": "kalakutienos",
+					"genitive": "kalakutienų",
+					"dative": "kalakutienoms",
+					"accusative": "kalakutienas",
+					"instrumental": "kalakutienomis",
+					"locative": "kalakutienose",
+					"vocative": "kalakutienos"
 				}
 			}
 		}

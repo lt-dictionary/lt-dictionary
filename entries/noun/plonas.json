@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "plõnas",
 	"plain": "plonas",
+	"stressedForms": [
+		"plõnas"
+	],
+	"plainForms": [
+		"plonas",
+		"plonai",
+		"plono",
+		"plonų",
+		"plonui",
+		"plonams",
+		"ploną",
+		"plonus",
+		"plonu",
+		"plonais",
+		"plone",
+		"plonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "plonaĩs",
 					"locative": "plonuosè",
 					"vocative": "plonaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plonas",
+					"genitive": "plono",
+					"dative": "plonui",
+					"accusative": "ploną",
+					"instrumental": "plonu",
+					"locative": "plone",
+					"vocative": "plone"
+				},
+				"plural": {
+					"nominative": "plonai",
+					"genitive": "plonų",
+					"dative": "plonams",
+					"accusative": "plonus",
+					"instrumental": "plonais",
+					"locative": "plonuose",
+					"vocative": "plonai"
 				}
 			}
 		}

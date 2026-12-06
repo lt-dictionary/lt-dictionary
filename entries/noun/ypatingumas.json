@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ypatiñgumas",
 	"plain": "ypatingumas",
+	"stressedForms": [
+		"ypatiñgumas"
+	],
+	"plainForms": [
+		"ypatingumas",
+		"ypatingumai",
+		"ypatingumo",
+		"ypatingumų",
+		"ypatingumui",
+		"ypatingumams",
+		"ypatingumą",
+		"ypatingumus",
+		"ypatingumu",
+		"ypatingumais",
+		"ypatingume",
+		"ypatingumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ypatiñgumais",
 					"locative": "ypatiñgumuose",
 					"vocative": "ypatiñgumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ypatingumas",
+					"genitive": "ypatingumo",
+					"dative": "ypatingumui",
+					"accusative": "ypatingumą",
+					"instrumental": "ypatingumu",
+					"locative": "ypatingume",
+					"vocative": "ypatingume"
+				},
+				"plural": {
+					"nominative": "ypatingumai",
+					"genitive": "ypatingumų",
+					"dative": "ypatingumams",
+					"accusative": "ypatingumus",
+					"instrumental": "ypatingumais",
+					"locative": "ypatingumuose",
+					"vocative": "ypatingumai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kláusimas",
 	"plain": "klausimas",
+	"stressedForms": [
+		"kláusimas"
+	],
+	"plainForms": [
+		"klausimas",
+		"klausimai",
+		"klausimo",
+		"klausimų",
+		"klausimui",
+		"klausimams",
+		"klausimą",
+		"klausimus",
+		"klausimu",
+		"klausimais",
+		"klausime",
+		"klausimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kláusimais",
 					"locative": "kláusimuose",
 					"vocative": "kláusimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klausimas",
+					"genitive": "klausimo",
+					"dative": "klausimui",
+					"accusative": "klausimą",
+					"instrumental": "klausimu",
+					"locative": "klausime",
+					"vocative": "klausime"
+				},
+				"plural": {
+					"nominative": "klausimai",
+					"genitive": "klausimų",
+					"dative": "klausimams",
+					"accusative": "klausimus",
+					"instrumental": "klausimais",
+					"locative": "klausimuose",
+					"vocative": "klausimai"
 				}
 			}
 		}

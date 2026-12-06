@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lė̃kti",
 	"plain": "lėkti",
+	"stressedForms": [
+		"lė̃kti"
+	],
+	"plainForms": [
+		"lėkti",
+		"lekiu",
+		"lėkiau",
+		"lėkdavau",
+		"lėksiu",
+		"lėkčiau",
+		"leki",
+		"lėkei",
+		"lėkdavai",
+		"lėksi",
+		"lėktum",
+		"lėktumei",
+		"lekia",
+		"lėkė",
+		"lėkdavo",
+		"lėks",
+		"lėktų",
+		"lekiame",
+		"lekiam",
+		"lėkėme",
+		"lėkėm",
+		"lėkdavome",
+		"lėkdavom",
+		"lėksime",
+		"lėksim",
+		"lėktumėme",
+		"lėktumėm",
+		"lėktume",
+		"lekiate",
+		"lekiat",
+		"lėkėte",
+		"lėkėt",
+		"lėkdavote",
+		"lėkdavot",
+		"lėksite",
+		"lėksit",
+		"lėktumėte",
+		"lėktumėt",
+		"lėk",
+		"lėki",
+		"lėkime",
+		"lėkim",
+		"lėkite",
+		"lėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lė̃k, lė̃ki",
 					"secondPlural": "lė̃kite, lė̃kit",
 					"firstPlural": "lė̃kime, lė̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lekiu",
+					"secondSingular": "leki",
+					"thirdSingular": "lekia",
+					"firstPlural": "lekiame, lekiam",
+					"secondPlural": "lekiate, lekiat",
+					"thirdPlural": "lekia"
+				},
+				"past": {
+					"firstSingular": "lėkiau",
+					"secondSingular": "lėkei",
+					"thirdSingular": "lėkė",
+					"firstPlural": "lėkėme, lėkėm",
+					"secondPlural": "lėkėte, lėkėt",
+					"thirdPlural": "lėkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "lėkdavau",
+					"secondSingular": "lėkdavai",
+					"thirdSingular": "lėkdavo",
+					"firstPlural": "lėkdavome, lėkdavom",
+					"secondPlural": "lėkdavote, lėkdavot",
+					"thirdPlural": "lėkdavo"
+				},
+				"future": {
+					"firstSingular": "lėksiu",
+					"secondSingular": "lėksi",
+					"thirdSingular": "lėks",
+					"firstPlural": "lėksime, lėksim",
+					"secondPlural": "lėksite, lėksit",
+					"thirdPlural": "lėks"
+				},
+				"conditional": {
+					"firstSingular": "lėkčiau",
+					"secondSingular": "lėktum, lėktumei",
+					"thirdSingular": "lėktų",
+					"firstPlural": "lėktumėme, lėktumėm, lėktume",
+					"secondPlural": "lėktumėte, lėktumėt",
+					"thirdPlural": "lėktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lėk, lėki",
+					"secondPlural": "lėkite, lėkit",
+					"firstPlural": "lėkime, lėkim"
 				}
 			}
 		}

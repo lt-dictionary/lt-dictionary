@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩškininkas",
 	"plain": "laiškininkas",
+	"stressedForms": [
+		"laĩškininkas"
+	],
+	"plainForms": [
+		"laiškininkas",
+		"laiškininkai",
+		"laiškininko",
+		"laiškininkų",
+		"laiškininkui",
+		"laiškininkams",
+		"laiškininką",
+		"laiškininkus",
+		"laiškininku",
+		"laiškininkais",
+		"laiškininke",
+		"laiškininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laĩškininkais",
 					"locative": "laĩškininkuose",
 					"vocative": "laĩškininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laiškininkas",
+					"genitive": "laiškininko",
+					"dative": "laiškininkui",
+					"accusative": "laiškininką",
+					"instrumental": "laiškininku",
+					"locative": "laiškininke",
+					"vocative": "laiškininke"
+				},
+				"plural": {
+					"nominative": "laiškininkai",
+					"genitive": "laiškininkų",
+					"dative": "laiškininkams",
+					"accusative": "laiškininkus",
+					"instrumental": "laiškininkais",
+					"locative": "laiškininkuose",
+					"vocative": "laiškininkai"
 				}
 			}
 		}

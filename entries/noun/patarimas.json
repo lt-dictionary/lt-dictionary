@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "patarìmas",
 	"plain": "patarimas",
+	"stressedForms": [
+		"patarìmas"
+	],
+	"plainForms": [
+		"patarimas",
+		"patarimai",
+		"patarimo",
+		"patarimų",
+		"patarimui",
+		"patarimams",
+		"patarimą",
+		"patarimus",
+		"patarimu",
+		"patarimais",
+		"patarime",
+		"patarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "patarìmais",
 					"locative": "patarìmuose",
 					"vocative": "patarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "patarimas",
+					"genitive": "patarimo",
+					"dative": "patarimui",
+					"accusative": "patarimą",
+					"instrumental": "patarimu",
+					"locative": "patarime",
+					"vocative": "patarime"
+				},
+				"plural": {
+					"nominative": "patarimai",
+					"genitive": "patarimų",
+					"dative": "patarimams",
+					"accusative": "patarimus",
+					"instrumental": "patarimais",
+					"locative": "patarimuose",
+					"vocative": "patarimai"
 				}
 			}
 		}

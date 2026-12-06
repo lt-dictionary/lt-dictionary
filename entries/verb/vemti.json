@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vémti",
 	"plain": "vemti",
+	"stressedForms": [
+		"vémti"
+	],
+	"plainForms": [
+		"vemti",
+		"vemiu",
+		"vėmiau",
+		"vemdavau",
+		"vemsiu",
+		"vemčiau",
+		"vemi",
+		"vėmei",
+		"vemdavai",
+		"vemsi",
+		"vemtum",
+		"vemtumei",
+		"vemia",
+		"vėmė",
+		"vemdavo",
+		"vems",
+		"vemtų",
+		"vemiame",
+		"vemiam",
+		"vėmėme",
+		"vėmėm",
+		"vemdavome",
+		"vemdavom",
+		"vemsime",
+		"vemsim",
+		"vemtumėme",
+		"vemtumėm",
+		"vemtume",
+		"vemiate",
+		"vemiat",
+		"vėmėte",
+		"vėmėt",
+		"vemdavote",
+		"vemdavot",
+		"vemsite",
+		"vemsit",
+		"vemtumėte",
+		"vemtumėt",
+		"vemk",
+		"vemki",
+		"vemkime",
+		"vemkim",
+		"vemkite",
+		"vemkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vémk, vémki",
 					"secondPlural": "vémkite, vémkit",
 					"firstPlural": "vémkime, vémkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vemiu",
+					"secondSingular": "vemi",
+					"thirdSingular": "vemia",
+					"firstPlural": "vemiame, vemiam",
+					"secondPlural": "vemiate, vemiat",
+					"thirdPlural": "vemia"
+				},
+				"past": {
+					"firstSingular": "vėmiau",
+					"secondSingular": "vėmei",
+					"thirdSingular": "vėmė",
+					"firstPlural": "vėmėme, vėmėm",
+					"secondPlural": "vėmėte, vėmėt",
+					"thirdPlural": "vėmė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vemdavau",
+					"secondSingular": "vemdavai",
+					"thirdSingular": "vemdavo",
+					"firstPlural": "vemdavome, vemdavom",
+					"secondPlural": "vemdavote, vemdavot",
+					"thirdPlural": "vemdavo"
+				},
+				"future": {
+					"firstSingular": "vemsiu",
+					"secondSingular": "vemsi",
+					"thirdSingular": "vems",
+					"firstPlural": "vemsime, vemsim",
+					"secondPlural": "vemsite, vemsit",
+					"thirdPlural": "vems"
+				},
+				"conditional": {
+					"firstSingular": "vemčiau",
+					"secondSingular": "vemtum, vemtumei",
+					"thirdSingular": "vemtų",
+					"firstPlural": "vemtumėme, vemtumėm, vemtume",
+					"secondPlural": "vemtumėte, vemtumėt",
+					"thirdPlural": "vemtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vemk, vemki",
+					"secondPlural": "vemkite, vemkit",
+					"firstPlural": "vemkime, vemkim"
 				}
 			}
 		}

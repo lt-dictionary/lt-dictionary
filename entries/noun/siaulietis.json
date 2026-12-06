@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "šiauliẽtis",
 	"plain": "šiaulietis",
+	"stressedForms": [
+		"šiauliẽtis"
+	],
+	"plainForms": [
+		"šiaulietis",
+		"šiauliečiai",
+		"šiauliečio",
+		"šiauliečių",
+		"šiauliečiui",
+		"šiauliečiams",
+		"šiaulietį",
+		"šiauliečius",
+		"šiauliečiu",
+		"šiauliečiais",
+		"šiaulietyje",
+		"šiauliečiuose",
+		"šiaulieti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "šiauliẽčiais",
 					"locative": "šiauliẽčiuose",
 					"vocative": "šiauliẽčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiaulietis",
+					"genitive": "šiauliečio",
+					"dative": "šiauliečiui",
+					"accusative": "šiaulietį",
+					"instrumental": "šiauliečiu",
+					"locative": "šiaulietyje",
+					"vocative": "šiaulieti"
+				},
+				"plural": {
+					"nominative": "šiauliečiai",
+					"genitive": "šiauliečių",
+					"dative": "šiauliečiams",
+					"accusative": "šiauliečius",
+					"instrumental": "šiauliečiais",
+					"locative": "šiauliečiuose",
+					"vocative": "šiauliečiai"
 				}
 			}
 		}

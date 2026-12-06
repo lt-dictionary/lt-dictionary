@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sukel̃ti",
 	"plain": "sukelti",
+	"stressedForms": [
+		"sukel̃ti"
+	],
+	"plainForms": [
+		"sukelti",
+		"sukeliu",
+		"sukėliau",
+		"sukeldavau",
+		"sukelsiu",
+		"sukelčiau",
+		"sukeli",
+		"sukėlei",
+		"sukeldavai",
+		"sukelsi",
+		"sukeltum",
+		"sukeltumei",
+		"sukelia",
+		"sukėlė",
+		"sukeldavo",
+		"sukels",
+		"sukeltų",
+		"sukeliame",
+		"sukeliam",
+		"sukėlėme",
+		"sukėlėm",
+		"sukeldavome",
+		"sukeldavom",
+		"sukelsime",
+		"sukelsim",
+		"sukeltumėme",
+		"sukeltumėm",
+		"sukeltume",
+		"sukeliate",
+		"sukeliat",
+		"sukėlėte",
+		"sukėlėt",
+		"sukeldavote",
+		"sukeldavot",
+		"sukelsite",
+		"sukelsit",
+		"sukeltumėte",
+		"sukeltumėt",
+		"sukelk",
+		"sukelki",
+		"sukelkime",
+		"sukelkim",
+		"sukelkite",
+		"sukelkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sukel̃k, sukel̃ki",
 					"secondPlural": "sukel̃kite, sukel̃kit",
 					"firstPlural": "sukel̃kime, sukel̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sukeliu",
+					"secondSingular": "sukeli",
+					"thirdSingular": "sukelia",
+					"firstPlural": "sukeliame, sukeliam",
+					"secondPlural": "sukeliate, sukeliat",
+					"thirdPlural": "sukelia"
+				},
+				"past": {
+					"firstSingular": "sukėliau",
+					"secondSingular": "sukėlei",
+					"thirdSingular": "sukėlė",
+					"firstPlural": "sukėlėme, sukėlėm",
+					"secondPlural": "sukėlėte, sukėlėt",
+					"thirdPlural": "sukėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sukeldavau",
+					"secondSingular": "sukeldavai",
+					"thirdSingular": "sukeldavo",
+					"firstPlural": "sukeldavome, sukeldavom",
+					"secondPlural": "sukeldavote, sukeldavot",
+					"thirdPlural": "sukeldavo"
+				},
+				"future": {
+					"firstSingular": "sukelsiu",
+					"secondSingular": "sukelsi",
+					"thirdSingular": "sukels",
+					"firstPlural": "sukelsime, sukelsim",
+					"secondPlural": "sukelsite, sukelsit",
+					"thirdPlural": "sukels"
+				},
+				"conditional": {
+					"firstSingular": "sukelčiau",
+					"secondSingular": "sukeltum, sukeltumei",
+					"thirdSingular": "sukeltų",
+					"firstPlural": "sukeltumėme, sukeltumėm, sukeltume",
+					"secondPlural": "sukeltumėte, sukeltumėt",
+					"thirdPlural": "sukeltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sukelk, sukelki",
+					"secondPlural": "sukelkite, sukelkit",
+					"firstPlural": "sukelkime, sukelkim"
 				}
 			}
 		}

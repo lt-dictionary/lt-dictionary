@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apsimèsti",
 	"plain": "apsimesti",
+	"stressedForms": [
+		"apsimèsti"
+	],
+	"plainForms": [
+		"apsimesti",
+		"apsimetu",
+		"apsimečiau",
+		"apsimesdavau",
+		"apsimesiu",
+		"apsimesčiau",
+		"apsimeti",
+		"apsimetei",
+		"apsimesdavai",
+		"apsimesi",
+		"apsimestum",
+		"apsimestumei",
+		"apsimeta",
+		"apsimetė",
+		"apsimesdavo",
+		"apsimes",
+		"apsimestų",
+		"apsimetame",
+		"apsimetam",
+		"apsimetėme",
+		"apsimetėm",
+		"apsimesdavome",
+		"apsimesdavom",
+		"apsimesime",
+		"apsimesim",
+		"apsimestumėme",
+		"apsimestumėm",
+		"apsimestume",
+		"apsimetate",
+		"apsimetat",
+		"apsimetėte",
+		"apsimetėt",
+		"apsimesdavote",
+		"apsimesdavot",
+		"apsimesite",
+		"apsimesit",
+		"apsimestumėte",
+		"apsimestumėt",
+		"apsimesk",
+		"apsimeski",
+		"apsimeskime",
+		"apsimeskim",
+		"apsimeskite",
+		"apsimeskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apsimèsk, apsimèski",
 					"secondPlural": "apsimèskite, apsimèskit",
 					"firstPlural": "apsimèskime, apsimèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apsimetu",
+					"secondSingular": "apsimeti",
+					"thirdSingular": "apsimeta",
+					"firstPlural": "apsimetame, apsimetam",
+					"secondPlural": "apsimetate, apsimetat",
+					"thirdPlural": "apsimeta"
+				},
+				"past": {
+					"firstSingular": "apsimečiau",
+					"secondSingular": "apsimetei",
+					"thirdSingular": "apsimetė",
+					"firstPlural": "apsimetėme, apsimetėm",
+					"secondPlural": "apsimetėte, apsimetėt",
+					"thirdPlural": "apsimetė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apsimesdavau",
+					"secondSingular": "apsimesdavai",
+					"thirdSingular": "apsimesdavo",
+					"firstPlural": "apsimesdavome, apsimesdavom",
+					"secondPlural": "apsimesdavote, apsimesdavot",
+					"thirdPlural": "apsimesdavo"
+				},
+				"future": {
+					"firstSingular": "apsimesiu",
+					"secondSingular": "apsimesi",
+					"thirdSingular": "apsimes",
+					"firstPlural": "apsimesime, apsimesim",
+					"secondPlural": "apsimesite, apsimesit",
+					"thirdPlural": "apsimes"
+				},
+				"conditional": {
+					"firstSingular": "apsimesčiau",
+					"secondSingular": "apsimestum, apsimestumei",
+					"thirdSingular": "apsimestų",
+					"firstPlural": "apsimestumėme, apsimestumėm, apsimestume",
+					"secondPlural": "apsimestumėte, apsimestumėt",
+					"thirdPlural": "apsimestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apsimesk, apsimeski",
+					"secondPlural": "apsimeskite, apsimeskit",
+					"firstPlural": "apsimeskime, apsimeskim"
 				}
 			}
 		}

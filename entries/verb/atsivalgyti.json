@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsivalgýti",
 	"plain": "atsivalgyti",
+	"stressedForms": [
+		"atsivalgýti"
+	],
+	"plainForms": [
+		"atsivalgyti",
+		"atsivalgau",
+		"atsivalgiau",
+		"atsivalgydavau",
+		"atsivalgysiu",
+		"atsivalgyčiau",
+		"atsivalgai",
+		"atsivalgei",
+		"atsivalgydavai",
+		"atsivalgysi",
+		"atsivalgytum",
+		"atsivalgytumei",
+		"atsivalgo",
+		"atsivalgė",
+		"atsivalgydavo",
+		"atsivalgys",
+		"atsivalgytų",
+		"atsivalgome",
+		"atsivalgom",
+		"atsivalgėme",
+		"atsivalgėm",
+		"atsivalgydavome",
+		"atsivalgydavom",
+		"atsivalgysime",
+		"atsivalgysim",
+		"atsivalgytumėme",
+		"atsivalgytumėm",
+		"atsivalgytume",
+		"atsivalgote",
+		"atsivalgot",
+		"atsivalgėte",
+		"atsivalgėt",
+		"atsivalgydavote",
+		"atsivalgydavot",
+		"atsivalgysite",
+		"atsivalgysit",
+		"atsivalgytumėte",
+		"atsivalgytumėt",
+		"atsivalgyk",
+		"atsivalgyki",
+		"atsivalgykime",
+		"atsivalgykim",
+		"atsivalgykite",
+		"atsivalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsivalgýk, atsivalgýki",
 					"secondPlural": "atsivalgýkite, atsivalgýkit",
 					"firstPlural": "atsivalgýkime, atsivalgýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsivalgau",
+					"secondSingular": "atsivalgai",
+					"thirdSingular": "atsivalgo",
+					"firstPlural": "atsivalgome, atsivalgom",
+					"secondPlural": "atsivalgote, atsivalgot",
+					"thirdPlural": "atsivalgo"
+				},
+				"past": {
+					"firstSingular": "atsivalgiau",
+					"secondSingular": "atsivalgei",
+					"thirdSingular": "atsivalgė",
+					"firstPlural": "atsivalgėme, atsivalgėm",
+					"secondPlural": "atsivalgėte, atsivalgėt",
+					"thirdPlural": "atsivalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsivalgydavau",
+					"secondSingular": "atsivalgydavai",
+					"thirdSingular": "atsivalgydavo",
+					"firstPlural": "atsivalgydavome, atsivalgydavom",
+					"secondPlural": "atsivalgydavote, atsivalgydavot",
+					"thirdPlural": "atsivalgydavo"
+				},
+				"future": {
+					"firstSingular": "atsivalgysiu",
+					"secondSingular": "atsivalgysi",
+					"thirdSingular": "atsivalgys",
+					"firstPlural": "atsivalgysime, atsivalgysim",
+					"secondPlural": "atsivalgysite, atsivalgysit",
+					"thirdPlural": "atsivalgys"
+				},
+				"conditional": {
+					"firstSingular": "atsivalgyčiau",
+					"secondSingular": "atsivalgytum, atsivalgytumei",
+					"thirdSingular": "atsivalgytų",
+					"firstPlural": "atsivalgytumėme, atsivalgytumėm, atsivalgytume",
+					"secondPlural": "atsivalgytumėte, atsivalgytumėt",
+					"thirdPlural": "atsivalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsivalgyk, atsivalgyki",
+					"secondPlural": "atsivalgykite, atsivalgykit",
+					"firstPlural": "atsivalgykime, atsivalgykim"
 				}
 			}
 		}

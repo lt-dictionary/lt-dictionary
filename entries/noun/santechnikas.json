@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "santèchnikas",
 	"plain": "santechnikas",
+	"stressedForms": [
+		"santèchnikas"
+	],
+	"plainForms": [
+		"santechnikas",
+		"santechnikai",
+		"santechniko",
+		"santechnikų",
+		"santechnikui",
+		"santechnikams",
+		"santechniką",
+		"santechnikus",
+		"santechniku",
+		"santechnikais",
+		"santechnike",
+		"santechnikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "santèchnikais",
 					"locative": "santèchnikuose",
 					"vocative": "santèchnikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "santechnikas",
+					"genitive": "santechniko",
+					"dative": "santechnikui",
+					"accusative": "santechniką",
+					"instrumental": "santechniku",
+					"locative": "santechnike",
+					"vocative": "santechnike"
+				},
+				"plural": {
+					"nominative": "santechnikai",
+					"genitive": "santechnikų",
+					"dative": "santechnikams",
+					"accusative": "santechnikus",
+					"instrumental": "santechnikais",
+					"locative": "santechnikuose",
+					"vocative": "santechnikai"
 				}
 			}
 		}

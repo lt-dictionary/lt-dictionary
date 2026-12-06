@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "są́žinė",
 	"plain": "sąžinė",
+	"stressedForms": [
+		"są́žinė"
+	],
+	"plainForms": [
+		"sąžinė",
+		"sąžinės",
+		"sąžinių",
+		"sąžinei",
+		"sąžinėms",
+		"sąžinę",
+		"sąžines",
+		"sąžine",
+		"sąžinėmis",
+		"sąžinėje",
+		"sąžinėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "są́žinėmis",
 					"locative": "są́žinėse",
 					"vocative": "są́žinės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sąžinė",
+					"genitive": "sąžinės",
+					"dative": "sąžinei",
+					"accusative": "sąžinę",
+					"instrumental": "sąžine",
+					"locative": "sąžinėje",
+					"vocative": "sąžine"
+				},
+				"plural": {
+					"nominative": "sąžinės",
+					"genitive": "sąžinių",
+					"dative": "sąžinėms",
+					"accusative": "sąžines",
+					"instrumental": "sąžinėmis",
+					"locative": "sąžinėse",
+					"vocative": "sąžinės"
 				}
 			}
 		}

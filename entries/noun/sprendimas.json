@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sprendìmas",
 	"plain": "sprendimas",
+	"stressedForms": [
+		"sprendìmas"
+	],
+	"plainForms": [
+		"sprendimas",
+		"sprendimai",
+		"sprendimo",
+		"sprendimų",
+		"sprendimui",
+		"sprendimams",
+		"sprendimą",
+		"sprendimus",
+		"sprendimu",
+		"sprendimais",
+		"sprendime",
+		"sprendimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sprendìmais",
 					"locative": "sprendìmuose",
 					"vocative": "sprendìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sprendimas",
+					"genitive": "sprendimo",
+					"dative": "sprendimui",
+					"accusative": "sprendimą",
+					"instrumental": "sprendimu",
+					"locative": "sprendime",
+					"vocative": "sprendime"
+				},
+				"plural": {
+					"nominative": "sprendimai",
+					"genitive": "sprendimų",
+					"dative": "sprendimams",
+					"accusative": "sprendimus",
+					"instrumental": "sprendimais",
+					"locative": "sprendimuose",
+					"vocative": "sprendimai"
 				}
 			}
 		}

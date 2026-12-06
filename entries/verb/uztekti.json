@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užtèkti",
 	"plain": "užtekti",
+	"stressedForms": [
+		"užtèkti"
+	],
+	"plainForms": [
+		"užtekti",
+		"užtenku",
+		"užtekau",
+		"užtekdavau",
+		"užteksiu",
+		"užtekčiau",
+		"užtenki",
+		"užtekai",
+		"užtekdavai",
+		"užteksi",
+		"užtektum",
+		"užtektumei",
+		"užtenka",
+		"užteko",
+		"užtekdavo",
+		"užteks",
+		"užtektų",
+		"užtenkame",
+		"užtenkam",
+		"užtekome",
+		"užtekom",
+		"užtekdavome",
+		"užtekdavom",
+		"užteksime",
+		"užteksim",
+		"užtektumėme",
+		"užtektumėm",
+		"užtektume",
+		"užtenkate",
+		"užtenkat",
+		"užtekote",
+		"užtekot",
+		"užtekdavote",
+		"užtekdavot",
+		"užteksite",
+		"užteksit",
+		"užtektumėte",
+		"užtektumėt",
+		"užtek",
+		"užteki",
+		"užtekime",
+		"užtekim",
+		"užtekite",
+		"užtekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užtèk, užtèki",
 					"secondPlural": "užtèkite, užtèkit",
 					"firstPlural": "užtèkime, užtèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užtenku",
+					"secondSingular": "užtenki",
+					"thirdSingular": "užtenka",
+					"firstPlural": "užtenkame, užtenkam",
+					"secondPlural": "užtenkate, užtenkat",
+					"thirdPlural": "užtenka"
+				},
+				"past": {
+					"firstSingular": "užtekau",
+					"secondSingular": "užtekai",
+					"thirdSingular": "užteko",
+					"firstPlural": "užtekome, užtekom",
+					"secondPlural": "užtekote, užtekot",
+					"thirdPlural": "užteko"
+				},
+				"pastFrequent": {
+					"firstSingular": "užtekdavau",
+					"secondSingular": "užtekdavai",
+					"thirdSingular": "užtekdavo",
+					"firstPlural": "užtekdavome, užtekdavom",
+					"secondPlural": "užtekdavote, užtekdavot",
+					"thirdPlural": "užtekdavo"
+				},
+				"future": {
+					"firstSingular": "užteksiu",
+					"secondSingular": "užteksi",
+					"thirdSingular": "užteks",
+					"firstPlural": "užteksime, užteksim",
+					"secondPlural": "užteksite, užteksit",
+					"thirdPlural": "užteks"
+				},
+				"conditional": {
+					"firstSingular": "užtekčiau",
+					"secondSingular": "užtektum, užtektumei",
+					"thirdSingular": "užtektų",
+					"firstPlural": "užtektumėme, užtektumėm, užtektume",
+					"secondPlural": "užtektumėte, užtektumėt",
+					"thirdPlural": "užtektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užtek, užteki",
+					"secondPlural": "užtekite, užtekit",
+					"firstPlural": "užtekime, užtekim"
 				}
 			}
 		}

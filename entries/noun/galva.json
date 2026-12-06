@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "galvà",
 	"plain": "galva",
+	"stressedForms": [
+		"galvà"
+	],
+	"plainForms": [
+		"galva",
+		"galvos",
+		"galvų",
+		"galvai",
+		"galvoms",
+		"galvą",
+		"galvas",
+		"galvomis",
+		"galvoje",
+		"galvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "galvomìs",
 					"locative": "galvosè",
 					"vocative": "gálvos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "galva",
+					"genitive": "galvos",
+					"dative": "galvai",
+					"accusative": "galvą",
+					"instrumental": "galva",
+					"locative": "galvoje",
+					"vocative": "galva"
+				},
+				"plural": {
+					"nominative": "galvos",
+					"genitive": "galvų",
+					"dative": "galvoms",
+					"accusative": "galvas",
+					"instrumental": "galvomis",
+					"locative": "galvose",
+					"vocative": "galvos"
 				}
 			}
 		}

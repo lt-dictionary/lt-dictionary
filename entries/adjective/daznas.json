@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "dãžnas",
 	"plain": "dažnas",
+	"stressedForms": [
+		"dãžnas"
+	],
+	"plainForms": [
+		"dažnas",
+		"dažni",
+		"dažna",
+		"dažnos",
+		"dažno",
+		"dažnų",
+		"dažnam",
+		"dažniems",
+		"dažnai",
+		"dažnoms",
+		"dažną",
+		"dažnus",
+		"dažnu",
+		"dažnais",
+		"dažnomis",
+		"dažname",
+		"dažnuose",
+		"dažnoje",
+		"dažnose",
+		"dažnasis",
+		"dažnieji",
+		"dažnoji",
+		"dažnosios",
+		"dažnojo",
+		"dažnųjų",
+		"dažnajam",
+		"dažniesiems",
+		"dažnajai",
+		"dažnosioms",
+		"dažnąjį",
+		"dažnuosius",
+		"dažnąją",
+		"dažnąsias",
+		"dažnuoju",
+		"dažnaisiais",
+		"dažnąja",
+		"dažnosiomis",
+		"dažnajame",
+		"dažnuosiuose",
+		"dažnojoje",
+		"dažnosiose",
+		"dažnesnis",
+		"dažnesni",
+		"dažnesnė",
+		"dažnesnės",
+		"dažnesnio",
+		"dažnesnių",
+		"dažnesniam",
+		"dažnesniems",
+		"dažnesnei",
+		"dažnesnėms",
+		"dažnesnį",
+		"dažnesnius",
+		"dažnesnę",
+		"dažnesnes",
+		"dažnesniu",
+		"dažnesniais",
+		"dažnesne",
+		"dažnesnėmis",
+		"dažnesniame",
+		"dažnesniuose",
+		"dažnesnėje",
+		"dažnesnėse",
+		"dažniausias",
+		"dažniausi",
+		"dažniausia",
+		"dažniausios",
+		"dažniausio",
+		"dažniausių",
+		"dažniausiam",
+		"dažniausiems",
+		"dažniausiai",
+		"dažniausioms",
+		"dažniausią",
+		"dažniausius",
+		"dažniausiu",
+		"dažniausiais",
+		"dažniausiomis",
+		"dažniausiame",
+		"dažniausiuose",
+		"dažniausioje",
+		"dažniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "dažniáusiomis",
 					"locative": "dažniáusiose",
 					"vocative": "dažniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dažnas",
+					"genitive": "dažno",
+					"dative": "dažnam",
+					"accusative": "dažną",
+					"instrumental": "dažnu",
+					"locative": "dažname",
+					"vocative": "dažnas"
+				},
+				"masculine.plural": {
+					"nominative": "dažni",
+					"genitive": "dažnų",
+					"dative": "dažniems",
+					"accusative": "dažnus",
+					"instrumental": "dažnais",
+					"locative": "dažnuose",
+					"vocative": "dažni"
+				},
+				"feminine.singular": {
+					"nominative": "dažna",
+					"genitive": "dažnos",
+					"dative": "dažnai",
+					"accusative": "dažną",
+					"instrumental": "dažna",
+					"locative": "dažnoje",
+					"vocative": "dažna"
+				},
+				"feminine.plural": {
+					"nominative": "dažnos",
+					"genitive": "dažnų",
+					"dative": "dažnoms",
+					"accusative": "dažnas",
+					"instrumental": "dažnomis",
+					"locative": "dažnose",
+					"vocative": "dažnos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dažnasis",
+					"genitive": "dažnojo",
+					"dative": "dažnajam",
+					"accusative": "dažnąjį",
+					"instrumental": "dažnuoju",
+					"locative": "dažnajame",
+					"vocative": "dažnasis"
+				},
+				"masculine.plural": {
+					"nominative": "dažnieji",
+					"genitive": "dažnųjų",
+					"dative": "dažniesiems",
+					"accusative": "dažnuosius",
+					"instrumental": "dažnaisiais",
+					"locative": "dažnuosiuose",
+					"vocative": "dažnieji"
+				},
+				"feminine.singular": {
+					"nominative": "dažnoji",
+					"genitive": "dažnosios",
+					"dative": "dažnajai",
+					"accusative": "dažnąją",
+					"instrumental": "dažnąja",
+					"locative": "dažnojoje",
+					"vocative": "dažnoji"
+				},
+				"feminine.plural": {
+					"nominative": "dažnosios",
+					"genitive": "dažnųjų",
+					"dative": "dažnosioms",
+					"accusative": "dažnąsias",
+					"instrumental": "dažnosiomis",
+					"locative": "dažnosiose",
+					"vocative": "dažnosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "dažnesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dažnesnis",
+					"genitive": "dažnesnio",
+					"dative": "dažnesniam",
+					"accusative": "dažnesnį",
+					"instrumental": "dažnesniu",
+					"locative": "dažnesniame",
+					"vocative": "dažnesnis"
+				},
+				"masculine.plural": {
+					"nominative": "dažnesni",
+					"genitive": "dažnesnių",
+					"dative": "dažnesniems",
+					"accusative": "dažnesnius",
+					"instrumental": "dažnesniais",
+					"locative": "dažnesniuose",
+					"vocative": "dažnesni"
+				},
+				"feminine.singular": {
+					"nominative": "dažnesnė",
+					"genitive": "dažnesnės",
+					"dative": "dažnesnei",
+					"accusative": "dažnesnę",
+					"instrumental": "dažnesne",
+					"locative": "dažnesnėje",
+					"vocative": "dažnesnė"
+				},
+				"feminine.plural": {
+					"nominative": "dažnesnės",
+					"genitive": "dažnesnių",
+					"dative": "dažnesnėms",
+					"accusative": "dažnesnes",
+					"instrumental": "dažnesnėmis",
+					"locative": "dažnesnėse",
+					"vocative": "dažnesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "dažniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "dažniausias",
+					"genitive": "dažniausio",
+					"dative": "dažniausiam",
+					"accusative": "dažniausią",
+					"instrumental": "dažniausiu",
+					"locative": "dažniausiame",
+					"vocative": "dažniausias"
+				},
+				"masculine.plural": {
+					"nominative": "dažniausi",
+					"genitive": "dažniausių",
+					"dative": "dažniausiems",
+					"accusative": "dažniausius",
+					"instrumental": "dažniausiais",
+					"locative": "dažniausiuose",
+					"vocative": "dažniausi"
+				},
+				"feminine.singular": {
+					"nominative": "dažniausia",
+					"genitive": "dažniausios",
+					"dative": "dažniausiai",
+					"accusative": "dažniausią",
+					"instrumental": "dažniausia",
+					"locative": "dažniausioje",
+					"vocative": "dažniausia"
+				},
+				"feminine.plural": {
+					"nominative": "dažniausios",
+					"genitive": "dažniausių",
+					"dative": "dažniausioms",
+					"accusative": "dažniausias",
+					"instrumental": "dažniausiomis",
+					"locative": "dažniausiose",
+					"vocative": "dažniausios"
 				}
 			}
 		}

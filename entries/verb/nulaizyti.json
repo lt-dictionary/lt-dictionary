@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nulaižýti",
 	"plain": "nulaižyti",
+	"stressedForms": [
+		"nulaižýti"
+	],
+	"plainForms": [
+		"nulaižyti",
+		"nulaižau",
+		"nulaižiau",
+		"nulaižydavau",
+		"nulaižysiu",
+		"nulaižyčiau",
+		"nulaižai",
+		"nulaižei",
+		"nulaižydavai",
+		"nulaižysi",
+		"nulaižytum",
+		"nulaižytumei",
+		"nulaižo",
+		"nulaižė",
+		"nulaižydavo",
+		"nulaižys",
+		"nulaižytų",
+		"nulaižome",
+		"nulaižom",
+		"nulaižėme",
+		"nulaižėm",
+		"nulaižydavome",
+		"nulaižydavom",
+		"nulaižysime",
+		"nulaižysim",
+		"nulaižytumėme",
+		"nulaižytumėm",
+		"nulaižytume",
+		"nulaižote",
+		"nulaižot",
+		"nulaižėte",
+		"nulaižėt",
+		"nulaižydavote",
+		"nulaižydavot",
+		"nulaižysite",
+		"nulaižysit",
+		"nulaižytumėte",
+		"nulaižytumėt",
+		"nulaižyk",
+		"nulaižyki",
+		"nulaižykime",
+		"nulaižykim",
+		"nulaižykite",
+		"nulaižykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nulaižýk, nulaižýki",
 					"secondPlural": "nulaižýkite, nulaižýkit",
 					"firstPlural": "nulaižýkime, nulaižýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nulaižau",
+					"secondSingular": "nulaižai",
+					"thirdSingular": "nulaižo",
+					"firstPlural": "nulaižome, nulaižom",
+					"secondPlural": "nulaižote, nulaižot",
+					"thirdPlural": "nulaižo"
+				},
+				"past": {
+					"firstSingular": "nulaižiau",
+					"secondSingular": "nulaižei",
+					"thirdSingular": "nulaižė",
+					"firstPlural": "nulaižėme, nulaižėm",
+					"secondPlural": "nulaižėte, nulaižėt",
+					"thirdPlural": "nulaižė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nulaižydavau",
+					"secondSingular": "nulaižydavai",
+					"thirdSingular": "nulaižydavo",
+					"firstPlural": "nulaižydavome, nulaižydavom",
+					"secondPlural": "nulaižydavote, nulaižydavot",
+					"thirdPlural": "nulaižydavo"
+				},
+				"future": {
+					"firstSingular": "nulaižysiu",
+					"secondSingular": "nulaižysi",
+					"thirdSingular": "nulaižys",
+					"firstPlural": "nulaižysime, nulaižysim",
+					"secondPlural": "nulaižysite, nulaižysit",
+					"thirdPlural": "nulaižys"
+				},
+				"conditional": {
+					"firstSingular": "nulaižyčiau",
+					"secondSingular": "nulaižytum, nulaižytumei",
+					"thirdSingular": "nulaižytų",
+					"firstPlural": "nulaižytumėme, nulaižytumėm, nulaižytume",
+					"secondPlural": "nulaižytumėte, nulaižytumėt",
+					"thirdPlural": "nulaižytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nulaižyk, nulaižyki",
+					"secondPlural": "nulaižykite, nulaižykit",
+					"firstPlural": "nulaižykime, nulaižykim"
 				}
 			}
 		}

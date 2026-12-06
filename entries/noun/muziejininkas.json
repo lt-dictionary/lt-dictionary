@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "muziẽjininkas",
 	"plain": "muziejininkas",
+	"stressedForms": [
+		"muziẽjininkas"
+	],
+	"plainForms": [
+		"muziejininkas",
+		"muziejininkai",
+		"muziejininko",
+		"muziejininkų",
+		"muziejininkui",
+		"muziejininkams",
+		"muziejininką",
+		"muziejininkus",
+		"muziejininku",
+		"muziejininkais",
+		"muziejininke",
+		"muziejininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "muziẽjininkais",
 					"locative": "muziẽjininkuose",
 					"vocative": "muziẽjininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "muziejininkas",
+					"genitive": "muziejininko",
+					"dative": "muziejininkui",
+					"accusative": "muziejininką",
+					"instrumental": "muziejininku",
+					"locative": "muziejininke",
+					"vocative": "muziejininke"
+				},
+				"plural": {
+					"nominative": "muziejininkai",
+					"genitive": "muziejininkų",
+					"dative": "muziejininkams",
+					"accusative": "muziejininkus",
+					"instrumental": "muziejininkais",
+					"locative": "muziejininkuose",
+					"vocative": "muziejininkai"
 				}
 			}
 		}

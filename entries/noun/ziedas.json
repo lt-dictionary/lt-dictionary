@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žíedas",
 	"plain": "žiedas",
+	"stressedForms": [
+		"žíedas"
+	],
+	"plainForms": [
+		"žiedas",
+		"žiedai",
+		"žiedo",
+		"žiedų",
+		"žiedui",
+		"žiedams",
+		"žiedą",
+		"žiedus",
+		"žiedu",
+		"žiedais",
+		"žiede",
+		"žieduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žiedaĩs",
 					"locative": "žieduosè",
 					"vocative": "žiedaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žiedas",
+					"genitive": "žiedo",
+					"dative": "žiedui",
+					"accusative": "žiedą",
+					"instrumental": "žiedu",
+					"locative": "žiede",
+					"vocative": "žiede"
+				},
+				"plural": {
+					"nominative": "žiedai",
+					"genitive": "žiedų",
+					"dative": "žiedams",
+					"accusative": "žiedus",
+					"instrumental": "žiedais",
+					"locative": "žieduose",
+					"vocative": "žiedai"
 				}
 			}
 		}

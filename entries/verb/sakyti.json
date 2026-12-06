@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sakýti",
 	"plain": "sakyti",
+	"stressedForms": [
+		"sakýti"
+	],
+	"plainForms": [
+		"sakyti",
+		"sakau",
+		"sakiau",
+		"sakydavau",
+		"sakysiu",
+		"sakyčiau",
+		"sakai",
+		"sakei",
+		"sakydavai",
+		"sakysi",
+		"sakytum",
+		"sakytumei",
+		"sako",
+		"sakė",
+		"sakydavo",
+		"sakys",
+		"sakytų",
+		"sakome",
+		"sakom",
+		"sakėme",
+		"sakėm",
+		"sakydavome",
+		"sakydavom",
+		"sakysime",
+		"sakysim",
+		"sakytumėme",
+		"sakytumėm",
+		"sakytume",
+		"sakote",
+		"sakot",
+		"sakėte",
+		"sakėt",
+		"sakydavote",
+		"sakydavot",
+		"sakysite",
+		"sakysit",
+		"sakytumėte",
+		"sakytumėt",
+		"sakyk",
+		"sakyki",
+		"sakykime",
+		"sakykim",
+		"sakykite",
+		"sakykit"
+	],
 	"facts": [
 		{
 			"key": "imperfective"
@@ -87,6 +136,88 @@
 					"secondSingular": "sakýk, sakýki",
 					"secondPlural": "sakýkite, sakýkit",
 					"firstPlural": "sakýkime, sakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sakau",
+					"secondSingular": "sakai",
+					"thirdSingular": "sako",
+					"firstPlural": "sakome, sakom",
+					"secondPlural": "sakote, sakot",
+					"thirdPlural": "sako"
+				},
+				"past": {
+					"firstSingular": "sakiau",
+					"secondSingular": "sakei",
+					"thirdSingular": "sakė",
+					"firstPlural": "sakėme, sakėm",
+					"secondPlural": "sakėte, sakėt",
+					"thirdPlural": "sakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sakydavau",
+					"secondSingular": "sakydavai",
+					"thirdSingular": "sakydavo",
+					"firstPlural": "sakydavome, sakydavom",
+					"secondPlural": "sakydavote, sakydavot",
+					"thirdPlural": "sakydavo"
+				},
+				"future": {
+					"firstSingular": "sakysiu",
+					"secondSingular": "sakysi",
+					"thirdSingular": "sakys",
+					"firstPlural": "sakysime, sakysim",
+					"secondPlural": "sakysite, sakysit",
+					"thirdPlural": "sakys"
+				},
+				"conditional": {
+					"firstSingular": "sakyčiau",
+					"secondSingular": "sakytum, sakytumei",
+					"thirdSingular": "sakytų",
+					"firstPlural": "sakytumėme, sakytumėm, sakytume",
+					"secondPlural": "sakytumėte, sakytumėt",
+					"thirdPlural": "sakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sakyk, sakyki",
+					"secondPlural": "sakykite, sakykit",
+					"firstPlural": "sakykime, sakykim"
 				}
 			}
 		}

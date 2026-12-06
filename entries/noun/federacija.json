@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "federãcija",
 	"plain": "federacija",
+	"stressedForms": [
+		"federãcija"
+	],
+	"plainForms": [
+		"federacija",
+		"federacijos",
+		"federacijų",
+		"federacijai",
+		"federacijoms",
+		"federaciją",
+		"federacijas",
+		"federacijomis",
+		"federacijoje",
+		"federacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "federãcijomis",
 					"locative": "federãcijose",
 					"vocative": "federãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "federacija",
+					"genitive": "federacijos",
+					"dative": "federacijai",
+					"accusative": "federaciją",
+					"instrumental": "federacija",
+					"locative": "federacijoje",
+					"vocative": "federacija"
+				},
+				"plural": {
+					"nominative": "federacijos",
+					"genitive": "federacijų",
+					"dative": "federacijoms",
+					"accusative": "federacijas",
+					"instrumental": "federacijomis",
+					"locative": "federacijose",
+					"vocative": "federacijos"
 				}
 			}
 		}

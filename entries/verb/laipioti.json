@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "laipióti",
 	"plain": "laipioti",
+	"stressedForms": [
+		"laipióti"
+	],
+	"plainForms": [
+		"laipioti",
+		"laipioju",
+		"laipiojau",
+		"laipiodavau",
+		"laipiosiu",
+		"laipiočiau",
+		"laipioji",
+		"laipiojai",
+		"laipiodavai",
+		"laipiosi",
+		"laipiotum",
+		"laipiotumei",
+		"laipioja",
+		"laipiojo",
+		"laipiodavo",
+		"laipios",
+		"laipiotų",
+		"laipiojame",
+		"laipiojam",
+		"laipiojome",
+		"laipiojom",
+		"laipiodavome",
+		"laipiodavom",
+		"laipiosime",
+		"laipiosim",
+		"laipiotumėme",
+		"laipiotumėm",
+		"laipiotume",
+		"laipiojate",
+		"laipiojat",
+		"laipiojote",
+		"laipiojot",
+		"laipiodavote",
+		"laipiodavot",
+		"laipiosite",
+		"laipiosit",
+		"laipiotumėte",
+		"laipiotumėt",
+		"laipiok",
+		"laipioki",
+		"laipiokime",
+		"laipiokim",
+		"laipiokite",
+		"laipiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "laipiók, laipióki",
 					"secondPlural": "laipiókite, laipiókit",
 					"firstPlural": "laipiókime, laipiókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laipioju",
+					"secondSingular": "laipioji",
+					"thirdSingular": "laipioja",
+					"firstPlural": "laipiojame, laipiojam",
+					"secondPlural": "laipiojate, laipiojat",
+					"thirdPlural": "laipioja"
+				},
+				"past": {
+					"firstSingular": "laipiojau",
+					"secondSingular": "laipiojai",
+					"thirdSingular": "laipiojo",
+					"firstPlural": "laipiojome, laipiojom",
+					"secondPlural": "laipiojote, laipiojot",
+					"thirdPlural": "laipiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "laipiodavau",
+					"secondSingular": "laipiodavai",
+					"thirdSingular": "laipiodavo",
+					"firstPlural": "laipiodavome, laipiodavom",
+					"secondPlural": "laipiodavote, laipiodavot",
+					"thirdPlural": "laipiodavo"
+				},
+				"future": {
+					"firstSingular": "laipiosiu",
+					"secondSingular": "laipiosi",
+					"thirdSingular": "laipios",
+					"firstPlural": "laipiosime, laipiosim",
+					"secondPlural": "laipiosite, laipiosit",
+					"thirdPlural": "laipios"
+				},
+				"conditional": {
+					"firstSingular": "laipiočiau",
+					"secondSingular": "laipiotum, laipiotumei",
+					"thirdSingular": "laipiotų",
+					"firstPlural": "laipiotumėme, laipiotumėm, laipiotume",
+					"secondPlural": "laipiotumėte, laipiotumėt",
+					"thirdPlural": "laipiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laipiok, laipioki",
+					"secondPlural": "laipiokite, laipiokit",
+					"firstPlural": "laipiokime, laipiokim"
 				}
 			}
 		}

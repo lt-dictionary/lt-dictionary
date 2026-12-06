@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "valdýti",
 	"plain": "valdyti",
+	"stressedForms": [
+		"valdýti"
+	],
+	"plainForms": [
+		"valdyti",
+		"valdau",
+		"valdžiau",
+		"valdydavau",
+		"valdysiu",
+		"valdyčiau",
+		"valdai",
+		"valdei",
+		"valdydavai",
+		"valdysi",
+		"valdytum",
+		"valdytumei",
+		"valdo",
+		"valdė",
+		"valdydavo",
+		"valdys",
+		"valdytų",
+		"valdome",
+		"valdom",
+		"valdėme",
+		"valdėm",
+		"valdydavome",
+		"valdydavom",
+		"valdysime",
+		"valdysim",
+		"valdytumėme",
+		"valdytumėm",
+		"valdytume",
+		"valdote",
+		"valdot",
+		"valdėte",
+		"valdėt",
+		"valdydavote",
+		"valdydavot",
+		"valdysite",
+		"valdysit",
+		"valdytumėte",
+		"valdytumėt",
+		"valdyk",
+		"valdyki",
+		"valdykime",
+		"valdykim",
+		"valdykite",
+		"valdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "valdýk, valdýki",
 					"secondPlural": "valdýkite, valdýkit",
 					"firstPlural": "valdýkime, valdýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valdau",
+					"secondSingular": "valdai",
+					"thirdSingular": "valdo",
+					"firstPlural": "valdome, valdom",
+					"secondPlural": "valdote, valdot",
+					"thirdPlural": "valdo"
+				},
+				"past": {
+					"firstSingular": "valdžiau",
+					"secondSingular": "valdei",
+					"thirdSingular": "valdė",
+					"firstPlural": "valdėme, valdėm",
+					"secondPlural": "valdėte, valdėt",
+					"thirdPlural": "valdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "valdydavau",
+					"secondSingular": "valdydavai",
+					"thirdSingular": "valdydavo",
+					"firstPlural": "valdydavome, valdydavom",
+					"secondPlural": "valdydavote, valdydavot",
+					"thirdPlural": "valdydavo"
+				},
+				"future": {
+					"firstSingular": "valdysiu",
+					"secondSingular": "valdysi",
+					"thirdSingular": "valdys",
+					"firstPlural": "valdysime, valdysim",
+					"secondPlural": "valdysite, valdysit",
+					"thirdPlural": "valdys"
+				},
+				"conditional": {
+					"firstSingular": "valdyčiau",
+					"secondSingular": "valdytum, valdytumei",
+					"thirdSingular": "valdytų",
+					"firstPlural": "valdytumėme, valdytumėm, valdytume",
+					"secondPlural": "valdytumėte, valdytumėt",
+					"thirdPlural": "valdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valdyk, valdyki",
+					"secondPlural": "valdykite, valdykit",
+					"firstPlural": "valdykime, valdykim"
 				}
 			}
 		}

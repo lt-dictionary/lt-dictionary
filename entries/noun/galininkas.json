@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "galiniñkas",
 	"plain": "galininkas",
+	"stressedForms": [
+		"galiniñkas"
+	],
+	"plainForms": [
+		"galininkas",
+		"galininkai",
+		"galininko",
+		"galininkų",
+		"galininkui",
+		"galininkams",
+		"galininką",
+		"galininkus",
+		"galininku",
+		"galininkais",
+		"galininke",
+		"galininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "galiniñkais",
 					"locative": "galiniñkuose",
 					"vocative": "galiniñkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "galininkas",
+					"genitive": "galininko",
+					"dative": "galininkui",
+					"accusative": "galininką",
+					"instrumental": "galininku",
+					"locative": "galininke",
+					"vocative": "galininke"
+				},
+				"plural": {
+					"nominative": "galininkai",
+					"genitive": "galininkų",
+					"dative": "galininkams",
+					"accusative": "galininkus",
+					"instrumental": "galininkais",
+					"locative": "galininkuose",
+					"vocative": "galininkai"
 				}
 			}
 		}

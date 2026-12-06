@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãctas",
 	"plain": "actas",
+	"stressedForms": [
+		"ãctas"
+	],
+	"plainForms": [
+		"actas",
+		"actai",
+		"acto",
+		"actų",
+		"actui",
+		"actams",
+		"actą",
+		"actus",
+		"actu",
+		"actais",
+		"acte",
+		"actuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ãctais",
 					"locative": "ãctuose",
 					"vocative": "ãctai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "actas",
+					"genitive": "acto",
+					"dative": "actui",
+					"accusative": "actą",
+					"instrumental": "actu",
+					"locative": "acte",
+					"vocative": "acte"
+				},
+				"plural": {
+					"nominative": "actai",
+					"genitive": "actų",
+					"dative": "actams",
+					"accusative": "actus",
+					"instrumental": "actais",
+					"locative": "actuose",
+					"vocative": "actai"
 				}
 			}
 		}

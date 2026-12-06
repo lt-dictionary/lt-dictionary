@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gražiñti",
 	"plain": "gražinti",
+	"stressedForms": [
+		"gražiñti"
+	],
+	"plainForms": [
+		"gražinti",
+		"gražinu",
+		"gražinau",
+		"gražindavau",
+		"gražinsiu",
+		"gražinčiau",
+		"gražini",
+		"gražinai",
+		"gražindavai",
+		"gražinsi",
+		"gražintum",
+		"gražintumei",
+		"gražina",
+		"gražino",
+		"gražindavo",
+		"gražins",
+		"gražintų",
+		"gražiname",
+		"gražinam",
+		"gražinome",
+		"gražinom",
+		"gražindavome",
+		"gražindavom",
+		"gražinsime",
+		"gražinsim",
+		"gražintumėme",
+		"gražintumėm",
+		"gražintume",
+		"gražinate",
+		"gražinat",
+		"gražinote",
+		"gražinot",
+		"gražindavote",
+		"gražindavot",
+		"gražinsite",
+		"gražinsit",
+		"gražintumėte",
+		"gražintumėt",
+		"gražink",
+		"gražinki",
+		"gražinkime",
+		"gražinkim",
+		"gražinkite",
+		"gražinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gražiñk, gražiñki",
 					"secondPlural": "gražiñkite, gražiñkit",
 					"firstPlural": "gražiñkime, gražiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gražinu",
+					"secondSingular": "gražini",
+					"thirdSingular": "gražina",
+					"firstPlural": "gražiname, gražinam",
+					"secondPlural": "gražinate, gražinat",
+					"thirdPlural": "gražina"
+				},
+				"past": {
+					"firstSingular": "gražinau",
+					"secondSingular": "gražinai",
+					"thirdSingular": "gražino",
+					"firstPlural": "gražinome, gražinom",
+					"secondPlural": "gražinote, gražinot",
+					"thirdPlural": "gražino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gražindavau",
+					"secondSingular": "gražindavai",
+					"thirdSingular": "gražindavo",
+					"firstPlural": "gražindavome, gražindavom",
+					"secondPlural": "gražindavote, gražindavot",
+					"thirdPlural": "gražindavo"
+				},
+				"future": {
+					"firstSingular": "gražinsiu",
+					"secondSingular": "gražinsi",
+					"thirdSingular": "gražins",
+					"firstPlural": "gražinsime, gražinsim",
+					"secondPlural": "gražinsite, gražinsit",
+					"thirdPlural": "gražins"
+				},
+				"conditional": {
+					"firstSingular": "gražinčiau",
+					"secondSingular": "gražintum, gražintumei",
+					"thirdSingular": "gražintų",
+					"firstPlural": "gražintumėme, gražintumėm, gražintume",
+					"secondPlural": "gražintumėte, gražintumėt",
+					"thirdPlural": "gražintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gražink, gražinki",
+					"secondPlural": "gražinkite, gražinkit",
+					"firstPlural": "gražinkime, gražinkim"
 				}
 			}
 		}

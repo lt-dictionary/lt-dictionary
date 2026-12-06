@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pramiegóti",
 	"plain": "pramiegoti",
+	"stressedForms": [
+		"pramiegóti"
+	],
+	"plainForms": [
+		"pramiegoti",
+		"pramiegu",
+		"pramiegojau",
+		"pramiegodavau",
+		"pramiegosiu",
+		"pramiegočiau",
+		"pramiegi",
+		"pramiegojai",
+		"pramiegodavai",
+		"pramiegosi",
+		"pramiegotum",
+		"pramiegotumei",
+		"pramiega",
+		"pramiegojo",
+		"pramiegodavo",
+		"pramiegos",
+		"pramiegotų",
+		"pramiegame",
+		"pramiegam",
+		"pramiegojome",
+		"pramiegojom",
+		"pramiegodavome",
+		"pramiegodavom",
+		"pramiegosime",
+		"pramiegosim",
+		"pramiegotumėme",
+		"pramiegotumėm",
+		"pramiegotume",
+		"pramiegate",
+		"pramiegat",
+		"pramiegojote",
+		"pramiegojot",
+		"pramiegodavote",
+		"pramiegodavot",
+		"pramiegosite",
+		"pramiegosit",
+		"pramiegotumėte",
+		"pramiegotumėt",
+		"pramiegok",
+		"pramiegoki",
+		"pramiegokime",
+		"pramiegokim",
+		"pramiegokite",
+		"pramiegokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pramiegók, pramiegóki",
 					"secondPlural": "pramiegókite, pramiegókit",
 					"firstPlural": "pramiegókime, pramiegókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pramiegu",
+					"secondSingular": "pramiegi",
+					"thirdSingular": "pramiega",
+					"firstPlural": "pramiegame, pramiegam",
+					"secondPlural": "pramiegate, pramiegat",
+					"thirdPlural": "pramiega"
+				},
+				"past": {
+					"firstSingular": "pramiegojau",
+					"secondSingular": "pramiegojai",
+					"thirdSingular": "pramiegojo",
+					"firstPlural": "pramiegojome, pramiegojom",
+					"secondPlural": "pramiegojote, pramiegojot",
+					"thirdPlural": "pramiegojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pramiegodavau",
+					"secondSingular": "pramiegodavai",
+					"thirdSingular": "pramiegodavo",
+					"firstPlural": "pramiegodavome, pramiegodavom",
+					"secondPlural": "pramiegodavote, pramiegodavot",
+					"thirdPlural": "pramiegodavo"
+				},
+				"future": {
+					"firstSingular": "pramiegosiu",
+					"secondSingular": "pramiegosi",
+					"thirdSingular": "pramiegos",
+					"firstPlural": "pramiegosime, pramiegosim",
+					"secondPlural": "pramiegosite, pramiegosit",
+					"thirdPlural": "pramiegos"
+				},
+				"conditional": {
+					"firstSingular": "pramiegočiau",
+					"secondSingular": "pramiegotum, pramiegotumei",
+					"thirdSingular": "pramiegotų",
+					"firstPlural": "pramiegotumėme, pramiegotumėm, pramiegotume",
+					"secondPlural": "pramiegotumėte, pramiegotumėt",
+					"thirdPlural": "pramiegotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pramiegok, pramiegoki",
+					"secondPlural": "pramiegokite, pramiegokit",
+					"firstPlural": "pramiegokime, pramiegokim"
 				}
 			}
 		}

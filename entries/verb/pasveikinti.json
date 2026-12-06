@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasvéikinti",
 	"plain": "pasveikinti",
+	"stressedForms": [
+		"pasvéikinti"
+	],
+	"plainForms": [
+		"pasveikinti",
+		"pasveikinu",
+		"pasveikinau",
+		"pasveikindavau",
+		"pasveikinsiu",
+		"pasveikinčiau",
+		"pasveikini",
+		"pasveikinai",
+		"pasveikindavai",
+		"pasveikinsi",
+		"pasveikintum",
+		"pasveikintumei",
+		"pasveikina",
+		"pasveikino",
+		"pasveikindavo",
+		"pasveikins",
+		"pasveikintų",
+		"pasveikiname",
+		"pasveikinam",
+		"pasveikinome",
+		"pasveikinom",
+		"pasveikindavome",
+		"pasveikindavom",
+		"pasveikinsime",
+		"pasveikinsim",
+		"pasveikintumėme",
+		"pasveikintumėm",
+		"pasveikintume",
+		"pasveikinate",
+		"pasveikinat",
+		"pasveikinote",
+		"pasveikinot",
+		"pasveikindavote",
+		"pasveikindavot",
+		"pasveikinsite",
+		"pasveikinsit",
+		"pasveikintumėte",
+		"pasveikintumėt",
+		"pasveikink",
+		"pasveikinki",
+		"pasveikinkime",
+		"pasveikinkim",
+		"pasveikinkite",
+		"pasveikinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasvéikink, pasvéikinki",
 					"secondPlural": "pasvéikinkite, pasvéikinkit",
 					"firstPlural": "pasvéikinkime, pasvéikinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasveikinu",
+					"secondSingular": "pasveikini",
+					"thirdSingular": "pasveikina",
+					"firstPlural": "pasveikiname, pasveikinam",
+					"secondPlural": "pasveikinate, pasveikinat",
+					"thirdPlural": "pasveikina"
+				},
+				"past": {
+					"firstSingular": "pasveikinau",
+					"secondSingular": "pasveikinai",
+					"thirdSingular": "pasveikino",
+					"firstPlural": "pasveikinome, pasveikinom",
+					"secondPlural": "pasveikinote, pasveikinot",
+					"thirdPlural": "pasveikino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasveikindavau",
+					"secondSingular": "pasveikindavai",
+					"thirdSingular": "pasveikindavo",
+					"firstPlural": "pasveikindavome, pasveikindavom",
+					"secondPlural": "pasveikindavote, pasveikindavot",
+					"thirdPlural": "pasveikindavo"
+				},
+				"future": {
+					"firstSingular": "pasveikinsiu",
+					"secondSingular": "pasveikinsi",
+					"thirdSingular": "pasveikins",
+					"firstPlural": "pasveikinsime, pasveikinsim",
+					"secondPlural": "pasveikinsite, pasveikinsit",
+					"thirdPlural": "pasveikins"
+				},
+				"conditional": {
+					"firstSingular": "pasveikinčiau",
+					"secondSingular": "pasveikintum, pasveikintumei",
+					"thirdSingular": "pasveikintų",
+					"firstPlural": "pasveikintumėme, pasveikintumėm, pasveikintume",
+					"secondPlural": "pasveikintumėte, pasveikintumėt",
+					"thirdPlural": "pasveikintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasveikink, pasveikinki",
+					"secondPlural": "pasveikinkite, pasveikinkit",
+					"firstPlural": "pasveikinkime, pasveikinkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "medžióti",
 	"plain": "medžioti",
+	"stressedForms": [
+		"medžióti"
+	],
+	"plainForms": [
+		"medžioti",
+		"medžioju",
+		"medžiojau",
+		"medžiodavau",
+		"medžiosiu",
+		"medžiočiau",
+		"medžioji",
+		"medžiojai",
+		"medžiodavai",
+		"medžiosi",
+		"medžiotum",
+		"medžiotumei",
+		"medžioja",
+		"medžiojo",
+		"medžiodavo",
+		"medžios",
+		"medžiotų",
+		"medžiojame",
+		"medžiojam",
+		"medžiojome",
+		"medžiojom",
+		"medžiodavome",
+		"medžiodavom",
+		"medžiosime",
+		"medžiosim",
+		"medžiotumėme",
+		"medžiotumėm",
+		"medžiotume",
+		"medžiojate",
+		"medžiojat",
+		"medžiojote",
+		"medžiojot",
+		"medžiodavote",
+		"medžiodavot",
+		"medžiosite",
+		"medžiosit",
+		"medžiotumėte",
+		"medžiotumėt",
+		"medžiok",
+		"medžioki",
+		"medžiokime",
+		"medžiokim",
+		"medžiokite",
+		"medžiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "medžiók, medžióki",
 					"secondPlural": "medžiókite, medžiókit",
 					"firstPlural": "medžiókime, medžiókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "medžioju",
+					"secondSingular": "medžioji",
+					"thirdSingular": "medžioja",
+					"firstPlural": "medžiojame, medžiojam",
+					"secondPlural": "medžiojate, medžiojat",
+					"thirdPlural": "medžioja"
+				},
+				"past": {
+					"firstSingular": "medžiojau",
+					"secondSingular": "medžiojai",
+					"thirdSingular": "medžiojo",
+					"firstPlural": "medžiojome, medžiojom",
+					"secondPlural": "medžiojote, medžiojot",
+					"thirdPlural": "medžiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "medžiodavau",
+					"secondSingular": "medžiodavai",
+					"thirdSingular": "medžiodavo",
+					"firstPlural": "medžiodavome, medžiodavom",
+					"secondPlural": "medžiodavote, medžiodavot",
+					"thirdPlural": "medžiodavo"
+				},
+				"future": {
+					"firstSingular": "medžiosiu",
+					"secondSingular": "medžiosi",
+					"thirdSingular": "medžios",
+					"firstPlural": "medžiosime, medžiosim",
+					"secondPlural": "medžiosite, medžiosit",
+					"thirdPlural": "medžios"
+				},
+				"conditional": {
+					"firstSingular": "medžiočiau",
+					"secondSingular": "medžiotum, medžiotumei",
+					"thirdSingular": "medžiotų",
+					"firstPlural": "medžiotumėme, medžiotumėm, medžiotume",
+					"secondPlural": "medžiotumėte, medžiotumėt",
+					"thirdPlural": "medžiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "medžiok, medžioki",
+					"secondPlural": "medžiokite, medžiokit",
+					"firstPlural": "medžiokime, medžiokim"
 				}
 			}
 		}

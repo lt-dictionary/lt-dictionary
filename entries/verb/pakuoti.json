@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pakúoti",
 	"plain": "pakuoti",
+	"stressedForms": [
+		"pakúoti"
+	],
+	"plainForms": [
+		"pakuoti",
+		"pakuoju",
+		"pakavau",
+		"pakuodavau",
+		"pakuosiu",
+		"pakuočiau",
+		"pakuoji",
+		"pakavai",
+		"pakuodavai",
+		"pakuosi",
+		"pakuotum",
+		"pakuotumei",
+		"pakuoja",
+		"pakavo",
+		"pakuodavo",
+		"pakuos",
+		"pakuotų",
+		"pakuojame",
+		"pakuojam",
+		"pakavome",
+		"pakavom",
+		"pakuodavome",
+		"pakuodavom",
+		"pakuosime",
+		"pakuosim",
+		"pakuotumėme",
+		"pakuotumėm",
+		"pakuotume",
+		"pakuojate",
+		"pakuojat",
+		"pakavote",
+		"pakavot",
+		"pakuodavote",
+		"pakuodavot",
+		"pakuosite",
+		"pakuosit",
+		"pakuotumėte",
+		"pakuotumėt",
+		"pakuok",
+		"pakuoki",
+		"pakuokime",
+		"pakuokim",
+		"pakuokite",
+		"pakuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pakúok, pakúoki",
 					"secondPlural": "pakúokite, pakúokit",
 					"firstPlural": "pakúokime, pakúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pakuoju",
+					"secondSingular": "pakuoji",
+					"thirdSingular": "pakuoja",
+					"firstPlural": "pakuojame, pakuojam",
+					"secondPlural": "pakuojate, pakuojat",
+					"thirdPlural": "pakuoja"
+				},
+				"past": {
+					"firstSingular": "pakavau",
+					"secondSingular": "pakavai",
+					"thirdSingular": "pakavo",
+					"firstPlural": "pakavome, pakavom",
+					"secondPlural": "pakavote, pakavot",
+					"thirdPlural": "pakavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pakuodavau",
+					"secondSingular": "pakuodavai",
+					"thirdSingular": "pakuodavo",
+					"firstPlural": "pakuodavome, pakuodavom",
+					"secondPlural": "pakuodavote, pakuodavot",
+					"thirdPlural": "pakuodavo"
+				},
+				"future": {
+					"firstSingular": "pakuosiu",
+					"secondSingular": "pakuosi",
+					"thirdSingular": "pakuos",
+					"firstPlural": "pakuosime, pakuosim",
+					"secondPlural": "pakuosite, pakuosit",
+					"thirdPlural": "pakuos"
+				},
+				"conditional": {
+					"firstSingular": "pakuočiau",
+					"secondSingular": "pakuotum, pakuotumei",
+					"thirdSingular": "pakuotų",
+					"firstPlural": "pakuotumėme, pakuotumėm, pakuotume",
+					"secondPlural": "pakuotumėte, pakuotumėt",
+					"thirdPlural": "pakuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pakuok, pakuoki",
+					"secondPlural": "pakuokite, pakuokit",
+					"firstPlural": "pakuokime, pakuokim"
 				}
 			}
 		}

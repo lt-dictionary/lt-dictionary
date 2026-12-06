@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "praeĩti",
 	"plain": "praeiti",
+	"stressedForms": [
+		"praeĩti"
+	],
+	"plainForms": [
+		"praeiti",
+		"praeinu",
+		"praėjau",
+		"praeidavau",
+		"praeisiu",
+		"praeičiau",
+		"praeini",
+		"praėjai",
+		"praeidavai",
+		"praeisi",
+		"praeitum",
+		"praeitumei",
+		"praeina",
+		"praėjo",
+		"praeidavo",
+		"praeis",
+		"praeitų",
+		"praeiname",
+		"praeinam",
+		"praėjome",
+		"praėjom",
+		"praeidavome",
+		"praeidavom",
+		"praeisime",
+		"praeisim",
+		"praeitumėme",
+		"praeitumėm",
+		"praeitume",
+		"praeinate",
+		"praeinat",
+		"praėjote",
+		"praėjot",
+		"praeidavote",
+		"praeidavot",
+		"praeisite",
+		"praeisit",
+		"praeitumėte",
+		"praeitumėt",
+		"praeik",
+		"praeiki",
+		"praeikime",
+		"praeikim",
+		"praeikite",
+		"praeikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "praeĩk, praeĩki",
 					"secondPlural": "praeĩkite, praeĩkit",
 					"firstPlural": "praeĩkime, praeĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "praeinu",
+					"secondSingular": "praeini",
+					"thirdSingular": "praeina",
+					"firstPlural": "praeiname, praeinam",
+					"secondPlural": "praeinate, praeinat",
+					"thirdPlural": "praeina"
+				},
+				"past": {
+					"firstSingular": "praėjau",
+					"secondSingular": "praėjai",
+					"thirdSingular": "praėjo",
+					"firstPlural": "praėjome, praėjom",
+					"secondPlural": "praėjote, praėjot",
+					"thirdPlural": "praėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "praeidavau",
+					"secondSingular": "praeidavai",
+					"thirdSingular": "praeidavo",
+					"firstPlural": "praeidavome, praeidavom",
+					"secondPlural": "praeidavote, praeidavot",
+					"thirdPlural": "praeidavo"
+				},
+				"future": {
+					"firstSingular": "praeisiu",
+					"secondSingular": "praeisi",
+					"thirdSingular": "praeis",
+					"firstPlural": "praeisime, praeisim",
+					"secondPlural": "praeisite, praeisit",
+					"thirdPlural": "praeis"
+				},
+				"conditional": {
+					"firstSingular": "praeičiau",
+					"secondSingular": "praeitum, praeitumei",
+					"thirdSingular": "praeitų",
+					"firstPlural": "praeitumėme, praeitumėm, praeitume",
+					"secondPlural": "praeitumėte, praeitumėt",
+					"thirdPlural": "praeitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "praeik, praeiki",
+					"secondPlural": "praeikite, praeikit",
+					"firstPlural": "praeikime, praeikim"
 				}
 			}
 		}

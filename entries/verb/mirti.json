@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mir̃ti",
 	"plain": "mirti",
+	"stressedForms": [
+		"mir̃ti"
+	],
+	"plainForms": [
+		"mirti",
+		"mirštu",
+		"miriau",
+		"mirdavau",
+		"mirsiu",
+		"mirčiau",
+		"miršti",
+		"mirei",
+		"mirdavai",
+		"mirsi",
+		"mirtum",
+		"mirtumei",
+		"miršta",
+		"mirė",
+		"mirdavo",
+		"mirs",
+		"mirtų",
+		"mirštame",
+		"mirštam",
+		"mirėme",
+		"mirėm",
+		"mirdavome",
+		"mirdavom",
+		"mirsime",
+		"mirsim",
+		"mirtumėme",
+		"mirtumėm",
+		"mirtume",
+		"mirštate",
+		"mirštat",
+		"mirėte",
+		"mirėt",
+		"mirdavote",
+		"mirdavot",
+		"mirsite",
+		"mirsit",
+		"mirtumėte",
+		"mirtumėt",
+		"mirk",
+		"mirki",
+		"mirkime",
+		"mirkim",
+		"mirkite",
+		"mirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mir̃k, mir̃ki",
 					"secondPlural": "mir̃kite, mir̃kit",
 					"firstPlural": "mir̃kime, mir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mirštu",
+					"secondSingular": "miršti",
+					"thirdSingular": "miršta",
+					"firstPlural": "mirštame, mirštam",
+					"secondPlural": "mirštate, mirštat",
+					"thirdPlural": "miršta"
+				},
+				"past": {
+					"firstSingular": "miriau",
+					"secondSingular": "mirei",
+					"thirdSingular": "mirė",
+					"firstPlural": "mirėme, mirėm",
+					"secondPlural": "mirėte, mirėt",
+					"thirdPlural": "mirė"
+				},
+				"pastFrequent": {
+					"firstSingular": "mirdavau",
+					"secondSingular": "mirdavai",
+					"thirdSingular": "mirdavo",
+					"firstPlural": "mirdavome, mirdavom",
+					"secondPlural": "mirdavote, mirdavot",
+					"thirdPlural": "mirdavo"
+				},
+				"future": {
+					"firstSingular": "mirsiu",
+					"secondSingular": "mirsi",
+					"thirdSingular": "mirs",
+					"firstPlural": "mirsime, mirsim",
+					"secondPlural": "mirsite, mirsit",
+					"thirdPlural": "mirs"
+				},
+				"conditional": {
+					"firstSingular": "mirčiau",
+					"secondSingular": "mirtum, mirtumei",
+					"thirdSingular": "mirtų",
+					"firstPlural": "mirtumėme, mirtumėm, mirtume",
+					"secondPlural": "mirtumėte, mirtumėt",
+					"thirdPlural": "mirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mirk, mirki",
+					"secondPlural": "mirkite, mirkit",
+					"firstPlural": "mirkime, mirkim"
 				}
 			}
 		}

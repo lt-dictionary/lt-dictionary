@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "nètvarka",
 	"plain": "netvarka",
+	"stressedForms": [
+		"nètvarka"
+	],
+	"plainForms": [
+		"netvarka",
+		"netvarkos",
+		"netvarkų",
+		"netvarkai",
+		"netvarkoms",
+		"netvarką",
+		"netvarkas",
+		"netvarkomis",
+		"netvarkoje",
+		"netvarkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "nètvarkomis",
 					"locative": "nètvarkose",
 					"vocative": "nètvarkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "netvarka",
+					"genitive": "netvarkos",
+					"dative": "netvarkai",
+					"accusative": "netvarką",
+					"instrumental": "netvarka",
+					"locative": "netvarkoje",
+					"vocative": "netvarka"
+				},
+				"plural": {
+					"nominative": "netvarkos",
+					"genitive": "netvarkų",
+					"dative": "netvarkoms",
+					"accusative": "netvarkas",
+					"instrumental": "netvarkomis",
+					"locative": "netvarkose",
+					"vocative": "netvarkos"
 				}
 			}
 		}

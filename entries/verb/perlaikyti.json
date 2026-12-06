@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perlaikýti",
 	"plain": "perlaikyti",
+	"stressedForms": [
+		"perlaikýti"
+	],
+	"plainForms": [
+		"perlaikyti",
+		"perlaikau",
+		"perlaikiau",
+		"perlaikydavau",
+		"perlaikysiu",
+		"perlaikyčiau",
+		"perlaikai",
+		"perlaikei",
+		"perlaikydavai",
+		"perlaikysi",
+		"perlaikytum",
+		"perlaikytumei",
+		"perlaiko",
+		"perlaikė",
+		"perlaikydavo",
+		"perlaikys",
+		"perlaikytų",
+		"perlaikome",
+		"perlaikom",
+		"perlaikėme",
+		"perlaikėm",
+		"perlaikydavome",
+		"perlaikydavom",
+		"perlaikysime",
+		"perlaikysim",
+		"perlaikytumėme",
+		"perlaikytumėm",
+		"perlaikytume",
+		"perlaikote",
+		"perlaikot",
+		"perlaikėte",
+		"perlaikėt",
+		"perlaikydavote",
+		"perlaikydavot",
+		"perlaikysite",
+		"perlaikysit",
+		"perlaikytumėte",
+		"perlaikytumėt",
+		"perlaikyk",
+		"perlaikyki",
+		"perlaikykime",
+		"perlaikykim",
+		"perlaikykite",
+		"perlaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perlaikýk, perlaikýki",
 					"secondPlural": "perlaikýkite, perlaikýkit",
 					"firstPlural": "perlaikýkime, perlaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perlaikau",
+					"secondSingular": "perlaikai",
+					"thirdSingular": "perlaiko",
+					"firstPlural": "perlaikome, perlaikom",
+					"secondPlural": "perlaikote, perlaikot",
+					"thirdPlural": "perlaiko"
+				},
+				"past": {
+					"firstSingular": "perlaikiau",
+					"secondSingular": "perlaikei",
+					"thirdSingular": "perlaikė",
+					"firstPlural": "perlaikėme, perlaikėm",
+					"secondPlural": "perlaikėte, perlaikėt",
+					"thirdPlural": "perlaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "perlaikydavau",
+					"secondSingular": "perlaikydavai",
+					"thirdSingular": "perlaikydavo",
+					"firstPlural": "perlaikydavome, perlaikydavom",
+					"secondPlural": "perlaikydavote, perlaikydavot",
+					"thirdPlural": "perlaikydavo"
+				},
+				"future": {
+					"firstSingular": "perlaikysiu",
+					"secondSingular": "perlaikysi",
+					"thirdSingular": "perlaikys",
+					"firstPlural": "perlaikysime, perlaikysim",
+					"secondPlural": "perlaikysite, perlaikysit",
+					"thirdPlural": "perlaikys"
+				},
+				"conditional": {
+					"firstSingular": "perlaikyčiau",
+					"secondSingular": "perlaikytum, perlaikytumei",
+					"thirdSingular": "perlaikytų",
+					"firstPlural": "perlaikytumėme, perlaikytumėm, perlaikytume",
+					"secondPlural": "perlaikytumėte, perlaikytumėt",
+					"thirdPlural": "perlaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perlaikyk, perlaikyki",
+					"secondPlural": "perlaikykite, perlaikykit",
+					"firstPlural": "perlaikykime, perlaikykim"
 				}
 			}
 		}

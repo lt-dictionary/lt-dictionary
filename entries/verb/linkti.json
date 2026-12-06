@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "liñkti",
 	"plain": "linkti",
+	"stressedForms": [
+		"liñkti"
+	],
+	"plainForms": [
+		"linkti",
+		"linkstu",
+		"linkau",
+		"linkdavau",
+		"linksiu",
+		"linkčiau",
+		"linksti",
+		"linkai",
+		"linkdavai",
+		"linksi",
+		"linktum",
+		"linktumei",
+		"linksta",
+		"linko",
+		"linkdavo",
+		"links",
+		"linktų",
+		"linkstame",
+		"linkstam",
+		"linkome",
+		"linkom",
+		"linkdavome",
+		"linkdavom",
+		"linksime",
+		"linksim",
+		"linktumėme",
+		"linktumėm",
+		"linktume",
+		"linkstate",
+		"linkstat",
+		"linkote",
+		"linkot",
+		"linkdavote",
+		"linkdavot",
+		"linksite",
+		"linksit",
+		"linktumėte",
+		"linktumėt",
+		"link",
+		"linki",
+		"linkime",
+		"linkim",
+		"linkite",
+		"linkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "liñk, liñki",
 					"secondPlural": "liñkite, liñkit",
 					"firstPlural": "liñkime, liñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "linkstu",
+					"secondSingular": "linksti",
+					"thirdSingular": "linksta",
+					"firstPlural": "linkstame, linkstam",
+					"secondPlural": "linkstate, linkstat",
+					"thirdPlural": "linksta"
+				},
+				"past": {
+					"firstSingular": "linkau",
+					"secondSingular": "linkai",
+					"thirdSingular": "linko",
+					"firstPlural": "linkome, linkom",
+					"secondPlural": "linkote, linkot",
+					"thirdPlural": "linko"
+				},
+				"pastFrequent": {
+					"firstSingular": "linkdavau",
+					"secondSingular": "linkdavai",
+					"thirdSingular": "linkdavo",
+					"firstPlural": "linkdavome, linkdavom",
+					"secondPlural": "linkdavote, linkdavot",
+					"thirdPlural": "linkdavo"
+				},
+				"future": {
+					"firstSingular": "linksiu",
+					"secondSingular": "linksi",
+					"thirdSingular": "links",
+					"firstPlural": "linksime, linksim",
+					"secondPlural": "linksite, linksit",
+					"thirdPlural": "links"
+				},
+				"conditional": {
+					"firstSingular": "linkčiau",
+					"secondSingular": "linktum, linktumei",
+					"thirdSingular": "linktų",
+					"firstPlural": "linktumėme, linktumėm, linktume",
+					"secondPlural": "linktumėte, linktumėt",
+					"thirdPlural": "linktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "link, linki",
+					"secondPlural": "linkite, linkit",
+					"firstPlural": "linkime, linkim"
 				}
 			}
 		}

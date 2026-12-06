@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gentìs",
 	"plain": "gentis",
+	"stressedForms": [
+		"gentìs"
+	],
+	"plainForms": [
+		"gentis",
+		"gentys",
+		"genties",
+		"genčių",
+		"genčiai",
+		"gentims",
+		"gentį",
+		"gentimi",
+		"gentimis",
+		"gentyje",
+		"gentyse",
+		"gentie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "gentimìs",
 					"locative": "gentysè",
 					"vocative": "geñtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gentis",
+					"genitive": "genties",
+					"dative": "genčiai",
+					"accusative": "gentį",
+					"instrumental": "gentimi",
+					"locative": "gentyje",
+					"vocative": "gentie"
+				},
+				"plural": {
+					"nominative": "gentys",
+					"genitive": "genčių",
+					"dative": "gentims",
+					"accusative": "gentis",
+					"instrumental": "gentimis",
+					"locative": "gentyse",
+					"vocative": "gentys"
 				}
 			}
 		}

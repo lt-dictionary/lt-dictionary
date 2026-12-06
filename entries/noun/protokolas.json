@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "protokòlas",
 	"plain": "protokolas",
+	"stressedForms": [
+		"protokòlas"
+	],
+	"plainForms": [
+		"protokolas",
+		"protokolai",
+		"protokolo",
+		"protokolų",
+		"protokolui",
+		"protokolams",
+		"protokolą",
+		"protokolus",
+		"protokolu",
+		"protokolais",
+		"protokole",
+		"protokoluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "protokòlais",
 					"locative": "protokòluose",
 					"vocative": "protokòlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "protokolas",
+					"genitive": "protokolo",
+					"dative": "protokolui",
+					"accusative": "protokolą",
+					"instrumental": "protokolu",
+					"locative": "protokole",
+					"vocative": "protokole"
+				},
+				"plural": {
+					"nominative": "protokolai",
+					"genitive": "protokolų",
+					"dative": "protokolams",
+					"accusative": "protokolus",
+					"instrumental": "protokolais",
+					"locative": "protokoluose",
+					"vocative": "protokolai"
 				}
 			}
 		}

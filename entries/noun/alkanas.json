@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "álkanas",
 	"plain": "alkanas",
+	"stressedForms": [
+		"álkanas"
+	],
+	"plainForms": [
+		"alkanas",
+		"alkanai",
+		"alkano",
+		"alkanų",
+		"alkanui",
+		"alkanams",
+		"alkaną",
+		"alkanus",
+		"alkanu",
+		"alkanais",
+		"alkane",
+		"alkanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "alkanaĩs",
 					"locative": "alkanuosè",
 					"vocative": "alkanaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "alkanas",
+					"genitive": "alkano",
+					"dative": "alkanui",
+					"accusative": "alkaną",
+					"instrumental": "alkanu",
+					"locative": "alkane",
+					"vocative": "alkane"
+				},
+				"plural": {
+					"nominative": "alkanai",
+					"genitive": "alkanų",
+					"dative": "alkanams",
+					"accusative": "alkanus",
+					"instrumental": "alkanais",
+					"locative": "alkanuose",
+					"vocative": "alkanai"
 				}
 			}
 		}

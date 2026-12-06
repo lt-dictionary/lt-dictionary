@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mãžinti",
 	"plain": "mažinti",
+	"stressedForms": [
+		"mãžinti"
+	],
+	"plainForms": [
+		"mažinti",
+		"mažinu",
+		"mažinau",
+		"mažindavau",
+		"mažinsiu",
+		"mažinčiau",
+		"mažini",
+		"mažinai",
+		"mažindavai",
+		"mažinsi",
+		"mažintum",
+		"mažintumei",
+		"mažina",
+		"mažino",
+		"mažindavo",
+		"mažins",
+		"mažintų",
+		"mažiname",
+		"mažinam",
+		"mažinome",
+		"mažinom",
+		"mažindavome",
+		"mažindavom",
+		"mažinsime",
+		"mažinsim",
+		"mažintumėme",
+		"mažintumėm",
+		"mažintume",
+		"mažinate",
+		"mažinat",
+		"mažinote",
+		"mažinot",
+		"mažindavote",
+		"mažindavot",
+		"mažinsite",
+		"mažinsit",
+		"mažintumėte",
+		"mažintumėt",
+		"mažink",
+		"mažinki",
+		"mažinkime",
+		"mažinkim",
+		"mažinkite",
+		"mažinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mãžink, mãžinki",
 					"secondPlural": "mãžinkite, mãžinkit",
 					"firstPlural": "mãžinkime, mãžinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mažinu",
+					"secondSingular": "mažini",
+					"thirdSingular": "mažina",
+					"firstPlural": "mažiname, mažinam",
+					"secondPlural": "mažinate, mažinat",
+					"thirdPlural": "mažina"
+				},
+				"past": {
+					"firstSingular": "mažinau",
+					"secondSingular": "mažinai",
+					"thirdSingular": "mažino",
+					"firstPlural": "mažinome, mažinom",
+					"secondPlural": "mažinote, mažinot",
+					"thirdPlural": "mažino"
+				},
+				"pastFrequent": {
+					"firstSingular": "mažindavau",
+					"secondSingular": "mažindavai",
+					"thirdSingular": "mažindavo",
+					"firstPlural": "mažindavome, mažindavom",
+					"secondPlural": "mažindavote, mažindavot",
+					"thirdPlural": "mažindavo"
+				},
+				"future": {
+					"firstSingular": "mažinsiu",
+					"secondSingular": "mažinsi",
+					"thirdSingular": "mažins",
+					"firstPlural": "mažinsime, mažinsim",
+					"secondPlural": "mažinsite, mažinsit",
+					"thirdPlural": "mažins"
+				},
+				"conditional": {
+					"firstSingular": "mažinčiau",
+					"secondSingular": "mažintum, mažintumei",
+					"thirdSingular": "mažintų",
+					"firstPlural": "mažintumėme, mažintumėm, mažintume",
+					"secondPlural": "mažintumėte, mažintumėt",
+					"thirdPlural": "mažintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mažink, mažinki",
+					"secondPlural": "mažinkite, mažinkit",
+					"firstPlural": "mažinkime, mažinkim"
 				}
 			}
 		}

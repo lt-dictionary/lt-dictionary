@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laukìmas",
 	"plain": "laukimas",
+	"stressedForms": [
+		"laukìmas"
+	],
+	"plainForms": [
+		"laukimas",
+		"laukimai",
+		"laukimo",
+		"laukimų",
+		"laukimui",
+		"laukimams",
+		"laukimą",
+		"laukimus",
+		"laukimu",
+		"laukimais",
+		"laukime",
+		"laukimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laukìmais",
 					"locative": "laukìmuose",
 					"vocative": "laukìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laukimas",
+					"genitive": "laukimo",
+					"dative": "laukimui",
+					"accusative": "laukimą",
+					"instrumental": "laukimu",
+					"locative": "laukime",
+					"vocative": "laukime"
+				},
+				"plural": {
+					"nominative": "laukimai",
+					"genitive": "laukimų",
+					"dative": "laukimams",
+					"accusative": "laukimus",
+					"instrumental": "laukimais",
+					"locative": "laukimuose",
+					"vocative": "laukimai"
 				}
 			}
 		}

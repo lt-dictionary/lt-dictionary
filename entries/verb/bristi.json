@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "brìsti",
 	"plain": "bristi",
+	"stressedForms": [
+		"brìsti"
+	],
+	"plainForms": [
+		"bristi",
+		"brendu",
+		"bridau",
+		"brisdavau",
+		"brisiu",
+		"brisčiau",
+		"brendi",
+		"bridai",
+		"brisdavai",
+		"brisi",
+		"bristum",
+		"bristumei",
+		"brenda",
+		"brido",
+		"brisdavo",
+		"bris",
+		"bristų",
+		"brendame",
+		"brendam",
+		"bridome",
+		"bridom",
+		"brisdavome",
+		"brisdavom",
+		"brisime",
+		"brisim",
+		"bristumėme",
+		"bristumėm",
+		"bristume",
+		"brendate",
+		"brendat",
+		"bridote",
+		"bridot",
+		"brisdavote",
+		"brisdavot",
+		"brisite",
+		"brisit",
+		"bristumėte",
+		"bristumėt",
+		"brisk",
+		"briski",
+		"briskime",
+		"briskim",
+		"briskite",
+		"briskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "brìsk, brìski",
 					"secondPlural": "brìskite, brìskit",
 					"firstPlural": "brìskime, brìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "brendu",
+					"secondSingular": "brendi",
+					"thirdSingular": "brenda",
+					"firstPlural": "brendame, brendam",
+					"secondPlural": "brendate, brendat",
+					"thirdPlural": "brenda"
+				},
+				"past": {
+					"firstSingular": "bridau",
+					"secondSingular": "bridai",
+					"thirdSingular": "brido",
+					"firstPlural": "bridome, bridom",
+					"secondPlural": "bridote, bridot",
+					"thirdPlural": "brido"
+				},
+				"pastFrequent": {
+					"firstSingular": "brisdavau",
+					"secondSingular": "brisdavai",
+					"thirdSingular": "brisdavo",
+					"firstPlural": "brisdavome, brisdavom",
+					"secondPlural": "brisdavote, brisdavot",
+					"thirdPlural": "brisdavo"
+				},
+				"future": {
+					"firstSingular": "brisiu",
+					"secondSingular": "brisi",
+					"thirdSingular": "bris",
+					"firstPlural": "brisime, brisim",
+					"secondPlural": "brisite, brisit",
+					"thirdPlural": "bris"
+				},
+				"conditional": {
+					"firstSingular": "brisčiau",
+					"secondSingular": "bristum, bristumei",
+					"thirdSingular": "bristų",
+					"firstPlural": "bristumėme, bristumėm, bristume",
+					"secondPlural": "bristumėte, bristumėt",
+					"thirdPlural": "bristų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brisk, briski",
+					"secondPlural": "briskite, briskit",
+					"firstPlural": "briskime, briskim"
 				}
 			}
 		}

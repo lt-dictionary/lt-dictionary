@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dalỹkas",
 	"plain": "dalykas",
+	"stressedForms": [
+		"dalỹkas"
+	],
+	"plainForms": [
+		"dalykas",
+		"dalykai",
+		"dalyko",
+		"dalykų",
+		"dalykui",
+		"dalykams",
+		"dalyką",
+		"dalykus",
+		"dalyku",
+		"dalykais",
+		"dalyke",
+		"dalykuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dalỹkais",
 					"locative": "dalỹkuose",
 					"vocative": "dalỹkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dalykas",
+					"genitive": "dalyko",
+					"dative": "dalykui",
+					"accusative": "dalyką",
+					"instrumental": "dalyku",
+					"locative": "dalyke",
+					"vocative": "dalyke"
+				},
+				"plural": {
+					"nominative": "dalykai",
+					"genitive": "dalykų",
+					"dative": "dalykams",
+					"accusative": "dalykus",
+					"instrumental": "dalykais",
+					"locative": "dalykuose",
+					"vocative": "dalykai"
 				}
 			}
 		}

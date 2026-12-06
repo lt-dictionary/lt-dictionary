@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žaidìmas",
 	"plain": "žaidimas",
+	"stressedForms": [
+		"žaidìmas"
+	],
+	"plainForms": [
+		"žaidimas",
+		"žaidimai",
+		"žaidimo",
+		"žaidimų",
+		"žaidimui",
+		"žaidimams",
+		"žaidimą",
+		"žaidimus",
+		"žaidimu",
+		"žaidimais",
+		"žaidime",
+		"žaidimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žaidìmais",
 					"locative": "žaidìmuose",
 					"vocative": "žaidìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žaidimas",
+					"genitive": "žaidimo",
+					"dative": "žaidimui",
+					"accusative": "žaidimą",
+					"instrumental": "žaidimu",
+					"locative": "žaidime",
+					"vocative": "žaidime"
+				},
+				"plural": {
+					"nominative": "žaidimai",
+					"genitive": "žaidimų",
+					"dative": "žaidimams",
+					"accusative": "žaidimus",
+					"instrumental": "žaidimais",
+					"locative": "žaidimuose",
+					"vocative": "žaidimai"
 				}
 			}
 		}

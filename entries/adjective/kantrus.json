@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "kantrùs",
 	"plain": "kantrus",
+	"stressedForms": [
+		"kantrùs"
+	],
+	"plainForms": [
+		"kantrus",
+		"kantrūs",
+		"kantri",
+		"kantrios",
+		"kantraus",
+		"kantrių",
+		"kantriam",
+		"kantriems",
+		"kantriai",
+		"kantrioms",
+		"kantrų",
+		"kantrius",
+		"kantrią",
+		"kantrias",
+		"kantriu",
+		"kantriais",
+		"kantria",
+		"kantriomis",
+		"kantriame",
+		"kantriuose",
+		"kantrioje",
+		"kantriose",
+		"kantrusis",
+		"kantrieji",
+		"kantrioji",
+		"kantriosios",
+		"kantriojo",
+		"kantriųjų",
+		"kantriajam",
+		"kantriesiems",
+		"kantriajai",
+		"kantriosioms",
+		"kantrųjį",
+		"kantriuosius",
+		"kantriąją",
+		"kantriąsias",
+		"kantriuoju",
+		"kantriaisiais",
+		"kantriąja",
+		"kantriosiomis",
+		"kantriajame",
+		"kantriuosiuose",
+		"kantriojoje",
+		"kantriosiose",
+		"kantresnis",
+		"kantresni",
+		"kantresnė",
+		"kantresnės",
+		"kantresnio",
+		"kantresnių",
+		"kantresniam",
+		"kantresniems",
+		"kantresnei",
+		"kantresnėms",
+		"kantresnį",
+		"kantresnius",
+		"kantresnę",
+		"kantresnes",
+		"kantresniu",
+		"kantresniais",
+		"kantresne",
+		"kantresnėmis",
+		"kantresniame",
+		"kantresniuose",
+		"kantresnėje",
+		"kantresnėse",
+		"kantriausias",
+		"kantriausi",
+		"kantriausia",
+		"kantriausios",
+		"kantriausio",
+		"kantriausių",
+		"kantriausiam",
+		"kantriausiems",
+		"kantriausiai",
+		"kantriausioms",
+		"kantriausią",
+		"kantriausius",
+		"kantriausiu",
+		"kantriausiais",
+		"kantriausiomis",
+		"kantriausiame",
+		"kantriausiuose",
+		"kantriausioje",
+		"kantriausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "kantriáusiomis",
 					"locative": "kantriáusiose",
 					"vocative": "kantriáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kantrus",
+					"genitive": "kantraus",
+					"dative": "kantriam",
+					"accusative": "kantrų",
+					"instrumental": "kantriu",
+					"locative": "kantriame",
+					"vocative": "kantrus"
+				},
+				"masculine.plural": {
+					"nominative": "kantrūs",
+					"genitive": "kantrių",
+					"dative": "kantriems",
+					"accusative": "kantrius",
+					"instrumental": "kantriais",
+					"locative": "kantriuose",
+					"vocative": "kantrūs"
+				},
+				"feminine.singular": {
+					"nominative": "kantri",
+					"genitive": "kantrios",
+					"dative": "kantriai",
+					"accusative": "kantrią",
+					"instrumental": "kantria",
+					"locative": "kantrioje",
+					"vocative": "kantri"
+				},
+				"feminine.plural": {
+					"nominative": "kantrios",
+					"genitive": "kantrių",
+					"dative": "kantrioms",
+					"accusative": "kantrias",
+					"instrumental": "kantriomis",
+					"locative": "kantriose",
+					"vocative": "kantrios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kantrusis",
+					"genitive": "kantriojo",
+					"dative": "kantriajam",
+					"accusative": "kantrųjį",
+					"instrumental": "kantriuoju",
+					"locative": "kantriajame",
+					"vocative": "kantrusis"
+				},
+				"masculine.plural": {
+					"nominative": "kantrieji",
+					"genitive": "kantriųjų",
+					"dative": "kantriesiems",
+					"accusative": "kantriuosius",
+					"instrumental": "kantriaisiais",
+					"locative": "kantriuosiuose",
+					"vocative": "kantrieji"
+				},
+				"feminine.singular": {
+					"nominative": "kantrioji",
+					"genitive": "kantriosios",
+					"dative": "kantriajai",
+					"accusative": "kantriąją",
+					"instrumental": "kantriąja",
+					"locative": "kantriojoje",
+					"vocative": "kantrioji"
+				},
+				"feminine.plural": {
+					"nominative": "kantriosios",
+					"genitive": "kantriųjų",
+					"dative": "kantriosioms",
+					"accusative": "kantriąsias",
+					"instrumental": "kantriosiomis",
+					"locative": "kantriosiose",
+					"vocative": "kantriosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kantresnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kantresnis",
+					"genitive": "kantresnio",
+					"dative": "kantresniam",
+					"accusative": "kantresnį",
+					"instrumental": "kantresniu",
+					"locative": "kantresniame",
+					"vocative": "kantresnis"
+				},
+				"masculine.plural": {
+					"nominative": "kantresni",
+					"genitive": "kantresnių",
+					"dative": "kantresniems",
+					"accusative": "kantresnius",
+					"instrumental": "kantresniais",
+					"locative": "kantresniuose",
+					"vocative": "kantresni"
+				},
+				"feminine.singular": {
+					"nominative": "kantresnė",
+					"genitive": "kantresnės",
+					"dative": "kantresnei",
+					"accusative": "kantresnę",
+					"instrumental": "kantresne",
+					"locative": "kantresnėje",
+					"vocative": "kantresnė"
+				},
+				"feminine.plural": {
+					"nominative": "kantresnės",
+					"genitive": "kantresnių",
+					"dative": "kantresnėms",
+					"accusative": "kantresnes",
+					"instrumental": "kantresnėmis",
+					"locative": "kantresnėse",
+					"vocative": "kantresnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kantriausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kantriausias",
+					"genitive": "kantriausio",
+					"dative": "kantriausiam",
+					"accusative": "kantriausią",
+					"instrumental": "kantriausiu",
+					"locative": "kantriausiame",
+					"vocative": "kantriausias"
+				},
+				"masculine.plural": {
+					"nominative": "kantriausi",
+					"genitive": "kantriausių",
+					"dative": "kantriausiems",
+					"accusative": "kantriausius",
+					"instrumental": "kantriausiais",
+					"locative": "kantriausiuose",
+					"vocative": "kantriausi"
+				},
+				"feminine.singular": {
+					"nominative": "kantriausia",
+					"genitive": "kantriausios",
+					"dative": "kantriausiai",
+					"accusative": "kantriausią",
+					"instrumental": "kantriausia",
+					"locative": "kantriausioje",
+					"vocative": "kantriausia"
+				},
+				"feminine.plural": {
+					"nominative": "kantriausios",
+					"genitive": "kantriausių",
+					"dative": "kantriausioms",
+					"accusative": "kantriausias",
+					"instrumental": "kantriausiomis",
+					"locative": "kantriausiose",
+					"vocative": "kantriausios"
 				}
 			}
 		}

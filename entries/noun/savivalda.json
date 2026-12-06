@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "savìvalda",
 	"plain": "savivalda",
+	"stressedForms": [
+		"savìvalda"
+	],
+	"plainForms": [
+		"savivalda",
+		"savivaldos",
+		"savivaldų",
+		"savivaldai",
+		"savivaldoms",
+		"savivaldą",
+		"savivaldas",
+		"savivaldomis",
+		"savivaldoje",
+		"savivaldose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "savìvaldomis",
 					"locative": "savìvaldose",
 					"vocative": "savìvaldos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "savivalda",
+					"genitive": "savivaldos",
+					"dative": "savivaldai",
+					"accusative": "savivaldą",
+					"instrumental": "savivalda",
+					"locative": "savivaldoje",
+					"vocative": "savivalda"
+				},
+				"plural": {
+					"nominative": "savivaldos",
+					"genitive": "savivaldų",
+					"dative": "savivaldoms",
+					"accusative": "savivaldas",
+					"instrumental": "savivaldomis",
+					"locative": "savivaldose",
+					"vocative": "savivaldos"
 				}
 			}
 		}

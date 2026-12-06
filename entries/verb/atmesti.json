@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atmèsti",
 	"plain": "atmesti",
+	"stressedForms": [
+		"atmèsti"
+	],
+	"plainForms": [
+		"atmesti",
+		"atmetu",
+		"atmečiau",
+		"atmesdavau",
+		"atmesiu",
+		"atmesčiau",
+		"atmeti",
+		"atmetei",
+		"atmesdavai",
+		"atmesi",
+		"atmestum",
+		"atmestumei",
+		"atmeta",
+		"atmetė",
+		"atmesdavo",
+		"atmes",
+		"atmestų",
+		"atmetame",
+		"atmetam",
+		"atmetėme",
+		"atmetėm",
+		"atmesdavome",
+		"atmesdavom",
+		"atmesime",
+		"atmesim",
+		"atmestumėme",
+		"atmestumėm",
+		"atmestume",
+		"atmetate",
+		"atmetat",
+		"atmetėte",
+		"atmetėt",
+		"atmesdavote",
+		"atmesdavot",
+		"atmesite",
+		"atmesit",
+		"atmestumėte",
+		"atmestumėt",
+		"atmesk",
+		"atmeski",
+		"atmeskime",
+		"atmeskim",
+		"atmeskite",
+		"atmeskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atmèsk, atmèski",
 					"secondPlural": "atmèskite, atmèskit",
 					"firstPlural": "atmèskime, atmèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atmetu",
+					"secondSingular": "atmeti",
+					"thirdSingular": "atmeta",
+					"firstPlural": "atmetame, atmetam",
+					"secondPlural": "atmetate, atmetat",
+					"thirdPlural": "atmeta"
+				},
+				"past": {
+					"firstSingular": "atmečiau",
+					"secondSingular": "atmetei",
+					"thirdSingular": "atmetė",
+					"firstPlural": "atmetėme, atmetėm",
+					"secondPlural": "atmetėte, atmetėt",
+					"thirdPlural": "atmetė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atmesdavau",
+					"secondSingular": "atmesdavai",
+					"thirdSingular": "atmesdavo",
+					"firstPlural": "atmesdavome, atmesdavom",
+					"secondPlural": "atmesdavote, atmesdavot",
+					"thirdPlural": "atmesdavo"
+				},
+				"future": {
+					"firstSingular": "atmesiu",
+					"secondSingular": "atmesi",
+					"thirdSingular": "atmes",
+					"firstPlural": "atmesime, atmesim",
+					"secondPlural": "atmesite, atmesit",
+					"thirdPlural": "atmes"
+				},
+				"conditional": {
+					"firstSingular": "atmesčiau",
+					"secondSingular": "atmestum, atmestumei",
+					"thirdSingular": "atmestų",
+					"firstPlural": "atmestumėme, atmestumėm, atmestume",
+					"secondPlural": "atmestumėte, atmestumėt",
+					"thirdPlural": "atmestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atmesk, atmeski",
+					"secondPlural": "atmeskite, atmeskit",
+					"firstPlural": "atmeskime, atmeskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aptarnãvimas",
 	"plain": "aptarnavimas",
+	"stressedForms": [
+		"aptarnãvimas"
+	],
+	"plainForms": [
+		"aptarnavimas",
+		"aptarnavimai",
+		"aptarnavimo",
+		"aptarnavimų",
+		"aptarnavimui",
+		"aptarnavimams",
+		"aptarnavimą",
+		"aptarnavimus",
+		"aptarnavimu",
+		"aptarnavimais",
+		"aptarnavime",
+		"aptarnavimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aptarnãvimais",
 					"locative": "aptarnãvimuose",
 					"vocative": "aptarnãvimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aptarnavimas",
+					"genitive": "aptarnavimo",
+					"dative": "aptarnavimui",
+					"accusative": "aptarnavimą",
+					"instrumental": "aptarnavimu",
+					"locative": "aptarnavime",
+					"vocative": "aptarnavime"
+				},
+				"plural": {
+					"nominative": "aptarnavimai",
+					"genitive": "aptarnavimų",
+					"dative": "aptarnavimams",
+					"accusative": "aptarnavimus",
+					"instrumental": "aptarnavimais",
+					"locative": "aptarnavimuose",
+					"vocative": "aptarnavimai"
 				}
 			}
 		}

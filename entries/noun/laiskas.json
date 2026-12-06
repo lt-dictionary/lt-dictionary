@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩškas",
 	"plain": "laiškas",
+	"stressedForms": [
+		"laĩškas"
+	],
+	"plainForms": [
+		"laiškas",
+		"laiškai",
+		"laiško",
+		"laiškų",
+		"laiškui",
+		"laiškams",
+		"laišką",
+		"laiškus",
+		"laišku",
+		"laiškais",
+		"laiške",
+		"laiškuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laiškaĩs",
 					"locative": "laiškuosè",
 					"vocative": "laiškaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laiškas",
+					"genitive": "laiško",
+					"dative": "laiškui",
+					"accusative": "laišką",
+					"instrumental": "laišku",
+					"locative": "laiške",
+					"vocative": "laiške"
+				},
+				"plural": {
+					"nominative": "laiškai",
+					"genitive": "laiškų",
+					"dative": "laiškams",
+					"accusative": "laiškus",
+					"instrumental": "laiškais",
+					"locative": "laiškuose",
+					"vocative": "laiškai"
 				}
 			}
 		}

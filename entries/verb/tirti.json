@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tìrti",
 	"plain": "tirti",
+	"stressedForms": [
+		"tìrti"
+	],
+	"plainForms": [
+		"tirti",
+		"tiriu",
+		"tyriau",
+		"tirdavau",
+		"tirsiu",
+		"tirčiau",
+		"tiri",
+		"tyrei",
+		"tirdavai",
+		"tirsi",
+		"tirtum",
+		"tirtumei",
+		"tiria",
+		"tyrė",
+		"tirdavo",
+		"tirs",
+		"tirtų",
+		"tiriame",
+		"tiriam",
+		"tyrėme",
+		"tyrėm",
+		"tirdavome",
+		"tirdavom",
+		"tirsime",
+		"tirsim",
+		"tirtumėme",
+		"tirtumėm",
+		"tirtume",
+		"tiriate",
+		"tiriat",
+		"tyrėte",
+		"tyrėt",
+		"tirdavote",
+		"tirdavot",
+		"tirsite",
+		"tirsit",
+		"tirtumėte",
+		"tirtumėt",
+		"tirk",
+		"tirki",
+		"tirkime",
+		"tirkim",
+		"tirkite",
+		"tirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tìrk, tìrki",
 					"secondPlural": "tìrkite, tìrkit",
 					"firstPlural": "tìrkime, tìrkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tiriu",
+					"secondSingular": "tiri",
+					"thirdSingular": "tiria",
+					"firstPlural": "tiriame, tiriam",
+					"secondPlural": "tiriate, tiriat",
+					"thirdPlural": "tiria"
+				},
+				"past": {
+					"firstSingular": "tyriau",
+					"secondSingular": "tyrei",
+					"thirdSingular": "tyrė",
+					"firstPlural": "tyrėme, tyrėm",
+					"secondPlural": "tyrėte, tyrėt",
+					"thirdPlural": "tyrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "tirdavau",
+					"secondSingular": "tirdavai",
+					"thirdSingular": "tirdavo",
+					"firstPlural": "tirdavome, tirdavom",
+					"secondPlural": "tirdavote, tirdavot",
+					"thirdPlural": "tirdavo"
+				},
+				"future": {
+					"firstSingular": "tirsiu",
+					"secondSingular": "tirsi",
+					"thirdSingular": "tirs",
+					"firstPlural": "tirsime, tirsim",
+					"secondPlural": "tirsite, tirsit",
+					"thirdPlural": "tirs"
+				},
+				"conditional": {
+					"firstSingular": "tirčiau",
+					"secondSingular": "tirtum, tirtumei",
+					"thirdSingular": "tirtų",
+					"firstPlural": "tirtumėme, tirtumėm, tirtume",
+					"secondPlural": "tirtumėte, tirtumėt",
+					"thirdPlural": "tirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tirk, tirki",
+					"secondPlural": "tirkite, tirkit",
+					"firstPlural": "tirkime, tirkim"
 				}
 			}
 		}

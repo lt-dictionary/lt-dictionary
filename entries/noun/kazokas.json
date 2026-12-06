@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kazõkas",
 	"plain": "kazokas",
+	"stressedForms": [
+		"kazõkas"
+	],
+	"plainForms": [
+		"kazokas",
+		"kazokai",
+		"kazoko",
+		"kazokų",
+		"kazokui",
+		"kazokams",
+		"kazoką",
+		"kazokus",
+		"kazoku",
+		"kazokais",
+		"kazoke",
+		"kazokuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kazõkais",
 					"locative": "kazõkuose",
 					"vocative": "kazõkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kazokas",
+					"genitive": "kazoko",
+					"dative": "kazokui",
+					"accusative": "kazoką",
+					"instrumental": "kazoku",
+					"locative": "kazoke",
+					"vocative": "kazoke"
+				},
+				"plural": {
+					"nominative": "kazokai",
+					"genitive": "kazokų",
+					"dative": "kazokams",
+					"accusative": "kazokus",
+					"instrumental": "kazokais",
+					"locative": "kazokuose",
+					"vocative": "kazokai"
 				}
 			}
 		}

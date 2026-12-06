@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kélti",
 	"plain": "kelti",
+	"stressedForms": [
+		"kélti"
+	],
+	"plainForms": [
+		"kelti",
+		"keliu",
+		"kėliau",
+		"keldavau",
+		"kelsiu",
+		"kelčiau",
+		"keli",
+		"kėlei",
+		"keldavai",
+		"kelsi",
+		"keltum",
+		"keltumei",
+		"kelia",
+		"kėlė",
+		"keldavo",
+		"kels",
+		"keltų",
+		"keliame",
+		"keliam",
+		"kėlėme",
+		"kėlėm",
+		"keldavome",
+		"keldavom",
+		"kelsime",
+		"kelsim",
+		"keltumėme",
+		"keltumėm",
+		"keltume",
+		"keliate",
+		"keliat",
+		"kėlėte",
+		"kėlėt",
+		"keldavote",
+		"keldavot",
+		"kelsite",
+		"kelsit",
+		"keltumėte",
+		"keltumėt",
+		"kelk",
+		"kelki",
+		"kelkime",
+		"kelkim",
+		"kelkite",
+		"kelkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kélk, kélki",
 					"secondPlural": "kélkite, kélkit",
 					"firstPlural": "kélkime, kélkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "keliu",
+					"secondSingular": "keli",
+					"thirdSingular": "kelia",
+					"firstPlural": "keliame, keliam",
+					"secondPlural": "keliate, keliat",
+					"thirdPlural": "kelia"
+				},
+				"past": {
+					"firstSingular": "kėliau",
+					"secondSingular": "kėlei",
+					"thirdSingular": "kėlė",
+					"firstPlural": "kėlėme, kėlėm",
+					"secondPlural": "kėlėte, kėlėt",
+					"thirdPlural": "kėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "keldavau",
+					"secondSingular": "keldavai",
+					"thirdSingular": "keldavo",
+					"firstPlural": "keldavome, keldavom",
+					"secondPlural": "keldavote, keldavot",
+					"thirdPlural": "keldavo"
+				},
+				"future": {
+					"firstSingular": "kelsiu",
+					"secondSingular": "kelsi",
+					"thirdSingular": "kels",
+					"firstPlural": "kelsime, kelsim",
+					"secondPlural": "kelsite, kelsit",
+					"thirdPlural": "kels"
+				},
+				"conditional": {
+					"firstSingular": "kelčiau",
+					"secondSingular": "keltum, keltumei",
+					"thirdSingular": "keltų",
+					"firstPlural": "keltumėme, keltumėm, keltume",
+					"secondPlural": "keltumėte, keltumėt",
+					"thirdPlural": "keltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kelk, kelki",
+					"secondPlural": "kelkite, kelkit",
+					"firstPlural": "kelkime, kelkim"
 				}
 			}
 		}

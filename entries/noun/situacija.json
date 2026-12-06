@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "situãcija",
 	"plain": "situacija",
+	"stressedForms": [
+		"situãcija"
+	],
+	"plainForms": [
+		"situacija",
+		"situacijos",
+		"situacijų",
+		"situacijai",
+		"situacijoms",
+		"situaciją",
+		"situacijas",
+		"situacijomis",
+		"situacijoje",
+		"situacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "situãcijomis",
 					"locative": "situãcijose",
 					"vocative": "situãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "situacija",
+					"genitive": "situacijos",
+					"dative": "situacijai",
+					"accusative": "situaciją",
+					"instrumental": "situacija",
+					"locative": "situacijoje",
+					"vocative": "situacija"
+				},
+				"plural": {
+					"nominative": "situacijos",
+					"genitive": "situacijų",
+					"dative": "situacijoms",
+					"accusative": "situacijas",
+					"instrumental": "situacijomis",
+					"locative": "situacijose",
+					"vocative": "situacijos"
 				}
 			}
 		}

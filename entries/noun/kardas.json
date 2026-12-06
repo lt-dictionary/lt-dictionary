@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kárdas",
 	"plain": "kardas",
+	"stressedForms": [
+		"kárdas"
+	],
+	"plainForms": [
+		"kardas",
+		"kardai",
+		"kardo",
+		"kardų",
+		"kardui",
+		"kardams",
+		"kardą",
+		"kardus",
+		"kardu",
+		"kardais",
+		"karde",
+		"karduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kardaĩs",
 					"locative": "karduosè",
 					"vocative": "kardaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kardas",
+					"genitive": "kardo",
+					"dative": "kardui",
+					"accusative": "kardą",
+					"instrumental": "kardu",
+					"locative": "karde",
+					"vocative": "karde"
+				},
+				"plural": {
+					"nominative": "kardai",
+					"genitive": "kardų",
+					"dative": "kardams",
+					"accusative": "kardus",
+					"instrumental": "kardais",
+					"locative": "karduose",
+					"vocative": "kardai"
 				}
 			}
 		}

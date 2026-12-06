@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "veĩkalas",
 	"plain": "veikalas",
+	"stressedForms": [
+		"veĩkalas"
+	],
+	"plainForms": [
+		"veikalas",
+		"veikalai",
+		"veikalo",
+		"veikalų",
+		"veikalui",
+		"veikalams",
+		"veikalą",
+		"veikalus",
+		"veikalu",
+		"veikalais",
+		"veikale",
+		"veikaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veikalaĩs",
 					"locative": "veikaluosè",
 					"vocative": "veikalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veikalas",
+					"genitive": "veikalo",
+					"dative": "veikalui",
+					"accusative": "veikalą",
+					"instrumental": "veikalu",
+					"locative": "veikale",
+					"vocative": "veikale"
+				},
+				"plural": {
+					"nominative": "veikalai",
+					"genitive": "veikalų",
+					"dative": "veikalams",
+					"accusative": "veikalus",
+					"instrumental": "veikalais",
+					"locative": "veikaluose",
+					"vocative": "veikalai"
 				}
 			}
 		}

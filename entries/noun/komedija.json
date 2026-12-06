@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "komèdija",
 	"plain": "komedija",
+	"stressedForms": [
+		"komèdija"
+	],
+	"plainForms": [
+		"komedija",
+		"komedijos",
+		"komedijų",
+		"komedijai",
+		"komedijoms",
+		"komediją",
+		"komedijas",
+		"komedijomis",
+		"komedijoje",
+		"komedijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "komèdijomis",
 					"locative": "komèdijose",
 					"vocative": "komèdijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komedija",
+					"genitive": "komedijos",
+					"dative": "komedijai",
+					"accusative": "komediją",
+					"instrumental": "komedija",
+					"locative": "komedijoje",
+					"vocative": "komedija"
+				},
+				"plural": {
+					"nominative": "komedijos",
+					"genitive": "komedijų",
+					"dative": "komedijoms",
+					"accusative": "komedijas",
+					"instrumental": "komedijomis",
+					"locative": "komedijose",
+					"vocative": "komedijos"
 				}
 			}
 		}

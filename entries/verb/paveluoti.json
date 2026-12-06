@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pavėlúoti",
 	"plain": "pavėluoti",
+	"stressedForms": [
+		"pavėlúoti"
+	],
+	"plainForms": [
+		"pavėluoti",
+		"pavėluoju",
+		"pavėlavau",
+		"pavėluodavau",
+		"pavėluosiu",
+		"pavėluočiau",
+		"pavėluoji",
+		"pavėlavai",
+		"pavėluodavai",
+		"pavėluosi",
+		"pavėluotum",
+		"pavėluotumei",
+		"pavėluoja",
+		"pavėlavo",
+		"pavėluodavo",
+		"pavėluos",
+		"pavėluotų",
+		"pavėluojame",
+		"pavėluojam",
+		"pavėlavome",
+		"pavėlavom",
+		"pavėluodavome",
+		"pavėluodavom",
+		"pavėluosime",
+		"pavėluosim",
+		"pavėluotumėme",
+		"pavėluotumėm",
+		"pavėluotume",
+		"pavėluojate",
+		"pavėluojat",
+		"pavėlavote",
+		"pavėlavot",
+		"pavėluodavote",
+		"pavėluodavot",
+		"pavėluosite",
+		"pavėluosit",
+		"pavėluotumėte",
+		"pavėluotumėt",
+		"pavėluok",
+		"pavėluoki",
+		"pavėluokime",
+		"pavėluokim",
+		"pavėluokite",
+		"pavėluokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pavėlúok, pavėlúoki",
 					"secondPlural": "pavėlúokite, pavėlúokit",
 					"firstPlural": "pavėlúokime, pavėlúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pavėluoju",
+					"secondSingular": "pavėluoji",
+					"thirdSingular": "pavėluoja",
+					"firstPlural": "pavėluojame, pavėluojam",
+					"secondPlural": "pavėluojate, pavėluojat",
+					"thirdPlural": "pavėluoja"
+				},
+				"past": {
+					"firstSingular": "pavėlavau",
+					"secondSingular": "pavėlavai",
+					"thirdSingular": "pavėlavo",
+					"firstPlural": "pavėlavome, pavėlavom",
+					"secondPlural": "pavėlavote, pavėlavot",
+					"thirdPlural": "pavėlavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pavėluodavau",
+					"secondSingular": "pavėluodavai",
+					"thirdSingular": "pavėluodavo",
+					"firstPlural": "pavėluodavome, pavėluodavom",
+					"secondPlural": "pavėluodavote, pavėluodavot",
+					"thirdPlural": "pavėluodavo"
+				},
+				"future": {
+					"firstSingular": "pavėluosiu",
+					"secondSingular": "pavėluosi",
+					"thirdSingular": "pavėluos",
+					"firstPlural": "pavėluosime, pavėluosim",
+					"secondPlural": "pavėluosite, pavėluosit",
+					"thirdPlural": "pavėluos"
+				},
+				"conditional": {
+					"firstSingular": "pavėluočiau",
+					"secondSingular": "pavėluotum, pavėluotumei",
+					"thirdSingular": "pavėluotų",
+					"firstPlural": "pavėluotumėme, pavėluotumėm, pavėluotume",
+					"secondPlural": "pavėluotumėte, pavėluotumėt",
+					"thirdPlural": "pavėluotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pavėluok, pavėluoki",
+					"secondPlural": "pavėluokite, pavėluokit",
+					"firstPlural": "pavėluokime, pavėluokim"
 				}
 			}
 		}

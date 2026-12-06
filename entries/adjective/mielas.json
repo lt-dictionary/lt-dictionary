@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "míelas",
 	"plain": "mielas",
+	"stressedForms": [
+		"míelas"
+	],
+	"plainForms": [
+		"mielas",
+		"mieli",
+		"miela",
+		"mielos",
+		"mielo",
+		"mielų",
+		"mielam",
+		"mieliems",
+		"mielai",
+		"mieloms",
+		"mielą",
+		"mielus",
+		"mielu",
+		"mielais",
+		"mielomis",
+		"mielame",
+		"mieluose",
+		"mieloje",
+		"mielose",
+		"mielasis",
+		"mielieji",
+		"mieloji",
+		"mielosios",
+		"mielojo",
+		"mielųjų",
+		"mielajam",
+		"mieliesiems",
+		"mielajai",
+		"mielosioms",
+		"mieląjį",
+		"mieluosius",
+		"mieląją",
+		"mieląsias",
+		"mieluoju",
+		"mielaisiais",
+		"mieląja",
+		"mielosiomis",
+		"mielajame",
+		"mieluosiuose",
+		"mielojoje",
+		"mielosiose",
+		"mielesnis",
+		"mielesni",
+		"mielesnė",
+		"mielesnės",
+		"mielesnio",
+		"mielesnių",
+		"mielesniam",
+		"mielesniems",
+		"mielesnei",
+		"mielesnėms",
+		"mielesnį",
+		"mielesnius",
+		"mielesnę",
+		"mielesnes",
+		"mielesniu",
+		"mielesniais",
+		"mielesne",
+		"mielesnėmis",
+		"mielesniame",
+		"mielesniuose",
+		"mielesnėje",
+		"mielesnėse",
+		"mieliausias",
+		"mieliausi",
+		"mieliausia",
+		"mieliausios",
+		"mieliausio",
+		"mieliausių",
+		"mieliausiam",
+		"mieliausiems",
+		"mieliausiai",
+		"mieliausioms",
+		"mieliausią",
+		"mieliausius",
+		"mieliausiu",
+		"mieliausiais",
+		"mieliausiomis",
+		"mieliausiame",
+		"mieliausiuose",
+		"mieliausioje",
+		"mieliausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "mieliáusiomis",
 					"locative": "mieliáusiose",
 					"vocative": "mieliáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mielas",
+					"genitive": "mielo",
+					"dative": "mielam",
+					"accusative": "mielą",
+					"instrumental": "mielu",
+					"locative": "mielame",
+					"vocative": "mielas"
+				},
+				"masculine.plural": {
+					"nominative": "mieli",
+					"genitive": "mielų",
+					"dative": "mieliems",
+					"accusative": "mielus",
+					"instrumental": "mielais",
+					"locative": "mieluose",
+					"vocative": "mieli"
+				},
+				"feminine.singular": {
+					"nominative": "miela",
+					"genitive": "mielos",
+					"dative": "mielai",
+					"accusative": "mielą",
+					"instrumental": "miela",
+					"locative": "mieloje",
+					"vocative": "miela"
+				},
+				"feminine.plural": {
+					"nominative": "mielos",
+					"genitive": "mielų",
+					"dative": "mieloms",
+					"accusative": "mielas",
+					"instrumental": "mielomis",
+					"locative": "mielose",
+					"vocative": "mielos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mielasis",
+					"genitive": "mielojo",
+					"dative": "mielajam",
+					"accusative": "mieląjį",
+					"instrumental": "mieluoju",
+					"locative": "mielajame",
+					"vocative": "mielasis"
+				},
+				"masculine.plural": {
+					"nominative": "mielieji",
+					"genitive": "mielųjų",
+					"dative": "mieliesiems",
+					"accusative": "mieluosius",
+					"instrumental": "mielaisiais",
+					"locative": "mieluosiuose",
+					"vocative": "mielieji"
+				},
+				"feminine.singular": {
+					"nominative": "mieloji",
+					"genitive": "mielosios",
+					"dative": "mielajai",
+					"accusative": "mieląją",
+					"instrumental": "mieląja",
+					"locative": "mielojoje",
+					"vocative": "mieloji"
+				},
+				"feminine.plural": {
+					"nominative": "mielosios",
+					"genitive": "mielųjų",
+					"dative": "mielosioms",
+					"accusative": "mieląsias",
+					"instrumental": "mielosiomis",
+					"locative": "mielosiose",
+					"vocative": "mielosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "mielesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mielesnis",
+					"genitive": "mielesnio",
+					"dative": "mielesniam",
+					"accusative": "mielesnį",
+					"instrumental": "mielesniu",
+					"locative": "mielesniame",
+					"vocative": "mielesnis"
+				},
+				"masculine.plural": {
+					"nominative": "mielesni",
+					"genitive": "mielesnių",
+					"dative": "mielesniems",
+					"accusative": "mielesnius",
+					"instrumental": "mielesniais",
+					"locative": "mielesniuose",
+					"vocative": "mielesni"
+				},
+				"feminine.singular": {
+					"nominative": "mielesnė",
+					"genitive": "mielesnės",
+					"dative": "mielesnei",
+					"accusative": "mielesnę",
+					"instrumental": "mielesne",
+					"locative": "mielesnėje",
+					"vocative": "mielesnė"
+				},
+				"feminine.plural": {
+					"nominative": "mielesnės",
+					"genitive": "mielesnių",
+					"dative": "mielesnėms",
+					"accusative": "mielesnes",
+					"instrumental": "mielesnėmis",
+					"locative": "mielesnėse",
+					"vocative": "mielesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "mieliausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mieliausias",
+					"genitive": "mieliausio",
+					"dative": "mieliausiam",
+					"accusative": "mieliausią",
+					"instrumental": "mieliausiu",
+					"locative": "mieliausiame",
+					"vocative": "mieliausias"
+				},
+				"masculine.plural": {
+					"nominative": "mieliausi",
+					"genitive": "mieliausių",
+					"dative": "mieliausiems",
+					"accusative": "mieliausius",
+					"instrumental": "mieliausiais",
+					"locative": "mieliausiuose",
+					"vocative": "mieliausi"
+				},
+				"feminine.singular": {
+					"nominative": "mieliausia",
+					"genitive": "mieliausios",
+					"dative": "mieliausiai",
+					"accusative": "mieliausią",
+					"instrumental": "mieliausia",
+					"locative": "mieliausioje",
+					"vocative": "mieliausia"
+				},
+				"feminine.plural": {
+					"nominative": "mieliausios",
+					"genitive": "mieliausių",
+					"dative": "mieliausioms",
+					"accusative": "mieliausias",
+					"instrumental": "mieliausiomis",
+					"locative": "mieliausiose",
+					"vocative": "mieliausios"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Bel̃gija",
 	"plain": "Belgija",
+	"stressedForms": [
+		"Bel̃gija"
+	],
+	"plainForms": [
+		"Belgija",
+		"Belgijos",
+		"Belgijų",
+		"Belgijai",
+		"Belgijoms",
+		"Belgiją",
+		"Belgijas",
+		"Belgijomis",
+		"Belgijoje",
+		"Belgijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Bel̃gijomis",
 					"locative": "Bel̃gijose",
 					"vocative": "Bel̃gijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Belgija",
+					"genitive": "Belgijos",
+					"dative": "Belgijai",
+					"accusative": "Belgiją",
+					"instrumental": "Belgija",
+					"locative": "Belgijoje",
+					"vocative": "Belgija"
+				},
+				"plural": {
+					"nominative": "Belgijos",
+					"genitive": "Belgijų",
+					"dative": "Belgijoms",
+					"accusative": "Belgijas",
+					"instrumental": "Belgijomis",
+					"locative": "Belgijose",
+					"vocative": "Belgijos"
 				}
 			}
 		}

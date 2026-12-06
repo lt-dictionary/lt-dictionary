@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vartóti",
 	"plain": "vartoti",
+	"stressedForms": [
+		"vartóti"
+	],
+	"plainForms": [
+		"vartoti",
+		"vartoju",
+		"vartojau",
+		"vartodavau",
+		"vartosiu",
+		"vartočiau",
+		"vartoji",
+		"vartojai",
+		"vartodavai",
+		"vartosi",
+		"vartotum",
+		"vartotumei",
+		"vartoja",
+		"vartojo",
+		"vartodavo",
+		"vartos",
+		"vartotų",
+		"vartojame",
+		"vartojam",
+		"vartojome",
+		"vartojom",
+		"vartodavome",
+		"vartodavom",
+		"vartosime",
+		"vartosim",
+		"vartotumėme",
+		"vartotumėm",
+		"vartotume",
+		"vartojate",
+		"vartojat",
+		"vartojote",
+		"vartojot",
+		"vartodavote",
+		"vartodavot",
+		"vartosite",
+		"vartosit",
+		"vartotumėte",
+		"vartotumėt",
+		"vartok",
+		"vartoki",
+		"vartokime",
+		"vartokim",
+		"vartokite",
+		"vartokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vartók, vartóki",
 					"secondPlural": "vartókite, vartókit",
 					"firstPlural": "vartókime, vartókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vartoju",
+					"secondSingular": "vartoji",
+					"thirdSingular": "vartoja",
+					"firstPlural": "vartojame, vartojam",
+					"secondPlural": "vartojate, vartojat",
+					"thirdPlural": "vartoja"
+				},
+				"past": {
+					"firstSingular": "vartojau",
+					"secondSingular": "vartojai",
+					"thirdSingular": "vartojo",
+					"firstPlural": "vartojome, vartojom",
+					"secondPlural": "vartojote, vartojot",
+					"thirdPlural": "vartojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vartodavau",
+					"secondSingular": "vartodavai",
+					"thirdSingular": "vartodavo",
+					"firstPlural": "vartodavome, vartodavom",
+					"secondPlural": "vartodavote, vartodavot",
+					"thirdPlural": "vartodavo"
+				},
+				"future": {
+					"firstSingular": "vartosiu",
+					"secondSingular": "vartosi",
+					"thirdSingular": "vartos",
+					"firstPlural": "vartosime, vartosim",
+					"secondPlural": "vartosite, vartosit",
+					"thirdPlural": "vartos"
+				},
+				"conditional": {
+					"firstSingular": "vartočiau",
+					"secondSingular": "vartotum, vartotumei",
+					"thirdSingular": "vartotų",
+					"firstPlural": "vartotumėme, vartotumėm, vartotume",
+					"secondPlural": "vartotumėte, vartotumėt",
+					"thirdPlural": "vartotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vartok, vartoki",
+					"secondPlural": "vartokite, vartokit",
+					"firstPlural": "vartokime, vartokim"
 				}
 			}
 		}

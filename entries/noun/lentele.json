@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "lentẽlė",
 	"plain": "lentelė",
+	"stressedForms": [
+		"lentẽlė"
+	],
+	"plainForms": [
+		"lentelė",
+		"lentelės",
+		"lentelių",
+		"lentelei",
+		"lentelėms",
+		"lentelę",
+		"lenteles",
+		"lentele",
+		"lentelėmis",
+		"lentelėje",
+		"lentelėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "lentẽlėmis",
 					"locative": "lentẽlėse",
 					"vocative": "lentẽlės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lentelė",
+					"genitive": "lentelės",
+					"dative": "lentelei",
+					"accusative": "lentelę",
+					"instrumental": "lentele",
+					"locative": "lentelėje",
+					"vocative": "lentele"
+				},
+				"plural": {
+					"nominative": "lentelės",
+					"genitive": "lentelių",
+					"dative": "lentelėms",
+					"accusative": "lenteles",
+					"instrumental": "lentelėmis",
+					"locative": "lentelėse",
+					"vocative": "lentelės"
 				}
 			}
 		}

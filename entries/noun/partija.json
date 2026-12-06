@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pártija",
 	"plain": "partija",
+	"stressedForms": [
+		"pártija"
+	],
+	"plainForms": [
+		"partija",
+		"partijos",
+		"partijų",
+		"partijai",
+		"partijoms",
+		"partiją",
+		"partijas",
+		"partijomis",
+		"partijoje",
+		"partijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pártijomis",
 					"locative": "pártijose",
 					"vocative": "pártijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "partija",
+					"genitive": "partijos",
+					"dative": "partijai",
+					"accusative": "partiją",
+					"instrumental": "partija",
+					"locative": "partijoje",
+					"vocative": "partija"
+				},
+				"plural": {
+					"nominative": "partijos",
+					"genitive": "partijų",
+					"dative": "partijoms",
+					"accusative": "partijas",
+					"instrumental": "partijomis",
+					"locative": "partijose",
+					"vocative": "partijos"
 				}
 			}
 		}

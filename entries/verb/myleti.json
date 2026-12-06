@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mylė́ti",
 	"plain": "mylėti",
+	"stressedForms": [
+		"mylė́ti"
+	],
+	"plainForms": [
+		"mylėti",
+		"myliu",
+		"mylėjau",
+		"mylėdavau",
+		"mylėsiu",
+		"mylėčiau",
+		"myli",
+		"mylėjai",
+		"mylėdavai",
+		"mylėsi",
+		"mylėtum",
+		"mylėtumei",
+		"mylėjo",
+		"mylėdavo",
+		"mylės",
+		"mylėtų",
+		"mylime",
+		"mylim",
+		"mylėjome",
+		"mylėjom",
+		"mylėdavome",
+		"mylėdavom",
+		"mylėsime",
+		"mylėsim",
+		"mylėtumėme",
+		"mylėtumėm",
+		"mylėtume",
+		"mylite",
+		"mylit",
+		"mylėjote",
+		"mylėjot",
+		"mylėdavote",
+		"mylėdavot",
+		"mylėsite",
+		"mylėsit",
+		"mylėtumėte",
+		"mylėtumėt",
+		"mylėk",
+		"mylėki",
+		"mylėkime",
+		"mylėkim",
+		"mylėkite",
+		"mylėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mylė́k, mylė́ki",
 					"secondPlural": "mylė́kite, mylė́kit",
 					"firstPlural": "mylė́kime, mylė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "myliu",
+					"secondSingular": "myli",
+					"thirdSingular": "myli",
+					"firstPlural": "mylime, mylim",
+					"secondPlural": "mylite, mylit",
+					"thirdPlural": "myli"
+				},
+				"past": {
+					"firstSingular": "mylėjau",
+					"secondSingular": "mylėjai",
+					"thirdSingular": "mylėjo",
+					"firstPlural": "mylėjome, mylėjom",
+					"secondPlural": "mylėjote, mylėjot",
+					"thirdPlural": "mylėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mylėdavau",
+					"secondSingular": "mylėdavai",
+					"thirdSingular": "mylėdavo",
+					"firstPlural": "mylėdavome, mylėdavom",
+					"secondPlural": "mylėdavote, mylėdavot",
+					"thirdPlural": "mylėdavo"
+				},
+				"future": {
+					"firstSingular": "mylėsiu",
+					"secondSingular": "mylėsi",
+					"thirdSingular": "mylės",
+					"firstPlural": "mylėsime, mylėsim",
+					"secondPlural": "mylėsite, mylėsit",
+					"thirdPlural": "mylės"
+				},
+				"conditional": {
+					"firstSingular": "mylėčiau",
+					"secondSingular": "mylėtum, mylėtumei",
+					"thirdSingular": "mylėtų",
+					"firstPlural": "mylėtumėme, mylėtumėm, mylėtume",
+					"secondPlural": "mylėtumėte, mylėtumėt",
+					"thirdPlural": "mylėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mylėk, mylėki",
+					"secondPlural": "mylėkite, mylėkit",
+					"firstPlural": "mylėkime, mylėkim"
 				}
 			}
 		}

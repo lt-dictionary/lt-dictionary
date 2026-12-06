@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sõdas",
 	"plain": "sodas",
+	"stressedForms": [
+		"sõdas"
+	],
+	"plainForms": [
+		"sodas",
+		"sodai",
+		"sodo",
+		"sodų",
+		"sodui",
+		"sodams",
+		"sodą",
+		"sodus",
+		"sodu",
+		"sodais",
+		"sode",
+		"soduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sõdais",
 					"locative": "sõduose",
 					"vocative": "sõdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sodas",
+					"genitive": "sodo",
+					"dative": "sodui",
+					"accusative": "sodą",
+					"instrumental": "sodu",
+					"locative": "sode",
+					"vocative": "sode"
+				},
+				"plural": {
+					"nominative": "sodai",
+					"genitive": "sodų",
+					"dative": "sodams",
+					"accusative": "sodus",
+					"instrumental": "sodais",
+					"locative": "soduose",
+					"vocative": "sodai"
 				}
 			}
 		}

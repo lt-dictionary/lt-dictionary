@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pozìcija",
 	"plain": "pozicija",
+	"stressedForms": [
+		"pozìcija"
+	],
+	"plainForms": [
+		"pozicija",
+		"pozicijos",
+		"pozicijų",
+		"pozicijai",
+		"pozicijoms",
+		"poziciją",
+		"pozicijas",
+		"pozicijomis",
+		"pozicijoje",
+		"pozicijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pozìcijomis",
 					"locative": "pozìcijose",
 					"vocative": "pozìcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pozicija",
+					"genitive": "pozicijos",
+					"dative": "pozicijai",
+					"accusative": "poziciją",
+					"instrumental": "pozicija",
+					"locative": "pozicijoje",
+					"vocative": "pozicija"
+				},
+				"plural": {
+					"nominative": "pozicijos",
+					"genitive": "pozicijų",
+					"dative": "pozicijoms",
+					"accusative": "pozicijas",
+					"instrumental": "pozicijomis",
+					"locative": "pozicijose",
+					"vocative": "pozicijos"
 				}
 			}
 		}

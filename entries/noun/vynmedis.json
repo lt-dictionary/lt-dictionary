@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "výnmedis",
 	"plain": "vynmedis",
+	"stressedForms": [
+		"výnmedis"
+	],
+	"plainForms": [
+		"vynmedis",
+		"vynmedžiai",
+		"vynmedžio",
+		"vynmedžių",
+		"vynmedžiui",
+		"vynmedžiams",
+		"vynmedį",
+		"vynmedžius",
+		"vynmedžiu",
+		"vynmedžiais",
+		"vynmedyje",
+		"vynmedžiuose",
+		"vynmedi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "výnmedžiais",
 					"locative": "výnmedžiuose",
 					"vocative": "výnmedžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vynmedis",
+					"genitive": "vynmedžio",
+					"dative": "vynmedžiui",
+					"accusative": "vynmedį",
+					"instrumental": "vynmedžiu",
+					"locative": "vynmedyje",
+					"vocative": "vynmedi"
+				},
+				"plural": {
+					"nominative": "vynmedžiai",
+					"genitive": "vynmedžių",
+					"dative": "vynmedžiams",
+					"accusative": "vynmedžius",
+					"instrumental": "vynmedžiais",
+					"locative": "vynmedžiuose",
+					"vocative": "vynmedžiai"
 				}
 			}
 		}

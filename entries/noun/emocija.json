@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "emòcija",
 	"plain": "emocija",
+	"stressedForms": [
+		"emòcija"
+	],
+	"plainForms": [
+		"emocija",
+		"emocijos",
+		"emocijų",
+		"emocijai",
+		"emocijoms",
+		"emociją",
+		"emocijas",
+		"emocijomis",
+		"emocijoje",
+		"emocijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "emòcijomis",
 					"locative": "emòcijose",
 					"vocative": "emòcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "emocija",
+					"genitive": "emocijos",
+					"dative": "emocijai",
+					"accusative": "emociją",
+					"instrumental": "emocija",
+					"locative": "emocijoje",
+					"vocative": "emocija"
+				},
+				"plural": {
+					"nominative": "emocijos",
+					"genitive": "emocijų",
+					"dative": "emocijoms",
+					"accusative": "emocijas",
+					"instrumental": "emocijomis",
+					"locative": "emocijose",
+					"vocative": "emocijos"
 				}
 			}
 		}

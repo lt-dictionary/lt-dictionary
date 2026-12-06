@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "statýti",
 	"plain": "statyti",
+	"stressedForms": [
+		"statýti"
+	],
+	"plainForms": [
+		"statyti",
+		"statau",
+		"stačiau",
+		"statydavau",
+		"statysiu",
+		"statyčiau",
+		"statai",
+		"statei",
+		"statydavai",
+		"statysi",
+		"statytum",
+		"statytumei",
+		"stato",
+		"statė",
+		"statydavo",
+		"statys",
+		"statytų",
+		"statome",
+		"statom",
+		"statėme",
+		"statėm",
+		"statydavome",
+		"statydavom",
+		"statysime",
+		"statysim",
+		"statytumėme",
+		"statytumėm",
+		"statytume",
+		"statote",
+		"statot",
+		"statėte",
+		"statėt",
+		"statydavote",
+		"statydavot",
+		"statysite",
+		"statysit",
+		"statytumėte",
+		"statytumėt",
+		"statyk",
+		"statyki",
+		"statykime",
+		"statykim",
+		"statykite",
+		"statykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "statýk, statýki",
 					"secondPlural": "statýkite, statýkit",
 					"firstPlural": "statýkime, statýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "statau",
+					"secondSingular": "statai",
+					"thirdSingular": "stato",
+					"firstPlural": "statome, statom",
+					"secondPlural": "statote, statot",
+					"thirdPlural": "stato"
+				},
+				"past": {
+					"firstSingular": "stačiau",
+					"secondSingular": "statei",
+					"thirdSingular": "statė",
+					"firstPlural": "statėme, statėm",
+					"secondPlural": "statėte, statėt",
+					"thirdPlural": "statė"
+				},
+				"pastFrequent": {
+					"firstSingular": "statydavau",
+					"secondSingular": "statydavai",
+					"thirdSingular": "statydavo",
+					"firstPlural": "statydavome, statydavom",
+					"secondPlural": "statydavote, statydavot",
+					"thirdPlural": "statydavo"
+				},
+				"future": {
+					"firstSingular": "statysiu",
+					"secondSingular": "statysi",
+					"thirdSingular": "statys",
+					"firstPlural": "statysime, statysim",
+					"secondPlural": "statysite, statysit",
+					"thirdPlural": "statys"
+				},
+				"conditional": {
+					"firstSingular": "statyčiau",
+					"secondSingular": "statytum, statytumei",
+					"thirdSingular": "statytų",
+					"firstPlural": "statytumėme, statytumėm, statytume",
+					"secondPlural": "statytumėte, statytumėt",
+					"thirdPlural": "statytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "statyk, statyki",
+					"secondPlural": "statykite, statykit",
+					"firstPlural": "statykime, statykim"
 				}
 			}
 		}

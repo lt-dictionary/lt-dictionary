@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "metòdas",
 	"plain": "metodas",
+	"stressedForms": [
+		"metòdas"
+	],
+	"plainForms": [
+		"metodas",
+		"metodai",
+		"metodo",
+		"metodų",
+		"metodui",
+		"metodams",
+		"metodą",
+		"metodus",
+		"metodu",
+		"metodais",
+		"metode",
+		"metoduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "metòdais",
 					"locative": "metòduose",
 					"vocative": "metòdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "metodas",
+					"genitive": "metodo",
+					"dative": "metodui",
+					"accusative": "metodą",
+					"instrumental": "metodu",
+					"locative": "metode",
+					"vocative": "metode"
+				},
+				"plural": {
+					"nominative": "metodai",
+					"genitive": "metodų",
+					"dative": "metodams",
+					"accusative": "metodus",
+					"instrumental": "metodais",
+					"locative": "metoduose",
+					"vocative": "metodai"
 				}
 			}
 		}

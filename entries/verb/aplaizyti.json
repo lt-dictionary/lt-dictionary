@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aplaižýti",
 	"plain": "aplaižyti",
+	"stressedForms": [
+		"aplaižýti"
+	],
+	"plainForms": [
+		"aplaižyti",
+		"aplaižau",
+		"aplaižiau",
+		"aplaižydavau",
+		"aplaižysiu",
+		"aplaižyčiau",
+		"aplaižai",
+		"aplaižei",
+		"aplaižydavai",
+		"aplaižysi",
+		"aplaižytum",
+		"aplaižytumei",
+		"aplaižo",
+		"aplaižė",
+		"aplaižydavo",
+		"aplaižys",
+		"aplaižytų",
+		"aplaižome",
+		"aplaižom",
+		"aplaižėme",
+		"aplaižėm",
+		"aplaižydavome",
+		"aplaižydavom",
+		"aplaižysime",
+		"aplaižysim",
+		"aplaižytumėme",
+		"aplaižytumėm",
+		"aplaižytume",
+		"aplaižote",
+		"aplaižot",
+		"aplaižėte",
+		"aplaižėt",
+		"aplaižydavote",
+		"aplaižydavot",
+		"aplaižysite",
+		"aplaižysit",
+		"aplaižytumėte",
+		"aplaižytumėt",
+		"aplaižyk",
+		"aplaižyki",
+		"aplaižykime",
+		"aplaižykim",
+		"aplaižykite",
+		"aplaižykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aplaižýk, aplaižýki",
 					"secondPlural": "aplaižýkite, aplaižýkit",
 					"firstPlural": "aplaižýkime, aplaižýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aplaižau",
+					"secondSingular": "aplaižai",
+					"thirdSingular": "aplaižo",
+					"firstPlural": "aplaižome, aplaižom",
+					"secondPlural": "aplaižote, aplaižot",
+					"thirdPlural": "aplaižo"
+				},
+				"past": {
+					"firstSingular": "aplaižiau",
+					"secondSingular": "aplaižei",
+					"thirdSingular": "aplaižė",
+					"firstPlural": "aplaižėme, aplaižėm",
+					"secondPlural": "aplaižėte, aplaižėt",
+					"thirdPlural": "aplaižė"
+				},
+				"pastFrequent": {
+					"firstSingular": "aplaižydavau",
+					"secondSingular": "aplaižydavai",
+					"thirdSingular": "aplaižydavo",
+					"firstPlural": "aplaižydavome, aplaižydavom",
+					"secondPlural": "aplaižydavote, aplaižydavot",
+					"thirdPlural": "aplaižydavo"
+				},
+				"future": {
+					"firstSingular": "aplaižysiu",
+					"secondSingular": "aplaižysi",
+					"thirdSingular": "aplaižys",
+					"firstPlural": "aplaižysime, aplaižysim",
+					"secondPlural": "aplaižysite, aplaižysit",
+					"thirdPlural": "aplaižys"
+				},
+				"conditional": {
+					"firstSingular": "aplaižyčiau",
+					"secondSingular": "aplaižytum, aplaižytumei",
+					"thirdSingular": "aplaižytų",
+					"firstPlural": "aplaižytumėme, aplaižytumėm, aplaižytume",
+					"secondPlural": "aplaižytumėte, aplaižytumėt",
+					"thirdPlural": "aplaižytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aplaižyk, aplaižyki",
+					"secondPlural": "aplaižykite, aplaižykit",
+					"firstPlural": "aplaižykime, aplaižykim"
 				}
 			}
 		}

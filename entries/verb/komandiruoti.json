@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "komandirúoti",
 	"plain": "komandiruoti",
+	"stressedForms": [
+		"komandirúoti"
+	],
+	"plainForms": [
+		"komandiruoti",
+		"komandiruoju",
+		"komandiravau",
+		"komandiruodavau",
+		"komandiruosiu",
+		"komandiruočiau",
+		"komandiruoji",
+		"komandiravai",
+		"komandiruodavai",
+		"komandiruosi",
+		"komandiruotum",
+		"komandiruotumei",
+		"komandiruoja",
+		"komandiravo",
+		"komandiruodavo",
+		"komandiruos",
+		"komandiruotų",
+		"komandiruojame",
+		"komandiruojam",
+		"komandiravome",
+		"komandiravom",
+		"komandiruodavome",
+		"komandiruodavom",
+		"komandiruosime",
+		"komandiruosim",
+		"komandiruotumėme",
+		"komandiruotumėm",
+		"komandiruotume",
+		"komandiruojate",
+		"komandiruojat",
+		"komandiravote",
+		"komandiravot",
+		"komandiruodavote",
+		"komandiruodavot",
+		"komandiruosite",
+		"komandiruosit",
+		"komandiruotumėte",
+		"komandiruotumėt",
+		"komandiruok",
+		"komandiruoki",
+		"komandiruokime",
+		"komandiruokim",
+		"komandiruokite",
+		"komandiruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "komandirúok, komandirúoki",
 					"secondPlural": "komandirúokite, komandirúokit",
 					"firstPlural": "komandirúokime, komandirúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "komandiruoju",
+					"secondSingular": "komandiruoji",
+					"thirdSingular": "komandiruoja",
+					"firstPlural": "komandiruojame, komandiruojam",
+					"secondPlural": "komandiruojate, komandiruojat",
+					"thirdPlural": "komandiruoja"
+				},
+				"past": {
+					"firstSingular": "komandiravau",
+					"secondSingular": "komandiravai",
+					"thirdSingular": "komandiravo",
+					"firstPlural": "komandiravome, komandiravom",
+					"secondPlural": "komandiravote, komandiravot",
+					"thirdPlural": "komandiravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "komandiruodavau",
+					"secondSingular": "komandiruodavai",
+					"thirdSingular": "komandiruodavo",
+					"firstPlural": "komandiruodavome, komandiruodavom",
+					"secondPlural": "komandiruodavote, komandiruodavot",
+					"thirdPlural": "komandiruodavo"
+				},
+				"future": {
+					"firstSingular": "komandiruosiu",
+					"secondSingular": "komandiruosi",
+					"thirdSingular": "komandiruos",
+					"firstPlural": "komandiruosime, komandiruosim",
+					"secondPlural": "komandiruosite, komandiruosit",
+					"thirdPlural": "komandiruos"
+				},
+				"conditional": {
+					"firstSingular": "komandiruočiau",
+					"secondSingular": "komandiruotum, komandiruotumei",
+					"thirdSingular": "komandiruotų",
+					"firstPlural": "komandiruotumėme, komandiruotumėm, komandiruotume",
+					"secondPlural": "komandiruotumėte, komandiruotumėt",
+					"thirdPlural": "komandiruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "komandiruok, komandiruoki",
+					"secondPlural": "komandiruokite, komandiruokit",
+					"firstPlural": "komandiruokime, komandiruokim"
 				}
 			}
 		}

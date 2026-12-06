@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "gir̃nius",
 	"plain": "girnius",
+	"stressedForms": [
+		"gir̃nius"
+	],
+	"plainForms": [
+		"girnius",
+		"girniai",
+		"girniaus",
+		"girnių",
+		"girniui",
+		"girniams",
+		"girniumi",
+		"girniais",
+		"girniuje",
+		"girniuose",
+		"girniau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "gir̃niais",
 					"locative": "gir̃niuose",
 					"vocative": "gir̃niai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "girnius",
+					"genitive": "girniaus",
+					"dative": "girniui",
+					"accusative": "girnių",
+					"instrumental": "girniumi",
+					"locative": "girniuje",
+					"vocative": "girniau"
+				},
+				"plural": {
+					"nominative": "girniai",
+					"genitive": "girnių",
+					"dative": "girniams",
+					"accusative": "girnius",
+					"instrumental": "girniais",
+					"locative": "girniuose",
+					"vocative": "girniai"
 				}
 			}
 		}

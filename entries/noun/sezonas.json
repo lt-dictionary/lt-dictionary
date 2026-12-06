@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sezònas",
 	"plain": "sezonas",
+	"stressedForms": [
+		"sezònas"
+	],
+	"plainForms": [
+		"sezonas",
+		"sezonai",
+		"sezono",
+		"sezonų",
+		"sezonui",
+		"sezonams",
+		"sezoną",
+		"sezonus",
+		"sezonu",
+		"sezonais",
+		"sezone",
+		"sezonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sezònais",
 					"locative": "sezònuose",
 					"vocative": "sezònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sezonas",
+					"genitive": "sezono",
+					"dative": "sezonui",
+					"accusative": "sezoną",
+					"instrumental": "sezonu",
+					"locative": "sezone",
+					"vocative": "sezone"
+				},
+				"plural": {
+					"nominative": "sezonai",
+					"genitive": "sezonų",
+					"dative": "sezonams",
+					"accusative": "sezonus",
+					"instrumental": "sezonais",
+					"locative": "sezonuose",
+					"vocative": "sezonai"
 				}
 			}
 		}

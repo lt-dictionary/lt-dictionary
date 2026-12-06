@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "protìngas",
 	"plain": "protingas",
+	"stressedForms": [
+		"protìngas"
+	],
+	"plainForms": [
+		"protingas",
+		"protingi",
+		"protinga",
+		"protingos",
+		"protingo",
+		"protingų",
+		"protingam",
+		"protingiems",
+		"protingai",
+		"protingoms",
+		"protingą",
+		"protingus",
+		"protingu",
+		"protingais",
+		"protingomis",
+		"protingame",
+		"protinguose",
+		"protingoje",
+		"protingose",
+		"protingasis",
+		"protingieji",
+		"protingoji",
+		"protingosios",
+		"protingojo",
+		"protingųjų",
+		"protingajam",
+		"protingiesiems",
+		"protingajai",
+		"protingosioms",
+		"protingąjį",
+		"protinguosius",
+		"protingąją",
+		"protingąsias",
+		"protinguoju",
+		"protingaisiais",
+		"protingąja",
+		"protingosiomis",
+		"protingajame",
+		"protinguosiuose",
+		"protingojoje",
+		"protingosiose",
+		"protingesnis",
+		"protingesni",
+		"protingesnė",
+		"protingesnės",
+		"protingesnio",
+		"protingesnių",
+		"protingesniam",
+		"protingesniems",
+		"protingesnei",
+		"protingesnėms",
+		"protingesnį",
+		"protingesnius",
+		"protingesnę",
+		"protingesnes",
+		"protingesniu",
+		"protingesniais",
+		"protingesne",
+		"protingesnėmis",
+		"protingesniame",
+		"protingesniuose",
+		"protingesnėje",
+		"protingesnėse",
+		"protingiausias",
+		"protingiausi",
+		"protingiausia",
+		"protingiausios",
+		"protingiausio",
+		"protingiausių",
+		"protingiausiam",
+		"protingiausiems",
+		"protingiausiai",
+		"protingiausioms",
+		"protingiausią",
+		"protingiausius",
+		"protingiausiu",
+		"protingiausiais",
+		"protingiausiomis",
+		"protingiausiame",
+		"protingiausiuose",
+		"protingiausioje",
+		"protingiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "protingiáusiomis",
 					"locative": "protingiáusiose",
 					"vocative": "protingiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "protingas",
+					"genitive": "protingo",
+					"dative": "protingam",
+					"accusative": "protingą",
+					"instrumental": "protingu",
+					"locative": "protingame",
+					"vocative": "protingas"
+				},
+				"masculine.plural": {
+					"nominative": "protingi",
+					"genitive": "protingų",
+					"dative": "protingiems",
+					"accusative": "protingus",
+					"instrumental": "protingais",
+					"locative": "protinguose",
+					"vocative": "protingi"
+				},
+				"feminine.singular": {
+					"nominative": "protinga",
+					"genitive": "protingos",
+					"dative": "protingai",
+					"accusative": "protingą",
+					"instrumental": "protinga",
+					"locative": "protingoje",
+					"vocative": "protinga"
+				},
+				"feminine.plural": {
+					"nominative": "protingos",
+					"genitive": "protingų",
+					"dative": "protingoms",
+					"accusative": "protingas",
+					"instrumental": "protingomis",
+					"locative": "protingose",
+					"vocative": "protingos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "protingasis",
+					"genitive": "protingojo",
+					"dative": "protingajam",
+					"accusative": "protingąjį",
+					"instrumental": "protinguoju",
+					"locative": "protingajame",
+					"vocative": "protingasis"
+				},
+				"masculine.plural": {
+					"nominative": "protingieji",
+					"genitive": "protingųjų",
+					"dative": "protingiesiems",
+					"accusative": "protinguosius",
+					"instrumental": "protingaisiais",
+					"locative": "protinguosiuose",
+					"vocative": "protingieji"
+				},
+				"feminine.singular": {
+					"nominative": "protingoji",
+					"genitive": "protingosios",
+					"dative": "protingajai",
+					"accusative": "protingąją",
+					"instrumental": "protingąja",
+					"locative": "protingojoje",
+					"vocative": "protingoji"
+				},
+				"feminine.plural": {
+					"nominative": "protingosios",
+					"genitive": "protingųjų",
+					"dative": "protingosioms",
+					"accusative": "protingąsias",
+					"instrumental": "protingosiomis",
+					"locative": "protingosiose",
+					"vocative": "protingosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "protingesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "protingesnis",
+					"genitive": "protingesnio",
+					"dative": "protingesniam",
+					"accusative": "protingesnį",
+					"instrumental": "protingesniu",
+					"locative": "protingesniame",
+					"vocative": "protingesnis"
+				},
+				"masculine.plural": {
+					"nominative": "protingesni",
+					"genitive": "protingesnių",
+					"dative": "protingesniems",
+					"accusative": "protingesnius",
+					"instrumental": "protingesniais",
+					"locative": "protingesniuose",
+					"vocative": "protingesni"
+				},
+				"feminine.singular": {
+					"nominative": "protingesnė",
+					"genitive": "protingesnės",
+					"dative": "protingesnei",
+					"accusative": "protingesnę",
+					"instrumental": "protingesne",
+					"locative": "protingesnėje",
+					"vocative": "protingesnė"
+				},
+				"feminine.plural": {
+					"nominative": "protingesnės",
+					"genitive": "protingesnių",
+					"dative": "protingesnėms",
+					"accusative": "protingesnes",
+					"instrumental": "protingesnėmis",
+					"locative": "protingesnėse",
+					"vocative": "protingesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "protingiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "protingiausias",
+					"genitive": "protingiausio",
+					"dative": "protingiausiam",
+					"accusative": "protingiausią",
+					"instrumental": "protingiausiu",
+					"locative": "protingiausiame",
+					"vocative": "protingiausias"
+				},
+				"masculine.plural": {
+					"nominative": "protingiausi",
+					"genitive": "protingiausių",
+					"dative": "protingiausiems",
+					"accusative": "protingiausius",
+					"instrumental": "protingiausiais",
+					"locative": "protingiausiuose",
+					"vocative": "protingiausi"
+				},
+				"feminine.singular": {
+					"nominative": "protingiausia",
+					"genitive": "protingiausios",
+					"dative": "protingiausiai",
+					"accusative": "protingiausią",
+					"instrumental": "protingiausia",
+					"locative": "protingiausioje",
+					"vocative": "protingiausia"
+				},
+				"feminine.plural": {
+					"nominative": "protingiausios",
+					"genitive": "protingiausių",
+					"dative": "protingiausioms",
+					"accusative": "protingiausias",
+					"instrumental": "protingiausiomis",
+					"locative": "protingiausiose",
+					"vocative": "protingiausios"
 				}
 			}
 		}

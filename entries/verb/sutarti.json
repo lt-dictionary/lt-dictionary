@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sutar̃ti",
 	"plain": "sutarti",
+	"stressedForms": [
+		"sutar̃ti"
+	],
+	"plainForms": [
+		"sutarti",
+		"sutariu",
+		"sutariau",
+		"sutardavau",
+		"sutarsiu",
+		"sutarčiau",
+		"sutari",
+		"sutarei",
+		"sutardavai",
+		"sutarsi",
+		"sutartum",
+		"sutartumei",
+		"sutaria",
+		"sutarė",
+		"sutardavo",
+		"sutars",
+		"sutartų",
+		"sutariame",
+		"sutariam",
+		"sutarėme",
+		"sutarėm",
+		"sutardavome",
+		"sutardavom",
+		"sutarsime",
+		"sutarsim",
+		"sutartumėme",
+		"sutartumėm",
+		"sutartume",
+		"sutariate",
+		"sutariat",
+		"sutarėte",
+		"sutarėt",
+		"sutardavote",
+		"sutardavot",
+		"sutarsite",
+		"sutarsit",
+		"sutartumėte",
+		"sutartumėt",
+		"sutark",
+		"sutarki",
+		"sutarkime",
+		"sutarkim",
+		"sutarkite",
+		"sutarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sutar̃k, sutar̃ki",
 					"secondPlural": "sutar̃kite, sutar̃kit",
 					"firstPlural": "sutar̃kime, sutar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sutariu",
+					"secondSingular": "sutari",
+					"thirdSingular": "sutaria",
+					"firstPlural": "sutariame, sutariam",
+					"secondPlural": "sutariate, sutariat",
+					"thirdPlural": "sutaria"
+				},
+				"past": {
+					"firstSingular": "sutariau",
+					"secondSingular": "sutarei",
+					"thirdSingular": "sutarė",
+					"firstPlural": "sutarėme, sutarėm",
+					"secondPlural": "sutarėte, sutarėt",
+					"thirdPlural": "sutarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sutardavau",
+					"secondSingular": "sutardavai",
+					"thirdSingular": "sutardavo",
+					"firstPlural": "sutardavome, sutardavom",
+					"secondPlural": "sutardavote, sutardavot",
+					"thirdPlural": "sutardavo"
+				},
+				"future": {
+					"firstSingular": "sutarsiu",
+					"secondSingular": "sutarsi",
+					"thirdSingular": "sutars",
+					"firstPlural": "sutarsime, sutarsim",
+					"secondPlural": "sutarsite, sutarsit",
+					"thirdPlural": "sutars"
+				},
+				"conditional": {
+					"firstSingular": "sutarčiau",
+					"secondSingular": "sutartum, sutartumei",
+					"thirdSingular": "sutartų",
+					"firstPlural": "sutartumėme, sutartumėm, sutartume",
+					"secondPlural": "sutartumėte, sutartumėt",
+					"thirdPlural": "sutartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sutark, sutarki",
+					"secondPlural": "sutarkite, sutarkit",
+					"firstPlural": "sutarkime, sutarkim"
 				}
 			}
 		}

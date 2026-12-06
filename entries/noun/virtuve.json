@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "virtùvė",
 	"plain": "virtuvė",
+	"stressedForms": [
+		"virtùvė"
+	],
+	"plainForms": [
+		"virtuvė",
+		"virtuvės",
+		"virtuvių",
+		"virtuvei",
+		"virtuvėms",
+		"virtuvę",
+		"virtuves",
+		"virtuve",
+		"virtuvėmis",
+		"virtuvėje",
+		"virtuvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "virtùvėmis",
 					"locative": "virtùvėse",
 					"vocative": "virtùvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "virtuvė",
+					"genitive": "virtuvės",
+					"dative": "virtuvei",
+					"accusative": "virtuvę",
+					"instrumental": "virtuve",
+					"locative": "virtuvėje",
+					"vocative": "virtuve"
+				},
+				"plural": {
+					"nominative": "virtuvės",
+					"genitive": "virtuvių",
+					"dative": "virtuvėms",
+					"accusative": "virtuves",
+					"instrumental": "virtuvėmis",
+					"locative": "virtuvėse",
+					"vocative": "virtuvės"
 				}
 			}
 		}

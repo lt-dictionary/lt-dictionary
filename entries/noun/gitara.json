@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gitarà",
 	"plain": "gitara",
+	"stressedForms": [
+		"gitarà"
+	],
+	"plainForms": [
+		"gitara",
+		"gitaros",
+		"gitarų",
+		"gitarai",
+		"gitaroms",
+		"gitarą",
+		"gitaras",
+		"gitaromis",
+		"gitaroje",
+		"gitarose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gitãromis",
 					"locative": "gitãrose",
 					"vocative": "gitãros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gitara",
+					"genitive": "gitaros",
+					"dative": "gitarai",
+					"accusative": "gitarą",
+					"instrumental": "gitara",
+					"locative": "gitaroje",
+					"vocative": "gitara"
+				},
+				"plural": {
+					"nominative": "gitaros",
+					"genitive": "gitarų",
+					"dative": "gitaroms",
+					"accusative": "gitaras",
+					"instrumental": "gitaromis",
+					"locative": "gitarose",
+					"vocative": "gitaros"
 				}
 			}
 		}

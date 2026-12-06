@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gruñtas",
 	"plain": "gruntas",
+	"stressedForms": [
+		"gruñtas"
+	],
+	"plainForms": [
+		"gruntas",
+		"gruntai",
+		"grunto",
+		"gruntų",
+		"gruntui",
+		"gruntams",
+		"gruntą",
+		"gruntus",
+		"gruntu",
+		"gruntais",
+		"grunte",
+		"gruntuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gruñtais",
 					"locative": "gruñtuose",
 					"vocative": "gruñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gruntas",
+					"genitive": "grunto",
+					"dative": "gruntui",
+					"accusative": "gruntą",
+					"instrumental": "gruntu",
+					"locative": "grunte",
+					"vocative": "grunte"
+				},
+				"plural": {
+					"nominative": "gruntai",
+					"genitive": "gruntų",
+					"dative": "gruntams",
+					"accusative": "gruntus",
+					"instrumental": "gruntais",
+					"locative": "gruntuose",
+					"vocative": "gruntai"
 				}
 			}
 		}

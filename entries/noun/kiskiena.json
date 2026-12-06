@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kiškíena",
 	"plain": "kiškiena",
+	"stressedForms": [
+		"kiškíena"
+	],
+	"plainForms": [
+		"kiškiena",
+		"kiškienos",
+		"kiškienų",
+		"kiškienai",
+		"kiškienoms",
+		"kiškieną",
+		"kiškienas",
+		"kiškienomis",
+		"kiškienoje",
+		"kiškienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kiškíenomis",
 					"locative": "kiškíenose",
 					"vocative": "kiškíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiškiena",
+					"genitive": "kiškienos",
+					"dative": "kiškienai",
+					"accusative": "kiškieną",
+					"instrumental": "kiškiena",
+					"locative": "kiškienoje",
+					"vocative": "kiškiena"
+				},
+				"plural": {
+					"nominative": "kiškienos",
+					"genitive": "kiškienų",
+					"dative": "kiškienoms",
+					"accusative": "kiškienas",
+					"instrumental": "kiškienomis",
+					"locative": "kiškienose",
+					"vocative": "kiškienos"
 				}
 			}
 		}

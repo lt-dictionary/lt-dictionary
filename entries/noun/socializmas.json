@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "socialìzmas",
 	"plain": "socializmas",
+	"stressedForms": [
+		"socialìzmas"
+	],
+	"plainForms": [
+		"socializmas",
+		"socializmai",
+		"socializmo",
+		"socializmų",
+		"socializmui",
+		"socializmams",
+		"socializmą",
+		"socializmus",
+		"socializmu",
+		"socializmais",
+		"socializme",
+		"socializmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "socialìzmais",
 					"locative": "socialìzmuose",
 					"vocative": "socialìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "socializmas",
+					"genitive": "socializmo",
+					"dative": "socializmui",
+					"accusative": "socializmą",
+					"instrumental": "socializmu",
+					"locative": "socializme",
+					"vocative": "socializme"
+				},
+				"plural": {
+					"nominative": "socializmai",
+					"genitive": "socializmų",
+					"dative": "socializmams",
+					"accusative": "socializmus",
+					"instrumental": "socializmais",
+					"locative": "socializmuose",
+					"vocative": "socializmai"
 				}
 			}
 		}

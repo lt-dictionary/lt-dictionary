@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "teritòrinis",
 	"plain": "teritorinis",
+	"stressedForms": [
+		"teritòrinis"
+	],
+	"plainForms": [
+		"teritorinis",
+		"teritoriniai",
+		"teritorinė",
+		"teritorinės",
+		"teritorinio",
+		"teritorinių",
+		"teritoriniam",
+		"teritoriniams",
+		"teritorinei",
+		"teritorinėms",
+		"teritorinį",
+		"teritorinius",
+		"teritorinę",
+		"teritorines",
+		"teritoriniu",
+		"teritoriniais",
+		"teritorine",
+		"teritorinėmis",
+		"teritoriniame",
+		"teritoriniuose",
+		"teritorinėje",
+		"teritorinėse",
+		"teritorinysis",
+		"teritorinieji",
+		"teritorinioji",
+		"teritoriniosios",
+		"teritoriniojo",
+		"teritoriniųjų",
+		"teritoriniajam",
+		"teritoriniesiems",
+		"teritoriniajai",
+		"teritoriniosioms",
+		"teritorinįjį",
+		"teritoriniuosius",
+		"teritoriniąją",
+		"teritoriniąsias",
+		"teritoriniuoju",
+		"teritoriniaisiais",
+		"teritoriniąja",
+		"teritoriniosiomis",
+		"teritoriniajame",
+		"teritoriniuosiuose",
+		"teritoriniojoje",
+		"teritoriniosiose",
+		"teritorinesnis",
+		"teritorinesni",
+		"teritorinesnė",
+		"teritorinesnės",
+		"teritorinesnio",
+		"teritorinesnių",
+		"teritorinesniam",
+		"teritorinesniems",
+		"teritorinesnei",
+		"teritorinesnėms",
+		"teritorinesnį",
+		"teritorinesnius",
+		"teritorinesnę",
+		"teritorinesnes",
+		"teritorinesniu",
+		"teritorinesniais",
+		"teritorinesne",
+		"teritorinesnėmis",
+		"teritorinesniame",
+		"teritorinesniuose",
+		"teritorinesnėje",
+		"teritorinesnėse",
+		"teritoriniausias",
+		"teritoriniausi",
+		"teritoriniausia",
+		"teritoriniausios",
+		"teritoriniausio",
+		"teritoriniausių",
+		"teritoriniausiam",
+		"teritoriniausiems",
+		"teritoriniausiai",
+		"teritoriniausioms",
+		"teritoriniausią",
+		"teritoriniausius",
+		"teritoriniausiu",
+		"teritoriniausiais",
+		"teritoriniausiomis",
+		"teritoriniausiame",
+		"teritoriniausiuose",
+		"teritoriniausioje",
+		"teritoriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "teritoriniáusiomis",
 					"locative": "teritoriniáusiose",
 					"vocative": "teritoriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teritorinis",
+					"genitive": "teritorinio",
+					"dative": "teritoriniam",
+					"accusative": "teritorinį",
+					"instrumental": "teritoriniu",
+					"locative": "teritoriniame",
+					"vocative": "teritorinis"
+				},
+				"masculine.plural": {
+					"nominative": "teritoriniai",
+					"genitive": "teritorinių",
+					"dative": "teritoriniams",
+					"accusative": "teritorinius",
+					"instrumental": "teritoriniais",
+					"locative": "teritoriniuose",
+					"vocative": "teritoriniai"
+				},
+				"feminine.singular": {
+					"nominative": "teritorinė",
+					"genitive": "teritorinės",
+					"dative": "teritorinei",
+					"accusative": "teritorinę",
+					"instrumental": "teritorine",
+					"locative": "teritorinėje",
+					"vocative": "teritorinė"
+				},
+				"feminine.plural": {
+					"nominative": "teritorinės",
+					"genitive": "teritorinių",
+					"dative": "teritorinėms",
+					"accusative": "teritorines",
+					"instrumental": "teritorinėmis",
+					"locative": "teritorinėse",
+					"vocative": "teritorinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teritorinysis",
+					"genitive": "teritoriniojo",
+					"dative": "teritoriniajam",
+					"accusative": "teritorinįjį",
+					"instrumental": "teritoriniuoju",
+					"locative": "teritoriniajame",
+					"vocative": "teritorinysis"
+				},
+				"masculine.plural": {
+					"nominative": "teritorinieji",
+					"genitive": "teritoriniųjų",
+					"dative": "teritoriniesiems",
+					"accusative": "teritoriniuosius",
+					"instrumental": "teritoriniaisiais",
+					"locative": "teritoriniuosiuose",
+					"vocative": "teritorinieji"
+				},
+				"feminine.singular": {
+					"nominative": "teritorinioji",
+					"genitive": "teritoriniosios",
+					"dative": "teritoriniajai",
+					"accusative": "teritoriniąją",
+					"instrumental": "teritoriniąja",
+					"locative": "teritoriniojoje",
+					"vocative": "teritorinioji"
+				},
+				"feminine.plural": {
+					"nominative": "teritoriniosios",
+					"genitive": "teritoriniųjų",
+					"dative": "teritoriniosioms",
+					"accusative": "teritoriniąsias",
+					"instrumental": "teritoriniosiomis",
+					"locative": "teritoriniosiose",
+					"vocative": "teritoriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "teritorinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teritorinesnis",
+					"genitive": "teritorinesnio",
+					"dative": "teritorinesniam",
+					"accusative": "teritorinesnį",
+					"instrumental": "teritorinesniu",
+					"locative": "teritorinesniame",
+					"vocative": "teritorinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "teritorinesni",
+					"genitive": "teritorinesnių",
+					"dative": "teritorinesniems",
+					"accusative": "teritorinesnius",
+					"instrumental": "teritorinesniais",
+					"locative": "teritorinesniuose",
+					"vocative": "teritorinesni"
+				},
+				"feminine.singular": {
+					"nominative": "teritorinesnė",
+					"genitive": "teritorinesnės",
+					"dative": "teritorinesnei",
+					"accusative": "teritorinesnę",
+					"instrumental": "teritorinesne",
+					"locative": "teritorinesnėje",
+					"vocative": "teritorinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "teritorinesnės",
+					"genitive": "teritorinesnių",
+					"dative": "teritorinesnėms",
+					"accusative": "teritorinesnes",
+					"instrumental": "teritorinesnėmis",
+					"locative": "teritorinesnėse",
+					"vocative": "teritorinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "teritoriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teritoriniausias",
+					"genitive": "teritoriniausio",
+					"dative": "teritoriniausiam",
+					"accusative": "teritoriniausią",
+					"instrumental": "teritoriniausiu",
+					"locative": "teritoriniausiame",
+					"vocative": "teritoriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "teritoriniausi",
+					"genitive": "teritoriniausių",
+					"dative": "teritoriniausiems",
+					"accusative": "teritoriniausius",
+					"instrumental": "teritoriniausiais",
+					"locative": "teritoriniausiuose",
+					"vocative": "teritoriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "teritoriniausia",
+					"genitive": "teritoriniausios",
+					"dative": "teritoriniausiai",
+					"accusative": "teritoriniausią",
+					"instrumental": "teritoriniausia",
+					"locative": "teritoriniausioje",
+					"vocative": "teritoriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "teritoriniausios",
+					"genitive": "teritoriniausių",
+					"dative": "teritoriniausioms",
+					"accusative": "teritoriniausias",
+					"instrumental": "teritoriniausiomis",
+					"locative": "teritoriniausiose",
+					"vocative": "teritoriniausios"
 				}
 			}
 		}

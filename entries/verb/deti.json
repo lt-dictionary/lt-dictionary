@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dė́ti",
 	"plain": "dėti",
+	"stressedForms": [
+		"dė́ti"
+	],
+	"plainForms": [
+		"dėti",
+		"dedu",
+		"dėjau",
+		"dėdavau",
+		"dėsiu",
+		"dėčiau",
+		"dedi",
+		"dėjai",
+		"dėdavai",
+		"dėsi",
+		"dėtum",
+		"dėtumei",
+		"deda",
+		"dėjo",
+		"dėdavo",
+		"dės",
+		"dėtų",
+		"dedame",
+		"dedam",
+		"dėjome",
+		"dėjom",
+		"dėdavome",
+		"dėdavom",
+		"dėsime",
+		"dėsim",
+		"dėtumėme",
+		"dėtumėm",
+		"dėtume",
+		"dedate",
+		"dedat",
+		"dėjote",
+		"dėjot",
+		"dėdavote",
+		"dėdavot",
+		"dėsite",
+		"dėsit",
+		"dėtumėte",
+		"dėtumėt",
+		"dėk",
+		"dėki",
+		"dėkime",
+		"dėkim",
+		"dėkite",
+		"dėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dė́k, dė́ki",
 					"secondPlural": "dė́kite, dė́kit",
 					"firstPlural": "dė́kime, dė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dedu",
+					"secondSingular": "dedi",
+					"thirdSingular": "deda",
+					"firstPlural": "dedame, dedam",
+					"secondPlural": "dedate, dedat",
+					"thirdPlural": "deda"
+				},
+				"past": {
+					"firstSingular": "dėjau",
+					"secondSingular": "dėjai",
+					"thirdSingular": "dėjo",
+					"firstPlural": "dėjome, dėjom",
+					"secondPlural": "dėjote, dėjot",
+					"thirdPlural": "dėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dėdavau",
+					"secondSingular": "dėdavai",
+					"thirdSingular": "dėdavo",
+					"firstPlural": "dėdavome, dėdavom",
+					"secondPlural": "dėdavote, dėdavot",
+					"thirdPlural": "dėdavo"
+				},
+				"future": {
+					"firstSingular": "dėsiu",
+					"secondSingular": "dėsi",
+					"thirdSingular": "dės",
+					"firstPlural": "dėsime, dėsim",
+					"secondPlural": "dėsite, dėsit",
+					"thirdPlural": "dės"
+				},
+				"conditional": {
+					"firstSingular": "dėčiau",
+					"secondSingular": "dėtum, dėtumei",
+					"thirdSingular": "dėtų",
+					"firstPlural": "dėtumėme, dėtumėm, dėtume",
+					"secondPlural": "dėtumėte, dėtumėt",
+					"thirdPlural": "dėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dėk, dėki",
+					"secondPlural": "dėkite, dėkit",
+					"firstPlural": "dėkime, dėkim"
 				}
 			}
 		}

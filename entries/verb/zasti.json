@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žàsti",
 	"plain": "žasti",
+	"stressedForms": [
+		"žàsti"
+	],
+	"plainForms": [
+		"žasti",
+		"žandu",
+		"žadau",
+		"žasdavau",
+		"žasiu",
+		"žasčiau",
+		"žandi",
+		"žadai",
+		"žasdavai",
+		"žasi",
+		"žastum",
+		"žastumei",
+		"žanda",
+		"žado",
+		"žasdavo",
+		"žas",
+		"žastų",
+		"žandame",
+		"žandam",
+		"žadome",
+		"žadom",
+		"žasdavome",
+		"žasdavom",
+		"žasime",
+		"žasim",
+		"žastumėme",
+		"žastumėm",
+		"žastume",
+		"žandate",
+		"žandat",
+		"žadote",
+		"žadot",
+		"žasdavote",
+		"žasdavot",
+		"žasite",
+		"žasit",
+		"žastumėte",
+		"žastumėt",
+		"žask",
+		"žaski",
+		"žaskime",
+		"žaskim",
+		"žaskite",
+		"žaskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žàsk, žàski",
 					"secondPlural": "žàskite, žàskit",
 					"firstPlural": "žàskime, žàskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žandu",
+					"secondSingular": "žandi",
+					"thirdSingular": "žanda",
+					"firstPlural": "žandame, žandam",
+					"secondPlural": "žandate, žandat",
+					"thirdPlural": "žanda"
+				},
+				"past": {
+					"firstSingular": "žadau",
+					"secondSingular": "žadai",
+					"thirdSingular": "žado",
+					"firstPlural": "žadome, žadom",
+					"secondPlural": "žadote, žadot",
+					"thirdPlural": "žado"
+				},
+				"pastFrequent": {
+					"firstSingular": "žasdavau",
+					"secondSingular": "žasdavai",
+					"thirdSingular": "žasdavo",
+					"firstPlural": "žasdavome, žasdavom",
+					"secondPlural": "žasdavote, žasdavot",
+					"thirdPlural": "žasdavo"
+				},
+				"future": {
+					"firstSingular": "žasiu",
+					"secondSingular": "žasi",
+					"thirdSingular": "žas",
+					"firstPlural": "žasime, žasim",
+					"secondPlural": "žasite, žasit",
+					"thirdPlural": "žas"
+				},
+				"conditional": {
+					"firstSingular": "žasčiau",
+					"secondSingular": "žastum, žastumei",
+					"thirdSingular": "žastų",
+					"firstPlural": "žastumėme, žastumėm, žastume",
+					"secondPlural": "žastumėte, žastumėt",
+					"thirdPlural": "žastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žask, žaski",
+					"secondPlural": "žaskite, žaskit",
+					"firstPlural": "žaskime, žaskim"
 				}
 			}
 		}

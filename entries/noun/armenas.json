@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "armė́nas",
 	"plain": "armėnas",
+	"stressedForms": [
+		"armė́nas"
+	],
+	"plainForms": [
+		"armėnas",
+		"armėnai",
+		"armėno",
+		"armėnų",
+		"armėnui",
+		"armėnams",
+		"armėną",
+		"armėnus",
+		"armėnu",
+		"armėnais",
+		"armėne",
+		"armėnuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "armė́nais",
 					"locative": "armė́nuose",
 					"vocative": "armė́nai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "armėnas",
+					"genitive": "armėno",
+					"dative": "armėnui",
+					"accusative": "armėną",
+					"instrumental": "armėnu",
+					"locative": "armėne",
+					"vocative": "armėne"
+				},
+				"plural": {
+					"nominative": "armėnai",
+					"genitive": "armėnų",
+					"dative": "armėnams",
+					"accusative": "armėnus",
+					"instrumental": "armėnais",
+					"locative": "armėnuose",
+					"vocative": "armėnai"
 				}
 			}
 		}

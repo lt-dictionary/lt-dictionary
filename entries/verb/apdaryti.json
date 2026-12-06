@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apdarýti",
 	"plain": "apdaryti",
+	"stressedForms": [
+		"apdarýti"
+	],
+	"plainForms": [
+		"apdaryti",
+		"apdarau",
+		"apdariau",
+		"apdarydavau",
+		"apdarysiu",
+		"apdaryčiau",
+		"apdarai",
+		"apdarei",
+		"apdarydavai",
+		"apdarysi",
+		"apdarytum",
+		"apdarytumei",
+		"apdaro",
+		"apdarė",
+		"apdarydavo",
+		"apdarys",
+		"apdarytų",
+		"apdarome",
+		"apdarom",
+		"apdarėme",
+		"apdarėm",
+		"apdarydavome",
+		"apdarydavom",
+		"apdarysime",
+		"apdarysim",
+		"apdarytumėme",
+		"apdarytumėm",
+		"apdarytume",
+		"apdarote",
+		"apdarot",
+		"apdarėte",
+		"apdarėt",
+		"apdarydavote",
+		"apdarydavot",
+		"apdarysite",
+		"apdarysit",
+		"apdarytumėte",
+		"apdarytumėt",
+		"apdaryk",
+		"apdaryki",
+		"apdarykime",
+		"apdarykim",
+		"apdarykite",
+		"apdarykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apdarýk, apdarýki",
 					"secondPlural": "apdarýkite, apdarýkit",
 					"firstPlural": "apdarýkime, apdarýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apdarau",
+					"secondSingular": "apdarai",
+					"thirdSingular": "apdaro",
+					"firstPlural": "apdarome, apdarom",
+					"secondPlural": "apdarote, apdarot",
+					"thirdPlural": "apdaro"
+				},
+				"past": {
+					"firstSingular": "apdariau",
+					"secondSingular": "apdarei",
+					"thirdSingular": "apdarė",
+					"firstPlural": "apdarėme, apdarėm",
+					"secondPlural": "apdarėte, apdarėt",
+					"thirdPlural": "apdarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apdarydavau",
+					"secondSingular": "apdarydavai",
+					"thirdSingular": "apdarydavo",
+					"firstPlural": "apdarydavome, apdarydavom",
+					"secondPlural": "apdarydavote, apdarydavot",
+					"thirdPlural": "apdarydavo"
+				},
+				"future": {
+					"firstSingular": "apdarysiu",
+					"secondSingular": "apdarysi",
+					"thirdSingular": "apdarys",
+					"firstPlural": "apdarysime, apdarysim",
+					"secondPlural": "apdarysite, apdarysit",
+					"thirdPlural": "apdarys"
+				},
+				"conditional": {
+					"firstSingular": "apdaryčiau",
+					"secondSingular": "apdarytum, apdarytumei",
+					"thirdSingular": "apdarytų",
+					"firstPlural": "apdarytumėme, apdarytumėm, apdarytume",
+					"secondPlural": "apdarytumėte, apdarytumėt",
+					"thirdPlural": "apdarytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apdaryk, apdaryki",
+					"secondPlural": "apdarykite, apdarykit",
+					"firstPlural": "apdarykime, apdarykim"
 				}
 			}
 		}

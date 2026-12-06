@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šeĩchas",
 	"plain": "šeichas",
+	"stressedForms": [
+		"šeĩchas"
+	],
+	"plainForms": [
+		"šeichas",
+		"šeichai",
+		"šeicho",
+		"šeichų",
+		"šeichui",
+		"šeichams",
+		"šeichą",
+		"šeichus",
+		"šeichu",
+		"šeichais",
+		"šeiche",
+		"šeichuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šeĩchais",
 					"locative": "šeĩchuose",
 					"vocative": "šeĩchai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šeichas",
+					"genitive": "šeicho",
+					"dative": "šeichui",
+					"accusative": "šeichą",
+					"instrumental": "šeichu",
+					"locative": "šeiche",
+					"vocative": "šeiche"
+				},
+				"plural": {
+					"nominative": "šeichai",
+					"genitive": "šeichų",
+					"dative": "šeichams",
+					"accusative": "šeichus",
+					"instrumental": "šeichais",
+					"locative": "šeichuose",
+					"vocative": "šeichai"
 				}
 			}
 		}

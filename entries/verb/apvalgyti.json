@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apvalgýti",
 	"plain": "apvalgyti",
+	"stressedForms": [
+		"apvalgýti"
+	],
+	"plainForms": [
+		"apvalgyti",
+		"apvalgau",
+		"apvalgiau",
+		"apvalgydavau",
+		"apvalgysiu",
+		"apvalgyčiau",
+		"apvalgai",
+		"apvalgei",
+		"apvalgydavai",
+		"apvalgysi",
+		"apvalgytum",
+		"apvalgytumei",
+		"apvalgo",
+		"apvalgė",
+		"apvalgydavo",
+		"apvalgys",
+		"apvalgytų",
+		"apvalgome",
+		"apvalgom",
+		"apvalgėme",
+		"apvalgėm",
+		"apvalgydavome",
+		"apvalgydavom",
+		"apvalgysime",
+		"apvalgysim",
+		"apvalgytumėme",
+		"apvalgytumėm",
+		"apvalgytume",
+		"apvalgote",
+		"apvalgot",
+		"apvalgėte",
+		"apvalgėt",
+		"apvalgydavote",
+		"apvalgydavot",
+		"apvalgysite",
+		"apvalgysit",
+		"apvalgytumėte",
+		"apvalgytumėt",
+		"apvalgyk",
+		"apvalgyki",
+		"apvalgykime",
+		"apvalgykim",
+		"apvalgykite",
+		"apvalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apvalgýk, apvalgýki",
 					"secondPlural": "apvalgýkite, apvalgýkit",
 					"firstPlural": "apvalgýkime, apvalgýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apvalgau",
+					"secondSingular": "apvalgai",
+					"thirdSingular": "apvalgo",
+					"firstPlural": "apvalgome, apvalgom",
+					"secondPlural": "apvalgote, apvalgot",
+					"thirdPlural": "apvalgo"
+				},
+				"past": {
+					"firstSingular": "apvalgiau",
+					"secondSingular": "apvalgei",
+					"thirdSingular": "apvalgė",
+					"firstPlural": "apvalgėme, apvalgėm",
+					"secondPlural": "apvalgėte, apvalgėt",
+					"thirdPlural": "apvalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apvalgydavau",
+					"secondSingular": "apvalgydavai",
+					"thirdSingular": "apvalgydavo",
+					"firstPlural": "apvalgydavome, apvalgydavom",
+					"secondPlural": "apvalgydavote, apvalgydavot",
+					"thirdPlural": "apvalgydavo"
+				},
+				"future": {
+					"firstSingular": "apvalgysiu",
+					"secondSingular": "apvalgysi",
+					"thirdSingular": "apvalgys",
+					"firstPlural": "apvalgysime, apvalgysim",
+					"secondPlural": "apvalgysite, apvalgysit",
+					"thirdPlural": "apvalgys"
+				},
+				"conditional": {
+					"firstSingular": "apvalgyčiau",
+					"secondSingular": "apvalgytum, apvalgytumei",
+					"thirdSingular": "apvalgytų",
+					"firstPlural": "apvalgytumėme, apvalgytumėm, apvalgytume",
+					"secondPlural": "apvalgytumėte, apvalgytumėt",
+					"thirdPlural": "apvalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apvalgyk, apvalgyki",
+					"secondPlural": "apvalgykite, apvalgykit",
+					"firstPlural": "apvalgykime, apvalgykim"
 				}
 			}
 		}

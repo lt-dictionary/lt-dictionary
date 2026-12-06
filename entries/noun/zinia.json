@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žinià",
 	"plain": "žinia",
+	"stressedForms": [
+		"žinià"
+	],
+	"plainForms": [
+		"žinia",
+		"žinios",
+		"žinių",
+		"žiniai",
+		"žinioms",
+		"žinią",
+		"žinias",
+		"žiniomis",
+		"žinioje",
+		"žiniose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žiniomìs",
 					"locative": "žiniosè",
 					"vocative": "žìnios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žinia",
+					"genitive": "žinios",
+					"dative": "žiniai",
+					"accusative": "žinią",
+					"instrumental": "žinia",
+					"locative": "žinioje",
+					"vocative": "žinia"
+				},
+				"plural": {
+					"nominative": "žinios",
+					"genitive": "žinių",
+					"dative": "žinioms",
+					"accusative": "žinias",
+					"instrumental": "žiniomis",
+					"locative": "žiniose",
+					"vocative": "žinios"
 				}
 			}
 		}

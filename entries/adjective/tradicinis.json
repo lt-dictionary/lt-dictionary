@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "tradìcinis",
 	"plain": "tradicinis",
+	"stressedForms": [
+		"tradìcinis"
+	],
+	"plainForms": [
+		"tradicinis",
+		"tradiciniai",
+		"tradicinė",
+		"tradicinės",
+		"tradicinio",
+		"tradicinių",
+		"tradiciniam",
+		"tradiciniams",
+		"tradicinei",
+		"tradicinėms",
+		"tradicinį",
+		"tradicinius",
+		"tradicinę",
+		"tradicines",
+		"tradiciniu",
+		"tradiciniais",
+		"tradicine",
+		"tradicinėmis",
+		"tradiciniame",
+		"tradiciniuose",
+		"tradicinėje",
+		"tradicinėse",
+		"tradicinysis",
+		"tradicinieji",
+		"tradicinioji",
+		"tradiciniosios",
+		"tradiciniojo",
+		"tradiciniųjų",
+		"tradiciniajam",
+		"tradiciniesiems",
+		"tradiciniajai",
+		"tradiciniosioms",
+		"tradicinįjį",
+		"tradiciniuosius",
+		"tradiciniąją",
+		"tradiciniąsias",
+		"tradiciniuoju",
+		"tradiciniaisiais",
+		"tradiciniąja",
+		"tradiciniosiomis",
+		"tradiciniajame",
+		"tradiciniuosiuose",
+		"tradiciniojoje",
+		"tradiciniosiose",
+		"tradicinesnis",
+		"tradicinesni",
+		"tradicinesnė",
+		"tradicinesnės",
+		"tradicinesnio",
+		"tradicinesnių",
+		"tradicinesniam",
+		"tradicinesniems",
+		"tradicinesnei",
+		"tradicinesnėms",
+		"tradicinesnį",
+		"tradicinesnius",
+		"tradicinesnę",
+		"tradicinesnes",
+		"tradicinesniu",
+		"tradicinesniais",
+		"tradicinesne",
+		"tradicinesnėmis",
+		"tradicinesniame",
+		"tradicinesniuose",
+		"tradicinesnėje",
+		"tradicinesnėse",
+		"tradiciniausias",
+		"tradiciniausi",
+		"tradiciniausia",
+		"tradiciniausios",
+		"tradiciniausio",
+		"tradiciniausių",
+		"tradiciniausiam",
+		"tradiciniausiems",
+		"tradiciniausiai",
+		"tradiciniausioms",
+		"tradiciniausią",
+		"tradiciniausius",
+		"tradiciniausiu",
+		"tradiciniausiais",
+		"tradiciniausiomis",
+		"tradiciniausiame",
+		"tradiciniausiuose",
+		"tradiciniausioje",
+		"tradiciniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "tradiciniáusiomis",
 					"locative": "tradiciniáusiose",
 					"vocative": "tradiciniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tradicinis",
+					"genitive": "tradicinio",
+					"dative": "tradiciniam",
+					"accusative": "tradicinį",
+					"instrumental": "tradiciniu",
+					"locative": "tradiciniame",
+					"vocative": "tradicinis"
+				},
+				"masculine.plural": {
+					"nominative": "tradiciniai",
+					"genitive": "tradicinių",
+					"dative": "tradiciniams",
+					"accusative": "tradicinius",
+					"instrumental": "tradiciniais",
+					"locative": "tradiciniuose",
+					"vocative": "tradiciniai"
+				},
+				"feminine.singular": {
+					"nominative": "tradicinė",
+					"genitive": "tradicinės",
+					"dative": "tradicinei",
+					"accusative": "tradicinę",
+					"instrumental": "tradicine",
+					"locative": "tradicinėje",
+					"vocative": "tradicinė"
+				},
+				"feminine.plural": {
+					"nominative": "tradicinės",
+					"genitive": "tradicinių",
+					"dative": "tradicinėms",
+					"accusative": "tradicines",
+					"instrumental": "tradicinėmis",
+					"locative": "tradicinėse",
+					"vocative": "tradicinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tradicinysis",
+					"genitive": "tradiciniojo",
+					"dative": "tradiciniajam",
+					"accusative": "tradicinįjį",
+					"instrumental": "tradiciniuoju",
+					"locative": "tradiciniajame",
+					"vocative": "tradicinysis"
+				},
+				"masculine.plural": {
+					"nominative": "tradicinieji",
+					"genitive": "tradiciniųjų",
+					"dative": "tradiciniesiems",
+					"accusative": "tradiciniuosius",
+					"instrumental": "tradiciniaisiais",
+					"locative": "tradiciniuosiuose",
+					"vocative": "tradicinieji"
+				},
+				"feminine.singular": {
+					"nominative": "tradicinioji",
+					"genitive": "tradiciniosios",
+					"dative": "tradiciniajai",
+					"accusative": "tradiciniąją",
+					"instrumental": "tradiciniąja",
+					"locative": "tradiciniojoje",
+					"vocative": "tradicinioji"
+				},
+				"feminine.plural": {
+					"nominative": "tradiciniosios",
+					"genitive": "tradiciniųjų",
+					"dative": "tradiciniosioms",
+					"accusative": "tradiciniąsias",
+					"instrumental": "tradiciniosiomis",
+					"locative": "tradiciniosiose",
+					"vocative": "tradiciniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tradicinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tradicinesnis",
+					"genitive": "tradicinesnio",
+					"dative": "tradicinesniam",
+					"accusative": "tradicinesnį",
+					"instrumental": "tradicinesniu",
+					"locative": "tradicinesniame",
+					"vocative": "tradicinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tradicinesni",
+					"genitive": "tradicinesnių",
+					"dative": "tradicinesniems",
+					"accusative": "tradicinesnius",
+					"instrumental": "tradicinesniais",
+					"locative": "tradicinesniuose",
+					"vocative": "tradicinesni"
+				},
+				"feminine.singular": {
+					"nominative": "tradicinesnė",
+					"genitive": "tradicinesnės",
+					"dative": "tradicinesnei",
+					"accusative": "tradicinesnę",
+					"instrumental": "tradicinesne",
+					"locative": "tradicinesnėje",
+					"vocative": "tradicinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tradicinesnės",
+					"genitive": "tradicinesnių",
+					"dative": "tradicinesnėms",
+					"accusative": "tradicinesnes",
+					"instrumental": "tradicinesnėmis",
+					"locative": "tradicinesnėse",
+					"vocative": "tradicinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tradiciniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tradiciniausias",
+					"genitive": "tradiciniausio",
+					"dative": "tradiciniausiam",
+					"accusative": "tradiciniausią",
+					"instrumental": "tradiciniausiu",
+					"locative": "tradiciniausiame",
+					"vocative": "tradiciniausias"
+				},
+				"masculine.plural": {
+					"nominative": "tradiciniausi",
+					"genitive": "tradiciniausių",
+					"dative": "tradiciniausiems",
+					"accusative": "tradiciniausius",
+					"instrumental": "tradiciniausiais",
+					"locative": "tradiciniausiuose",
+					"vocative": "tradiciniausi"
+				},
+				"feminine.singular": {
+					"nominative": "tradiciniausia",
+					"genitive": "tradiciniausios",
+					"dative": "tradiciniausiai",
+					"accusative": "tradiciniausią",
+					"instrumental": "tradiciniausia",
+					"locative": "tradiciniausioje",
+					"vocative": "tradiciniausia"
+				},
+				"feminine.plural": {
+					"nominative": "tradiciniausios",
+					"genitive": "tradiciniausių",
+					"dative": "tradiciniausioms",
+					"accusative": "tradiciniausias",
+					"instrumental": "tradiciniausiomis",
+					"locative": "tradiciniausiose",
+					"vocative": "tradiciniausios"
 				}
 			}
 		}

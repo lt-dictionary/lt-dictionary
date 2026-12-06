@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kiaũlininkas",
 	"plain": "kiaulininkas",
+	"stressedForms": [
+		"kiaũlininkas"
+	],
+	"plainForms": [
+		"kiaulininkas",
+		"kiaulininkai",
+		"kiaulininko",
+		"kiaulininkų",
+		"kiaulininkui",
+		"kiaulininkams",
+		"kiaulininką",
+		"kiaulininkus",
+		"kiaulininku",
+		"kiaulininkais",
+		"kiaulininke",
+		"kiaulininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kiaũlininkais",
 					"locative": "kiaũlininkuose",
 					"vocative": "kiaũlininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiaulininkas",
+					"genitive": "kiaulininko",
+					"dative": "kiaulininkui",
+					"accusative": "kiaulininką",
+					"instrumental": "kiaulininku",
+					"locative": "kiaulininke",
+					"vocative": "kiaulininke"
+				},
+				"plural": {
+					"nominative": "kiaulininkai",
+					"genitive": "kiaulininkų",
+					"dative": "kiaulininkams",
+					"accusative": "kiaulininkus",
+					"instrumental": "kiaulininkais",
+					"locative": "kiaulininkuose",
+					"vocative": "kiaulininkai"
 				}
 			}
 		}

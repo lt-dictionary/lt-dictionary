@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nulìpdyti",
 	"plain": "nulipdyti",
+	"stressedForms": [
+		"nulìpdyti"
+	],
+	"plainForms": [
+		"nulipdyti",
+		"nulipdau",
+		"nulipdžiau",
+		"nulipdydavau",
+		"nulipdysiu",
+		"nulipdyčiau",
+		"nulipdai",
+		"nulipdei",
+		"nulipdydavai",
+		"nulipdysi",
+		"nulipdytum",
+		"nulipdytumei",
+		"nulipdo",
+		"nulipdė",
+		"nulipdydavo",
+		"nulipdys",
+		"nulipdytų",
+		"nulipdome",
+		"nulipdom",
+		"nulipdėme",
+		"nulipdėm",
+		"nulipdydavome",
+		"nulipdydavom",
+		"nulipdysime",
+		"nulipdysim",
+		"nulipdytumėme",
+		"nulipdytumėm",
+		"nulipdytume",
+		"nulipdote",
+		"nulipdot",
+		"nulipdėte",
+		"nulipdėt",
+		"nulipdydavote",
+		"nulipdydavot",
+		"nulipdysite",
+		"nulipdysit",
+		"nulipdytumėte",
+		"nulipdytumėt",
+		"nulipdyk",
+		"nulipdyki",
+		"nulipdykime",
+		"nulipdykim",
+		"nulipdykite",
+		"nulipdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nulìpdyk, nulìpdyki",
 					"secondPlural": "nulìpdykite, nulìpdykit",
 					"firstPlural": "nulìpdykime, nulìpdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nulipdau",
+					"secondSingular": "nulipdai",
+					"thirdSingular": "nulipdo",
+					"firstPlural": "nulipdome, nulipdom",
+					"secondPlural": "nulipdote, nulipdot",
+					"thirdPlural": "nulipdo"
+				},
+				"past": {
+					"firstSingular": "nulipdžiau",
+					"secondSingular": "nulipdei",
+					"thirdSingular": "nulipdė",
+					"firstPlural": "nulipdėme, nulipdėm",
+					"secondPlural": "nulipdėte, nulipdėt",
+					"thirdPlural": "nulipdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nulipdydavau",
+					"secondSingular": "nulipdydavai",
+					"thirdSingular": "nulipdydavo",
+					"firstPlural": "nulipdydavome, nulipdydavom",
+					"secondPlural": "nulipdydavote, nulipdydavot",
+					"thirdPlural": "nulipdydavo"
+				},
+				"future": {
+					"firstSingular": "nulipdysiu",
+					"secondSingular": "nulipdysi",
+					"thirdSingular": "nulipdys",
+					"firstPlural": "nulipdysime, nulipdysim",
+					"secondPlural": "nulipdysite, nulipdysit",
+					"thirdPlural": "nulipdys"
+				},
+				"conditional": {
+					"firstSingular": "nulipdyčiau",
+					"secondSingular": "nulipdytum, nulipdytumei",
+					"thirdSingular": "nulipdytų",
+					"firstPlural": "nulipdytumėme, nulipdytumėm, nulipdytume",
+					"secondPlural": "nulipdytumėte, nulipdytumėt",
+					"thirdPlural": "nulipdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nulipdyk, nulipdyki",
+					"secondPlural": "nulipdykite, nulipdykit",
+					"firstPlural": "nulipdykime, nulipdykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "apelsìnas",
 	"plain": "apelsinas",
+	"stressedForms": [
+		"apelsìnas"
+	],
+	"plainForms": [
+		"apelsinas",
+		"apelsinai",
+		"apelsino",
+		"apelsinų",
+		"apelsinui",
+		"apelsinams",
+		"apelsiną",
+		"apelsinus",
+		"apelsinu",
+		"apelsinais",
+		"apelsine",
+		"apelsinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apelsìnais",
 					"locative": "apelsìnuose",
 					"vocative": "apelsìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apelsinas",
+					"genitive": "apelsino",
+					"dative": "apelsinui",
+					"accusative": "apelsiną",
+					"instrumental": "apelsinu",
+					"locative": "apelsine",
+					"vocative": "apelsine"
+				},
+				"plural": {
+					"nominative": "apelsinai",
+					"genitive": "apelsinų",
+					"dative": "apelsinams",
+					"accusative": "apelsinus",
+					"instrumental": "apelsinais",
+					"locative": "apelsinuose",
+					"vocative": "apelsinai"
 				}
 			}
 		}

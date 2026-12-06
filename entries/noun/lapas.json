@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lãpas",
 	"plain": "lapas",
+	"stressedForms": [
+		"lãpas"
+	],
+	"plainForms": [
+		"lapas",
+		"lapai",
+		"lapo",
+		"lapų",
+		"lapui",
+		"lapams",
+		"lapą",
+		"lapus",
+		"lapu",
+		"lapais",
+		"lape",
+		"lapuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lãpais",
 					"locative": "lãpuose",
 					"vocative": "lãpai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lapas",
+					"genitive": "lapo",
+					"dative": "lapui",
+					"accusative": "lapą",
+					"instrumental": "lapu",
+					"locative": "lape",
+					"vocative": "lape"
+				},
+				"plural": {
+					"nominative": "lapai",
+					"genitive": "lapų",
+					"dative": "lapams",
+					"accusative": "lapus",
+					"instrumental": "lapais",
+					"locative": "lapuose",
+					"vocative": "lapai"
 				}
 			}
 		}

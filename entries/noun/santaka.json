@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sántaka",
 	"plain": "santaka",
+	"stressedForms": [
+		"sántaka"
+	],
+	"plainForms": [
+		"santaka",
+		"santakos",
+		"santakų",
+		"santakai",
+		"santakoms",
+		"santaką",
+		"santakas",
+		"santakomis",
+		"santakoje",
+		"santakose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sántakomis",
 					"locative": "sántakose",
 					"vocative": "sántakos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "santaka",
+					"genitive": "santakos",
+					"dative": "santakai",
+					"accusative": "santaką",
+					"instrumental": "santaka",
+					"locative": "santakoje",
+					"vocative": "santaka"
+				},
+				"plural": {
+					"nominative": "santakos",
+					"genitive": "santakų",
+					"dative": "santakoms",
+					"accusative": "santakas",
+					"instrumental": "santakomis",
+					"locative": "santakose",
+					"vocative": "santakos"
 				}
 			}
 		}

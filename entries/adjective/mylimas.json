@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "mýlimas",
 	"plain": "mylimas",
+	"stressedForms": [
+		"mýlimas"
+	],
+	"plainForms": [
+		"mylimas",
+		"mylimi",
+		"mylima",
+		"mylimos",
+		"mylimo",
+		"mylimų",
+		"mylimam",
+		"mylimiems",
+		"mylimai",
+		"mylimoms",
+		"mylimą",
+		"mylimus",
+		"mylimu",
+		"mylimais",
+		"mylimomis",
+		"mylimame",
+		"mylimuose",
+		"mylimoje",
+		"mylimose",
+		"mylimasis",
+		"mylimieji",
+		"mylimoji",
+		"mylimosios",
+		"mylimojo",
+		"mylimųjų",
+		"mylimajam",
+		"mylimiesiems",
+		"mylimajai",
+		"mylimosioms",
+		"mylimąjį",
+		"mylimuosius",
+		"mylimąją",
+		"mylimąsias",
+		"mylimuoju",
+		"mylimaisiais",
+		"mylimąja",
+		"mylimosiomis",
+		"mylimajame",
+		"mylimuosiuose",
+		"mylimojoje",
+		"mylimosiose",
+		"mylimesnis",
+		"mylimesni",
+		"mylimesnė",
+		"mylimesnės",
+		"mylimesnio",
+		"mylimesnių",
+		"mylimesniam",
+		"mylimesniems",
+		"mylimesnei",
+		"mylimesnėms",
+		"mylimesnį",
+		"mylimesnius",
+		"mylimesnę",
+		"mylimesnes",
+		"mylimesniu",
+		"mylimesniais",
+		"mylimesne",
+		"mylimesnėmis",
+		"mylimesniame",
+		"mylimesniuose",
+		"mylimesnėje",
+		"mylimesnėse",
+		"mylimiausias",
+		"mylimiausi",
+		"mylimiausia",
+		"mylimiausios",
+		"mylimiausio",
+		"mylimiausių",
+		"mylimiausiam",
+		"mylimiausiems",
+		"mylimiausiai",
+		"mylimiausioms",
+		"mylimiausią",
+		"mylimiausius",
+		"mylimiausiu",
+		"mylimiausiais",
+		"mylimiausiomis",
+		"mylimiausiame",
+		"mylimiausiuose",
+		"mylimiausioje",
+		"mylimiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "mylimiáusiomis",
 					"locative": "mylimiáusiose",
 					"vocative": "mylimiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mylimas",
+					"genitive": "mylimo",
+					"dative": "mylimam",
+					"accusative": "mylimą",
+					"instrumental": "mylimu",
+					"locative": "mylimame",
+					"vocative": "mylimas"
+				},
+				"masculine.plural": {
+					"nominative": "mylimi",
+					"genitive": "mylimų",
+					"dative": "mylimiems",
+					"accusative": "mylimus",
+					"instrumental": "mylimais",
+					"locative": "mylimuose",
+					"vocative": "mylimi"
+				},
+				"feminine.singular": {
+					"nominative": "mylima",
+					"genitive": "mylimos",
+					"dative": "mylimai",
+					"accusative": "mylimą",
+					"instrumental": "mylima",
+					"locative": "mylimoje",
+					"vocative": "mylima"
+				},
+				"feminine.plural": {
+					"nominative": "mylimos",
+					"genitive": "mylimų",
+					"dative": "mylimoms",
+					"accusative": "mylimas",
+					"instrumental": "mylimomis",
+					"locative": "mylimose",
+					"vocative": "mylimos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mylimasis",
+					"genitive": "mylimojo",
+					"dative": "mylimajam",
+					"accusative": "mylimąjį",
+					"instrumental": "mylimuoju",
+					"locative": "mylimajame",
+					"vocative": "mylimasis"
+				},
+				"masculine.plural": {
+					"nominative": "mylimieji",
+					"genitive": "mylimųjų",
+					"dative": "mylimiesiems",
+					"accusative": "mylimuosius",
+					"instrumental": "mylimaisiais",
+					"locative": "mylimuosiuose",
+					"vocative": "mylimieji"
+				},
+				"feminine.singular": {
+					"nominative": "mylimoji",
+					"genitive": "mylimosios",
+					"dative": "mylimajai",
+					"accusative": "mylimąją",
+					"instrumental": "mylimąja",
+					"locative": "mylimojoje",
+					"vocative": "mylimoji"
+				},
+				"feminine.plural": {
+					"nominative": "mylimosios",
+					"genitive": "mylimųjų",
+					"dative": "mylimosioms",
+					"accusative": "mylimąsias",
+					"instrumental": "mylimosiomis",
+					"locative": "mylimosiose",
+					"vocative": "mylimosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "mylimesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mylimesnis",
+					"genitive": "mylimesnio",
+					"dative": "mylimesniam",
+					"accusative": "mylimesnį",
+					"instrumental": "mylimesniu",
+					"locative": "mylimesniame",
+					"vocative": "mylimesnis"
+				},
+				"masculine.plural": {
+					"nominative": "mylimesni",
+					"genitive": "mylimesnių",
+					"dative": "mylimesniems",
+					"accusative": "mylimesnius",
+					"instrumental": "mylimesniais",
+					"locative": "mylimesniuose",
+					"vocative": "mylimesni"
+				},
+				"feminine.singular": {
+					"nominative": "mylimesnė",
+					"genitive": "mylimesnės",
+					"dative": "mylimesnei",
+					"accusative": "mylimesnę",
+					"instrumental": "mylimesne",
+					"locative": "mylimesnėje",
+					"vocative": "mylimesnė"
+				},
+				"feminine.plural": {
+					"nominative": "mylimesnės",
+					"genitive": "mylimesnių",
+					"dative": "mylimesnėms",
+					"accusative": "mylimesnes",
+					"instrumental": "mylimesnėmis",
+					"locative": "mylimesnėse",
+					"vocative": "mylimesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "mylimiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mylimiausias",
+					"genitive": "mylimiausio",
+					"dative": "mylimiausiam",
+					"accusative": "mylimiausią",
+					"instrumental": "mylimiausiu",
+					"locative": "mylimiausiame",
+					"vocative": "mylimiausias"
+				},
+				"masculine.plural": {
+					"nominative": "mylimiausi",
+					"genitive": "mylimiausių",
+					"dative": "mylimiausiems",
+					"accusative": "mylimiausius",
+					"instrumental": "mylimiausiais",
+					"locative": "mylimiausiuose",
+					"vocative": "mylimiausi"
+				},
+				"feminine.singular": {
+					"nominative": "mylimiausia",
+					"genitive": "mylimiausios",
+					"dative": "mylimiausiai",
+					"accusative": "mylimiausią",
+					"instrumental": "mylimiausia",
+					"locative": "mylimiausioje",
+					"vocative": "mylimiausia"
+				},
+				"feminine.plural": {
+					"nominative": "mylimiausios",
+					"genitive": "mylimiausių",
+					"dative": "mylimiausioms",
+					"accusative": "mylimiausias",
+					"instrumental": "mylimiausiomis",
+					"locative": "mylimiausiose",
+					"vocative": "mylimiausios"
 				}
 			}
 		}

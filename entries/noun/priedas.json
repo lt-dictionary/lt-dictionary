@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "príedas",
 	"plain": "priedas",
+	"stressedForms": [
+		"príedas"
+	],
+	"plainForms": [
+		"priedas",
+		"priedai",
+		"priedo",
+		"priedų",
+		"priedui",
+		"priedams",
+		"priedą",
+		"priedus",
+		"priedu",
+		"priedais",
+		"priede",
+		"prieduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "priedaĩs",
 					"locative": "prieduosè",
 					"vocative": "priedaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priedas",
+					"genitive": "priedo",
+					"dative": "priedui",
+					"accusative": "priedą",
+					"instrumental": "priedu",
+					"locative": "priede",
+					"vocative": "priede"
+				},
+				"plural": {
+					"nominative": "priedai",
+					"genitive": "priedų",
+					"dative": "priedams",
+					"accusative": "priedus",
+					"instrumental": "priedais",
+					"locative": "prieduose",
+					"vocative": "priedai"
 				}
 			}
 		}

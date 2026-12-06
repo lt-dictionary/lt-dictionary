@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "grybáuti",
 	"plain": "grybauti",
+	"stressedForms": [
+		"grybáuti"
+	],
+	"plainForms": [
+		"grybauti",
+		"grybauju",
+		"grybavau",
+		"grybaudavau",
+		"grybausiu",
+		"grybaučiau",
+		"grybauji",
+		"grybavai",
+		"grybaudavai",
+		"grybausi",
+		"grybautum",
+		"grybautumei",
+		"grybauja",
+		"grybavo",
+		"grybaudavo",
+		"grybaus",
+		"grybautų",
+		"grybaujame",
+		"grybaujam",
+		"grybavome",
+		"grybavom",
+		"grybaudavome",
+		"grybaudavom",
+		"grybausime",
+		"grybausim",
+		"grybautumėme",
+		"grybautumėm",
+		"grybautume",
+		"grybaujate",
+		"grybaujat",
+		"grybavote",
+		"grybavot",
+		"grybaudavote",
+		"grybaudavot",
+		"grybausite",
+		"grybausit",
+		"grybautumėte",
+		"grybautumėt",
+		"grybauk",
+		"grybauki",
+		"grybaukime",
+		"grybaukim",
+		"grybaukite",
+		"grybaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "grybáuk, grybáuki",
 					"secondPlural": "grybáukite, grybáukit",
 					"firstPlural": "grybáukime, grybáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "grybauju",
+					"secondSingular": "grybauji",
+					"thirdSingular": "grybauja",
+					"firstPlural": "grybaujame, grybaujam",
+					"secondPlural": "grybaujate, grybaujat",
+					"thirdPlural": "grybauja"
+				},
+				"past": {
+					"firstSingular": "grybavau",
+					"secondSingular": "grybavai",
+					"thirdSingular": "grybavo",
+					"firstPlural": "grybavome, grybavom",
+					"secondPlural": "grybavote, grybavot",
+					"thirdPlural": "grybavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "grybaudavau",
+					"secondSingular": "grybaudavai",
+					"thirdSingular": "grybaudavo",
+					"firstPlural": "grybaudavome, grybaudavom",
+					"secondPlural": "grybaudavote, grybaudavot",
+					"thirdPlural": "grybaudavo"
+				},
+				"future": {
+					"firstSingular": "grybausiu",
+					"secondSingular": "grybausi",
+					"thirdSingular": "grybaus",
+					"firstPlural": "grybausime, grybausim",
+					"secondPlural": "grybausite, grybausit",
+					"thirdPlural": "grybaus"
+				},
+				"conditional": {
+					"firstSingular": "grybaučiau",
+					"secondSingular": "grybautum, grybautumei",
+					"thirdSingular": "grybautų",
+					"firstPlural": "grybautumėme, grybautumėm, grybautume",
+					"secondPlural": "grybautumėte, grybautumėt",
+					"thirdPlural": "grybautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "grybauk, grybauki",
+					"secondPlural": "grybaukite, grybaukit",
+					"firstPlural": "grybaukime, grybaukim"
 				}
 			}
 		}

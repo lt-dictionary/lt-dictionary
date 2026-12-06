@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "antropològija",
 	"plain": "antropologija",
+	"stressedForms": [
+		"antropològija"
+	],
+	"plainForms": [
+		"antropologija",
+		"antropologijos",
+		"antropologijų",
+		"antropologijai",
+		"antropologijoms",
+		"antropologiją",
+		"antropologijas",
+		"antropologijomis",
+		"antropologijoje",
+		"antropologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "antropològijomis",
 					"locative": "antropològijose",
 					"vocative": "antropològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "antropologija",
+					"genitive": "antropologijos",
+					"dative": "antropologijai",
+					"accusative": "antropologiją",
+					"instrumental": "antropologija",
+					"locative": "antropologijoje",
+					"vocative": "antropologija"
+				},
+				"plural": {
+					"nominative": "antropologijos",
+					"genitive": "antropologijų",
+					"dative": "antropologijoms",
+					"accusative": "antropologijas",
+					"instrumental": "antropologijomis",
+					"locative": "antropologijose",
+					"vocative": "antropologijos"
 				}
 			}
 		}

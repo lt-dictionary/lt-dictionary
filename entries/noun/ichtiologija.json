@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ichtiològija",
 	"plain": "ichtiologija",
+	"stressedForms": [
+		"ichtiològija"
+	],
+	"plainForms": [
+		"ichtiologija",
+		"ichtiologijos",
+		"ichtiologijų",
+		"ichtiologijai",
+		"ichtiologijoms",
+		"ichtiologiją",
+		"ichtiologijas",
+		"ichtiologijomis",
+		"ichtiologijoje",
+		"ichtiologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ichtiològijomis",
 					"locative": "ichtiològijose",
 					"vocative": "ichtiològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ichtiologija",
+					"genitive": "ichtiologijos",
+					"dative": "ichtiologijai",
+					"accusative": "ichtiologiją",
+					"instrumental": "ichtiologija",
+					"locative": "ichtiologijoje",
+					"vocative": "ichtiologija"
+				},
+				"plural": {
+					"nominative": "ichtiologijos",
+					"genitive": "ichtiologijų",
+					"dative": "ichtiologijoms",
+					"accusative": "ichtiologijas",
+					"instrumental": "ichtiologijomis",
+					"locative": "ichtiologijose",
+					"vocative": "ichtiologijos"
 				}
 			}
 		}

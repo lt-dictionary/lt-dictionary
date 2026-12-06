@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "skaitmenìnis",
 	"plain": "skaitmeninis",
+	"stressedForms": [
+		"skaitmenìnis"
+	],
+	"plainForms": [
+		"skaitmeninis",
+		"skaitmeniniai",
+		"skaitmeninė",
+		"skaitmeninės",
+		"skaitmeninio",
+		"skaitmeninių",
+		"skaitmeniniam",
+		"skaitmeniniams",
+		"skaitmeninei",
+		"skaitmeninėms",
+		"skaitmeninį",
+		"skaitmeninius",
+		"skaitmeninę",
+		"skaitmenines",
+		"skaitmeniniu",
+		"skaitmeniniais",
+		"skaitmenine",
+		"skaitmeninėmis",
+		"skaitmeniniame",
+		"skaitmeniniuose",
+		"skaitmeninėje",
+		"skaitmeninėse",
+		"skaitmeninysis",
+		"skaitmeninieji",
+		"skaitmeninioji",
+		"skaitmeniniosios",
+		"skaitmeniniojo",
+		"skaitmeniniųjų",
+		"skaitmeniniajam",
+		"skaitmeniniesiems",
+		"skaitmeniniajai",
+		"skaitmeniniosioms",
+		"skaitmeninįjį",
+		"skaitmeniniuosius",
+		"skaitmeniniąją",
+		"skaitmeniniąsias",
+		"skaitmeniniuoju",
+		"skaitmeniniaisiais",
+		"skaitmeniniąja",
+		"skaitmeniniosiomis",
+		"skaitmeniniajame",
+		"skaitmeniniuosiuose",
+		"skaitmeniniojoje",
+		"skaitmeniniosiose",
+		"skaitmeninesnis",
+		"skaitmeninesni",
+		"skaitmeninesnė",
+		"skaitmeninesnės",
+		"skaitmeninesnio",
+		"skaitmeninesnių",
+		"skaitmeninesniam",
+		"skaitmeninesniems",
+		"skaitmeninesnei",
+		"skaitmeninesnėms",
+		"skaitmeninesnį",
+		"skaitmeninesnius",
+		"skaitmeninesnę",
+		"skaitmeninesnes",
+		"skaitmeninesniu",
+		"skaitmeninesniais",
+		"skaitmeninesne",
+		"skaitmeninesnėmis",
+		"skaitmeninesniame",
+		"skaitmeninesniuose",
+		"skaitmeninesnėje",
+		"skaitmeninesnėse",
+		"skaitmeniniausias",
+		"skaitmeniniausi",
+		"skaitmeniniausia",
+		"skaitmeniniausios",
+		"skaitmeniniausio",
+		"skaitmeniniausių",
+		"skaitmeniniausiam",
+		"skaitmeniniausiems",
+		"skaitmeniniausiai",
+		"skaitmeniniausioms",
+		"skaitmeniniausią",
+		"skaitmeniniausius",
+		"skaitmeniniausiu",
+		"skaitmeniniausiais",
+		"skaitmeniniausiomis",
+		"skaitmeniniausiame",
+		"skaitmeniniausiuose",
+		"skaitmeniniausioje",
+		"skaitmeniniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "skaitmeniniáusiomis",
 					"locative": "skaitmeniniáusiose",
 					"vocative": "skaitmeniniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "skaitmeninis",
+					"genitive": "skaitmeninio",
+					"dative": "skaitmeniniam",
+					"accusative": "skaitmeninį",
+					"instrumental": "skaitmeniniu",
+					"locative": "skaitmeniniame",
+					"vocative": "skaitmeninis"
+				},
+				"masculine.plural": {
+					"nominative": "skaitmeniniai",
+					"genitive": "skaitmeninių",
+					"dative": "skaitmeniniams",
+					"accusative": "skaitmeninius",
+					"instrumental": "skaitmeniniais",
+					"locative": "skaitmeniniuose",
+					"vocative": "skaitmeniniai"
+				},
+				"feminine.singular": {
+					"nominative": "skaitmeninė",
+					"genitive": "skaitmeninės",
+					"dative": "skaitmeninei",
+					"accusative": "skaitmeninę",
+					"instrumental": "skaitmenine",
+					"locative": "skaitmeninėje",
+					"vocative": "skaitmeninė"
+				},
+				"feminine.plural": {
+					"nominative": "skaitmeninės",
+					"genitive": "skaitmeninių",
+					"dative": "skaitmeninėms",
+					"accusative": "skaitmenines",
+					"instrumental": "skaitmeninėmis",
+					"locative": "skaitmeninėse",
+					"vocative": "skaitmeninės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "skaitmeninysis",
+					"genitive": "skaitmeniniojo",
+					"dative": "skaitmeniniajam",
+					"accusative": "skaitmeninįjį",
+					"instrumental": "skaitmeniniuoju",
+					"locative": "skaitmeniniajame",
+					"vocative": "skaitmeninysis"
+				},
+				"masculine.plural": {
+					"nominative": "skaitmeninieji",
+					"genitive": "skaitmeniniųjų",
+					"dative": "skaitmeniniesiems",
+					"accusative": "skaitmeniniuosius",
+					"instrumental": "skaitmeniniaisiais",
+					"locative": "skaitmeniniuosiuose",
+					"vocative": "skaitmeninieji"
+				},
+				"feminine.singular": {
+					"nominative": "skaitmeninioji",
+					"genitive": "skaitmeniniosios",
+					"dative": "skaitmeniniajai",
+					"accusative": "skaitmeniniąją",
+					"instrumental": "skaitmeniniąja",
+					"locative": "skaitmeniniojoje",
+					"vocative": "skaitmeninioji"
+				},
+				"feminine.plural": {
+					"nominative": "skaitmeniniosios",
+					"genitive": "skaitmeniniųjų",
+					"dative": "skaitmeniniosioms",
+					"accusative": "skaitmeniniąsias",
+					"instrumental": "skaitmeniniosiomis",
+					"locative": "skaitmeniniosiose",
+					"vocative": "skaitmeniniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "skaitmeninesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "skaitmeninesnis",
+					"genitive": "skaitmeninesnio",
+					"dative": "skaitmeninesniam",
+					"accusative": "skaitmeninesnį",
+					"instrumental": "skaitmeninesniu",
+					"locative": "skaitmeninesniame",
+					"vocative": "skaitmeninesnis"
+				},
+				"masculine.plural": {
+					"nominative": "skaitmeninesni",
+					"genitive": "skaitmeninesnių",
+					"dative": "skaitmeninesniems",
+					"accusative": "skaitmeninesnius",
+					"instrumental": "skaitmeninesniais",
+					"locative": "skaitmeninesniuose",
+					"vocative": "skaitmeninesni"
+				},
+				"feminine.singular": {
+					"nominative": "skaitmeninesnė",
+					"genitive": "skaitmeninesnės",
+					"dative": "skaitmeninesnei",
+					"accusative": "skaitmeninesnę",
+					"instrumental": "skaitmeninesne",
+					"locative": "skaitmeninesnėje",
+					"vocative": "skaitmeninesnė"
+				},
+				"feminine.plural": {
+					"nominative": "skaitmeninesnės",
+					"genitive": "skaitmeninesnių",
+					"dative": "skaitmeninesnėms",
+					"accusative": "skaitmeninesnes",
+					"instrumental": "skaitmeninesnėmis",
+					"locative": "skaitmeninesnėse",
+					"vocative": "skaitmeninesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "skaitmeniniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "skaitmeniniausias",
+					"genitive": "skaitmeniniausio",
+					"dative": "skaitmeniniausiam",
+					"accusative": "skaitmeniniausią",
+					"instrumental": "skaitmeniniausiu",
+					"locative": "skaitmeniniausiame",
+					"vocative": "skaitmeniniausias"
+				},
+				"masculine.plural": {
+					"nominative": "skaitmeniniausi",
+					"genitive": "skaitmeniniausių",
+					"dative": "skaitmeniniausiems",
+					"accusative": "skaitmeniniausius",
+					"instrumental": "skaitmeniniausiais",
+					"locative": "skaitmeniniausiuose",
+					"vocative": "skaitmeniniausi"
+				},
+				"feminine.singular": {
+					"nominative": "skaitmeniniausia",
+					"genitive": "skaitmeniniausios",
+					"dative": "skaitmeniniausiai",
+					"accusative": "skaitmeniniausią",
+					"instrumental": "skaitmeniniausia",
+					"locative": "skaitmeniniausioje",
+					"vocative": "skaitmeniniausia"
+				},
+				"feminine.plural": {
+					"nominative": "skaitmeniniausios",
+					"genitive": "skaitmeniniausių",
+					"dative": "skaitmeniniausioms",
+					"accusative": "skaitmeniniausias",
+					"instrumental": "skaitmeniniausiomis",
+					"locative": "skaitmeniniausiose",
+					"vocative": "skaitmeniniausios"
 				}
 			}
 		}

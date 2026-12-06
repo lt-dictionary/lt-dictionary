@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sulà",
 	"plain": "sula",
+	"stressedForms": [
+		"sulà"
+	],
+	"plainForms": [
+		"sula",
+		"sulos",
+		"sulų",
+		"sulai",
+		"suloms",
+		"sulą",
+		"sulas",
+		"sulomis",
+		"suloje",
+		"sulose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sulomìs",
 					"locative": "sulosè",
 					"vocative": "sùlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sula",
+					"genitive": "sulos",
+					"dative": "sulai",
+					"accusative": "sulą",
+					"instrumental": "sula",
+					"locative": "suloje",
+					"vocative": "sula"
+				},
+				"plural": {
+					"nominative": "sulos",
+					"genitive": "sulų",
+					"dative": "suloms",
+					"accusative": "sulas",
+					"instrumental": "sulomis",
+					"locative": "sulose",
+					"vocative": "sulos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "valkióti",
 	"plain": "valkioti",
+	"stressedForms": [
+		"valkióti"
+	],
+	"plainForms": [
+		"valkioti",
+		"valkioju",
+		"valkiojau",
+		"valkiodavau",
+		"valkiosiu",
+		"valkiočiau",
+		"valkioji",
+		"valkiojai",
+		"valkiodavai",
+		"valkiosi",
+		"valkiotum",
+		"valkiotumei",
+		"valkioja",
+		"valkiojo",
+		"valkiodavo",
+		"valkios",
+		"valkiotų",
+		"valkiojame",
+		"valkiojam",
+		"valkiojome",
+		"valkiojom",
+		"valkiodavome",
+		"valkiodavom",
+		"valkiosime",
+		"valkiosim",
+		"valkiotumėme",
+		"valkiotumėm",
+		"valkiotume",
+		"valkiojate",
+		"valkiojat",
+		"valkiojote",
+		"valkiojot",
+		"valkiodavote",
+		"valkiodavot",
+		"valkiosite",
+		"valkiosit",
+		"valkiotumėte",
+		"valkiotumėt",
+		"valkiok",
+		"valkioki",
+		"valkiokime",
+		"valkiokim",
+		"valkiokite",
+		"valkiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "valkiók, valkióki",
 					"secondPlural": "valkiókite, valkiókit",
 					"firstPlural": "valkiókime, valkiókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valkioju",
+					"secondSingular": "valkioji",
+					"thirdSingular": "valkioja",
+					"firstPlural": "valkiojame, valkiojam",
+					"secondPlural": "valkiojate, valkiojat",
+					"thirdPlural": "valkioja"
+				},
+				"past": {
+					"firstSingular": "valkiojau",
+					"secondSingular": "valkiojai",
+					"thirdSingular": "valkiojo",
+					"firstPlural": "valkiojome, valkiojom",
+					"secondPlural": "valkiojote, valkiojot",
+					"thirdPlural": "valkiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "valkiodavau",
+					"secondSingular": "valkiodavai",
+					"thirdSingular": "valkiodavo",
+					"firstPlural": "valkiodavome, valkiodavom",
+					"secondPlural": "valkiodavote, valkiodavot",
+					"thirdPlural": "valkiodavo"
+				},
+				"future": {
+					"firstSingular": "valkiosiu",
+					"secondSingular": "valkiosi",
+					"thirdSingular": "valkios",
+					"firstPlural": "valkiosime, valkiosim",
+					"secondPlural": "valkiosite, valkiosit",
+					"thirdPlural": "valkios"
+				},
+				"conditional": {
+					"firstSingular": "valkiočiau",
+					"secondSingular": "valkiotum, valkiotumei",
+					"thirdSingular": "valkiotų",
+					"firstPlural": "valkiotumėme, valkiotumėm, valkiotume",
+					"secondPlural": "valkiotumėte, valkiotumėt",
+					"thirdPlural": "valkiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valkiok, valkioki",
+					"secondPlural": "valkiokite, valkiokit",
+					"firstPlural": "valkiokime, valkiokim"
 				}
 			}
 		}

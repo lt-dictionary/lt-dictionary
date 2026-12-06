@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bùsti",
 	"plain": "busti",
+	"stressedForms": [
+		"bùsti"
+	],
+	"plainForms": [
+		"busti",
+		"bundu",
+		"budau",
+		"busdavau",
+		"busiu",
+		"busčiau",
+		"bundi",
+		"budai",
+		"busdavai",
+		"busi",
+		"bustum",
+		"bustumei",
+		"bunda",
+		"budo",
+		"busdavo",
+		"bus",
+		"bustų",
+		"bundame",
+		"bundam",
+		"budome",
+		"budom",
+		"busdavome",
+		"busdavom",
+		"busime",
+		"busim",
+		"bustumėme",
+		"bustumėm",
+		"bustume",
+		"bundate",
+		"bundat",
+		"budote",
+		"budot",
+		"busdavote",
+		"busdavot",
+		"busite",
+		"busit",
+		"bustumėte",
+		"bustumėt",
+		"busk",
+		"buski",
+		"buskime",
+		"buskim",
+		"buskite",
+		"buskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bùsk, bùski",
 					"secondPlural": "bùskite, bùskit",
 					"firstPlural": "bùskime, bùskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bundu",
+					"secondSingular": "bundi",
+					"thirdSingular": "bunda",
+					"firstPlural": "bundame, bundam",
+					"secondPlural": "bundate, bundat",
+					"thirdPlural": "bunda"
+				},
+				"past": {
+					"firstSingular": "budau",
+					"secondSingular": "budai",
+					"thirdSingular": "budo",
+					"firstPlural": "budome, budom",
+					"secondPlural": "budote, budot",
+					"thirdPlural": "budo"
+				},
+				"pastFrequent": {
+					"firstSingular": "busdavau",
+					"secondSingular": "busdavai",
+					"thirdSingular": "busdavo",
+					"firstPlural": "busdavome, busdavom",
+					"secondPlural": "busdavote, busdavot",
+					"thirdPlural": "busdavo"
+				},
+				"future": {
+					"firstSingular": "busiu",
+					"secondSingular": "busi",
+					"thirdSingular": "bus",
+					"firstPlural": "busime, busim",
+					"secondPlural": "busite, busit",
+					"thirdPlural": "bus"
+				},
+				"conditional": {
+					"firstSingular": "busčiau",
+					"secondSingular": "bustum, bustumei",
+					"thirdSingular": "bustų",
+					"firstPlural": "bustumėme, bustumėm, bustume",
+					"secondPlural": "bustumėte, bustumėt",
+					"thirdPlural": "bustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "busk, buski",
+					"secondPlural": "buskite, buskit",
+					"firstPlural": "buskime, buskim"
 				}
 			}
 		}

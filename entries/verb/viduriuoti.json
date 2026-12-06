@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "viduriúoti",
 	"plain": "viduriuoti",
+	"stressedForms": [
+		"viduriúoti"
+	],
+	"plainForms": [
+		"viduriuoti",
+		"viduriuoju",
+		"viduriavau",
+		"viduriuodavau",
+		"viduriuosiu",
+		"viduriuočiau",
+		"viduriuoji",
+		"viduriavai",
+		"viduriuodavai",
+		"viduriuosi",
+		"viduriuotum",
+		"viduriuotumei",
+		"viduriuoja",
+		"viduriavo",
+		"viduriuodavo",
+		"viduriuos",
+		"viduriuotų",
+		"viduriuojame",
+		"viduriuojam",
+		"viduriavome",
+		"viduriavom",
+		"viduriuodavome",
+		"viduriuodavom",
+		"viduriuosime",
+		"viduriuosim",
+		"viduriuotumėme",
+		"viduriuotumėm",
+		"viduriuotume",
+		"viduriuojate",
+		"viduriuojat",
+		"viduriavote",
+		"viduriavot",
+		"viduriuodavote",
+		"viduriuodavot",
+		"viduriuosite",
+		"viduriuosit",
+		"viduriuotumėte",
+		"viduriuotumėt",
+		"viduriuok",
+		"viduriuoki",
+		"viduriuokime",
+		"viduriuokim",
+		"viduriuokite",
+		"viduriuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "viduriúok, viduriúoki",
 					"secondPlural": "viduriúokite, viduriúokit",
 					"firstPlural": "viduriúokime, viduriúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "viduriuoju",
+					"secondSingular": "viduriuoji",
+					"thirdSingular": "viduriuoja",
+					"firstPlural": "viduriuojame, viduriuojam",
+					"secondPlural": "viduriuojate, viduriuojat",
+					"thirdPlural": "viduriuoja"
+				},
+				"past": {
+					"firstSingular": "viduriavau",
+					"secondSingular": "viduriavai",
+					"thirdSingular": "viduriavo",
+					"firstPlural": "viduriavome, viduriavom",
+					"secondPlural": "viduriavote, viduriavot",
+					"thirdPlural": "viduriavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "viduriuodavau",
+					"secondSingular": "viduriuodavai",
+					"thirdSingular": "viduriuodavo",
+					"firstPlural": "viduriuodavome, viduriuodavom",
+					"secondPlural": "viduriuodavote, viduriuodavot",
+					"thirdPlural": "viduriuodavo"
+				},
+				"future": {
+					"firstSingular": "viduriuosiu",
+					"secondSingular": "viduriuosi",
+					"thirdSingular": "viduriuos",
+					"firstPlural": "viduriuosime, viduriuosim",
+					"secondPlural": "viduriuosite, viduriuosit",
+					"thirdPlural": "viduriuos"
+				},
+				"conditional": {
+					"firstSingular": "viduriuočiau",
+					"secondSingular": "viduriuotum, viduriuotumei",
+					"thirdSingular": "viduriuotų",
+					"firstPlural": "viduriuotumėme, viduriuotumėm, viduriuotume",
+					"secondPlural": "viduriuotumėte, viduriuotumėt",
+					"thirdPlural": "viduriuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "viduriuok, viduriuoki",
+					"secondPlural": "viduriuokite, viduriuokit",
+					"firstPlural": "viduriuokime, viduriuokim"
 				}
 			}
 		}

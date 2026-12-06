@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "praũsti",
 	"plain": "prausti",
+	"stressedForms": [
+		"praũsti"
+	],
+	"plainForms": [
+		"prausti",
+		"prausiu",
+		"prausiau",
+		"prausdavau",
+		"prausčiau",
+		"prausi",
+		"prausei",
+		"prausdavai",
+		"praustum",
+		"praustumei",
+		"prausia",
+		"prausė",
+		"prausdavo",
+		"praus",
+		"praustų",
+		"prausiame",
+		"prausiam",
+		"prausėme",
+		"prausėm",
+		"prausdavome",
+		"prausdavom",
+		"prausime",
+		"prausim",
+		"praustumėme",
+		"praustumėm",
+		"praustume",
+		"prausiate",
+		"prausiat",
+		"prausėte",
+		"prausėt",
+		"prausdavote",
+		"prausdavot",
+		"prausite",
+		"prausit",
+		"praustumėte",
+		"praustumėt",
+		"prausk",
+		"prauski",
+		"prauskime",
+		"prauskim",
+		"prauskite",
+		"prauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "praũsk, praũski",
 					"secondPlural": "praũskite, praũskit",
 					"firstPlural": "praũskime, praũskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prausiu",
+					"secondSingular": "prausi",
+					"thirdSingular": "prausia",
+					"firstPlural": "prausiame, prausiam",
+					"secondPlural": "prausiate, prausiat",
+					"thirdPlural": "prausia"
+				},
+				"past": {
+					"firstSingular": "prausiau",
+					"secondSingular": "prausei",
+					"thirdSingular": "prausė",
+					"firstPlural": "prausėme, prausėm",
+					"secondPlural": "prausėte, prausėt",
+					"thirdPlural": "prausė"
+				},
+				"pastFrequent": {
+					"firstSingular": "prausdavau",
+					"secondSingular": "prausdavai",
+					"thirdSingular": "prausdavo",
+					"firstPlural": "prausdavome, prausdavom",
+					"secondPlural": "prausdavote, prausdavot",
+					"thirdPlural": "prausdavo"
+				},
+				"future": {
+					"firstSingular": "prausiu",
+					"secondSingular": "prausi",
+					"thirdSingular": "praus",
+					"firstPlural": "prausime, prausim",
+					"secondPlural": "prausite, prausit",
+					"thirdPlural": "praus"
+				},
+				"conditional": {
+					"firstSingular": "prausčiau",
+					"secondSingular": "praustum, praustumei",
+					"thirdSingular": "praustų",
+					"firstPlural": "praustumėme, praustumėm, praustume",
+					"secondPlural": "praustumėte, praustumėt",
+					"thirdPlural": "praustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prausk, prauski",
+					"secondPlural": "prauskite, prauskit",
+					"firstPlural": "prauskime, prauskim"
 				}
 			}
 		}

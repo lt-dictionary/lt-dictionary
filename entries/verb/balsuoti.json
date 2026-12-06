@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "balsúoti",
 	"plain": "balsuoti",
+	"stressedForms": [
+		"balsúoti"
+	],
+	"plainForms": [
+		"balsuoti",
+		"balsuoju",
+		"balsavau",
+		"balsuodavau",
+		"balsuosiu",
+		"balsuočiau",
+		"balsuoji",
+		"balsavai",
+		"balsuodavai",
+		"balsuosi",
+		"balsuotum",
+		"balsuotumei",
+		"balsuoja",
+		"balsavo",
+		"balsuodavo",
+		"balsuos",
+		"balsuotų",
+		"balsuojame",
+		"balsuojam",
+		"balsavome",
+		"balsavom",
+		"balsuodavome",
+		"balsuodavom",
+		"balsuosime",
+		"balsuosim",
+		"balsuotumėme",
+		"balsuotumėm",
+		"balsuotume",
+		"balsuojate",
+		"balsuojat",
+		"balsavote",
+		"balsavot",
+		"balsuodavote",
+		"balsuodavot",
+		"balsuosite",
+		"balsuosit",
+		"balsuotumėte",
+		"balsuotumėt",
+		"balsuok",
+		"balsuoki",
+		"balsuokime",
+		"balsuokim",
+		"balsuokite",
+		"balsuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "balsúok, balsúoki",
 					"secondPlural": "balsúokite, balsúokit",
 					"firstPlural": "balsúokime, balsúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "balsuoju",
+					"secondSingular": "balsuoji",
+					"thirdSingular": "balsuoja",
+					"firstPlural": "balsuojame, balsuojam",
+					"secondPlural": "balsuojate, balsuojat",
+					"thirdPlural": "balsuoja"
+				},
+				"past": {
+					"firstSingular": "balsavau",
+					"secondSingular": "balsavai",
+					"thirdSingular": "balsavo",
+					"firstPlural": "balsavome, balsavom",
+					"secondPlural": "balsavote, balsavot",
+					"thirdPlural": "balsavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "balsuodavau",
+					"secondSingular": "balsuodavai",
+					"thirdSingular": "balsuodavo",
+					"firstPlural": "balsuodavome, balsuodavom",
+					"secondPlural": "balsuodavote, balsuodavot",
+					"thirdPlural": "balsuodavo"
+				},
+				"future": {
+					"firstSingular": "balsuosiu",
+					"secondSingular": "balsuosi",
+					"thirdSingular": "balsuos",
+					"firstPlural": "balsuosime, balsuosim",
+					"secondPlural": "balsuosite, balsuosit",
+					"thirdPlural": "balsuos"
+				},
+				"conditional": {
+					"firstSingular": "balsuočiau",
+					"secondSingular": "balsuotum, balsuotumei",
+					"thirdSingular": "balsuotų",
+					"firstPlural": "balsuotumėme, balsuotumėm, balsuotume",
+					"secondPlural": "balsuotumėte, balsuotumėt",
+					"thirdPlural": "balsuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "balsuok, balsuoki",
+					"secondPlural": "balsuokite, balsuokit",
+					"firstPlural": "balsuokime, balsuokim"
 				}
 			}
 		}

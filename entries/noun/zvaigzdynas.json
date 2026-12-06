@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žvaigždýnas",
 	"plain": "žvaigždynas",
+	"stressedForms": [
+		"žvaigždýnas"
+	],
+	"plainForms": [
+		"žvaigždynas",
+		"žvaigždynai",
+		"žvaigždyno",
+		"žvaigždynų",
+		"žvaigždynui",
+		"žvaigždynams",
+		"žvaigždyną",
+		"žvaigždynus",
+		"žvaigždynu",
+		"žvaigždynais",
+		"žvaigždyne",
+		"žvaigždynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žvaigždýnais",
 					"locative": "žvaigždýnuose",
 					"vocative": "žvaigždýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvaigždynas",
+					"genitive": "žvaigždyno",
+					"dative": "žvaigždynui",
+					"accusative": "žvaigždyną",
+					"instrumental": "žvaigždynu",
+					"locative": "žvaigždyne",
+					"vocative": "žvaigždyne"
+				},
+				"plural": {
+					"nominative": "žvaigždynai",
+					"genitive": "žvaigždynų",
+					"dative": "žvaigždynams",
+					"accusative": "žvaigždynus",
+					"instrumental": "žvaigždynais",
+					"locative": "žvaigždynuose",
+					"vocative": "žvaigždynai"
 				}
 			}
 		}

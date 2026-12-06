@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "máldyti",
 	"plain": "maldyti",
+	"stressedForms": [
+		"máldyti"
+	],
+	"plainForms": [
+		"maldyti",
+		"maldau",
+		"maldžiau",
+		"maldydavau",
+		"maldysiu",
+		"maldyčiau",
+		"maldai",
+		"maldei",
+		"maldydavai",
+		"maldysi",
+		"maldytum",
+		"maldytumei",
+		"maldo",
+		"maldė",
+		"maldydavo",
+		"maldys",
+		"maldytų",
+		"maldome",
+		"maldom",
+		"maldėme",
+		"maldėm",
+		"maldydavome",
+		"maldydavom",
+		"maldysime",
+		"maldysim",
+		"maldytumėme",
+		"maldytumėm",
+		"maldytume",
+		"maldote",
+		"maldot",
+		"maldėte",
+		"maldėt",
+		"maldydavote",
+		"maldydavot",
+		"maldysite",
+		"maldysit",
+		"maldytumėte",
+		"maldytumėt",
+		"maldyk",
+		"maldyki",
+		"maldykime",
+		"maldykim",
+		"maldykite",
+		"maldykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "máldyk, máldyki",
 					"secondPlural": "máldykite, máldykit",
 					"firstPlural": "máldykime, máldykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "maldau",
+					"secondSingular": "maldai",
+					"thirdSingular": "maldo",
+					"firstPlural": "maldome, maldom",
+					"secondPlural": "maldote, maldot",
+					"thirdPlural": "maldo"
+				},
+				"past": {
+					"firstSingular": "maldžiau",
+					"secondSingular": "maldei",
+					"thirdSingular": "maldė",
+					"firstPlural": "maldėme, maldėm",
+					"secondPlural": "maldėte, maldėt",
+					"thirdPlural": "maldė"
+				},
+				"pastFrequent": {
+					"firstSingular": "maldydavau",
+					"secondSingular": "maldydavai",
+					"thirdSingular": "maldydavo",
+					"firstPlural": "maldydavome, maldydavom",
+					"secondPlural": "maldydavote, maldydavot",
+					"thirdPlural": "maldydavo"
+				},
+				"future": {
+					"firstSingular": "maldysiu",
+					"secondSingular": "maldysi",
+					"thirdSingular": "maldys",
+					"firstPlural": "maldysime, maldysim",
+					"secondPlural": "maldysite, maldysit",
+					"thirdPlural": "maldys"
+				},
+				"conditional": {
+					"firstSingular": "maldyčiau",
+					"secondSingular": "maldytum, maldytumei",
+					"thirdSingular": "maldytų",
+					"firstPlural": "maldytumėme, maldytumėm, maldytume",
+					"secondPlural": "maldytumėte, maldytumėt",
+					"thirdPlural": "maldytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "maldyk, maldyki",
+					"secondPlural": "maldykite, maldykit",
+					"firstPlural": "maldykime, maldykim"
 				}
 			}
 		}

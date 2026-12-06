@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "sõdžius",
 	"plain": "sodžius",
+	"stressedForms": [
+		"sõdžius"
+	],
+	"plainForms": [
+		"sodžius",
+		"sodžiai",
+		"sodžiaus",
+		"sodžių",
+		"sodžiui",
+		"sodžiams",
+		"sodžiumi",
+		"sodžiais",
+		"sodžiuje",
+		"sodžiuose",
+		"sodžiau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "sõdžiais",
 					"locative": "sõdžiuose",
 					"vocative": "sõdžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sodžius",
+					"genitive": "sodžiaus",
+					"dative": "sodžiui",
+					"accusative": "sodžių",
+					"instrumental": "sodžiumi",
+					"locative": "sodžiuje",
+					"vocative": "sodžiau"
+				},
+				"plural": {
+					"nominative": "sodžiai",
+					"genitive": "sodžių",
+					"dative": "sodžiams",
+					"accusative": "sodžius",
+					"instrumental": "sodžiais",
+					"locative": "sodžiuose",
+					"vocative": "sodžiai"
 				}
 			}
 		}

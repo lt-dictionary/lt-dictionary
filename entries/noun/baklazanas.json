@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baklažãnas",
 	"plain": "baklažanas",
+	"stressedForms": [
+		"baklažãnas"
+	],
+	"plainForms": [
+		"baklažanas",
+		"baklažanai",
+		"baklažano",
+		"baklažanų",
+		"baklažanui",
+		"baklažanams",
+		"baklažaną",
+		"baklažanus",
+		"baklažanu",
+		"baklažanais",
+		"baklažane",
+		"baklažanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baklažãnais",
 					"locative": "baklažãnuose",
 					"vocative": "baklažãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baklažanas",
+					"genitive": "baklažano",
+					"dative": "baklažanui",
+					"accusative": "baklažaną",
+					"instrumental": "baklažanu",
+					"locative": "baklažane",
+					"vocative": "baklažane"
+				},
+				"plural": {
+					"nominative": "baklažanai",
+					"genitive": "baklažanų",
+					"dative": "baklažanams",
+					"accusative": "baklažanus",
+					"instrumental": "baklažanais",
+					"locative": "baklažanuose",
+					"vocative": "baklažanai"
 				}
 			}
 		}

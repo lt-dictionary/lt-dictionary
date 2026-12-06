@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "señti",
 	"plain": "senti",
+	"stressedForms": [
+		"señti"
+	],
+	"plainForms": [
+		"senti",
+		"senstu",
+		"senau",
+		"sendavau",
+		"sensiu",
+		"senčiau",
+		"sensti",
+		"senai",
+		"sendavai",
+		"sensi",
+		"sentum",
+		"sentumei",
+		"sensta",
+		"seno",
+		"sendavo",
+		"sens",
+		"sentų",
+		"senstame",
+		"senstam",
+		"senome",
+		"senom",
+		"sendavome",
+		"sendavom",
+		"sensime",
+		"sensim",
+		"sentumėme",
+		"sentumėm",
+		"sentume",
+		"senstate",
+		"senstat",
+		"senote",
+		"senot",
+		"sendavote",
+		"sendavot",
+		"sensite",
+		"sensit",
+		"sentumėte",
+		"sentumėt",
+		"senk",
+		"senki",
+		"senkime",
+		"senkim",
+		"senkite",
+		"senkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "señk, señki",
 					"secondPlural": "señkite, señkit",
 					"firstPlural": "señkime, señkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "senstu",
+					"secondSingular": "sensti",
+					"thirdSingular": "sensta",
+					"firstPlural": "senstame, senstam",
+					"secondPlural": "senstate, senstat",
+					"thirdPlural": "sensta"
+				},
+				"past": {
+					"firstSingular": "senau",
+					"secondSingular": "senai",
+					"thirdSingular": "seno",
+					"firstPlural": "senome, senom",
+					"secondPlural": "senote, senot",
+					"thirdPlural": "seno"
+				},
+				"pastFrequent": {
+					"firstSingular": "sendavau",
+					"secondSingular": "sendavai",
+					"thirdSingular": "sendavo",
+					"firstPlural": "sendavome, sendavom",
+					"secondPlural": "sendavote, sendavot",
+					"thirdPlural": "sendavo"
+				},
+				"future": {
+					"firstSingular": "sensiu",
+					"secondSingular": "sensi",
+					"thirdSingular": "sens",
+					"firstPlural": "sensime, sensim",
+					"secondPlural": "sensite, sensit",
+					"thirdPlural": "sens"
+				},
+				"conditional": {
+					"firstSingular": "senčiau",
+					"secondSingular": "sentum, sentumei",
+					"thirdSingular": "sentų",
+					"firstPlural": "sentumėme, sentumėm, sentume",
+					"secondPlural": "sentumėte, sentumėt",
+					"thirdPlural": "sentų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "senk, senki",
+					"secondPlural": "senkite, senkit",
+					"firstPlural": "senkime, senkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bèsti",
 	"plain": "besti",
+	"stressedForms": [
+		"bèsti"
+	],
+	"plainForms": [
+		"besti",
+		"bendu",
+		"bedžiau",
+		"besdavau",
+		"besiu",
+		"besčiau",
+		"bendi",
+		"bedei",
+		"besdavai",
+		"besi",
+		"bestum",
+		"bestumei",
+		"benda",
+		"bedė",
+		"besdavo",
+		"bes",
+		"bestų",
+		"bendame",
+		"bendam",
+		"bedėme",
+		"bedėm",
+		"besdavome",
+		"besdavom",
+		"besime",
+		"besim",
+		"bestumėme",
+		"bestumėm",
+		"bestume",
+		"bendate",
+		"bendat",
+		"bedėte",
+		"bedėt",
+		"besdavote",
+		"besdavot",
+		"besite",
+		"besit",
+		"bestumėte",
+		"bestumėt",
+		"besk",
+		"beski",
+		"beskime",
+		"beskim",
+		"beskite",
+		"beskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bèsk, bèski",
 					"secondPlural": "bèskite, bèskit",
 					"firstPlural": "bèskime, bèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bendu",
+					"secondSingular": "bendi",
+					"thirdSingular": "benda",
+					"firstPlural": "bendame, bendam",
+					"secondPlural": "bendate, bendat",
+					"thirdPlural": "benda"
+				},
+				"past": {
+					"firstSingular": "bedžiau",
+					"secondSingular": "bedei",
+					"thirdSingular": "bedė",
+					"firstPlural": "bedėme, bedėm",
+					"secondPlural": "bedėte, bedėt",
+					"thirdPlural": "bedė"
+				},
+				"pastFrequent": {
+					"firstSingular": "besdavau",
+					"secondSingular": "besdavai",
+					"thirdSingular": "besdavo",
+					"firstPlural": "besdavome, besdavom",
+					"secondPlural": "besdavote, besdavot",
+					"thirdPlural": "besdavo"
+				},
+				"future": {
+					"firstSingular": "besiu",
+					"secondSingular": "besi",
+					"thirdSingular": "bes",
+					"firstPlural": "besime, besim",
+					"secondPlural": "besite, besit",
+					"thirdPlural": "bes"
+				},
+				"conditional": {
+					"firstSingular": "besčiau",
+					"secondSingular": "bestum, bestumei",
+					"thirdSingular": "bestų",
+					"firstPlural": "bestumėme, bestumėm, bestume",
+					"secondPlural": "bestumėte, bestumėt",
+					"thirdPlural": "bestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "besk, beski",
+					"secondPlural": "beskite, beskit",
+					"firstPlural": "beskime, beskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "delfinãriumas",
 	"plain": "delfinariumas",
+	"stressedForms": [
+		"delfinãriumas"
+	],
+	"plainForms": [
+		"delfinariumas",
+		"delfinariumai",
+		"delfinariumo",
+		"delfinariumų",
+		"delfinariumui",
+		"delfinariumams",
+		"delfinariumą",
+		"delfinariumus",
+		"delfinariumu",
+		"delfinariumais",
+		"delfinariume",
+		"delfinariumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "delfinãriumais",
 					"locative": "delfinãriumuose",
 					"vocative": "delfinãriumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "delfinariumas",
+					"genitive": "delfinariumo",
+					"dative": "delfinariumui",
+					"accusative": "delfinariumą",
+					"instrumental": "delfinariumu",
+					"locative": "delfinariume",
+					"vocative": "delfinariume"
+				},
+				"plural": {
+					"nominative": "delfinariumai",
+					"genitive": "delfinariumų",
+					"dative": "delfinariumams",
+					"accusative": "delfinariumus",
+					"instrumental": "delfinariumais",
+					"locative": "delfinariumuose",
+					"vocative": "delfinariumai"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "šõkis",
 	"plain": "šokis",
+	"stressedForms": [
+		"šõkis"
+	],
+	"plainForms": [
+		"šokis",
+		"šokiai",
+		"šokio",
+		"šokių",
+		"šokiui",
+		"šokiams",
+		"šokį",
+		"šokius",
+		"šokiu",
+		"šokiais",
+		"šokyje",
+		"šokiuose",
+		"šoki"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "šõkiais",
 					"locative": "šõkiuose",
 					"vocative": "šõkiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šokis",
+					"genitive": "šokio",
+					"dative": "šokiui",
+					"accusative": "šokį",
+					"instrumental": "šokiu",
+					"locative": "šokyje",
+					"vocative": "šoki"
+				},
+				"plural": {
+					"nominative": "šokiai",
+					"genitive": "šokių",
+					"dative": "šokiams",
+					"accusative": "šokius",
+					"instrumental": "šokiais",
+					"locative": "šokiuose",
+					"vocative": "šokiai"
 				}
 			}
 		}

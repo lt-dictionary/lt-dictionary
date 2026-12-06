@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gaviãlas",
 	"plain": "gavialas",
+	"stressedForms": [
+		"gaviãlas"
+	],
+	"plainForms": [
+		"gavialas",
+		"gavialai",
+		"gavialo",
+		"gavialų",
+		"gavialui",
+		"gavialams",
+		"gavialą",
+		"gavialus",
+		"gavialu",
+		"gavialais",
+		"gaviale",
+		"gavialuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gaviãlais",
 					"locative": "gaviãluose",
 					"vocative": "gaviãlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gavialas",
+					"genitive": "gavialo",
+					"dative": "gavialui",
+					"accusative": "gavialą",
+					"instrumental": "gavialu",
+					"locative": "gaviale",
+					"vocative": "gaviale"
+				},
+				"plural": {
+					"nominative": "gavialai",
+					"genitive": "gavialų",
+					"dative": "gavialams",
+					"accusative": "gavialus",
+					"instrumental": "gavialais",
+					"locative": "gavialuose",
+					"vocative": "gavialai"
 				}
 			}
 		}

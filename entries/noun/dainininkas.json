@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dainìninkas",
 	"plain": "dainininkas",
+	"stressedForms": [
+		"dainìninkas"
+	],
+	"plainForms": [
+		"dainininkas",
+		"dainininkai",
+		"dainininko",
+		"dainininkų",
+		"dainininkui",
+		"dainininkams",
+		"dainininką",
+		"dainininkus",
+		"dainininku",
+		"dainininkais",
+		"dainininke",
+		"dainininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dainìninkais",
 					"locative": "dainìninkuose",
 					"vocative": "dainìninkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dainininkas",
+					"genitive": "dainininko",
+					"dative": "dainininkui",
+					"accusative": "dainininką",
+					"instrumental": "dainininku",
+					"locative": "dainininke",
+					"vocative": "dainininke"
+				},
+				"plural": {
+					"nominative": "dainininkai",
+					"genitive": "dainininkų",
+					"dative": "dainininkams",
+					"accusative": "dainininkus",
+					"instrumental": "dainininkais",
+					"locative": "dainininkuose",
+					"vocative": "dainininkai"
 				}
 			}
 		}

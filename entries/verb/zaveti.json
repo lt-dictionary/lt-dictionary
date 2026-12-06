@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "žavė́ti",
 	"plain": "žavėti",
+	"stressedForms": [
+		"žavė́ti"
+	],
+	"plainForms": [
+		"žavėti",
+		"žaviu",
+		"žavėjau",
+		"žavėdavau",
+		"žavėsiu",
+		"žavėčiau",
+		"žavi",
+		"žavėjai",
+		"žavėdavai",
+		"žavėsi",
+		"žavėtum",
+		"žavėtumei",
+		"žavėjo",
+		"žavėdavo",
+		"žavės",
+		"žavėtų",
+		"žavime",
+		"žavim",
+		"žavėjome",
+		"žavėjom",
+		"žavėdavome",
+		"žavėdavom",
+		"žavėsime",
+		"žavėsim",
+		"žavėtumėme",
+		"žavėtumėm",
+		"žavėtume",
+		"žavite",
+		"žavit",
+		"žavėjote",
+		"žavėjot",
+		"žavėdavote",
+		"žavėdavot",
+		"žavėsite",
+		"žavėsit",
+		"žavėtumėte",
+		"žavėtumėt",
+		"žavėk",
+		"žavėki",
+		"žavėkime",
+		"žavėkim",
+		"žavėkite",
+		"žavėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "žavė́k, žavė́ki",
 					"secondPlural": "žavė́kite, žavė́kit",
 					"firstPlural": "žavė́kime, žavė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žaviu",
+					"secondSingular": "žavi",
+					"thirdSingular": "žavi",
+					"firstPlural": "žavime, žavim",
+					"secondPlural": "žavite, žavit",
+					"thirdPlural": "žavi"
+				},
+				"past": {
+					"firstSingular": "žavėjau",
+					"secondSingular": "žavėjai",
+					"thirdSingular": "žavėjo",
+					"firstPlural": "žavėjome, žavėjom",
+					"secondPlural": "žavėjote, žavėjot",
+					"thirdPlural": "žavėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žavėdavau",
+					"secondSingular": "žavėdavai",
+					"thirdSingular": "žavėdavo",
+					"firstPlural": "žavėdavome, žavėdavom",
+					"secondPlural": "žavėdavote, žavėdavot",
+					"thirdPlural": "žavėdavo"
+				},
+				"future": {
+					"firstSingular": "žavėsiu",
+					"secondSingular": "žavėsi",
+					"thirdSingular": "žavės",
+					"firstPlural": "žavėsime, žavėsim",
+					"secondPlural": "žavėsite, žavėsit",
+					"thirdPlural": "žavės"
+				},
+				"conditional": {
+					"firstSingular": "žavėčiau",
+					"secondSingular": "žavėtum, žavėtumei",
+					"thirdSingular": "žavėtų",
+					"firstPlural": "žavėtumėme, žavėtumėm, žavėtume",
+					"secondPlural": "žavėtumėte, žavėtumėt",
+					"thirdPlural": "žavėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žavėk, žavėki",
+					"secondPlural": "žavėkite, žavėkit",
+					"firstPlural": "žavėkime, žavėkim"
 				}
 			}
 		}

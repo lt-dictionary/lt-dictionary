@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "išgir̃sti",
 	"plain": "išgirsti",
+	"stressedForms": [
+		"išgir̃sti"
+	],
+	"plainForms": [
+		"išgirsti",
+		"išgirstu",
+		"išgirdau",
+		"išgirsdavau",
+		"išgirsiu",
+		"išgirsčiau",
+		"išgirdai",
+		"išgirsdavai",
+		"išgirsi",
+		"išgirstum",
+		"išgirstumei",
+		"išgirsta",
+		"išgirdo",
+		"išgirsdavo",
+		"išgirs",
+		"išgirstų",
+		"išgirstame",
+		"išgirstam",
+		"išgirdome",
+		"išgirdom",
+		"išgirsdavome",
+		"išgirsdavom",
+		"išgirsime",
+		"išgirsim",
+		"išgirstumėme",
+		"išgirstumėm",
+		"išgirstume",
+		"išgirstate",
+		"išgirstat",
+		"išgirdote",
+		"išgirdot",
+		"išgirsdavote",
+		"išgirsdavot",
+		"išgirsite",
+		"išgirsit",
+		"išgirstumėte",
+		"išgirstumėt",
+		"išgirsk",
+		"išgirski",
+		"išgirskime",
+		"išgirskim",
+		"išgirskite",
+		"išgirskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "išgir̃sk, išgir̃ski",
 					"secondPlural": "išgir̃skite, išgir̃skit",
 					"firstPlural": "išgir̃skime, išgir̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išgirstu",
+					"secondSingular": "išgirsti",
+					"thirdSingular": "išgirsta",
+					"firstPlural": "išgirstame, išgirstam",
+					"secondPlural": "išgirstate, išgirstat",
+					"thirdPlural": "išgirsta"
+				},
+				"past": {
+					"firstSingular": "išgirdau",
+					"secondSingular": "išgirdai",
+					"thirdSingular": "išgirdo",
+					"firstPlural": "išgirdome, išgirdom",
+					"secondPlural": "išgirdote, išgirdot",
+					"thirdPlural": "išgirdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "išgirsdavau",
+					"secondSingular": "išgirsdavai",
+					"thirdSingular": "išgirsdavo",
+					"firstPlural": "išgirsdavome, išgirsdavom",
+					"secondPlural": "išgirsdavote, išgirsdavot",
+					"thirdPlural": "išgirsdavo"
+				},
+				"future": {
+					"firstSingular": "išgirsiu",
+					"secondSingular": "išgirsi",
+					"thirdSingular": "išgirs",
+					"firstPlural": "išgirsime, išgirsim",
+					"secondPlural": "išgirsite, išgirsit",
+					"thirdPlural": "išgirs"
+				},
+				"conditional": {
+					"firstSingular": "išgirsčiau",
+					"secondSingular": "išgirstum, išgirstumei",
+					"thirdSingular": "išgirstų",
+					"firstPlural": "išgirstumėme, išgirstumėm, išgirstume",
+					"secondPlural": "išgirstumėte, išgirstumėt",
+					"thirdPlural": "išgirstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išgirsk, išgirski",
+					"secondPlural": "išgirskite, išgirskit",
+					"firstPlural": "išgirskime, išgirskim"
 				}
 			}
 		}

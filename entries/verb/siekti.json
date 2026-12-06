@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "siẽkti",
 	"plain": "siekti",
+	"stressedForms": [
+		"siẽkti"
+	],
+	"plainForms": [
+		"siekti",
+		"siekiu",
+		"siekiau",
+		"siekdavau",
+		"sieksiu",
+		"siekčiau",
+		"sieki",
+		"siekei",
+		"siekdavai",
+		"sieksi",
+		"siektum",
+		"siektumei",
+		"siekia",
+		"siekė",
+		"siekdavo",
+		"sieks",
+		"siektų",
+		"siekiame",
+		"siekiam",
+		"siekėme",
+		"siekėm",
+		"siekdavome",
+		"siekdavom",
+		"sieksime",
+		"sieksim",
+		"siektumėme",
+		"siektumėm",
+		"siektume",
+		"siekiate",
+		"siekiat",
+		"siekėte",
+		"siekėt",
+		"siekdavote",
+		"siekdavot",
+		"sieksite",
+		"sieksit",
+		"siektumėte",
+		"siektumėt",
+		"siek",
+		"siekime",
+		"siekim",
+		"siekite",
+		"siekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "siẽk, siẽki",
 					"secondPlural": "siẽkite, siẽkit",
 					"firstPlural": "siẽkime, siẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "siekiu",
+					"secondSingular": "sieki",
+					"thirdSingular": "siekia",
+					"firstPlural": "siekiame, siekiam",
+					"secondPlural": "siekiate, siekiat",
+					"thirdPlural": "siekia"
+				},
+				"past": {
+					"firstSingular": "siekiau",
+					"secondSingular": "siekei",
+					"thirdSingular": "siekė",
+					"firstPlural": "siekėme, siekėm",
+					"secondPlural": "siekėte, siekėt",
+					"thirdPlural": "siekė"
+				},
+				"pastFrequent": {
+					"firstSingular": "siekdavau",
+					"secondSingular": "siekdavai",
+					"thirdSingular": "siekdavo",
+					"firstPlural": "siekdavome, siekdavom",
+					"secondPlural": "siekdavote, siekdavot",
+					"thirdPlural": "siekdavo"
+				},
+				"future": {
+					"firstSingular": "sieksiu",
+					"secondSingular": "sieksi",
+					"thirdSingular": "sieks",
+					"firstPlural": "sieksime, sieksim",
+					"secondPlural": "sieksite, sieksit",
+					"thirdPlural": "sieks"
+				},
+				"conditional": {
+					"firstSingular": "siekčiau",
+					"secondSingular": "siektum, siektumei",
+					"thirdSingular": "siektų",
+					"firstPlural": "siektumėme, siektumėm, siektume",
+					"secondPlural": "siektumėte, siektumėt",
+					"thirdPlural": "siektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "siek, sieki",
+					"secondPlural": "siekite, siekit",
+					"firstPlural": "siekime, siekim"
 				}
 			}
 		}

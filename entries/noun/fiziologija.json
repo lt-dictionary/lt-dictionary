@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "fiziològija",
 	"plain": "fiziologija",
+	"stressedForms": [
+		"fiziològija"
+	],
+	"plainForms": [
+		"fiziologija",
+		"fiziologijos",
+		"fiziologijų",
+		"fiziologijai",
+		"fiziologijoms",
+		"fiziologiją",
+		"fiziologijas",
+		"fiziologijomis",
+		"fiziologijoje",
+		"fiziologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "fiziològijomis",
 					"locative": "fiziològijose",
 					"vocative": "fiziològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fiziologija",
+					"genitive": "fiziologijos",
+					"dative": "fiziologijai",
+					"accusative": "fiziologiją",
+					"instrumental": "fiziologija",
+					"locative": "fiziologijoje",
+					"vocative": "fiziologija"
+				},
+				"plural": {
+					"nominative": "fiziologijos",
+					"genitive": "fiziologijų",
+					"dative": "fiziologijoms",
+					"accusative": "fiziologijas",
+					"instrumental": "fiziologijomis",
+					"locative": "fiziologijose",
+					"vocative": "fiziologijos"
 				}
 			}
 		}

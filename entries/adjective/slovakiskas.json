@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "slovãkiškas",
 	"plain": "slovakiškas",
+	"stressedForms": [
+		"slovãkiškas"
+	],
+	"plainForms": [
+		"slovakiškas",
+		"slovakiški",
+		"slovakiška",
+		"slovakiškos",
+		"slovakiško",
+		"slovakiškų",
+		"slovakiškam",
+		"slovakiškiems",
+		"slovakiškai",
+		"slovakiškoms",
+		"slovakišką",
+		"slovakiškus",
+		"slovakišku",
+		"slovakiškais",
+		"slovakiškomis",
+		"slovakiškame",
+		"slovakiškuose",
+		"slovakiškoje",
+		"slovakiškose",
+		"slovakiškasis",
+		"slovakiškieji",
+		"slovakiškoji",
+		"slovakiškosios",
+		"slovakiškojo",
+		"slovakiškųjų",
+		"slovakiškajam",
+		"slovakiškiesiems",
+		"slovakiškajai",
+		"slovakiškosioms",
+		"slovakiškąjį",
+		"slovakiškuosius",
+		"slovakiškąją",
+		"slovakiškąsias",
+		"slovakiškuoju",
+		"slovakiškaisiais",
+		"slovakiškąja",
+		"slovakiškosiomis",
+		"slovakiškajame",
+		"slovakiškuosiuose",
+		"slovakiškojoje",
+		"slovakiškosiose",
+		"slovakiškesnis",
+		"slovakiškesni",
+		"slovakiškesnė",
+		"slovakiškesnės",
+		"slovakiškesnio",
+		"slovakiškesnių",
+		"slovakiškesniam",
+		"slovakiškesniems",
+		"slovakiškesnei",
+		"slovakiškesnėms",
+		"slovakiškesnį",
+		"slovakiškesnius",
+		"slovakiškesnę",
+		"slovakiškesnes",
+		"slovakiškesniu",
+		"slovakiškesniais",
+		"slovakiškesne",
+		"slovakiškesnėmis",
+		"slovakiškesniame",
+		"slovakiškesniuose",
+		"slovakiškesnėje",
+		"slovakiškesnėse",
+		"slovakiškiausias",
+		"slovakiškiausi",
+		"slovakiškiausia",
+		"slovakiškiausios",
+		"slovakiškiausio",
+		"slovakiškiausių",
+		"slovakiškiausiam",
+		"slovakiškiausiems",
+		"slovakiškiausiai",
+		"slovakiškiausioms",
+		"slovakiškiausią",
+		"slovakiškiausius",
+		"slovakiškiausiu",
+		"slovakiškiausiais",
+		"slovakiškiausiomis",
+		"slovakiškiausiame",
+		"slovakiškiausiuose",
+		"slovakiškiausioje",
+		"slovakiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "slovakiškiáusiomis",
 					"locative": "slovakiškiáusiose",
 					"vocative": "slovakiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slovakiškas",
+					"genitive": "slovakiško",
+					"dative": "slovakiškam",
+					"accusative": "slovakišką",
+					"instrumental": "slovakišku",
+					"locative": "slovakiškame",
+					"vocative": "slovakiškas"
+				},
+				"masculine.plural": {
+					"nominative": "slovakiški",
+					"genitive": "slovakiškų",
+					"dative": "slovakiškiems",
+					"accusative": "slovakiškus",
+					"instrumental": "slovakiškais",
+					"locative": "slovakiškuose",
+					"vocative": "slovakiški"
+				},
+				"feminine.singular": {
+					"nominative": "slovakiška",
+					"genitive": "slovakiškos",
+					"dative": "slovakiškai",
+					"accusative": "slovakišką",
+					"instrumental": "slovakiška",
+					"locative": "slovakiškoje",
+					"vocative": "slovakiška"
+				},
+				"feminine.plural": {
+					"nominative": "slovakiškos",
+					"genitive": "slovakiškų",
+					"dative": "slovakiškoms",
+					"accusative": "slovakiškas",
+					"instrumental": "slovakiškomis",
+					"locative": "slovakiškose",
+					"vocative": "slovakiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slovakiškasis",
+					"genitive": "slovakiškojo",
+					"dative": "slovakiškajam",
+					"accusative": "slovakiškąjį",
+					"instrumental": "slovakiškuoju",
+					"locative": "slovakiškajame",
+					"vocative": "slovakiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "slovakiškieji",
+					"genitive": "slovakiškųjų",
+					"dative": "slovakiškiesiems",
+					"accusative": "slovakiškuosius",
+					"instrumental": "slovakiškaisiais",
+					"locative": "slovakiškuosiuose",
+					"vocative": "slovakiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "slovakiškoji",
+					"genitive": "slovakiškosios",
+					"dative": "slovakiškajai",
+					"accusative": "slovakiškąją",
+					"instrumental": "slovakiškąja",
+					"locative": "slovakiškojoje",
+					"vocative": "slovakiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "slovakiškosios",
+					"genitive": "slovakiškųjų",
+					"dative": "slovakiškosioms",
+					"accusative": "slovakiškąsias",
+					"instrumental": "slovakiškosiomis",
+					"locative": "slovakiškosiose",
+					"vocative": "slovakiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "slovakiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slovakiškesnis",
+					"genitive": "slovakiškesnio",
+					"dative": "slovakiškesniam",
+					"accusative": "slovakiškesnį",
+					"instrumental": "slovakiškesniu",
+					"locative": "slovakiškesniame",
+					"vocative": "slovakiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "slovakiškesni",
+					"genitive": "slovakiškesnių",
+					"dative": "slovakiškesniems",
+					"accusative": "slovakiškesnius",
+					"instrumental": "slovakiškesniais",
+					"locative": "slovakiškesniuose",
+					"vocative": "slovakiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "slovakiškesnė",
+					"genitive": "slovakiškesnės",
+					"dative": "slovakiškesnei",
+					"accusative": "slovakiškesnę",
+					"instrumental": "slovakiškesne",
+					"locative": "slovakiškesnėje",
+					"vocative": "slovakiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "slovakiškesnės",
+					"genitive": "slovakiškesnių",
+					"dative": "slovakiškesnėms",
+					"accusative": "slovakiškesnes",
+					"instrumental": "slovakiškesnėmis",
+					"locative": "slovakiškesnėse",
+					"vocative": "slovakiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "slovakiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "slovakiškiausias",
+					"genitive": "slovakiškiausio",
+					"dative": "slovakiškiausiam",
+					"accusative": "slovakiškiausią",
+					"instrumental": "slovakiškiausiu",
+					"locative": "slovakiškiausiame",
+					"vocative": "slovakiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "slovakiškiausi",
+					"genitive": "slovakiškiausių",
+					"dative": "slovakiškiausiems",
+					"accusative": "slovakiškiausius",
+					"instrumental": "slovakiškiausiais",
+					"locative": "slovakiškiausiuose",
+					"vocative": "slovakiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "slovakiškiausia",
+					"genitive": "slovakiškiausios",
+					"dative": "slovakiškiausiai",
+					"accusative": "slovakiškiausią",
+					"instrumental": "slovakiškiausia",
+					"locative": "slovakiškiausioje",
+					"vocative": "slovakiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "slovakiškiausios",
+					"genitive": "slovakiškiausių",
+					"dative": "slovakiškiausioms",
+					"accusative": "slovakiškiausias",
+					"instrumental": "slovakiškiausiomis",
+					"locative": "slovakiškiausiose",
+					"vocative": "slovakiškiausios"
 				}
 			}
 		}

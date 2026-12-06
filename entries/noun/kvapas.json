@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kvãpas",
 	"plain": "kvapas",
+	"stressedForms": [
+		"kvãpas"
+	],
+	"plainForms": [
+		"kvapas",
+		"kvapai",
+		"kvapo",
+		"kvapų",
+		"kvapui",
+		"kvapams",
+		"kvapą",
+		"kvapus",
+		"kvapu",
+		"kvapais",
+		"kvape",
+		"kvapuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kvapaĩs",
 					"locative": "kvapuosè",
 					"vocative": "kvapaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvapas",
+					"genitive": "kvapo",
+					"dative": "kvapui",
+					"accusative": "kvapą",
+					"instrumental": "kvapu",
+					"locative": "kvape",
+					"vocative": "kvape"
+				},
+				"plural": {
+					"nominative": "kvapai",
+					"genitive": "kvapų",
+					"dative": "kvapams",
+					"accusative": "kvapus",
+					"instrumental": "kvapais",
+					"locative": "kvapuose",
+					"vocative": "kvapai"
 				}
 			}
 		}

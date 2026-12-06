@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sraĩgtas",
 	"plain": "sraigtas",
+	"stressedForms": [
+		"sraĩgtas"
+	],
+	"plainForms": [
+		"sraigtas",
+		"sraigtai",
+		"sraigto",
+		"sraigtų",
+		"sraigtui",
+		"sraigtams",
+		"sraigtą",
+		"sraigtus",
+		"sraigtu",
+		"sraigtais",
+		"sraigte",
+		"sraigtuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sraĩgtais",
 					"locative": "sraĩgtuose",
 					"vocative": "sraĩgtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sraigtas",
+					"genitive": "sraigto",
+					"dative": "sraigtui",
+					"accusative": "sraigtą",
+					"instrumental": "sraigtu",
+					"locative": "sraigte",
+					"vocative": "sraigte"
+				},
+				"plural": {
+					"nominative": "sraigtai",
+					"genitive": "sraigtų",
+					"dative": "sraigtams",
+					"accusative": "sraigtus",
+					"instrumental": "sraigtais",
+					"locative": "sraigtuose",
+					"vocative": "sraigtai"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "žvaigždìnis",
 	"plain": "žvaigždinis",
+	"stressedForms": [
+		"žvaigždìnis"
+	],
+	"plainForms": [
+		"žvaigždinis",
+		"žvaigždiniai",
+		"žvaigždinė",
+		"žvaigždinės",
+		"žvaigždinio",
+		"žvaigždinių",
+		"žvaigždiniam",
+		"žvaigždiniams",
+		"žvaigždinei",
+		"žvaigždinėms",
+		"žvaigždinį",
+		"žvaigždinius",
+		"žvaigždinę",
+		"žvaigždines",
+		"žvaigždiniu",
+		"žvaigždiniais",
+		"žvaigždine",
+		"žvaigždinėmis",
+		"žvaigždiniame",
+		"žvaigždiniuose",
+		"žvaigždinėje",
+		"žvaigždinėse",
+		"žvaigždinysis",
+		"žvaigždinieji",
+		"žvaigždinioji",
+		"žvaigždiniosios",
+		"žvaigždiniojo",
+		"žvaigždiniųjų",
+		"žvaigždiniajam",
+		"žvaigždiniesiems",
+		"žvaigždiniajai",
+		"žvaigždiniosioms",
+		"žvaigždinįjį",
+		"žvaigždiniuosius",
+		"žvaigždiniąją",
+		"žvaigždiniąsias",
+		"žvaigždiniuoju",
+		"žvaigždiniaisiais",
+		"žvaigždiniąja",
+		"žvaigždiniosiomis",
+		"žvaigždiniajame",
+		"žvaigždiniuosiuose",
+		"žvaigždiniojoje",
+		"žvaigždiniosiose",
+		"žvaigždinesnis",
+		"žvaigždinesni",
+		"žvaigždinesnė",
+		"žvaigždinesnės",
+		"žvaigždinesnio",
+		"žvaigždinesnių",
+		"žvaigždinesniam",
+		"žvaigždinesniems",
+		"žvaigždinesnei",
+		"žvaigždinesnėms",
+		"žvaigždinesnį",
+		"žvaigždinesnius",
+		"žvaigždinesnę",
+		"žvaigždinesnes",
+		"žvaigždinesniu",
+		"žvaigždinesniais",
+		"žvaigždinesne",
+		"žvaigždinesnėmis",
+		"žvaigždinesniame",
+		"žvaigždinesniuose",
+		"žvaigždinesnėje",
+		"žvaigždinesnėse",
+		"žvaigždiniausias",
+		"žvaigždiniausi",
+		"žvaigždiniausia",
+		"žvaigždiniausios",
+		"žvaigždiniausio",
+		"žvaigždiniausių",
+		"žvaigždiniausiam",
+		"žvaigždiniausiems",
+		"žvaigždiniausiai",
+		"žvaigždiniausioms",
+		"žvaigždiniausią",
+		"žvaigždiniausius",
+		"žvaigždiniausiu",
+		"žvaigždiniausiais",
+		"žvaigždiniausiomis",
+		"žvaigždiniausiame",
+		"žvaigždiniausiuose",
+		"žvaigždiniausioje",
+		"žvaigždiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "žvaigždiniáusiomis",
 					"locative": "žvaigždiniáusiose",
 					"vocative": "žvaigždiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žvaigždinis",
+					"genitive": "žvaigždinio",
+					"dative": "žvaigždiniam",
+					"accusative": "žvaigždinį",
+					"instrumental": "žvaigždiniu",
+					"locative": "žvaigždiniame",
+					"vocative": "žvaigždinis"
+				},
+				"masculine.plural": {
+					"nominative": "žvaigždiniai",
+					"genitive": "žvaigždinių",
+					"dative": "žvaigždiniams",
+					"accusative": "žvaigždinius",
+					"instrumental": "žvaigždiniais",
+					"locative": "žvaigždiniuose",
+					"vocative": "žvaigždiniai"
+				},
+				"feminine.singular": {
+					"nominative": "žvaigždinė",
+					"genitive": "žvaigždinės",
+					"dative": "žvaigždinei",
+					"accusative": "žvaigždinę",
+					"instrumental": "žvaigždine",
+					"locative": "žvaigždinėje",
+					"vocative": "žvaigždinė"
+				},
+				"feminine.plural": {
+					"nominative": "žvaigždinės",
+					"genitive": "žvaigždinių",
+					"dative": "žvaigždinėms",
+					"accusative": "žvaigždines",
+					"instrumental": "žvaigždinėmis",
+					"locative": "žvaigždinėse",
+					"vocative": "žvaigždinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žvaigždinysis",
+					"genitive": "žvaigždiniojo",
+					"dative": "žvaigždiniajam",
+					"accusative": "žvaigždinįjį",
+					"instrumental": "žvaigždiniuoju",
+					"locative": "žvaigždiniajame",
+					"vocative": "žvaigždinysis"
+				},
+				"masculine.plural": {
+					"nominative": "žvaigždinieji",
+					"genitive": "žvaigždiniųjų",
+					"dative": "žvaigždiniesiems",
+					"accusative": "žvaigždiniuosius",
+					"instrumental": "žvaigždiniaisiais",
+					"locative": "žvaigždiniuosiuose",
+					"vocative": "žvaigždinieji"
+				},
+				"feminine.singular": {
+					"nominative": "žvaigždinioji",
+					"genitive": "žvaigždiniosios",
+					"dative": "žvaigždiniajai",
+					"accusative": "žvaigždiniąją",
+					"instrumental": "žvaigždiniąja",
+					"locative": "žvaigždiniojoje",
+					"vocative": "žvaigždinioji"
+				},
+				"feminine.plural": {
+					"nominative": "žvaigždiniosios",
+					"genitive": "žvaigždiniųjų",
+					"dative": "žvaigždiniosioms",
+					"accusative": "žvaigždiniąsias",
+					"instrumental": "žvaigždiniosiomis",
+					"locative": "žvaigždiniosiose",
+					"vocative": "žvaigždiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žvaigždinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žvaigždinesnis",
+					"genitive": "žvaigždinesnio",
+					"dative": "žvaigždinesniam",
+					"accusative": "žvaigždinesnį",
+					"instrumental": "žvaigždinesniu",
+					"locative": "žvaigždinesniame",
+					"vocative": "žvaigždinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žvaigždinesni",
+					"genitive": "žvaigždinesnių",
+					"dative": "žvaigždinesniems",
+					"accusative": "žvaigždinesnius",
+					"instrumental": "žvaigždinesniais",
+					"locative": "žvaigždinesniuose",
+					"vocative": "žvaigždinesni"
+				},
+				"feminine.singular": {
+					"nominative": "žvaigždinesnė",
+					"genitive": "žvaigždinesnės",
+					"dative": "žvaigždinesnei",
+					"accusative": "žvaigždinesnę",
+					"instrumental": "žvaigždinesne",
+					"locative": "žvaigždinesnėje",
+					"vocative": "žvaigždinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žvaigždinesnės",
+					"genitive": "žvaigždinesnių",
+					"dative": "žvaigždinesnėms",
+					"accusative": "žvaigždinesnes",
+					"instrumental": "žvaigždinesnėmis",
+					"locative": "žvaigždinesnėse",
+					"vocative": "žvaigždinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žvaigždiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žvaigždiniausias",
+					"genitive": "žvaigždiniausio",
+					"dative": "žvaigždiniausiam",
+					"accusative": "žvaigždiniausią",
+					"instrumental": "žvaigždiniausiu",
+					"locative": "žvaigždiniausiame",
+					"vocative": "žvaigždiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "žvaigždiniausi",
+					"genitive": "žvaigždiniausių",
+					"dative": "žvaigždiniausiems",
+					"accusative": "žvaigždiniausius",
+					"instrumental": "žvaigždiniausiais",
+					"locative": "žvaigždiniausiuose",
+					"vocative": "žvaigždiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "žvaigždiniausia",
+					"genitive": "žvaigždiniausios",
+					"dative": "žvaigždiniausiai",
+					"accusative": "žvaigždiniausią",
+					"instrumental": "žvaigždiniausia",
+					"locative": "žvaigždiniausioje",
+					"vocative": "žvaigždiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "žvaigždiniausios",
+					"genitive": "žvaigždiniausių",
+					"dative": "žvaigždiniausioms",
+					"accusative": "žvaigždiniausias",
+					"instrumental": "žvaigždiniausiomis",
+					"locative": "žvaigždiniausiose",
+					"vocative": "žvaigždiniausios"
 				}
 			}
 		}

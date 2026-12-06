@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "latèksas",
 	"plain": "lateksas",
+	"stressedForms": [
+		"latèksas"
+	],
+	"plainForms": [
+		"lateksas",
+		"lateksai",
+		"latekso",
+		"lateksų",
+		"lateksui",
+		"lateksams",
+		"lateksą",
+		"lateksus",
+		"lateksu",
+		"lateksais",
+		"latekse",
+		"lateksuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "latèksais",
 					"locative": "latèksuose",
 					"vocative": "latèksai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lateksas",
+					"genitive": "latekso",
+					"dative": "lateksui",
+					"accusative": "lateksą",
+					"instrumental": "lateksu",
+					"locative": "latekse",
+					"vocative": "latekse"
+				},
+				"plural": {
+					"nominative": "lateksai",
+					"genitive": "lateksų",
+					"dative": "lateksams",
+					"accusative": "lateksus",
+					"instrumental": "lateksais",
+					"locative": "lateksuose",
+					"vocative": "lateksai"
 				}
 			}
 		}

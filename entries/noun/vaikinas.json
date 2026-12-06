@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vaikìnas",
 	"plain": "vaikinas",
+	"stressedForms": [
+		"vaikìnas"
+	],
+	"plainForms": [
+		"vaikinas",
+		"vaikinai",
+		"vaikino",
+		"vaikinų",
+		"vaikinui",
+		"vaikinams",
+		"vaikiną",
+		"vaikinus",
+		"vaikinu",
+		"vaikinais",
+		"vaikine",
+		"vaikinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaikìnais",
 					"locative": "vaikìnuose",
 					"vocative": "vaikìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaikinas",
+					"genitive": "vaikino",
+					"dative": "vaikinui",
+					"accusative": "vaikiną",
+					"instrumental": "vaikinu",
+					"locative": "vaikine",
+					"vocative": "vaikine"
+				},
+				"plural": {
+					"nominative": "vaikinai",
+					"genitive": "vaikinų",
+					"dative": "vaikinams",
+					"accusative": "vaikinus",
+					"instrumental": "vaikinais",
+					"locative": "vaikinuose",
+					"vocative": "vaikinai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tradìcija",
 	"plain": "tradicija",
+	"stressedForms": [
+		"tradìcija"
+	],
+	"plainForms": [
+		"tradicija",
+		"tradicijos",
+		"tradicijų",
+		"tradicijai",
+		"tradicijoms",
+		"tradiciją",
+		"tradicijas",
+		"tradicijomis",
+		"tradicijoje",
+		"tradicijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tradìcijomis",
 					"locative": "tradìcijose",
 					"vocative": "tradìcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tradicija",
+					"genitive": "tradicijos",
+					"dative": "tradicijai",
+					"accusative": "tradiciją",
+					"instrumental": "tradicija",
+					"locative": "tradicijoje",
+					"vocative": "tradicija"
+				},
+				"plural": {
+					"nominative": "tradicijos",
+					"genitive": "tradicijų",
+					"dative": "tradicijoms",
+					"accusative": "tradicijas",
+					"instrumental": "tradicijomis",
+					"locative": "tradicijose",
+					"vocative": "tradicijos"
 				}
 			}
 		}

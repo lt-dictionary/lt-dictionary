@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "adaptãcija",
 	"plain": "adaptacija",
+	"stressedForms": [
+		"adaptãcija"
+	],
+	"plainForms": [
+		"adaptacija",
+		"adaptacijos",
+		"adaptacijų",
+		"adaptacijai",
+		"adaptacijoms",
+		"adaptaciją",
+		"adaptacijas",
+		"adaptacijomis",
+		"adaptacijoje",
+		"adaptacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "adaptãcijomis",
 					"locative": "adaptãcijose",
 					"vocative": "adaptãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "adaptacija",
+					"genitive": "adaptacijos",
+					"dative": "adaptacijai",
+					"accusative": "adaptaciją",
+					"instrumental": "adaptacija",
+					"locative": "adaptacijoje",
+					"vocative": "adaptacija"
+				},
+				"plural": {
+					"nominative": "adaptacijos",
+					"genitive": "adaptacijų",
+					"dative": "adaptacijoms",
+					"accusative": "adaptacijas",
+					"instrumental": "adaptacijomis",
+					"locative": "adaptacijose",
+					"vocative": "adaptacijos"
 				}
 			}
 		}

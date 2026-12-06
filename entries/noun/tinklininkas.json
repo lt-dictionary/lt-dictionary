@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tiñklininkas",
 	"plain": "tinklininkas",
+	"stressedForms": [
+		"tiñklininkas"
+	],
+	"plainForms": [
+		"tinklininkas",
+		"tinklininkai",
+		"tinklininko",
+		"tinklininkų",
+		"tinklininkui",
+		"tinklininkams",
+		"tinklininką",
+		"tinklininkus",
+		"tinklininku",
+		"tinklininkais",
+		"tinklininke",
+		"tinklininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tiñklininkais",
 					"locative": "tiñklininkuose",
 					"vocative": "tiñklininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tinklininkas",
+					"genitive": "tinklininko",
+					"dative": "tinklininkui",
+					"accusative": "tinklininką",
+					"instrumental": "tinklininku",
+					"locative": "tinklininke",
+					"vocative": "tinklininke"
+				},
+				"plural": {
+					"nominative": "tinklininkai",
+					"genitive": "tinklininkų",
+					"dative": "tinklininkams",
+					"accusative": "tinklininkus",
+					"instrumental": "tinklininkais",
+					"locative": "tinklininkuose",
+					"vocative": "tinklininkai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãštas",
 	"plain": "paštas",
+	"stressedForms": [
+		"pãštas"
+	],
+	"plainForms": [
+		"paštas",
+		"paštai",
+		"pašto",
+		"paštų",
+		"paštui",
+		"paštams",
+		"paštą",
+		"paštus",
+		"paštu",
+		"paštais",
+		"pašte",
+		"paštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pãštais",
 					"locative": "pãštuose",
 					"vocative": "pãštai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paštas",
+					"genitive": "pašto",
+					"dative": "paštui",
+					"accusative": "paštą",
+					"instrumental": "paštu",
+					"locative": "pašte",
+					"vocative": "pašte"
+				},
+				"plural": {
+					"nominative": "paštai",
+					"genitive": "paštų",
+					"dative": "paštams",
+					"accusative": "paštus",
+					"instrumental": "paštais",
+					"locative": "paštuose",
+					"vocative": "paštai"
 				}
 			}
 		}

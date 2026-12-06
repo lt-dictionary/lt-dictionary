@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "cigarètė",
 	"plain": "cigaretė",
+	"stressedForms": [
+		"cigarètė"
+	],
+	"plainForms": [
+		"cigaretė",
+		"cigaretės",
+		"cigarečių",
+		"cigaretei",
+		"cigaretėms",
+		"cigaretę",
+		"cigaretes",
+		"cigarete",
+		"cigaretėmis",
+		"cigaretėje",
+		"cigaretėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "cigarètėmis",
 					"locative": "cigarètėse",
 					"vocative": "cigarètės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "cigaretė",
+					"genitive": "cigaretės",
+					"dative": "cigaretei",
+					"accusative": "cigaretę",
+					"instrumental": "cigarete",
+					"locative": "cigaretėje",
+					"vocative": "cigarete"
+				},
+				"plural": {
+					"nominative": "cigaretės",
+					"genitive": "cigarečių",
+					"dative": "cigaretėms",
+					"accusative": "cigaretes",
+					"instrumental": "cigaretėmis",
+					"locative": "cigaretėse",
+					"vocative": "cigaretės"
 				}
 			}
 		}

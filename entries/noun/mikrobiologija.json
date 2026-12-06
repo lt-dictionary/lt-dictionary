@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mikrobiològija",
 	"plain": "mikrobiologija",
+	"stressedForms": [
+		"mikrobiològija"
+	],
+	"plainForms": [
+		"mikrobiologija",
+		"mikrobiologijos",
+		"mikrobiologijų",
+		"mikrobiologijai",
+		"mikrobiologijoms",
+		"mikrobiologiją",
+		"mikrobiologijas",
+		"mikrobiologijomis",
+		"mikrobiologijoje",
+		"mikrobiologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mikrobiològijomis",
 					"locative": "mikrobiològijose",
 					"vocative": "mikrobiològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mikrobiologija",
+					"genitive": "mikrobiologijos",
+					"dative": "mikrobiologijai",
+					"accusative": "mikrobiologiją",
+					"instrumental": "mikrobiologija",
+					"locative": "mikrobiologijoje",
+					"vocative": "mikrobiologija"
+				},
+				"plural": {
+					"nominative": "mikrobiologijos",
+					"genitive": "mikrobiologijų",
+					"dative": "mikrobiologijoms",
+					"accusative": "mikrobiologijas",
+					"instrumental": "mikrobiologijomis",
+					"locative": "mikrobiologijose",
+					"vocative": "mikrobiologijos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "šókti",
 	"plain": "šokti",
+	"stressedForms": [
+		"šókti"
+	],
+	"plainForms": [
+		"šokti",
+		"šoku",
+		"šokau",
+		"šokdavau",
+		"šoksiu",
+		"šokčiau",
+		"šoki",
+		"šokai",
+		"šokdavai",
+		"šoksi",
+		"šoktum",
+		"šoktumei",
+		"šoka",
+		"šoko",
+		"šokdavo",
+		"šoks",
+		"šoktų",
+		"šokame",
+		"šokam",
+		"šokome",
+		"šokom",
+		"šokdavome",
+		"šokdavom",
+		"šoksime",
+		"šoksim",
+		"šoktumėme",
+		"šoktumėm",
+		"šoktume",
+		"šokate",
+		"šokat",
+		"šokote",
+		"šokot",
+		"šokdavote",
+		"šokdavot",
+		"šoksite",
+		"šoksit",
+		"šoktumėte",
+		"šoktumėt",
+		"šok",
+		"šokime",
+		"šokim",
+		"šokite",
+		"šokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "šók, šóki",
 					"secondPlural": "šókite, šókit",
 					"firstPlural": "šókime, šókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šoku",
+					"secondSingular": "šoki",
+					"thirdSingular": "šoka",
+					"firstPlural": "šokame, šokam",
+					"secondPlural": "šokate, šokat",
+					"thirdPlural": "šoka"
+				},
+				"past": {
+					"firstSingular": "šokau",
+					"secondSingular": "šokai",
+					"thirdSingular": "šoko",
+					"firstPlural": "šokome, šokom",
+					"secondPlural": "šokote, šokot",
+					"thirdPlural": "šoko"
+				},
+				"pastFrequent": {
+					"firstSingular": "šokdavau",
+					"secondSingular": "šokdavai",
+					"thirdSingular": "šokdavo",
+					"firstPlural": "šokdavome, šokdavom",
+					"secondPlural": "šokdavote, šokdavot",
+					"thirdPlural": "šokdavo"
+				},
+				"future": {
+					"firstSingular": "šoksiu",
+					"secondSingular": "šoksi",
+					"thirdSingular": "šoks",
+					"firstPlural": "šoksime, šoksim",
+					"secondPlural": "šoksite, šoksit",
+					"thirdPlural": "šoks"
+				},
+				"conditional": {
+					"firstSingular": "šokčiau",
+					"secondSingular": "šoktum, šoktumei",
+					"thirdSingular": "šoktų",
+					"firstPlural": "šoktumėme, šoktumėm, šoktume",
+					"secondPlural": "šoktumėte, šoktumėt",
+					"thirdPlural": "šoktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šok, šoki",
+					"secondPlural": "šokite, šokit",
+					"firstPlural": "šokime, šokim"
 				}
 			}
 		}

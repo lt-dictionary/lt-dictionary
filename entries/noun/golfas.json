@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gòlfas",
 	"plain": "golfas",
+	"stressedForms": [
+		"gòlfas"
+	],
+	"plainForms": [
+		"golfas",
+		"golfai",
+		"golfo",
+		"golfų",
+		"golfui",
+		"golfams",
+		"golfą",
+		"golfus",
+		"golfu",
+		"golfais",
+		"golfe",
+		"golfuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gòlfais",
 					"locative": "gòlfuose",
 					"vocative": "gòlfai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "golfas",
+					"genitive": "golfo",
+					"dative": "golfui",
+					"accusative": "golfą",
+					"instrumental": "golfu",
+					"locative": "golfe",
+					"vocative": "golfe"
+				},
+				"plural": {
+					"nominative": "golfai",
+					"genitive": "golfų",
+					"dative": "golfams",
+					"accusative": "golfus",
+					"instrumental": "golfais",
+					"locative": "golfuose",
+					"vocative": "golfai"
 				}
 			}
 		}

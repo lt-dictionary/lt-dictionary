@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "konstrùkcija",
 	"plain": "konstrukcija",
+	"stressedForms": [
+		"konstrùkcija"
+	],
+	"plainForms": [
+		"konstrukcija",
+		"konstrukcijos",
+		"konstrukcijų",
+		"konstrukcijai",
+		"konstrukcijoms",
+		"konstrukciją",
+		"konstrukcijas",
+		"konstrukcijomis",
+		"konstrukcijoje",
+		"konstrukcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "konstrùkcijomis",
 					"locative": "konstrùkcijose",
 					"vocative": "konstrùkcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konstrukcija",
+					"genitive": "konstrukcijos",
+					"dative": "konstrukcijai",
+					"accusative": "konstrukciją",
+					"instrumental": "konstrukcija",
+					"locative": "konstrukcijoje",
+					"vocative": "konstrukcija"
+				},
+				"plural": {
+					"nominative": "konstrukcijos",
+					"genitive": "konstrukcijų",
+					"dative": "konstrukcijoms",
+					"accusative": "konstrukcijas",
+					"instrumental": "konstrukcijomis",
+					"locative": "konstrukcijose",
+					"vocative": "konstrukcijos"
 				}
 			}
 		}

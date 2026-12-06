@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lìpinti",
 	"plain": "lipinti",
+	"stressedForms": [
+		"lìpinti"
+	],
+	"plainForms": [
+		"lipinti",
+		"lipinu",
+		"lipinau",
+		"lipindavau",
+		"lipinsiu",
+		"lipinčiau",
+		"lipini",
+		"lipinai",
+		"lipindavai",
+		"lipinsi",
+		"lipintum",
+		"lipintumei",
+		"lipina",
+		"lipino",
+		"lipindavo",
+		"lipins",
+		"lipintų",
+		"lipiname",
+		"lipinam",
+		"lipinome",
+		"lipinom",
+		"lipindavome",
+		"lipindavom",
+		"lipinsime",
+		"lipinsim",
+		"lipintumėme",
+		"lipintumėm",
+		"lipintume",
+		"lipinate",
+		"lipinat",
+		"lipinote",
+		"lipinot",
+		"lipindavote",
+		"lipindavot",
+		"lipinsite",
+		"lipinsit",
+		"lipintumėte",
+		"lipintumėt",
+		"lipink",
+		"lipinki",
+		"lipinkime",
+		"lipinkim",
+		"lipinkite",
+		"lipinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lìpink, lìpinki",
 					"secondPlural": "lìpinkite, lìpinkit",
 					"firstPlural": "lìpinkime, lìpinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lipinu",
+					"secondSingular": "lipini",
+					"thirdSingular": "lipina",
+					"firstPlural": "lipiname, lipinam",
+					"secondPlural": "lipinate, lipinat",
+					"thirdPlural": "lipina"
+				},
+				"past": {
+					"firstSingular": "lipinau",
+					"secondSingular": "lipinai",
+					"thirdSingular": "lipino",
+					"firstPlural": "lipinome, lipinom",
+					"secondPlural": "lipinote, lipinot",
+					"thirdPlural": "lipino"
+				},
+				"pastFrequent": {
+					"firstSingular": "lipindavau",
+					"secondSingular": "lipindavai",
+					"thirdSingular": "lipindavo",
+					"firstPlural": "lipindavome, lipindavom",
+					"secondPlural": "lipindavote, lipindavot",
+					"thirdPlural": "lipindavo"
+				},
+				"future": {
+					"firstSingular": "lipinsiu",
+					"secondSingular": "lipinsi",
+					"thirdSingular": "lipins",
+					"firstPlural": "lipinsime, lipinsim",
+					"secondPlural": "lipinsite, lipinsit",
+					"thirdPlural": "lipins"
+				},
+				"conditional": {
+					"firstSingular": "lipinčiau",
+					"secondSingular": "lipintum, lipintumei",
+					"thirdSingular": "lipintų",
+					"firstPlural": "lipintumėme, lipintumėm, lipintume",
+					"secondPlural": "lipintumėte, lipintumėt",
+					"thirdPlural": "lipintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lipink, lipinki",
+					"secondPlural": "lipinkite, lipinkit",
+					"firstPlural": "lipinkime, lipinkim"
 				}
 			}
 		}

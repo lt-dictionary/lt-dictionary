@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tekilà",
 	"plain": "tekila",
+	"stressedForms": [
+		"tekilà"
+	],
+	"plainForms": [
+		"tekila",
+		"tekilos",
+		"tekilų",
+		"tekilai",
+		"tekiloms",
+		"tekilą",
+		"tekilas",
+		"tekilomis",
+		"tekiloje",
+		"tekilose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tekìlomis",
 					"locative": "tekìlose",
 					"vocative": "tekìlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tekila",
+					"genitive": "tekilos",
+					"dative": "tekilai",
+					"accusative": "tekilą",
+					"instrumental": "tekila",
+					"locative": "tekiloje",
+					"vocative": "tekila"
+				},
+				"plural": {
+					"nominative": "tekilos",
+					"genitive": "tekilų",
+					"dative": "tekiloms",
+					"accusative": "tekilas",
+					"instrumental": "tekilomis",
+					"locative": "tekilose",
+					"vocative": "tekilos"
 				}
 			}
 		}

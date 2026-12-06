@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "krokodìlas",
 	"plain": "krokodilas",
+	"stressedForms": [
+		"krokodìlas"
+	],
+	"plainForms": [
+		"krokodilas",
+		"krokodilai",
+		"krokodilo",
+		"krokodilų",
+		"krokodilui",
+		"krokodilams",
+		"krokodilą",
+		"krokodilus",
+		"krokodilu",
+		"krokodilais",
+		"krokodile",
+		"krokodiluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "krokodìlais",
 					"locative": "krokodìluose",
 					"vocative": "krokodìlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krokodilas",
+					"genitive": "krokodilo",
+					"dative": "krokodilui",
+					"accusative": "krokodilą",
+					"instrumental": "krokodilu",
+					"locative": "krokodile",
+					"vocative": "krokodile"
+				},
+				"plural": {
+					"nominative": "krokodilai",
+					"genitive": "krokodilų",
+					"dative": "krokodilams",
+					"accusative": "krokodilus",
+					"instrumental": "krokodilais",
+					"locative": "krokodiluose",
+					"vocative": "krokodilai"
 				}
 			}
 		}

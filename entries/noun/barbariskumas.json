@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "barbãriškumas",
 	"plain": "barbariškumas",
+	"stressedForms": [
+		"barbãriškumas"
+	],
+	"plainForms": [
+		"barbariškumas",
+		"barbariškumai",
+		"barbariškumo",
+		"barbariškumų",
+		"barbariškumui",
+		"barbariškumams",
+		"barbariškumą",
+		"barbariškumus",
+		"barbariškumu",
+		"barbariškumais",
+		"barbariškume",
+		"barbariškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "barbãriškumais",
 					"locative": "barbãriškumuose",
 					"vocative": "barbãriškumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "barbariškumas",
+					"genitive": "barbariškumo",
+					"dative": "barbariškumui",
+					"accusative": "barbariškumą",
+					"instrumental": "barbariškumu",
+					"locative": "barbariškume",
+					"vocative": "barbariškume"
+				},
+				"plural": {
+					"nominative": "barbariškumai",
+					"genitive": "barbariškumų",
+					"dative": "barbariškumams",
+					"accusative": "barbariškumus",
+					"instrumental": "barbariškumais",
+					"locative": "barbariškumuose",
+					"vocative": "barbariškumai"
 				}
 			}
 		}

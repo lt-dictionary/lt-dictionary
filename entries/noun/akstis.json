@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "akstìs",
 	"plain": "akstis",
+	"stressedForms": [
+		"akstìs"
+	],
+	"plainForms": [
+		"akstis",
+		"akstys",
+		"aksties",
+		"aksčių",
+		"aksčiai",
+		"akstims",
+		"akstį",
+		"akstimi",
+		"akstimis",
+		"akstyje",
+		"akstyse",
+		"akstie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "akstimìs",
 					"locative": "akstysè",
 					"vocative": "ãkstys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akstis",
+					"genitive": "aksties",
+					"dative": "aksčiai",
+					"accusative": "akstį",
+					"instrumental": "akstimi",
+					"locative": "akstyje",
+					"vocative": "akstie"
+				},
+				"plural": {
+					"nominative": "akstys",
+					"genitive": "aksčių",
+					"dative": "akstims",
+					"accusative": "akstis",
+					"instrumental": "akstimis",
+					"locative": "akstyse",
+					"vocative": "akstys"
 				}
 			}
 		}

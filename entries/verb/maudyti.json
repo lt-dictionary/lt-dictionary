@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "máudyti",
 	"plain": "maudyti",
+	"stressedForms": [
+		"máudyti"
+	],
+	"plainForms": [
+		"maudyti",
+		"maudau",
+		"maudžiau",
+		"maudydavau",
+		"maudysiu",
+		"maudyčiau",
+		"maudai",
+		"maudei",
+		"maudydavai",
+		"maudysi",
+		"maudytum",
+		"maudytumei",
+		"maudo",
+		"maudė",
+		"maudydavo",
+		"maudys",
+		"maudytų",
+		"maudome",
+		"maudom",
+		"maudėme",
+		"maudėm",
+		"maudydavome",
+		"maudydavom",
+		"maudysime",
+		"maudysim",
+		"maudytumėme",
+		"maudytumėm",
+		"maudytume",
+		"maudote",
+		"maudot",
+		"maudėte",
+		"maudėt",
+		"maudydavote",
+		"maudydavot",
+		"maudysite",
+		"maudysit",
+		"maudytumėte",
+		"maudytumėt",
+		"maudyk",
+		"maudyki",
+		"maudykime",
+		"maudykim",
+		"maudykite",
+		"maudykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "máudyk, máudyki",
 					"secondPlural": "máudykite, máudykit",
 					"firstPlural": "máudykime, máudykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "maudau",
+					"secondSingular": "maudai",
+					"thirdSingular": "maudo",
+					"firstPlural": "maudome, maudom",
+					"secondPlural": "maudote, maudot",
+					"thirdPlural": "maudo"
+				},
+				"past": {
+					"firstSingular": "maudžiau",
+					"secondSingular": "maudei",
+					"thirdSingular": "maudė",
+					"firstPlural": "maudėme, maudėm",
+					"secondPlural": "maudėte, maudėt",
+					"thirdPlural": "maudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "maudydavau",
+					"secondSingular": "maudydavai",
+					"thirdSingular": "maudydavo",
+					"firstPlural": "maudydavome, maudydavom",
+					"secondPlural": "maudydavote, maudydavot",
+					"thirdPlural": "maudydavo"
+				},
+				"future": {
+					"firstSingular": "maudysiu",
+					"secondSingular": "maudysi",
+					"thirdSingular": "maudys",
+					"firstPlural": "maudysime, maudysim",
+					"secondPlural": "maudysite, maudysit",
+					"thirdPlural": "maudys"
+				},
+				"conditional": {
+					"firstSingular": "maudyčiau",
+					"secondSingular": "maudytum, maudytumei",
+					"thirdSingular": "maudytų",
+					"firstPlural": "maudytumėme, maudytumėm, maudytume",
+					"secondPlural": "maudytumėte, maudytumėt",
+					"thirdPlural": "maudytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "maudyk, maudyki",
+					"secondPlural": "maudykite, maudykit",
+					"firstPlural": "maudykime, maudykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "teisingùmas",
 	"plain": "teisingumas",
+	"stressedForms": [
+		"teisingùmas"
+	],
+	"plainForms": [
+		"teisingumas",
+		"teisingumai",
+		"teisingumo",
+		"teisingumų",
+		"teisingumui",
+		"teisingumams",
+		"teisingumą",
+		"teisingumus",
+		"teisingumu",
+		"teisingumais",
+		"teisingume",
+		"teisingumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "teisingùmais",
 					"locative": "teisingùmuose",
 					"vocative": "teisingùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teisingumas",
+					"genitive": "teisingumo",
+					"dative": "teisingumui",
+					"accusative": "teisingumą",
+					"instrumental": "teisingumu",
+					"locative": "teisingume",
+					"vocative": "teisingume"
+				},
+				"plural": {
+					"nominative": "teisingumai",
+					"genitive": "teisingumų",
+					"dative": "teisingumams",
+					"accusative": "teisingumus",
+					"instrumental": "teisingumais",
+					"locative": "teisingumuose",
+					"vocative": "teisingumai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "literatūrà",
 	"plain": "literatūra",
+	"stressedForms": [
+		"literatūrà"
+	],
+	"plainForms": [
+		"literatūra",
+		"literatūros",
+		"literatūrų",
+		"literatūrai",
+		"literatūroms",
+		"literatūrą",
+		"literatūras",
+		"literatūromis",
+		"literatūroje",
+		"literatūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "literatū̃romis",
 					"locative": "literatū̃rose",
 					"vocative": "literatū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "literatūra",
+					"genitive": "literatūros",
+					"dative": "literatūrai",
+					"accusative": "literatūrą",
+					"instrumental": "literatūra",
+					"locative": "literatūroje",
+					"vocative": "literatūra"
+				},
+				"plural": {
+					"nominative": "literatūros",
+					"genitive": "literatūrų",
+					"dative": "literatūroms",
+					"accusative": "literatūras",
+					"instrumental": "literatūromis",
+					"locative": "literatūrose",
+					"vocative": "literatūros"
 				}
 			}
 		}

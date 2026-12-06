@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "keitìmas",
 	"plain": "keitimas",
+	"stressedForms": [
+		"keitìmas"
+	],
+	"plainForms": [
+		"keitimas",
+		"keitimai",
+		"keitimo",
+		"keitimų",
+		"keitimui",
+		"keitimams",
+		"keitimą",
+		"keitimus",
+		"keitimu",
+		"keitimais",
+		"keitime",
+		"keitimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "keitìmais",
 					"locative": "keitìmuose",
 					"vocative": "keitìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "keitimas",
+					"genitive": "keitimo",
+					"dative": "keitimui",
+					"accusative": "keitimą",
+					"instrumental": "keitimu",
+					"locative": "keitime",
+					"vocative": "keitime"
+				},
+				"plural": {
+					"nominative": "keitimai",
+					"genitive": "keitimų",
+					"dative": "keitimams",
+					"accusative": "keitimus",
+					"instrumental": "keitimais",
+					"locative": "keitimuose",
+					"vocative": "keitimai"
 				}
 			}
 		}

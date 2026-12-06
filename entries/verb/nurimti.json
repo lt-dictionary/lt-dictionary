@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nurim̃ti",
 	"plain": "nurimti",
+	"stressedForms": [
+		"nurim̃ti"
+	],
+	"plainForms": [
+		"nurimti",
+		"nurimstu",
+		"nurimau",
+		"nurimdavau",
+		"nurimsiu",
+		"nurimčiau",
+		"nurimsti",
+		"nurimai",
+		"nurimdavai",
+		"nurimsi",
+		"nurimtum",
+		"nurimtumei",
+		"nurimsta",
+		"nurimo",
+		"nurimdavo",
+		"nurims",
+		"nurimtų",
+		"nurimstame",
+		"nurimstam",
+		"nurimome",
+		"nurimom",
+		"nurimdavome",
+		"nurimdavom",
+		"nurimsime",
+		"nurimsim",
+		"nurimtumėme",
+		"nurimtumėm",
+		"nurimtume",
+		"nurimstate",
+		"nurimstat",
+		"nurimote",
+		"nurimot",
+		"nurimdavote",
+		"nurimdavot",
+		"nurimsite",
+		"nurimsit",
+		"nurimtumėte",
+		"nurimtumėt",
+		"nurimk",
+		"nurimki",
+		"nurimkime",
+		"nurimkim",
+		"nurimkite",
+		"nurimkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nurim̃k, nurim̃ki",
 					"secondPlural": "nurim̃kite, nurim̃kit",
 					"firstPlural": "nurim̃kime, nurim̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nurimstu",
+					"secondSingular": "nurimsti",
+					"thirdSingular": "nurimsta",
+					"firstPlural": "nurimstame, nurimstam",
+					"secondPlural": "nurimstate, nurimstat",
+					"thirdPlural": "nurimsta"
+				},
+				"past": {
+					"firstSingular": "nurimau",
+					"secondSingular": "nurimai",
+					"thirdSingular": "nurimo",
+					"firstPlural": "nurimome, nurimom",
+					"secondPlural": "nurimote, nurimot",
+					"thirdPlural": "nurimo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nurimdavau",
+					"secondSingular": "nurimdavai",
+					"thirdSingular": "nurimdavo",
+					"firstPlural": "nurimdavome, nurimdavom",
+					"secondPlural": "nurimdavote, nurimdavot",
+					"thirdPlural": "nurimdavo"
+				},
+				"future": {
+					"firstSingular": "nurimsiu",
+					"secondSingular": "nurimsi",
+					"thirdSingular": "nurims",
+					"firstPlural": "nurimsime, nurimsim",
+					"secondPlural": "nurimsite, nurimsit",
+					"thirdPlural": "nurims"
+				},
+				"conditional": {
+					"firstSingular": "nurimčiau",
+					"secondSingular": "nurimtum, nurimtumei",
+					"thirdSingular": "nurimtų",
+					"firstPlural": "nurimtumėme, nurimtumėm, nurimtume",
+					"secondPlural": "nurimtumėte, nurimtumėt",
+					"thirdPlural": "nurimtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nurimk, nurimki",
+					"secondPlural": "nurimkite, nurimkit",
+					"firstPlural": "nurimkime, nurimkim"
 				}
 			}
 		}

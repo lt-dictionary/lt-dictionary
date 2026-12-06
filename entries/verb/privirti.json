@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "privir̃ti",
 	"plain": "privirti",
+	"stressedForms": [
+		"privir̃ti"
+	],
+	"plainForms": [
+		"privirti",
+		"priverdu",
+		"priviriau",
+		"privirdavau",
+		"privirsiu",
+		"privirčiau",
+		"priverdi",
+		"privirei",
+		"privirdavai",
+		"privirsi",
+		"privirtum",
+		"privirtumei",
+		"priverda",
+		"privirė",
+		"privirdavo",
+		"privirs",
+		"privirtų",
+		"priverdame",
+		"priverdam",
+		"privirėme",
+		"privirėm",
+		"privirdavome",
+		"privirdavom",
+		"privirsime",
+		"privirsim",
+		"privirtumėme",
+		"privirtumėm",
+		"privirtume",
+		"priverdate",
+		"priverdat",
+		"privirėte",
+		"privirėt",
+		"privirdavote",
+		"privirdavot",
+		"privirsite",
+		"privirsit",
+		"privirtumėte",
+		"privirtumėt",
+		"privirk",
+		"privirki",
+		"privirkime",
+		"privirkim",
+		"privirkite",
+		"privirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "privir̃k, privir̃ki",
 					"secondPlural": "privir̃kite, privir̃kit",
 					"firstPlural": "privir̃kime, privir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "priverdu",
+					"secondSingular": "priverdi",
+					"thirdSingular": "priverda",
+					"firstPlural": "priverdame, priverdam",
+					"secondPlural": "priverdate, priverdat",
+					"thirdPlural": "priverda"
+				},
+				"past": {
+					"firstSingular": "priviriau",
+					"secondSingular": "privirei",
+					"thirdSingular": "privirė",
+					"firstPlural": "privirėme, privirėm",
+					"secondPlural": "privirėte, privirėt",
+					"thirdPlural": "privirė"
+				},
+				"pastFrequent": {
+					"firstSingular": "privirdavau",
+					"secondSingular": "privirdavai",
+					"thirdSingular": "privirdavo",
+					"firstPlural": "privirdavome, privirdavom",
+					"secondPlural": "privirdavote, privirdavot",
+					"thirdPlural": "privirdavo"
+				},
+				"future": {
+					"firstSingular": "privirsiu",
+					"secondSingular": "privirsi",
+					"thirdSingular": "privirs",
+					"firstPlural": "privirsime, privirsim",
+					"secondPlural": "privirsite, privirsit",
+					"thirdPlural": "privirs"
+				},
+				"conditional": {
+					"firstSingular": "privirčiau",
+					"secondSingular": "privirtum, privirtumei",
+					"thirdSingular": "privirtų",
+					"firstPlural": "privirtumėme, privirtumėm, privirtume",
+					"secondPlural": "privirtumėte, privirtumėt",
+					"thirdPlural": "privirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "privirk, privirki",
+					"secondPlural": "privirkite, privirkit",
+					"firstPlural": "privirkime, privirkim"
 				}
 			}
 		}

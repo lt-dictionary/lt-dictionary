@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "klausyklà",
 	"plain": "klausykla",
+	"stressedForms": [
+		"klausyklà"
+	],
+	"plainForms": [
+		"klausykla",
+		"klausyklos",
+		"klausyklų",
+		"klausyklai",
+		"klausykloms",
+		"klausyklą",
+		"klausyklas",
+		"klausyklomis",
+		"klausykloje",
+		"klausyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "klausỹklomis",
 					"locative": "klausỹklose",
 					"vocative": "klausỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klausykla",
+					"genitive": "klausyklos",
+					"dative": "klausyklai",
+					"accusative": "klausyklą",
+					"instrumental": "klausykla",
+					"locative": "klausykloje",
+					"vocative": "klausykla"
+				},
+				"plural": {
+					"nominative": "klausyklos",
+					"genitive": "klausyklų",
+					"dative": "klausykloms",
+					"accusative": "klausyklas",
+					"instrumental": "klausyklomis",
+					"locative": "klausyklose",
+					"vocative": "klausyklos"
 				}
 			}
 		}

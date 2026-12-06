@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rumùnas",
 	"plain": "rumunas",
+	"stressedForms": [
+		"rumùnas"
+	],
+	"plainForms": [
+		"rumunas",
+		"rumunai",
+		"rumuno",
+		"rumunų",
+		"rumunui",
+		"rumunams",
+		"rumuną",
+		"rumunus",
+		"rumunu",
+		"rumunais",
+		"rumune",
+		"rumunuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rumùnais",
 					"locative": "rumùnuose",
 					"vocative": "rumùnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rumunas",
+					"genitive": "rumuno",
+					"dative": "rumunui",
+					"accusative": "rumuną",
+					"instrumental": "rumunu",
+					"locative": "rumune",
+					"vocative": "rumune"
+				},
+				"plural": {
+					"nominative": "rumunai",
+					"genitive": "rumunų",
+					"dative": "rumunams",
+					"accusative": "rumunus",
+					"instrumental": "rumunais",
+					"locative": "rumunuose",
+					"vocative": "rumunai"
 				}
 			}
 		}

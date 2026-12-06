@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pìsalas",
 	"plain": "pisalas",
+	"stressedForms": [
+		"pìsalas"
+	],
+	"plainForms": [
+		"pisalas",
+		"pisalai",
+		"pisalo",
+		"pisalų",
+		"pisalui",
+		"pisalams",
+		"pisalą",
+		"pisalus",
+		"pisalu",
+		"pisalais",
+		"pisale",
+		"pisaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pisalaĩs",
 					"locative": "pisaluosè",
 					"vocative": "pisalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pisalas",
+					"genitive": "pisalo",
+					"dative": "pisalui",
+					"accusative": "pisalą",
+					"instrumental": "pisalu",
+					"locative": "pisale",
+					"vocative": "pisale"
+				},
+				"plural": {
+					"nominative": "pisalai",
+					"genitive": "pisalų",
+					"dative": "pisalams",
+					"accusative": "pisalus",
+					"instrumental": "pisalais",
+					"locative": "pisaluose",
+					"vocative": "pisalai"
 				}
 			}
 		}

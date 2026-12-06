@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "kíetas",
 	"plain": "kietas",
+	"stressedForms": [
+		"kíetas"
+	],
+	"plainForms": [
+		"kietas",
+		"kieti",
+		"kieta",
+		"kietos",
+		"kieto",
+		"kietų",
+		"kietam",
+		"kietiems",
+		"kietai",
+		"kietoms",
+		"kietą",
+		"kietus",
+		"kietu",
+		"kietais",
+		"kietomis",
+		"kietame",
+		"kietuose",
+		"kietoje",
+		"kietose",
+		"kietasis",
+		"kietieji",
+		"kietoji",
+		"kietosios",
+		"kietojo",
+		"kietųjų",
+		"kietajam",
+		"kietiesiems",
+		"kietajai",
+		"kietosioms",
+		"kietąjį",
+		"kietuosius",
+		"kietąją",
+		"kietąsias",
+		"kietuoju",
+		"kietaisiais",
+		"kietąja",
+		"kietosiomis",
+		"kietajame",
+		"kietuosiuose",
+		"kietojoje",
+		"kietosiose",
+		"kietesnis",
+		"kietesni",
+		"kietesnė",
+		"kietesnės",
+		"kietesnio",
+		"kietesnių",
+		"kietesniam",
+		"kietesniems",
+		"kietesnei",
+		"kietesnėms",
+		"kietesnį",
+		"kietesnius",
+		"kietesnę",
+		"kietesnes",
+		"kietesniu",
+		"kietesniais",
+		"kietesne",
+		"kietesnėmis",
+		"kietesniame",
+		"kietesniuose",
+		"kietesnėje",
+		"kietesnėse",
+		"kiečiausias",
+		"kiečiausi",
+		"kiečiausia",
+		"kiečiausios",
+		"kiečiausio",
+		"kiečiausių",
+		"kiečiausiam",
+		"kiečiausiems",
+		"kiečiausiai",
+		"kiečiausioms",
+		"kiečiausią",
+		"kiečiausius",
+		"kiečiausiu",
+		"kiečiausiais",
+		"kiečiausiomis",
+		"kiečiausiame",
+		"kiečiausiuose",
+		"kiečiausioje",
+		"kiečiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "kiečiáusiomis",
 					"locative": "kiečiáusiose",
 					"vocative": "kiečiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kietas",
+					"genitive": "kieto",
+					"dative": "kietam",
+					"accusative": "kietą",
+					"instrumental": "kietu",
+					"locative": "kietame",
+					"vocative": "kietas"
+				},
+				"masculine.plural": {
+					"nominative": "kieti",
+					"genitive": "kietų",
+					"dative": "kietiems",
+					"accusative": "kietus",
+					"instrumental": "kietais",
+					"locative": "kietuose",
+					"vocative": "kieti"
+				},
+				"feminine.singular": {
+					"nominative": "kieta",
+					"genitive": "kietos",
+					"dative": "kietai",
+					"accusative": "kietą",
+					"instrumental": "kieta",
+					"locative": "kietoje",
+					"vocative": "kieta"
+				},
+				"feminine.plural": {
+					"nominative": "kietos",
+					"genitive": "kietų",
+					"dative": "kietoms",
+					"accusative": "kietas",
+					"instrumental": "kietomis",
+					"locative": "kietose",
+					"vocative": "kietos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kietasis",
+					"genitive": "kietojo",
+					"dative": "kietajam",
+					"accusative": "kietąjį",
+					"instrumental": "kietuoju",
+					"locative": "kietajame",
+					"vocative": "kietasis"
+				},
+				"masculine.plural": {
+					"nominative": "kietieji",
+					"genitive": "kietųjų",
+					"dative": "kietiesiems",
+					"accusative": "kietuosius",
+					"instrumental": "kietaisiais",
+					"locative": "kietuosiuose",
+					"vocative": "kietieji"
+				},
+				"feminine.singular": {
+					"nominative": "kietoji",
+					"genitive": "kietosios",
+					"dative": "kietajai",
+					"accusative": "kietąją",
+					"instrumental": "kietąja",
+					"locative": "kietojoje",
+					"vocative": "kietoji"
+				},
+				"feminine.plural": {
+					"nominative": "kietosios",
+					"genitive": "kietųjų",
+					"dative": "kietosioms",
+					"accusative": "kietąsias",
+					"instrumental": "kietosiomis",
+					"locative": "kietosiose",
+					"vocative": "kietosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kietesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kietesnis",
+					"genitive": "kietesnio",
+					"dative": "kietesniam",
+					"accusative": "kietesnį",
+					"instrumental": "kietesniu",
+					"locative": "kietesniame",
+					"vocative": "kietesnis"
+				},
+				"masculine.plural": {
+					"nominative": "kietesni",
+					"genitive": "kietesnių",
+					"dative": "kietesniems",
+					"accusative": "kietesnius",
+					"instrumental": "kietesniais",
+					"locative": "kietesniuose",
+					"vocative": "kietesni"
+				},
+				"feminine.singular": {
+					"nominative": "kietesnė",
+					"genitive": "kietesnės",
+					"dative": "kietesnei",
+					"accusative": "kietesnę",
+					"instrumental": "kietesne",
+					"locative": "kietesnėje",
+					"vocative": "kietesnė"
+				},
+				"feminine.plural": {
+					"nominative": "kietesnės",
+					"genitive": "kietesnių",
+					"dative": "kietesnėms",
+					"accusative": "kietesnes",
+					"instrumental": "kietesnėmis",
+					"locative": "kietesnėse",
+					"vocative": "kietesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kiečiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kiečiausias",
+					"genitive": "kiečiausio",
+					"dative": "kiečiausiam",
+					"accusative": "kiečiausią",
+					"instrumental": "kiečiausiu",
+					"locative": "kiečiausiame",
+					"vocative": "kiečiausias"
+				},
+				"masculine.plural": {
+					"nominative": "kiečiausi",
+					"genitive": "kiečiausių",
+					"dative": "kiečiausiems",
+					"accusative": "kiečiausius",
+					"instrumental": "kiečiausiais",
+					"locative": "kiečiausiuose",
+					"vocative": "kiečiausi"
+				},
+				"feminine.singular": {
+					"nominative": "kiečiausia",
+					"genitive": "kiečiausios",
+					"dative": "kiečiausiai",
+					"accusative": "kiečiausią",
+					"instrumental": "kiečiausia",
+					"locative": "kiečiausioje",
+					"vocative": "kiečiausia"
+				},
+				"feminine.plural": {
+					"nominative": "kiečiausios",
+					"genitive": "kiečiausių",
+					"dative": "kiečiausioms",
+					"accusative": "kiečiausias",
+					"instrumental": "kiečiausiomis",
+					"locative": "kiečiausiose",
+					"vocative": "kiečiausios"
 				}
 			}
 		}

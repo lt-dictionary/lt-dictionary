@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bitýnas",
 	"plain": "bitynas",
+	"stressedForms": [
+		"bitýnas"
+	],
+	"plainForms": [
+		"bitynas",
+		"bitynai",
+		"bityno",
+		"bitynų",
+		"bitynui",
+		"bitynams",
+		"bityną",
+		"bitynus",
+		"bitynu",
+		"bitynais",
+		"bityne",
+		"bitynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bitýnais",
 					"locative": "bitýnuose",
 					"vocative": "bitýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bitynas",
+					"genitive": "bityno",
+					"dative": "bitynui",
+					"accusative": "bityną",
+					"instrumental": "bitynu",
+					"locative": "bityne",
+					"vocative": "bityne"
+				},
+				"plural": {
+					"nominative": "bitynai",
+					"genitive": "bitynų",
+					"dative": "bitynams",
+					"accusative": "bitynus",
+					"instrumental": "bitynais",
+					"locative": "bitynuose",
+					"vocative": "bitynai"
 				}
 			}
 		}

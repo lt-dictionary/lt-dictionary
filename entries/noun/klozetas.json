@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "klozètas",
 	"plain": "klozetas",
+	"stressedForms": [
+		"klozètas"
+	],
+	"plainForms": [
+		"klozetas",
+		"klozetai",
+		"klozeto",
+		"klozetų",
+		"klozetui",
+		"klozetams",
+		"klozetą",
+		"klozetus",
+		"klozetu",
+		"klozetais",
+		"klozete",
+		"klozetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "klozètais",
 					"locative": "klozètuose",
 					"vocative": "klozètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klozetas",
+					"genitive": "klozeto",
+					"dative": "klozetui",
+					"accusative": "klozetą",
+					"instrumental": "klozetu",
+					"locative": "klozete",
+					"vocative": "klozete"
+				},
+				"plural": {
+					"nominative": "klozetai",
+					"genitive": "klozetų",
+					"dative": "klozetams",
+					"accusative": "klozetus",
+					"instrumental": "klozetais",
+					"locative": "klozetuose",
+					"vocative": "klozetai"
 				}
 			}
 		}

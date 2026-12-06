@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skaičiuotùvas",
 	"plain": "skaičiuotuvas",
+	"stressedForms": [
+		"skaičiuotùvas"
+	],
+	"plainForms": [
+		"skaičiuotuvas",
+		"skaičiuotuvai",
+		"skaičiuotuvo",
+		"skaičiuotuvų",
+		"skaičiuotuvui",
+		"skaičiuotuvams",
+		"skaičiuotuvą",
+		"skaičiuotuvus",
+		"skaičiuotuvu",
+		"skaičiuotuvais",
+		"skaičiuotuve",
+		"skaičiuotuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "skaičiuotùvais",
 					"locative": "skaičiuotùvuose",
 					"vocative": "skaičiuotùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skaičiuotuvas",
+					"genitive": "skaičiuotuvo",
+					"dative": "skaičiuotuvui",
+					"accusative": "skaičiuotuvą",
+					"instrumental": "skaičiuotuvu",
+					"locative": "skaičiuotuve",
+					"vocative": "skaičiuotuve"
+				},
+				"plural": {
+					"nominative": "skaičiuotuvai",
+					"genitive": "skaičiuotuvų",
+					"dative": "skaičiuotuvams",
+					"accusative": "skaičiuotuvus",
+					"instrumental": "skaičiuotuvais",
+					"locative": "skaičiuotuvuose",
+					"vocative": "skaičiuotuvai"
 				}
 			}
 		}

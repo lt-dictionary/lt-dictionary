@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "abejõnė",
 	"plain": "abejonė",
+	"stressedForms": [
+		"abejõnė"
+	],
+	"plainForms": [
+		"abejonė",
+		"abejonės",
+		"abejonių",
+		"abejonei",
+		"abejonėms",
+		"abejonę",
+		"abejones",
+		"abejone",
+		"abejonėmis",
+		"abejonėje",
+		"abejonėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "abejõnėmis",
 					"locative": "abejõnėse",
 					"vocative": "abejõnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "abejonė",
+					"genitive": "abejonės",
+					"dative": "abejonei",
+					"accusative": "abejonę",
+					"instrumental": "abejone",
+					"locative": "abejonėje",
+					"vocative": "abejone"
+				},
+				"plural": {
+					"nominative": "abejonės",
+					"genitive": "abejonių",
+					"dative": "abejonėms",
+					"accusative": "abejones",
+					"instrumental": "abejonėmis",
+					"locative": "abejonėse",
+					"vocative": "abejonės"
 				}
 			}
 		}

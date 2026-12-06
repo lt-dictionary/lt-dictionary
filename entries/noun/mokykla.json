@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mokyklà",
 	"plain": "mokykla",
+	"stressedForms": [
+		"mokyklà"
+	],
+	"plainForms": [
+		"mokykla",
+		"mokyklos",
+		"mokyklų",
+		"mokyklai",
+		"mokykloms",
+		"mokyklą",
+		"mokyklas",
+		"mokyklomis",
+		"mokykloje",
+		"mokyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mokỹklomis",
 					"locative": "mokỹklose",
 					"vocative": "mokỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mokykla",
+					"genitive": "mokyklos",
+					"dative": "mokyklai",
+					"accusative": "mokyklą",
+					"instrumental": "mokykla",
+					"locative": "mokykloje",
+					"vocative": "mokykla"
+				},
+				"plural": {
+					"nominative": "mokyklos",
+					"genitive": "mokyklų",
+					"dative": "mokykloms",
+					"accusative": "mokyklas",
+					"instrumental": "mokyklomis",
+					"locative": "mokyklose",
+					"vocative": "mokyklos"
 				}
 			}
 		}

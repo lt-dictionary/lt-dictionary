@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rajònas",
 	"plain": "rajonas",
+	"stressedForms": [
+		"rajònas"
+	],
+	"plainForms": [
+		"rajonas",
+		"rajonai",
+		"rajono",
+		"rajonų",
+		"rajonui",
+		"rajonams",
+		"rajoną",
+		"rajonus",
+		"rajonu",
+		"rajonais",
+		"rajone",
+		"rajonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rajònais",
 					"locative": "rajònuose",
 					"vocative": "rajònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rajonas",
+					"genitive": "rajono",
+					"dative": "rajonui",
+					"accusative": "rajoną",
+					"instrumental": "rajonu",
+					"locative": "rajone",
+					"vocative": "rajone"
+				},
+				"plural": {
+					"nominative": "rajonai",
+					"genitive": "rajonų",
+					"dative": "rajonams",
+					"accusative": "rajonus",
+					"instrumental": "rajonais",
+					"locative": "rajonuose",
+					"vocative": "rajonai"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mir̃šti",
 	"plain": "miršti",
+	"stressedForms": [
+		"mir̃šti"
+	],
+	"plainForms": [
+		"miršti",
+		"mirštu",
+		"miršau",
+		"miršdavau",
+		"miršiu",
+		"mirščiau",
+		"miršai",
+		"miršdavai",
+		"mirši",
+		"mirštum",
+		"mirštumei",
+		"miršta",
+		"miršo",
+		"miršdavo",
+		"mirš",
+		"mirštų",
+		"mirštame",
+		"mirštam",
+		"miršome",
+		"miršom",
+		"miršdavome",
+		"miršdavom",
+		"miršime",
+		"miršim",
+		"mirštumėme",
+		"mirštumėm",
+		"mirštume",
+		"mirštate",
+		"mirštat",
+		"miršote",
+		"miršot",
+		"miršdavote",
+		"miršdavot",
+		"miršite",
+		"miršit",
+		"mirštumėte",
+		"mirštumėt",
+		"miršk",
+		"mirški",
+		"mirškime",
+		"mirškim",
+		"mirškite",
+		"mirškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mir̃šk, mir̃ški",
 					"secondPlural": "mir̃škite, mir̃škit",
 					"firstPlural": "mir̃škime, mir̃škim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mirštu",
+					"secondSingular": "miršti",
+					"thirdSingular": "miršta",
+					"firstPlural": "mirštame, mirštam",
+					"secondPlural": "mirštate, mirštat",
+					"thirdPlural": "miršta"
+				},
+				"past": {
+					"firstSingular": "miršau",
+					"secondSingular": "miršai",
+					"thirdSingular": "miršo",
+					"firstPlural": "miršome, miršom",
+					"secondPlural": "miršote, miršot",
+					"thirdPlural": "miršo"
+				},
+				"pastFrequent": {
+					"firstSingular": "miršdavau",
+					"secondSingular": "miršdavai",
+					"thirdSingular": "miršdavo",
+					"firstPlural": "miršdavome, miršdavom",
+					"secondPlural": "miršdavote, miršdavot",
+					"thirdPlural": "miršdavo"
+				},
+				"future": {
+					"firstSingular": "miršiu",
+					"secondSingular": "mirši",
+					"thirdSingular": "mirš",
+					"firstPlural": "miršime, miršim",
+					"secondPlural": "miršite, miršit",
+					"thirdPlural": "mirš"
+				},
+				"conditional": {
+					"firstSingular": "mirščiau",
+					"secondSingular": "mirštum, mirštumei",
+					"thirdSingular": "mirštų",
+					"firstPlural": "mirštumėme, mirštumėm, mirštume",
+					"secondPlural": "mirštumėte, mirštumėt",
+					"thirdPlural": "mirštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "miršk, mirški",
+					"secondPlural": "mirškite, mirškit",
+					"firstPlural": "mirškime, mirškim"
 				}
 			}
 		}

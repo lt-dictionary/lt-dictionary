@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dangà",
 	"plain": "danga",
+	"stressedForms": [
+		"dangà"
+	],
+	"plainForms": [
+		"danga",
+		"dangos",
+		"dangų",
+		"dangai",
+		"dangoms",
+		"dangą",
+		"dangas",
+		"dangomis",
+		"dangoje",
+		"dangose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dangomìs",
 					"locative": "dangosè",
 					"vocative": "dañgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "danga",
+					"genitive": "dangos",
+					"dative": "dangai",
+					"accusative": "dangą",
+					"instrumental": "danga",
+					"locative": "dangoje",
+					"vocative": "danga"
+				},
+				"plural": {
+					"nominative": "dangos",
+					"genitive": "dangų",
+					"dative": "dangoms",
+					"accusative": "dangas",
+					"instrumental": "dangomis",
+					"locative": "dangose",
+					"vocative": "dangos"
 				}
 			}
 		}

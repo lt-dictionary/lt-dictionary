@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ankstùs",
 	"plain": "ankstus",
+	"stressedForms": [
+		"ankstùs"
+	],
+	"plainForms": [
+		"ankstus",
+		"ankstūs",
+		"anksti",
+		"anksčios",
+		"ankstaus",
+		"anksčių",
+		"anksčiam",
+		"ankstiems",
+		"anksčiai",
+		"anksčioms",
+		"ankstų",
+		"anksčius",
+		"anksčią",
+		"anksčias",
+		"anksčiu",
+		"anksčiais",
+		"anksčia",
+		"anksčiomis",
+		"anksčiame",
+		"anksčiuose",
+		"anksčioje",
+		"anksčiose",
+		"ankstusis",
+		"ankstieji",
+		"anksčioji",
+		"anksčiosios",
+		"anksčiojo",
+		"anksčiųjų",
+		"anksčiajam",
+		"ankstiesiems",
+		"anksčiajai",
+		"anksčiosioms",
+		"ankstųjį",
+		"anksčiuosius",
+		"anksčiąją",
+		"anksčiąsias",
+		"anksčiuoju",
+		"anksčiaisiais",
+		"anksčiąja",
+		"anksčiosiomis",
+		"anksčiajame",
+		"anksčiuosiuose",
+		"anksčiojoje",
+		"anksčiosiose",
+		"ankstesnis",
+		"ankstesni",
+		"ankstesnė",
+		"ankstesnės",
+		"ankstesnio",
+		"ankstesnių",
+		"ankstesniam",
+		"ankstesniems",
+		"ankstesnei",
+		"ankstesnėms",
+		"ankstesnį",
+		"ankstesnius",
+		"ankstesnę",
+		"ankstesnes",
+		"ankstesniu",
+		"ankstesniais",
+		"ankstesne",
+		"ankstesnėmis",
+		"ankstesniame",
+		"ankstesniuose",
+		"ankstesnėje",
+		"ankstesnėse",
+		"anksčiausias",
+		"anksčiausi",
+		"anksčiausia",
+		"anksčiausios",
+		"anksčiausio",
+		"anksčiausių",
+		"anksčiausiam",
+		"anksčiausiems",
+		"anksčiausiai",
+		"anksčiausioms",
+		"anksčiausią",
+		"anksčiausius",
+		"anksčiausiu",
+		"anksčiausiais",
+		"anksčiausiomis",
+		"anksčiausiame",
+		"anksčiausiuose",
+		"anksčiausioje",
+		"anksčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "anksčiáusiomis",
 					"locative": "anksčiáusiose",
 					"vocative": "anksčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ankstus",
+					"genitive": "ankstaus",
+					"dative": "anksčiam",
+					"accusative": "ankstų",
+					"instrumental": "anksčiu",
+					"locative": "anksčiame",
+					"vocative": "ankstus"
+				},
+				"masculine.plural": {
+					"nominative": "ankstūs",
+					"genitive": "anksčių",
+					"dative": "ankstiems",
+					"accusative": "anksčius",
+					"instrumental": "anksčiais",
+					"locative": "anksčiuose",
+					"vocative": "ankstūs"
+				},
+				"feminine.singular": {
+					"nominative": "anksti",
+					"genitive": "anksčios",
+					"dative": "anksčiai",
+					"accusative": "anksčią",
+					"instrumental": "anksčia",
+					"locative": "anksčioje",
+					"vocative": "anksti"
+				},
+				"feminine.plural": {
+					"nominative": "anksčios",
+					"genitive": "anksčių",
+					"dative": "anksčioms",
+					"accusative": "anksčias",
+					"instrumental": "anksčiomis",
+					"locative": "anksčiose",
+					"vocative": "anksčios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ankstusis",
+					"genitive": "anksčiojo",
+					"dative": "anksčiajam",
+					"accusative": "ankstųjį",
+					"instrumental": "anksčiuoju",
+					"locative": "anksčiajame",
+					"vocative": "ankstusis"
+				},
+				"masculine.plural": {
+					"nominative": "ankstieji",
+					"genitive": "anksčiųjų",
+					"dative": "ankstiesiems",
+					"accusative": "anksčiuosius",
+					"instrumental": "anksčiaisiais",
+					"locative": "anksčiuosiuose",
+					"vocative": "ankstieji"
+				},
+				"feminine.singular": {
+					"nominative": "anksčioji",
+					"genitive": "anksčiosios",
+					"dative": "anksčiajai",
+					"accusative": "anksčiąją",
+					"instrumental": "anksčiąja",
+					"locative": "anksčiojoje",
+					"vocative": "anksčioji"
+				},
+				"feminine.plural": {
+					"nominative": "anksčiosios",
+					"genitive": "anksčiųjų",
+					"dative": "anksčiosioms",
+					"accusative": "anksčiąsias",
+					"instrumental": "anksčiosiomis",
+					"locative": "anksčiosiose",
+					"vocative": "anksčiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ankstesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ankstesnis",
+					"genitive": "ankstesnio",
+					"dative": "ankstesniam",
+					"accusative": "ankstesnį",
+					"instrumental": "ankstesniu",
+					"locative": "ankstesniame",
+					"vocative": "ankstesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ankstesni",
+					"genitive": "ankstesnių",
+					"dative": "ankstesniems",
+					"accusative": "ankstesnius",
+					"instrumental": "ankstesniais",
+					"locative": "ankstesniuose",
+					"vocative": "ankstesni"
+				},
+				"feminine.singular": {
+					"nominative": "ankstesnė",
+					"genitive": "ankstesnės",
+					"dative": "ankstesnei",
+					"accusative": "ankstesnę",
+					"instrumental": "ankstesne",
+					"locative": "ankstesnėje",
+					"vocative": "ankstesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ankstesnės",
+					"genitive": "ankstesnių",
+					"dative": "ankstesnėms",
+					"accusative": "ankstesnes",
+					"instrumental": "ankstesnėmis",
+					"locative": "ankstesnėse",
+					"vocative": "ankstesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "anksčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "anksčiausias",
+					"genitive": "anksčiausio",
+					"dative": "anksčiausiam",
+					"accusative": "anksčiausią",
+					"instrumental": "anksčiausiu",
+					"locative": "anksčiausiame",
+					"vocative": "anksčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "anksčiausi",
+					"genitive": "anksčiausių",
+					"dative": "anksčiausiems",
+					"accusative": "anksčiausius",
+					"instrumental": "anksčiausiais",
+					"locative": "anksčiausiuose",
+					"vocative": "anksčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "anksčiausia",
+					"genitive": "anksčiausios",
+					"dative": "anksčiausiai",
+					"accusative": "anksčiausią",
+					"instrumental": "anksčiausia",
+					"locative": "anksčiausioje",
+					"vocative": "anksčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "anksčiausios",
+					"genitive": "anksčiausių",
+					"dative": "anksčiausioms",
+					"accusative": "anksčiausias",
+					"instrumental": "anksčiausiomis",
+					"locative": "anksčiausiose",
+					"vocative": "anksčiausios"
 				}
 			}
 		}

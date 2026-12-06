@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "lydė́ti",
 	"plain": "lydėti",
+	"stressedForms": [
+		"lydė́ti"
+	],
+	"plainForms": [
+		"lydėti",
+		"lydžiu",
+		"lydėjau",
+		"lydėdavau",
+		"lydėsiu",
+		"lydėčiau",
+		"lydi",
+		"lydėjai",
+		"lydėdavai",
+		"lydėsi",
+		"lydėtum",
+		"lydėtumei",
+		"lydėjo",
+		"lydėdavo",
+		"lydės",
+		"lydėtų",
+		"lydime",
+		"lydim",
+		"lydėjome",
+		"lydėjom",
+		"lydėdavome",
+		"lydėdavom",
+		"lydėsime",
+		"lydėsim",
+		"lydėtumėme",
+		"lydėtumėm",
+		"lydėtume",
+		"lydite",
+		"lydit",
+		"lydėjote",
+		"lydėjot",
+		"lydėdavote",
+		"lydėdavot",
+		"lydėsite",
+		"lydėsit",
+		"lydėtumėte",
+		"lydėtumėt",
+		"lydėk",
+		"lydėki",
+		"lydėkime",
+		"lydėkim",
+		"lydėkite",
+		"lydėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "lydė́k, lydė́ki",
 					"secondPlural": "lydė́kite, lydė́kit",
 					"firstPlural": "lydė́kime, lydė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lydžiu",
+					"secondSingular": "lydi",
+					"thirdSingular": "lydi",
+					"firstPlural": "lydime, lydim",
+					"secondPlural": "lydite, lydit",
+					"thirdPlural": "lydi"
+				},
+				"past": {
+					"firstSingular": "lydėjau",
+					"secondSingular": "lydėjai",
+					"thirdSingular": "lydėjo",
+					"firstPlural": "lydėjome, lydėjom",
+					"secondPlural": "lydėjote, lydėjot",
+					"thirdPlural": "lydėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lydėdavau",
+					"secondSingular": "lydėdavai",
+					"thirdSingular": "lydėdavo",
+					"firstPlural": "lydėdavome, lydėdavom",
+					"secondPlural": "lydėdavote, lydėdavot",
+					"thirdPlural": "lydėdavo"
+				},
+				"future": {
+					"firstSingular": "lydėsiu",
+					"secondSingular": "lydėsi",
+					"thirdSingular": "lydės",
+					"firstPlural": "lydėsime, lydėsim",
+					"secondPlural": "lydėsite, lydėsit",
+					"thirdPlural": "lydės"
+				},
+				"conditional": {
+					"firstSingular": "lydėčiau",
+					"secondSingular": "lydėtum, lydėtumei",
+					"thirdSingular": "lydėtų",
+					"firstPlural": "lydėtumėme, lydėtumėm, lydėtume",
+					"secondPlural": "lydėtumėte, lydėtumėt",
+					"thirdPlural": "lydėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lydėk, lydėki",
+					"secondPlural": "lydėkite, lydėkit",
+					"firstPlural": "lydėkime, lydėkim"
 				}
 			}
 		}

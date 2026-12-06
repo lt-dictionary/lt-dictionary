@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "salamañdra",
 	"plain": "salamandra",
+	"stressedForms": [
+		"salamañdra"
+	],
+	"plainForms": [
+		"salamandra",
+		"salamandros",
+		"salamandrų",
+		"salamandrai",
+		"salamandroms",
+		"salamandrą",
+		"salamandras",
+		"salamandromis",
+		"salamandroje",
+		"salamandrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "salamañdromis",
 					"locative": "salamañdrose",
 					"vocative": "salamañdros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "salamandra",
+					"genitive": "salamandros",
+					"dative": "salamandrai",
+					"accusative": "salamandrą",
+					"instrumental": "salamandra",
+					"locative": "salamandroje",
+					"vocative": "salamandra"
+				},
+				"plural": {
+					"nominative": "salamandros",
+					"genitive": "salamandrų",
+					"dative": "salamandroms",
+					"accusative": "salamandras",
+					"instrumental": "salamandromis",
+					"locative": "salamandrose",
+					"vocative": "salamandros"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "autonòmija",
 	"plain": "autonomija",
+	"stressedForms": [
+		"autonòmija"
+	],
+	"plainForms": [
+		"autonomija",
+		"autonomijos",
+		"autonomijų",
+		"autonomijai",
+		"autonomijoms",
+		"autonomiją",
+		"autonomijas",
+		"autonomijomis",
+		"autonomijoje",
+		"autonomijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "autonòmijomis",
 					"locative": "autonòmijose",
 					"vocative": "autonòmijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "autonomija",
+					"genitive": "autonomijos",
+					"dative": "autonomijai",
+					"accusative": "autonomiją",
+					"instrumental": "autonomija",
+					"locative": "autonomijoje",
+					"vocative": "autonomija"
+				},
+				"plural": {
+					"nominative": "autonomijos",
+					"genitive": "autonomijų",
+					"dative": "autonomijoms",
+					"accusative": "autonomijas",
+					"instrumental": "autonomijomis",
+					"locative": "autonomijose",
+					"vocative": "autonomijos"
 				}
 			}
 		}

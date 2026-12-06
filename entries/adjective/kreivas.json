@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "kreĩvas",
 	"plain": "kreivas",
+	"stressedForms": [
+		"kreĩvas"
+	],
+	"plainForms": [
+		"kreivas",
+		"kreivi",
+		"kreiva",
+		"kreivos",
+		"kreivo",
+		"kreivų",
+		"kreivam",
+		"kreiviems",
+		"kreivai",
+		"kreivoms",
+		"kreivą",
+		"kreivus",
+		"kreivu",
+		"kreivais",
+		"kreivomis",
+		"kreivame",
+		"kreivuose",
+		"kreivoje",
+		"kreivose",
+		"kreivasis",
+		"kreivieji",
+		"kreivoji",
+		"kreivosios",
+		"kreivojo",
+		"kreivųjų",
+		"kreivajam",
+		"kreiviesiems",
+		"kreivajai",
+		"kreivosioms",
+		"kreivąjį",
+		"kreivuosius",
+		"kreivąją",
+		"kreivąsias",
+		"kreivuoju",
+		"kreivaisiais",
+		"kreivąja",
+		"kreivosiomis",
+		"kreivajame",
+		"kreivuosiuose",
+		"kreivojoje",
+		"kreivosiose",
+		"kreivesnis",
+		"kreivesni",
+		"kreivesnė",
+		"kreivesnės",
+		"kreivesnio",
+		"kreivesnių",
+		"kreivesniam",
+		"kreivesniems",
+		"kreivesnei",
+		"kreivesnėms",
+		"kreivesnį",
+		"kreivesnius",
+		"kreivesnę",
+		"kreivesnes",
+		"kreivesniu",
+		"kreivesniais",
+		"kreivesne",
+		"kreivesnėmis",
+		"kreivesniame",
+		"kreivesniuose",
+		"kreivesnėje",
+		"kreivesnėse",
+		"kreiviausias",
+		"kreiviausi",
+		"kreiviausia",
+		"kreiviausios",
+		"kreiviausio",
+		"kreiviausių",
+		"kreiviausiam",
+		"kreiviausiems",
+		"kreiviausiai",
+		"kreiviausioms",
+		"kreiviausią",
+		"kreiviausius",
+		"kreiviausiu",
+		"kreiviausiais",
+		"kreiviausiomis",
+		"kreiviausiame",
+		"kreiviausiuose",
+		"kreiviausioje",
+		"kreiviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "kreiviáusiomis",
 					"locative": "kreiviáusiose",
 					"vocative": "kreiviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kreivas",
+					"genitive": "kreivo",
+					"dative": "kreivam",
+					"accusative": "kreivą",
+					"instrumental": "kreivu",
+					"locative": "kreivame",
+					"vocative": "kreivas"
+				},
+				"masculine.plural": {
+					"nominative": "kreivi",
+					"genitive": "kreivų",
+					"dative": "kreiviems",
+					"accusative": "kreivus",
+					"instrumental": "kreivais",
+					"locative": "kreivuose",
+					"vocative": "kreivi"
+				},
+				"feminine.singular": {
+					"nominative": "kreiva",
+					"genitive": "kreivos",
+					"dative": "kreivai",
+					"accusative": "kreivą",
+					"instrumental": "kreiva",
+					"locative": "kreivoje",
+					"vocative": "kreiva"
+				},
+				"feminine.plural": {
+					"nominative": "kreivos",
+					"genitive": "kreivų",
+					"dative": "kreivoms",
+					"accusative": "kreivas",
+					"instrumental": "kreivomis",
+					"locative": "kreivose",
+					"vocative": "kreivos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kreivasis",
+					"genitive": "kreivojo",
+					"dative": "kreivajam",
+					"accusative": "kreivąjį",
+					"instrumental": "kreivuoju",
+					"locative": "kreivajame",
+					"vocative": "kreivasis"
+				},
+				"masculine.plural": {
+					"nominative": "kreivieji",
+					"genitive": "kreivųjų",
+					"dative": "kreiviesiems",
+					"accusative": "kreivuosius",
+					"instrumental": "kreivaisiais",
+					"locative": "kreivuosiuose",
+					"vocative": "kreivieji"
+				},
+				"feminine.singular": {
+					"nominative": "kreivoji",
+					"genitive": "kreivosios",
+					"dative": "kreivajai",
+					"accusative": "kreivąją",
+					"instrumental": "kreivąja",
+					"locative": "kreivojoje",
+					"vocative": "kreivoji"
+				},
+				"feminine.plural": {
+					"nominative": "kreivosios",
+					"genitive": "kreivųjų",
+					"dative": "kreivosioms",
+					"accusative": "kreivąsias",
+					"instrumental": "kreivosiomis",
+					"locative": "kreivosiose",
+					"vocative": "kreivosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "kreivesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kreivesnis",
+					"genitive": "kreivesnio",
+					"dative": "kreivesniam",
+					"accusative": "kreivesnį",
+					"instrumental": "kreivesniu",
+					"locative": "kreivesniame",
+					"vocative": "kreivesnis"
+				},
+				"masculine.plural": {
+					"nominative": "kreivesni",
+					"genitive": "kreivesnių",
+					"dative": "kreivesniems",
+					"accusative": "kreivesnius",
+					"instrumental": "kreivesniais",
+					"locative": "kreivesniuose",
+					"vocative": "kreivesni"
+				},
+				"feminine.singular": {
+					"nominative": "kreivesnė",
+					"genitive": "kreivesnės",
+					"dative": "kreivesnei",
+					"accusative": "kreivesnę",
+					"instrumental": "kreivesne",
+					"locative": "kreivesnėje",
+					"vocative": "kreivesnė"
+				},
+				"feminine.plural": {
+					"nominative": "kreivesnės",
+					"genitive": "kreivesnių",
+					"dative": "kreivesnėms",
+					"accusative": "kreivesnes",
+					"instrumental": "kreivesnėmis",
+					"locative": "kreivesnėse",
+					"vocative": "kreivesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kreiviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kreiviausias",
+					"genitive": "kreiviausio",
+					"dative": "kreiviausiam",
+					"accusative": "kreiviausią",
+					"instrumental": "kreiviausiu",
+					"locative": "kreiviausiame",
+					"vocative": "kreiviausias"
+				},
+				"masculine.plural": {
+					"nominative": "kreiviausi",
+					"genitive": "kreiviausių",
+					"dative": "kreiviausiems",
+					"accusative": "kreiviausius",
+					"instrumental": "kreiviausiais",
+					"locative": "kreiviausiuose",
+					"vocative": "kreiviausi"
+				},
+				"feminine.singular": {
+					"nominative": "kreiviausia",
+					"genitive": "kreiviausios",
+					"dative": "kreiviausiai",
+					"accusative": "kreiviausią",
+					"instrumental": "kreiviausia",
+					"locative": "kreiviausioje",
+					"vocative": "kreiviausia"
+				},
+				"feminine.plural": {
+					"nominative": "kreiviausios",
+					"genitive": "kreiviausių",
+					"dative": "kreiviausioms",
+					"accusative": "kreiviausias",
+					"instrumental": "kreiviausiomis",
+					"locative": "kreiviausiose",
+					"vocative": "kreiviausios"
 				}
 			}
 		}

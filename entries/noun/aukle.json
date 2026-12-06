@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "áuklė",
 	"plain": "auklė",
+	"stressedForms": [
+		"áuklė"
+	],
+	"plainForms": [
+		"auklė",
+		"auklės",
+		"auklių",
+		"auklei",
+		"auklėms",
+		"auklę",
+		"aukles",
+		"aukle",
+		"auklėmis",
+		"auklėje",
+		"auklėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "áuklėmis",
 					"locative": "áuklėse",
 					"vocative": "áuklės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "auklė",
+					"genitive": "auklės",
+					"dative": "auklei",
+					"accusative": "auklę",
+					"instrumental": "aukle",
+					"locative": "auklėje",
+					"vocative": "aukle"
+				},
+				"plural": {
+					"nominative": "auklės",
+					"genitive": "auklių",
+					"dative": "auklėms",
+					"accusative": "aukles",
+					"instrumental": "auklėmis",
+					"locative": "auklėse",
+					"vocative": "auklės"
 				}
 			}
 		}

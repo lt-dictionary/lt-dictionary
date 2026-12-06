@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mel̃sti",
 	"plain": "melsti",
+	"stressedForms": [
+		"mel̃sti"
+	],
+	"plainForms": [
+		"melsti",
+		"meldžiu",
+		"meldžiau",
+		"melsdavau",
+		"melsiu",
+		"melsčiau",
+		"meldi",
+		"meldei",
+		"melsdavai",
+		"melsi",
+		"melstum",
+		"melstumei",
+		"meldžia",
+		"meldė",
+		"melsdavo",
+		"mels",
+		"melstų",
+		"meldžiame",
+		"meldžiam",
+		"meldėme",
+		"meldėm",
+		"melsdavome",
+		"melsdavom",
+		"melsime",
+		"melsim",
+		"melstumėme",
+		"melstumėm",
+		"melstume",
+		"meldžiate",
+		"meldžiat",
+		"meldėte",
+		"meldėt",
+		"melsdavote",
+		"melsdavot",
+		"melsite",
+		"melsit",
+		"melstumėte",
+		"melstumėt",
+		"melsk",
+		"melski",
+		"melskime",
+		"melskim",
+		"melskite",
+		"melskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mel̃sk, mel̃ski",
 					"secondPlural": "mel̃skite, mel̃skit",
 					"firstPlural": "mel̃skime, mel̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "meldžiu",
+					"secondSingular": "meldi",
+					"thirdSingular": "meldžia",
+					"firstPlural": "meldžiame, meldžiam",
+					"secondPlural": "meldžiate, meldžiat",
+					"thirdPlural": "meldžia"
+				},
+				"past": {
+					"firstSingular": "meldžiau",
+					"secondSingular": "meldei",
+					"thirdSingular": "meldė",
+					"firstPlural": "meldėme, meldėm",
+					"secondPlural": "meldėte, meldėt",
+					"thirdPlural": "meldė"
+				},
+				"pastFrequent": {
+					"firstSingular": "melsdavau",
+					"secondSingular": "melsdavai",
+					"thirdSingular": "melsdavo",
+					"firstPlural": "melsdavome, melsdavom",
+					"secondPlural": "melsdavote, melsdavot",
+					"thirdPlural": "melsdavo"
+				},
+				"future": {
+					"firstSingular": "melsiu",
+					"secondSingular": "melsi",
+					"thirdSingular": "mels",
+					"firstPlural": "melsime, melsim",
+					"secondPlural": "melsite, melsit",
+					"thirdPlural": "mels"
+				},
+				"conditional": {
+					"firstSingular": "melsčiau",
+					"secondSingular": "melstum, melstumei",
+					"thirdSingular": "melstų",
+					"firstPlural": "melstumėme, melstumėm, melstume",
+					"secondPlural": "melstumėte, melstumėt",
+					"thirdPlural": "melstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "melsk, melski",
+					"secondPlural": "melskite, melskit",
+					"firstPlural": "melskime, melskim"
 				}
 			}
 		}

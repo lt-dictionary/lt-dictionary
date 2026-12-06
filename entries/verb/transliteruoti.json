@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "transliterúoti",
 	"plain": "transliteruoti",
+	"stressedForms": [
+		"transliterúoti"
+	],
+	"plainForms": [
+		"transliteruoti",
+		"transliteruoju",
+		"transliteravau",
+		"transliteruodavau",
+		"transliteruosiu",
+		"transliteruočiau",
+		"transliteruoji",
+		"transliteravai",
+		"transliteruodavai",
+		"transliteruosi",
+		"transliteruotum",
+		"transliteruotumei",
+		"transliteruoja",
+		"transliteravo",
+		"transliteruodavo",
+		"transliteruos",
+		"transliteruotų",
+		"transliteruojame",
+		"transliteruojam",
+		"transliteravome",
+		"transliteravom",
+		"transliteruodavome",
+		"transliteruodavom",
+		"transliteruosime",
+		"transliteruosim",
+		"transliteruotumėme",
+		"transliteruotumėm",
+		"transliteruotume",
+		"transliteruojate",
+		"transliteruojat",
+		"transliteravote",
+		"transliteravot",
+		"transliteruodavote",
+		"transliteruodavot",
+		"transliteruosite",
+		"transliteruosit",
+		"transliteruotumėte",
+		"transliteruotumėt",
+		"transliteruok",
+		"transliteruoki",
+		"transliteruokime",
+		"transliteruokim",
+		"transliteruokite",
+		"transliteruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "transliterúok, transliterúoki",
 					"secondPlural": "transliterúokite, transliterúokit",
 					"firstPlural": "transliterúokime, transliterúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "transliteruoju",
+					"secondSingular": "transliteruoji",
+					"thirdSingular": "transliteruoja",
+					"firstPlural": "transliteruojame, transliteruojam",
+					"secondPlural": "transliteruojate, transliteruojat",
+					"thirdPlural": "transliteruoja"
+				},
+				"past": {
+					"firstSingular": "transliteravau",
+					"secondSingular": "transliteravai",
+					"thirdSingular": "transliteravo",
+					"firstPlural": "transliteravome, transliteravom",
+					"secondPlural": "transliteravote, transliteravot",
+					"thirdPlural": "transliteravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "transliteruodavau",
+					"secondSingular": "transliteruodavai",
+					"thirdSingular": "transliteruodavo",
+					"firstPlural": "transliteruodavome, transliteruodavom",
+					"secondPlural": "transliteruodavote, transliteruodavot",
+					"thirdPlural": "transliteruodavo"
+				},
+				"future": {
+					"firstSingular": "transliteruosiu",
+					"secondSingular": "transliteruosi",
+					"thirdSingular": "transliteruos",
+					"firstPlural": "transliteruosime, transliteruosim",
+					"secondPlural": "transliteruosite, transliteruosit",
+					"thirdPlural": "transliteruos"
+				},
+				"conditional": {
+					"firstSingular": "transliteruočiau",
+					"secondSingular": "transliteruotum, transliteruotumei",
+					"thirdSingular": "transliteruotų",
+					"firstPlural": "transliteruotumėme, transliteruotumėm, transliteruotume",
+					"secondPlural": "transliteruotumėte, transliteruotumėt",
+					"thirdPlural": "transliteruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "transliteruok, transliteruoki",
+					"secondPlural": "transliteruokite, transliteruokit",
+					"firstPlural": "transliteruokime, transliteruokim"
 				}
 			}
 		}

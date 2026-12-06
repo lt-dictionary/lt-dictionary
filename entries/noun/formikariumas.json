@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "formikãriumas",
 	"plain": "formikariumas",
+	"stressedForms": [
+		"formikãriumas"
+	],
+	"plainForms": [
+		"formikariumas",
+		"formikariumai",
+		"formikariumo",
+		"formikariumų",
+		"formikariumui",
+		"formikariumams",
+		"formikariumą",
+		"formikariumus",
+		"formikariumu",
+		"formikariumais",
+		"formikariume",
+		"formikariumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "formikãriumais",
 					"locative": "formikãriumuose",
 					"vocative": "formikãriumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "formikariumas",
+					"genitive": "formikariumo",
+					"dative": "formikariumui",
+					"accusative": "formikariumą",
+					"instrumental": "formikariumu",
+					"locative": "formikariume",
+					"vocative": "formikariume"
+				},
+				"plural": {
+					"nominative": "formikariumai",
+					"genitive": "formikariumų",
+					"dative": "formikariumams",
+					"accusative": "formikariumus",
+					"instrumental": "formikariumais",
+					"locative": "formikariumuose",
+					"vocative": "formikariumai"
 				}
 			}
 		}

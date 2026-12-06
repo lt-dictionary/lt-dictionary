@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "prẽkė",
 	"plain": "prekė",
+	"stressedForms": [
+		"prẽkė"
+	],
+	"plainForms": [
+		"prekė",
+		"prekės",
+		"prekių",
+		"prekei",
+		"prekėms",
+		"prekę",
+		"prekes",
+		"preke",
+		"prekėmis",
+		"prekėje",
+		"prekėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "prẽkėmis",
 					"locative": "prẽkėse",
 					"vocative": "prẽkės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prekė",
+					"genitive": "prekės",
+					"dative": "prekei",
+					"accusative": "prekę",
+					"instrumental": "preke",
+					"locative": "prekėje",
+					"vocative": "preke"
+				},
+				"plural": {
+					"nominative": "prekės",
+					"genitive": "prekių",
+					"dative": "prekėms",
+					"accusative": "prekes",
+					"instrumental": "prekėmis",
+					"locative": "prekėse",
+					"vocative": "prekės"
 				}
 			}
 		}

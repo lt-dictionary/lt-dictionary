@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kudakúoti",
 	"plain": "kudakuoti",
+	"stressedForms": [
+		"kudakúoti"
+	],
+	"plainForms": [
+		"kudakuoti",
+		"kudakuoju",
+		"kudakavau",
+		"kudakuodavau",
+		"kudakuosiu",
+		"kudakuočiau",
+		"kudakuoji",
+		"kudakavai",
+		"kudakuodavai",
+		"kudakuosi",
+		"kudakuotum",
+		"kudakuotumei",
+		"kudakuoja",
+		"kudakavo",
+		"kudakuodavo",
+		"kudakuos",
+		"kudakuotų",
+		"kudakuojame",
+		"kudakuojam",
+		"kudakavome",
+		"kudakavom",
+		"kudakuodavome",
+		"kudakuodavom",
+		"kudakuosime",
+		"kudakuosim",
+		"kudakuotumėme",
+		"kudakuotumėm",
+		"kudakuotume",
+		"kudakuojate",
+		"kudakuojat",
+		"kudakavote",
+		"kudakavot",
+		"kudakuodavote",
+		"kudakuodavot",
+		"kudakuosite",
+		"kudakuosit",
+		"kudakuotumėte",
+		"kudakuotumėt",
+		"kudakuok",
+		"kudakuoki",
+		"kudakuokime",
+		"kudakuokim",
+		"kudakuokite",
+		"kudakuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kudakúok, kudakúoki",
 					"secondPlural": "kudakúokite, kudakúokit",
 					"firstPlural": "kudakúokime, kudakúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kudakuoju",
+					"secondSingular": "kudakuoji",
+					"thirdSingular": "kudakuoja",
+					"firstPlural": "kudakuojame, kudakuojam",
+					"secondPlural": "kudakuojate, kudakuojat",
+					"thirdPlural": "kudakuoja"
+				},
+				"past": {
+					"firstSingular": "kudakavau",
+					"secondSingular": "kudakavai",
+					"thirdSingular": "kudakavo",
+					"firstPlural": "kudakavome, kudakavom",
+					"secondPlural": "kudakavote, kudakavot",
+					"thirdPlural": "kudakavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kudakuodavau",
+					"secondSingular": "kudakuodavai",
+					"thirdSingular": "kudakuodavo",
+					"firstPlural": "kudakuodavome, kudakuodavom",
+					"secondPlural": "kudakuodavote, kudakuodavot",
+					"thirdPlural": "kudakuodavo"
+				},
+				"future": {
+					"firstSingular": "kudakuosiu",
+					"secondSingular": "kudakuosi",
+					"thirdSingular": "kudakuos",
+					"firstPlural": "kudakuosime, kudakuosim",
+					"secondPlural": "kudakuosite, kudakuosit",
+					"thirdPlural": "kudakuos"
+				},
+				"conditional": {
+					"firstSingular": "kudakuočiau",
+					"secondSingular": "kudakuotum, kudakuotumei",
+					"thirdSingular": "kudakuotų",
+					"firstPlural": "kudakuotumėme, kudakuotumėm, kudakuotume",
+					"secondPlural": "kudakuotumėte, kudakuotumėt",
+					"thirdPlural": "kudakuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kudakuok, kudakuoki",
+					"secondPlural": "kudakuokite, kudakuokit",
+					"firstPlural": "kudakuokime, kudakuokim"
 				}
 			}
 		}

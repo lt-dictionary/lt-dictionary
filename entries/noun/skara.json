@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "skarà",
 	"plain": "skara",
+	"stressedForms": [
+		"skarà"
+	],
+	"plainForms": [
+		"skara",
+		"skaros",
+		"skarų",
+		"skarai",
+		"skaroms",
+		"skarą",
+		"skaras",
+		"skaromis",
+		"skaroje",
+		"skarose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "skãromis",
 					"locative": "skãrose",
 					"vocative": "skãros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skara",
+					"genitive": "skaros",
+					"dative": "skarai",
+					"accusative": "skarą",
+					"instrumental": "skara",
+					"locative": "skaroje",
+					"vocative": "skara"
+				},
+				"plural": {
+					"nominative": "skaros",
+					"genitive": "skarų",
+					"dative": "skaroms",
+					"accusative": "skaras",
+					"instrumental": "skaromis",
+					"locative": "skarose",
+					"vocative": "skaros"
 				}
 			}
 		}

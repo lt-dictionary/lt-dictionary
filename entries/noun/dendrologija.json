@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dendrològija",
 	"plain": "dendrologija",
+	"stressedForms": [
+		"dendrològija"
+	],
+	"plainForms": [
+		"dendrologija",
+		"dendrologijos",
+		"dendrologijų",
+		"dendrologijai",
+		"dendrologijoms",
+		"dendrologiją",
+		"dendrologijas",
+		"dendrologijomis",
+		"dendrologijoje",
+		"dendrologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dendrològijomis",
 					"locative": "dendrològijose",
 					"vocative": "dendrològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dendrologija",
+					"genitive": "dendrologijos",
+					"dative": "dendrologijai",
+					"accusative": "dendrologiją",
+					"instrumental": "dendrologija",
+					"locative": "dendrologijoje",
+					"vocative": "dendrologija"
+				},
+				"plural": {
+					"nominative": "dendrologijos",
+					"genitive": "dendrologijų",
+					"dative": "dendrologijoms",
+					"accusative": "dendrologijas",
+					"instrumental": "dendrologijomis",
+					"locative": "dendrologijose",
+					"vocative": "dendrologijos"
 				}
 			}
 		}

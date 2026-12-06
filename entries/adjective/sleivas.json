@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "šleĩvas",
 	"plain": "šleivas",
+	"stressedForms": [
+		"šleĩvas"
+	],
+	"plainForms": [
+		"šleivas",
+		"šleivi",
+		"šleiva",
+		"šleivos",
+		"šleivo",
+		"šleivų",
+		"šleivam",
+		"šleiviems",
+		"šleivai",
+		"šleivoms",
+		"šleivą",
+		"šleivus",
+		"šleivu",
+		"šleivais",
+		"šleivomis",
+		"šleivame",
+		"šleivuose",
+		"šleivoje",
+		"šleivose",
+		"šleivasis",
+		"šleivieji",
+		"šleivoji",
+		"šleivosios",
+		"šleivojo",
+		"šleivųjų",
+		"šleivajam",
+		"šleiviesiems",
+		"šleivajai",
+		"šleivosioms",
+		"šleivąjį",
+		"šleivuosius",
+		"šleivąją",
+		"šleivąsias",
+		"šleivuoju",
+		"šleivaisiais",
+		"šleivąja",
+		"šleivosiomis",
+		"šleivajame",
+		"šleivuosiuose",
+		"šleivojoje",
+		"šleivosiose",
+		"šleivesnis",
+		"šleivesni",
+		"šleivesnė",
+		"šleivesnės",
+		"šleivesnio",
+		"šleivesnių",
+		"šleivesniam",
+		"šleivesniems",
+		"šleivesnei",
+		"šleivesnėms",
+		"šleivesnį",
+		"šleivesnius",
+		"šleivesnę",
+		"šleivesnes",
+		"šleivesniu",
+		"šleivesniais",
+		"šleivesne",
+		"šleivesnėmis",
+		"šleivesniame",
+		"šleivesniuose",
+		"šleivesnėje",
+		"šleivesnėse",
+		"šleiviausias",
+		"šleiviausi",
+		"šleiviausia",
+		"šleiviausios",
+		"šleiviausio",
+		"šleiviausių",
+		"šleiviausiam",
+		"šleiviausiems",
+		"šleiviausiai",
+		"šleiviausioms",
+		"šleiviausią",
+		"šleiviausius",
+		"šleiviausiu",
+		"šleiviausiais",
+		"šleiviausiomis",
+		"šleiviausiame",
+		"šleiviausiuose",
+		"šleiviausioje",
+		"šleiviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "šleiviáusiomis",
 					"locative": "šleiviáusiose",
 					"vocative": "šleiviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šleivas",
+					"genitive": "šleivo",
+					"dative": "šleivam",
+					"accusative": "šleivą",
+					"instrumental": "šleivu",
+					"locative": "šleivame",
+					"vocative": "šleivas"
+				},
+				"masculine.plural": {
+					"nominative": "šleivi",
+					"genitive": "šleivų",
+					"dative": "šleiviems",
+					"accusative": "šleivus",
+					"instrumental": "šleivais",
+					"locative": "šleivuose",
+					"vocative": "šleivi"
+				},
+				"feminine.singular": {
+					"nominative": "šleiva",
+					"genitive": "šleivos",
+					"dative": "šleivai",
+					"accusative": "šleivą",
+					"instrumental": "šleiva",
+					"locative": "šleivoje",
+					"vocative": "šleiva"
+				},
+				"feminine.plural": {
+					"nominative": "šleivos",
+					"genitive": "šleivų",
+					"dative": "šleivoms",
+					"accusative": "šleivas",
+					"instrumental": "šleivomis",
+					"locative": "šleivose",
+					"vocative": "šleivos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šleivasis",
+					"genitive": "šleivojo",
+					"dative": "šleivajam",
+					"accusative": "šleivąjį",
+					"instrumental": "šleivuoju",
+					"locative": "šleivajame",
+					"vocative": "šleivasis"
+				},
+				"masculine.plural": {
+					"nominative": "šleivieji",
+					"genitive": "šleivųjų",
+					"dative": "šleiviesiems",
+					"accusative": "šleivuosius",
+					"instrumental": "šleivaisiais",
+					"locative": "šleivuosiuose",
+					"vocative": "šleivieji"
+				},
+				"feminine.singular": {
+					"nominative": "šleivoji",
+					"genitive": "šleivosios",
+					"dative": "šleivajai",
+					"accusative": "šleivąją",
+					"instrumental": "šleivąja",
+					"locative": "šleivojoje",
+					"vocative": "šleivoji"
+				},
+				"feminine.plural": {
+					"nominative": "šleivosios",
+					"genitive": "šleivųjų",
+					"dative": "šleivosioms",
+					"accusative": "šleivąsias",
+					"instrumental": "šleivosiomis",
+					"locative": "šleivosiose",
+					"vocative": "šleivosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "šleivesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šleivesnis",
+					"genitive": "šleivesnio",
+					"dative": "šleivesniam",
+					"accusative": "šleivesnį",
+					"instrumental": "šleivesniu",
+					"locative": "šleivesniame",
+					"vocative": "šleivesnis"
+				},
+				"masculine.plural": {
+					"nominative": "šleivesni",
+					"genitive": "šleivesnių",
+					"dative": "šleivesniems",
+					"accusative": "šleivesnius",
+					"instrumental": "šleivesniais",
+					"locative": "šleivesniuose",
+					"vocative": "šleivesni"
+				},
+				"feminine.singular": {
+					"nominative": "šleivesnė",
+					"genitive": "šleivesnės",
+					"dative": "šleivesnei",
+					"accusative": "šleivesnę",
+					"instrumental": "šleivesne",
+					"locative": "šleivesnėje",
+					"vocative": "šleivesnė"
+				},
+				"feminine.plural": {
+					"nominative": "šleivesnės",
+					"genitive": "šleivesnių",
+					"dative": "šleivesnėms",
+					"accusative": "šleivesnes",
+					"instrumental": "šleivesnėmis",
+					"locative": "šleivesnėse",
+					"vocative": "šleivesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "šleiviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šleiviausias",
+					"genitive": "šleiviausio",
+					"dative": "šleiviausiam",
+					"accusative": "šleiviausią",
+					"instrumental": "šleiviausiu",
+					"locative": "šleiviausiame",
+					"vocative": "šleiviausias"
+				},
+				"masculine.plural": {
+					"nominative": "šleiviausi",
+					"genitive": "šleiviausių",
+					"dative": "šleiviausiems",
+					"accusative": "šleiviausius",
+					"instrumental": "šleiviausiais",
+					"locative": "šleiviausiuose",
+					"vocative": "šleiviausi"
+				},
+				"feminine.singular": {
+					"nominative": "šleiviausia",
+					"genitive": "šleiviausios",
+					"dative": "šleiviausiai",
+					"accusative": "šleiviausią",
+					"instrumental": "šleiviausia",
+					"locative": "šleiviausioje",
+					"vocative": "šleiviausia"
+				},
+				"feminine.plural": {
+					"nominative": "šleiviausios",
+					"genitive": "šleiviausių",
+					"dative": "šleiviausioms",
+					"accusative": "šleiviausias",
+					"instrumental": "šleiviausiomis",
+					"locative": "šleiviausiose",
+					"vocative": "šleiviausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "võkas",
 	"plain": "vokas",
+	"stressedForms": [
+		"võkas"
+	],
+	"plainForms": [
+		"vokas",
+		"vokai",
+		"voko",
+		"vokų",
+		"vokui",
+		"vokams",
+		"voką",
+		"vokus",
+		"voku",
+		"vokais",
+		"voke",
+		"vokuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vokaĩs",
 					"locative": "vokuosè",
 					"vocative": "vokaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vokas",
+					"genitive": "voko",
+					"dative": "vokui",
+					"accusative": "voką",
+					"instrumental": "voku",
+					"locative": "voke",
+					"vocative": "voke"
+				},
+				"plural": {
+					"nominative": "vokai",
+					"genitive": "vokų",
+					"dative": "vokams",
+					"accusative": "vokus",
+					"instrumental": "vokais",
+					"locative": "vokuose",
+					"vocative": "vokai"
 				}
 			}
 		}

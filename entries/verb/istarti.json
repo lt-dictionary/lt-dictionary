@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ištar̃ti",
 	"plain": "ištarti",
+	"stressedForms": [
+		"ištar̃ti"
+	],
+	"plainForms": [
+		"ištarti",
+		"ištariu",
+		"ištariau",
+		"ištardavau",
+		"ištarsiu",
+		"ištarčiau",
+		"ištari",
+		"ištarei",
+		"ištardavai",
+		"ištarsi",
+		"ištartum",
+		"ištartumei",
+		"ištaria",
+		"ištarė",
+		"ištardavo",
+		"ištars",
+		"ištartų",
+		"ištariame",
+		"ištariam",
+		"ištarėme",
+		"ištarėm",
+		"ištardavome",
+		"ištardavom",
+		"ištarsime",
+		"ištarsim",
+		"ištartumėme",
+		"ištartumėm",
+		"ištartume",
+		"ištariate",
+		"ištariat",
+		"ištarėte",
+		"ištarėt",
+		"ištardavote",
+		"ištardavot",
+		"ištarsite",
+		"ištarsit",
+		"ištartumėte",
+		"ištartumėt",
+		"ištark",
+		"ištarki",
+		"ištarkime",
+		"ištarkim",
+		"ištarkite",
+		"ištarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ištar̃k, ištar̃ki",
 					"secondPlural": "ištar̃kite, ištar̃kit",
 					"firstPlural": "ištar̃kime, ištar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ištariu",
+					"secondSingular": "ištari",
+					"thirdSingular": "ištaria",
+					"firstPlural": "ištariame, ištariam",
+					"secondPlural": "ištariate, ištariat",
+					"thirdPlural": "ištaria"
+				},
+				"past": {
+					"firstSingular": "ištariau",
+					"secondSingular": "ištarei",
+					"thirdSingular": "ištarė",
+					"firstPlural": "ištarėme, ištarėm",
+					"secondPlural": "ištarėte, ištarėt",
+					"thirdPlural": "ištarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "ištardavau",
+					"secondSingular": "ištardavai",
+					"thirdSingular": "ištardavo",
+					"firstPlural": "ištardavome, ištardavom",
+					"secondPlural": "ištardavote, ištardavot",
+					"thirdPlural": "ištardavo"
+				},
+				"future": {
+					"firstSingular": "ištarsiu",
+					"secondSingular": "ištarsi",
+					"thirdSingular": "ištars",
+					"firstPlural": "ištarsime, ištarsim",
+					"secondPlural": "ištarsite, ištarsit",
+					"thirdPlural": "ištars"
+				},
+				"conditional": {
+					"firstSingular": "ištarčiau",
+					"secondSingular": "ištartum, ištartumei",
+					"thirdSingular": "ištartų",
+					"firstPlural": "ištartumėme, ištartumėm, ištartume",
+					"secondPlural": "ištartumėte, ištartumėt",
+					"thirdPlural": "ištartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ištark, ištarki",
+					"secondPlural": "ištarkite, ištarkit",
+					"firstPlural": "ištarkime, ištarkim"
 				}
 			}
 		}

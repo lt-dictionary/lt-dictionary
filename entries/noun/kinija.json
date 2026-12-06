@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Kìnija",
 	"plain": "Kinija",
+	"stressedForms": [
+		"Kìnija"
+	],
+	"plainForms": [
+		"Kinija",
+		"Kinijos",
+		"Kinijų",
+		"Kinijai",
+		"Kinijoms",
+		"Kiniją",
+		"Kinijas",
+		"Kinijomis",
+		"Kinijoje",
+		"Kinijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Kìnijomis",
 					"locative": "Kìnijose",
 					"vocative": "Kìnijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Kinija",
+					"genitive": "Kinijos",
+					"dative": "Kinijai",
+					"accusative": "Kiniją",
+					"instrumental": "Kinija",
+					"locative": "Kinijoje",
+					"vocative": "Kinija"
+				},
+				"plural": {
+					"nominative": "Kinijos",
+					"genitive": "Kinijų",
+					"dative": "Kinijoms",
+					"accusative": "Kinijas",
+					"instrumental": "Kinijomis",
+					"locative": "Kinijose",
+					"vocative": "Kinijos"
 				}
 			}
 		}

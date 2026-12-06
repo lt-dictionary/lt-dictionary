@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apipjáustyti",
 	"plain": "apipjaustyti",
+	"stressedForms": [
+		"apipjáustyti"
+	],
+	"plainForms": [
+		"apipjaustyti",
+		"apipjaustau",
+		"apipjausčiau",
+		"apipjaustydavau",
+		"apipjaustysiu",
+		"apipjaustyčiau",
+		"apipjaustai",
+		"apipjaustei",
+		"apipjaustydavai",
+		"apipjaustysi",
+		"apipjaustytum",
+		"apipjaustytumei",
+		"apipjausto",
+		"apipjaustė",
+		"apipjaustydavo",
+		"apipjaustys",
+		"apipjaustytų",
+		"apipjaustome",
+		"apipjaustom",
+		"apipjaustėme",
+		"apipjaustėm",
+		"apipjaustydavome",
+		"apipjaustydavom",
+		"apipjaustysime",
+		"apipjaustysim",
+		"apipjaustytumėme",
+		"apipjaustytumėm",
+		"apipjaustytume",
+		"apipjaustote",
+		"apipjaustot",
+		"apipjaustėte",
+		"apipjaustėt",
+		"apipjaustydavote",
+		"apipjaustydavot",
+		"apipjaustysite",
+		"apipjaustysit",
+		"apipjaustytumėte",
+		"apipjaustytumėt",
+		"apipjaustyk",
+		"apipjaustyki",
+		"apipjaustykime",
+		"apipjaustykim",
+		"apipjaustykite",
+		"apipjaustykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apipjáustyk, apipjáustyki",
 					"secondPlural": "apipjáustykite, apipjáustykit",
 					"firstPlural": "apipjáustykime, apipjáustykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apipjaustau",
+					"secondSingular": "apipjaustai",
+					"thirdSingular": "apipjausto",
+					"firstPlural": "apipjaustome, apipjaustom",
+					"secondPlural": "apipjaustote, apipjaustot",
+					"thirdPlural": "apipjausto"
+				},
+				"past": {
+					"firstSingular": "apipjausčiau",
+					"secondSingular": "apipjaustei",
+					"thirdSingular": "apipjaustė",
+					"firstPlural": "apipjaustėme, apipjaustėm",
+					"secondPlural": "apipjaustėte, apipjaustėt",
+					"thirdPlural": "apipjaustė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apipjaustydavau",
+					"secondSingular": "apipjaustydavai",
+					"thirdSingular": "apipjaustydavo",
+					"firstPlural": "apipjaustydavome, apipjaustydavom",
+					"secondPlural": "apipjaustydavote, apipjaustydavot",
+					"thirdPlural": "apipjaustydavo"
+				},
+				"future": {
+					"firstSingular": "apipjaustysiu",
+					"secondSingular": "apipjaustysi",
+					"thirdSingular": "apipjaustys",
+					"firstPlural": "apipjaustysime, apipjaustysim",
+					"secondPlural": "apipjaustysite, apipjaustysit",
+					"thirdPlural": "apipjaustys"
+				},
+				"conditional": {
+					"firstSingular": "apipjaustyčiau",
+					"secondSingular": "apipjaustytum, apipjaustytumei",
+					"thirdSingular": "apipjaustytų",
+					"firstPlural": "apipjaustytumėme, apipjaustytumėm, apipjaustytume",
+					"secondPlural": "apipjaustytumėte, apipjaustytumėt",
+					"thirdPlural": "apipjaustytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apipjaustyk, apipjaustyki",
+					"secondPlural": "apipjaustykite, apipjaustykit",
+					"firstPlural": "apipjaustykime, apipjaustykim"
 				}
 			}
 		}

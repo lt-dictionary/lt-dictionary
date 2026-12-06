@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lašė́ti",
 	"plain": "lašėti",
+	"stressedForms": [
+		"lašė́ti"
+	],
+	"plainForms": [
+		"lašėti",
+		"lašu",
+		"lašėjau",
+		"lašėdavau",
+		"lašėsiu",
+		"lašėčiau",
+		"laši",
+		"lašėjai",
+		"lašėdavai",
+		"lašėsi",
+		"lašėtum",
+		"lašėtumei",
+		"laša",
+		"lašėjo",
+		"lašėdavo",
+		"lašės",
+		"lašėtų",
+		"lašame",
+		"lašam",
+		"lašėjome",
+		"lašėjom",
+		"lašėdavome",
+		"lašėdavom",
+		"lašėsime",
+		"lašėsim",
+		"lašėtumėme",
+		"lašėtumėm",
+		"lašėtume",
+		"lašate",
+		"lašat",
+		"lašėjote",
+		"lašėjot",
+		"lašėdavote",
+		"lašėdavot",
+		"lašėsite",
+		"lašėsit",
+		"lašėtumėte",
+		"lašėtumėt",
+		"lašėk",
+		"lašėki",
+		"lašėkime",
+		"lašėkim",
+		"lašėkite",
+		"lašėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lašė́k, lašė́ki",
 					"secondPlural": "lašė́kite, lašė́kit",
 					"firstPlural": "lašė́kime, lašė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lašu",
+					"secondSingular": "laši",
+					"thirdSingular": "laša",
+					"firstPlural": "lašame, lašam",
+					"secondPlural": "lašate, lašat",
+					"thirdPlural": "laša"
+				},
+				"past": {
+					"firstSingular": "lašėjau",
+					"secondSingular": "lašėjai",
+					"thirdSingular": "lašėjo",
+					"firstPlural": "lašėjome, lašėjom",
+					"secondPlural": "lašėjote, lašėjot",
+					"thirdPlural": "lašėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lašėdavau",
+					"secondSingular": "lašėdavai",
+					"thirdSingular": "lašėdavo",
+					"firstPlural": "lašėdavome, lašėdavom",
+					"secondPlural": "lašėdavote, lašėdavot",
+					"thirdPlural": "lašėdavo"
+				},
+				"future": {
+					"firstSingular": "lašėsiu",
+					"secondSingular": "lašėsi",
+					"thirdSingular": "lašės",
+					"firstPlural": "lašėsime, lašėsim",
+					"secondPlural": "lašėsite, lašėsit",
+					"thirdPlural": "lašės"
+				},
+				"conditional": {
+					"firstSingular": "lašėčiau",
+					"secondSingular": "lašėtum, lašėtumei",
+					"thirdSingular": "lašėtų",
+					"firstPlural": "lašėtumėme, lašėtumėm, lašėtume",
+					"secondPlural": "lašėtumėte, lašėtumėt",
+					"thirdPlural": "lašėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lašėk, lašėki",
+					"secondPlural": "lašėkite, lašėkit",
+					"firstPlural": "lašėkime, lašėkim"
 				}
 			}
 		}

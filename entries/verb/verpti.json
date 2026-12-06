@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ver̃pti",
 	"plain": "verpti",
+	"stressedForms": [
+		"ver̃pti"
+	],
+	"plainForms": [
+		"verpti",
+		"verpiu",
+		"verpiau",
+		"verpdavau",
+		"verpsiu",
+		"verpčiau",
+		"verpi",
+		"verpei",
+		"verpdavai",
+		"verpsi",
+		"verptum",
+		"verptumei",
+		"verpia",
+		"verpė",
+		"verpdavo",
+		"verps",
+		"verptų",
+		"verpiame",
+		"verpiam",
+		"verpėme",
+		"verpėm",
+		"verpdavome",
+		"verpdavom",
+		"verpsime",
+		"verpsim",
+		"verptumėme",
+		"verptumėm",
+		"verptume",
+		"verpiate",
+		"verpiat",
+		"verpėte",
+		"verpėt",
+		"verpdavote",
+		"verpdavot",
+		"verpsite",
+		"verpsit",
+		"verptumėte",
+		"verptumėt",
+		"verpk",
+		"verpki",
+		"verpkime",
+		"verpkim",
+		"verpkite",
+		"verpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ver̃pk, ver̃pki",
 					"secondPlural": "ver̃pkite, ver̃pkit",
 					"firstPlural": "ver̃pkime, ver̃pkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "verpiu",
+					"secondSingular": "verpi",
+					"thirdSingular": "verpia",
+					"firstPlural": "verpiame, verpiam",
+					"secondPlural": "verpiate, verpiat",
+					"thirdPlural": "verpia"
+				},
+				"past": {
+					"firstSingular": "verpiau",
+					"secondSingular": "verpei",
+					"thirdSingular": "verpė",
+					"firstPlural": "verpėme, verpėm",
+					"secondPlural": "verpėte, verpėt",
+					"thirdPlural": "verpė"
+				},
+				"pastFrequent": {
+					"firstSingular": "verpdavau",
+					"secondSingular": "verpdavai",
+					"thirdSingular": "verpdavo",
+					"firstPlural": "verpdavome, verpdavom",
+					"secondPlural": "verpdavote, verpdavot",
+					"thirdPlural": "verpdavo"
+				},
+				"future": {
+					"firstSingular": "verpsiu",
+					"secondSingular": "verpsi",
+					"thirdSingular": "verps",
+					"firstPlural": "verpsime, verpsim",
+					"secondPlural": "verpsite, verpsit",
+					"thirdPlural": "verps"
+				},
+				"conditional": {
+					"firstSingular": "verpčiau",
+					"secondSingular": "verptum, verptumei",
+					"thirdSingular": "verptų",
+					"firstPlural": "verptumėme, verptumėm, verptume",
+					"secondPlural": "verptumėte, verptumėt",
+					"thirdPlural": "verptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "verpk, verpki",
+					"secondPlural": "verpkite, verpkit",
+					"firstPlural": "verpkime, verpkim"
 				}
 			}
 		}

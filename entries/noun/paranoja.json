@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "paranòja",
 	"plain": "paranoja",
+	"stressedForms": [
+		"paranòja"
+	],
+	"plainForms": [
+		"paranoja",
+		"paranojos",
+		"paranojų",
+		"paranojai",
+		"paranojoms",
+		"paranoją",
+		"paranojas",
+		"paranojomis",
+		"paranojoje",
+		"paranojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "paranòjomis",
 					"locative": "paranòjose",
 					"vocative": "paranòjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paranoja",
+					"genitive": "paranojos",
+					"dative": "paranojai",
+					"accusative": "paranoją",
+					"instrumental": "paranoja",
+					"locative": "paranojoje",
+					"vocative": "paranoja"
+				},
+				"plural": {
+					"nominative": "paranojos",
+					"genitive": "paranojų",
+					"dative": "paranojoms",
+					"accusative": "paranojas",
+					"instrumental": "paranojomis",
+					"locative": "paranojose",
+					"vocative": "paranojos"
 				}
 			}
 		}

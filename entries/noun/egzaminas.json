@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "egzãminas",
 	"plain": "egzaminas",
+	"stressedForms": [
+		"egzãminas"
+	],
+	"plainForms": [
+		"egzaminas",
+		"egzaminai",
+		"egzamino",
+		"egzaminų",
+		"egzaminui",
+		"egzaminams",
+		"egzaminą",
+		"egzaminus",
+		"egzaminu",
+		"egzaminais",
+		"egzamine",
+		"egzaminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "egzãminais",
 					"locative": "egzãminuose",
 					"vocative": "egzãminai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "egzaminas",
+					"genitive": "egzamino",
+					"dative": "egzaminui",
+					"accusative": "egzaminą",
+					"instrumental": "egzaminu",
+					"locative": "egzamine",
+					"vocative": "egzamine"
+				},
+				"plural": {
+					"nominative": "egzaminai",
+					"genitive": "egzaminų",
+					"dative": "egzaminams",
+					"accusative": "egzaminus",
+					"instrumental": "egzaminais",
+					"locative": "egzaminuose",
+					"vocative": "egzaminai"
 				}
 			}
 		}

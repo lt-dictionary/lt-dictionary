@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fùtbolas",
 	"plain": "futbolas",
+	"stressedForms": [
+		"fùtbolas"
+	],
+	"plainForms": [
+		"futbolas",
+		"futbolai",
+		"futbolo",
+		"futbolų",
+		"futbolui",
+		"futbolams",
+		"futbolą",
+		"futbolus",
+		"futbolu",
+		"futbolais",
+		"futbole",
+		"futboluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fùtbolais",
 					"locative": "fùtboluose",
 					"vocative": "fùtbolai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "futbolas",
+					"genitive": "futbolo",
+					"dative": "futbolui",
+					"accusative": "futbolą",
+					"instrumental": "futbolu",
+					"locative": "futbole",
+					"vocative": "futbole"
+				},
+				"plural": {
+					"nominative": "futbolai",
+					"genitive": "futbolų",
+					"dative": "futbolams",
+					"accusative": "futbolus",
+					"instrumental": "futbolais",
+					"locative": "futboluose",
+					"vocative": "futbolai"
 				}
 			}
 		}

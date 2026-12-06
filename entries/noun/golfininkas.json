@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gòlfininkas",
 	"plain": "golfininkas",
+	"stressedForms": [
+		"gòlfininkas"
+	],
+	"plainForms": [
+		"golfininkas",
+		"golfininkai",
+		"golfininko",
+		"golfininkų",
+		"golfininkui",
+		"golfininkams",
+		"golfininką",
+		"golfininkus",
+		"golfininku",
+		"golfininkais",
+		"golfininke",
+		"golfininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gòlfininkais",
 					"locative": "gòlfininkuose",
 					"vocative": "gòlfininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "golfininkas",
+					"genitive": "golfininko",
+					"dative": "golfininkui",
+					"accusative": "golfininką",
+					"instrumental": "golfininku",
+					"locative": "golfininke",
+					"vocative": "golfininke"
+				},
+				"plural": {
+					"nominative": "golfininkai",
+					"genitive": "golfininkų",
+					"dative": "golfininkams",
+					"accusative": "golfininkus",
+					"instrumental": "golfininkais",
+					"locative": "golfininkuose",
+					"vocative": "golfininkai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pirìtas",
 	"plain": "piritas",
+	"stressedForms": [
+		"pirìtas"
+	],
+	"plainForms": [
+		"piritas",
+		"piritai",
+		"pirito",
+		"piritų",
+		"piritui",
+		"piritams",
+		"piritą",
+		"piritus",
+		"piritu",
+		"piritais",
+		"pirite",
+		"pirituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pirìtais",
 					"locative": "pirìtuose",
 					"vocative": "pirìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piritas",
+					"genitive": "pirito",
+					"dative": "piritui",
+					"accusative": "piritą",
+					"instrumental": "piritu",
+					"locative": "pirite",
+					"vocative": "pirite"
+				},
+				"plural": {
+					"nominative": "piritai",
+					"genitive": "piritų",
+					"dative": "piritams",
+					"accusative": "piritus",
+					"instrumental": "piritais",
+					"locative": "pirituose",
+					"vocative": "piritai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "márška",
 	"plain": "marška",
+	"stressedForms": [
+		"márška"
+	],
+	"plainForms": [
+		"marška",
+		"marškos",
+		"marškų",
+		"marškai",
+		"marškoms",
+		"maršką",
+		"marškas",
+		"marškomis",
+		"marškoje",
+		"marškose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "márškomis",
 					"locative": "márškose",
 					"vocative": "márškos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "marška",
+					"genitive": "marškos",
+					"dative": "marškai",
+					"accusative": "maršką",
+					"instrumental": "marška",
+					"locative": "marškoje",
+					"vocative": "marška"
+				},
+				"plural": {
+					"nominative": "marškos",
+					"genitive": "marškų",
+					"dative": "marškoms",
+					"accusative": "marškas",
+					"instrumental": "marškomis",
+					"locative": "marškose",
+					"vocative": "marškos"
 				}
 			}
 		}

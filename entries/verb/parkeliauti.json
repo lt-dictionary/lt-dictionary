@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "parkeliáuti",
 	"plain": "parkeliauti",
+	"stressedForms": [
+		"parkeliáuti"
+	],
+	"plainForms": [
+		"parkeliauti",
+		"parkeliauju",
+		"parkeliavau",
+		"parkeliaudavau",
+		"parkeliausiu",
+		"parkeliaučiau",
+		"parkeliauji",
+		"parkeliavai",
+		"parkeliaudavai",
+		"parkeliausi",
+		"parkeliautum",
+		"parkeliautumei",
+		"parkeliauja",
+		"parkeliavo",
+		"parkeliaudavo",
+		"parkeliaus",
+		"parkeliautų",
+		"parkeliaujame",
+		"parkeliaujam",
+		"parkeliavome",
+		"parkeliavom",
+		"parkeliaudavome",
+		"parkeliaudavom",
+		"parkeliausime",
+		"parkeliausim",
+		"parkeliautumėme",
+		"parkeliautumėm",
+		"parkeliautume",
+		"parkeliaujate",
+		"parkeliaujat",
+		"parkeliavote",
+		"parkeliavot",
+		"parkeliaudavote",
+		"parkeliaudavot",
+		"parkeliausite",
+		"parkeliausit",
+		"parkeliautumėte",
+		"parkeliautumėt",
+		"parkeliauk",
+		"parkeliauki",
+		"parkeliaukime",
+		"parkeliaukim",
+		"parkeliaukite",
+		"parkeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "parkeliáuk, parkeliáuki",
 					"secondPlural": "parkeliáukite, parkeliáukit",
 					"firstPlural": "parkeliáukime, parkeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "parkeliauju",
+					"secondSingular": "parkeliauji",
+					"thirdSingular": "parkeliauja",
+					"firstPlural": "parkeliaujame, parkeliaujam",
+					"secondPlural": "parkeliaujate, parkeliaujat",
+					"thirdPlural": "parkeliauja"
+				},
+				"past": {
+					"firstSingular": "parkeliavau",
+					"secondSingular": "parkeliavai",
+					"thirdSingular": "parkeliavo",
+					"firstPlural": "parkeliavome, parkeliavom",
+					"secondPlural": "parkeliavote, parkeliavot",
+					"thirdPlural": "parkeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "parkeliaudavau",
+					"secondSingular": "parkeliaudavai",
+					"thirdSingular": "parkeliaudavo",
+					"firstPlural": "parkeliaudavome, parkeliaudavom",
+					"secondPlural": "parkeliaudavote, parkeliaudavot",
+					"thirdPlural": "parkeliaudavo"
+				},
+				"future": {
+					"firstSingular": "parkeliausiu",
+					"secondSingular": "parkeliausi",
+					"thirdSingular": "parkeliaus",
+					"firstPlural": "parkeliausime, parkeliausim",
+					"secondPlural": "parkeliausite, parkeliausit",
+					"thirdPlural": "parkeliaus"
+				},
+				"conditional": {
+					"firstSingular": "parkeliaučiau",
+					"secondSingular": "parkeliautum, parkeliautumei",
+					"thirdSingular": "parkeliautų",
+					"firstPlural": "parkeliautumėme, parkeliautumėm, parkeliautume",
+					"secondPlural": "parkeliautumėte, parkeliautumėt",
+					"thirdPlural": "parkeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "parkeliauk, parkeliauki",
+					"secondPlural": "parkeliaukite, parkeliaukit",
+					"firstPlural": "parkeliaukime, parkeliaukim"
 				}
 			}
 		}

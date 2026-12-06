@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "amulètas",
 	"plain": "amuletas",
+	"stressedForms": [
+		"amulètas"
+	],
+	"plainForms": [
+		"amuletas",
+		"amuletai",
+		"amuleto",
+		"amuletų",
+		"amuletui",
+		"amuletams",
+		"amuletą",
+		"amuletus",
+		"amuletu",
+		"amuletais",
+		"amulete",
+		"amuletuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "amulètais",
 					"locative": "amulètuose",
 					"vocative": "amulètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "amuletas",
+					"genitive": "amuleto",
+					"dative": "amuletui",
+					"accusative": "amuletą",
+					"instrumental": "amuletu",
+					"locative": "amulete",
+					"vocative": "amulete"
+				},
+				"plural": {
+					"nominative": "amuletai",
+					"genitive": "amuletų",
+					"dative": "amuletams",
+					"accusative": "amuletus",
+					"instrumental": "amuletais",
+					"locative": "amuletuose",
+					"vocative": "amuletai"
 				}
 			}
 		}

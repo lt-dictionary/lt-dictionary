@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atnaũjinti",
 	"plain": "atnaujinti",
+	"stressedForms": [
+		"atnaũjinti"
+	],
+	"plainForms": [
+		"atnaujinti",
+		"atnaujinu",
+		"atnaujinau",
+		"atnaujindavau",
+		"atnaujinsiu",
+		"atnaujinčiau",
+		"atnaujini",
+		"atnaujinai",
+		"atnaujindavai",
+		"atnaujinsi",
+		"atnaujintum",
+		"atnaujintumei",
+		"atnaujina",
+		"atnaujino",
+		"atnaujindavo",
+		"atnaujins",
+		"atnaujintų",
+		"atnaujiname",
+		"atnaujinam",
+		"atnaujinome",
+		"atnaujinom",
+		"atnaujindavome",
+		"atnaujindavom",
+		"atnaujinsime",
+		"atnaujinsim",
+		"atnaujintumėme",
+		"atnaujintumėm",
+		"atnaujintume",
+		"atnaujinate",
+		"atnaujinat",
+		"atnaujinote",
+		"atnaujinot",
+		"atnaujindavote",
+		"atnaujindavot",
+		"atnaujinsite",
+		"atnaujinsit",
+		"atnaujintumėte",
+		"atnaujintumėt",
+		"atnaujink",
+		"atnaujinki",
+		"atnaujinkime",
+		"atnaujinkim",
+		"atnaujinkite",
+		"atnaujinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atnaũjink, atnaũjinki",
 					"secondPlural": "atnaũjinkite, atnaũjinkit",
 					"firstPlural": "atnaũjinkime, atnaũjinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atnaujinu",
+					"secondSingular": "atnaujini",
+					"thirdSingular": "atnaujina",
+					"firstPlural": "atnaujiname, atnaujinam",
+					"secondPlural": "atnaujinate, atnaujinat",
+					"thirdPlural": "atnaujina"
+				},
+				"past": {
+					"firstSingular": "atnaujinau",
+					"secondSingular": "atnaujinai",
+					"thirdSingular": "atnaujino",
+					"firstPlural": "atnaujinome, atnaujinom",
+					"secondPlural": "atnaujinote, atnaujinot",
+					"thirdPlural": "atnaujino"
+				},
+				"pastFrequent": {
+					"firstSingular": "atnaujindavau",
+					"secondSingular": "atnaujindavai",
+					"thirdSingular": "atnaujindavo",
+					"firstPlural": "atnaujindavome, atnaujindavom",
+					"secondPlural": "atnaujindavote, atnaujindavot",
+					"thirdPlural": "atnaujindavo"
+				},
+				"future": {
+					"firstSingular": "atnaujinsiu",
+					"secondSingular": "atnaujinsi",
+					"thirdSingular": "atnaujins",
+					"firstPlural": "atnaujinsime, atnaujinsim",
+					"secondPlural": "atnaujinsite, atnaujinsit",
+					"thirdPlural": "atnaujins"
+				},
+				"conditional": {
+					"firstSingular": "atnaujinčiau",
+					"secondSingular": "atnaujintum, atnaujintumei",
+					"thirdSingular": "atnaujintų",
+					"firstPlural": "atnaujintumėme, atnaujintumėm, atnaujintume",
+					"secondPlural": "atnaujintumėte, atnaujintumėt",
+					"thirdPlural": "atnaujintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atnaujink, atnaujinki",
+					"secondPlural": "atnaujinkite, atnaujinkit",
+					"firstPlural": "atnaujinkime, atnaujinkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rašinė́ti",
 	"plain": "rašinėti",
+	"stressedForms": [
+		"rašinė́ti"
+	],
+	"plainForms": [
+		"rašinėti",
+		"rašinėju",
+		"rašinėjau",
+		"rašinėdavau",
+		"rašinėsiu",
+		"rašinėčiau",
+		"rašinėji",
+		"rašinėjai",
+		"rašinėdavai",
+		"rašinėsi",
+		"rašinėtum",
+		"rašinėtumei",
+		"rašinėja",
+		"rašinėjo",
+		"rašinėdavo",
+		"rašinės",
+		"rašinėtų",
+		"rašinėjame",
+		"rašinėjam",
+		"rašinėjome",
+		"rašinėjom",
+		"rašinėdavome",
+		"rašinėdavom",
+		"rašinėsime",
+		"rašinėsim",
+		"rašinėtumėme",
+		"rašinėtumėm",
+		"rašinėtume",
+		"rašinėjate",
+		"rašinėjat",
+		"rašinėjote",
+		"rašinėjot",
+		"rašinėdavote",
+		"rašinėdavot",
+		"rašinėsite",
+		"rašinėsit",
+		"rašinėtumėte",
+		"rašinėtumėt",
+		"rašinėk",
+		"rašinėki",
+		"rašinėkime",
+		"rašinėkim",
+		"rašinėkite",
+		"rašinėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rašinė́k, rašinė́ki",
 					"secondPlural": "rašinė́kite, rašinė́kit",
 					"firstPlural": "rašinė́kime, rašinė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rašinėju",
+					"secondSingular": "rašinėji",
+					"thirdSingular": "rašinėja",
+					"firstPlural": "rašinėjame, rašinėjam",
+					"secondPlural": "rašinėjate, rašinėjat",
+					"thirdPlural": "rašinėja"
+				},
+				"past": {
+					"firstSingular": "rašinėjau",
+					"secondSingular": "rašinėjai",
+					"thirdSingular": "rašinėjo",
+					"firstPlural": "rašinėjome, rašinėjom",
+					"secondPlural": "rašinėjote, rašinėjot",
+					"thirdPlural": "rašinėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "rašinėdavau",
+					"secondSingular": "rašinėdavai",
+					"thirdSingular": "rašinėdavo",
+					"firstPlural": "rašinėdavome, rašinėdavom",
+					"secondPlural": "rašinėdavote, rašinėdavot",
+					"thirdPlural": "rašinėdavo"
+				},
+				"future": {
+					"firstSingular": "rašinėsiu",
+					"secondSingular": "rašinėsi",
+					"thirdSingular": "rašinės",
+					"firstPlural": "rašinėsime, rašinėsim",
+					"secondPlural": "rašinėsite, rašinėsit",
+					"thirdPlural": "rašinės"
+				},
+				"conditional": {
+					"firstSingular": "rašinėčiau",
+					"secondSingular": "rašinėtum, rašinėtumei",
+					"thirdSingular": "rašinėtų",
+					"firstPlural": "rašinėtumėme, rašinėtumėm, rašinėtume",
+					"secondPlural": "rašinėtumėte, rašinėtumėt",
+					"thirdPlural": "rašinėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rašinėk, rašinėki",
+					"secondPlural": "rašinėkite, rašinėkit",
+					"firstPlural": "rašinėkime, rašinėkim"
 				}
 			}
 		}

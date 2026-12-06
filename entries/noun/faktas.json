@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fãktas",
 	"plain": "faktas",
+	"stressedForms": [
+		"fãktas"
+	],
+	"plainForms": [
+		"faktas",
+		"faktai",
+		"fakto",
+		"faktų",
+		"faktui",
+		"faktams",
+		"faktą",
+		"faktus",
+		"faktu",
+		"faktais",
+		"fakte",
+		"faktuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fãktais",
 					"locative": "fãktuose",
 					"vocative": "fãktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "faktas",
+					"genitive": "fakto",
+					"dative": "faktui",
+					"accusative": "faktą",
+					"instrumental": "faktu",
+					"locative": "fakte",
+					"vocative": "fakte"
+				},
+				"plural": {
+					"nominative": "faktai",
+					"genitive": "faktų",
+					"dative": "faktams",
+					"accusative": "faktus",
+					"instrumental": "faktais",
+					"locative": "faktuose",
+					"vocative": "faktai"
 				}
 			}
 		}

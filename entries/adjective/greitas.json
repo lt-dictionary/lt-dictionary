@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "greĩtas",
 	"plain": "greitas",
+	"stressedForms": [
+		"greĩtas"
+	],
+	"plainForms": [
+		"greitas",
+		"greiti",
+		"greita",
+		"greitos",
+		"greito",
+		"greitų",
+		"greitam",
+		"greitiems",
+		"greitai",
+		"greitoms",
+		"greitą",
+		"greitus",
+		"greitu",
+		"greitais",
+		"greitomis",
+		"greitame",
+		"greituose",
+		"greitoje",
+		"greitose",
+		"greitasis",
+		"greitieji",
+		"greitoji",
+		"greitosios",
+		"greitojo",
+		"greitųjų",
+		"greitajam",
+		"greitiesiems",
+		"greitajai",
+		"greitosioms",
+		"greitąjį",
+		"greituosius",
+		"greitąją",
+		"greitąsias",
+		"greituoju",
+		"greitaisiais",
+		"greitąja",
+		"greitosiomis",
+		"greitajame",
+		"greituosiuose",
+		"greitojoje",
+		"greitosiose",
+		"greitesnis",
+		"greitesni",
+		"greitesnė",
+		"greitesnės",
+		"greitesnio",
+		"greitesnių",
+		"greitesniam",
+		"greitesniems",
+		"greitesnei",
+		"greitesnėms",
+		"greitesnį",
+		"greitesnius",
+		"greitesnę",
+		"greitesnes",
+		"greitesniu",
+		"greitesniais",
+		"greitesne",
+		"greitesnėmis",
+		"greitesniame",
+		"greitesniuose",
+		"greitesnėje",
+		"greitesnėse",
+		"greičiausias",
+		"greičiausi",
+		"greičiausia",
+		"greičiausios",
+		"greičiausio",
+		"greičiausių",
+		"greičiausiam",
+		"greičiausiems",
+		"greičiausiai",
+		"greičiausioms",
+		"greičiausią",
+		"greičiausius",
+		"greičiausiu",
+		"greičiausiais",
+		"greičiausiomis",
+		"greičiausiame",
+		"greičiausiuose",
+		"greičiausioje",
+		"greičiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "greičiáusiomis",
 					"locative": "greičiáusiose",
 					"vocative": "greičiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "greitas",
+					"genitive": "greito",
+					"dative": "greitam",
+					"accusative": "greitą",
+					"instrumental": "greitu",
+					"locative": "greitame",
+					"vocative": "greitas"
+				},
+				"masculine.plural": {
+					"nominative": "greiti",
+					"genitive": "greitų",
+					"dative": "greitiems",
+					"accusative": "greitus",
+					"instrumental": "greitais",
+					"locative": "greituose",
+					"vocative": "greiti"
+				},
+				"feminine.singular": {
+					"nominative": "greita",
+					"genitive": "greitos",
+					"dative": "greitai",
+					"accusative": "greitą",
+					"instrumental": "greita",
+					"locative": "greitoje",
+					"vocative": "greita"
+				},
+				"feminine.plural": {
+					"nominative": "greitos",
+					"genitive": "greitų",
+					"dative": "greitoms",
+					"accusative": "greitas",
+					"instrumental": "greitomis",
+					"locative": "greitose",
+					"vocative": "greitos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "greitasis",
+					"genitive": "greitojo",
+					"dative": "greitajam",
+					"accusative": "greitąjį",
+					"instrumental": "greituoju",
+					"locative": "greitajame",
+					"vocative": "greitasis"
+				},
+				"masculine.plural": {
+					"nominative": "greitieji",
+					"genitive": "greitųjų",
+					"dative": "greitiesiems",
+					"accusative": "greituosius",
+					"instrumental": "greitaisiais",
+					"locative": "greituosiuose",
+					"vocative": "greitieji"
+				},
+				"feminine.singular": {
+					"nominative": "greitoji",
+					"genitive": "greitosios",
+					"dative": "greitajai",
+					"accusative": "greitąją",
+					"instrumental": "greitąja",
+					"locative": "greitojoje",
+					"vocative": "greitoji"
+				},
+				"feminine.plural": {
+					"nominative": "greitosios",
+					"genitive": "greitųjų",
+					"dative": "greitosioms",
+					"accusative": "greitąsias",
+					"instrumental": "greitosiomis",
+					"locative": "greitosiose",
+					"vocative": "greitosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "greitesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "greitesnis",
+					"genitive": "greitesnio",
+					"dative": "greitesniam",
+					"accusative": "greitesnį",
+					"instrumental": "greitesniu",
+					"locative": "greitesniame",
+					"vocative": "greitesnis"
+				},
+				"masculine.plural": {
+					"nominative": "greitesni",
+					"genitive": "greitesnių",
+					"dative": "greitesniems",
+					"accusative": "greitesnius",
+					"instrumental": "greitesniais",
+					"locative": "greitesniuose",
+					"vocative": "greitesni"
+				},
+				"feminine.singular": {
+					"nominative": "greitesnė",
+					"genitive": "greitesnės",
+					"dative": "greitesnei",
+					"accusative": "greitesnę",
+					"instrumental": "greitesne",
+					"locative": "greitesnėje",
+					"vocative": "greitesnė"
+				},
+				"feminine.plural": {
+					"nominative": "greitesnės",
+					"genitive": "greitesnių",
+					"dative": "greitesnėms",
+					"accusative": "greitesnes",
+					"instrumental": "greitesnėmis",
+					"locative": "greitesnėse",
+					"vocative": "greitesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "greičiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "greičiausias",
+					"genitive": "greičiausio",
+					"dative": "greičiausiam",
+					"accusative": "greičiausią",
+					"instrumental": "greičiausiu",
+					"locative": "greičiausiame",
+					"vocative": "greičiausias"
+				},
+				"masculine.plural": {
+					"nominative": "greičiausi",
+					"genitive": "greičiausių",
+					"dative": "greičiausiems",
+					"accusative": "greičiausius",
+					"instrumental": "greičiausiais",
+					"locative": "greičiausiuose",
+					"vocative": "greičiausi"
+				},
+				"feminine.singular": {
+					"nominative": "greičiausia",
+					"genitive": "greičiausios",
+					"dative": "greičiausiai",
+					"accusative": "greičiausią",
+					"instrumental": "greičiausia",
+					"locative": "greičiausioje",
+					"vocative": "greičiausia"
+				},
+				"feminine.plural": {
+					"nominative": "greičiausios",
+					"genitive": "greičiausių",
+					"dative": "greičiausioms",
+					"accusative": "greičiausias",
+					"instrumental": "greičiausiomis",
+					"locative": "greičiausiose",
+					"vocative": "greičiausios"
 				}
 			}
 		}

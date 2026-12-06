@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mìgdyti",
 	"plain": "migdyti",
+	"stressedForms": [
+		"mìgdyti"
+	],
+	"plainForms": [
+		"migdyti",
+		"migdau",
+		"migdžiau",
+		"migdydavau",
+		"migdysiu",
+		"migdyčiau",
+		"migdai",
+		"migdei",
+		"migdydavai",
+		"migdysi",
+		"migdytum",
+		"migdytumei",
+		"migdo",
+		"migdė",
+		"migdydavo",
+		"migdys",
+		"migdytų",
+		"migdome",
+		"migdom",
+		"migdėme",
+		"migdėm",
+		"migdydavome",
+		"migdydavom",
+		"migdysime",
+		"migdysim",
+		"migdytumėme",
+		"migdytumėm",
+		"migdytume",
+		"migdote",
+		"migdot",
+		"migdėte",
+		"migdėt",
+		"migdydavote",
+		"migdydavot",
+		"migdysite",
+		"migdysit",
+		"migdytumėte",
+		"migdytumėt",
+		"migdyk",
+		"migdyki",
+		"migdykime",
+		"migdykim",
+		"migdykite",
+		"migdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mìgdyk, mìgdyki",
 					"secondPlural": "mìgdykite, mìgdykit",
 					"firstPlural": "mìgdykime, mìgdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "migdau",
+					"secondSingular": "migdai",
+					"thirdSingular": "migdo",
+					"firstPlural": "migdome, migdom",
+					"secondPlural": "migdote, migdot",
+					"thirdPlural": "migdo"
+				},
+				"past": {
+					"firstSingular": "migdžiau",
+					"secondSingular": "migdei",
+					"thirdSingular": "migdė",
+					"firstPlural": "migdėme, migdėm",
+					"secondPlural": "migdėte, migdėt",
+					"thirdPlural": "migdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "migdydavau",
+					"secondSingular": "migdydavai",
+					"thirdSingular": "migdydavo",
+					"firstPlural": "migdydavome, migdydavom",
+					"secondPlural": "migdydavote, migdydavot",
+					"thirdPlural": "migdydavo"
+				},
+				"future": {
+					"firstSingular": "migdysiu",
+					"secondSingular": "migdysi",
+					"thirdSingular": "migdys",
+					"firstPlural": "migdysime, migdysim",
+					"secondPlural": "migdysite, migdysit",
+					"thirdPlural": "migdys"
+				},
+				"conditional": {
+					"firstSingular": "migdyčiau",
+					"secondSingular": "migdytum, migdytumei",
+					"thirdSingular": "migdytų",
+					"firstPlural": "migdytumėme, migdytumėm, migdytume",
+					"secondPlural": "migdytumėte, migdytumėt",
+					"thirdPlural": "migdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "migdyk, migdyki",
+					"secondPlural": "migdykite, migdykit",
+					"firstPlural": "migdykime, migdykim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "léisti",
 	"plain": "leisti",
+	"stressedForms": [
+		"léisti"
+	],
+	"plainForms": [
+		"leisti",
+		"leidžiu",
+		"leidau",
+		"leisdavau",
+		"leisiu",
+		"leisčiau",
+		"leidi",
+		"leidai",
+		"leisdavai",
+		"leisi",
+		"leistum",
+		"leistumei",
+		"leidžia",
+		"leido",
+		"leisdavo",
+		"leis",
+		"leistų",
+		"leidžiame",
+		"leidžiam",
+		"leidome",
+		"leidom",
+		"leisdavome",
+		"leisdavom",
+		"leisime",
+		"leisim",
+		"leistumėme",
+		"leistumėm",
+		"leistume",
+		"leidžiate",
+		"leidžiat",
+		"leidote",
+		"leidot",
+		"leisdavote",
+		"leisdavot",
+		"leisite",
+		"leisit",
+		"leistumėte",
+		"leistumėt",
+		"leisk",
+		"leiski",
+		"leiskime",
+		"leiskim",
+		"leiskite",
+		"leiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "léisk, léiski",
 					"secondPlural": "léiskite, léiskit",
 					"firstPlural": "léiskime, léiskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "leidžiu",
+					"secondSingular": "leidi",
+					"thirdSingular": "leidžia",
+					"firstPlural": "leidžiame, leidžiam",
+					"secondPlural": "leidžiate, leidžiat",
+					"thirdPlural": "leidžia"
+				},
+				"past": {
+					"firstSingular": "leidau",
+					"secondSingular": "leidai",
+					"thirdSingular": "leido",
+					"firstPlural": "leidome, leidom",
+					"secondPlural": "leidote, leidot",
+					"thirdPlural": "leido"
+				},
+				"pastFrequent": {
+					"firstSingular": "leisdavau",
+					"secondSingular": "leisdavai",
+					"thirdSingular": "leisdavo",
+					"firstPlural": "leisdavome, leisdavom",
+					"secondPlural": "leisdavote, leisdavot",
+					"thirdPlural": "leisdavo"
+				},
+				"future": {
+					"firstSingular": "leisiu",
+					"secondSingular": "leisi",
+					"thirdSingular": "leis",
+					"firstPlural": "leisime, leisim",
+					"secondPlural": "leisite, leisit",
+					"thirdPlural": "leis"
+				},
+				"conditional": {
+					"firstSingular": "leisčiau",
+					"secondSingular": "leistum, leistumei",
+					"thirdSingular": "leistų",
+					"firstPlural": "leistumėme, leistumėm, leistume",
+					"secondPlural": "leistumėte, leistumėt",
+					"thirdPlural": "leistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "leisk, leiski",
+					"secondPlural": "leiskite, leiskit",
+					"firstPlural": "leiskime, leiskim"
 				}
 			}
 		}

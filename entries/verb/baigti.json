@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "baĩgti",
 	"plain": "baigti",
+	"stressedForms": [
+		"baĩgti"
+	],
+	"plainForms": [
+		"baigti",
+		"baigiu",
+		"baigiau",
+		"baigdavau",
+		"baigsiu",
+		"baigčiau",
+		"baigi",
+		"baigei",
+		"baigdavai",
+		"baigsi",
+		"baigtum",
+		"baigtumei",
+		"baigia",
+		"baigė",
+		"baigdavo",
+		"baigs",
+		"baigtų",
+		"baigiame",
+		"baigiam",
+		"baigėme",
+		"baigėm",
+		"baigdavome",
+		"baigdavom",
+		"baigsime",
+		"baigsim",
+		"baigtumėme",
+		"baigtumėm",
+		"baigtume",
+		"baigiate",
+		"baigiat",
+		"baigėte",
+		"baigėt",
+		"baigdavote",
+		"baigdavot",
+		"baigsite",
+		"baigsit",
+		"baigtumėte",
+		"baigtumėt",
+		"baik",
+		"baiki",
+		"baikime",
+		"baikim",
+		"baikite",
+		"baikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "baĩk, baĩki",
 					"secondPlural": "baĩkite, baĩkit",
 					"firstPlural": "baĩkime, baĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "baigiu",
+					"secondSingular": "baigi",
+					"thirdSingular": "baigia",
+					"firstPlural": "baigiame, baigiam",
+					"secondPlural": "baigiate, baigiat",
+					"thirdPlural": "baigia"
+				},
+				"past": {
+					"firstSingular": "baigiau",
+					"secondSingular": "baigei",
+					"thirdSingular": "baigė",
+					"firstPlural": "baigėme, baigėm",
+					"secondPlural": "baigėte, baigėt",
+					"thirdPlural": "baigė"
+				},
+				"pastFrequent": {
+					"firstSingular": "baigdavau",
+					"secondSingular": "baigdavai",
+					"thirdSingular": "baigdavo",
+					"firstPlural": "baigdavome, baigdavom",
+					"secondPlural": "baigdavote, baigdavot",
+					"thirdPlural": "baigdavo"
+				},
+				"future": {
+					"firstSingular": "baigsiu",
+					"secondSingular": "baigsi",
+					"thirdSingular": "baigs",
+					"firstPlural": "baigsime, baigsim",
+					"secondPlural": "baigsite, baigsit",
+					"thirdPlural": "baigs"
+				},
+				"conditional": {
+					"firstSingular": "baigčiau",
+					"secondSingular": "baigtum, baigtumei",
+					"thirdSingular": "baigtų",
+					"firstPlural": "baigtumėme, baigtumėm, baigtume",
+					"secondPlural": "baigtumėte, baigtumėt",
+					"thirdPlural": "baigtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "baik, baiki",
+					"secondPlural": "baikite, baikit",
+					"firstPlural": "baikime, baikim"
 				}
 			}
 		}

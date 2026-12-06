@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nẽrimas",
 	"plain": "nerimas",
+	"stressedForms": [
+		"nẽrimas"
+	],
+	"plainForms": [
+		"nerimas",
+		"nerimai",
+		"nerimo",
+		"nerimų",
+		"nerimui",
+		"nerimams",
+		"nerimą",
+		"nerimus",
+		"nerimu",
+		"nerimais",
+		"nerime",
+		"nerimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nẽrimais",
 					"locative": "nẽrimuose",
 					"vocative": "nẽrimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nerimas",
+					"genitive": "nerimo",
+					"dative": "nerimui",
+					"accusative": "nerimą",
+					"instrumental": "nerimu",
+					"locative": "nerime",
+					"vocative": "nerime"
+				},
+				"plural": {
+					"nominative": "nerimai",
+					"genitive": "nerimų",
+					"dative": "nerimams",
+					"accusative": "nerimus",
+					"instrumental": "nerimais",
+					"locative": "nerimuose",
+					"vocative": "nerimai"
 				}
 			}
 		}

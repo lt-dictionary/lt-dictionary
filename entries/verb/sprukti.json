@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "sprùkti",
 	"plain": "sprukti",
+	"stressedForms": [
+		"sprùkti"
+	],
+	"plainForms": [
+		"sprukti",
+		"spruku",
+		"sprukau",
+		"sprukdavau",
+		"spruksiu",
+		"sprukčiau",
+		"spruki",
+		"sprukai",
+		"sprukdavai",
+		"spruksi",
+		"spruktum",
+		"spruktumei",
+		"spruka",
+		"spruko",
+		"sprukdavo",
+		"spruks",
+		"spruktų",
+		"sprukame",
+		"sprukam",
+		"sprukome",
+		"sprukom",
+		"sprukdavome",
+		"sprukdavom",
+		"spruksime",
+		"spruksim",
+		"spruktumėme",
+		"spruktumėm",
+		"spruktume",
+		"sprukate",
+		"sprukat",
+		"sprukote",
+		"sprukot",
+		"sprukdavote",
+		"sprukdavot",
+		"spruksite",
+		"spruksit",
+		"spruktumėte",
+		"spruktumėt",
+		"spruk",
+		"sprukime",
+		"sprukim",
+		"sprukite",
+		"sprukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "sprùk, sprùki",
 					"secondPlural": "sprùkite, sprùkit",
 					"firstPlural": "sprùkime, sprùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "spruku",
+					"secondSingular": "spruki",
+					"thirdSingular": "spruka",
+					"firstPlural": "sprukame, sprukam",
+					"secondPlural": "sprukate, sprukat",
+					"thirdPlural": "spruka"
+				},
+				"past": {
+					"firstSingular": "sprukau",
+					"secondSingular": "sprukai",
+					"thirdSingular": "spruko",
+					"firstPlural": "sprukome, sprukom",
+					"secondPlural": "sprukote, sprukot",
+					"thirdPlural": "spruko"
+				},
+				"pastFrequent": {
+					"firstSingular": "sprukdavau",
+					"secondSingular": "sprukdavai",
+					"thirdSingular": "sprukdavo",
+					"firstPlural": "sprukdavome, sprukdavom",
+					"secondPlural": "sprukdavote, sprukdavot",
+					"thirdPlural": "sprukdavo"
+				},
+				"future": {
+					"firstSingular": "spruksiu",
+					"secondSingular": "spruksi",
+					"thirdSingular": "spruks",
+					"firstPlural": "spruksime, spruksim",
+					"secondPlural": "spruksite, spruksit",
+					"thirdPlural": "spruks"
+				},
+				"conditional": {
+					"firstSingular": "sprukčiau",
+					"secondSingular": "spruktum, spruktumei",
+					"thirdSingular": "spruktų",
+					"firstPlural": "spruktumėme, spruktumėm, spruktume",
+					"secondPlural": "spruktumėte, spruktumėt",
+					"thirdPlural": "spruktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "spruk, spruki",
+					"secondPlural": "sprukite, sprukit",
+					"firstPlural": "sprukime, sprukim"
 				}
 			}
 		}

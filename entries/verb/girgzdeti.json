@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "girgždė́ti",
 	"plain": "girgždėti",
+	"stressedForms": [
+		"girgždė́ti"
+	],
+	"plainForms": [
+		"girgždėti",
+		"girgždu",
+		"girgždėjau",
+		"girgždėdavau",
+		"girgždėsiu",
+		"girgždėčiau",
+		"girgždi",
+		"girgždėjai",
+		"girgždėdavai",
+		"girgždėsi",
+		"girgždėtum",
+		"girgždėtumei",
+		"girgžda",
+		"girgždėjo",
+		"girgždėdavo",
+		"girgždės",
+		"girgždėtų",
+		"girgždame",
+		"girgždam",
+		"girgždėjome",
+		"girgždėjom",
+		"girgždėdavome",
+		"girgždėdavom",
+		"girgždėsime",
+		"girgždėsim",
+		"girgždėtumėme",
+		"girgždėtumėm",
+		"girgždėtume",
+		"girgždate",
+		"girgždat",
+		"girgždėjote",
+		"girgždėjot",
+		"girgždėdavote",
+		"girgždėdavot",
+		"girgždėsite",
+		"girgždėsit",
+		"girgždėtumėte",
+		"girgždėtumėt",
+		"girgždėk",
+		"girgždėki",
+		"girgždėkime",
+		"girgždėkim",
+		"girgždėkite",
+		"girgždėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "girgždė́k, girgždė́ki",
 					"secondPlural": "girgždė́kite, girgždė́kit",
 					"firstPlural": "girgždė́kime, girgždė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "girgždu",
+					"secondSingular": "girgždi",
+					"thirdSingular": "girgžda",
+					"firstPlural": "girgždame, girgždam",
+					"secondPlural": "girgždate, girgždat",
+					"thirdPlural": "girgžda"
+				},
+				"past": {
+					"firstSingular": "girgždėjau",
+					"secondSingular": "girgždėjai",
+					"thirdSingular": "girgždėjo",
+					"firstPlural": "girgždėjome, girgždėjom",
+					"secondPlural": "girgždėjote, girgždėjot",
+					"thirdPlural": "girgždėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "girgždėdavau",
+					"secondSingular": "girgždėdavai",
+					"thirdSingular": "girgždėdavo",
+					"firstPlural": "girgždėdavome, girgždėdavom",
+					"secondPlural": "girgždėdavote, girgždėdavot",
+					"thirdPlural": "girgždėdavo"
+				},
+				"future": {
+					"firstSingular": "girgždėsiu",
+					"secondSingular": "girgždėsi",
+					"thirdSingular": "girgždės",
+					"firstPlural": "girgždėsime, girgždėsim",
+					"secondPlural": "girgždėsite, girgždėsit",
+					"thirdPlural": "girgždės"
+				},
+				"conditional": {
+					"firstSingular": "girgždėčiau",
+					"secondSingular": "girgždėtum, girgždėtumei",
+					"thirdSingular": "girgždėtų",
+					"firstPlural": "girgždėtumėme, girgždėtumėm, girgždėtume",
+					"secondPlural": "girgždėtumėte, girgždėtumėt",
+					"thirdPlural": "girgždėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "girgždėk, girgždėki",
+					"secondPlural": "girgždėkite, girgždėkit",
+					"firstPlural": "girgždėkime, girgždėkim"
 				}
 			}
 		}

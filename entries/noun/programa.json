@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "programà",
 	"plain": "programa",
+	"stressedForms": [
+		"programà"
+	],
+	"plainForms": [
+		"programa",
+		"programos",
+		"programų",
+		"programai",
+		"programoms",
+		"programą",
+		"programas",
+		"programomis",
+		"programoje",
+		"programose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "progrãmomis",
 					"locative": "progrãmose",
 					"vocative": "progrãmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "programa",
+					"genitive": "programos",
+					"dative": "programai",
+					"accusative": "programą",
+					"instrumental": "programa",
+					"locative": "programoje",
+					"vocative": "programa"
+				},
+				"plural": {
+					"nominative": "programos",
+					"genitive": "programų",
+					"dative": "programoms",
+					"accusative": "programas",
+					"instrumental": "programomis",
+					"locative": "programose",
+					"vocative": "programos"
 				}
 			}
 		}

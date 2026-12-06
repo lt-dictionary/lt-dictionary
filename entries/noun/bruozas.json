@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bruõžas",
 	"plain": "bruožas",
+	"stressedForms": [
+		"bruõžas"
+	],
+	"plainForms": [
+		"bruožas",
+		"bruožai",
+		"bruožo",
+		"bruožų",
+		"bruožui",
+		"bruožams",
+		"bruožą",
+		"bruožus",
+		"bruožu",
+		"bruožais",
+		"bruože",
+		"bruožuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bruožaĩs",
 					"locative": "bruožuosè",
 					"vocative": "bruožaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bruožas",
+					"genitive": "bruožo",
+					"dative": "bruožui",
+					"accusative": "bruožą",
+					"instrumental": "bruožu",
+					"locative": "bruože",
+					"vocative": "bruože"
+				},
+				"plural": {
+					"nominative": "bruožai",
+					"genitive": "bruožų",
+					"dative": "bruožams",
+					"accusative": "bruožus",
+					"instrumental": "bruožais",
+					"locative": "bruožuose",
+					"vocative": "bruožai"
 				}
 			}
 		}

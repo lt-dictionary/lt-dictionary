@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pleĩskana",
 	"plain": "pleiskana",
+	"stressedForms": [
+		"pleĩskana"
+	],
+	"plainForms": [
+		"pleiskana",
+		"pleiskanos",
+		"pleiskanų",
+		"pleiskanai",
+		"pleiskanoms",
+		"pleiskaną",
+		"pleiskanas",
+		"pleiskanomis",
+		"pleiskanoje",
+		"pleiskanose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pleĩskanomis",
 					"locative": "pleĩskanose",
 					"vocative": "pleĩskanos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pleiskana",
+					"genitive": "pleiskanos",
+					"dative": "pleiskanai",
+					"accusative": "pleiskaną",
+					"instrumental": "pleiskana",
+					"locative": "pleiskanoje",
+					"vocative": "pleiskana"
+				},
+				"plural": {
+					"nominative": "pleiskanos",
+					"genitive": "pleiskanų",
+					"dative": "pleiskanoms",
+					"accusative": "pleiskanas",
+					"instrumental": "pleiskanomis",
+					"locative": "pleiskanose",
+					"vocative": "pleiskanos"
 				}
 			}
 		}

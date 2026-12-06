@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "pùsaklis",
 	"plain": "pusaklis",
+	"stressedForms": [
+		"pùsaklis"
+	],
+	"plainForms": [
+		"pusaklis",
+		"pusakliai",
+		"pusaklė",
+		"pusaklės",
+		"pusaklio",
+		"pusaklių",
+		"pusakliam",
+		"pusakliams",
+		"pusaklei",
+		"pusaklėms",
+		"pusaklį",
+		"pusaklius",
+		"pusaklę",
+		"pusakles",
+		"pusakliu",
+		"pusakliais",
+		"pusakle",
+		"pusaklėmis",
+		"pusakliame",
+		"pusakliuose",
+		"pusaklėje",
+		"pusaklėse",
+		"pusaklysis",
+		"pusaklieji",
+		"pusaklioji",
+		"pusakliosios",
+		"pusakliojo",
+		"pusakliųjų",
+		"pusakliajam",
+		"pusakliesiems",
+		"pusakliajai",
+		"pusakliosioms",
+		"pusaklįjį",
+		"pusakliuosius",
+		"pusakliąją",
+		"pusakliąsias",
+		"pusakliuoju",
+		"pusakliaisiais",
+		"pusakliąja",
+		"pusakliosiomis",
+		"pusakliajame",
+		"pusakliuosiuose",
+		"pusakliojoje",
+		"pusakliosiose",
+		"pusaklesnis",
+		"pusaklesni",
+		"pusaklesnė",
+		"pusaklesnės",
+		"pusaklesnio",
+		"pusaklesnių",
+		"pusaklesniam",
+		"pusaklesniems",
+		"pusaklesnei",
+		"pusaklesnėms",
+		"pusaklesnį",
+		"pusaklesnius",
+		"pusaklesnę",
+		"pusaklesnes",
+		"pusaklesniu",
+		"pusaklesniais",
+		"pusaklesne",
+		"pusaklesnėmis",
+		"pusaklesniame",
+		"pusaklesniuose",
+		"pusaklesnėje",
+		"pusaklesnėse",
+		"pusakliausias",
+		"pusakliausi",
+		"pusakliausia",
+		"pusakliausios",
+		"pusakliausio",
+		"pusakliausių",
+		"pusakliausiam",
+		"pusakliausiems",
+		"pusakliausiai",
+		"pusakliausioms",
+		"pusakliausią",
+		"pusakliausius",
+		"pusakliausiu",
+		"pusakliausiais",
+		"pusakliausiomis",
+		"pusakliausiame",
+		"pusakliausiuose",
+		"pusakliausioje",
+		"pusakliausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "pusakliáusiomis",
 					"locative": "pusakliáusiose",
 					"vocative": "pusakliáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pusaklis",
+					"genitive": "pusaklio",
+					"dative": "pusakliam",
+					"accusative": "pusaklį",
+					"instrumental": "pusakliu",
+					"locative": "pusakliame",
+					"vocative": "pusaklis"
+				},
+				"masculine.plural": {
+					"nominative": "pusakliai",
+					"genitive": "pusaklių",
+					"dative": "pusakliams",
+					"accusative": "pusaklius",
+					"instrumental": "pusakliais",
+					"locative": "pusakliuose",
+					"vocative": "pusakliai"
+				},
+				"feminine.singular": {
+					"nominative": "pusaklė",
+					"genitive": "pusaklės",
+					"dative": "pusaklei",
+					"accusative": "pusaklę",
+					"instrumental": "pusakle",
+					"locative": "pusaklėje",
+					"vocative": "pusaklė"
+				},
+				"feminine.plural": {
+					"nominative": "pusaklės",
+					"genitive": "pusaklių",
+					"dative": "pusaklėms",
+					"accusative": "pusakles",
+					"instrumental": "pusaklėmis",
+					"locative": "pusaklėse",
+					"vocative": "pusaklės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pusaklysis",
+					"genitive": "pusakliojo",
+					"dative": "pusakliajam",
+					"accusative": "pusaklįjį",
+					"instrumental": "pusakliuoju",
+					"locative": "pusakliajame",
+					"vocative": "pusaklysis"
+				},
+				"masculine.plural": {
+					"nominative": "pusaklieji",
+					"genitive": "pusakliųjų",
+					"dative": "pusakliesiems",
+					"accusative": "pusakliuosius",
+					"instrumental": "pusakliaisiais",
+					"locative": "pusakliuosiuose",
+					"vocative": "pusaklieji"
+				},
+				"feminine.singular": {
+					"nominative": "pusaklioji",
+					"genitive": "pusakliosios",
+					"dative": "pusakliajai",
+					"accusative": "pusakliąją",
+					"instrumental": "pusakliąja",
+					"locative": "pusakliojoje",
+					"vocative": "pusaklioji"
+				},
+				"feminine.plural": {
+					"nominative": "pusakliosios",
+					"genitive": "pusakliųjų",
+					"dative": "pusakliosioms",
+					"accusative": "pusakliąsias",
+					"instrumental": "pusakliosiomis",
+					"locative": "pusakliosiose",
+					"vocative": "pusakliosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pusaklesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pusaklesnis",
+					"genitive": "pusaklesnio",
+					"dative": "pusaklesniam",
+					"accusative": "pusaklesnį",
+					"instrumental": "pusaklesniu",
+					"locative": "pusaklesniame",
+					"vocative": "pusaklesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pusaklesni",
+					"genitive": "pusaklesnių",
+					"dative": "pusaklesniems",
+					"accusative": "pusaklesnius",
+					"instrumental": "pusaklesniais",
+					"locative": "pusaklesniuose",
+					"vocative": "pusaklesni"
+				},
+				"feminine.singular": {
+					"nominative": "pusaklesnė",
+					"genitive": "pusaklesnės",
+					"dative": "pusaklesnei",
+					"accusative": "pusaklesnę",
+					"instrumental": "pusaklesne",
+					"locative": "pusaklesnėje",
+					"vocative": "pusaklesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pusaklesnės",
+					"genitive": "pusaklesnių",
+					"dative": "pusaklesnėms",
+					"accusative": "pusaklesnes",
+					"instrumental": "pusaklesnėmis",
+					"locative": "pusaklesnėse",
+					"vocative": "pusaklesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pusakliausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pusakliausias",
+					"genitive": "pusakliausio",
+					"dative": "pusakliausiam",
+					"accusative": "pusakliausią",
+					"instrumental": "pusakliausiu",
+					"locative": "pusakliausiame",
+					"vocative": "pusakliausias"
+				},
+				"masculine.plural": {
+					"nominative": "pusakliausi",
+					"genitive": "pusakliausių",
+					"dative": "pusakliausiems",
+					"accusative": "pusakliausius",
+					"instrumental": "pusakliausiais",
+					"locative": "pusakliausiuose",
+					"vocative": "pusakliausi"
+				},
+				"feminine.singular": {
+					"nominative": "pusakliausia",
+					"genitive": "pusakliausios",
+					"dative": "pusakliausiai",
+					"accusative": "pusakliausią",
+					"instrumental": "pusakliausia",
+					"locative": "pusakliausioje",
+					"vocative": "pusakliausia"
+				},
+				"feminine.plural": {
+					"nominative": "pusakliausios",
+					"genitive": "pusakliausių",
+					"dative": "pusakliausioms",
+					"accusative": "pusakliausias",
+					"instrumental": "pusakliausiomis",
+					"locative": "pusakliausiose",
+					"vocative": "pusakliausios"
 				}
 			}
 		}

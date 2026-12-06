@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kemsýnas",
 	"plain": "kemsynas",
+	"stressedForms": [
+		"kemsýnas"
+	],
+	"plainForms": [
+		"kemsynas",
+		"kemsynai",
+		"kemsyno",
+		"kemsynų",
+		"kemsynui",
+		"kemsynams",
+		"kemsyną",
+		"kemsynus",
+		"kemsynu",
+		"kemsynais",
+		"kemsyne",
+		"kemsynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kemsýnais",
 					"locative": "kemsýnuose",
 					"vocative": "kemsýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kemsynas",
+					"genitive": "kemsyno",
+					"dative": "kemsynui",
+					"accusative": "kemsyną",
+					"instrumental": "kemsynu",
+					"locative": "kemsyne",
+					"vocative": "kemsyne"
+				},
+				"plural": {
+					"nominative": "kemsynai",
+					"genitive": "kemsynų",
+					"dative": "kemsynams",
+					"accusative": "kemsynus",
+					"instrumental": "kemsynais",
+					"locative": "kemsynuose",
+					"vocative": "kemsynai"
 				}
 			}
 		}

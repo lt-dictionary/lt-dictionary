@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kilomètras",
 	"plain": "kilometras",
+	"stressedForms": [
+		"kilomètras"
+	],
+	"plainForms": [
+		"kilometras",
+		"kilometrai",
+		"kilometro",
+		"kilometrų",
+		"kilometrui",
+		"kilometrams",
+		"kilometrą",
+		"kilometrus",
+		"kilometru",
+		"kilometrais",
+		"kilometre",
+		"kilometruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kilomètrais",
 					"locative": "kilomètruose",
 					"vocative": "kilomètrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kilometras",
+					"genitive": "kilometro",
+					"dative": "kilometrui",
+					"accusative": "kilometrą",
+					"instrumental": "kilometru",
+					"locative": "kilometre",
+					"vocative": "kilometre"
+				},
+				"plural": {
+					"nominative": "kilometrai",
+					"genitive": "kilometrų",
+					"dative": "kilometrams",
+					"accusative": "kilometrus",
+					"instrumental": "kilometrais",
+					"locative": "kilometruose",
+					"vocative": "kilometrai"
 				}
 			}
 		}

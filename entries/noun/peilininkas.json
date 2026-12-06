@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "peĩlininkas",
 	"plain": "peilininkas",
+	"stressedForms": [
+		"peĩlininkas"
+	],
+	"plainForms": [
+		"peilininkas",
+		"peilininkai",
+		"peilininko",
+		"peilininkų",
+		"peilininkui",
+		"peilininkams",
+		"peilininką",
+		"peilininkus",
+		"peilininku",
+		"peilininkais",
+		"peilininke",
+		"peilininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "peĩlininkais",
 					"locative": "peĩlininkuose",
 					"vocative": "peĩlininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "peilininkas",
+					"genitive": "peilininko",
+					"dative": "peilininkui",
+					"accusative": "peilininką",
+					"instrumental": "peilininku",
+					"locative": "peilininke",
+					"vocative": "peilininke"
+				},
+				"plural": {
+					"nominative": "peilininkai",
+					"genitive": "peilininkų",
+					"dative": "peilininkams",
+					"accusative": "peilininkus",
+					"instrumental": "peilininkais",
+					"locative": "peilininkuose",
+					"vocative": "peilininkai"
 				}
 			}
 		}

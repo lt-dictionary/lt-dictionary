@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "diẽgti",
 	"plain": "diegti",
+	"stressedForms": [
+		"diẽgti"
+	],
+	"plainForms": [
+		"diegti",
+		"diegiu",
+		"diegiau",
+		"diegdavau",
+		"diegsiu",
+		"diegčiau",
+		"diegi",
+		"diegei",
+		"diegdavai",
+		"diegsi",
+		"diegtum",
+		"diegtumei",
+		"diegia",
+		"diegė",
+		"diegdavo",
+		"diegs",
+		"diegtų",
+		"diegiame",
+		"diegiam",
+		"diegėme",
+		"diegėm",
+		"diegdavome",
+		"diegdavom",
+		"diegsime",
+		"diegsim",
+		"diegtumėme",
+		"diegtumėm",
+		"diegtume",
+		"diegiate",
+		"diegiat",
+		"diegėte",
+		"diegėt",
+		"diegdavote",
+		"diegdavot",
+		"diegsite",
+		"diegsit",
+		"diegtumėte",
+		"diegtumėt",
+		"diek",
+		"dieki",
+		"diekime",
+		"diekim",
+		"diekite",
+		"diekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "diẽk, diẽki",
 					"secondPlural": "diẽkite, diẽkit",
 					"firstPlural": "diẽkime, diẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "diegiu",
+					"secondSingular": "diegi",
+					"thirdSingular": "diegia",
+					"firstPlural": "diegiame, diegiam",
+					"secondPlural": "diegiate, diegiat",
+					"thirdPlural": "diegia"
+				},
+				"past": {
+					"firstSingular": "diegiau",
+					"secondSingular": "diegei",
+					"thirdSingular": "diegė",
+					"firstPlural": "diegėme, diegėm",
+					"secondPlural": "diegėte, diegėt",
+					"thirdPlural": "diegė"
+				},
+				"pastFrequent": {
+					"firstSingular": "diegdavau",
+					"secondSingular": "diegdavai",
+					"thirdSingular": "diegdavo",
+					"firstPlural": "diegdavome, diegdavom",
+					"secondPlural": "diegdavote, diegdavot",
+					"thirdPlural": "diegdavo"
+				},
+				"future": {
+					"firstSingular": "diegsiu",
+					"secondSingular": "diegsi",
+					"thirdSingular": "diegs",
+					"firstPlural": "diegsime, diegsim",
+					"secondPlural": "diegsite, diegsit",
+					"thirdPlural": "diegs"
+				},
+				"conditional": {
+					"firstSingular": "diegčiau",
+					"secondSingular": "diegtum, diegtumei",
+					"thirdSingular": "diegtų",
+					"firstPlural": "diegtumėme, diegtumėm, diegtume",
+					"secondPlural": "diegtumėte, diegtumėt",
+					"thirdPlural": "diegtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "diek, dieki",
+					"secondPlural": "diekite, diekit",
+					"firstPlural": "diekime, diekim"
 				}
 			}
 		}

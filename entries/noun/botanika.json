@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "botãnika",
 	"plain": "botanika",
+	"stressedForms": [
+		"botãnika"
+	],
+	"plainForms": [
+		"botanika",
+		"botanikos",
+		"botanikų",
+		"botanikai",
+		"botanikoms",
+		"botaniką",
+		"botanikas",
+		"botanikomis",
+		"botanikoje",
+		"botanikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "botãnikomis",
 					"locative": "botãnikose",
 					"vocative": "botãnikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "botanika",
+					"genitive": "botanikos",
+					"dative": "botanikai",
+					"accusative": "botaniką",
+					"instrumental": "botanika",
+					"locative": "botanikoje",
+					"vocative": "botanika"
+				},
+				"plural": {
+					"nominative": "botanikos",
+					"genitive": "botanikų",
+					"dative": "botanikoms",
+					"accusative": "botanikas",
+					"instrumental": "botanikomis",
+					"locative": "botanikose",
+					"vocative": "botanikos"
 				}
 			}
 		}

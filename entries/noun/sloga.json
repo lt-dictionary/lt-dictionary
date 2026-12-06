@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "slogà",
 	"plain": "sloga",
+	"stressedForms": [
+		"slogà"
+	],
+	"plainForms": [
+		"sloga",
+		"slogos",
+		"slogų",
+		"slogai",
+		"slogoms",
+		"slogą",
+		"slogas",
+		"slogomis",
+		"slogoje",
+		"slogose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "slogomìs",
 					"locative": "slogosè",
 					"vocative": "slõgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sloga",
+					"genitive": "slogos",
+					"dative": "slogai",
+					"accusative": "slogą",
+					"instrumental": "sloga",
+					"locative": "slogoje",
+					"vocative": "sloga"
+				},
+				"plural": {
+					"nominative": "slogos",
+					"genitive": "slogų",
+					"dative": "slogoms",
+					"accusative": "slogas",
+					"instrumental": "slogomis",
+					"locative": "slogose",
+					"vocative": "slogos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "juokáuti",
 	"plain": "juokauti",
+	"stressedForms": [
+		"juokáuti"
+	],
+	"plainForms": [
+		"juokauti",
+		"juokauju",
+		"juokavau",
+		"juokaudavau",
+		"juokausiu",
+		"juokaučiau",
+		"juokauji",
+		"juokavai",
+		"juokaudavai",
+		"juokausi",
+		"juokautum",
+		"juokautumei",
+		"juokauja",
+		"juokavo",
+		"juokaudavo",
+		"juokaus",
+		"juokautų",
+		"juokaujame",
+		"juokaujam",
+		"juokavome",
+		"juokavom",
+		"juokaudavome",
+		"juokaudavom",
+		"juokausime",
+		"juokausim",
+		"juokautumėme",
+		"juokautumėm",
+		"juokautume",
+		"juokaujate",
+		"juokaujat",
+		"juokavote",
+		"juokavot",
+		"juokaudavote",
+		"juokaudavot",
+		"juokausite",
+		"juokausit",
+		"juokautumėte",
+		"juokautumėt",
+		"juokauk",
+		"juokauki",
+		"juokaukime",
+		"juokaukim",
+		"juokaukite",
+		"juokaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "juokáuk, juokáuki",
 					"secondPlural": "juokáukite, juokáukit",
 					"firstPlural": "juokáukime, juokáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "juokauju",
+					"secondSingular": "juokauji",
+					"thirdSingular": "juokauja",
+					"firstPlural": "juokaujame, juokaujam",
+					"secondPlural": "juokaujate, juokaujat",
+					"thirdPlural": "juokauja"
+				},
+				"past": {
+					"firstSingular": "juokavau",
+					"secondSingular": "juokavai",
+					"thirdSingular": "juokavo",
+					"firstPlural": "juokavome, juokavom",
+					"secondPlural": "juokavote, juokavot",
+					"thirdPlural": "juokavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "juokaudavau",
+					"secondSingular": "juokaudavai",
+					"thirdSingular": "juokaudavo",
+					"firstPlural": "juokaudavome, juokaudavom",
+					"secondPlural": "juokaudavote, juokaudavot",
+					"thirdPlural": "juokaudavo"
+				},
+				"future": {
+					"firstSingular": "juokausiu",
+					"secondSingular": "juokausi",
+					"thirdSingular": "juokaus",
+					"firstPlural": "juokausime, juokausim",
+					"secondPlural": "juokausite, juokausit",
+					"thirdPlural": "juokaus"
+				},
+				"conditional": {
+					"firstSingular": "juokaučiau",
+					"secondSingular": "juokautum, juokautumei",
+					"thirdSingular": "juokautų",
+					"firstPlural": "juokautumėme, juokautumėm, juokautume",
+					"secondPlural": "juokautumėte, juokautumėt",
+					"thirdPlural": "juokautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "juokauk, juokauki",
+					"secondPlural": "juokaukite, juokaukit",
+					"firstPlural": "juokaukime, juokaukim"
 				}
 			}
 		}

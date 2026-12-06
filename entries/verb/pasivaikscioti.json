@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pasiváikščioti",
 	"plain": "pasivaikščioti",
+	"stressedForms": [
+		"pasiváikščioti"
+	],
+	"plainForms": [
+		"pasivaikščioti",
+		"pasivaikščioju",
+		"pasivaikščiojau",
+		"pasivaikščiodavau",
+		"pasivaikščiosiu",
+		"pasivaikščiočiau",
+		"pasivaikščioji",
+		"pasivaikščiojai",
+		"pasivaikščiodavai",
+		"pasivaikščiosi",
+		"pasivaikščiotum",
+		"pasivaikščiotumei",
+		"pasivaikščioja",
+		"pasivaikščiojo",
+		"pasivaikščiodavo",
+		"pasivaikščios",
+		"pasivaikščiotų",
+		"pasivaikščiojame",
+		"pasivaikščiojam",
+		"pasivaikščiojome",
+		"pasivaikščiojom",
+		"pasivaikščiodavome",
+		"pasivaikščiodavom",
+		"pasivaikščiosime",
+		"pasivaikščiosim",
+		"pasivaikščiotumėme",
+		"pasivaikščiotumėm",
+		"pasivaikščiotume",
+		"pasivaikščiojate",
+		"pasivaikščiojat",
+		"pasivaikščiojote",
+		"pasivaikščiojot",
+		"pasivaikščiodavote",
+		"pasivaikščiodavot",
+		"pasivaikščiosite",
+		"pasivaikščiosit",
+		"pasivaikščiotumėte",
+		"pasivaikščiotumėt",
+		"pasivaikščiok",
+		"pasivaikščioki",
+		"pasivaikščiokime",
+		"pasivaikščiokim",
+		"pasivaikščiokite",
+		"pasivaikščiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pasiváikščiok, pasiváikščioki",
 					"secondPlural": "pasiváikščiokite, pasiváikščiokit",
 					"firstPlural": "pasiváikščiokime, pasiváikščiokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pasivaikščioju",
+					"secondSingular": "pasivaikščioji",
+					"thirdSingular": "pasivaikščioja",
+					"firstPlural": "pasivaikščiojame, pasivaikščiojam",
+					"secondPlural": "pasivaikščiojate, pasivaikščiojat",
+					"thirdPlural": "pasivaikščioja"
+				},
+				"past": {
+					"firstSingular": "pasivaikščiojau",
+					"secondSingular": "pasivaikščiojai",
+					"thirdSingular": "pasivaikščiojo",
+					"firstPlural": "pasivaikščiojome, pasivaikščiojom",
+					"secondPlural": "pasivaikščiojote, pasivaikščiojot",
+					"thirdPlural": "pasivaikščiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pasivaikščiodavau",
+					"secondSingular": "pasivaikščiodavai",
+					"thirdSingular": "pasivaikščiodavo",
+					"firstPlural": "pasivaikščiodavome, pasivaikščiodavom",
+					"secondPlural": "pasivaikščiodavote, pasivaikščiodavot",
+					"thirdPlural": "pasivaikščiodavo"
+				},
+				"future": {
+					"firstSingular": "pasivaikščiosiu",
+					"secondSingular": "pasivaikščiosi",
+					"thirdSingular": "pasivaikščios",
+					"firstPlural": "pasivaikščiosime, pasivaikščiosim",
+					"secondPlural": "pasivaikščiosite, pasivaikščiosit",
+					"thirdPlural": "pasivaikščios"
+				},
+				"conditional": {
+					"firstSingular": "pasivaikščiočiau",
+					"secondSingular": "pasivaikščiotum, pasivaikščiotumei",
+					"thirdSingular": "pasivaikščiotų",
+					"firstPlural": "pasivaikščiotumėme, pasivaikščiotumėm, pasivaikščiotume",
+					"secondPlural": "pasivaikščiotumėte, pasivaikščiotumėt",
+					"thirdPlural": "pasivaikščiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pasivaikščiok, pasivaikščioki",
+					"secondPlural": "pasivaikščiokite, pasivaikščiokit",
+					"firstPlural": "pasivaikščiokime, pasivaikščiokim"
 				}
 			}
 		}

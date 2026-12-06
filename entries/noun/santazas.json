@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šantãžas",
 	"plain": "šantažas",
+	"stressedForms": [
+		"šantãžas"
+	],
+	"plainForms": [
+		"šantažas",
+		"šantažai",
+		"šantažo",
+		"šantažų",
+		"šantažui",
+		"šantažams",
+		"šantažą",
+		"šantažus",
+		"šantažu",
+		"šantažais",
+		"šantaže",
+		"šantažuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šantãžais",
 					"locative": "šantãžuose",
 					"vocative": "šantãžai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šantažas",
+					"genitive": "šantažo",
+					"dative": "šantažui",
+					"accusative": "šantažą",
+					"instrumental": "šantažu",
+					"locative": "šantaže",
+					"vocative": "šantaže"
+				},
+				"plural": {
+					"nominative": "šantažai",
+					"genitive": "šantažų",
+					"dative": "šantažams",
+					"accusative": "šantažus",
+					"instrumental": "šantažais",
+					"locative": "šantažuose",
+					"vocative": "šantažai"
 				}
 			}
 		}

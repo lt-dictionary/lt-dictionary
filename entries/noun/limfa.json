@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lìmfa",
 	"plain": "limfa",
+	"stressedForms": [
+		"lìmfa"
+	],
+	"plainForms": [
+		"limfa",
+		"limfos",
+		"limfų",
+		"limfai",
+		"limfoms",
+		"limfą",
+		"limfas",
+		"limfomis",
+		"limfoje",
+		"limfose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lìmfomis",
 					"locative": "lìmfose",
 					"vocative": "lìmfos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "limfa",
+					"genitive": "limfos",
+					"dative": "limfai",
+					"accusative": "limfą",
+					"instrumental": "limfa",
+					"locative": "limfoje",
+					"vocative": "limfa"
+				},
+				"plural": {
+					"nominative": "limfos",
+					"genitive": "limfų",
+					"dative": "limfoms",
+					"accusative": "limfas",
+					"instrumental": "limfomis",
+					"locative": "limfose",
+					"vocative": "limfos"
 				}
 			}
 		}

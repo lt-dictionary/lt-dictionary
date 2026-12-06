@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kèpti",
 	"plain": "kepti",
+	"stressedForms": [
+		"kèpti"
+	],
+	"plainForms": [
+		"kepti",
+		"kepu",
+		"kepiau",
+		"kepdavau",
+		"kepsiu",
+		"kepčiau",
+		"kepi",
+		"kepei",
+		"kepdavai",
+		"kepsi",
+		"keptum",
+		"keptumei",
+		"kepa",
+		"kepė",
+		"kepdavo",
+		"keps",
+		"keptų",
+		"kepame",
+		"kepam",
+		"kepėme",
+		"kepėm",
+		"kepdavome",
+		"kepdavom",
+		"kepsime",
+		"kepsim",
+		"keptumėme",
+		"keptumėm",
+		"keptume",
+		"kepate",
+		"kepat",
+		"kepėte",
+		"kepėt",
+		"kepdavote",
+		"kepdavot",
+		"kepsite",
+		"kepsit",
+		"keptumėte",
+		"keptumėt",
+		"kepk",
+		"kepki",
+		"kepkime",
+		"kepkim",
+		"kepkite",
+		"kepkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kèpk, kèpki",
 					"secondPlural": "kèpkite, kèpkit",
 					"firstPlural": "kèpkime, kèpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kepu",
+					"secondSingular": "kepi",
+					"thirdSingular": "kepa",
+					"firstPlural": "kepame, kepam",
+					"secondPlural": "kepate, kepat",
+					"thirdPlural": "kepa"
+				},
+				"past": {
+					"firstSingular": "kepiau",
+					"secondSingular": "kepei",
+					"thirdSingular": "kepė",
+					"firstPlural": "kepėme, kepėm",
+					"secondPlural": "kepėte, kepėt",
+					"thirdPlural": "kepė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kepdavau",
+					"secondSingular": "kepdavai",
+					"thirdSingular": "kepdavo",
+					"firstPlural": "kepdavome, kepdavom",
+					"secondPlural": "kepdavote, kepdavot",
+					"thirdPlural": "kepdavo"
+				},
+				"future": {
+					"firstSingular": "kepsiu",
+					"secondSingular": "kepsi",
+					"thirdSingular": "keps",
+					"firstPlural": "kepsime, kepsim",
+					"secondPlural": "kepsite, kepsit",
+					"thirdPlural": "keps"
+				},
+				"conditional": {
+					"firstSingular": "kepčiau",
+					"secondSingular": "keptum, keptumei",
+					"thirdSingular": "keptų",
+					"firstPlural": "keptumėme, keptumėm, keptume",
+					"secondPlural": "keptumėte, keptumėt",
+					"thirdPlural": "keptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kepk, kepki",
+					"secondPlural": "kepkite, kepkit",
+					"firstPlural": "kepkime, kepkim"
 				}
 			}
 		}

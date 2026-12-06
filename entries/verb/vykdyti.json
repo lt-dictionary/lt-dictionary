@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "výkdyti",
 	"plain": "vykdyti",
+	"stressedForms": [
+		"výkdyti"
+	],
+	"plainForms": [
+		"vykdyti",
+		"vykdau",
+		"vykdžiau",
+		"vykdydavau",
+		"vykdysiu",
+		"vykdyčiau",
+		"vykdai",
+		"vykdei",
+		"vykdydavai",
+		"vykdysi",
+		"vykdytum",
+		"vykdytumei",
+		"vykdo",
+		"vykdė",
+		"vykdydavo",
+		"vykdys",
+		"vykdytų",
+		"vykdome",
+		"vykdom",
+		"vykdėme",
+		"vykdėm",
+		"vykdydavome",
+		"vykdydavom",
+		"vykdysime",
+		"vykdysim",
+		"vykdytumėme",
+		"vykdytumėm",
+		"vykdytume",
+		"vykdote",
+		"vykdot",
+		"vykdėte",
+		"vykdėt",
+		"vykdydavote",
+		"vykdydavot",
+		"vykdysite",
+		"vykdysit",
+		"vykdytumėte",
+		"vykdytumėt",
+		"vykdyk",
+		"vykdyki",
+		"vykdykime",
+		"vykdykim",
+		"vykdykite",
+		"vykdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "výkdyk, výkdyki",
 					"secondPlural": "výkdykite, výkdykit",
 					"firstPlural": "výkdykime, výkdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vykdau",
+					"secondSingular": "vykdai",
+					"thirdSingular": "vykdo",
+					"firstPlural": "vykdome, vykdom",
+					"secondPlural": "vykdote, vykdot",
+					"thirdPlural": "vykdo"
+				},
+				"past": {
+					"firstSingular": "vykdžiau",
+					"secondSingular": "vykdei",
+					"thirdSingular": "vykdė",
+					"firstPlural": "vykdėme, vykdėm",
+					"secondPlural": "vykdėte, vykdėt",
+					"thirdPlural": "vykdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vykdydavau",
+					"secondSingular": "vykdydavai",
+					"thirdSingular": "vykdydavo",
+					"firstPlural": "vykdydavome, vykdydavom",
+					"secondPlural": "vykdydavote, vykdydavot",
+					"thirdPlural": "vykdydavo"
+				},
+				"future": {
+					"firstSingular": "vykdysiu",
+					"secondSingular": "vykdysi",
+					"thirdSingular": "vykdys",
+					"firstPlural": "vykdysime, vykdysim",
+					"secondPlural": "vykdysite, vykdysit",
+					"thirdPlural": "vykdys"
+				},
+				"conditional": {
+					"firstSingular": "vykdyčiau",
+					"secondSingular": "vykdytum, vykdytumei",
+					"thirdSingular": "vykdytų",
+					"firstPlural": "vykdytumėme, vykdytumėm, vykdytume",
+					"secondPlural": "vykdytumėte, vykdytumėt",
+					"thirdPlural": "vykdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vykdyk, vykdyki",
+					"secondPlural": "vykdykite, vykdykit",
+					"firstPlural": "vykdykime, vykdykim"
 				}
 			}
 		}

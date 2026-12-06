@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "ambasadõrius",
 	"plain": "ambasadorius",
+	"stressedForms": [
+		"ambasadõrius"
+	],
+	"plainForms": [
+		"ambasadorius",
+		"ambasadoriai",
+		"ambasadoriaus",
+		"ambasadorių",
+		"ambasadoriui",
+		"ambasadoriams",
+		"ambasadoriumi",
+		"ambasadoriais",
+		"ambasadoriuje",
+		"ambasadoriuose",
+		"ambasadoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "ambasadõriais",
 					"locative": "ambasadõriuose",
 					"vocative": "ambasadõriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ambasadorius",
+					"genitive": "ambasadoriaus",
+					"dative": "ambasadoriui",
+					"accusative": "ambasadorių",
+					"instrumental": "ambasadoriumi",
+					"locative": "ambasadoriuje",
+					"vocative": "ambasadoriau"
+				},
+				"plural": {
+					"nominative": "ambasadoriai",
+					"genitive": "ambasadorių",
+					"dative": "ambasadoriams",
+					"accusative": "ambasadorius",
+					"instrumental": "ambasadoriais",
+					"locative": "ambasadoriuose",
+					"vocative": "ambasadoriai"
 				}
 			}
 		}

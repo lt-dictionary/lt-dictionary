@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gamiñti",
 	"plain": "gaminti",
+	"stressedForms": [
+		"gamiñti"
+	],
+	"plainForms": [
+		"gaminti",
+		"gaminu",
+		"gaminau",
+		"gamindavau",
+		"gaminsiu",
+		"gaminčiau",
+		"gamini",
+		"gaminai",
+		"gamindavai",
+		"gaminsi",
+		"gamintum",
+		"gamintumei",
+		"gamina",
+		"gamino",
+		"gamindavo",
+		"gamins",
+		"gamintų",
+		"gaminame",
+		"gaminam",
+		"gaminome",
+		"gaminom",
+		"gamindavome",
+		"gamindavom",
+		"gaminsime",
+		"gaminsim",
+		"gamintumėme",
+		"gamintumėm",
+		"gamintume",
+		"gaminate",
+		"gaminat",
+		"gaminote",
+		"gaminot",
+		"gamindavote",
+		"gamindavot",
+		"gaminsite",
+		"gaminsit",
+		"gamintumėte",
+		"gamintumėt",
+		"gamink",
+		"gaminki",
+		"gaminkime",
+		"gaminkim",
+		"gaminkite",
+		"gaminkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gamiñk, gamiñki",
 					"secondPlural": "gamiñkite, gamiñkit",
 					"firstPlural": "gamiñkime, gamiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gaminu",
+					"secondSingular": "gamini",
+					"thirdSingular": "gamina",
+					"firstPlural": "gaminame, gaminam",
+					"secondPlural": "gaminate, gaminat",
+					"thirdPlural": "gamina"
+				},
+				"past": {
+					"firstSingular": "gaminau",
+					"secondSingular": "gaminai",
+					"thirdSingular": "gamino",
+					"firstPlural": "gaminome, gaminom",
+					"secondPlural": "gaminote, gaminot",
+					"thirdPlural": "gamino"
+				},
+				"pastFrequent": {
+					"firstSingular": "gamindavau",
+					"secondSingular": "gamindavai",
+					"thirdSingular": "gamindavo",
+					"firstPlural": "gamindavome, gamindavom",
+					"secondPlural": "gamindavote, gamindavot",
+					"thirdPlural": "gamindavo"
+				},
+				"future": {
+					"firstSingular": "gaminsiu",
+					"secondSingular": "gaminsi",
+					"thirdSingular": "gamins",
+					"firstPlural": "gaminsime, gaminsim",
+					"secondPlural": "gaminsite, gaminsit",
+					"thirdPlural": "gamins"
+				},
+				"conditional": {
+					"firstSingular": "gaminčiau",
+					"secondSingular": "gamintum, gamintumei",
+					"thirdSingular": "gamintų",
+					"firstPlural": "gamintumėme, gamintumėm, gamintume",
+					"secondPlural": "gamintumėte, gamintumėt",
+					"thirdPlural": "gamintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gamink, gaminki",
+					"secondPlural": "gaminkite, gaminkit",
+					"firstPlural": "gaminkime, gaminkim"
 				}
 			}
 		}

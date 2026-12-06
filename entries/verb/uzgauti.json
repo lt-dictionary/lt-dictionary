@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užgáuti",
 	"plain": "užgauti",
+	"stressedForms": [
+		"užgáuti"
+	],
+	"plainForms": [
+		"užgauti",
+		"užgaunu",
+		"užgavau",
+		"užgaudavau",
+		"užgausiu",
+		"užgaučiau",
+		"užgauni",
+		"užgavai",
+		"užgaudavai",
+		"užgausi",
+		"užgautum",
+		"užgautumei",
+		"užgauna",
+		"užgavo",
+		"užgaudavo",
+		"užgaus",
+		"užgautų",
+		"užgauname",
+		"užgaunam",
+		"užgavome",
+		"užgavom",
+		"užgaudavome",
+		"užgaudavom",
+		"užgausime",
+		"užgausim",
+		"užgautumėme",
+		"užgautumėm",
+		"užgautume",
+		"užgaunate",
+		"užgaunat",
+		"užgavote",
+		"užgavot",
+		"užgaudavote",
+		"užgaudavot",
+		"užgausite",
+		"užgausit",
+		"užgautumėte",
+		"užgautumėt",
+		"užgauk",
+		"užgauki",
+		"užgaukime",
+		"užgaukim",
+		"užgaukite",
+		"užgaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užgáuk, užgáuki",
 					"secondPlural": "užgáukite, užgáukit",
 					"firstPlural": "užgáukime, užgáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užgaunu",
+					"secondSingular": "užgauni",
+					"thirdSingular": "užgauna",
+					"firstPlural": "užgauname, užgaunam",
+					"secondPlural": "užgaunate, užgaunat",
+					"thirdPlural": "užgauna"
+				},
+				"past": {
+					"firstSingular": "užgavau",
+					"secondSingular": "užgavai",
+					"thirdSingular": "užgavo",
+					"firstPlural": "užgavome, užgavom",
+					"secondPlural": "užgavote, užgavot",
+					"thirdPlural": "užgavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "užgaudavau",
+					"secondSingular": "užgaudavai",
+					"thirdSingular": "užgaudavo",
+					"firstPlural": "užgaudavome, užgaudavom",
+					"secondPlural": "užgaudavote, užgaudavot",
+					"thirdPlural": "užgaudavo"
+				},
+				"future": {
+					"firstSingular": "užgausiu",
+					"secondSingular": "užgausi",
+					"thirdSingular": "užgaus",
+					"firstPlural": "užgausime, užgausim",
+					"secondPlural": "užgausite, užgausit",
+					"thirdPlural": "užgaus"
+				},
+				"conditional": {
+					"firstSingular": "užgaučiau",
+					"secondSingular": "užgautum, užgautumei",
+					"thirdSingular": "užgautų",
+					"firstPlural": "užgautumėme, užgautumėm, užgautume",
+					"secondPlural": "užgautumėte, užgautumėt",
+					"thirdPlural": "užgautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užgauk, užgauki",
+					"secondPlural": "užgaukite, užgaukit",
+					"firstPlural": "užgaukime, užgaukim"
 				}
 			}
 		}

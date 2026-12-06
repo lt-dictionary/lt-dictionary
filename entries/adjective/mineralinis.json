@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "minerãlinis",
 	"plain": "mineralinis",
+	"stressedForms": [
+		"minerãlinis"
+	],
+	"plainForms": [
+		"mineralinis",
+		"mineraliniai",
+		"mineralinė",
+		"mineralinės",
+		"mineralinio",
+		"mineralinių",
+		"mineraliniam",
+		"mineraliniams",
+		"mineralinei",
+		"mineralinėms",
+		"mineralinį",
+		"mineralinius",
+		"mineralinę",
+		"mineralines",
+		"mineraliniu",
+		"mineraliniais",
+		"mineraline",
+		"mineralinėmis",
+		"mineraliniame",
+		"mineraliniuose",
+		"mineralinėje",
+		"mineralinėse",
+		"mineralinysis",
+		"mineralinieji",
+		"mineralinioji",
+		"mineraliniosios",
+		"mineraliniojo",
+		"mineraliniųjų",
+		"mineraliniajam",
+		"mineraliniesiems",
+		"mineraliniajai",
+		"mineraliniosioms",
+		"mineralinįjį",
+		"mineraliniuosius",
+		"mineraliniąją",
+		"mineraliniąsias",
+		"mineraliniuoju",
+		"mineraliniaisiais",
+		"mineraliniąja",
+		"mineraliniosiomis",
+		"mineraliniajame",
+		"mineraliniuosiuose",
+		"mineraliniojoje",
+		"mineraliniosiose",
+		"mineralinesnis",
+		"mineralinesni",
+		"mineralinesnė",
+		"mineralinesnės",
+		"mineralinesnio",
+		"mineralinesnių",
+		"mineralinesniam",
+		"mineralinesniems",
+		"mineralinesnei",
+		"mineralinesnėms",
+		"mineralinesnį",
+		"mineralinesnius",
+		"mineralinesnę",
+		"mineralinesnes",
+		"mineralinesniu",
+		"mineralinesniais",
+		"mineralinesne",
+		"mineralinesnėmis",
+		"mineralinesniame",
+		"mineralinesniuose",
+		"mineralinesnėje",
+		"mineralinesnėse",
+		"mineraliniausias",
+		"mineraliniausi",
+		"mineraliniausia",
+		"mineraliniausios",
+		"mineraliniausio",
+		"mineraliniausių",
+		"mineraliniausiam",
+		"mineraliniausiems",
+		"mineraliniausiai",
+		"mineraliniausioms",
+		"mineraliniausią",
+		"mineraliniausius",
+		"mineraliniausiu",
+		"mineraliniausiais",
+		"mineraliniausiomis",
+		"mineraliniausiame",
+		"mineraliniausiuose",
+		"mineraliniausioje",
+		"mineraliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "mineraliniáusiomis",
 					"locative": "mineraliniáusiose",
 					"vocative": "mineraliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mineralinis",
+					"genitive": "mineralinio",
+					"dative": "mineraliniam",
+					"accusative": "mineralinį",
+					"instrumental": "mineraliniu",
+					"locative": "mineraliniame",
+					"vocative": "mineralinis"
+				},
+				"masculine.plural": {
+					"nominative": "mineraliniai",
+					"genitive": "mineralinių",
+					"dative": "mineraliniams",
+					"accusative": "mineralinius",
+					"instrumental": "mineraliniais",
+					"locative": "mineraliniuose",
+					"vocative": "mineraliniai"
+				},
+				"feminine.singular": {
+					"nominative": "mineralinė",
+					"genitive": "mineralinės",
+					"dative": "mineralinei",
+					"accusative": "mineralinę",
+					"instrumental": "mineraline",
+					"locative": "mineralinėje",
+					"vocative": "mineralinė"
+				},
+				"feminine.plural": {
+					"nominative": "mineralinės",
+					"genitive": "mineralinių",
+					"dative": "mineralinėms",
+					"accusative": "mineralines",
+					"instrumental": "mineralinėmis",
+					"locative": "mineralinėse",
+					"vocative": "mineralinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mineralinysis",
+					"genitive": "mineraliniojo",
+					"dative": "mineraliniajam",
+					"accusative": "mineralinįjį",
+					"instrumental": "mineraliniuoju",
+					"locative": "mineraliniajame",
+					"vocative": "mineralinysis"
+				},
+				"masculine.plural": {
+					"nominative": "mineralinieji",
+					"genitive": "mineraliniųjų",
+					"dative": "mineraliniesiems",
+					"accusative": "mineraliniuosius",
+					"instrumental": "mineraliniaisiais",
+					"locative": "mineraliniuosiuose",
+					"vocative": "mineralinieji"
+				},
+				"feminine.singular": {
+					"nominative": "mineralinioji",
+					"genitive": "mineraliniosios",
+					"dative": "mineraliniajai",
+					"accusative": "mineraliniąją",
+					"instrumental": "mineraliniąja",
+					"locative": "mineraliniojoje",
+					"vocative": "mineralinioji"
+				},
+				"feminine.plural": {
+					"nominative": "mineraliniosios",
+					"genitive": "mineraliniųjų",
+					"dative": "mineraliniosioms",
+					"accusative": "mineraliniąsias",
+					"instrumental": "mineraliniosiomis",
+					"locative": "mineraliniosiose",
+					"vocative": "mineraliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "mineralinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mineralinesnis",
+					"genitive": "mineralinesnio",
+					"dative": "mineralinesniam",
+					"accusative": "mineralinesnį",
+					"instrumental": "mineralinesniu",
+					"locative": "mineralinesniame",
+					"vocative": "mineralinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "mineralinesni",
+					"genitive": "mineralinesnių",
+					"dative": "mineralinesniems",
+					"accusative": "mineralinesnius",
+					"instrumental": "mineralinesniais",
+					"locative": "mineralinesniuose",
+					"vocative": "mineralinesni"
+				},
+				"feminine.singular": {
+					"nominative": "mineralinesnė",
+					"genitive": "mineralinesnės",
+					"dative": "mineralinesnei",
+					"accusative": "mineralinesnę",
+					"instrumental": "mineralinesne",
+					"locative": "mineralinesnėje",
+					"vocative": "mineralinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "mineralinesnės",
+					"genitive": "mineralinesnių",
+					"dative": "mineralinesnėms",
+					"accusative": "mineralinesnes",
+					"instrumental": "mineralinesnėmis",
+					"locative": "mineralinesnėse",
+					"vocative": "mineralinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "mineraliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mineraliniausias",
+					"genitive": "mineraliniausio",
+					"dative": "mineraliniausiam",
+					"accusative": "mineraliniausią",
+					"instrumental": "mineraliniausiu",
+					"locative": "mineraliniausiame",
+					"vocative": "mineraliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "mineraliniausi",
+					"genitive": "mineraliniausių",
+					"dative": "mineraliniausiems",
+					"accusative": "mineraliniausius",
+					"instrumental": "mineraliniausiais",
+					"locative": "mineraliniausiuose",
+					"vocative": "mineraliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "mineraliniausia",
+					"genitive": "mineraliniausios",
+					"dative": "mineraliniausiai",
+					"accusative": "mineraliniausią",
+					"instrumental": "mineraliniausia",
+					"locative": "mineraliniausioje",
+					"vocative": "mineraliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "mineraliniausios",
+					"genitive": "mineraliniausių",
+					"dative": "mineraliniausioms",
+					"accusative": "mineraliniausias",
+					"instrumental": "mineraliniausiomis",
+					"locative": "mineraliniausiose",
+					"vocative": "mineraliniausios"
 				}
 			}
 		}

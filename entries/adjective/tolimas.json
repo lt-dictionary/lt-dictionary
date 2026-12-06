@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "tólimas",
 	"plain": "tolimas",
+	"stressedForms": [
+		"tólimas"
+	],
+	"plainForms": [
+		"tolimas",
+		"tolimi",
+		"tolima",
+		"tolimos",
+		"tolimo",
+		"tolimų",
+		"tolimam",
+		"tolimiems",
+		"tolimai",
+		"tolimoms",
+		"tolimą",
+		"tolimus",
+		"tolimu",
+		"tolimais",
+		"tolimomis",
+		"tolimame",
+		"tolimuose",
+		"tolimoje",
+		"tolimose",
+		"tolimasis",
+		"tolimieji",
+		"tolimoji",
+		"tolimosios",
+		"tolimojo",
+		"tolimųjų",
+		"tolimajam",
+		"tolimiesiems",
+		"tolimajai",
+		"tolimosioms",
+		"tolimąjį",
+		"tolimuosius",
+		"tolimąją",
+		"tolimąsias",
+		"tolimuoju",
+		"tolimaisiais",
+		"tolimąja",
+		"tolimosiomis",
+		"tolimajame",
+		"tolimuosiuose",
+		"tolimojoje",
+		"tolimosiose",
+		"tolimesnis",
+		"tolimesni",
+		"tolimesnė",
+		"tolimesnės",
+		"tolimesnio",
+		"tolimesnių",
+		"tolimesniam",
+		"tolimesniems",
+		"tolimesnei",
+		"tolimesnėms",
+		"tolimesnį",
+		"tolimesnius",
+		"tolimesnę",
+		"tolimesnes",
+		"tolimesniu",
+		"tolimesniais",
+		"tolimesne",
+		"tolimesnėmis",
+		"tolimesniame",
+		"tolimesniuose",
+		"tolimesnėje",
+		"tolimesnėse",
+		"tolimiausias",
+		"tolimiausi",
+		"tolimiausia",
+		"tolimiausios",
+		"tolimiausio",
+		"tolimiausių",
+		"tolimiausiam",
+		"tolimiausiems",
+		"tolimiausiai",
+		"tolimiausioms",
+		"tolimiausią",
+		"tolimiausius",
+		"tolimiausiu",
+		"tolimiausiais",
+		"tolimiausiomis",
+		"tolimiausiame",
+		"tolimiausiuose",
+		"tolimiausioje",
+		"tolimiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "tolimiáusiomis",
 					"locative": "tolimiáusiose",
 					"vocative": "tolimiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tolimas",
+					"genitive": "tolimo",
+					"dative": "tolimam",
+					"accusative": "tolimą",
+					"instrumental": "tolimu",
+					"locative": "tolimame",
+					"vocative": "tolimas"
+				},
+				"masculine.plural": {
+					"nominative": "tolimi",
+					"genitive": "tolimų",
+					"dative": "tolimiems",
+					"accusative": "tolimus",
+					"instrumental": "tolimais",
+					"locative": "tolimuose",
+					"vocative": "tolimi"
+				},
+				"feminine.singular": {
+					"nominative": "tolima",
+					"genitive": "tolimos",
+					"dative": "tolimai",
+					"accusative": "tolimą",
+					"instrumental": "tolima",
+					"locative": "tolimoje",
+					"vocative": "tolima"
+				},
+				"feminine.plural": {
+					"nominative": "tolimos",
+					"genitive": "tolimų",
+					"dative": "tolimoms",
+					"accusative": "tolimas",
+					"instrumental": "tolimomis",
+					"locative": "tolimose",
+					"vocative": "tolimos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tolimasis",
+					"genitive": "tolimojo",
+					"dative": "tolimajam",
+					"accusative": "tolimąjį",
+					"instrumental": "tolimuoju",
+					"locative": "tolimajame",
+					"vocative": "tolimasis"
+				},
+				"masculine.plural": {
+					"nominative": "tolimieji",
+					"genitive": "tolimųjų",
+					"dative": "tolimiesiems",
+					"accusative": "tolimuosius",
+					"instrumental": "tolimaisiais",
+					"locative": "tolimuosiuose",
+					"vocative": "tolimieji"
+				},
+				"feminine.singular": {
+					"nominative": "tolimoji",
+					"genitive": "tolimosios",
+					"dative": "tolimajai",
+					"accusative": "tolimąją",
+					"instrumental": "tolimąja",
+					"locative": "tolimojoje",
+					"vocative": "tolimoji"
+				},
+				"feminine.plural": {
+					"nominative": "tolimosios",
+					"genitive": "tolimųjų",
+					"dative": "tolimosioms",
+					"accusative": "tolimąsias",
+					"instrumental": "tolimosiomis",
+					"locative": "tolimosiose",
+					"vocative": "tolimosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tolimesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tolimesnis",
+					"genitive": "tolimesnio",
+					"dative": "tolimesniam",
+					"accusative": "tolimesnį",
+					"instrumental": "tolimesniu",
+					"locative": "tolimesniame",
+					"vocative": "tolimesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tolimesni",
+					"genitive": "tolimesnių",
+					"dative": "tolimesniems",
+					"accusative": "tolimesnius",
+					"instrumental": "tolimesniais",
+					"locative": "tolimesniuose",
+					"vocative": "tolimesni"
+				},
+				"feminine.singular": {
+					"nominative": "tolimesnė",
+					"genitive": "tolimesnės",
+					"dative": "tolimesnei",
+					"accusative": "tolimesnę",
+					"instrumental": "tolimesne",
+					"locative": "tolimesnėje",
+					"vocative": "tolimesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tolimesnės",
+					"genitive": "tolimesnių",
+					"dative": "tolimesnėms",
+					"accusative": "tolimesnes",
+					"instrumental": "tolimesnėmis",
+					"locative": "tolimesnėse",
+					"vocative": "tolimesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tolimiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tolimiausias",
+					"genitive": "tolimiausio",
+					"dative": "tolimiausiam",
+					"accusative": "tolimiausią",
+					"instrumental": "tolimiausiu",
+					"locative": "tolimiausiame",
+					"vocative": "tolimiausias"
+				},
+				"masculine.plural": {
+					"nominative": "tolimiausi",
+					"genitive": "tolimiausių",
+					"dative": "tolimiausiems",
+					"accusative": "tolimiausius",
+					"instrumental": "tolimiausiais",
+					"locative": "tolimiausiuose",
+					"vocative": "tolimiausi"
+				},
+				"feminine.singular": {
+					"nominative": "tolimiausia",
+					"genitive": "tolimiausios",
+					"dative": "tolimiausiai",
+					"accusative": "tolimiausią",
+					"instrumental": "tolimiausia",
+					"locative": "tolimiausioje",
+					"vocative": "tolimiausia"
+				},
+				"feminine.plural": {
+					"nominative": "tolimiausios",
+					"genitive": "tolimiausių",
+					"dative": "tolimiausioms",
+					"accusative": "tolimiausias",
+					"instrumental": "tolimiausiomis",
+					"locative": "tolimiausiose",
+					"vocative": "tolimiausios"
 				}
 			}
 		}

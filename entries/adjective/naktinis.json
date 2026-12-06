@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "naktìnis",
 	"plain": "naktinis",
+	"stressedForms": [
+		"naktìnis"
+	],
+	"plainForms": [
+		"naktinis",
+		"naktiniai",
+		"naktinė",
+		"naktinės",
+		"naktinio",
+		"naktinių",
+		"naktiniam",
+		"naktiniams",
+		"naktinei",
+		"naktinėms",
+		"naktinį",
+		"naktinius",
+		"naktinę",
+		"naktines",
+		"naktiniu",
+		"naktiniais",
+		"naktine",
+		"naktinėmis",
+		"naktiniame",
+		"naktiniuose",
+		"naktinėje",
+		"naktinėse",
+		"naktinysis",
+		"naktinieji",
+		"naktinioji",
+		"naktiniosios",
+		"naktiniojo",
+		"naktiniųjų",
+		"naktiniajam",
+		"naktiniesiems",
+		"naktiniajai",
+		"naktiniosioms",
+		"naktinįjį",
+		"naktiniuosius",
+		"naktiniąją",
+		"naktiniąsias",
+		"naktiniuoju",
+		"naktiniaisiais",
+		"naktiniąja",
+		"naktiniosiomis",
+		"naktiniajame",
+		"naktiniuosiuose",
+		"naktiniojoje",
+		"naktiniosiose",
+		"naktinesnis",
+		"naktinesni",
+		"naktinesnė",
+		"naktinesnės",
+		"naktinesnio",
+		"naktinesnių",
+		"naktinesniam",
+		"naktinesniems",
+		"naktinesnei",
+		"naktinesnėms",
+		"naktinesnį",
+		"naktinesnius",
+		"naktinesnę",
+		"naktinesnes",
+		"naktinesniu",
+		"naktinesniais",
+		"naktinesne",
+		"naktinesnėmis",
+		"naktinesniame",
+		"naktinesniuose",
+		"naktinesnėje",
+		"naktinesnėse",
+		"naktiniausias",
+		"naktiniausi",
+		"naktiniausia",
+		"naktiniausios",
+		"naktiniausio",
+		"naktiniausių",
+		"naktiniausiam",
+		"naktiniausiems",
+		"naktiniausiai",
+		"naktiniausioms",
+		"naktiniausią",
+		"naktiniausius",
+		"naktiniausiu",
+		"naktiniausiais",
+		"naktiniausiomis",
+		"naktiniausiame",
+		"naktiniausiuose",
+		"naktiniausioje",
+		"naktiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "naktiniáusiomis",
 					"locative": "naktiniáusiose",
 					"vocative": "naktiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naktinis",
+					"genitive": "naktinio",
+					"dative": "naktiniam",
+					"accusative": "naktinį",
+					"instrumental": "naktiniu",
+					"locative": "naktiniame",
+					"vocative": "naktinis"
+				},
+				"masculine.plural": {
+					"nominative": "naktiniai",
+					"genitive": "naktinių",
+					"dative": "naktiniams",
+					"accusative": "naktinius",
+					"instrumental": "naktiniais",
+					"locative": "naktiniuose",
+					"vocative": "naktiniai"
+				},
+				"feminine.singular": {
+					"nominative": "naktinė",
+					"genitive": "naktinės",
+					"dative": "naktinei",
+					"accusative": "naktinę",
+					"instrumental": "naktine",
+					"locative": "naktinėje",
+					"vocative": "naktinė"
+				},
+				"feminine.plural": {
+					"nominative": "naktinės",
+					"genitive": "naktinių",
+					"dative": "naktinėms",
+					"accusative": "naktines",
+					"instrumental": "naktinėmis",
+					"locative": "naktinėse",
+					"vocative": "naktinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naktinysis",
+					"genitive": "naktiniojo",
+					"dative": "naktiniajam",
+					"accusative": "naktinįjį",
+					"instrumental": "naktiniuoju",
+					"locative": "naktiniajame",
+					"vocative": "naktinysis"
+				},
+				"masculine.plural": {
+					"nominative": "naktinieji",
+					"genitive": "naktiniųjų",
+					"dative": "naktiniesiems",
+					"accusative": "naktiniuosius",
+					"instrumental": "naktiniaisiais",
+					"locative": "naktiniuosiuose",
+					"vocative": "naktinieji"
+				},
+				"feminine.singular": {
+					"nominative": "naktinioji",
+					"genitive": "naktiniosios",
+					"dative": "naktiniajai",
+					"accusative": "naktiniąją",
+					"instrumental": "naktiniąja",
+					"locative": "naktiniojoje",
+					"vocative": "naktinioji"
+				},
+				"feminine.plural": {
+					"nominative": "naktiniosios",
+					"genitive": "naktiniųjų",
+					"dative": "naktiniosioms",
+					"accusative": "naktiniąsias",
+					"instrumental": "naktiniosiomis",
+					"locative": "naktiniosiose",
+					"vocative": "naktiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "naktinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naktinesnis",
+					"genitive": "naktinesnio",
+					"dative": "naktinesniam",
+					"accusative": "naktinesnį",
+					"instrumental": "naktinesniu",
+					"locative": "naktinesniame",
+					"vocative": "naktinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "naktinesni",
+					"genitive": "naktinesnių",
+					"dative": "naktinesniems",
+					"accusative": "naktinesnius",
+					"instrumental": "naktinesniais",
+					"locative": "naktinesniuose",
+					"vocative": "naktinesni"
+				},
+				"feminine.singular": {
+					"nominative": "naktinesnė",
+					"genitive": "naktinesnės",
+					"dative": "naktinesnei",
+					"accusative": "naktinesnę",
+					"instrumental": "naktinesne",
+					"locative": "naktinesnėje",
+					"vocative": "naktinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "naktinesnės",
+					"genitive": "naktinesnių",
+					"dative": "naktinesnėms",
+					"accusative": "naktinesnes",
+					"instrumental": "naktinesnėmis",
+					"locative": "naktinesnėse",
+					"vocative": "naktinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "naktiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "naktiniausias",
+					"genitive": "naktiniausio",
+					"dative": "naktiniausiam",
+					"accusative": "naktiniausią",
+					"instrumental": "naktiniausiu",
+					"locative": "naktiniausiame",
+					"vocative": "naktiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "naktiniausi",
+					"genitive": "naktiniausių",
+					"dative": "naktiniausiems",
+					"accusative": "naktiniausius",
+					"instrumental": "naktiniausiais",
+					"locative": "naktiniausiuose",
+					"vocative": "naktiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "naktiniausia",
+					"genitive": "naktiniausios",
+					"dative": "naktiniausiai",
+					"accusative": "naktiniausią",
+					"instrumental": "naktiniausia",
+					"locative": "naktiniausioje",
+					"vocative": "naktiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "naktiniausios",
+					"genitive": "naktiniausių",
+					"dative": "naktiniausioms",
+					"accusative": "naktiniausias",
+					"instrumental": "naktiniausiomis",
+					"locative": "naktiniausiose",
+					"vocative": "naktiniausios"
 				}
 			}
 		}

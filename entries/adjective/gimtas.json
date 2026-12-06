@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "gim̃tas",
 	"plain": "gimtas",
+	"stressedForms": [
+		"gim̃tas"
+	],
+	"plainForms": [
+		"gimtas",
+		"gimti",
+		"gimta",
+		"gimtos",
+		"gimto",
+		"gimtų",
+		"gimtam",
+		"gimtiems",
+		"gimtai",
+		"gimtoms",
+		"gimtą",
+		"gimtus",
+		"gimtu",
+		"gimtais",
+		"gimtomis",
+		"gimtame",
+		"gimtuose",
+		"gimtoje",
+		"gimtose",
+		"gimtasis",
+		"gimtieji",
+		"gimtoji",
+		"gimtosios",
+		"gimtojo",
+		"gimtųjų",
+		"gimtajam",
+		"gimtiesiems",
+		"gimtajai",
+		"gimtosioms",
+		"gimtąjį",
+		"gimtuosius",
+		"gimtąją",
+		"gimtąsias",
+		"gimtuoju",
+		"gimtaisiais",
+		"gimtąja",
+		"gimtosiomis",
+		"gimtajame",
+		"gimtuosiuose",
+		"gimtojoje",
+		"gimtosiose",
+		"gimtesnis",
+		"gimtesni",
+		"gimtesnė",
+		"gimtesnės",
+		"gimtesnio",
+		"gimtesnių",
+		"gimtesniam",
+		"gimtesniems",
+		"gimtesnei",
+		"gimtesnėms",
+		"gimtesnį",
+		"gimtesnius",
+		"gimtesnę",
+		"gimtesnes",
+		"gimtesniu",
+		"gimtesniais",
+		"gimtesne",
+		"gimtesnėmis",
+		"gimtesniame",
+		"gimtesniuose",
+		"gimtesnėje",
+		"gimtesnėse",
+		"gimčiausias",
+		"gimčiausi",
+		"gimčiausia",
+		"gimčiausios",
+		"gimčiausio",
+		"gimčiausių",
+		"gimčiausiam",
+		"gimčiausiems",
+		"gimčiausiai",
+		"gimčiausioms",
+		"gimčiausią",
+		"gimčiausius",
+		"gimčiausiu",
+		"gimčiausiais",
+		"gimčiausiomis",
+		"gimčiausiame",
+		"gimčiausiuose",
+		"gimčiausioje",
+		"gimčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "gimčiáusiomis",
 					"locative": "gimčiáusiose",
 					"vocative": "gimčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gimtas",
+					"genitive": "gimto",
+					"dative": "gimtam",
+					"accusative": "gimtą",
+					"instrumental": "gimtu",
+					"locative": "gimtame",
+					"vocative": "gimtas"
+				},
+				"masculine.plural": {
+					"nominative": "gimti",
+					"genitive": "gimtų",
+					"dative": "gimtiems",
+					"accusative": "gimtus",
+					"instrumental": "gimtais",
+					"locative": "gimtuose",
+					"vocative": "gimti"
+				},
+				"feminine.singular": {
+					"nominative": "gimta",
+					"genitive": "gimtos",
+					"dative": "gimtai",
+					"accusative": "gimtą",
+					"instrumental": "gimta",
+					"locative": "gimtoje",
+					"vocative": "gimta"
+				},
+				"feminine.plural": {
+					"nominative": "gimtos",
+					"genitive": "gimtų",
+					"dative": "gimtoms",
+					"accusative": "gimtas",
+					"instrumental": "gimtomis",
+					"locative": "gimtose",
+					"vocative": "gimtos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gimtasis",
+					"genitive": "gimtojo",
+					"dative": "gimtajam",
+					"accusative": "gimtąjį",
+					"instrumental": "gimtuoju",
+					"locative": "gimtajame",
+					"vocative": "gimtasis"
+				},
+				"masculine.plural": {
+					"nominative": "gimtieji",
+					"genitive": "gimtųjų",
+					"dative": "gimtiesiems",
+					"accusative": "gimtuosius",
+					"instrumental": "gimtaisiais",
+					"locative": "gimtuosiuose",
+					"vocative": "gimtieji"
+				},
+				"feminine.singular": {
+					"nominative": "gimtoji",
+					"genitive": "gimtosios",
+					"dative": "gimtajai",
+					"accusative": "gimtąją",
+					"instrumental": "gimtąja",
+					"locative": "gimtojoje",
+					"vocative": "gimtoji"
+				},
+				"feminine.plural": {
+					"nominative": "gimtosios",
+					"genitive": "gimtųjų",
+					"dative": "gimtosioms",
+					"accusative": "gimtąsias",
+					"instrumental": "gimtosiomis",
+					"locative": "gimtosiose",
+					"vocative": "gimtosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "gimtesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gimtesnis",
+					"genitive": "gimtesnio",
+					"dative": "gimtesniam",
+					"accusative": "gimtesnį",
+					"instrumental": "gimtesniu",
+					"locative": "gimtesniame",
+					"vocative": "gimtesnis"
+				},
+				"masculine.plural": {
+					"nominative": "gimtesni",
+					"genitive": "gimtesnių",
+					"dative": "gimtesniems",
+					"accusative": "gimtesnius",
+					"instrumental": "gimtesniais",
+					"locative": "gimtesniuose",
+					"vocative": "gimtesni"
+				},
+				"feminine.singular": {
+					"nominative": "gimtesnė",
+					"genitive": "gimtesnės",
+					"dative": "gimtesnei",
+					"accusative": "gimtesnę",
+					"instrumental": "gimtesne",
+					"locative": "gimtesnėje",
+					"vocative": "gimtesnė"
+				},
+				"feminine.plural": {
+					"nominative": "gimtesnės",
+					"genitive": "gimtesnių",
+					"dative": "gimtesnėms",
+					"accusative": "gimtesnes",
+					"instrumental": "gimtesnėmis",
+					"locative": "gimtesnėse",
+					"vocative": "gimtesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "gimčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gimčiausias",
+					"genitive": "gimčiausio",
+					"dative": "gimčiausiam",
+					"accusative": "gimčiausią",
+					"instrumental": "gimčiausiu",
+					"locative": "gimčiausiame",
+					"vocative": "gimčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "gimčiausi",
+					"genitive": "gimčiausių",
+					"dative": "gimčiausiems",
+					"accusative": "gimčiausius",
+					"instrumental": "gimčiausiais",
+					"locative": "gimčiausiuose",
+					"vocative": "gimčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "gimčiausia",
+					"genitive": "gimčiausios",
+					"dative": "gimčiausiai",
+					"accusative": "gimčiausią",
+					"instrumental": "gimčiausia",
+					"locative": "gimčiausioje",
+					"vocative": "gimčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "gimčiausios",
+					"genitive": "gimčiausių",
+					"dative": "gimčiausioms",
+					"accusative": "gimčiausias",
+					"instrumental": "gimčiausiomis",
+					"locative": "gimčiausiose",
+					"vocative": "gimčiausios"
 				}
 			}
 		}

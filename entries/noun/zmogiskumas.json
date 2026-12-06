@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žmogiškùmas",
 	"plain": "žmogiškumas",
+	"stressedForms": [
+		"žmogiškùmas"
+	],
+	"plainForms": [
+		"žmogiškumas",
+		"žmogiškumai",
+		"žmogiškumo",
+		"žmogiškumų",
+		"žmogiškumui",
+		"žmogiškumams",
+		"žmogiškumą",
+		"žmogiškumus",
+		"žmogiškumu",
+		"žmogiškumais",
+		"žmogiškume",
+		"žmogiškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žmogiškùmais",
 					"locative": "žmogiškùmuose",
 					"vocative": "žmogiškùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žmogiškumas",
+					"genitive": "žmogiškumo",
+					"dative": "žmogiškumui",
+					"accusative": "žmogiškumą",
+					"instrumental": "žmogiškumu",
+					"locative": "žmogiškume",
+					"vocative": "žmogiškume"
+				},
+				"plural": {
+					"nominative": "žmogiškumai",
+					"genitive": "žmogiškumų",
+					"dative": "žmogiškumams",
+					"accusative": "žmogiškumus",
+					"instrumental": "žmogiškumais",
+					"locative": "žmogiškumuose",
+					"vocative": "žmogiškumai"
 				}
 			}
 		}

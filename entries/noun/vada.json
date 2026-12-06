@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vadà",
 	"plain": "vada",
+	"stressedForms": [
+		"vadà"
+	],
+	"plainForms": [
+		"vada",
+		"vados",
+		"vadų",
+		"vadai",
+		"vadoms",
+		"vadą",
+		"vadas",
+		"vadomis",
+		"vadoje",
+		"vadose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vãdomis",
 					"locative": "vãdose",
 					"vocative": "vãdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vada",
+					"genitive": "vados",
+					"dative": "vadai",
+					"accusative": "vadą",
+					"instrumental": "vada",
+					"locative": "vadoje",
+					"vocative": "vada"
+				},
+				"plural": {
+					"nominative": "vados",
+					"genitive": "vadų",
+					"dative": "vadoms",
+					"accusative": "vadas",
+					"instrumental": "vadomis",
+					"locative": "vadose",
+					"vocative": "vados"
 				}
 			}
 		}

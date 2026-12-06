@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "súomė",
 	"plain": "suomė",
+	"stressedForms": [
+		"súomė"
+	],
+	"plainForms": [
+		"suomė",
+		"suomės",
+		"suomių",
+		"suomei",
+		"suomėms",
+		"suomę",
+		"suomes",
+		"suome",
+		"suomėmis",
+		"suomėje",
+		"suomėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "súomėmis",
 					"locative": "súomėse",
 					"vocative": "súomės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "suomė",
+					"genitive": "suomės",
+					"dative": "suomei",
+					"accusative": "suomę",
+					"instrumental": "suome",
+					"locative": "suomėje",
+					"vocative": "suome"
+				},
+				"plural": {
+					"nominative": "suomės",
+					"genitive": "suomių",
+					"dative": "suomėms",
+					"accusative": "suomes",
+					"instrumental": "suomėmis",
+					"locative": "suomėse",
+					"vocative": "suomės"
 				}
 			}
 		}

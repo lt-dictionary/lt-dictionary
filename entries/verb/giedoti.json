@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "giedóti",
 	"plain": "giedoti",
+	"stressedForms": [
+		"giedóti"
+	],
+	"plainForms": [
+		"giedoti",
+		"giedu",
+		"giedojau",
+		"giedodavau",
+		"giedosiu",
+		"giedočiau",
+		"giedi",
+		"giedojai",
+		"giedodavai",
+		"giedosi",
+		"giedotum",
+		"giedotumei",
+		"gieda",
+		"giedojo",
+		"giedodavo",
+		"giedos",
+		"giedotų",
+		"giedame",
+		"giedam",
+		"giedojome",
+		"giedojom",
+		"giedodavome",
+		"giedodavom",
+		"giedosime",
+		"giedosim",
+		"giedotumėme",
+		"giedotumėm",
+		"giedotume",
+		"giedate",
+		"giedat",
+		"giedojote",
+		"giedojot",
+		"giedodavote",
+		"giedodavot",
+		"giedosite",
+		"giedosit",
+		"giedotumėte",
+		"giedotumėt",
+		"giedok",
+		"giedoki",
+		"giedokime",
+		"giedokim",
+		"giedokite",
+		"giedokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "giedók, giedóki",
 					"secondPlural": "giedókite, giedókit",
 					"firstPlural": "giedókime, giedókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "giedu",
+					"secondSingular": "giedi",
+					"thirdSingular": "gieda",
+					"firstPlural": "giedame, giedam",
+					"secondPlural": "giedate, giedat",
+					"thirdPlural": "gieda"
+				},
+				"past": {
+					"firstSingular": "giedojau",
+					"secondSingular": "giedojai",
+					"thirdSingular": "giedojo",
+					"firstPlural": "giedojome, giedojom",
+					"secondPlural": "giedojote, giedojot",
+					"thirdPlural": "giedojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "giedodavau",
+					"secondSingular": "giedodavai",
+					"thirdSingular": "giedodavo",
+					"firstPlural": "giedodavome, giedodavom",
+					"secondPlural": "giedodavote, giedodavot",
+					"thirdPlural": "giedodavo"
+				},
+				"future": {
+					"firstSingular": "giedosiu",
+					"secondSingular": "giedosi",
+					"thirdSingular": "giedos",
+					"firstPlural": "giedosime, giedosim",
+					"secondPlural": "giedosite, giedosit",
+					"thirdPlural": "giedos"
+				},
+				"conditional": {
+					"firstSingular": "giedočiau",
+					"secondSingular": "giedotum, giedotumei",
+					"thirdSingular": "giedotų",
+					"firstPlural": "giedotumėme, giedotumėm, giedotume",
+					"secondPlural": "giedotumėte, giedotumėt",
+					"thirdPlural": "giedotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "giedok, giedoki",
+					"secondPlural": "giedokite, giedokit",
+					"firstPlural": "giedokime, giedokim"
 				}
 			}
 		}

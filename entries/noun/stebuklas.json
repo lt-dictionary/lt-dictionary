@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stebùklas",
 	"plain": "stebuklas",
+	"stressedForms": [
+		"stebùklas"
+	],
+	"plainForms": [
+		"stebuklas",
+		"stebuklai",
+		"stebuklo",
+		"stebuklų",
+		"stebuklui",
+		"stebuklams",
+		"stebuklą",
+		"stebuklus",
+		"stebuklu",
+		"stebuklais",
+		"stebukle",
+		"stebukluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stebùklais",
 					"locative": "stebùkluose",
 					"vocative": "stebùklai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stebuklas",
+					"genitive": "stebuklo",
+					"dative": "stebuklui",
+					"accusative": "stebuklą",
+					"instrumental": "stebuklu",
+					"locative": "stebukle",
+					"vocative": "stebukle"
+				},
+				"plural": {
+					"nominative": "stebuklai",
+					"genitive": "stebuklų",
+					"dative": "stebuklams",
+					"accusative": "stebuklus",
+					"instrumental": "stebuklais",
+					"locative": "stebukluose",
+					"vocative": "stebuklai"
 				}
 			}
 		}

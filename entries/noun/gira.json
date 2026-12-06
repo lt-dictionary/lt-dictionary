@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "girà",
 	"plain": "gira",
+	"stressedForms": [
+		"girà"
+	],
+	"plainForms": [
+		"gira",
+		"giros",
+		"girų",
+		"girai",
+		"giroms",
+		"girą",
+		"giras",
+		"giromis",
+		"giroje",
+		"girose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gìromis",
 					"locative": "gìrose",
 					"vocative": "gìros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gira",
+					"genitive": "giros",
+					"dative": "girai",
+					"accusative": "girą",
+					"instrumental": "gira",
+					"locative": "giroje",
+					"vocative": "gira"
+				},
+				"plural": {
+					"nominative": "giros",
+					"genitive": "girų",
+					"dative": "giroms",
+					"accusative": "giras",
+					"instrumental": "giromis",
+					"locative": "girose",
+					"vocative": "giros"
 				}
 			}
 		}

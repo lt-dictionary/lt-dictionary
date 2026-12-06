@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "observatòrija",
 	"plain": "observatorija",
+	"stressedForms": [
+		"observatòrija"
+	],
+	"plainForms": [
+		"observatorija",
+		"observatorijos",
+		"observatorijų",
+		"observatorijai",
+		"observatorijoms",
+		"observatoriją",
+		"observatorijas",
+		"observatorijomis",
+		"observatorijoje",
+		"observatorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "observatòrijomis",
 					"locative": "observatòrijose",
 					"vocative": "observatòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "observatorija",
+					"genitive": "observatorijos",
+					"dative": "observatorijai",
+					"accusative": "observatoriją",
+					"instrumental": "observatorija",
+					"locative": "observatorijoje",
+					"vocative": "observatorija"
+				},
+				"plural": {
+					"nominative": "observatorijos",
+					"genitive": "observatorijų",
+					"dative": "observatorijoms",
+					"accusative": "observatorijas",
+					"instrumental": "observatorijomis",
+					"locative": "observatorijose",
+					"vocative": "observatorijos"
 				}
 			}
 		}

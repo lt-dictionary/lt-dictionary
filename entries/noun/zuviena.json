@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žuvienà",
 	"plain": "žuviena",
+	"stressedForms": [
+		"žuvienà"
+	],
+	"plainForms": [
+		"žuviena",
+		"žuvienos",
+		"žuvienų",
+		"žuvienai",
+		"žuvienoms",
+		"žuvieną",
+		"žuvienas",
+		"žuvienomis",
+		"žuvienoje",
+		"žuvienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žuviẽnomis",
 					"locative": "žuviẽnose",
 					"vocative": "žuviẽnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žuviena",
+					"genitive": "žuvienos",
+					"dative": "žuvienai",
+					"accusative": "žuvieną",
+					"instrumental": "žuviena",
+					"locative": "žuvienoje",
+					"vocative": "žuviena"
+				},
+				"plural": {
+					"nominative": "žuvienos",
+					"genitive": "žuvienų",
+					"dative": "žuvienoms",
+					"accusative": "žuvienas",
+					"instrumental": "žuvienomis",
+					"locative": "žuvienose",
+					"vocative": "žuvienos"
 				}
 			}
 		}

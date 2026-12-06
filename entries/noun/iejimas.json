@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "įėjìmas",
 	"plain": "įėjimas",
+	"stressedForms": [
+		"įėjìmas"
+	],
+	"plainForms": [
+		"įėjimas",
+		"įėjimai",
+		"įėjimo",
+		"įėjimų",
+		"įėjimui",
+		"įėjimams",
+		"įėjimą",
+		"įėjimus",
+		"įėjimu",
+		"įėjimais",
+		"įėjime",
+		"įėjimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "įėjìmais",
 					"locative": "įėjìmuose",
 					"vocative": "įėjìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "įėjimas",
+					"genitive": "įėjimo",
+					"dative": "įėjimui",
+					"accusative": "įėjimą",
+					"instrumental": "įėjimu",
+					"locative": "įėjime",
+					"vocative": "įėjime"
+				},
+				"plural": {
+					"nominative": "įėjimai",
+					"genitive": "įėjimų",
+					"dative": "įėjimams",
+					"accusative": "įėjimus",
+					"instrumental": "įėjimais",
+					"locative": "įėjimuose",
+					"vocative": "įėjimai"
 				}
 			}
 		}

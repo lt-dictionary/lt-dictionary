@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "impèrija",
 	"plain": "imperija",
+	"stressedForms": [
+		"impèrija"
+	],
+	"plainForms": [
+		"imperija",
+		"imperijos",
+		"imperijų",
+		"imperijai",
+		"imperijoms",
+		"imperiją",
+		"imperijas",
+		"imperijomis",
+		"imperijoje",
+		"imperijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "impèrijomis",
 					"locative": "impèrijose",
 					"vocative": "impèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "imperija",
+					"genitive": "imperijos",
+					"dative": "imperijai",
+					"accusative": "imperiją",
+					"instrumental": "imperija",
+					"locative": "imperijoje",
+					"vocative": "imperija"
+				},
+				"plural": {
+					"nominative": "imperijos",
+					"genitive": "imperijų",
+					"dative": "imperijoms",
+					"accusative": "imperijas",
+					"instrumental": "imperijomis",
+					"locative": "imperijose",
+					"vocative": "imperijos"
 				}
 			}
 		}

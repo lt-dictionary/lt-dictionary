@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "flamándas",
 	"plain": "flamandas",
+	"stressedForms": [
+		"flamándas"
+	],
+	"plainForms": [
+		"flamandas",
+		"flamandai",
+		"flamando",
+		"flamandų",
+		"flamandui",
+		"flamandams",
+		"flamandą",
+		"flamandus",
+		"flamandu",
+		"flamandais",
+		"flamande",
+		"flamanduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "flamándais",
 					"locative": "flamánduose",
 					"vocative": "flamándai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "flamandas",
+					"genitive": "flamando",
+					"dative": "flamandui",
+					"accusative": "flamandą",
+					"instrumental": "flamandu",
+					"locative": "flamande",
+					"vocative": "flamande"
+				},
+				"plural": {
+					"nominative": "flamandai",
+					"genitive": "flamandų",
+					"dative": "flamandams",
+					"accusative": "flamandus",
+					"instrumental": "flamandais",
+					"locative": "flamanduose",
+					"vocative": "flamandai"
 				}
 			}
 		}

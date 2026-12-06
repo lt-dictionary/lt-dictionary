@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pavadinìmas",
 	"plain": "pavadinimas",
+	"stressedForms": [
+		"pavadinìmas"
+	],
+	"plainForms": [
+		"pavadinimas",
+		"pavadinimai",
+		"pavadinimo",
+		"pavadinimų",
+		"pavadinimui",
+		"pavadinimams",
+		"pavadinimą",
+		"pavadinimus",
+		"pavadinimu",
+		"pavadinimais",
+		"pavadinime",
+		"pavadinimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pavadinìmais",
 					"locative": "pavadinìmuose",
 					"vocative": "pavadinìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pavadinimas",
+					"genitive": "pavadinimo",
+					"dative": "pavadinimui",
+					"accusative": "pavadinimą",
+					"instrumental": "pavadinimu",
+					"locative": "pavadinime",
+					"vocative": "pavadinime"
+				},
+				"plural": {
+					"nominative": "pavadinimai",
+					"genitive": "pavadinimų",
+					"dative": "pavadinimams",
+					"accusative": "pavadinimus",
+					"instrumental": "pavadinimais",
+					"locative": "pavadinimuose",
+					"vocative": "pavadinimai"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "mókestis",
 	"plain": "mokestis",
+	"stressedForms": [
+		"mókestis"
+	],
+	"plainForms": [
+		"mokestis",
+		"mokesčiai",
+		"mokesčio",
+		"mokesčių",
+		"mokesčiui",
+		"mokesčiams",
+		"mokestį",
+		"mokesčius",
+		"mokesčiu",
+		"mokesčiais",
+		"mokestyje",
+		"mokesčiuose",
+		"mokesti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "mókesčiais",
 					"locative": "mókesčiuose",
 					"vocative": "mókesčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mokestis",
+					"genitive": "mokesčio",
+					"dative": "mokesčiui",
+					"accusative": "mokestį",
+					"instrumental": "mokesčiu",
+					"locative": "mokestyje",
+					"vocative": "mokesti"
+				},
+				"plural": {
+					"nominative": "mokesčiai",
+					"genitive": "mokesčių",
+					"dative": "mokesčiams",
+					"accusative": "mokesčius",
+					"instrumental": "mokesčiais",
+					"locative": "mokesčiuose",
+					"vocative": "mokesčiai"
 				}
 			}
 		}

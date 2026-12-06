@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dõminti",
 	"plain": "dominti",
+	"stressedForms": [
+		"dõminti"
+	],
+	"plainForms": [
+		"dominti",
+		"dominu",
+		"dominau",
+		"domindavau",
+		"dominsiu",
+		"dominčiau",
+		"domini",
+		"dominai",
+		"domindavai",
+		"dominsi",
+		"domintum",
+		"domintumei",
+		"domina",
+		"domino",
+		"domindavo",
+		"domins",
+		"domintų",
+		"dominame",
+		"dominam",
+		"dominome",
+		"dominom",
+		"domindavome",
+		"domindavom",
+		"dominsime",
+		"dominsim",
+		"domintumėme",
+		"domintumėm",
+		"domintume",
+		"dominate",
+		"dominat",
+		"dominote",
+		"dominot",
+		"domindavote",
+		"domindavot",
+		"dominsite",
+		"dominsit",
+		"domintumėte",
+		"domintumėt",
+		"domink",
+		"dominki",
+		"dominkime",
+		"dominkim",
+		"dominkite",
+		"dominkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dõmink, dõminki",
 					"secondPlural": "dõminkite, dõminkit",
 					"firstPlural": "dõminkime, dõminkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dominu",
+					"secondSingular": "domini",
+					"thirdSingular": "domina",
+					"firstPlural": "dominame, dominam",
+					"secondPlural": "dominate, dominat",
+					"thirdPlural": "domina"
+				},
+				"past": {
+					"firstSingular": "dominau",
+					"secondSingular": "dominai",
+					"thirdSingular": "domino",
+					"firstPlural": "dominome, dominom",
+					"secondPlural": "dominote, dominot",
+					"thirdPlural": "domino"
+				},
+				"pastFrequent": {
+					"firstSingular": "domindavau",
+					"secondSingular": "domindavai",
+					"thirdSingular": "domindavo",
+					"firstPlural": "domindavome, domindavom",
+					"secondPlural": "domindavote, domindavot",
+					"thirdPlural": "domindavo"
+				},
+				"future": {
+					"firstSingular": "dominsiu",
+					"secondSingular": "dominsi",
+					"thirdSingular": "domins",
+					"firstPlural": "dominsime, dominsim",
+					"secondPlural": "dominsite, dominsit",
+					"thirdPlural": "domins"
+				},
+				"conditional": {
+					"firstSingular": "dominčiau",
+					"secondSingular": "domintum, domintumei",
+					"thirdSingular": "domintų",
+					"firstPlural": "domintumėme, domintumėm, domintume",
+					"secondPlural": "domintumėte, domintumėt",
+					"thirdPlural": "domintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "domink, dominki",
+					"secondPlural": "dominkite, dominkit",
+					"firstPlural": "dominkime, dominkim"
 				}
 			}
 		}

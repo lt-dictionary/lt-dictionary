@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "krešė́ti",
 	"plain": "krešėti",
+	"stressedForms": [
+		"krešė́ti"
+	],
+	"plainForms": [
+		"krešėti",
+		"krešu",
+		"krešėjau",
+		"krešėdavau",
+		"krešėsiu",
+		"krešėčiau",
+		"kreši",
+		"krešėjai",
+		"krešėdavai",
+		"krešėsi",
+		"krešėtum",
+		"krešėtumei",
+		"kreša",
+		"krešėjo",
+		"krešėdavo",
+		"krešės",
+		"krešėtų",
+		"krešame",
+		"krešam",
+		"krešėjome",
+		"krešėjom",
+		"krešėdavome",
+		"krešėdavom",
+		"krešėsime",
+		"krešėsim",
+		"krešėtumėme",
+		"krešėtumėm",
+		"krešėtume",
+		"krešate",
+		"krešat",
+		"krešėjote",
+		"krešėjot",
+		"krešėdavote",
+		"krešėdavot",
+		"krešėsite",
+		"krešėsit",
+		"krešėtumėte",
+		"krešėtumėt",
+		"krešėk",
+		"krešėki",
+		"krešėkime",
+		"krešėkim",
+		"krešėkite",
+		"krešėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "krešė́k, krešė́ki",
 					"secondPlural": "krešė́kite, krešė́kit",
 					"firstPlural": "krešė́kime, krešė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krešu",
+					"secondSingular": "kreši",
+					"thirdSingular": "kreša",
+					"firstPlural": "krešame, krešam",
+					"secondPlural": "krešate, krešat",
+					"thirdPlural": "kreša"
+				},
+				"past": {
+					"firstSingular": "krešėjau",
+					"secondSingular": "krešėjai",
+					"thirdSingular": "krešėjo",
+					"firstPlural": "krešėjome, krešėjom",
+					"secondPlural": "krešėjote, krešėjot",
+					"thirdPlural": "krešėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "krešėdavau",
+					"secondSingular": "krešėdavai",
+					"thirdSingular": "krešėdavo",
+					"firstPlural": "krešėdavome, krešėdavom",
+					"secondPlural": "krešėdavote, krešėdavot",
+					"thirdPlural": "krešėdavo"
+				},
+				"future": {
+					"firstSingular": "krešėsiu",
+					"secondSingular": "krešėsi",
+					"thirdSingular": "krešės",
+					"firstPlural": "krešėsime, krešėsim",
+					"secondPlural": "krešėsite, krešėsit",
+					"thirdPlural": "krešės"
+				},
+				"conditional": {
+					"firstSingular": "krešėčiau",
+					"secondSingular": "krešėtum, krešėtumei",
+					"thirdSingular": "krešėtų",
+					"firstPlural": "krešėtumėme, krešėtumėm, krešėtume",
+					"secondPlural": "krešėtumėte, krešėtumėt",
+					"thirdPlural": "krešėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krešėk, krešėki",
+					"secondPlural": "krešėkite, krešėkit",
+					"firstPlural": "krešėkime, krešėkim"
 				}
 			}
 		}

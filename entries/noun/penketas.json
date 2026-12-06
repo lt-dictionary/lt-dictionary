@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "peñketas",
 	"plain": "penketas",
+	"stressedForms": [
+		"peñketas"
+	],
+	"plainForms": [
+		"penketas",
+		"penketai",
+		"penketo",
+		"penketų",
+		"penketui",
+		"penketams",
+		"penketą",
+		"penketus",
+		"penketu",
+		"penketais",
+		"penkete",
+		"penketuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "penketaĩs",
 					"locative": "penketuosè",
 					"vocative": "penketaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "penketas",
+					"genitive": "penketo",
+					"dative": "penketui",
+					"accusative": "penketą",
+					"instrumental": "penketu",
+					"locative": "penkete",
+					"vocative": "penkete"
+				},
+				"plural": {
+					"nominative": "penketai",
+					"genitive": "penketų",
+					"dative": "penketams",
+					"accusative": "penketus",
+					"instrumental": "penketais",
+					"locative": "penketuose",
+					"vocative": "penketai"
 				}
 			}
 		}

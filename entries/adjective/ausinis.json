@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ausìnis",
 	"plain": "ausinis",
+	"stressedForms": [
+		"ausìnis"
+	],
+	"plainForms": [
+		"ausinis",
+		"ausiniai",
+		"ausinė",
+		"ausinės",
+		"ausinio",
+		"ausinių",
+		"ausiniam",
+		"ausiniams",
+		"ausinei",
+		"ausinėms",
+		"ausinį",
+		"ausinius",
+		"ausinę",
+		"ausines",
+		"ausiniu",
+		"ausiniais",
+		"ausine",
+		"ausinėmis",
+		"ausiniame",
+		"ausiniuose",
+		"ausinėje",
+		"ausinėse",
+		"ausinysis",
+		"ausinieji",
+		"ausinioji",
+		"ausiniosios",
+		"ausiniojo",
+		"ausiniųjų",
+		"ausiniajam",
+		"ausiniesiems",
+		"ausiniajai",
+		"ausiniosioms",
+		"ausinįjį",
+		"ausiniuosius",
+		"ausiniąją",
+		"ausiniąsias",
+		"ausiniuoju",
+		"ausiniaisiais",
+		"ausiniąja",
+		"ausiniosiomis",
+		"ausiniajame",
+		"ausiniuosiuose",
+		"ausiniojoje",
+		"ausiniosiose",
+		"ausinesnis",
+		"ausinesni",
+		"ausinesnė",
+		"ausinesnės",
+		"ausinesnio",
+		"ausinesnių",
+		"ausinesniam",
+		"ausinesniems",
+		"ausinesnei",
+		"ausinesnėms",
+		"ausinesnį",
+		"ausinesnius",
+		"ausinesnę",
+		"ausinesnes",
+		"ausinesniu",
+		"ausinesniais",
+		"ausinesne",
+		"ausinesnėmis",
+		"ausinesniame",
+		"ausinesniuose",
+		"ausinesnėje",
+		"ausinesnėse",
+		"ausiniausias",
+		"ausiniausi",
+		"ausiniausia",
+		"ausiniausios",
+		"ausiniausio",
+		"ausiniausių",
+		"ausiniausiam",
+		"ausiniausiems",
+		"ausiniausiai",
+		"ausiniausioms",
+		"ausiniausią",
+		"ausiniausius",
+		"ausiniausiu",
+		"ausiniausiais",
+		"ausiniausiomis",
+		"ausiniausiame",
+		"ausiniausiuose",
+		"ausiniausioje",
+		"ausiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "ausiniáusiomis",
 					"locative": "ausiniáusiose",
 					"vocative": "ausiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ausinis",
+					"genitive": "ausinio",
+					"dative": "ausiniam",
+					"accusative": "ausinį",
+					"instrumental": "ausiniu",
+					"locative": "ausiniame",
+					"vocative": "ausinis"
+				},
+				"masculine.plural": {
+					"nominative": "ausiniai",
+					"genitive": "ausinių",
+					"dative": "ausiniams",
+					"accusative": "ausinius",
+					"instrumental": "ausiniais",
+					"locative": "ausiniuose",
+					"vocative": "ausiniai"
+				},
+				"feminine.singular": {
+					"nominative": "ausinė",
+					"genitive": "ausinės",
+					"dative": "ausinei",
+					"accusative": "ausinę",
+					"instrumental": "ausine",
+					"locative": "ausinėje",
+					"vocative": "ausinė"
+				},
+				"feminine.plural": {
+					"nominative": "ausinės",
+					"genitive": "ausinių",
+					"dative": "ausinėms",
+					"accusative": "ausines",
+					"instrumental": "ausinėmis",
+					"locative": "ausinėse",
+					"vocative": "ausinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ausinysis",
+					"genitive": "ausiniojo",
+					"dative": "ausiniajam",
+					"accusative": "ausinįjį",
+					"instrumental": "ausiniuoju",
+					"locative": "ausiniajame",
+					"vocative": "ausinysis"
+				},
+				"masculine.plural": {
+					"nominative": "ausinieji",
+					"genitive": "ausiniųjų",
+					"dative": "ausiniesiems",
+					"accusative": "ausiniuosius",
+					"instrumental": "ausiniaisiais",
+					"locative": "ausiniuosiuose",
+					"vocative": "ausinieji"
+				},
+				"feminine.singular": {
+					"nominative": "ausinioji",
+					"genitive": "ausiniosios",
+					"dative": "ausiniajai",
+					"accusative": "ausiniąją",
+					"instrumental": "ausiniąja",
+					"locative": "ausiniojoje",
+					"vocative": "ausinioji"
+				},
+				"feminine.plural": {
+					"nominative": "ausiniosios",
+					"genitive": "ausiniųjų",
+					"dative": "ausiniosioms",
+					"accusative": "ausiniąsias",
+					"instrumental": "ausiniosiomis",
+					"locative": "ausiniosiose",
+					"vocative": "ausiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ausinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ausinesnis",
+					"genitive": "ausinesnio",
+					"dative": "ausinesniam",
+					"accusative": "ausinesnį",
+					"instrumental": "ausinesniu",
+					"locative": "ausinesniame",
+					"vocative": "ausinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ausinesni",
+					"genitive": "ausinesnių",
+					"dative": "ausinesniems",
+					"accusative": "ausinesnius",
+					"instrumental": "ausinesniais",
+					"locative": "ausinesniuose",
+					"vocative": "ausinesni"
+				},
+				"feminine.singular": {
+					"nominative": "ausinesnė",
+					"genitive": "ausinesnės",
+					"dative": "ausinesnei",
+					"accusative": "ausinesnę",
+					"instrumental": "ausinesne",
+					"locative": "ausinesnėje",
+					"vocative": "ausinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ausinesnės",
+					"genitive": "ausinesnių",
+					"dative": "ausinesnėms",
+					"accusative": "ausinesnes",
+					"instrumental": "ausinesnėmis",
+					"locative": "ausinesnėse",
+					"vocative": "ausinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ausiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ausiniausias",
+					"genitive": "ausiniausio",
+					"dative": "ausiniausiam",
+					"accusative": "ausiniausią",
+					"instrumental": "ausiniausiu",
+					"locative": "ausiniausiame",
+					"vocative": "ausiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "ausiniausi",
+					"genitive": "ausiniausių",
+					"dative": "ausiniausiems",
+					"accusative": "ausiniausius",
+					"instrumental": "ausiniausiais",
+					"locative": "ausiniausiuose",
+					"vocative": "ausiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "ausiniausia",
+					"genitive": "ausiniausios",
+					"dative": "ausiniausiai",
+					"accusative": "ausiniausią",
+					"instrumental": "ausiniausia",
+					"locative": "ausiniausioje",
+					"vocative": "ausiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "ausiniausios",
+					"genitive": "ausiniausių",
+					"dative": "ausiniausioms",
+					"accusative": "ausiniausias",
+					"instrumental": "ausiniausiomis",
+					"locative": "ausiniausiose",
+					"vocative": "ausiniausios"
 				}
 			}
 		}

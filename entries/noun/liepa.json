@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "líepa",
 	"plain": "liepa",
+	"stressedForms": [
+		"líepa"
+	],
+	"plainForms": [
+		"liepa",
+		"liepos",
+		"liepų",
+		"liepai",
+		"liepoms",
+		"liepą",
+		"liepas",
+		"liepomis",
+		"liepoje",
+		"liepose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "líepomis",
 					"locative": "líepose",
 					"vocative": "líepos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liepa",
+					"genitive": "liepos",
+					"dative": "liepai",
+					"accusative": "liepą",
+					"instrumental": "liepa",
+					"locative": "liepoje",
+					"vocative": "liepa"
+				},
+				"plural": {
+					"nominative": "liepos",
+					"genitive": "liepų",
+					"dative": "liepoms",
+					"accusative": "liepas",
+					"instrumental": "liepomis",
+					"locative": "liepose",
+					"vocative": "liepos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žãdas",
 	"plain": "žadas",
+	"stressedForms": [
+		"žãdas"
+	],
+	"plainForms": [
+		"žadas",
+		"žadai",
+		"žado",
+		"žadų",
+		"žadui",
+		"žadams",
+		"žadą",
+		"žadus",
+		"žadu",
+		"žadais",
+		"žade",
+		"žaduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žadaĩs",
 					"locative": "žaduosè",
 					"vocative": "žadaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žadas",
+					"genitive": "žado",
+					"dative": "žadui",
+					"accusative": "žadą",
+					"instrumental": "žadu",
+					"locative": "žade",
+					"vocative": "žade"
+				},
+				"plural": {
+					"nominative": "žadai",
+					"genitive": "žadų",
+					"dative": "žadams",
+					"accusative": "žadus",
+					"instrumental": "žadais",
+					"locative": "žaduose",
+					"vocative": "žadai"
 				}
 			}
 		}

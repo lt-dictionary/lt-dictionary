@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "liūdė́ti",
 	"plain": "liūdėti",
+	"stressedForms": [
+		"liūdė́ti"
+	],
+	"plainForms": [
+		"liūdėti",
+		"liūdžiu",
+		"liūdėjau",
+		"liūdėdavau",
+		"liūdėsiu",
+		"liūdėčiau",
+		"liūdi",
+		"liūdėjai",
+		"liūdėdavai",
+		"liūdėsi",
+		"liūdėtum",
+		"liūdėtumei",
+		"liūdėjo",
+		"liūdėdavo",
+		"liūdės",
+		"liūdėtų",
+		"liūdime",
+		"liūdim",
+		"liūdėjome",
+		"liūdėjom",
+		"liūdėdavome",
+		"liūdėdavom",
+		"liūdėsime",
+		"liūdėsim",
+		"liūdėtumėme",
+		"liūdėtumėm",
+		"liūdėtume",
+		"liūdite",
+		"liūdit",
+		"liūdėjote",
+		"liūdėjot",
+		"liūdėdavote",
+		"liūdėdavot",
+		"liūdėsite",
+		"liūdėsit",
+		"liūdėtumėte",
+		"liūdėtumėt",
+		"liūdėk",
+		"liūdėki",
+		"liūdėkime",
+		"liūdėkim",
+		"liūdėkite",
+		"liūdėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "liūdė́k, liūdė́ki",
 					"secondPlural": "liūdė́kite, liūdė́kit",
 					"firstPlural": "liūdė́kime, liūdė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "liūdžiu",
+					"secondSingular": "liūdi",
+					"thirdSingular": "liūdi",
+					"firstPlural": "liūdime, liūdim",
+					"secondPlural": "liūdite, liūdit",
+					"thirdPlural": "liūdi"
+				},
+				"past": {
+					"firstSingular": "liūdėjau",
+					"secondSingular": "liūdėjai",
+					"thirdSingular": "liūdėjo",
+					"firstPlural": "liūdėjome, liūdėjom",
+					"secondPlural": "liūdėjote, liūdėjot",
+					"thirdPlural": "liūdėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "liūdėdavau",
+					"secondSingular": "liūdėdavai",
+					"thirdSingular": "liūdėdavo",
+					"firstPlural": "liūdėdavome, liūdėdavom",
+					"secondPlural": "liūdėdavote, liūdėdavot",
+					"thirdPlural": "liūdėdavo"
+				},
+				"future": {
+					"firstSingular": "liūdėsiu",
+					"secondSingular": "liūdėsi",
+					"thirdSingular": "liūdės",
+					"firstPlural": "liūdėsime, liūdėsim",
+					"secondPlural": "liūdėsite, liūdėsit",
+					"thirdPlural": "liūdės"
+				},
+				"conditional": {
+					"firstSingular": "liūdėčiau",
+					"secondSingular": "liūdėtum, liūdėtumei",
+					"thirdSingular": "liūdėtų",
+					"firstPlural": "liūdėtumėme, liūdėtumėm, liūdėtume",
+					"secondPlural": "liūdėtumėte, liūdėtumėt",
+					"thirdPlural": "liūdėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "liūdėk, liūdėki",
+					"secondPlural": "liūdėkite, liūdėkit",
+					"firstPlural": "liūdėkime, liūdėkim"
 				}
 			}
 		}

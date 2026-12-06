@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rùpija",
 	"plain": "rupija",
+	"stressedForms": [
+		"rùpija"
+	],
+	"plainForms": [
+		"rupija",
+		"rupijos",
+		"rupijų",
+		"rupijai",
+		"rupijoms",
+		"rupiją",
+		"rupijas",
+		"rupijomis",
+		"rupijoje",
+		"rupijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rùpijomis",
 					"locative": "rùpijose",
 					"vocative": "rùpijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rupija",
+					"genitive": "rupijos",
+					"dative": "rupijai",
+					"accusative": "rupiją",
+					"instrumental": "rupija",
+					"locative": "rupijoje",
+					"vocative": "rupija"
+				},
+				"plural": {
+					"nominative": "rupijos",
+					"genitive": "rupijų",
+					"dative": "rupijoms",
+					"accusative": "rupijas",
+					"instrumental": "rupijomis",
+					"locative": "rupijose",
+					"vocative": "rupijos"
 				}
 			}
 		}

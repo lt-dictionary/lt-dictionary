@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "veterãnas",
 	"plain": "veteranas",
+	"stressedForms": [
+		"veterãnas"
+	],
+	"plainForms": [
+		"veteranas",
+		"veteranai",
+		"veterano",
+		"veteranų",
+		"veteranui",
+		"veteranams",
+		"veteraną",
+		"veteranus",
+		"veteranu",
+		"veteranais",
+		"veterane",
+		"veteranuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veterãnais",
 					"locative": "veterãnuose",
 					"vocative": "veterãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veteranas",
+					"genitive": "veterano",
+					"dative": "veteranui",
+					"accusative": "veteraną",
+					"instrumental": "veteranu",
+					"locative": "veterane",
+					"vocative": "veterane"
+				},
+				"plural": {
+					"nominative": "veteranai",
+					"genitive": "veteranų",
+					"dative": "veteranams",
+					"accusative": "veteranus",
+					"instrumental": "veteranais",
+					"locative": "veteranuose",
+					"vocative": "veteranai"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "šlovė̃",
 	"plain": "šlovė",
+	"stressedForms": [
+		"šlovė̃"
+	],
+	"plainForms": [
+		"šlovė",
+		"šlovės",
+		"šlovių",
+		"šlovei",
+		"šlovėms",
+		"šlovę",
+		"šloves",
+		"šlove",
+		"šlovėmis",
+		"šlovėje",
+		"šlovėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "šlovėmìs",
 					"locative": "šlovėsè",
 					"vocative": "šlõvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šlovė",
+					"genitive": "šlovės",
+					"dative": "šlovei",
+					"accusative": "šlovę",
+					"instrumental": "šlove",
+					"locative": "šlovėje",
+					"vocative": "šlove"
+				},
+				"plural": {
+					"nominative": "šlovės",
+					"genitive": "šlovių",
+					"dative": "šlovėms",
+					"accusative": "šloves",
+					"instrumental": "šlovėmis",
+					"locative": "šlovėse",
+					"vocative": "šlovės"
 				}
 			}
 		}

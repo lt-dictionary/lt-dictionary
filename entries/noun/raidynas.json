@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "raidýnas",
 	"plain": "raidynas",
+	"stressedForms": [
+		"raidýnas"
+	],
+	"plainForms": [
+		"raidynas",
+		"raidynai",
+		"raidyno",
+		"raidynų",
+		"raidynui",
+		"raidynams",
+		"raidyną",
+		"raidynus",
+		"raidynu",
+		"raidynais",
+		"raidyne",
+		"raidynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "raidýnais",
 					"locative": "raidýnuose",
 					"vocative": "raidýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "raidynas",
+					"genitive": "raidyno",
+					"dative": "raidynui",
+					"accusative": "raidyną",
+					"instrumental": "raidynu",
+					"locative": "raidyne",
+					"vocative": "raidyne"
+				},
+				"plural": {
+					"nominative": "raidynai",
+					"genitive": "raidynų",
+					"dative": "raidynams",
+					"accusative": "raidynus",
+					"instrumental": "raidynais",
+					"locative": "raidynuose",
+					"vocative": "raidynai"
 				}
 			}
 		}

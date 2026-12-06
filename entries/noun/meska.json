@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "meškà",
 	"plain": "meška",
+	"stressedForms": [
+		"meškà"
+	],
+	"plainForms": [
+		"meška",
+		"meškos",
+		"meškų",
+		"meškai",
+		"meškoms",
+		"mešką",
+		"meškas",
+		"meškomis",
+		"meškoje",
+		"meškose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "meškomìs",
 					"locative": "meškosè",
 					"vocative": "mẽškos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "meška",
+					"genitive": "meškos",
+					"dative": "meškai",
+					"accusative": "mešką",
+					"instrumental": "meška",
+					"locative": "meškoje",
+					"vocative": "meška"
+				},
+				"plural": {
+					"nominative": "meškos",
+					"genitive": "meškų",
+					"dative": "meškoms",
+					"accusative": "meškas",
+					"instrumental": "meškomis",
+					"locative": "meškose",
+					"vocative": "meškos"
 				}
 			}
 		}

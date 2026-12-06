@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "antològija",
 	"plain": "antologija",
+	"stressedForms": [
+		"antològija"
+	],
+	"plainForms": [
+		"antologija",
+		"antologijos",
+		"antologijų",
+		"antologijai",
+		"antologijoms",
+		"antologiją",
+		"antologijas",
+		"antologijomis",
+		"antologijoje",
+		"antologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "antològijomis",
 					"locative": "antològijose",
 					"vocative": "antològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "antologija",
+					"genitive": "antologijos",
+					"dative": "antologijai",
+					"accusative": "antologiją",
+					"instrumental": "antologija",
+					"locative": "antologijoje",
+					"vocative": "antologija"
+				},
+				"plural": {
+					"nominative": "antologijos",
+					"genitive": "antologijų",
+					"dative": "antologijoms",
+					"accusative": "antologijas",
+					"instrumental": "antologijomis",
+					"locative": "antologijose",
+					"vocative": "antologijos"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "ketvirtfinãlis",
 	"plain": "ketvirtfinalis",
+	"stressedForms": [
+		"ketvirtfinãlis"
+	],
+	"plainForms": [
+		"ketvirtfinalis",
+		"ketvirtfinaliai",
+		"ketvirtfinalio",
+		"ketvirtfinalių",
+		"ketvirtfinaliui",
+		"ketvirtfinaliams",
+		"ketvirtfinalį",
+		"ketvirtfinalius",
+		"ketvirtfinaliu",
+		"ketvirtfinaliais",
+		"ketvirtfinalyje",
+		"ketvirtfinaliuose",
+		"ketvirtfinali"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "ketvirtfinãliais",
 					"locative": "ketvirtfinãliuose",
 					"vocative": "ketvirtfinãliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ketvirtfinalis",
+					"genitive": "ketvirtfinalio",
+					"dative": "ketvirtfinaliui",
+					"accusative": "ketvirtfinalį",
+					"instrumental": "ketvirtfinaliu",
+					"locative": "ketvirtfinalyje",
+					"vocative": "ketvirtfinali"
+				},
+				"plural": {
+					"nominative": "ketvirtfinaliai",
+					"genitive": "ketvirtfinalių",
+					"dative": "ketvirtfinaliams",
+					"accusative": "ketvirtfinalius",
+					"instrumental": "ketvirtfinaliais",
+					"locative": "ketvirtfinaliuose",
+					"vocative": "ketvirtfinaliai"
 				}
 			}
 		}

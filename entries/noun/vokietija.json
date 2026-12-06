@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Vokíetija",
 	"plain": "Vokietija",
+	"stressedForms": [
+		"Vokíetija"
+	],
+	"plainForms": [
+		"Vokietija",
+		"Vokietijos",
+		"Vokietijų",
+		"Vokietijai",
+		"Vokietijoms",
+		"Vokietiją",
+		"Vokietijas",
+		"Vokietijomis",
+		"Vokietijoje",
+		"Vokietijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Vokíetijomis",
 					"locative": "Vokíetijose",
 					"vocative": "Vokíetijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Vokietija",
+					"genitive": "Vokietijos",
+					"dative": "Vokietijai",
+					"accusative": "Vokietiją",
+					"instrumental": "Vokietija",
+					"locative": "Vokietijoje",
+					"vocative": "Vokietija"
+				},
+				"plural": {
+					"nominative": "Vokietijos",
+					"genitive": "Vokietijų",
+					"dative": "Vokietijoms",
+					"accusative": "Vokietijas",
+					"instrumental": "Vokietijomis",
+					"locative": "Vokietijose",
+					"vocative": "Vokietijos"
 				}
 			}
 		}

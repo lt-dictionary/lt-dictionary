@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "órgija",
 	"plain": "orgija",
+	"stressedForms": [
+		"órgija"
+	],
+	"plainForms": [
+		"orgija",
+		"orgijos",
+		"orgijų",
+		"orgijai",
+		"orgijoms",
+		"orgiją",
+		"orgijas",
+		"orgijomis",
+		"orgijoje",
+		"orgijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "órgijomis",
 					"locative": "órgijose",
 					"vocative": "órgijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "orgija",
+					"genitive": "orgijos",
+					"dative": "orgijai",
+					"accusative": "orgiją",
+					"instrumental": "orgija",
+					"locative": "orgijoje",
+					"vocative": "orgija"
+				},
+				"plural": {
+					"nominative": "orgijos",
+					"genitive": "orgijų",
+					"dative": "orgijoms",
+					"accusative": "orgijas",
+					"instrumental": "orgijomis",
+					"locative": "orgijose",
+					"vocative": "orgijos"
 				}
 			}
 		}

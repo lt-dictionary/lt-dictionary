@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "simètrija",
 	"plain": "simetrija",
+	"stressedForms": [
+		"simètrija"
+	],
+	"plainForms": [
+		"simetrija",
+		"simetrijos",
+		"simetrijų",
+		"simetrijai",
+		"simetrijoms",
+		"simetriją",
+		"simetrijas",
+		"simetrijomis",
+		"simetrijoje",
+		"simetrijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "simètrijomis",
 					"locative": "simètrijose",
 					"vocative": "simètrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "simetrija",
+					"genitive": "simetrijos",
+					"dative": "simetrijai",
+					"accusative": "simetriją",
+					"instrumental": "simetrija",
+					"locative": "simetrijoje",
+					"vocative": "simetrija"
+				},
+				"plural": {
+					"nominative": "simetrijos",
+					"genitive": "simetrijų",
+					"dative": "simetrijoms",
+					"accusative": "simetrijas",
+					"instrumental": "simetrijomis",
+					"locative": "simetrijose",
+					"vocative": "simetrijos"
 				}
 			}
 		}

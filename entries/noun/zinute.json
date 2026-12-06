@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žinùtė",
 	"plain": "žinutė",
+	"stressedForms": [
+		"žinùtė"
+	],
+	"plainForms": [
+		"žinutė",
+		"žinutės",
+		"žinučių",
+		"žinutei",
+		"žinutėms",
+		"žinutę",
+		"žinutes",
+		"žinute",
+		"žinutėmis",
+		"žinutėje",
+		"žinutėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "žinùtėmis",
 					"locative": "žinùtėse",
 					"vocative": "žinùtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žinutė",
+					"genitive": "žinutės",
+					"dative": "žinutei",
+					"accusative": "žinutę",
+					"instrumental": "žinute",
+					"locative": "žinutėje",
+					"vocative": "žinute"
+				},
+				"plural": {
+					"nominative": "žinutės",
+					"genitive": "žinučių",
+					"dative": "žinutėms",
+					"accusative": "žinutes",
+					"instrumental": "žinutėmis",
+					"locative": "žinutėse",
+					"vocative": "žinutės"
 				}
 			}
 		}

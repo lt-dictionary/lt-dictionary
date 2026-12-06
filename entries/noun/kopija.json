@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kòpija",
 	"plain": "kopija",
+	"stressedForms": [
+		"kòpija"
+	],
+	"plainForms": [
+		"kopija",
+		"kopijos",
+		"kopijų",
+		"kopijai",
+		"kopijoms",
+		"kopiją",
+		"kopijas",
+		"kopijomis",
+		"kopijoje",
+		"kopijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kòpijomis",
 					"locative": "kòpijose",
 					"vocative": "kòpijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kopija",
+					"genitive": "kopijos",
+					"dative": "kopijai",
+					"accusative": "kopiją",
+					"instrumental": "kopija",
+					"locative": "kopijoje",
+					"vocative": "kopija"
+				},
+				"plural": {
+					"nominative": "kopijos",
+					"genitive": "kopijų",
+					"dative": "kopijoms",
+					"accusative": "kopijas",
+					"instrumental": "kopijomis",
+					"locative": "kopijose",
+					"vocative": "kopijos"
 				}
 			}
 		}

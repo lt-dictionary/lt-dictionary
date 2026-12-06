@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kraujúoti",
 	"plain": "kraujuoti",
+	"stressedForms": [
+		"kraujúoti"
+	],
+	"plainForms": [
+		"kraujuoti",
+		"kraujuoju",
+		"kraujavau",
+		"kraujuodavau",
+		"kraujuosiu",
+		"kraujuočiau",
+		"kraujuoji",
+		"kraujavai",
+		"kraujuodavai",
+		"kraujuosi",
+		"kraujuotum",
+		"kraujuotumei",
+		"kraujuoja",
+		"kraujavo",
+		"kraujuodavo",
+		"kraujuos",
+		"kraujuotų",
+		"kraujuojame",
+		"kraujuojam",
+		"kraujavome",
+		"kraujavom",
+		"kraujuodavome",
+		"kraujuodavom",
+		"kraujuosime",
+		"kraujuosim",
+		"kraujuotumėme",
+		"kraujuotumėm",
+		"kraujuotume",
+		"kraujuojate",
+		"kraujuojat",
+		"kraujavote",
+		"kraujavot",
+		"kraujuodavote",
+		"kraujuodavot",
+		"kraujuosite",
+		"kraujuosit",
+		"kraujuotumėte",
+		"kraujuotumėt",
+		"kraujuok",
+		"kraujuoki",
+		"kraujuokime",
+		"kraujuokim",
+		"kraujuokite",
+		"kraujuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kraujúok, kraujúoki",
 					"secondPlural": "kraujúokite, kraujúokit",
 					"firstPlural": "kraujúokime, kraujúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kraujuoju",
+					"secondSingular": "kraujuoji",
+					"thirdSingular": "kraujuoja",
+					"firstPlural": "kraujuojame, kraujuojam",
+					"secondPlural": "kraujuojate, kraujuojat",
+					"thirdPlural": "kraujuoja"
+				},
+				"past": {
+					"firstSingular": "kraujavau",
+					"secondSingular": "kraujavai",
+					"thirdSingular": "kraujavo",
+					"firstPlural": "kraujavome, kraujavom",
+					"secondPlural": "kraujavote, kraujavot",
+					"thirdPlural": "kraujavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kraujuodavau",
+					"secondSingular": "kraujuodavai",
+					"thirdSingular": "kraujuodavo",
+					"firstPlural": "kraujuodavome, kraujuodavom",
+					"secondPlural": "kraujuodavote, kraujuodavot",
+					"thirdPlural": "kraujuodavo"
+				},
+				"future": {
+					"firstSingular": "kraujuosiu",
+					"secondSingular": "kraujuosi",
+					"thirdSingular": "kraujuos",
+					"firstPlural": "kraujuosime, kraujuosim",
+					"secondPlural": "kraujuosite, kraujuosit",
+					"thirdPlural": "kraujuos"
+				},
+				"conditional": {
+					"firstSingular": "kraujuočiau",
+					"secondSingular": "kraujuotum, kraujuotumei",
+					"thirdSingular": "kraujuotų",
+					"firstPlural": "kraujuotumėme, kraujuotumėm, kraujuotume",
+					"secondPlural": "kraujuotumėte, kraujuotumėt",
+					"thirdPlural": "kraujuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kraujuok, kraujuoki",
+					"secondPlural": "kraujuokite, kraujuokit",
+					"firstPlural": "kraujuokime, kraujuokim"
 				}
 			}
 		}

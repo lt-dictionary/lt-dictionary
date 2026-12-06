@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "tylė́ti",
 	"plain": "tylėti",
+	"stressedForms": [
+		"tylė́ti"
+	],
+	"plainForms": [
+		"tylėti",
+		"tyliu",
+		"tylėjau",
+		"tylėdavau",
+		"tylėsiu",
+		"tylėčiau",
+		"tyli",
+		"tylėjai",
+		"tylėdavai",
+		"tylėsi",
+		"tylėtum",
+		"tylėtumei",
+		"tylėjo",
+		"tylėdavo",
+		"tylės",
+		"tylėtų",
+		"tylime",
+		"tylim",
+		"tylėjome",
+		"tylėjom",
+		"tylėdavome",
+		"tylėdavom",
+		"tylėsime",
+		"tylėsim",
+		"tylėtumėme",
+		"tylėtumėm",
+		"tylėtume",
+		"tylite",
+		"tylit",
+		"tylėjote",
+		"tylėjot",
+		"tylėdavote",
+		"tylėdavot",
+		"tylėsite",
+		"tylėsit",
+		"tylėtumėte",
+		"tylėtumėt",
+		"tylėk",
+		"tylėki",
+		"tylėkime",
+		"tylėkim",
+		"tylėkite",
+		"tylėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "tylė́k, tylė́ki",
 					"secondPlural": "tylė́kite, tylė́kit",
 					"firstPlural": "tylė́kime, tylė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tyliu",
+					"secondSingular": "tyli",
+					"thirdSingular": "tyli",
+					"firstPlural": "tylime, tylim",
+					"secondPlural": "tylite, tylit",
+					"thirdPlural": "tyli"
+				},
+				"past": {
+					"firstSingular": "tylėjau",
+					"secondSingular": "tylėjai",
+					"thirdSingular": "tylėjo",
+					"firstPlural": "tylėjome, tylėjom",
+					"secondPlural": "tylėjote, tylėjot",
+					"thirdPlural": "tylėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tylėdavau",
+					"secondSingular": "tylėdavai",
+					"thirdSingular": "tylėdavo",
+					"firstPlural": "tylėdavome, tylėdavom",
+					"secondPlural": "tylėdavote, tylėdavot",
+					"thirdPlural": "tylėdavo"
+				},
+				"future": {
+					"firstSingular": "tylėsiu",
+					"secondSingular": "tylėsi",
+					"thirdSingular": "tylės",
+					"firstPlural": "tylėsime, tylėsim",
+					"secondPlural": "tylėsite, tylėsit",
+					"thirdPlural": "tylės"
+				},
+				"conditional": {
+					"firstSingular": "tylėčiau",
+					"secondSingular": "tylėtum, tylėtumei",
+					"thirdSingular": "tylėtų",
+					"firstPlural": "tylėtumėme, tylėtumėm, tylėtume",
+					"secondPlural": "tylėtumėte, tylėtumėt",
+					"thirdPlural": "tylėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tylėk, tylėki",
+					"secondPlural": "tylėkite, tylėkit",
+					"firstPlural": "tylėkime, tylėkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "palikìmas",
 	"plain": "palikimas",
+	"stressedForms": [
+		"palikìmas"
+	],
+	"plainForms": [
+		"palikimas",
+		"palikimai",
+		"palikimo",
+		"palikimų",
+		"palikimui",
+		"palikimams",
+		"palikimą",
+		"palikimus",
+		"palikimu",
+		"palikimais",
+		"palikime",
+		"palikimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "palikìmais",
 					"locative": "palikìmuose",
 					"vocative": "palikìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "palikimas",
+					"genitive": "palikimo",
+					"dative": "palikimui",
+					"accusative": "palikimą",
+					"instrumental": "palikimu",
+					"locative": "palikime",
+					"vocative": "palikime"
+				},
+				"plural": {
+					"nominative": "palikimai",
+					"genitive": "palikimų",
+					"dative": "palikimams",
+					"accusative": "palikimus",
+					"instrumental": "palikimais",
+					"locative": "palikimuose",
+					"vocative": "palikimai"
 				}
 			}
 		}

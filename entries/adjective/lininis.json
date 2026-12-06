@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "linìnis",
 	"plain": "lininis",
+	"stressedForms": [
+		"linìnis"
+	],
+	"plainForms": [
+		"lininis",
+		"lininiai",
+		"lininė",
+		"lininės",
+		"lininio",
+		"lininių",
+		"lininiam",
+		"lininiams",
+		"lininei",
+		"lininėms",
+		"lininį",
+		"lininius",
+		"lininę",
+		"linines",
+		"lininiu",
+		"lininiais",
+		"linine",
+		"lininėmis",
+		"lininiame",
+		"lininiuose",
+		"lininėje",
+		"lininėse",
+		"lininysis",
+		"lininieji",
+		"lininioji",
+		"lininiosios",
+		"lininiojo",
+		"lininiųjų",
+		"lininiajam",
+		"lininiesiems",
+		"lininiajai",
+		"lininiosioms",
+		"lininįjį",
+		"lininiuosius",
+		"lininiąją",
+		"lininiąsias",
+		"lininiuoju",
+		"lininiaisiais",
+		"lininiąja",
+		"lininiosiomis",
+		"lininiajame",
+		"lininiuosiuose",
+		"lininiojoje",
+		"lininiosiose",
+		"lininesnis",
+		"lininesni",
+		"lininesnė",
+		"lininesnės",
+		"lininesnio",
+		"lininesnių",
+		"lininesniam",
+		"lininesniems",
+		"lininesnei",
+		"lininesnėms",
+		"lininesnį",
+		"lininesnius",
+		"lininesnę",
+		"lininesnes",
+		"lininesniu",
+		"lininesniais",
+		"lininesne",
+		"lininesnėmis",
+		"lininesniame",
+		"lininesniuose",
+		"lininesnėje",
+		"lininesnėse",
+		"lininiausias",
+		"lininiausi",
+		"lininiausia",
+		"lininiausios",
+		"lininiausio",
+		"lininiausių",
+		"lininiausiam",
+		"lininiausiems",
+		"lininiausiai",
+		"lininiausioms",
+		"lininiausią",
+		"lininiausius",
+		"lininiausiu",
+		"lininiausiais",
+		"lininiausiomis",
+		"lininiausiame",
+		"lininiausiuose",
+		"lininiausioje",
+		"lininiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "lininiáusiomis",
 					"locative": "lininiáusiose",
 					"vocative": "lininiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lininis",
+					"genitive": "lininio",
+					"dative": "lininiam",
+					"accusative": "lininį",
+					"instrumental": "lininiu",
+					"locative": "lininiame",
+					"vocative": "lininis"
+				},
+				"masculine.plural": {
+					"nominative": "lininiai",
+					"genitive": "lininių",
+					"dative": "lininiams",
+					"accusative": "lininius",
+					"instrumental": "lininiais",
+					"locative": "lininiuose",
+					"vocative": "lininiai"
+				},
+				"feminine.singular": {
+					"nominative": "lininė",
+					"genitive": "lininės",
+					"dative": "lininei",
+					"accusative": "lininę",
+					"instrumental": "linine",
+					"locative": "lininėje",
+					"vocative": "lininė"
+				},
+				"feminine.plural": {
+					"nominative": "lininės",
+					"genitive": "lininių",
+					"dative": "lininėms",
+					"accusative": "linines",
+					"instrumental": "lininėmis",
+					"locative": "lininėse",
+					"vocative": "lininės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lininysis",
+					"genitive": "lininiojo",
+					"dative": "lininiajam",
+					"accusative": "lininįjį",
+					"instrumental": "lininiuoju",
+					"locative": "lininiajame",
+					"vocative": "lininysis"
+				},
+				"masculine.plural": {
+					"nominative": "lininieji",
+					"genitive": "lininiųjų",
+					"dative": "lininiesiems",
+					"accusative": "lininiuosius",
+					"instrumental": "lininiaisiais",
+					"locative": "lininiuosiuose",
+					"vocative": "lininieji"
+				},
+				"feminine.singular": {
+					"nominative": "lininioji",
+					"genitive": "lininiosios",
+					"dative": "lininiajai",
+					"accusative": "lininiąją",
+					"instrumental": "lininiąja",
+					"locative": "lininiojoje",
+					"vocative": "lininioji"
+				},
+				"feminine.plural": {
+					"nominative": "lininiosios",
+					"genitive": "lininiųjų",
+					"dative": "lininiosioms",
+					"accusative": "lininiąsias",
+					"instrumental": "lininiosiomis",
+					"locative": "lininiosiose",
+					"vocative": "lininiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "lininesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lininesnis",
+					"genitive": "lininesnio",
+					"dative": "lininesniam",
+					"accusative": "lininesnį",
+					"instrumental": "lininesniu",
+					"locative": "lininesniame",
+					"vocative": "lininesnis"
+				},
+				"masculine.plural": {
+					"nominative": "lininesni",
+					"genitive": "lininesnių",
+					"dative": "lininesniems",
+					"accusative": "lininesnius",
+					"instrumental": "lininesniais",
+					"locative": "lininesniuose",
+					"vocative": "lininesni"
+				},
+				"feminine.singular": {
+					"nominative": "lininesnė",
+					"genitive": "lininesnės",
+					"dative": "lininesnei",
+					"accusative": "lininesnę",
+					"instrumental": "lininesne",
+					"locative": "lininesnėje",
+					"vocative": "lininesnė"
+				},
+				"feminine.plural": {
+					"nominative": "lininesnės",
+					"genitive": "lininesnių",
+					"dative": "lininesnėms",
+					"accusative": "lininesnes",
+					"instrumental": "lininesnėmis",
+					"locative": "lininesnėse",
+					"vocative": "lininesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "lininiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "lininiausias",
+					"genitive": "lininiausio",
+					"dative": "lininiausiam",
+					"accusative": "lininiausią",
+					"instrumental": "lininiausiu",
+					"locative": "lininiausiame",
+					"vocative": "lininiausias"
+				},
+				"masculine.plural": {
+					"nominative": "lininiausi",
+					"genitive": "lininiausių",
+					"dative": "lininiausiems",
+					"accusative": "lininiausius",
+					"instrumental": "lininiausiais",
+					"locative": "lininiausiuose",
+					"vocative": "lininiausi"
+				},
+				"feminine.singular": {
+					"nominative": "lininiausia",
+					"genitive": "lininiausios",
+					"dative": "lininiausiai",
+					"accusative": "lininiausią",
+					"instrumental": "lininiausia",
+					"locative": "lininiausioje",
+					"vocative": "lininiausia"
+				},
+				"feminine.plural": {
+					"nominative": "lininiausios",
+					"genitive": "lininiausių",
+					"dative": "lininiausioms",
+					"accusative": "lininiausias",
+					"instrumental": "lininiausiomis",
+					"locative": "lininiausiose",
+					"vocative": "lininiausios"
 				}
 			}
 		}

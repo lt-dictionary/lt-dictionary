@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "blizgė́ti",
 	"plain": "blizgėti",
+	"stressedForms": [
+		"blizgė́ti"
+	],
+	"plainForms": [
+		"blizgėti",
+		"blizgu",
+		"blizgėjau",
+		"blizgėdavau",
+		"blizgėsiu",
+		"blizgėčiau",
+		"blizgi",
+		"blizgėjai",
+		"blizgėdavai",
+		"blizgėsi",
+		"blizgėtum",
+		"blizgėtumei",
+		"blizga",
+		"blizgėjo",
+		"blizgėdavo",
+		"blizgės",
+		"blizgėtų",
+		"blizgame",
+		"blizgam",
+		"blizgėjome",
+		"blizgėjom",
+		"blizgėdavome",
+		"blizgėdavom",
+		"blizgėsime",
+		"blizgėsim",
+		"blizgėtumėme",
+		"blizgėtumėm",
+		"blizgėtume",
+		"blizgate",
+		"blizgat",
+		"blizgėjote",
+		"blizgėjot",
+		"blizgėdavote",
+		"blizgėdavot",
+		"blizgėsite",
+		"blizgėsit",
+		"blizgėtumėte",
+		"blizgėtumėt",
+		"blizgėk",
+		"blizgėki",
+		"blizgėkime",
+		"blizgėkim",
+		"blizgėkite",
+		"blizgėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "blizgė́k, blizgė́ki",
 					"secondPlural": "blizgė́kite, blizgė́kit",
 					"firstPlural": "blizgė́kime, blizgė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "blizgu",
+					"secondSingular": "blizgi",
+					"thirdSingular": "blizga",
+					"firstPlural": "blizgame, blizgam",
+					"secondPlural": "blizgate, blizgat",
+					"thirdPlural": "blizga"
+				},
+				"past": {
+					"firstSingular": "blizgėjau",
+					"secondSingular": "blizgėjai",
+					"thirdSingular": "blizgėjo",
+					"firstPlural": "blizgėjome, blizgėjom",
+					"secondPlural": "blizgėjote, blizgėjot",
+					"thirdPlural": "blizgėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "blizgėdavau",
+					"secondSingular": "blizgėdavai",
+					"thirdSingular": "blizgėdavo",
+					"firstPlural": "blizgėdavome, blizgėdavom",
+					"secondPlural": "blizgėdavote, blizgėdavot",
+					"thirdPlural": "blizgėdavo"
+				},
+				"future": {
+					"firstSingular": "blizgėsiu",
+					"secondSingular": "blizgėsi",
+					"thirdSingular": "blizgės",
+					"firstPlural": "blizgėsime, blizgėsim",
+					"secondPlural": "blizgėsite, blizgėsit",
+					"thirdPlural": "blizgės"
+				},
+				"conditional": {
+					"firstSingular": "blizgėčiau",
+					"secondSingular": "blizgėtum, blizgėtumei",
+					"thirdSingular": "blizgėtų",
+					"firstPlural": "blizgėtumėme, blizgėtumėm, blizgėtume",
+					"secondPlural": "blizgėtumėte, blizgėtumėt",
+					"thirdPlural": "blizgėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "blizgėk, blizgėki",
+					"secondPlural": "blizgėkite, blizgėkit",
+					"firstPlural": "blizgėkime, blizgėkim"
 				}
 			}
 		}

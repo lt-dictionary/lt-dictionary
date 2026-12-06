@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prilìpdyti",
 	"plain": "prilipdyti",
+	"stressedForms": [
+		"prilìpdyti"
+	],
+	"plainForms": [
+		"prilipdyti",
+		"prilipdau",
+		"prilipdžiau",
+		"prilipdydavau",
+		"prilipdysiu",
+		"prilipdyčiau",
+		"prilipdai",
+		"prilipdei",
+		"prilipdydavai",
+		"prilipdysi",
+		"prilipdytum",
+		"prilipdytumei",
+		"prilipdo",
+		"prilipdė",
+		"prilipdydavo",
+		"prilipdys",
+		"prilipdytų",
+		"prilipdome",
+		"prilipdom",
+		"prilipdėme",
+		"prilipdėm",
+		"prilipdydavome",
+		"prilipdydavom",
+		"prilipdysime",
+		"prilipdysim",
+		"prilipdytumėme",
+		"prilipdytumėm",
+		"prilipdytume",
+		"prilipdote",
+		"prilipdot",
+		"prilipdėte",
+		"prilipdėt",
+		"prilipdydavote",
+		"prilipdydavot",
+		"prilipdysite",
+		"prilipdysit",
+		"prilipdytumėte",
+		"prilipdytumėt",
+		"prilipdyk",
+		"prilipdyki",
+		"prilipdykime",
+		"prilipdykim",
+		"prilipdykite",
+		"prilipdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prilìpdyk, prilìpdyki",
 					"secondPlural": "prilìpdykite, prilìpdykit",
 					"firstPlural": "prilìpdykime, prilìpdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prilipdau",
+					"secondSingular": "prilipdai",
+					"thirdSingular": "prilipdo",
+					"firstPlural": "prilipdome, prilipdom",
+					"secondPlural": "prilipdote, prilipdot",
+					"thirdPlural": "prilipdo"
+				},
+				"past": {
+					"firstSingular": "prilipdžiau",
+					"secondSingular": "prilipdei",
+					"thirdSingular": "prilipdė",
+					"firstPlural": "prilipdėme, prilipdėm",
+					"secondPlural": "prilipdėte, prilipdėt",
+					"thirdPlural": "prilipdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "prilipdydavau",
+					"secondSingular": "prilipdydavai",
+					"thirdSingular": "prilipdydavo",
+					"firstPlural": "prilipdydavome, prilipdydavom",
+					"secondPlural": "prilipdydavote, prilipdydavot",
+					"thirdPlural": "prilipdydavo"
+				},
+				"future": {
+					"firstSingular": "prilipdysiu",
+					"secondSingular": "prilipdysi",
+					"thirdSingular": "prilipdys",
+					"firstPlural": "prilipdysime, prilipdysim",
+					"secondPlural": "prilipdysite, prilipdysit",
+					"thirdPlural": "prilipdys"
+				},
+				"conditional": {
+					"firstSingular": "prilipdyčiau",
+					"secondSingular": "prilipdytum, prilipdytumei",
+					"thirdSingular": "prilipdytų",
+					"firstPlural": "prilipdytumėme, prilipdytumėm, prilipdytume",
+					"secondPlural": "prilipdytumėte, prilipdytumėt",
+					"thirdPlural": "prilipdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prilipdyk, prilipdyki",
+					"secondPlural": "prilipdykite, prilipdykit",
+					"firstPlural": "prilipdykime, prilipdykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "primãtas",
 	"plain": "primatas",
+	"stressedForms": [
+		"primãtas"
+	],
+	"plainForms": [
+		"primatas",
+		"primatai",
+		"primato",
+		"primatų",
+		"primatui",
+		"primatams",
+		"primatą",
+		"primatus",
+		"primatu",
+		"primatais",
+		"primate",
+		"primatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "primãtais",
 					"locative": "primãtuose",
 					"vocative": "primãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "primatas",
+					"genitive": "primato",
+					"dative": "primatui",
+					"accusative": "primatą",
+					"instrumental": "primatu",
+					"locative": "primate",
+					"vocative": "primate"
+				},
+				"plural": {
+					"nominative": "primatai",
+					"genitive": "primatų",
+					"dative": "primatams",
+					"accusative": "primatus",
+					"instrumental": "primatais",
+					"locative": "primatuose",
+					"vocative": "primatai"
 				}
 			}
 		}

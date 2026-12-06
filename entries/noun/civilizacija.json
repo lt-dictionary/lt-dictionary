@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "civilizãcija",
 	"plain": "civilizacija",
+	"stressedForms": [
+		"civilizãcija"
+	],
+	"plainForms": [
+		"civilizacija",
+		"civilizacijos",
+		"civilizacijų",
+		"civilizacijai",
+		"civilizacijoms",
+		"civilizaciją",
+		"civilizacijas",
+		"civilizacijomis",
+		"civilizacijoje",
+		"civilizacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "civilizãcijomis",
 					"locative": "civilizãcijose",
 					"vocative": "civilizãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "civilizacija",
+					"genitive": "civilizacijos",
+					"dative": "civilizacijai",
+					"accusative": "civilizaciją",
+					"instrumental": "civilizacija",
+					"locative": "civilizacijoje",
+					"vocative": "civilizacija"
+				},
+				"plural": {
+					"nominative": "civilizacijos",
+					"genitive": "civilizacijų",
+					"dative": "civilizacijoms",
+					"accusative": "civilizacijas",
+					"instrumental": "civilizacijomis",
+					"locative": "civilizacijose",
+					"vocative": "civilizacijos"
 				}
 			}
 		}

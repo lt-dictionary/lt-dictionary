@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mìškas",
 	"plain": "miškas",
+	"stressedForms": [
+		"mìškas"
+	],
+	"plainForms": [
+		"miškas",
+		"miškai",
+		"miško",
+		"miškų",
+		"miškui",
+		"miškams",
+		"mišką",
+		"miškus",
+		"mišku",
+		"miškais",
+		"miške",
+		"miškuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "miškaĩs",
 					"locative": "miškuosè",
 					"vocative": "miškaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "miškas",
+					"genitive": "miško",
+					"dative": "miškui",
+					"accusative": "mišką",
+					"instrumental": "mišku",
+					"locative": "miške",
+					"vocative": "miške"
+				},
+				"plural": {
+					"nominative": "miškai",
+					"genitive": "miškų",
+					"dative": "miškams",
+					"accusative": "miškus",
+					"instrumental": "miškais",
+					"locative": "miškuose",
+					"vocative": "miškai"
 				}
 			}
 		}

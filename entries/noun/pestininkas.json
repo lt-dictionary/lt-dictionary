@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pėstiniñkas",
 	"plain": "pėstininkas",
+	"stressedForms": [
+		"pėstiniñkas"
+	],
+	"plainForms": [
+		"pėstininkas",
+		"pėstininkai",
+		"pėstininko",
+		"pėstininkų",
+		"pėstininkui",
+		"pėstininkams",
+		"pėstininką",
+		"pėstininkus",
+		"pėstininku",
+		"pėstininkais",
+		"pėstininke",
+		"pėstininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pėstiniñkais",
 					"locative": "pėstiniñkuose",
 					"vocative": "pėstiniñkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pėstininkas",
+					"genitive": "pėstininko",
+					"dative": "pėstininkui",
+					"accusative": "pėstininką",
+					"instrumental": "pėstininku",
+					"locative": "pėstininke",
+					"vocative": "pėstininke"
+				},
+				"plural": {
+					"nominative": "pėstininkai",
+					"genitive": "pėstininkų",
+					"dative": "pėstininkams",
+					"accusative": "pėstininkus",
+					"instrumental": "pėstininkais",
+					"locative": "pėstininkuose",
+					"vocative": "pėstininkai"
 				}
 			}
 		}

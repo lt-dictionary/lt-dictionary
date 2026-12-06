@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "inteligeñcija",
 	"plain": "inteligencija",
+	"stressedForms": [
+		"inteligeñcija"
+	],
+	"plainForms": [
+		"inteligencija",
+		"inteligencijos",
+		"inteligencijų",
+		"inteligencijai",
+		"inteligencijoms",
+		"inteligenciją",
+		"inteligencijas",
+		"inteligencijomis",
+		"inteligencijoje",
+		"inteligencijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "inteligeñcijomis",
 					"locative": "inteligeñcijose",
 					"vocative": "inteligeñcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "inteligencija",
+					"genitive": "inteligencijos",
+					"dative": "inteligencijai",
+					"accusative": "inteligenciją",
+					"instrumental": "inteligencija",
+					"locative": "inteligencijoje",
+					"vocative": "inteligencija"
+				},
+				"plural": {
+					"nominative": "inteligencijos",
+					"genitive": "inteligencijų",
+					"dative": "inteligencijoms",
+					"accusative": "inteligencijas",
+					"instrumental": "inteligencijomis",
+					"locative": "inteligencijose",
+					"vocative": "inteligencijos"
 				}
 			}
 		}

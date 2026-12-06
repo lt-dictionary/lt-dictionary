@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "atstõvas",
 	"plain": "atstovas",
+	"stressedForms": [
+		"atstõvas"
+	],
+	"plainForms": [
+		"atstovas",
+		"atstovai",
+		"atstovo",
+		"atstovų",
+		"atstovui",
+		"atstovams",
+		"atstovą",
+		"atstovus",
+		"atstovu",
+		"atstovais",
+		"atstove",
+		"atstovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atstõvais",
 					"locative": "atstõvuose",
 					"vocative": "atstõvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atstovas",
+					"genitive": "atstovo",
+					"dative": "atstovui",
+					"accusative": "atstovą",
+					"instrumental": "atstovu",
+					"locative": "atstove",
+					"vocative": "atstove"
+				},
+				"plural": {
+					"nominative": "atstovai",
+					"genitive": "atstovų",
+					"dative": "atstovams",
+					"accusative": "atstovus",
+					"instrumental": "atstovais",
+					"locative": "atstovuose",
+					"vocative": "atstovai"
 				}
 			}
 		}

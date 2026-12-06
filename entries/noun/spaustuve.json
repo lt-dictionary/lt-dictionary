@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "spaustùvė",
 	"plain": "spaustuvė",
+	"stressedForms": [
+		"spaustùvė"
+	],
+	"plainForms": [
+		"spaustuvė",
+		"spaustuvės",
+		"spaustuvių",
+		"spaustuvei",
+		"spaustuvėms",
+		"spaustuvę",
+		"spaustuves",
+		"spaustuve",
+		"spaustuvėmis",
+		"spaustuvėje",
+		"spaustuvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "spaustùvėmis",
 					"locative": "spaustùvėse",
 					"vocative": "spaustùvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "spaustuvė",
+					"genitive": "spaustuvės",
+					"dative": "spaustuvei",
+					"accusative": "spaustuvę",
+					"instrumental": "spaustuve",
+					"locative": "spaustuvėje",
+					"vocative": "spaustuve"
+				},
+				"plural": {
+					"nominative": "spaustuvės",
+					"genitive": "spaustuvių",
+					"dative": "spaustuvėms",
+					"accusative": "spaustuves",
+					"instrumental": "spaustuvėmis",
+					"locative": "spaustuvėse",
+					"vocative": "spaustuvės"
 				}
 			}
 		}

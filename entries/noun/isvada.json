@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ìšvada",
 	"plain": "išvada",
+	"stressedForms": [
+		"ìšvada"
+	],
+	"plainForms": [
+		"išvada",
+		"išvados",
+		"išvadų",
+		"išvadai",
+		"išvadoms",
+		"išvadą",
+		"išvadas",
+		"išvadomis",
+		"išvadoje",
+		"išvadose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ìšvadomis",
 					"locative": "ìšvadose",
 					"vocative": "ìšvados"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "išvada",
+					"genitive": "išvados",
+					"dative": "išvadai",
+					"accusative": "išvadą",
+					"instrumental": "išvada",
+					"locative": "išvadoje",
+					"vocative": "išvada"
+				},
+				"plural": {
+					"nominative": "išvados",
+					"genitive": "išvadų",
+					"dative": "išvadoms",
+					"accusative": "išvadas",
+					"instrumental": "išvadomis",
+					"locative": "išvadose",
+					"vocative": "išvados"
 				}
 			}
 		}

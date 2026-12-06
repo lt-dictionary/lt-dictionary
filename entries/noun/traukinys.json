@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "traukinỹs",
 	"plain": "traukinys",
+	"stressedForms": [
+		"traukinỹs"
+	],
+	"plainForms": [
+		"traukinys",
+		"traukiniai",
+		"traukinio",
+		"traukinių",
+		"traukiniui",
+		"traukiniams",
+		"traukinį",
+		"traukinius",
+		"traukiniu",
+		"traukiniais",
+		"traukinyje",
+		"traukiniuose",
+		"traukiny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "traukiniaĩs",
 					"locative": "traukiniuosè",
 					"vocative": "traukiniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "traukinys",
+					"genitive": "traukinio",
+					"dative": "traukiniui",
+					"accusative": "traukinį",
+					"instrumental": "traukiniu",
+					"locative": "traukinyje",
+					"vocative": "traukiny"
+				},
+				"plural": {
+					"nominative": "traukiniai",
+					"genitive": "traukinių",
+					"dative": "traukiniams",
+					"accusative": "traukinius",
+					"instrumental": "traukiniais",
+					"locative": "traukiniuose",
+					"vocative": "traukiniai"
 				}
 			}
 		}

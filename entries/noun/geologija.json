@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "geològija",
 	"plain": "geologija",
+	"stressedForms": [
+		"geològija"
+	],
+	"plainForms": [
+		"geologija",
+		"geologijos",
+		"geologijų",
+		"geologijai",
+		"geologijoms",
+		"geologiją",
+		"geologijas",
+		"geologijomis",
+		"geologijoje",
+		"geologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "geològijomis",
 					"locative": "geològijose",
 					"vocative": "geològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "geologija",
+					"genitive": "geologijos",
+					"dative": "geologijai",
+					"accusative": "geologiją",
+					"instrumental": "geologija",
+					"locative": "geologijoje",
+					"vocative": "geologija"
+				},
+				"plural": {
+					"nominative": "geologijos",
+					"genitive": "geologijų",
+					"dative": "geologijoms",
+					"accusative": "geologijas",
+					"instrumental": "geologijomis",
+					"locative": "geologijose",
+					"vocative": "geologijos"
 				}
 			}
 		}

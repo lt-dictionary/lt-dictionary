@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vejà",
 	"plain": "veja",
+	"stressedForms": [
+		"vejà"
+	],
+	"plainForms": [
+		"veja",
+		"vejos",
+		"vejų",
+		"vejai",
+		"vejoms",
+		"veją",
+		"vejas",
+		"vejomis",
+		"vejoje",
+		"vejose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vejomìs",
 					"locative": "vejosè",
 					"vocative": "vẽjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veja",
+					"genitive": "vejos",
+					"dative": "vejai",
+					"accusative": "veją",
+					"instrumental": "veja",
+					"locative": "vejoje",
+					"vocative": "veja"
+				},
+				"plural": {
+					"nominative": "vejos",
+					"genitive": "vejų",
+					"dative": "vejoms",
+					"accusative": "vejas",
+					"instrumental": "vejomis",
+					"locative": "vejose",
+					"vocative": "vejos"
 				}
 			}
 		}

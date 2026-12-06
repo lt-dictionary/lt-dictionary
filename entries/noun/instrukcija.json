@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "instrùkcija",
 	"plain": "instrukcija",
+	"stressedForms": [
+		"instrùkcija"
+	],
+	"plainForms": [
+		"instrukcija",
+		"instrukcijos",
+		"instrukcijų",
+		"instrukcijai",
+		"instrukcijoms",
+		"instrukciją",
+		"instrukcijas",
+		"instrukcijomis",
+		"instrukcijoje",
+		"instrukcijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "instrùkcijomis",
 					"locative": "instrùkcijose",
 					"vocative": "instrùkcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "instrukcija",
+					"genitive": "instrukcijos",
+					"dative": "instrukcijai",
+					"accusative": "instrukciją",
+					"instrumental": "instrukcija",
+					"locative": "instrukcijoje",
+					"vocative": "instrukcija"
+				},
+				"plural": {
+					"nominative": "instrukcijos",
+					"genitive": "instrukcijų",
+					"dative": "instrukcijoms",
+					"accusative": "instrukcijas",
+					"instrumental": "instrukcijomis",
+					"locative": "instrukcijose",
+					"vocative": "instrukcijos"
 				}
 			}
 		}

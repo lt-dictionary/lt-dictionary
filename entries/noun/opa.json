@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "opà",
 	"plain": "opa",
+	"stressedForms": [
+		"opà"
+	],
+	"plainForms": [
+		"opa",
+		"opos",
+		"opų",
+		"opai",
+		"opoms",
+		"opą",
+		"opas",
+		"opomis",
+		"opoje",
+		"opose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "opomìs",
 					"locative": "oposè",
 					"vocative": "õpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "opa",
+					"genitive": "opos",
+					"dative": "opai",
+					"accusative": "opą",
+					"instrumental": "opa",
+					"locative": "opoje",
+					"vocative": "opa"
+				},
+				"plural": {
+					"nominative": "opos",
+					"genitive": "opų",
+					"dative": "opoms",
+					"accusative": "opas",
+					"instrumental": "opomis",
+					"locative": "opose",
+					"vocative": "opos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rìsti",
 	"plain": "risti",
+	"stressedForms": [
+		"rìsti"
+	],
+	"plainForms": [
+		"risti",
+		"ritu",
+		"ritau",
+		"risdavau",
+		"risiu",
+		"risčiau",
+		"riti",
+		"ritai",
+		"risdavai",
+		"risi",
+		"ristum",
+		"ristumei",
+		"rita",
+		"rito",
+		"risdavo",
+		"ris",
+		"ristų",
+		"ritame",
+		"ritam",
+		"ritome",
+		"ritom",
+		"risdavome",
+		"risdavom",
+		"risime",
+		"risim",
+		"ristumėme",
+		"ristumėm",
+		"ristume",
+		"ritate",
+		"ritat",
+		"ritote",
+		"ritot",
+		"risdavote",
+		"risdavot",
+		"risite",
+		"risit",
+		"ristumėte",
+		"ristumėt",
+		"risk",
+		"riski",
+		"riskime",
+		"riskim",
+		"riskite",
+		"riskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rìsk, rìski",
 					"secondPlural": "rìskite, rìskit",
 					"firstPlural": "rìskime, rìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ritu",
+					"secondSingular": "riti",
+					"thirdSingular": "rita",
+					"firstPlural": "ritame, ritam",
+					"secondPlural": "ritate, ritat",
+					"thirdPlural": "rita"
+				},
+				"past": {
+					"firstSingular": "ritau",
+					"secondSingular": "ritai",
+					"thirdSingular": "rito",
+					"firstPlural": "ritome, ritom",
+					"secondPlural": "ritote, ritot",
+					"thirdPlural": "rito"
+				},
+				"pastFrequent": {
+					"firstSingular": "risdavau",
+					"secondSingular": "risdavai",
+					"thirdSingular": "risdavo",
+					"firstPlural": "risdavome, risdavom",
+					"secondPlural": "risdavote, risdavot",
+					"thirdPlural": "risdavo"
+				},
+				"future": {
+					"firstSingular": "risiu",
+					"secondSingular": "risi",
+					"thirdSingular": "ris",
+					"firstPlural": "risime, risim",
+					"secondPlural": "risite, risit",
+					"thirdPlural": "ris"
+				},
+				"conditional": {
+					"firstSingular": "risčiau",
+					"secondSingular": "ristum, ristumei",
+					"thirdSingular": "ristų",
+					"firstPlural": "ristumėme, ristumėm, ristume",
+					"secondPlural": "ristumėte, ristumėt",
+					"thirdPlural": "ristų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "risk, riski",
+					"secondPlural": "riskite, riskit",
+					"firstPlural": "riskime, riskim"
 				}
 			}
 		}

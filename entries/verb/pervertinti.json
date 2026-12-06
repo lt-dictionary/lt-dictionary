@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pervértinti",
 	"plain": "pervertinti",
+	"stressedForms": [
+		"pervértinti"
+	],
+	"plainForms": [
+		"pervertinti",
+		"pervertinu",
+		"pervertinau",
+		"pervertindavau",
+		"pervertinsiu",
+		"pervertinčiau",
+		"pervertini",
+		"pervertinai",
+		"pervertindavai",
+		"pervertinsi",
+		"pervertintum",
+		"pervertintumei",
+		"pervertina",
+		"pervertino",
+		"pervertindavo",
+		"pervertins",
+		"pervertintų",
+		"pervertiname",
+		"pervertinam",
+		"pervertinome",
+		"pervertinom",
+		"pervertindavome",
+		"pervertindavom",
+		"pervertinsime",
+		"pervertinsim",
+		"pervertintumėme",
+		"pervertintumėm",
+		"pervertintume",
+		"pervertinate",
+		"pervertinat",
+		"pervertinote",
+		"pervertinot",
+		"pervertindavote",
+		"pervertindavot",
+		"pervertinsite",
+		"pervertinsit",
+		"pervertintumėte",
+		"pervertintumėt",
+		"pervertink",
+		"pervertinki",
+		"pervertinkime",
+		"pervertinkim",
+		"pervertinkite",
+		"pervertinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pervértink, pervértinki",
 					"secondPlural": "pervértinkite, pervértinkit",
 					"firstPlural": "pervértinkime, pervértinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pervertinu",
+					"secondSingular": "pervertini",
+					"thirdSingular": "pervertina",
+					"firstPlural": "pervertiname, pervertinam",
+					"secondPlural": "pervertinate, pervertinat",
+					"thirdPlural": "pervertina"
+				},
+				"past": {
+					"firstSingular": "pervertinau",
+					"secondSingular": "pervertinai",
+					"thirdSingular": "pervertino",
+					"firstPlural": "pervertinome, pervertinom",
+					"secondPlural": "pervertinote, pervertinot",
+					"thirdPlural": "pervertino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pervertindavau",
+					"secondSingular": "pervertindavai",
+					"thirdSingular": "pervertindavo",
+					"firstPlural": "pervertindavome, pervertindavom",
+					"secondPlural": "pervertindavote, pervertindavot",
+					"thirdPlural": "pervertindavo"
+				},
+				"future": {
+					"firstSingular": "pervertinsiu",
+					"secondSingular": "pervertinsi",
+					"thirdSingular": "pervertins",
+					"firstPlural": "pervertinsime, pervertinsim",
+					"secondPlural": "pervertinsite, pervertinsit",
+					"thirdPlural": "pervertins"
+				},
+				"conditional": {
+					"firstSingular": "pervertinčiau",
+					"secondSingular": "pervertintum, pervertintumei",
+					"thirdSingular": "pervertintų",
+					"firstPlural": "pervertintumėme, pervertintumėm, pervertintume",
+					"secondPlural": "pervertintumėte, pervertintumėt",
+					"thirdPlural": "pervertintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pervertink, pervertinki",
+					"secondPlural": "pervertinkite, pervertinkit",
+					"firstPlural": "pervertinkime, pervertinkim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "piemuõ",
 	"plain": "piemuo",
+	"stressedForms": [
+		"piemuõ"
+	],
+	"plainForms": [
+		"piemuo",
+		"piemenys",
+		"piemens",
+		"piemenų",
+		"piemeniui",
+		"piemenims",
+		"piemenį",
+		"piemenis",
+		"piemeniu",
+		"piemenimis",
+		"piemenyje",
+		"piemenyse",
+		"piemenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "piemenimìs",
 					"locative": "piemenysè",
 					"vocative": "piẽmenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piemuo",
+					"genitive": "piemens",
+					"dative": "piemeniui",
+					"accusative": "piemenį",
+					"instrumental": "piemeniu",
+					"locative": "piemenyje",
+					"vocative": "piemenie"
+				},
+				"plural": {
+					"nominative": "piemenys",
+					"genitive": "piemenų",
+					"dative": "piemenims",
+					"accusative": "piemenis",
+					"instrumental": "piemenimis",
+					"locative": "piemenyse",
+					"vocative": "piemenys"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "testameñtas",
 	"plain": "testamentas",
+	"stressedForms": [
+		"testameñtas"
+	],
+	"plainForms": [
+		"testamentas",
+		"testamentai",
+		"testamento",
+		"testamentų",
+		"testamentui",
+		"testamentams",
+		"testamentą",
+		"testamentus",
+		"testamentu",
+		"testamentais",
+		"testamente",
+		"testamentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "testameñtais",
 					"locative": "testameñtuose",
 					"vocative": "testameñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "testamentas",
+					"genitive": "testamento",
+					"dative": "testamentui",
+					"accusative": "testamentą",
+					"instrumental": "testamentu",
+					"locative": "testamente",
+					"vocative": "testamente"
+				},
+				"plural": {
+					"nominative": "testamentai",
+					"genitive": "testamentų",
+					"dative": "testamentams",
+					"accusative": "testamentus",
+					"instrumental": "testamentais",
+					"locative": "testamentuose",
+					"vocative": "testamentai"
 				}
 			}
 		}

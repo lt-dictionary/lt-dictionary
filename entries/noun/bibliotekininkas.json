@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bibliotèkininkas",
 	"plain": "bibliotekininkas",
+	"stressedForms": [
+		"bibliotèkininkas"
+	],
+	"plainForms": [
+		"bibliotekininkas",
+		"bibliotekininkai",
+		"bibliotekininko",
+		"bibliotekininkų",
+		"bibliotekininkui",
+		"bibliotekininkams",
+		"bibliotekininką",
+		"bibliotekininkus",
+		"bibliotekininku",
+		"bibliotekininkais",
+		"bibliotekininke",
+		"bibliotekininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bibliotèkininkais",
 					"locative": "bibliotèkininkuose",
 					"vocative": "bibliotèkininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bibliotekininkas",
+					"genitive": "bibliotekininko",
+					"dative": "bibliotekininkui",
+					"accusative": "bibliotekininką",
+					"instrumental": "bibliotekininku",
+					"locative": "bibliotekininke",
+					"vocative": "bibliotekininke"
+				},
+				"plural": {
+					"nominative": "bibliotekininkai",
+					"genitive": "bibliotekininkų",
+					"dative": "bibliotekininkams",
+					"accusative": "bibliotekininkus",
+					"instrumental": "bibliotekininkais",
+					"locative": "bibliotekininkuose",
+					"vocative": "bibliotekininkai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atriñkti",
 	"plain": "atrinkti",
+	"stressedForms": [
+		"atriñkti"
+	],
+	"plainForms": [
+		"atrinkti",
+		"atrenku",
+		"atrinkau",
+		"atrinkdavau",
+		"atrinksiu",
+		"atrinkčiau",
+		"atrenki",
+		"atrinkai",
+		"atrinkdavai",
+		"atrinksi",
+		"atrinktum",
+		"atrinktumei",
+		"atrenka",
+		"atrinko",
+		"atrinkdavo",
+		"atrinks",
+		"atrinktų",
+		"atrenkame",
+		"atrenkam",
+		"atrinkome",
+		"atrinkom",
+		"atrinkdavome",
+		"atrinkdavom",
+		"atrinksime",
+		"atrinksim",
+		"atrinktumėme",
+		"atrinktumėm",
+		"atrinktume",
+		"atrenkate",
+		"atrenkat",
+		"atrinkote",
+		"atrinkot",
+		"atrinkdavote",
+		"atrinkdavot",
+		"atrinksite",
+		"atrinksit",
+		"atrinktumėte",
+		"atrinktumėt",
+		"atrink",
+		"atrinki",
+		"atrinkime",
+		"atrinkim",
+		"atrinkite",
+		"atrinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atriñk, atriñki",
 					"secondPlural": "atriñkite, atriñkit",
 					"firstPlural": "atriñkime, atriñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atrenku",
+					"secondSingular": "atrenki",
+					"thirdSingular": "atrenka",
+					"firstPlural": "atrenkame, atrenkam",
+					"secondPlural": "atrenkate, atrenkat",
+					"thirdPlural": "atrenka"
+				},
+				"past": {
+					"firstSingular": "atrinkau",
+					"secondSingular": "atrinkai",
+					"thirdSingular": "atrinko",
+					"firstPlural": "atrinkome, atrinkom",
+					"secondPlural": "atrinkote, atrinkot",
+					"thirdPlural": "atrinko"
+				},
+				"pastFrequent": {
+					"firstSingular": "atrinkdavau",
+					"secondSingular": "atrinkdavai",
+					"thirdSingular": "atrinkdavo",
+					"firstPlural": "atrinkdavome, atrinkdavom",
+					"secondPlural": "atrinkdavote, atrinkdavot",
+					"thirdPlural": "atrinkdavo"
+				},
+				"future": {
+					"firstSingular": "atrinksiu",
+					"secondSingular": "atrinksi",
+					"thirdSingular": "atrinks",
+					"firstPlural": "atrinksime, atrinksim",
+					"secondPlural": "atrinksite, atrinksit",
+					"thirdPlural": "atrinks"
+				},
+				"conditional": {
+					"firstSingular": "atrinkčiau",
+					"secondSingular": "atrinktum, atrinktumei",
+					"thirdSingular": "atrinktų",
+					"firstPlural": "atrinktumėme, atrinktumėm, atrinktume",
+					"secondPlural": "atrinktumėte, atrinktumėt",
+					"thirdPlural": "atrinktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atrink, atrinki",
+					"secondPlural": "atrinkite, atrinkit",
+					"firstPlural": "atrinkime, atrinkim"
 				}
 			}
 		}

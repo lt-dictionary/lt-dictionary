@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "falšúoti",
 	"plain": "falšuoti",
+	"stressedForms": [
+		"falšúoti"
+	],
+	"plainForms": [
+		"falšuoti",
+		"falšuoju",
+		"falšavau",
+		"falšuodavau",
+		"falšuosiu",
+		"falšuočiau",
+		"falšuoji",
+		"falšavai",
+		"falšuodavai",
+		"falšuosi",
+		"falšuotum",
+		"falšuotumei",
+		"falšuoja",
+		"falšavo",
+		"falšuodavo",
+		"falšuos",
+		"falšuotų",
+		"falšuojame",
+		"falšuojam",
+		"falšavome",
+		"falšavom",
+		"falšuodavome",
+		"falšuodavom",
+		"falšuosime",
+		"falšuosim",
+		"falšuotumėme",
+		"falšuotumėm",
+		"falšuotume",
+		"falšuojate",
+		"falšuojat",
+		"falšavote",
+		"falšavot",
+		"falšuodavote",
+		"falšuodavot",
+		"falšuosite",
+		"falšuosit",
+		"falšuotumėte",
+		"falšuotumėt",
+		"falšuok",
+		"falšuoki",
+		"falšuokime",
+		"falšuokim",
+		"falšuokite",
+		"falšuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "falšúok, falšúoki",
 					"secondPlural": "falšúokite, falšúokit",
 					"firstPlural": "falšúokime, falšúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "falšuoju",
+					"secondSingular": "falšuoji",
+					"thirdSingular": "falšuoja",
+					"firstPlural": "falšuojame, falšuojam",
+					"secondPlural": "falšuojate, falšuojat",
+					"thirdPlural": "falšuoja"
+				},
+				"past": {
+					"firstSingular": "falšavau",
+					"secondSingular": "falšavai",
+					"thirdSingular": "falšavo",
+					"firstPlural": "falšavome, falšavom",
+					"secondPlural": "falšavote, falšavot",
+					"thirdPlural": "falšavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "falšuodavau",
+					"secondSingular": "falšuodavai",
+					"thirdSingular": "falšuodavo",
+					"firstPlural": "falšuodavome, falšuodavom",
+					"secondPlural": "falšuodavote, falšuodavot",
+					"thirdPlural": "falšuodavo"
+				},
+				"future": {
+					"firstSingular": "falšuosiu",
+					"secondSingular": "falšuosi",
+					"thirdSingular": "falšuos",
+					"firstPlural": "falšuosime, falšuosim",
+					"secondPlural": "falšuosite, falšuosit",
+					"thirdPlural": "falšuos"
+				},
+				"conditional": {
+					"firstSingular": "falšuočiau",
+					"secondSingular": "falšuotum, falšuotumei",
+					"thirdSingular": "falšuotų",
+					"firstPlural": "falšuotumėme, falšuotumėm, falšuotume",
+					"secondPlural": "falšuotumėte, falšuotumėt",
+					"thirdPlural": "falšuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "falšuok, falšuoki",
+					"secondPlural": "falšuokite, falšuokit",
+					"firstPlural": "falšuokime, falšuokim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sė́klauti",
 	"plain": "sėklauti",
+	"stressedForms": [
+		"sė́klauti"
+	],
+	"plainForms": [
+		"sėklauti",
+		"sėklauju",
+		"sėklavau",
+		"sėklaudavau",
+		"sėklausiu",
+		"sėklaučiau",
+		"sėklauji",
+		"sėklavai",
+		"sėklaudavai",
+		"sėklausi",
+		"sėklautum",
+		"sėklautumei",
+		"sėklauja",
+		"sėklavo",
+		"sėklaudavo",
+		"sėklaus",
+		"sėklautų",
+		"sėklaujame",
+		"sėklaujam",
+		"sėklavome",
+		"sėklavom",
+		"sėklaudavome",
+		"sėklaudavom",
+		"sėklausime",
+		"sėklausim",
+		"sėklautumėme",
+		"sėklautumėm",
+		"sėklautume",
+		"sėklaujate",
+		"sėklaujat",
+		"sėklavote",
+		"sėklavot",
+		"sėklaudavote",
+		"sėklaudavot",
+		"sėklausite",
+		"sėklausit",
+		"sėklautumėte",
+		"sėklautumėt",
+		"sėklauk",
+		"sėklauki",
+		"sėklaukime",
+		"sėklaukim",
+		"sėklaukite",
+		"sėklaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sė́klauk, sė́klauki",
 					"secondPlural": "sė́klaukite, sė́klaukit",
 					"firstPlural": "sė́klaukime, sė́klaukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sėklauju",
+					"secondSingular": "sėklauji",
+					"thirdSingular": "sėklauja",
+					"firstPlural": "sėklaujame, sėklaujam",
+					"secondPlural": "sėklaujate, sėklaujat",
+					"thirdPlural": "sėklauja"
+				},
+				"past": {
+					"firstSingular": "sėklavau",
+					"secondSingular": "sėklavai",
+					"thirdSingular": "sėklavo",
+					"firstPlural": "sėklavome, sėklavom",
+					"secondPlural": "sėklavote, sėklavot",
+					"thirdPlural": "sėklavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sėklaudavau",
+					"secondSingular": "sėklaudavai",
+					"thirdSingular": "sėklaudavo",
+					"firstPlural": "sėklaudavome, sėklaudavom",
+					"secondPlural": "sėklaudavote, sėklaudavot",
+					"thirdPlural": "sėklaudavo"
+				},
+				"future": {
+					"firstSingular": "sėklausiu",
+					"secondSingular": "sėklausi",
+					"thirdSingular": "sėklaus",
+					"firstPlural": "sėklausime, sėklausim",
+					"secondPlural": "sėklausite, sėklausit",
+					"thirdPlural": "sėklaus"
+				},
+				"conditional": {
+					"firstSingular": "sėklaučiau",
+					"secondSingular": "sėklautum, sėklautumei",
+					"thirdSingular": "sėklautų",
+					"firstPlural": "sėklautumėme, sėklautumėm, sėklautume",
+					"secondPlural": "sėklautumėte, sėklautumėt",
+					"thirdPlural": "sėklautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sėklauk, sėklauki",
+					"secondPlural": "sėklaukite, sėklaukit",
+					"firstPlural": "sėklaukime, sėklaukim"
 				}
 			}
 		}

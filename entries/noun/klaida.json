@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "klaidà",
 	"plain": "klaida",
+	"stressedForms": [
+		"klaidà"
+	],
+	"plainForms": [
+		"klaida",
+		"klaidos",
+		"klaidų",
+		"klaidai",
+		"klaidoms",
+		"klaidą",
+		"klaidas",
+		"klaidomis",
+		"klaidoje",
+		"klaidose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "klaidomìs",
 					"locative": "klaidosè",
 					"vocative": "klaĩdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klaida",
+					"genitive": "klaidos",
+					"dative": "klaidai",
+					"accusative": "klaidą",
+					"instrumental": "klaida",
+					"locative": "klaidoje",
+					"vocative": "klaida"
+				},
+				"plural": {
+					"nominative": "klaidos",
+					"genitive": "klaidų",
+					"dative": "klaidoms",
+					"accusative": "klaidas",
+					"instrumental": "klaidomis",
+					"locative": "klaidose",
+					"vocative": "klaidos"
 				}
 			}
 		}

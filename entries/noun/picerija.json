@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "picèrija",
 	"plain": "picerija",
+	"stressedForms": [
+		"picèrija"
+	],
+	"plainForms": [
+		"picerija",
+		"picerijos",
+		"picerijų",
+		"picerijai",
+		"picerijoms",
+		"piceriją",
+		"picerijas",
+		"picerijomis",
+		"picerijoje",
+		"picerijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "picèrijomis",
 					"locative": "picèrijose",
 					"vocative": "picèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "picerija",
+					"genitive": "picerijos",
+					"dative": "picerijai",
+					"accusative": "piceriją",
+					"instrumental": "picerija",
+					"locative": "picerijoje",
+					"vocative": "picerija"
+				},
+				"plural": {
+					"nominative": "picerijos",
+					"genitive": "picerijų",
+					"dative": "picerijoms",
+					"accusative": "picerijas",
+					"instrumental": "picerijomis",
+					"locative": "picerijose",
+					"vocative": "picerijos"
 				}
 			}
 		}

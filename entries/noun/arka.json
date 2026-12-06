@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "arkà",
 	"plain": "arka",
+	"stressedForms": [
+		"arkà"
+	],
+	"plainForms": [
+		"arka",
+		"arkos",
+		"arkų",
+		"arkai",
+		"arkoms",
+		"arką",
+		"arkas",
+		"arkomis",
+		"arkoje",
+		"arkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ar̃komis",
 					"locative": "ar̃kose",
 					"vocative": "ar̃kos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arka",
+					"genitive": "arkos",
+					"dative": "arkai",
+					"accusative": "arką",
+					"instrumental": "arka",
+					"locative": "arkoje",
+					"vocative": "arka"
+				},
+				"plural": {
+					"nominative": "arkos",
+					"genitive": "arkų",
+					"dative": "arkoms",
+					"accusative": "arkas",
+					"instrumental": "arkomis",
+					"locative": "arkose",
+					"vocative": "arkos"
 				}
 			}
 		}

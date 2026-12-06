@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dur̃ti",
 	"plain": "durti",
+	"stressedForms": [
+		"dur̃ti"
+	],
+	"plainForms": [
+		"durti",
+		"duriu",
+		"dūriau",
+		"durdavau",
+		"dursiu",
+		"durčiau",
+		"duri",
+		"dūrei",
+		"durdavai",
+		"dursi",
+		"durtum",
+		"durtumei",
+		"duria",
+		"dūrė",
+		"durdavo",
+		"durs",
+		"durtų",
+		"duriame",
+		"duriam",
+		"dūrėme",
+		"dūrėm",
+		"durdavome",
+		"durdavom",
+		"dursime",
+		"dursim",
+		"durtumėme",
+		"durtumėm",
+		"durtume",
+		"duriate",
+		"duriat",
+		"dūrėte",
+		"dūrėt",
+		"durdavote",
+		"durdavot",
+		"dursite",
+		"dursit",
+		"durtumėte",
+		"durtumėt",
+		"durk",
+		"durki",
+		"durkime",
+		"durkim",
+		"durkite",
+		"durkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dur̃k, dur̃ki",
 					"secondPlural": "dur̃kite, dur̃kit",
 					"firstPlural": "dur̃kime, dur̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "duriu",
+					"secondSingular": "duri",
+					"thirdSingular": "duria",
+					"firstPlural": "duriame, duriam",
+					"secondPlural": "duriate, duriat",
+					"thirdPlural": "duria"
+				},
+				"past": {
+					"firstSingular": "dūriau",
+					"secondSingular": "dūrei",
+					"thirdSingular": "dūrė",
+					"firstPlural": "dūrėme, dūrėm",
+					"secondPlural": "dūrėte, dūrėt",
+					"thirdPlural": "dūrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "durdavau",
+					"secondSingular": "durdavai",
+					"thirdSingular": "durdavo",
+					"firstPlural": "durdavome, durdavom",
+					"secondPlural": "durdavote, durdavot",
+					"thirdPlural": "durdavo"
+				},
+				"future": {
+					"firstSingular": "dursiu",
+					"secondSingular": "dursi",
+					"thirdSingular": "durs",
+					"firstPlural": "dursime, dursim",
+					"secondPlural": "dursite, dursit",
+					"thirdPlural": "durs"
+				},
+				"conditional": {
+					"firstSingular": "durčiau",
+					"secondSingular": "durtum, durtumei",
+					"thirdSingular": "durtų",
+					"firstPlural": "durtumėme, durtumėm, durtume",
+					"secondPlural": "durtumėte, durtumėt",
+					"thirdPlural": "durtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "durk, durki",
+					"secondPlural": "durkite, durkit",
+					"firstPlural": "durkime, durkim"
 				}
 			}
 		}

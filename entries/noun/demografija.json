@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "demogrãfija",
 	"plain": "demografija",
+	"stressedForms": [
+		"demogrãfija"
+	],
+	"plainForms": [
+		"demografija",
+		"demografijos",
+		"demografijų",
+		"demografijai",
+		"demografijoms",
+		"demografiją",
+		"demografijas",
+		"demografijomis",
+		"demografijoje",
+		"demografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "demogrãfijomis",
 					"locative": "demogrãfijose",
 					"vocative": "demogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "demografija",
+					"genitive": "demografijos",
+					"dative": "demografijai",
+					"accusative": "demografiją",
+					"instrumental": "demografija",
+					"locative": "demografijoje",
+					"vocative": "demografija"
+				},
+				"plural": {
+					"nominative": "demografijos",
+					"genitive": "demografijų",
+					"dative": "demografijoms",
+					"accusative": "demografijas",
+					"instrumental": "demografijomis",
+					"locative": "demografijose",
+					"vocative": "demografijos"
 				}
 			}
 		}

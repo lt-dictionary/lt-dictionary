@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baseĩnas",
 	"plain": "baseinas",
+	"stressedForms": [
+		"baseĩnas"
+	],
+	"plainForms": [
+		"baseinas",
+		"baseinai",
+		"baseino",
+		"baseinų",
+		"baseinui",
+		"baseinams",
+		"baseiną",
+		"baseinus",
+		"baseinu",
+		"baseinais",
+		"baseine",
+		"baseinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baseĩnais",
 					"locative": "baseĩnuose",
 					"vocative": "baseĩnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baseinas",
+					"genitive": "baseino",
+					"dative": "baseinui",
+					"accusative": "baseiną",
+					"instrumental": "baseinu",
+					"locative": "baseine",
+					"vocative": "baseine"
+				},
+				"plural": {
+					"nominative": "baseinai",
+					"genitive": "baseinų",
+					"dative": "baseinams",
+					"accusative": "baseinus",
+					"instrumental": "baseinais",
+					"locative": "baseinuose",
+					"vocative": "baseinai"
 				}
 			}
 		}

@@ -4,6 +4,25 @@
 	"pos": "noun",
 	"baseForm": "sesuõ",
 	"plain": "sesuo",
+	"stressedForms": [
+		"sesuõ"
+	],
+	"plainForms": [
+		"sesuo",
+		"seserys",
+		"sesers",
+		"seserų",
+		"seseriai",
+		"seserims",
+		"seserį",
+		"seseris",
+		"seseria",
+		"seserimi",
+		"seserimis",
+		"seseryje",
+		"seseryse",
+		"seserie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +63,45 @@
 					"instrumental": "seserimìs",
 					"locative": "seserysè",
 					"vocative": "sẽserys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sesuo",
+					"genitive": "sesers",
+					"dative": "seseriai",
+					"accusative": "seserį",
+					"instrumental": "seseria, seserimi",
+					"locative": "seseryje",
+					"vocative": "seserie"
+				},
+				"plural": {
+					"nominative": "seserys",
+					"genitive": "seserų",
+					"dative": "seserims",
+					"accusative": "seseris",
+					"instrumental": "seserimis",
+					"locative": "seseryse",
+					"vocative": "seserys"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rãštas",
 	"plain": "raštas",
+	"stressedForms": [
+		"rãštas"
+	],
+	"plainForms": [
+		"raštas",
+		"raštai",
+		"rašto",
+		"raštų",
+		"raštui",
+		"raštams",
+		"raštą",
+		"raštus",
+		"raštu",
+		"raštais",
+		"rašte",
+		"raštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "raštaĩs",
 					"locative": "raštuosè",
 					"vocative": "raštaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "raštas",
+					"genitive": "rašto",
+					"dative": "raštui",
+					"accusative": "raštą",
+					"instrumental": "raštu",
+					"locative": "rašte",
+					"vocative": "rašte"
+				},
+				"plural": {
+					"nominative": "raštai",
+					"genitive": "raštų",
+					"dative": "raštams",
+					"accusative": "raštus",
+					"instrumental": "raštais",
+					"locative": "raštuose",
+					"vocative": "raštai"
 				}
 			}
 		}

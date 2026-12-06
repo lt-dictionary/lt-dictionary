@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "garė́ti",
 	"plain": "garėti",
+	"stressedForms": [
+		"garė́ti"
+	],
+	"plainForms": [
+		"garėti",
+		"gariu",
+		"garėjau",
+		"garėdavau",
+		"garėsiu",
+		"garėčiau",
+		"gari",
+		"garėjai",
+		"garėdavai",
+		"garėsi",
+		"garėtum",
+		"garėtumei",
+		"garėjo",
+		"garėdavo",
+		"garės",
+		"garėtų",
+		"garime",
+		"garim",
+		"garėjome",
+		"garėjom",
+		"garėdavome",
+		"garėdavom",
+		"garėsime",
+		"garėsim",
+		"garėtumėme",
+		"garėtumėm",
+		"garėtume",
+		"garite",
+		"garit",
+		"garėjote",
+		"garėjot",
+		"garėdavote",
+		"garėdavot",
+		"garėsite",
+		"garėsit",
+		"garėtumėte",
+		"garėtumėt",
+		"garėk",
+		"garėki",
+		"garėkime",
+		"garėkim",
+		"garėkite",
+		"garėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "garė́k, garė́ki",
 					"secondPlural": "garė́kite, garė́kit",
 					"firstPlural": "garė́kime, garė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gariu",
+					"secondSingular": "gari",
+					"thirdSingular": "gari",
+					"firstPlural": "garime, garim",
+					"secondPlural": "garite, garit",
+					"thirdPlural": "gari"
+				},
+				"past": {
+					"firstSingular": "garėjau",
+					"secondSingular": "garėjai",
+					"thirdSingular": "garėjo",
+					"firstPlural": "garėjome, garėjom",
+					"secondPlural": "garėjote, garėjot",
+					"thirdPlural": "garėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "garėdavau",
+					"secondSingular": "garėdavai",
+					"thirdSingular": "garėdavo",
+					"firstPlural": "garėdavome, garėdavom",
+					"secondPlural": "garėdavote, garėdavot",
+					"thirdPlural": "garėdavo"
+				},
+				"future": {
+					"firstSingular": "garėsiu",
+					"secondSingular": "garėsi",
+					"thirdSingular": "garės",
+					"firstPlural": "garėsime, garėsim",
+					"secondPlural": "garėsite, garėsit",
+					"thirdPlural": "garės"
+				},
+				"conditional": {
+					"firstSingular": "garėčiau",
+					"secondSingular": "garėtum, garėtumei",
+					"thirdSingular": "garėtų",
+					"firstPlural": "garėtumėme, garėtumėm, garėtume",
+					"secondPlural": "garėtumėte, garėtumėt",
+					"thirdPlural": "garėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "garėk, garėki",
+					"secondPlural": "garėkite, garėkit",
+					"firstPlural": "garėkime, garėkim"
 				}
 			}
 		}

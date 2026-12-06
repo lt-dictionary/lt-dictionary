@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "parlameñtinis",
 	"plain": "parlamentinis",
+	"stressedForms": [
+		"parlameñtinis"
+	],
+	"plainForms": [
+		"parlamentinis",
+		"parlamentiniai",
+		"parlamentinė",
+		"parlamentinės",
+		"parlamentinio",
+		"parlamentinių",
+		"parlamentiniam",
+		"parlamentiniams",
+		"parlamentinei",
+		"parlamentinėms",
+		"parlamentinį",
+		"parlamentinius",
+		"parlamentinę",
+		"parlamentines",
+		"parlamentiniu",
+		"parlamentiniais",
+		"parlamentine",
+		"parlamentinėmis",
+		"parlamentiniame",
+		"parlamentiniuose",
+		"parlamentinėje",
+		"parlamentinėse",
+		"parlamentinysis",
+		"parlamentinieji",
+		"parlamentinioji",
+		"parlamentiniosios",
+		"parlamentiniojo",
+		"parlamentiniųjų",
+		"parlamentiniajam",
+		"parlamentiniesiems",
+		"parlamentiniajai",
+		"parlamentiniosioms",
+		"parlamentinįjį",
+		"parlamentiniuosius",
+		"parlamentiniąją",
+		"parlamentiniąsias",
+		"parlamentiniuoju",
+		"parlamentiniaisiais",
+		"parlamentiniąja",
+		"parlamentiniosiomis",
+		"parlamentiniajame",
+		"parlamentiniuosiuose",
+		"parlamentiniojoje",
+		"parlamentiniosiose",
+		"parlamentinesnis",
+		"parlamentinesni",
+		"parlamentinesnė",
+		"parlamentinesnės",
+		"parlamentinesnio",
+		"parlamentinesnių",
+		"parlamentinesniam",
+		"parlamentinesniems",
+		"parlamentinesnei",
+		"parlamentinesnėms",
+		"parlamentinesnį",
+		"parlamentinesnius",
+		"parlamentinesnę",
+		"parlamentinesnes",
+		"parlamentinesniu",
+		"parlamentinesniais",
+		"parlamentinesne",
+		"parlamentinesnėmis",
+		"parlamentinesniame",
+		"parlamentinesniuose",
+		"parlamentinesnėje",
+		"parlamentinesnėse",
+		"parlamentiniausias",
+		"parlamentiniausi",
+		"parlamentiniausia",
+		"parlamentiniausios",
+		"parlamentiniausio",
+		"parlamentiniausių",
+		"parlamentiniausiam",
+		"parlamentiniausiems",
+		"parlamentiniausiai",
+		"parlamentiniausioms",
+		"parlamentiniausią",
+		"parlamentiniausius",
+		"parlamentiniausiu",
+		"parlamentiniausiais",
+		"parlamentiniausiomis",
+		"parlamentiniausiame",
+		"parlamentiniausiuose",
+		"parlamentiniausioje",
+		"parlamentiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "parlamentiniáusiomis",
 					"locative": "parlamentiniáusiose",
 					"vocative": "parlamentiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "parlamentinis",
+					"genitive": "parlamentinio",
+					"dative": "parlamentiniam",
+					"accusative": "parlamentinį",
+					"instrumental": "parlamentiniu",
+					"locative": "parlamentiniame",
+					"vocative": "parlamentinis"
+				},
+				"masculine.plural": {
+					"nominative": "parlamentiniai",
+					"genitive": "parlamentinių",
+					"dative": "parlamentiniams",
+					"accusative": "parlamentinius",
+					"instrumental": "parlamentiniais",
+					"locative": "parlamentiniuose",
+					"vocative": "parlamentiniai"
+				},
+				"feminine.singular": {
+					"nominative": "parlamentinė",
+					"genitive": "parlamentinės",
+					"dative": "parlamentinei",
+					"accusative": "parlamentinę",
+					"instrumental": "parlamentine",
+					"locative": "parlamentinėje",
+					"vocative": "parlamentinė"
+				},
+				"feminine.plural": {
+					"nominative": "parlamentinės",
+					"genitive": "parlamentinių",
+					"dative": "parlamentinėms",
+					"accusative": "parlamentines",
+					"instrumental": "parlamentinėmis",
+					"locative": "parlamentinėse",
+					"vocative": "parlamentinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "parlamentinysis",
+					"genitive": "parlamentiniojo",
+					"dative": "parlamentiniajam",
+					"accusative": "parlamentinįjį",
+					"instrumental": "parlamentiniuoju",
+					"locative": "parlamentiniajame",
+					"vocative": "parlamentinysis"
+				},
+				"masculine.plural": {
+					"nominative": "parlamentinieji",
+					"genitive": "parlamentiniųjų",
+					"dative": "parlamentiniesiems",
+					"accusative": "parlamentiniuosius",
+					"instrumental": "parlamentiniaisiais",
+					"locative": "parlamentiniuosiuose",
+					"vocative": "parlamentinieji"
+				},
+				"feminine.singular": {
+					"nominative": "parlamentinioji",
+					"genitive": "parlamentiniosios",
+					"dative": "parlamentiniajai",
+					"accusative": "parlamentiniąją",
+					"instrumental": "parlamentiniąja",
+					"locative": "parlamentiniojoje",
+					"vocative": "parlamentinioji"
+				},
+				"feminine.plural": {
+					"nominative": "parlamentiniosios",
+					"genitive": "parlamentiniųjų",
+					"dative": "parlamentiniosioms",
+					"accusative": "parlamentiniąsias",
+					"instrumental": "parlamentiniosiomis",
+					"locative": "parlamentiniosiose",
+					"vocative": "parlamentiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "parlamentinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "parlamentinesnis",
+					"genitive": "parlamentinesnio",
+					"dative": "parlamentinesniam",
+					"accusative": "parlamentinesnį",
+					"instrumental": "parlamentinesniu",
+					"locative": "parlamentinesniame",
+					"vocative": "parlamentinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "parlamentinesni",
+					"genitive": "parlamentinesnių",
+					"dative": "parlamentinesniems",
+					"accusative": "parlamentinesnius",
+					"instrumental": "parlamentinesniais",
+					"locative": "parlamentinesniuose",
+					"vocative": "parlamentinesni"
+				},
+				"feminine.singular": {
+					"nominative": "parlamentinesnė",
+					"genitive": "parlamentinesnės",
+					"dative": "parlamentinesnei",
+					"accusative": "parlamentinesnę",
+					"instrumental": "parlamentinesne",
+					"locative": "parlamentinesnėje",
+					"vocative": "parlamentinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "parlamentinesnės",
+					"genitive": "parlamentinesnių",
+					"dative": "parlamentinesnėms",
+					"accusative": "parlamentinesnes",
+					"instrumental": "parlamentinesnėmis",
+					"locative": "parlamentinesnėse",
+					"vocative": "parlamentinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "parlamentiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "parlamentiniausias",
+					"genitive": "parlamentiniausio",
+					"dative": "parlamentiniausiam",
+					"accusative": "parlamentiniausią",
+					"instrumental": "parlamentiniausiu",
+					"locative": "parlamentiniausiame",
+					"vocative": "parlamentiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "parlamentiniausi",
+					"genitive": "parlamentiniausių",
+					"dative": "parlamentiniausiems",
+					"accusative": "parlamentiniausius",
+					"instrumental": "parlamentiniausiais",
+					"locative": "parlamentiniausiuose",
+					"vocative": "parlamentiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "parlamentiniausia",
+					"genitive": "parlamentiniausios",
+					"dative": "parlamentiniausiai",
+					"accusative": "parlamentiniausią",
+					"instrumental": "parlamentiniausia",
+					"locative": "parlamentiniausioje",
+					"vocative": "parlamentiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "parlamentiniausios",
+					"genitive": "parlamentiniausių",
+					"dative": "parlamentiniausioms",
+					"accusative": "parlamentiniausias",
+					"instrumental": "parlamentiniausiomis",
+					"locative": "parlamentiniausiose",
+					"vocative": "parlamentiniausios"
 				}
 			}
 		}

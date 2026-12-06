@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prokuròras",
 	"plain": "prokuroras",
+	"stressedForms": [
+		"prokuròras"
+	],
+	"plainForms": [
+		"prokuroras",
+		"prokurorai",
+		"prokuroro",
+		"prokurorų",
+		"prokurorui",
+		"prokurorams",
+		"prokurorą",
+		"prokurorus",
+		"prokuroru",
+		"prokurorais",
+		"prokurore",
+		"prokuroruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prokuròrais",
 					"locative": "prokuròruose",
 					"vocative": "prokuròrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prokuroras",
+					"genitive": "prokuroro",
+					"dative": "prokurorui",
+					"accusative": "prokurorą",
+					"instrumental": "prokuroru",
+					"locative": "prokurore",
+					"vocative": "prokurore"
+				},
+				"plural": {
+					"nominative": "prokurorai",
+					"genitive": "prokurorų",
+					"dative": "prokurorams",
+					"accusative": "prokurorus",
+					"instrumental": "prokurorais",
+					"locative": "prokuroruose",
+					"vocative": "prokurorai"
 				}
 			}
 		}

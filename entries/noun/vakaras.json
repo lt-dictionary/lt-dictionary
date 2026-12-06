@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vãkaras",
 	"plain": "vakaras",
+	"stressedForms": [
+		"vãkaras"
+	],
+	"plainForms": [
+		"vakaras",
+		"vakarai",
+		"vakaro",
+		"vakarų",
+		"vakarui",
+		"vakarams",
+		"vakarą",
+		"vakarus",
+		"vakaru",
+		"vakarais",
+		"vakare",
+		"vakaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vakaraĩs",
 					"locative": "vakaruosè",
 					"vocative": "vakaraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vakaras",
+					"genitive": "vakaro",
+					"dative": "vakarui",
+					"accusative": "vakarą",
+					"instrumental": "vakaru",
+					"locative": "vakare",
+					"vocative": "vakare"
+				},
+				"plural": {
+					"nominative": "vakarai",
+					"genitive": "vakarų",
+					"dative": "vakarams",
+					"accusative": "vakarus",
+					"instrumental": "vakarais",
+					"locative": "vakaruose",
+					"vocative": "vakarai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kòdeksas",
 	"plain": "kodeksas",
+	"stressedForms": [
+		"kòdeksas"
+	],
+	"plainForms": [
+		"kodeksas",
+		"kodeksai",
+		"kodekso",
+		"kodeksų",
+		"kodeksui",
+		"kodeksams",
+		"kodeksą",
+		"kodeksus",
+		"kodeksu",
+		"kodeksais",
+		"kodekse",
+		"kodeksuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kòdeksais",
 					"locative": "kòdeksuose",
 					"vocative": "kòdeksai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kodeksas",
+					"genitive": "kodekso",
+					"dative": "kodeksui",
+					"accusative": "kodeksą",
+					"instrumental": "kodeksu",
+					"locative": "kodekse",
+					"vocative": "kodekse"
+				},
+				"plural": {
+					"nominative": "kodeksai",
+					"genitive": "kodeksų",
+					"dative": "kodeksams",
+					"accusative": "kodeksus",
+					"instrumental": "kodeksais",
+					"locative": "kodeksuose",
+					"vocative": "kodeksai"
 				}
 			}
 		}

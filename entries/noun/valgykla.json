@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "valgyklà",
 	"plain": "valgykla",
+	"stressedForms": [
+		"valgyklà"
+	],
+	"plainForms": [
+		"valgykla",
+		"valgyklos",
+		"valgyklų",
+		"valgyklai",
+		"valgykloms",
+		"valgyklą",
+		"valgyklas",
+		"valgyklomis",
+		"valgykloje",
+		"valgyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "valgỹklomis",
 					"locative": "valgỹklose",
 					"vocative": "valgỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valgykla",
+					"genitive": "valgyklos",
+					"dative": "valgyklai",
+					"accusative": "valgyklą",
+					"instrumental": "valgykla",
+					"locative": "valgykloje",
+					"vocative": "valgykla"
+				},
+				"plural": {
+					"nominative": "valgyklos",
+					"genitive": "valgyklų",
+					"dative": "valgykloms",
+					"accusative": "valgyklas",
+					"instrumental": "valgyklomis",
+					"locative": "valgyklose",
+					"vocative": "valgyklos"
 				}
 			}
 		}

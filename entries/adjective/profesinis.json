@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "profèsinis",
 	"plain": "profesinis",
+	"stressedForms": [
+		"profèsinis"
+	],
+	"plainForms": [
+		"profesinis",
+		"profesiniai",
+		"profesinė",
+		"profesinės",
+		"profesinio",
+		"profesinių",
+		"profesiniam",
+		"profesiniams",
+		"profesinei",
+		"profesinėms",
+		"profesinį",
+		"profesinius",
+		"profesinę",
+		"profesines",
+		"profesiniu",
+		"profesiniais",
+		"profesine",
+		"profesinėmis",
+		"profesiniame",
+		"profesiniuose",
+		"profesinėje",
+		"profesinėse",
+		"profesinysis",
+		"profesinieji",
+		"profesinioji",
+		"profesiniosios",
+		"profesiniojo",
+		"profesiniųjų",
+		"profesiniajam",
+		"profesiniesiems",
+		"profesiniajai",
+		"profesiniosioms",
+		"profesinįjį",
+		"profesiniuosius",
+		"profesiniąją",
+		"profesiniąsias",
+		"profesiniuoju",
+		"profesiniaisiais",
+		"profesiniąja",
+		"profesiniosiomis",
+		"profesiniajame",
+		"profesiniuosiuose",
+		"profesiniojoje",
+		"profesiniosiose",
+		"profesinesnis",
+		"profesinesni",
+		"profesinesnė",
+		"profesinesnės",
+		"profesinesnio",
+		"profesinesnių",
+		"profesinesniam",
+		"profesinesniems",
+		"profesinesnei",
+		"profesinesnėms",
+		"profesinesnį",
+		"profesinesnius",
+		"profesinesnę",
+		"profesinesnes",
+		"profesinesniu",
+		"profesinesniais",
+		"profesinesne",
+		"profesinesnėmis",
+		"profesinesniame",
+		"profesinesniuose",
+		"profesinesnėje",
+		"profesinesnėse",
+		"profesiniausias",
+		"profesiniausi",
+		"profesiniausia",
+		"profesiniausios",
+		"profesiniausio",
+		"profesiniausių",
+		"profesiniausiam",
+		"profesiniausiems",
+		"profesiniausiai",
+		"profesiniausioms",
+		"profesiniausią",
+		"profesiniausius",
+		"profesiniausiu",
+		"profesiniausiais",
+		"profesiniausiomis",
+		"profesiniausiame",
+		"profesiniausiuose",
+		"profesiniausioje",
+		"profesiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "profesiniáusiomis",
 					"locative": "profesiniáusiose",
 					"vocative": "profesiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "profesinis",
+					"genitive": "profesinio",
+					"dative": "profesiniam",
+					"accusative": "profesinį",
+					"instrumental": "profesiniu",
+					"locative": "profesiniame",
+					"vocative": "profesinis"
+				},
+				"masculine.plural": {
+					"nominative": "profesiniai",
+					"genitive": "profesinių",
+					"dative": "profesiniams",
+					"accusative": "profesinius",
+					"instrumental": "profesiniais",
+					"locative": "profesiniuose",
+					"vocative": "profesiniai"
+				},
+				"feminine.singular": {
+					"nominative": "profesinė",
+					"genitive": "profesinės",
+					"dative": "profesinei",
+					"accusative": "profesinę",
+					"instrumental": "profesine",
+					"locative": "profesinėje",
+					"vocative": "profesinė"
+				},
+				"feminine.plural": {
+					"nominative": "profesinės",
+					"genitive": "profesinių",
+					"dative": "profesinėms",
+					"accusative": "profesines",
+					"instrumental": "profesinėmis",
+					"locative": "profesinėse",
+					"vocative": "profesinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "profesinysis",
+					"genitive": "profesiniojo",
+					"dative": "profesiniajam",
+					"accusative": "profesinįjį",
+					"instrumental": "profesiniuoju",
+					"locative": "profesiniajame",
+					"vocative": "profesinysis"
+				},
+				"masculine.plural": {
+					"nominative": "profesinieji",
+					"genitive": "profesiniųjų",
+					"dative": "profesiniesiems",
+					"accusative": "profesiniuosius",
+					"instrumental": "profesiniaisiais",
+					"locative": "profesiniuosiuose",
+					"vocative": "profesinieji"
+				},
+				"feminine.singular": {
+					"nominative": "profesinioji",
+					"genitive": "profesiniosios",
+					"dative": "profesiniajai",
+					"accusative": "profesiniąją",
+					"instrumental": "profesiniąja",
+					"locative": "profesiniojoje",
+					"vocative": "profesinioji"
+				},
+				"feminine.plural": {
+					"nominative": "profesiniosios",
+					"genitive": "profesiniųjų",
+					"dative": "profesiniosioms",
+					"accusative": "profesiniąsias",
+					"instrumental": "profesiniosiomis",
+					"locative": "profesiniosiose",
+					"vocative": "profesiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "profesinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "profesinesnis",
+					"genitive": "profesinesnio",
+					"dative": "profesinesniam",
+					"accusative": "profesinesnį",
+					"instrumental": "profesinesniu",
+					"locative": "profesinesniame",
+					"vocative": "profesinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "profesinesni",
+					"genitive": "profesinesnių",
+					"dative": "profesinesniems",
+					"accusative": "profesinesnius",
+					"instrumental": "profesinesniais",
+					"locative": "profesinesniuose",
+					"vocative": "profesinesni"
+				},
+				"feminine.singular": {
+					"nominative": "profesinesnė",
+					"genitive": "profesinesnės",
+					"dative": "profesinesnei",
+					"accusative": "profesinesnę",
+					"instrumental": "profesinesne",
+					"locative": "profesinesnėje",
+					"vocative": "profesinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "profesinesnės",
+					"genitive": "profesinesnių",
+					"dative": "profesinesnėms",
+					"accusative": "profesinesnes",
+					"instrumental": "profesinesnėmis",
+					"locative": "profesinesnėse",
+					"vocative": "profesinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "profesiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "profesiniausias",
+					"genitive": "profesiniausio",
+					"dative": "profesiniausiam",
+					"accusative": "profesiniausią",
+					"instrumental": "profesiniausiu",
+					"locative": "profesiniausiame",
+					"vocative": "profesiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "profesiniausi",
+					"genitive": "profesiniausių",
+					"dative": "profesiniausiems",
+					"accusative": "profesiniausius",
+					"instrumental": "profesiniausiais",
+					"locative": "profesiniausiuose",
+					"vocative": "profesiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "profesiniausia",
+					"genitive": "profesiniausios",
+					"dative": "profesiniausiai",
+					"accusative": "profesiniausią",
+					"instrumental": "profesiniausia",
+					"locative": "profesiniausioje",
+					"vocative": "profesiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "profesiniausios",
+					"genitive": "profesiniausių",
+					"dative": "profesiniausioms",
+					"accusative": "profesiniausias",
+					"instrumental": "profesiniausiomis",
+					"locative": "profesiniausiose",
+					"vocative": "profesiniausios"
 				}
 			}
 		}

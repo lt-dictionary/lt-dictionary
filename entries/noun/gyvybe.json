@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "gyvýbė",
 	"plain": "gyvybė",
+	"stressedForms": [
+		"gyvýbė"
+	],
+	"plainForms": [
+		"gyvybė",
+		"gyvybės",
+		"gyvybių",
+		"gyvybei",
+		"gyvybėms",
+		"gyvybę",
+		"gyvybes",
+		"gyvybe",
+		"gyvybėmis",
+		"gyvybėje",
+		"gyvybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "gyvýbėmis",
 					"locative": "gyvýbėse",
 					"vocative": "gyvýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gyvybė",
+					"genitive": "gyvybės",
+					"dative": "gyvybei",
+					"accusative": "gyvybę",
+					"instrumental": "gyvybe",
+					"locative": "gyvybėje",
+					"vocative": "gyvybe"
+				},
+				"plural": {
+					"nominative": "gyvybės",
+					"genitive": "gyvybių",
+					"dative": "gyvybėms",
+					"accusative": "gyvybes",
+					"instrumental": "gyvybėmis",
+					"locative": "gyvybėse",
+					"vocative": "gyvybės"
 				}
 			}
 		}

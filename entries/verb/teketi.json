@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tekė́ti",
 	"plain": "tekėti",
+	"stressedForms": [
+		"tekė́ti"
+	],
+	"plainForms": [
+		"tekėti",
+		"teku",
+		"tekėjau",
+		"tekėdavau",
+		"tekėsiu",
+		"tekėčiau",
+		"teki",
+		"tekėjai",
+		"tekėdavai",
+		"tekėsi",
+		"tekėtum",
+		"tekėtumei",
+		"teka",
+		"tekėjo",
+		"tekėdavo",
+		"tekės",
+		"tekėtų",
+		"tekame",
+		"tekam",
+		"tekėjome",
+		"tekėjom",
+		"tekėdavome",
+		"tekėdavom",
+		"tekėsime",
+		"tekėsim",
+		"tekėtumėme",
+		"tekėtumėm",
+		"tekėtume",
+		"tekate",
+		"tekat",
+		"tekėjote",
+		"tekėjot",
+		"tekėdavote",
+		"tekėdavot",
+		"tekėsite",
+		"tekėsit",
+		"tekėtumėte",
+		"tekėtumėt",
+		"tekėk",
+		"tekėki",
+		"tekėkime",
+		"tekėkim",
+		"tekėkite",
+		"tekėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tekė́k, tekė́ki",
 					"secondPlural": "tekė́kite, tekė́kit",
 					"firstPlural": "tekė́kime, tekė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teku",
+					"secondSingular": "teki",
+					"thirdSingular": "teka",
+					"firstPlural": "tekame, tekam",
+					"secondPlural": "tekate, tekat",
+					"thirdPlural": "teka"
+				},
+				"past": {
+					"firstSingular": "tekėjau",
+					"secondSingular": "tekėjai",
+					"thirdSingular": "tekėjo",
+					"firstPlural": "tekėjome, tekėjom",
+					"secondPlural": "tekėjote, tekėjot",
+					"thirdPlural": "tekėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tekėdavau",
+					"secondSingular": "tekėdavai",
+					"thirdSingular": "tekėdavo",
+					"firstPlural": "tekėdavome, tekėdavom",
+					"secondPlural": "tekėdavote, tekėdavot",
+					"thirdPlural": "tekėdavo"
+				},
+				"future": {
+					"firstSingular": "tekėsiu",
+					"secondSingular": "tekėsi",
+					"thirdSingular": "tekės",
+					"firstPlural": "tekėsime, tekėsim",
+					"secondPlural": "tekėsite, tekėsit",
+					"thirdPlural": "tekės"
+				},
+				"conditional": {
+					"firstSingular": "tekėčiau",
+					"secondSingular": "tekėtum, tekėtumei",
+					"thirdSingular": "tekėtų",
+					"firstPlural": "tekėtumėme, tekėtumėm, tekėtume",
+					"secondPlural": "tekėtumėte, tekėtumėt",
+					"thirdPlural": "tekėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tekėk, tekėki",
+					"secondPlural": "tekėkite, tekėkit",
+					"firstPlural": "tekėkime, tekėkim"
 				}
 			}
 		}

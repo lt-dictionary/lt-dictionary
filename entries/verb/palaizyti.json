@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "palaižýti",
 	"plain": "palaižyti",
+	"stressedForms": [
+		"palaižýti"
+	],
+	"plainForms": [
+		"palaižyti",
+		"palaižau",
+		"palaižiau",
+		"palaižydavau",
+		"palaižysiu",
+		"palaižyčiau",
+		"palaižai",
+		"palaižei",
+		"palaižydavai",
+		"palaižysi",
+		"palaižytum",
+		"palaižytumei",
+		"palaižo",
+		"palaižė",
+		"palaižydavo",
+		"palaižys",
+		"palaižytų",
+		"palaižome",
+		"palaižom",
+		"palaižėme",
+		"palaižėm",
+		"palaižydavome",
+		"palaižydavom",
+		"palaižysime",
+		"palaižysim",
+		"palaižytumėme",
+		"palaižytumėm",
+		"palaižytume",
+		"palaižote",
+		"palaižot",
+		"palaižėte",
+		"palaižėt",
+		"palaižydavote",
+		"palaižydavot",
+		"palaižysite",
+		"palaižysit",
+		"palaižytumėte",
+		"palaižytumėt",
+		"palaižyk",
+		"palaižyki",
+		"palaižykime",
+		"palaižykim",
+		"palaižykite",
+		"palaižykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "palaižýk, palaižýki",
 					"secondPlural": "palaižýkite, palaižýkit",
 					"firstPlural": "palaižýkime, palaižýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palaižau",
+					"secondSingular": "palaižai",
+					"thirdSingular": "palaižo",
+					"firstPlural": "palaižome, palaižom",
+					"secondPlural": "palaižote, palaižot",
+					"thirdPlural": "palaižo"
+				},
+				"past": {
+					"firstSingular": "palaižiau",
+					"secondSingular": "palaižei",
+					"thirdSingular": "palaižė",
+					"firstPlural": "palaižėme, palaižėm",
+					"secondPlural": "palaižėte, palaižėt",
+					"thirdPlural": "palaižė"
+				},
+				"pastFrequent": {
+					"firstSingular": "palaižydavau",
+					"secondSingular": "palaižydavai",
+					"thirdSingular": "palaižydavo",
+					"firstPlural": "palaižydavome, palaižydavom",
+					"secondPlural": "palaižydavote, palaižydavot",
+					"thirdPlural": "palaižydavo"
+				},
+				"future": {
+					"firstSingular": "palaižysiu",
+					"secondSingular": "palaižysi",
+					"thirdSingular": "palaižys",
+					"firstPlural": "palaižysime, palaižysim",
+					"secondPlural": "palaižysite, palaižysit",
+					"thirdPlural": "palaižys"
+				},
+				"conditional": {
+					"firstSingular": "palaižyčiau",
+					"secondSingular": "palaižytum, palaižytumei",
+					"thirdSingular": "palaižytų",
+					"firstPlural": "palaižytumėme, palaižytumėm, palaižytume",
+					"secondPlural": "palaižytumėte, palaižytumėt",
+					"thirdPlural": "palaižytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palaižyk, palaižyki",
+					"secondPlural": "palaižykite, palaižykit",
+					"firstPlural": "palaižykime, palaižykim"
 				}
 			}
 		}

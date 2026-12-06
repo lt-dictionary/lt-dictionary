@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įvèsti",
 	"plain": "įvesti",
+	"stressedForms": [
+		"įvèsti"
+	],
+	"plainForms": [
+		"įvesti",
+		"įvedu",
+		"įvedžiau",
+		"įvesdavau",
+		"įvesiu",
+		"įvesčiau",
+		"įvedi",
+		"įvedei",
+		"įvesdavai",
+		"įvesi",
+		"įvestum",
+		"įvestumei",
+		"įveda",
+		"įvedė",
+		"įvesdavo",
+		"įves",
+		"įvestų",
+		"įvedame",
+		"įvedam",
+		"įvedėme",
+		"įvedėm",
+		"įvesdavome",
+		"įvesdavom",
+		"įvesime",
+		"įvesim",
+		"įvestumėme",
+		"įvestumėm",
+		"įvestume",
+		"įvedate",
+		"įvedat",
+		"įvedėte",
+		"įvedėt",
+		"įvesdavote",
+		"įvesdavot",
+		"įvesite",
+		"įvesit",
+		"įvestumėte",
+		"įvestumėt",
+		"įvesk",
+		"įveski",
+		"įveskime",
+		"įveskim",
+		"įveskite",
+		"įveskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įvèsk, įvèski",
 					"secondPlural": "įvèskite, įvèskit",
 					"firstPlural": "įvèskime, įvèskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įvedu",
+					"secondSingular": "įvedi",
+					"thirdSingular": "įveda",
+					"firstPlural": "įvedame, įvedam",
+					"secondPlural": "įvedate, įvedat",
+					"thirdPlural": "įveda"
+				},
+				"past": {
+					"firstSingular": "įvedžiau",
+					"secondSingular": "įvedei",
+					"thirdSingular": "įvedė",
+					"firstPlural": "įvedėme, įvedėm",
+					"secondPlural": "įvedėte, įvedėt",
+					"thirdPlural": "įvedė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įvesdavau",
+					"secondSingular": "įvesdavai",
+					"thirdSingular": "įvesdavo",
+					"firstPlural": "įvesdavome, įvesdavom",
+					"secondPlural": "įvesdavote, įvesdavot",
+					"thirdPlural": "įvesdavo"
+				},
+				"future": {
+					"firstSingular": "įvesiu",
+					"secondSingular": "įvesi",
+					"thirdSingular": "įves",
+					"firstPlural": "įvesime, įvesim",
+					"secondPlural": "įvesite, įvesit",
+					"thirdPlural": "įves"
+				},
+				"conditional": {
+					"firstSingular": "įvesčiau",
+					"secondSingular": "įvestum, įvestumei",
+					"thirdSingular": "įvestų",
+					"firstPlural": "įvestumėme, įvestumėm, įvestume",
+					"secondPlural": "įvestumėte, įvestumėt",
+					"thirdPlural": "įvestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įvesk, įveski",
+					"secondPlural": "įveskite, įveskit",
+					"firstPlural": "įveskime, įveskim"
 				}
 			}
 		}

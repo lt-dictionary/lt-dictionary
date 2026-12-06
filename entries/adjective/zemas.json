@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "žẽmas",
 	"plain": "žemas",
+	"stressedForms": [
+		"žẽmas"
+	],
+	"plainForms": [
+		"žemas",
+		"žemi",
+		"žema",
+		"žemos",
+		"žemo",
+		"žemų",
+		"žemam",
+		"žemiems",
+		"žemai",
+		"žemoms",
+		"žemą",
+		"žemus",
+		"žemu",
+		"žemais",
+		"žemomis",
+		"žemame",
+		"žemuose",
+		"žemoje",
+		"žemose",
+		"žemasis",
+		"žemieji",
+		"žemoji",
+		"žemosios",
+		"žemojo",
+		"žemųjų",
+		"žemajam",
+		"žemiesiems",
+		"žemajai",
+		"žemosioms",
+		"žemąjį",
+		"žemuosius",
+		"žemąją",
+		"žemąsias",
+		"žemuoju",
+		"žemaisiais",
+		"žemąja",
+		"žemosiomis",
+		"žemajame",
+		"žemuosiuose",
+		"žemojoje",
+		"žemosiose",
+		"žemesnis",
+		"žemesni",
+		"žemesnė",
+		"žemesnės",
+		"žemesnio",
+		"žemesnių",
+		"žemesniam",
+		"žemesniems",
+		"žemesnei",
+		"žemesnėms",
+		"žemesnį",
+		"žemesnius",
+		"žemesnę",
+		"žemesnes",
+		"žemesniu",
+		"žemesniais",
+		"žemesne",
+		"žemesnėmis",
+		"žemesniame",
+		"žemesniuose",
+		"žemesnėje",
+		"žemesnėse",
+		"žemiausias",
+		"žemiausi",
+		"žemiausia",
+		"žemiausios",
+		"žemiausio",
+		"žemiausių",
+		"žemiausiam",
+		"žemiausiems",
+		"žemiausiai",
+		"žemiausioms",
+		"žemiausią",
+		"žemiausius",
+		"žemiausiu",
+		"žemiausiais",
+		"žemiausiomis",
+		"žemiausiame",
+		"žemiausiuose",
+		"žemiausioje",
+		"žemiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "žemiáusiomis",
 					"locative": "žemiáusiose",
 					"vocative": "žemiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemas",
+					"genitive": "žemo",
+					"dative": "žemam",
+					"accusative": "žemą",
+					"instrumental": "žemu",
+					"locative": "žemame",
+					"vocative": "žemas"
+				},
+				"masculine.plural": {
+					"nominative": "žemi",
+					"genitive": "žemų",
+					"dative": "žemiems",
+					"accusative": "žemus",
+					"instrumental": "žemais",
+					"locative": "žemuose",
+					"vocative": "žemi"
+				},
+				"feminine.singular": {
+					"nominative": "žema",
+					"genitive": "žemos",
+					"dative": "žemai",
+					"accusative": "žemą",
+					"instrumental": "žema",
+					"locative": "žemoje",
+					"vocative": "žema"
+				},
+				"feminine.plural": {
+					"nominative": "žemos",
+					"genitive": "žemų",
+					"dative": "žemoms",
+					"accusative": "žemas",
+					"instrumental": "žemomis",
+					"locative": "žemose",
+					"vocative": "žemos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemasis",
+					"genitive": "žemojo",
+					"dative": "žemajam",
+					"accusative": "žemąjį",
+					"instrumental": "žemuoju",
+					"locative": "žemajame",
+					"vocative": "žemasis"
+				},
+				"masculine.plural": {
+					"nominative": "žemieji",
+					"genitive": "žemųjų",
+					"dative": "žemiesiems",
+					"accusative": "žemuosius",
+					"instrumental": "žemaisiais",
+					"locative": "žemuosiuose",
+					"vocative": "žemieji"
+				},
+				"feminine.singular": {
+					"nominative": "žemoji",
+					"genitive": "žemosios",
+					"dative": "žemajai",
+					"accusative": "žemąją",
+					"instrumental": "žemąja",
+					"locative": "žemojoje",
+					"vocative": "žemoji"
+				},
+				"feminine.plural": {
+					"nominative": "žemosios",
+					"genitive": "žemųjų",
+					"dative": "žemosioms",
+					"accusative": "žemąsias",
+					"instrumental": "žemosiomis",
+					"locative": "žemosiose",
+					"vocative": "žemosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žemesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemesnis",
+					"genitive": "žemesnio",
+					"dative": "žemesniam",
+					"accusative": "žemesnį",
+					"instrumental": "žemesniu",
+					"locative": "žemesniame",
+					"vocative": "žemesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žemesni",
+					"genitive": "žemesnių",
+					"dative": "žemesniems",
+					"accusative": "žemesnius",
+					"instrumental": "žemesniais",
+					"locative": "žemesniuose",
+					"vocative": "žemesni"
+				},
+				"feminine.singular": {
+					"nominative": "žemesnė",
+					"genitive": "žemesnės",
+					"dative": "žemesnei",
+					"accusative": "žemesnę",
+					"instrumental": "žemesne",
+					"locative": "žemesnėje",
+					"vocative": "žemesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žemesnės",
+					"genitive": "žemesnių",
+					"dative": "žemesnėms",
+					"accusative": "žemesnes",
+					"instrumental": "žemesnėmis",
+					"locative": "žemesnėse",
+					"vocative": "žemesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žemiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemiausias",
+					"genitive": "žemiausio",
+					"dative": "žemiausiam",
+					"accusative": "žemiausią",
+					"instrumental": "žemiausiu",
+					"locative": "žemiausiame",
+					"vocative": "žemiausias"
+				},
+				"masculine.plural": {
+					"nominative": "žemiausi",
+					"genitive": "žemiausių",
+					"dative": "žemiausiems",
+					"accusative": "žemiausius",
+					"instrumental": "žemiausiais",
+					"locative": "žemiausiuose",
+					"vocative": "žemiausi"
+				},
+				"feminine.singular": {
+					"nominative": "žemiausia",
+					"genitive": "žemiausios",
+					"dative": "žemiausiai",
+					"accusative": "žemiausią",
+					"instrumental": "žemiausia",
+					"locative": "žemiausioje",
+					"vocative": "žemiausia"
+				},
+				"feminine.plural": {
+					"nominative": "žemiausios",
+					"genitive": "žemiausių",
+					"dative": "žemiausioms",
+					"accusative": "žemiausias",
+					"instrumental": "žemiausiomis",
+					"locative": "žemiausiose",
+					"vocative": "žemiausios"
 				}
 			}
 		}

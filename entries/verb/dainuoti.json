@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dainúoti",
 	"plain": "dainuoti",
+	"stressedForms": [
+		"dainúoti"
+	],
+	"plainForms": [
+		"dainuoti",
+		"dainuoju",
+		"dainavau",
+		"dainuodavau",
+		"dainuosiu",
+		"dainuočiau",
+		"dainuoji",
+		"dainavai",
+		"dainuodavai",
+		"dainuosi",
+		"dainuotum",
+		"dainuotumei",
+		"dainuoja",
+		"dainavo",
+		"dainuodavo",
+		"dainuos",
+		"dainuotų",
+		"dainuojame",
+		"dainuojam",
+		"dainavome",
+		"dainavom",
+		"dainuodavome",
+		"dainuodavom",
+		"dainuosime",
+		"dainuosim",
+		"dainuotumėme",
+		"dainuotumėm",
+		"dainuotume",
+		"dainuojate",
+		"dainuojat",
+		"dainavote",
+		"dainavot",
+		"dainuodavote",
+		"dainuodavot",
+		"dainuosite",
+		"dainuosit",
+		"dainuotumėte",
+		"dainuotumėt",
+		"dainuok",
+		"dainuoki",
+		"dainuokime",
+		"dainuokim",
+		"dainuokite",
+		"dainuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dainúok, dainúoki",
 					"secondPlural": "dainúokite, dainúokit",
 					"firstPlural": "dainúokime, dainúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dainuoju",
+					"secondSingular": "dainuoji",
+					"thirdSingular": "dainuoja",
+					"firstPlural": "dainuojame, dainuojam",
+					"secondPlural": "dainuojate, dainuojat",
+					"thirdPlural": "dainuoja"
+				},
+				"past": {
+					"firstSingular": "dainavau",
+					"secondSingular": "dainavai",
+					"thirdSingular": "dainavo",
+					"firstPlural": "dainavome, dainavom",
+					"secondPlural": "dainavote, dainavot",
+					"thirdPlural": "dainavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dainuodavau",
+					"secondSingular": "dainuodavai",
+					"thirdSingular": "dainuodavo",
+					"firstPlural": "dainuodavome, dainuodavom",
+					"secondPlural": "dainuodavote, dainuodavot",
+					"thirdPlural": "dainuodavo"
+				},
+				"future": {
+					"firstSingular": "dainuosiu",
+					"secondSingular": "dainuosi",
+					"thirdSingular": "dainuos",
+					"firstPlural": "dainuosime, dainuosim",
+					"secondPlural": "dainuosite, dainuosit",
+					"thirdPlural": "dainuos"
+				},
+				"conditional": {
+					"firstSingular": "dainuočiau",
+					"secondSingular": "dainuotum, dainuotumei",
+					"thirdSingular": "dainuotų",
+					"firstPlural": "dainuotumėme, dainuotumėm, dainuotume",
+					"secondPlural": "dainuotumėte, dainuotumėt",
+					"thirdPlural": "dainuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dainuok, dainuoki",
+					"secondPlural": "dainuokite, dainuokit",
+					"firstPlural": "dainuokime, dainuokim"
 				}
 			}
 		}

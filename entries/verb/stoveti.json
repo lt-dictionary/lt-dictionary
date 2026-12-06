@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "stovė́ti",
 	"plain": "stovėti",
+	"stressedForms": [
+		"stovė́ti"
+	],
+	"plainForms": [
+		"stovėti",
+		"stoviu",
+		"stovėjau",
+		"stovėdavau",
+		"stovėsiu",
+		"stovėčiau",
+		"stovi",
+		"stovėjai",
+		"stovėdavai",
+		"stovėsi",
+		"stovėtum",
+		"stovėtumei",
+		"stovėjo",
+		"stovėdavo",
+		"stovės",
+		"stovėtų",
+		"stovime",
+		"stovim",
+		"stovėjome",
+		"stovėjom",
+		"stovėdavome",
+		"stovėdavom",
+		"stovėsime",
+		"stovėsim",
+		"stovėtumėme",
+		"stovėtumėm",
+		"stovėtume",
+		"stovite",
+		"stovit",
+		"stovėjote",
+		"stovėjot",
+		"stovėdavote",
+		"stovėdavot",
+		"stovėsite",
+		"stovėsit",
+		"stovėtumėte",
+		"stovėtumėt",
+		"stovėk",
+		"stovėki",
+		"stovėkime",
+		"stovėkim",
+		"stovėkite",
+		"stovėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "stovė́k, stovė́ki",
 					"secondPlural": "stovė́kite, stovė́kit",
 					"firstPlural": "stovė́kime, stovė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stoviu",
+					"secondSingular": "stovi",
+					"thirdSingular": "stovi",
+					"firstPlural": "stovime, stovim",
+					"secondPlural": "stovite, stovit",
+					"thirdPlural": "stovi"
+				},
+				"past": {
+					"firstSingular": "stovėjau",
+					"secondSingular": "stovėjai",
+					"thirdSingular": "stovėjo",
+					"firstPlural": "stovėjome, stovėjom",
+					"secondPlural": "stovėjote, stovėjot",
+					"thirdPlural": "stovėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "stovėdavau",
+					"secondSingular": "stovėdavai",
+					"thirdSingular": "stovėdavo",
+					"firstPlural": "stovėdavome, stovėdavom",
+					"secondPlural": "stovėdavote, stovėdavot",
+					"thirdPlural": "stovėdavo"
+				},
+				"future": {
+					"firstSingular": "stovėsiu",
+					"secondSingular": "stovėsi",
+					"thirdSingular": "stovės",
+					"firstPlural": "stovėsime, stovėsim",
+					"secondPlural": "stovėsite, stovėsit",
+					"thirdPlural": "stovės"
+				},
+				"conditional": {
+					"firstSingular": "stovėčiau",
+					"secondSingular": "stovėtum, stovėtumei",
+					"thirdSingular": "stovėtų",
+					"firstPlural": "stovėtumėme, stovėtumėm, stovėtume",
+					"secondPlural": "stovėtumėte, stovėtumėt",
+					"thirdPlural": "stovėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stovėk, stovėki",
+					"secondPlural": "stovėkite, stovėkit",
+					"firstPlural": "stovėkime, stovėkim"
 				}
 			}
 		}

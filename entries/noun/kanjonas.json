@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kanjònas",
 	"plain": "kanjonas",
+	"stressedForms": [
+		"kanjònas"
+	],
+	"plainForms": [
+		"kanjonas",
+		"kanjonai",
+		"kanjono",
+		"kanjonų",
+		"kanjonui",
+		"kanjonams",
+		"kanjoną",
+		"kanjonus",
+		"kanjonu",
+		"kanjonais",
+		"kanjone",
+		"kanjonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kanjònais",
 					"locative": "kanjònuose",
 					"vocative": "kanjònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kanjonas",
+					"genitive": "kanjono",
+					"dative": "kanjonui",
+					"accusative": "kanjoną",
+					"instrumental": "kanjonu",
+					"locative": "kanjone",
+					"vocative": "kanjone"
+				},
+				"plural": {
+					"nominative": "kanjonai",
+					"genitive": "kanjonų",
+					"dative": "kanjonams",
+					"accusative": "kanjonus",
+					"instrumental": "kanjonais",
+					"locative": "kanjonuose",
+					"vocative": "kanjonai"
 				}
 			}
 		}

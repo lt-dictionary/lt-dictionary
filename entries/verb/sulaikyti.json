@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sulaikýti",
 	"plain": "sulaikyti",
+	"stressedForms": [
+		"sulaikýti"
+	],
+	"plainForms": [
+		"sulaikyti",
+		"sulaikau",
+		"sulaikiau",
+		"sulaikydavau",
+		"sulaikysiu",
+		"sulaikyčiau",
+		"sulaikai",
+		"sulaikei",
+		"sulaikydavai",
+		"sulaikysi",
+		"sulaikytum",
+		"sulaikytumei",
+		"sulaiko",
+		"sulaikė",
+		"sulaikydavo",
+		"sulaikys",
+		"sulaikytų",
+		"sulaikome",
+		"sulaikom",
+		"sulaikėme",
+		"sulaikėm",
+		"sulaikydavome",
+		"sulaikydavom",
+		"sulaikysime",
+		"sulaikysim",
+		"sulaikytumėme",
+		"sulaikytumėm",
+		"sulaikytume",
+		"sulaikote",
+		"sulaikot",
+		"sulaikėte",
+		"sulaikėt",
+		"sulaikydavote",
+		"sulaikydavot",
+		"sulaikysite",
+		"sulaikysit",
+		"sulaikytumėte",
+		"sulaikytumėt",
+		"sulaikyk",
+		"sulaikyki",
+		"sulaikykime",
+		"sulaikykim",
+		"sulaikykite",
+		"sulaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sulaikýk, sulaikýki",
 					"secondPlural": "sulaikýkite, sulaikýkit",
 					"firstPlural": "sulaikýkime, sulaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sulaikau",
+					"secondSingular": "sulaikai",
+					"thirdSingular": "sulaiko",
+					"firstPlural": "sulaikome, sulaikom",
+					"secondPlural": "sulaikote, sulaikot",
+					"thirdPlural": "sulaiko"
+				},
+				"past": {
+					"firstSingular": "sulaikiau",
+					"secondSingular": "sulaikei",
+					"thirdSingular": "sulaikė",
+					"firstPlural": "sulaikėme, sulaikėm",
+					"secondPlural": "sulaikėte, sulaikėt",
+					"thirdPlural": "sulaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sulaikydavau",
+					"secondSingular": "sulaikydavai",
+					"thirdSingular": "sulaikydavo",
+					"firstPlural": "sulaikydavome, sulaikydavom",
+					"secondPlural": "sulaikydavote, sulaikydavot",
+					"thirdPlural": "sulaikydavo"
+				},
+				"future": {
+					"firstSingular": "sulaikysiu",
+					"secondSingular": "sulaikysi",
+					"thirdSingular": "sulaikys",
+					"firstPlural": "sulaikysime, sulaikysim",
+					"secondPlural": "sulaikysite, sulaikysit",
+					"thirdPlural": "sulaikys"
+				},
+				"conditional": {
+					"firstSingular": "sulaikyčiau",
+					"secondSingular": "sulaikytum, sulaikytumei",
+					"thirdSingular": "sulaikytų",
+					"firstPlural": "sulaikytumėme, sulaikytumėm, sulaikytume",
+					"secondPlural": "sulaikytumėte, sulaikytumėt",
+					"thirdPlural": "sulaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sulaikyk, sulaikyki",
+					"secondPlural": "sulaikykite, sulaikykit",
+					"firstPlural": "sulaikykime, sulaikykim"
 				}
 			}
 		}

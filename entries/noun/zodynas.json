@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žodýnas",
 	"plain": "žodynas",
+	"stressedForms": [
+		"žodýnas"
+	],
+	"plainForms": [
+		"žodynas",
+		"žodynai",
+		"žodyno",
+		"žodynų",
+		"žodynui",
+		"žodynams",
+		"žodyną",
+		"žodynus",
+		"žodynu",
+		"žodynais",
+		"žodyne",
+		"žodynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žodýnais",
 					"locative": "žodýnuose",
 					"vocative": "žodýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žodynas",
+					"genitive": "žodyno",
+					"dative": "žodynui",
+					"accusative": "žodyną",
+					"instrumental": "žodynu",
+					"locative": "žodyne",
+					"vocative": "žodyne"
+				},
+				"plural": {
+					"nominative": "žodynai",
+					"genitive": "žodynų",
+					"dative": "žodynams",
+					"accusative": "žodynus",
+					"instrumental": "žodynais",
+					"locative": "žodynuose",
+					"vocative": "žodynai"
 				}
 			}
 		}

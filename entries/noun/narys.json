@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "narỹs",
 	"plain": "narys",
+	"stressedForms": [
+		"narỹs"
+	],
+	"plainForms": [
+		"narys",
+		"nariai",
+		"nario",
+		"narių",
+		"nariui",
+		"nariams",
+		"narį",
+		"narius",
+		"nariu",
+		"nariais",
+		"naryje",
+		"nariuose",
+		"nary"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "nariaĩs",
 					"locative": "nariuosè",
 					"vocative": "nariaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "narys",
+					"genitive": "nario",
+					"dative": "nariui",
+					"accusative": "narį",
+					"instrumental": "nariu",
+					"locative": "naryje",
+					"vocative": "nary"
+				},
+				"plural": {
+					"nominative": "nariai",
+					"genitive": "narių",
+					"dative": "nariams",
+					"accusative": "narius",
+					"instrumental": "nariais",
+					"locative": "nariuose",
+					"vocative": "nariai"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "keĩstas",
 	"plain": "keistas",
+	"stressedForms": [
+		"keĩstas"
+	],
+	"plainForms": [
+		"keistas",
+		"keisti",
+		"keista",
+		"keistos",
+		"keisto",
+		"keistų",
+		"keistam",
+		"keistiems",
+		"keistai",
+		"keistoms",
+		"keistą",
+		"keistus",
+		"keistu",
+		"keistais",
+		"keistomis",
+		"keistame",
+		"keistuose",
+		"keistoje",
+		"keistose",
+		"keistasis",
+		"keistieji",
+		"keistoji",
+		"keistosios",
+		"keistojo",
+		"keistųjų",
+		"keistajam",
+		"keistiesiems",
+		"keistajai",
+		"keistosioms",
+		"keistąjį",
+		"keistuosius",
+		"keistąją",
+		"keistąsias",
+		"keistuoju",
+		"keistaisiais",
+		"keistąja",
+		"keistosiomis",
+		"keistajame",
+		"keistuosiuose",
+		"keistojoje",
+		"keistosiose",
+		"keistesnis",
+		"keistesni",
+		"keistesnė",
+		"keistesnės",
+		"keistesnio",
+		"keistesnių",
+		"keistesniam",
+		"keistesniems",
+		"keistesnei",
+		"keistesnėms",
+		"keistesnį",
+		"keistesnius",
+		"keistesnę",
+		"keistesnes",
+		"keistesniu",
+		"keistesniais",
+		"keistesne",
+		"keistesnėmis",
+		"keistesniame",
+		"keistesniuose",
+		"keistesnėje",
+		"keistesnėse",
+		"keisčiausias",
+		"keisčiausi",
+		"keisčiausia",
+		"keisčiausios",
+		"keisčiausio",
+		"keisčiausių",
+		"keisčiausiam",
+		"keisčiausiems",
+		"keisčiausiai",
+		"keisčiausioms",
+		"keisčiausią",
+		"keisčiausius",
+		"keisčiausiu",
+		"keisčiausiais",
+		"keisčiausiomis",
+		"keisčiausiame",
+		"keisčiausiuose",
+		"keisčiausioje",
+		"keisčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "keisčiáusiomis",
 					"locative": "keisčiáusiose",
 					"vocative": "keisčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keistas",
+					"genitive": "keisto",
+					"dative": "keistam",
+					"accusative": "keistą",
+					"instrumental": "keistu",
+					"locative": "keistame",
+					"vocative": "keistas"
+				},
+				"masculine.plural": {
+					"nominative": "keisti",
+					"genitive": "keistų",
+					"dative": "keistiems",
+					"accusative": "keistus",
+					"instrumental": "keistais",
+					"locative": "keistuose",
+					"vocative": "keisti"
+				},
+				"feminine.singular": {
+					"nominative": "keista",
+					"genitive": "keistos",
+					"dative": "keistai",
+					"accusative": "keistą",
+					"instrumental": "keista",
+					"locative": "keistoje",
+					"vocative": "keista"
+				},
+				"feminine.plural": {
+					"nominative": "keistos",
+					"genitive": "keistų",
+					"dative": "keistoms",
+					"accusative": "keistas",
+					"instrumental": "keistomis",
+					"locative": "keistose",
+					"vocative": "keistos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keistasis",
+					"genitive": "keistojo",
+					"dative": "keistajam",
+					"accusative": "keistąjį",
+					"instrumental": "keistuoju",
+					"locative": "keistajame",
+					"vocative": "keistasis"
+				},
+				"masculine.plural": {
+					"nominative": "keistieji",
+					"genitive": "keistųjų",
+					"dative": "keistiesiems",
+					"accusative": "keistuosius",
+					"instrumental": "keistaisiais",
+					"locative": "keistuosiuose",
+					"vocative": "keistieji"
+				},
+				"feminine.singular": {
+					"nominative": "keistoji",
+					"genitive": "keistosios",
+					"dative": "keistajai",
+					"accusative": "keistąją",
+					"instrumental": "keistąja",
+					"locative": "keistojoje",
+					"vocative": "keistoji"
+				},
+				"feminine.plural": {
+					"nominative": "keistosios",
+					"genitive": "keistųjų",
+					"dative": "keistosioms",
+					"accusative": "keistąsias",
+					"instrumental": "keistosiomis",
+					"locative": "keistosiose",
+					"vocative": "keistosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "keistesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keistesnis",
+					"genitive": "keistesnio",
+					"dative": "keistesniam",
+					"accusative": "keistesnį",
+					"instrumental": "keistesniu",
+					"locative": "keistesniame",
+					"vocative": "keistesnis"
+				},
+				"masculine.plural": {
+					"nominative": "keistesni",
+					"genitive": "keistesnių",
+					"dative": "keistesniems",
+					"accusative": "keistesnius",
+					"instrumental": "keistesniais",
+					"locative": "keistesniuose",
+					"vocative": "keistesni"
+				},
+				"feminine.singular": {
+					"nominative": "keistesnė",
+					"genitive": "keistesnės",
+					"dative": "keistesnei",
+					"accusative": "keistesnę",
+					"instrumental": "keistesne",
+					"locative": "keistesnėje",
+					"vocative": "keistesnė"
+				},
+				"feminine.plural": {
+					"nominative": "keistesnės",
+					"genitive": "keistesnių",
+					"dative": "keistesnėms",
+					"accusative": "keistesnes",
+					"instrumental": "keistesnėmis",
+					"locative": "keistesnėse",
+					"vocative": "keistesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "keisčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "keisčiausias",
+					"genitive": "keisčiausio",
+					"dative": "keisčiausiam",
+					"accusative": "keisčiausią",
+					"instrumental": "keisčiausiu",
+					"locative": "keisčiausiame",
+					"vocative": "keisčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "keisčiausi",
+					"genitive": "keisčiausių",
+					"dative": "keisčiausiems",
+					"accusative": "keisčiausius",
+					"instrumental": "keisčiausiais",
+					"locative": "keisčiausiuose",
+					"vocative": "keisčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "keisčiausia",
+					"genitive": "keisčiausios",
+					"dative": "keisčiausiai",
+					"accusative": "keisčiausią",
+					"instrumental": "keisčiausia",
+					"locative": "keisčiausioje",
+					"vocative": "keisčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "keisčiausios",
+					"genitive": "keisčiausių",
+					"dative": "keisčiausioms",
+					"accusative": "keisčiausias",
+					"instrumental": "keisčiausiomis",
+					"locative": "keisčiausiose",
+					"vocative": "keisčiausios"
 				}
 			}
 		}

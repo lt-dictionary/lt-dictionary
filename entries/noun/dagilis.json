@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "dagìlis",
 	"plain": "dagilis",
+	"stressedForms": [
+		"dagìlis"
+	],
+	"plainForms": [
+		"dagilis",
+		"dagiliai",
+		"dagilio",
+		"dagilių",
+		"dagiliui",
+		"dagiliams",
+		"dagilį",
+		"dagilius",
+		"dagiliu",
+		"dagiliais",
+		"dagilyje",
+		"dagiliuose",
+		"dagili"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "dagìliais",
 					"locative": "dagìliuose",
 					"vocative": "dagìliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dagilis",
+					"genitive": "dagilio",
+					"dative": "dagiliui",
+					"accusative": "dagilį",
+					"instrumental": "dagiliu",
+					"locative": "dagilyje",
+					"vocative": "dagili"
+				},
+				"plural": {
+					"nominative": "dagiliai",
+					"genitive": "dagilių",
+					"dative": "dagiliams",
+					"accusative": "dagilius",
+					"instrumental": "dagiliais",
+					"locative": "dagiliuose",
+					"vocative": "dagiliai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tèchnika",
 	"plain": "technika",
+	"stressedForms": [
+		"tèchnika"
+	],
+	"plainForms": [
+		"technika",
+		"technikos",
+		"technikų",
+		"technikai",
+		"technikoms",
+		"techniką",
+		"technikas",
+		"technikomis",
+		"technikoje",
+		"technikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tèchnikomis",
 					"locative": "tèchnikose",
 					"vocative": "tèchnikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "technika",
+					"genitive": "technikos",
+					"dative": "technikai",
+					"accusative": "techniką",
+					"instrumental": "technika",
+					"locative": "technikoje",
+					"vocative": "technika"
+				},
+				"plural": {
+					"nominative": "technikos",
+					"genitive": "technikų",
+					"dative": "technikoms",
+					"accusative": "technikas",
+					"instrumental": "technikomis",
+					"locative": "technikose",
+					"vocative": "technikos"
 				}
 			}
 		}

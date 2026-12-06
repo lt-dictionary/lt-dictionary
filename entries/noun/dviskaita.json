@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dvìskaita",
 	"plain": "dviskaita",
+	"stressedForms": [
+		"dvìskaita"
+	],
+	"plainForms": [
+		"dviskaita",
+		"dviskaitos",
+		"dviskaitų",
+		"dviskaitai",
+		"dviskaitoms",
+		"dviskaitą",
+		"dviskaitas",
+		"dviskaitomis",
+		"dviskaitoje",
+		"dviskaitose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dvìskaitomis",
 					"locative": "dvìskaitose",
 					"vocative": "dvìskaitos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dviskaita",
+					"genitive": "dviskaitos",
+					"dative": "dviskaitai",
+					"accusative": "dviskaitą",
+					"instrumental": "dviskaita",
+					"locative": "dviskaitoje",
+					"vocative": "dviskaita"
+				},
+				"plural": {
+					"nominative": "dviskaitos",
+					"genitive": "dviskaitų",
+					"dative": "dviskaitoms",
+					"accusative": "dviskaitas",
+					"instrumental": "dviskaitomis",
+					"locative": "dviskaitose",
+					"vocative": "dviskaitos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kònkursas",
 	"plain": "konkursas",
+	"stressedForms": [
+		"kònkursas"
+	],
+	"plainForms": [
+		"konkursas",
+		"konkursai",
+		"konkurso",
+		"konkursų",
+		"konkursui",
+		"konkursams",
+		"konkursą",
+		"konkursus",
+		"konkursu",
+		"konkursais",
+		"konkurse",
+		"konkursuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kònkursais",
 					"locative": "kònkursuose",
 					"vocative": "kònkursai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konkursas",
+					"genitive": "konkurso",
+					"dative": "konkursui",
+					"accusative": "konkursą",
+					"instrumental": "konkursu",
+					"locative": "konkurse",
+					"vocative": "konkurse"
+				},
+				"plural": {
+					"nominative": "konkursai",
+					"genitive": "konkursų",
+					"dative": "konkursams",
+					"accusative": "konkursus",
+					"instrumental": "konkursais",
+					"locative": "konkursuose",
+					"vocative": "konkursai"
 				}
 			}
 		}

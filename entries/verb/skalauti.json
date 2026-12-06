@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skaláuti",
 	"plain": "skalauti",
+	"stressedForms": [
+		"skaláuti"
+	],
+	"plainForms": [
+		"skalauti",
+		"skalauju",
+		"skalavau",
+		"skalaudavau",
+		"skalausiu",
+		"skalaučiau",
+		"skalauji",
+		"skalavai",
+		"skalaudavai",
+		"skalausi",
+		"skalautum",
+		"skalautumei",
+		"skalauja",
+		"skalavo",
+		"skalaudavo",
+		"skalaus",
+		"skalautų",
+		"skalaujame",
+		"skalaujam",
+		"skalavome",
+		"skalavom",
+		"skalaudavome",
+		"skalaudavom",
+		"skalausime",
+		"skalausim",
+		"skalautumėme",
+		"skalautumėm",
+		"skalautume",
+		"skalaujate",
+		"skalaujat",
+		"skalavote",
+		"skalavot",
+		"skalaudavote",
+		"skalaudavot",
+		"skalausite",
+		"skalausit",
+		"skalautumėte",
+		"skalautumėt",
+		"skalauk",
+		"skalauki",
+		"skalaukime",
+		"skalaukim",
+		"skalaukite",
+		"skalaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skaláuk, skaláuki",
 					"secondPlural": "skaláukite, skaláukit",
 					"firstPlural": "skaláukime, skaláukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skalauju",
+					"secondSingular": "skalauji",
+					"thirdSingular": "skalauja",
+					"firstPlural": "skalaujame, skalaujam",
+					"secondPlural": "skalaujate, skalaujat",
+					"thirdPlural": "skalauja"
+				},
+				"past": {
+					"firstSingular": "skalavau",
+					"secondSingular": "skalavai",
+					"thirdSingular": "skalavo",
+					"firstPlural": "skalavome, skalavom",
+					"secondPlural": "skalavote, skalavot",
+					"thirdPlural": "skalavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skalaudavau",
+					"secondSingular": "skalaudavai",
+					"thirdSingular": "skalaudavo",
+					"firstPlural": "skalaudavome, skalaudavom",
+					"secondPlural": "skalaudavote, skalaudavot",
+					"thirdPlural": "skalaudavo"
+				},
+				"future": {
+					"firstSingular": "skalausiu",
+					"secondSingular": "skalausi",
+					"thirdSingular": "skalaus",
+					"firstPlural": "skalausime, skalausim",
+					"secondPlural": "skalausite, skalausit",
+					"thirdPlural": "skalaus"
+				},
+				"conditional": {
+					"firstSingular": "skalaučiau",
+					"secondSingular": "skalautum, skalautumei",
+					"thirdSingular": "skalautų",
+					"firstPlural": "skalautumėme, skalautumėm, skalautume",
+					"secondPlural": "skalautumėte, skalautumėt",
+					"thirdPlural": "skalautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skalauk, skalauki",
+					"secondPlural": "skalaukite, skalaukit",
+					"firstPlural": "skalaukime, skalaukim"
 				}
 			}
 		}

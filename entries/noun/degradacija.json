@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "degradãcija",
 	"plain": "degradacija",
+	"stressedForms": [
+		"degradãcija"
+	],
+	"plainForms": [
+		"degradacija",
+		"degradacijos",
+		"degradacijų",
+		"degradacijai",
+		"degradacijoms",
+		"degradaciją",
+		"degradacijas",
+		"degradacijomis",
+		"degradacijoje",
+		"degradacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "degradãcijomis",
 					"locative": "degradãcijose",
 					"vocative": "degradãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "degradacija",
+					"genitive": "degradacijos",
+					"dative": "degradacijai",
+					"accusative": "degradaciją",
+					"instrumental": "degradacija",
+					"locative": "degradacijoje",
+					"vocative": "degradacija"
+				},
+				"plural": {
+					"nominative": "degradacijos",
+					"genitive": "degradacijų",
+					"dative": "degradacijoms",
+					"accusative": "degradacijas",
+					"instrumental": "degradacijomis",
+					"locative": "degradacijose",
+					"vocative": "degradacijos"
 				}
 			}
 		}

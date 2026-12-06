@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "abejóti",
 	"plain": "abejoti",
+	"stressedForms": [
+		"abejóti"
+	],
+	"plainForms": [
+		"abejoti",
+		"abejoju",
+		"abejojau",
+		"abejodavau",
+		"abejosiu",
+		"abejočiau",
+		"abejoji",
+		"abejojai",
+		"abejodavai",
+		"abejosi",
+		"abejotum",
+		"abejotumei",
+		"abejoja",
+		"abejojo",
+		"abejodavo",
+		"abejos",
+		"abejotų",
+		"abejojame",
+		"abejojam",
+		"abejojome",
+		"abejojom",
+		"abejodavome",
+		"abejodavom",
+		"abejosime",
+		"abejosim",
+		"abejotumėme",
+		"abejotumėm",
+		"abejotume",
+		"abejojate",
+		"abejojat",
+		"abejojote",
+		"abejojot",
+		"abejodavote",
+		"abejodavot",
+		"abejosite",
+		"abejosit",
+		"abejotumėte",
+		"abejotumėt",
+		"abejok",
+		"abejoki",
+		"abejokime",
+		"abejokim",
+		"abejokite",
+		"abejokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "abejók, abejóki",
 					"secondPlural": "abejókite, abejókit",
 					"firstPlural": "abejókime, abejókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "abejoju",
+					"secondSingular": "abejoji",
+					"thirdSingular": "abejoja",
+					"firstPlural": "abejojame, abejojam",
+					"secondPlural": "abejojate, abejojat",
+					"thirdPlural": "abejoja"
+				},
+				"past": {
+					"firstSingular": "abejojau",
+					"secondSingular": "abejojai",
+					"thirdSingular": "abejojo",
+					"firstPlural": "abejojome, abejojom",
+					"secondPlural": "abejojote, abejojot",
+					"thirdPlural": "abejojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "abejodavau",
+					"secondSingular": "abejodavai",
+					"thirdSingular": "abejodavo",
+					"firstPlural": "abejodavome, abejodavom",
+					"secondPlural": "abejodavote, abejodavot",
+					"thirdPlural": "abejodavo"
+				},
+				"future": {
+					"firstSingular": "abejosiu",
+					"secondSingular": "abejosi",
+					"thirdSingular": "abejos",
+					"firstPlural": "abejosime, abejosim",
+					"secondPlural": "abejosite, abejosit",
+					"thirdPlural": "abejos"
+				},
+				"conditional": {
+					"firstSingular": "abejočiau",
+					"secondSingular": "abejotum, abejotumei",
+					"thirdSingular": "abejotų",
+					"firstPlural": "abejotumėme, abejotumėm, abejotume",
+					"secondPlural": "abejotumėte, abejotumėt",
+					"thirdPlural": "abejotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "abejok, abejoki",
+					"secondPlural": "abejokite, abejokit",
+					"firstPlural": "abejokime, abejokim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pròstata",
 	"plain": "prostata",
+	"stressedForms": [
+		"pròstata"
+	],
+	"plainForms": [
+		"prostata",
+		"prostatos",
+		"prostatų",
+		"prostatai",
+		"prostatoms",
+		"prostatą",
+		"prostatas",
+		"prostatomis",
+		"prostatoje",
+		"prostatose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pròstatomis",
 					"locative": "pròstatose",
 					"vocative": "pròstatos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prostata",
+					"genitive": "prostatos",
+					"dative": "prostatai",
+					"accusative": "prostatą",
+					"instrumental": "prostata",
+					"locative": "prostatoje",
+					"vocative": "prostata"
+				},
+				"plural": {
+					"nominative": "prostatos",
+					"genitive": "prostatų",
+					"dative": "prostatoms",
+					"accusative": "prostatas",
+					"instrumental": "prostatomis",
+					"locative": "prostatose",
+					"vocative": "prostatos"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "formalùs",
 	"plain": "formalus",
+	"stressedForms": [
+		"formalùs"
+	],
+	"plainForms": [
+		"formalus",
+		"formalūs",
+		"formali",
+		"formalios",
+		"formalaus",
+		"formalių",
+		"formaliam",
+		"formaliems",
+		"formaliai",
+		"formalioms",
+		"formalų",
+		"formalius",
+		"formalią",
+		"formalias",
+		"formaliu",
+		"formaliais",
+		"formalia",
+		"formaliomis",
+		"formaliame",
+		"formaliuose",
+		"formalioje",
+		"formaliose",
+		"formalusis",
+		"formalieji",
+		"formalioji",
+		"formaliosios",
+		"formaliojo",
+		"formaliųjų",
+		"formaliajam",
+		"formaliesiems",
+		"formaliajai",
+		"formaliosioms",
+		"formalųjį",
+		"formaliuosius",
+		"formaliąją",
+		"formaliąsias",
+		"formaliuoju",
+		"formaliaisiais",
+		"formaliąja",
+		"formaliosiomis",
+		"formaliajame",
+		"formaliuosiuose",
+		"formaliojoje",
+		"formaliosiose",
+		"formalesnis",
+		"formalesni",
+		"formalesnė",
+		"formalesnės",
+		"formalesnio",
+		"formalesnių",
+		"formalesniam",
+		"formalesniems",
+		"formalesnei",
+		"formalesnėms",
+		"formalesnį",
+		"formalesnius",
+		"formalesnę",
+		"formalesnes",
+		"formalesniu",
+		"formalesniais",
+		"formalesne",
+		"formalesnėmis",
+		"formalesniame",
+		"formalesniuose",
+		"formalesnėje",
+		"formalesnėse",
+		"formaliausias",
+		"formaliausi",
+		"formaliausia",
+		"formaliausios",
+		"formaliausio",
+		"formaliausių",
+		"formaliausiam",
+		"formaliausiems",
+		"formaliausiai",
+		"formaliausioms",
+		"formaliausią",
+		"formaliausius",
+		"formaliausiu",
+		"formaliausiais",
+		"formaliausiomis",
+		"formaliausiame",
+		"formaliausiuose",
+		"formaliausioje",
+		"formaliausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "formaliáusiomis",
 					"locative": "formaliáusiose",
 					"vocative": "formaliáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "formalus",
+					"genitive": "formalaus",
+					"dative": "formaliam",
+					"accusative": "formalų",
+					"instrumental": "formaliu",
+					"locative": "formaliame",
+					"vocative": "formalus"
+				},
+				"masculine.plural": {
+					"nominative": "formalūs",
+					"genitive": "formalių",
+					"dative": "formaliems",
+					"accusative": "formalius",
+					"instrumental": "formaliais",
+					"locative": "formaliuose",
+					"vocative": "formalūs"
+				},
+				"feminine.singular": {
+					"nominative": "formali",
+					"genitive": "formalios",
+					"dative": "formaliai",
+					"accusative": "formalią",
+					"instrumental": "formalia",
+					"locative": "formalioje",
+					"vocative": "formali"
+				},
+				"feminine.plural": {
+					"nominative": "formalios",
+					"genitive": "formalių",
+					"dative": "formalioms",
+					"accusative": "formalias",
+					"instrumental": "formaliomis",
+					"locative": "formaliose",
+					"vocative": "formalios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "formalusis",
+					"genitive": "formaliojo",
+					"dative": "formaliajam",
+					"accusative": "formalųjį",
+					"instrumental": "formaliuoju",
+					"locative": "formaliajame",
+					"vocative": "formalusis"
+				},
+				"masculine.plural": {
+					"nominative": "formalieji",
+					"genitive": "formaliųjų",
+					"dative": "formaliesiems",
+					"accusative": "formaliuosius",
+					"instrumental": "formaliaisiais",
+					"locative": "formaliuosiuose",
+					"vocative": "formalieji"
+				},
+				"feminine.singular": {
+					"nominative": "formalioji",
+					"genitive": "formaliosios",
+					"dative": "formaliajai",
+					"accusative": "formaliąją",
+					"instrumental": "formaliąja",
+					"locative": "formaliojoje",
+					"vocative": "formalioji"
+				},
+				"feminine.plural": {
+					"nominative": "formaliosios",
+					"genitive": "formaliųjų",
+					"dative": "formaliosioms",
+					"accusative": "formaliąsias",
+					"instrumental": "formaliosiomis",
+					"locative": "formaliosiose",
+					"vocative": "formaliosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "formalesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "formalesnis",
+					"genitive": "formalesnio",
+					"dative": "formalesniam",
+					"accusative": "formalesnį",
+					"instrumental": "formalesniu",
+					"locative": "formalesniame",
+					"vocative": "formalesnis"
+				},
+				"masculine.plural": {
+					"nominative": "formalesni",
+					"genitive": "formalesnių",
+					"dative": "formalesniems",
+					"accusative": "formalesnius",
+					"instrumental": "formalesniais",
+					"locative": "formalesniuose",
+					"vocative": "formalesni"
+				},
+				"feminine.singular": {
+					"nominative": "formalesnė",
+					"genitive": "formalesnės",
+					"dative": "formalesnei",
+					"accusative": "formalesnę",
+					"instrumental": "formalesne",
+					"locative": "formalesnėje",
+					"vocative": "formalesnė"
+				},
+				"feminine.plural": {
+					"nominative": "formalesnės",
+					"genitive": "formalesnių",
+					"dative": "formalesnėms",
+					"accusative": "formalesnes",
+					"instrumental": "formalesnėmis",
+					"locative": "formalesnėse",
+					"vocative": "formalesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "formaliausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "formaliausias",
+					"genitive": "formaliausio",
+					"dative": "formaliausiam",
+					"accusative": "formaliausią",
+					"instrumental": "formaliausiu",
+					"locative": "formaliausiame",
+					"vocative": "formaliausias"
+				},
+				"masculine.plural": {
+					"nominative": "formaliausi",
+					"genitive": "formaliausių",
+					"dative": "formaliausiems",
+					"accusative": "formaliausius",
+					"instrumental": "formaliausiais",
+					"locative": "formaliausiuose",
+					"vocative": "formaliausi"
+				},
+				"feminine.singular": {
+					"nominative": "formaliausia",
+					"genitive": "formaliausios",
+					"dative": "formaliausiai",
+					"accusative": "formaliausią",
+					"instrumental": "formaliausia",
+					"locative": "formaliausioje",
+					"vocative": "formaliausia"
+				},
+				"feminine.plural": {
+					"nominative": "formaliausios",
+					"genitive": "formaliausių",
+					"dative": "formaliausioms",
+					"accusative": "formaliausias",
+					"instrumental": "formaliausiomis",
+					"locative": "formaliausiose",
+					"vocative": "formaliausios"
 				}
 			}
 		}

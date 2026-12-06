@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "autòrinis",
 	"plain": "autorinis",
+	"stressedForms": [
+		"autòrinis"
+	],
+	"plainForms": [
+		"autorinis",
+		"autoriniai",
+		"autorinė",
+		"autorinės",
+		"autorinio",
+		"autorinių",
+		"autoriniam",
+		"autoriniams",
+		"autorinei",
+		"autorinėms",
+		"autorinį",
+		"autorinius",
+		"autorinę",
+		"autorines",
+		"autoriniu",
+		"autoriniais",
+		"autorine",
+		"autorinėmis",
+		"autoriniame",
+		"autoriniuose",
+		"autorinėje",
+		"autorinėse",
+		"autorinysis",
+		"autorinieji",
+		"autorinioji",
+		"autoriniosios",
+		"autoriniojo",
+		"autoriniųjų",
+		"autoriniajam",
+		"autoriniesiems",
+		"autoriniajai",
+		"autoriniosioms",
+		"autorinįjį",
+		"autoriniuosius",
+		"autoriniąją",
+		"autoriniąsias",
+		"autoriniuoju",
+		"autoriniaisiais",
+		"autoriniąja",
+		"autoriniosiomis",
+		"autoriniajame",
+		"autoriniuosiuose",
+		"autoriniojoje",
+		"autoriniosiose",
+		"autorinesnis",
+		"autorinesni",
+		"autorinesnė",
+		"autorinesnės",
+		"autorinesnio",
+		"autorinesnių",
+		"autorinesniam",
+		"autorinesniems",
+		"autorinesnei",
+		"autorinesnėms",
+		"autorinesnį",
+		"autorinesnius",
+		"autorinesnę",
+		"autorinesnes",
+		"autorinesniu",
+		"autorinesniais",
+		"autorinesne",
+		"autorinesnėmis",
+		"autorinesniame",
+		"autorinesniuose",
+		"autorinesnėje",
+		"autorinesnėse",
+		"autoriniausias",
+		"autoriniausi",
+		"autoriniausia",
+		"autoriniausios",
+		"autoriniausio",
+		"autoriniausių",
+		"autoriniausiam",
+		"autoriniausiems",
+		"autoriniausiai",
+		"autoriniausioms",
+		"autoriniausią",
+		"autoriniausius",
+		"autoriniausiu",
+		"autoriniausiais",
+		"autoriniausiomis",
+		"autoriniausiame",
+		"autoriniausiuose",
+		"autoriniausioje",
+		"autoriniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "autoriniáusiomis",
 					"locative": "autoriniáusiose",
 					"vocative": "autoriniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "autorinis",
+					"genitive": "autorinio",
+					"dative": "autoriniam",
+					"accusative": "autorinį",
+					"instrumental": "autoriniu",
+					"locative": "autoriniame",
+					"vocative": "autorinis"
+				},
+				"masculine.plural": {
+					"nominative": "autoriniai",
+					"genitive": "autorinių",
+					"dative": "autoriniams",
+					"accusative": "autorinius",
+					"instrumental": "autoriniais",
+					"locative": "autoriniuose",
+					"vocative": "autoriniai"
+				},
+				"feminine.singular": {
+					"nominative": "autorinė",
+					"genitive": "autorinės",
+					"dative": "autorinei",
+					"accusative": "autorinę",
+					"instrumental": "autorine",
+					"locative": "autorinėje",
+					"vocative": "autorinė"
+				},
+				"feminine.plural": {
+					"nominative": "autorinės",
+					"genitive": "autorinių",
+					"dative": "autorinėms",
+					"accusative": "autorines",
+					"instrumental": "autorinėmis",
+					"locative": "autorinėse",
+					"vocative": "autorinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "autorinysis",
+					"genitive": "autoriniojo",
+					"dative": "autoriniajam",
+					"accusative": "autorinįjį",
+					"instrumental": "autoriniuoju",
+					"locative": "autoriniajame",
+					"vocative": "autorinysis"
+				},
+				"masculine.plural": {
+					"nominative": "autorinieji",
+					"genitive": "autoriniųjų",
+					"dative": "autoriniesiems",
+					"accusative": "autoriniuosius",
+					"instrumental": "autoriniaisiais",
+					"locative": "autoriniuosiuose",
+					"vocative": "autorinieji"
+				},
+				"feminine.singular": {
+					"nominative": "autorinioji",
+					"genitive": "autoriniosios",
+					"dative": "autoriniajai",
+					"accusative": "autoriniąją",
+					"instrumental": "autoriniąja",
+					"locative": "autoriniojoje",
+					"vocative": "autorinioji"
+				},
+				"feminine.plural": {
+					"nominative": "autoriniosios",
+					"genitive": "autoriniųjų",
+					"dative": "autoriniosioms",
+					"accusative": "autoriniąsias",
+					"instrumental": "autoriniosiomis",
+					"locative": "autoriniosiose",
+					"vocative": "autoriniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "autorinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "autorinesnis",
+					"genitive": "autorinesnio",
+					"dative": "autorinesniam",
+					"accusative": "autorinesnį",
+					"instrumental": "autorinesniu",
+					"locative": "autorinesniame",
+					"vocative": "autorinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "autorinesni",
+					"genitive": "autorinesnių",
+					"dative": "autorinesniems",
+					"accusative": "autorinesnius",
+					"instrumental": "autorinesniais",
+					"locative": "autorinesniuose",
+					"vocative": "autorinesni"
+				},
+				"feminine.singular": {
+					"nominative": "autorinesnė",
+					"genitive": "autorinesnės",
+					"dative": "autorinesnei",
+					"accusative": "autorinesnę",
+					"instrumental": "autorinesne",
+					"locative": "autorinesnėje",
+					"vocative": "autorinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "autorinesnės",
+					"genitive": "autorinesnių",
+					"dative": "autorinesnėms",
+					"accusative": "autorinesnes",
+					"instrumental": "autorinesnėmis",
+					"locative": "autorinesnėse",
+					"vocative": "autorinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "autoriniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "autoriniausias",
+					"genitive": "autoriniausio",
+					"dative": "autoriniausiam",
+					"accusative": "autoriniausią",
+					"instrumental": "autoriniausiu",
+					"locative": "autoriniausiame",
+					"vocative": "autoriniausias"
+				},
+				"masculine.plural": {
+					"nominative": "autoriniausi",
+					"genitive": "autoriniausių",
+					"dative": "autoriniausiems",
+					"accusative": "autoriniausius",
+					"instrumental": "autoriniausiais",
+					"locative": "autoriniausiuose",
+					"vocative": "autoriniausi"
+				},
+				"feminine.singular": {
+					"nominative": "autoriniausia",
+					"genitive": "autoriniausios",
+					"dative": "autoriniausiai",
+					"accusative": "autoriniausią",
+					"instrumental": "autoriniausia",
+					"locative": "autoriniausioje",
+					"vocative": "autoriniausia"
+				},
+				"feminine.plural": {
+					"nominative": "autoriniausios",
+					"genitive": "autoriniausių",
+					"dative": "autoriniausioms",
+					"accusative": "autoriniausias",
+					"instrumental": "autoriniausiomis",
+					"locative": "autoriniausiose",
+					"vocative": "autoriniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "archỹvas",
 	"plain": "archyvas",
+	"stressedForms": [
+		"archỹvas"
+	],
+	"plainForms": [
+		"archyvas",
+		"archyvai",
+		"archyvo",
+		"archyvų",
+		"archyvui",
+		"archyvams",
+		"archyvą",
+		"archyvus",
+		"archyvu",
+		"archyvais",
+		"archyve",
+		"archyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "archỹvais",
 					"locative": "archỹvuose",
 					"vocative": "archỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "archyvas",
+					"genitive": "archyvo",
+					"dative": "archyvui",
+					"accusative": "archyvą",
+					"instrumental": "archyvu",
+					"locative": "archyve",
+					"vocative": "archyve"
+				},
+				"plural": {
+					"nominative": "archyvai",
+					"genitive": "archyvų",
+					"dative": "archyvams",
+					"accusative": "archyvus",
+					"instrumental": "archyvais",
+					"locative": "archyvuose",
+					"vocative": "archyvai"
 				}
 			}
 		}

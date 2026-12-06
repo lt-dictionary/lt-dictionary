@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pavydė́ti",
 	"plain": "pavydėti",
+	"stressedForms": [
+		"pavydė́ti"
+	],
+	"plainForms": [
+		"pavydėti",
+		"pavydžiu",
+		"pavydėjau",
+		"pavydėdavau",
+		"pavydėsiu",
+		"pavydėčiau",
+		"pavydi",
+		"pavydėjai",
+		"pavydėdavai",
+		"pavydėsi",
+		"pavydėtum",
+		"pavydėtumei",
+		"pavydėjo",
+		"pavydėdavo",
+		"pavydės",
+		"pavydėtų",
+		"pavydime",
+		"pavydim",
+		"pavydėjome",
+		"pavydėjom",
+		"pavydėdavome",
+		"pavydėdavom",
+		"pavydėsime",
+		"pavydėsim",
+		"pavydėtumėme",
+		"pavydėtumėm",
+		"pavydėtume",
+		"pavydite",
+		"pavydit",
+		"pavydėjote",
+		"pavydėjot",
+		"pavydėdavote",
+		"pavydėdavot",
+		"pavydėsite",
+		"pavydėsit",
+		"pavydėtumėte",
+		"pavydėtumėt",
+		"pavydėk",
+		"pavydėki",
+		"pavydėkime",
+		"pavydėkim",
+		"pavydėkite",
+		"pavydėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pavydė́k, pavydė́ki",
 					"secondPlural": "pavydė́kite, pavydė́kit",
 					"firstPlural": "pavydė́kime, pavydė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pavydžiu",
+					"secondSingular": "pavydi",
+					"thirdSingular": "pavydi",
+					"firstPlural": "pavydime, pavydim",
+					"secondPlural": "pavydite, pavydit",
+					"thirdPlural": "pavydi"
+				},
+				"past": {
+					"firstSingular": "pavydėjau",
+					"secondSingular": "pavydėjai",
+					"thirdSingular": "pavydėjo",
+					"firstPlural": "pavydėjome, pavydėjom",
+					"secondPlural": "pavydėjote, pavydėjot",
+					"thirdPlural": "pavydėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pavydėdavau",
+					"secondSingular": "pavydėdavai",
+					"thirdSingular": "pavydėdavo",
+					"firstPlural": "pavydėdavome, pavydėdavom",
+					"secondPlural": "pavydėdavote, pavydėdavot",
+					"thirdPlural": "pavydėdavo"
+				},
+				"future": {
+					"firstSingular": "pavydėsiu",
+					"secondSingular": "pavydėsi",
+					"thirdSingular": "pavydės",
+					"firstPlural": "pavydėsime, pavydėsim",
+					"secondPlural": "pavydėsite, pavydėsit",
+					"thirdPlural": "pavydės"
+				},
+				"conditional": {
+					"firstSingular": "pavydėčiau",
+					"secondSingular": "pavydėtum, pavydėtumei",
+					"thirdSingular": "pavydėtų",
+					"firstPlural": "pavydėtumėme, pavydėtumėm, pavydėtume",
+					"secondPlural": "pavydėtumėte, pavydėtumėt",
+					"thirdPlural": "pavydėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pavydėk, pavydėki",
+					"secondPlural": "pavydėkite, pavydėkit",
+					"firstPlural": "pavydėkime, pavydėkim"
 				}
 			}
 		}

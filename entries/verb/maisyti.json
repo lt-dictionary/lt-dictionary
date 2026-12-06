@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "maišýti",
 	"plain": "maišyti",
+	"stressedForms": [
+		"maišýti"
+	],
+	"plainForms": [
+		"maišyti",
+		"maišau",
+		"maišiau",
+		"maišydavau",
+		"maišysiu",
+		"maišyčiau",
+		"maišai",
+		"maišei",
+		"maišydavai",
+		"maišysi",
+		"maišytum",
+		"maišytumei",
+		"maišo",
+		"maišė",
+		"maišydavo",
+		"maišys",
+		"maišytų",
+		"maišome",
+		"maišom",
+		"maišėme",
+		"maišėm",
+		"maišydavome",
+		"maišydavom",
+		"maišysime",
+		"maišysim",
+		"maišytumėme",
+		"maišytumėm",
+		"maišytume",
+		"maišote",
+		"maišot",
+		"maišėte",
+		"maišėt",
+		"maišydavote",
+		"maišydavot",
+		"maišysite",
+		"maišysit",
+		"maišytumėte",
+		"maišytumėt",
+		"maišyk",
+		"maišyki",
+		"maišykime",
+		"maišykim",
+		"maišykite",
+		"maišykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "maišýk, maišýki",
 					"secondPlural": "maišýkite, maišýkit",
 					"firstPlural": "maišýkime, maišýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "maišau",
+					"secondSingular": "maišai",
+					"thirdSingular": "maišo",
+					"firstPlural": "maišome, maišom",
+					"secondPlural": "maišote, maišot",
+					"thirdPlural": "maišo"
+				},
+				"past": {
+					"firstSingular": "maišiau",
+					"secondSingular": "maišei",
+					"thirdSingular": "maišė",
+					"firstPlural": "maišėme, maišėm",
+					"secondPlural": "maišėte, maišėt",
+					"thirdPlural": "maišė"
+				},
+				"pastFrequent": {
+					"firstSingular": "maišydavau",
+					"secondSingular": "maišydavai",
+					"thirdSingular": "maišydavo",
+					"firstPlural": "maišydavome, maišydavom",
+					"secondPlural": "maišydavote, maišydavot",
+					"thirdPlural": "maišydavo"
+				},
+				"future": {
+					"firstSingular": "maišysiu",
+					"secondSingular": "maišysi",
+					"thirdSingular": "maišys",
+					"firstPlural": "maišysime, maišysim",
+					"secondPlural": "maišysite, maišysit",
+					"thirdPlural": "maišys"
+				},
+				"conditional": {
+					"firstSingular": "maišyčiau",
+					"secondSingular": "maišytum, maišytumei",
+					"thirdSingular": "maišytų",
+					"firstPlural": "maišytumėme, maišytumėm, maišytume",
+					"secondPlural": "maišytumėte, maišytumėt",
+					"thirdPlural": "maišytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "maišyk, maišyki",
+					"secondPlural": "maišykite, maišykit",
+					"firstPlural": "maišykime, maišykim"
 				}
 			}
 		}

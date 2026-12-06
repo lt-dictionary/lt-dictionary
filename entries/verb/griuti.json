@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "griū́ti",
 	"plain": "griūti",
+	"stressedForms": [
+		"griū́ti"
+	],
+	"plainForms": [
+		"griūti",
+		"griūvu",
+		"griuvau",
+		"griūdavau",
+		"griūsiu",
+		"griūčiau",
+		"griūvi",
+		"griuvai",
+		"griūdavai",
+		"griūsi",
+		"griūtum",
+		"griūtumei",
+		"griūva",
+		"griuvo",
+		"griūdavo",
+		"griūs",
+		"griūtų",
+		"griūvame",
+		"griūvam",
+		"griuvome",
+		"griuvom",
+		"griūdavome",
+		"griūdavom",
+		"griūsime",
+		"griūsim",
+		"griūtumėme",
+		"griūtumėm",
+		"griūtume",
+		"griūvate",
+		"griūvat",
+		"griuvote",
+		"griuvot",
+		"griūdavote",
+		"griūdavot",
+		"griūsite",
+		"griūsit",
+		"griūtumėte",
+		"griūtumėt",
+		"griūk",
+		"griūki",
+		"griūkime",
+		"griūkim",
+		"griūkite",
+		"griūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "griū́k, griū́ki",
 					"secondPlural": "griū́kite, griū́kit",
 					"firstPlural": "griū́kime, griū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "griūvu",
+					"secondSingular": "griūvi",
+					"thirdSingular": "griūva",
+					"firstPlural": "griūvame, griūvam",
+					"secondPlural": "griūvate, griūvat",
+					"thirdPlural": "griūva"
+				},
+				"past": {
+					"firstSingular": "griuvau",
+					"secondSingular": "griuvai",
+					"thirdSingular": "griuvo",
+					"firstPlural": "griuvome, griuvom",
+					"secondPlural": "griuvote, griuvot",
+					"thirdPlural": "griuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "griūdavau",
+					"secondSingular": "griūdavai",
+					"thirdSingular": "griūdavo",
+					"firstPlural": "griūdavome, griūdavom",
+					"secondPlural": "griūdavote, griūdavot",
+					"thirdPlural": "griūdavo"
+				},
+				"future": {
+					"firstSingular": "griūsiu",
+					"secondSingular": "griūsi",
+					"thirdSingular": "griūs",
+					"firstPlural": "griūsime, griūsim",
+					"secondPlural": "griūsite, griūsit",
+					"thirdPlural": "griūs"
+				},
+				"conditional": {
+					"firstSingular": "griūčiau",
+					"secondSingular": "griūtum, griūtumei",
+					"thirdSingular": "griūtų",
+					"firstPlural": "griūtumėme, griūtumėm, griūtume",
+					"secondPlural": "griūtumėte, griūtumėt",
+					"thirdPlural": "griūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "griūk, griūki",
+					"secondPlural": "griūkite, griūkit",
+					"firstPlural": "griūkime, griūkim"
 				}
 			}
 		}

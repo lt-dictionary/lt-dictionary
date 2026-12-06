@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skaičiúoti",
 	"plain": "skaičiuoti",
+	"stressedForms": [
+		"skaičiúoti"
+	],
+	"plainForms": [
+		"skaičiuoti",
+		"skaičiuoju",
+		"skaičiavau",
+		"skaičiuodavau",
+		"skaičiuosiu",
+		"skaičiuočiau",
+		"skaičiuoji",
+		"skaičiavai",
+		"skaičiuodavai",
+		"skaičiuosi",
+		"skaičiuotum",
+		"skaičiuotumei",
+		"skaičiuoja",
+		"skaičiavo",
+		"skaičiuodavo",
+		"skaičiuos",
+		"skaičiuotų",
+		"skaičiuojame",
+		"skaičiuojam",
+		"skaičiavome",
+		"skaičiavom",
+		"skaičiuodavome",
+		"skaičiuodavom",
+		"skaičiuosime",
+		"skaičiuosim",
+		"skaičiuotumėme",
+		"skaičiuotumėm",
+		"skaičiuotume",
+		"skaičiuojate",
+		"skaičiuojat",
+		"skaičiavote",
+		"skaičiavot",
+		"skaičiuodavote",
+		"skaičiuodavot",
+		"skaičiuosite",
+		"skaičiuosit",
+		"skaičiuotumėte",
+		"skaičiuotumėt",
+		"skaičiuok",
+		"skaičiuoki",
+		"skaičiuokime",
+		"skaičiuokim",
+		"skaičiuokite",
+		"skaičiuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skaičiúok, skaičiúoki",
 					"secondPlural": "skaičiúokite, skaičiúokit",
 					"firstPlural": "skaičiúokime, skaičiúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skaičiuoju",
+					"secondSingular": "skaičiuoji",
+					"thirdSingular": "skaičiuoja",
+					"firstPlural": "skaičiuojame, skaičiuojam",
+					"secondPlural": "skaičiuojate, skaičiuojat",
+					"thirdPlural": "skaičiuoja"
+				},
+				"past": {
+					"firstSingular": "skaičiavau",
+					"secondSingular": "skaičiavai",
+					"thirdSingular": "skaičiavo",
+					"firstPlural": "skaičiavome, skaičiavom",
+					"secondPlural": "skaičiavote, skaičiavot",
+					"thirdPlural": "skaičiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skaičiuodavau",
+					"secondSingular": "skaičiuodavai",
+					"thirdSingular": "skaičiuodavo",
+					"firstPlural": "skaičiuodavome, skaičiuodavom",
+					"secondPlural": "skaičiuodavote, skaičiuodavot",
+					"thirdPlural": "skaičiuodavo"
+				},
+				"future": {
+					"firstSingular": "skaičiuosiu",
+					"secondSingular": "skaičiuosi",
+					"thirdSingular": "skaičiuos",
+					"firstPlural": "skaičiuosime, skaičiuosim",
+					"secondPlural": "skaičiuosite, skaičiuosit",
+					"thirdPlural": "skaičiuos"
+				},
+				"conditional": {
+					"firstSingular": "skaičiuočiau",
+					"secondSingular": "skaičiuotum, skaičiuotumei",
+					"thirdSingular": "skaičiuotų",
+					"firstPlural": "skaičiuotumėme, skaičiuotumėm, skaičiuotume",
+					"secondPlural": "skaičiuotumėte, skaičiuotumėt",
+					"thirdPlural": "skaičiuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skaičiuok, skaičiuoki",
+					"secondPlural": "skaičiuokite, skaičiuokit",
+					"firstPlural": "skaičiuokime, skaičiuokim"
 				}
 			}
 		}

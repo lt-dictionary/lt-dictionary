@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pràktika",
 	"plain": "praktika",
+	"stressedForms": [
+		"pràktika"
+	],
+	"plainForms": [
+		"praktika",
+		"praktikos",
+		"praktikų",
+		"praktikai",
+		"praktikoms",
+		"praktiką",
+		"praktikas",
+		"praktikomis",
+		"praktikoje",
+		"praktikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pràktikomis",
 					"locative": "pràktikose",
 					"vocative": "pràktikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "praktika",
+					"genitive": "praktikos",
+					"dative": "praktikai",
+					"accusative": "praktiką",
+					"instrumental": "praktika",
+					"locative": "praktikoje",
+					"vocative": "praktika"
+				},
+				"plural": {
+					"nominative": "praktikos",
+					"genitive": "praktikų",
+					"dative": "praktikoms",
+					"accusative": "praktikas",
+					"instrumental": "praktikomis",
+					"locative": "praktikose",
+					"vocative": "praktikos"
 				}
 			}
 		}

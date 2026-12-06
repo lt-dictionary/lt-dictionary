@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "slapývardis",
 	"plain": "slapyvardis",
+	"stressedForms": [
+		"slapývardis"
+	],
+	"plainForms": [
+		"slapyvardis",
+		"slapyvardžiai",
+		"slapyvardžio",
+		"slapyvardžių",
+		"slapyvardžiui",
+		"slapyvardžiams",
+		"slapyvardį",
+		"slapyvardžius",
+		"slapyvardžiu",
+		"slapyvardžiais",
+		"slapyvardyje",
+		"slapyvardžiuose",
+		"slapyvardi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "slapývardžiais",
 					"locative": "slapývardžiuose",
 					"vocative": "slapývardžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "slapyvardis",
+					"genitive": "slapyvardžio",
+					"dative": "slapyvardžiui",
+					"accusative": "slapyvardį",
+					"instrumental": "slapyvardžiu",
+					"locative": "slapyvardyje",
+					"vocative": "slapyvardi"
+				},
+				"plural": {
+					"nominative": "slapyvardžiai",
+					"genitive": "slapyvardžių",
+					"dative": "slapyvardžiams",
+					"accusative": "slapyvardžius",
+					"instrumental": "slapyvardžiais",
+					"locative": "slapyvardžiuose",
+					"vocative": "slapyvardžiai"
 				}
 			}
 		}

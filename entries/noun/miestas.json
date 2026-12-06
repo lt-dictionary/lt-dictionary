@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "miẽstas",
 	"plain": "miestas",
+	"stressedForms": [
+		"miẽstas"
+	],
+	"plainForms": [
+		"miestas",
+		"miestai",
+		"miesto",
+		"miestų",
+		"miestui",
+		"miestams",
+		"miestą",
+		"miestus",
+		"miestu",
+		"miestais",
+		"mieste",
+		"miestuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "miẽstais",
 					"locative": "miẽstuose",
 					"vocative": "miẽstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "miestas",
+					"genitive": "miesto",
+					"dative": "miestui",
+					"accusative": "miestą",
+					"instrumental": "miestu",
+					"locative": "mieste",
+					"vocative": "mieste"
+				},
+				"plural": {
+					"nominative": "miestai",
+					"genitive": "miestų",
+					"dative": "miestams",
+					"accusative": "miestus",
+					"instrumental": "miestais",
+					"locative": "miestuose",
+					"vocative": "miestai"
 				}
 			}
 		}

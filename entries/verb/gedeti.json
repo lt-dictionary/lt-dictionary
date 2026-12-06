@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "gedė́ti",
 	"plain": "gedėti",
+	"stressedForms": [
+		"gedė́ti"
+	],
+	"plainForms": [
+		"gedėti",
+		"gedžiu",
+		"gedėjau",
+		"gedėdavau",
+		"gedėsiu",
+		"gedėčiau",
+		"gedi",
+		"gedėjai",
+		"gedėdavai",
+		"gedėsi",
+		"gedėtum",
+		"gedėtumei",
+		"gedėjo",
+		"gedėdavo",
+		"gedės",
+		"gedėtų",
+		"gedime",
+		"gedim",
+		"gedėjome",
+		"gedėjom",
+		"gedėdavome",
+		"gedėdavom",
+		"gedėsime",
+		"gedėsim",
+		"gedėtumėme",
+		"gedėtumėm",
+		"gedėtume",
+		"gedite",
+		"gedit",
+		"gedėjote",
+		"gedėjot",
+		"gedėdavote",
+		"gedėdavot",
+		"gedėsite",
+		"gedėsit",
+		"gedėtumėte",
+		"gedėtumėt",
+		"gedėk",
+		"gedėki",
+		"gedėkime",
+		"gedėkim",
+		"gedėkite",
+		"gedėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "gedė́k, gedė́ki",
 					"secondPlural": "gedė́kite, gedė́kit",
 					"firstPlural": "gedė́kime, gedė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gedžiu",
+					"secondSingular": "gedi",
+					"thirdSingular": "gedi",
+					"firstPlural": "gedime, gedim",
+					"secondPlural": "gedite, gedit",
+					"thirdPlural": "gedi"
+				},
+				"past": {
+					"firstSingular": "gedėjau",
+					"secondSingular": "gedėjai",
+					"thirdSingular": "gedėjo",
+					"firstPlural": "gedėjome, gedėjom",
+					"secondPlural": "gedėjote, gedėjot",
+					"thirdPlural": "gedėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gedėdavau",
+					"secondSingular": "gedėdavai",
+					"thirdSingular": "gedėdavo",
+					"firstPlural": "gedėdavome, gedėdavom",
+					"secondPlural": "gedėdavote, gedėdavot",
+					"thirdPlural": "gedėdavo"
+				},
+				"future": {
+					"firstSingular": "gedėsiu",
+					"secondSingular": "gedėsi",
+					"thirdSingular": "gedės",
+					"firstPlural": "gedėsime, gedėsim",
+					"secondPlural": "gedėsite, gedėsit",
+					"thirdPlural": "gedės"
+				},
+				"conditional": {
+					"firstSingular": "gedėčiau",
+					"secondSingular": "gedėtum, gedėtumei",
+					"thirdSingular": "gedėtų",
+					"firstPlural": "gedėtumėme, gedėtumėm, gedėtume",
+					"secondPlural": "gedėtumėte, gedėtumėt",
+					"thirdPlural": "gedėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gedėk, gedėki",
+					"secondPlural": "gedėkite, gedėkit",
+					"firstPlural": "gedėkime, gedėkim"
 				}
 			}
 		}

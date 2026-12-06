@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "paštètas",
 	"plain": "paštetas",
+	"stressedForms": [
+		"paštètas"
+	],
+	"plainForms": [
+		"paštetas",
+		"paštetai",
+		"pašteto",
+		"paštetų",
+		"paštetui",
+		"paštetams",
+		"paštetą",
+		"paštetus",
+		"paštetu",
+		"paštetais",
+		"paštete",
+		"paštetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "paštètais",
 					"locative": "paštètuose",
 					"vocative": "paštètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paštetas",
+					"genitive": "pašteto",
+					"dative": "paštetui",
+					"accusative": "paštetą",
+					"instrumental": "paštetu",
+					"locative": "paštete",
+					"vocative": "paštete"
+				},
+				"plural": {
+					"nominative": "paštetai",
+					"genitive": "paštetų",
+					"dative": "paštetams",
+					"accusative": "paštetus",
+					"instrumental": "paštetais",
+					"locative": "paštetuose",
+					"vocative": "paštetai"
 				}
 			}
 		}

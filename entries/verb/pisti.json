@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pìsti",
 	"plain": "pisti",
+	"stressedForms": [
+		"pìsti"
+	],
+	"plainForms": [
+		"pisti",
+		"pisu",
+		"pisau",
+		"pisdavau",
+		"pisiu",
+		"pisčiau",
+		"pisi",
+		"pisai",
+		"pisdavai",
+		"pistum",
+		"pistumei",
+		"pisa",
+		"piso",
+		"pisdavo",
+		"pis",
+		"pistų",
+		"pisame",
+		"pisam",
+		"pisome",
+		"pisom",
+		"pisdavome",
+		"pisdavom",
+		"pisime",
+		"pisim",
+		"pistumėme",
+		"pistumėm",
+		"pistume",
+		"pisate",
+		"pisat",
+		"pisote",
+		"pisot",
+		"pisdavote",
+		"pisdavot",
+		"pisite",
+		"pisit",
+		"pistumėte",
+		"pistumėt",
+		"pisk",
+		"piski",
+		"piskime",
+		"piskim",
+		"piskite",
+		"piskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pìsk, pìski",
 					"secondPlural": "pìskite, pìskit",
 					"firstPlural": "pìskime, pìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pisu",
+					"secondSingular": "pisi",
+					"thirdSingular": "pisa",
+					"firstPlural": "pisame, pisam",
+					"secondPlural": "pisate, pisat",
+					"thirdPlural": "pisa"
+				},
+				"past": {
+					"firstSingular": "pisau",
+					"secondSingular": "pisai",
+					"thirdSingular": "piso",
+					"firstPlural": "pisome, pisom",
+					"secondPlural": "pisote, pisot",
+					"thirdPlural": "piso"
+				},
+				"pastFrequent": {
+					"firstSingular": "pisdavau",
+					"secondSingular": "pisdavai",
+					"thirdSingular": "pisdavo",
+					"firstPlural": "pisdavome, pisdavom",
+					"secondPlural": "pisdavote, pisdavot",
+					"thirdPlural": "pisdavo"
+				},
+				"future": {
+					"firstSingular": "pisiu",
+					"secondSingular": "pisi",
+					"thirdSingular": "pis",
+					"firstPlural": "pisime, pisim",
+					"secondPlural": "pisite, pisit",
+					"thirdPlural": "pis"
+				},
+				"conditional": {
+					"firstSingular": "pisčiau",
+					"secondSingular": "pistum, pistumei",
+					"thirdSingular": "pistų",
+					"firstPlural": "pistumėme, pistumėm, pistume",
+					"secondPlural": "pistumėte, pistumėt",
+					"thirdPlural": "pistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pisk, piski",
+					"secondPlural": "piskite, piskit",
+					"firstPlural": "piskime, piskim"
 				}
 			}
 		}

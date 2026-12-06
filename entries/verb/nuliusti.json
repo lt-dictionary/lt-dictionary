@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "nuliū̃sti",
 	"plain": "nuliūsti",
+	"stressedForms": [
+		"nuliū̃sti"
+	],
+	"plainForms": [
+		"nuliūsti",
+		"nuliūstu",
+		"nuliūdau",
+		"nuliūsdavau",
+		"nuliūsiu",
+		"nuliūsčiau",
+		"nuliūdai",
+		"nuliūsdavai",
+		"nuliūsi",
+		"nuliūstum",
+		"nuliūstumei",
+		"nuliūsta",
+		"nuliūdo",
+		"nuliūsdavo",
+		"nuliūs",
+		"nuliūstų",
+		"nuliūstame",
+		"nuliūstam",
+		"nuliūdome",
+		"nuliūdom",
+		"nuliūsdavome",
+		"nuliūsdavom",
+		"nuliūsime",
+		"nuliūsim",
+		"nuliūstumėme",
+		"nuliūstumėm",
+		"nuliūstume",
+		"nuliūstate",
+		"nuliūstat",
+		"nuliūdote",
+		"nuliūdot",
+		"nuliūsdavote",
+		"nuliūsdavot",
+		"nuliūsite",
+		"nuliūsit",
+		"nuliūstumėte",
+		"nuliūstumėt",
+		"nuliūsk",
+		"nuliūski",
+		"nuliūskime",
+		"nuliūskim",
+		"nuliūskite",
+		"nuliūskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "nuliū̃sk, nuliū̃ski",
 					"secondPlural": "nuliū̃skite, nuliū̃skit",
 					"firstPlural": "nuliū̃skime, nuliū̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuliūstu",
+					"secondSingular": "nuliūsti",
+					"thirdSingular": "nuliūsta",
+					"firstPlural": "nuliūstame, nuliūstam",
+					"secondPlural": "nuliūstate, nuliūstat",
+					"thirdPlural": "nuliūsta"
+				},
+				"past": {
+					"firstSingular": "nuliūdau",
+					"secondSingular": "nuliūdai",
+					"thirdSingular": "nuliūdo",
+					"firstPlural": "nuliūdome, nuliūdom",
+					"secondPlural": "nuliūdote, nuliūdot",
+					"thirdPlural": "nuliūdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuliūsdavau",
+					"secondSingular": "nuliūsdavai",
+					"thirdSingular": "nuliūsdavo",
+					"firstPlural": "nuliūsdavome, nuliūsdavom",
+					"secondPlural": "nuliūsdavote, nuliūsdavot",
+					"thirdPlural": "nuliūsdavo"
+				},
+				"future": {
+					"firstSingular": "nuliūsiu",
+					"secondSingular": "nuliūsi",
+					"thirdSingular": "nuliūs",
+					"firstPlural": "nuliūsime, nuliūsim",
+					"secondPlural": "nuliūsite, nuliūsit",
+					"thirdPlural": "nuliūs"
+				},
+				"conditional": {
+					"firstSingular": "nuliūsčiau",
+					"secondSingular": "nuliūstum, nuliūstumei",
+					"thirdSingular": "nuliūstų",
+					"firstPlural": "nuliūstumėme, nuliūstumėm, nuliūstume",
+					"secondPlural": "nuliūstumėte, nuliūstumėt",
+					"thirdPlural": "nuliūstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuliūsk, nuliūski",
+					"secondPlural": "nuliūskite, nuliūskit",
+					"firstPlural": "nuliūskime, nuliūskim"
 				}
 			}
 		}

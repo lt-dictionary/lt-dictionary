@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Šveicãrija",
 	"plain": "Šveicarija",
+	"stressedForms": [
+		"Šveicãrija"
+	],
+	"plainForms": [
+		"Šveicarija",
+		"Šveicarijos",
+		"Šveicarijų",
+		"Šveicarijai",
+		"Šveicarijoms",
+		"Šveicariją",
+		"Šveicarijas",
+		"Šveicarijomis",
+		"Šveicarijoje",
+		"Šveicarijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Šveicãrijomis",
 					"locative": "Šveicãrijose",
 					"vocative": "Šveicãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Šveicarija",
+					"genitive": "Šveicarijos",
+					"dative": "Šveicarijai",
+					"accusative": "Šveicariją",
+					"instrumental": "Šveicarija",
+					"locative": "Šveicarijoje",
+					"vocative": "Šveicarija"
+				},
+				"plural": {
+					"nominative": "Šveicarijos",
+					"genitive": "Šveicarijų",
+					"dative": "Šveicarijoms",
+					"accusative": "Šveicarijas",
+					"instrumental": "Šveicarijomis",
+					"locative": "Šveicarijose",
+					"vocative": "Šveicarijos"
 				}
 			}
 		}

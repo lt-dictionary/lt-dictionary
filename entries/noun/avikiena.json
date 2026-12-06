@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "avikíena",
 	"plain": "avikiena",
+	"stressedForms": [
+		"avikíena"
+	],
+	"plainForms": [
+		"avikiena",
+		"avikienos",
+		"avikienų",
+		"avikienai",
+		"avikienoms",
+		"avikieną",
+		"avikienas",
+		"avikienomis",
+		"avikienoje",
+		"avikienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "avikíenomis",
 					"locative": "avikíenose",
 					"vocative": "avikíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avikiena",
+					"genitive": "avikienos",
+					"dative": "avikienai",
+					"accusative": "avikieną",
+					"instrumental": "avikiena",
+					"locative": "avikienoje",
+					"vocative": "avikiena"
+				},
+				"plural": {
+					"nominative": "avikienos",
+					"genitive": "avikienų",
+					"dative": "avikienoms",
+					"accusative": "avikienas",
+					"instrumental": "avikienomis",
+					"locative": "avikienose",
+					"vocative": "avikienos"
 				}
 			}
 		}

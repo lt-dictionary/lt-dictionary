@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "braškýnas",
 	"plain": "braškynas",
+	"stressedForms": [
+		"braškýnas"
+	],
+	"plainForms": [
+		"braškynas",
+		"braškynai",
+		"braškyno",
+		"braškynų",
+		"braškynui",
+		"braškynams",
+		"braškyną",
+		"braškynus",
+		"braškynu",
+		"braškynais",
+		"braškyne",
+		"braškynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "braškýnais",
 					"locative": "braškýnuose",
 					"vocative": "braškýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "braškynas",
+					"genitive": "braškyno",
+					"dative": "braškynui",
+					"accusative": "braškyną",
+					"instrumental": "braškynu",
+					"locative": "braškyne",
+					"vocative": "braškyne"
+				},
+				"plural": {
+					"nominative": "braškynai",
+					"genitive": "braškynų",
+					"dative": "braškynams",
+					"accusative": "braškynus",
+					"instrumental": "braškynais",
+					"locative": "braškynuose",
+					"vocative": "braškynai"
 				}
 			}
 		}

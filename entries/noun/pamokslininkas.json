@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pamõkslininkas",
 	"plain": "pamokslininkas",
+	"stressedForms": [
+		"pamõkslininkas"
+	],
+	"plainForms": [
+		"pamokslininkas",
+		"pamokslininkai",
+		"pamokslininko",
+		"pamokslininkų",
+		"pamokslininkui",
+		"pamokslininkams",
+		"pamokslininką",
+		"pamokslininkus",
+		"pamokslininku",
+		"pamokslininkais",
+		"pamokslininke",
+		"pamokslininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pamõkslininkais",
 					"locative": "pamõkslininkuose",
 					"vocative": "pamõkslininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pamokslininkas",
+					"genitive": "pamokslininko",
+					"dative": "pamokslininkui",
+					"accusative": "pamokslininką",
+					"instrumental": "pamokslininku",
+					"locative": "pamokslininke",
+					"vocative": "pamokslininke"
+				},
+				"plural": {
+					"nominative": "pamokslininkai",
+					"genitive": "pamokslininkų",
+					"dative": "pamokslininkams",
+					"accusative": "pamokslininkus",
+					"instrumental": "pamokslininkais",
+					"locative": "pamokslininkuose",
+					"vocative": "pamokslininkai"
 				}
 			}
 		}

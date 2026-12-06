@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "ãpylinkė",
 	"plain": "apylinkė",
+	"stressedForms": [
+		"ãpylinkė"
+	],
+	"plainForms": [
+		"apylinkė",
+		"apylinkės",
+		"apylinkių",
+		"apylinkei",
+		"apylinkėms",
+		"apylinkę",
+		"apylinkes",
+		"apylinke",
+		"apylinkėmis",
+		"apylinkėje",
+		"apylinkėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "ãpylinkėmis",
 					"locative": "ãpylinkėse",
 					"vocative": "ãpylinkės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apylinkė",
+					"genitive": "apylinkės",
+					"dative": "apylinkei",
+					"accusative": "apylinkę",
+					"instrumental": "apylinke",
+					"locative": "apylinkėje",
+					"vocative": "apylinke"
+				},
+				"plural": {
+					"nominative": "apylinkės",
+					"genitive": "apylinkių",
+					"dative": "apylinkėms",
+					"accusative": "apylinkes",
+					"instrumental": "apylinkėmis",
+					"locative": "apylinkėse",
+					"vocative": "apylinkės"
 				}
 			}
 		}

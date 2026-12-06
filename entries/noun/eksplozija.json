@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "eksplòzija",
 	"plain": "eksplozija",
+	"stressedForms": [
+		"eksplòzija"
+	],
+	"plainForms": [
+		"eksplozija",
+		"eksplozijos",
+		"eksplozijų",
+		"eksplozijai",
+		"eksplozijoms",
+		"eksploziją",
+		"eksplozijas",
+		"eksplozijomis",
+		"eksplozijoje",
+		"eksplozijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "eksplòzijomis",
 					"locative": "eksplòzijose",
 					"vocative": "eksplòzijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "eksplozija",
+					"genitive": "eksplozijos",
+					"dative": "eksplozijai",
+					"accusative": "eksploziją",
+					"instrumental": "eksplozija",
+					"locative": "eksplozijoje",
+					"vocative": "eksplozija"
+				},
+				"plural": {
+					"nominative": "eksplozijos",
+					"genitive": "eksplozijų",
+					"dative": "eksplozijoms",
+					"accusative": "eksplozijas",
+					"instrumental": "eksplozijomis",
+					"locative": "eksplozijose",
+					"vocative": "eksplozijos"
 				}
 			}
 		}

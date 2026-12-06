@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tvarkà",
 	"plain": "tvarka",
+	"stressedForms": [
+		"tvarkà"
+	],
+	"plainForms": [
+		"tvarka",
+		"tvarkos",
+		"tvarkų",
+		"tvarkai",
+		"tvarkoms",
+		"tvarką",
+		"tvarkas",
+		"tvarkomis",
+		"tvarkoje",
+		"tvarkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tvar̃komis",
 					"locative": "tvar̃kose",
 					"vocative": "tvar̃kos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tvarka",
+					"genitive": "tvarkos",
+					"dative": "tvarkai",
+					"accusative": "tvarką",
+					"instrumental": "tvarka",
+					"locative": "tvarkoje",
+					"vocative": "tvarka"
+				},
+				"plural": {
+					"nominative": "tvarkos",
+					"genitive": "tvarkų",
+					"dative": "tvarkoms",
+					"accusative": "tvarkas",
+					"instrumental": "tvarkomis",
+					"locative": "tvarkose",
+					"vocative": "tvarkos"
 				}
 			}
 		}

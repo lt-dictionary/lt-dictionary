@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kója",
 	"plain": "koja",
+	"stressedForms": [
+		"kója"
+	],
+	"plainForms": [
+		"koja",
+		"kojos",
+		"kojų",
+		"kojai",
+		"kojoms",
+		"koją",
+		"kojas",
+		"kojomis",
+		"kojoje",
+		"kojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kójomis",
 					"locative": "kójose",
 					"vocative": "kójos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "koja",
+					"genitive": "kojos",
+					"dative": "kojai",
+					"accusative": "koją",
+					"instrumental": "koja",
+					"locative": "kojoje",
+					"vocative": "koja"
+				},
+				"plural": {
+					"nominative": "kojos",
+					"genitive": "kojų",
+					"dative": "kojoms",
+					"accusative": "kojas",
+					"instrumental": "kojomis",
+					"locative": "kojose",
+					"vocative": "kojos"
 				}
 			}
 		}

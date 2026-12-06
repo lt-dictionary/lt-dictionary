@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "egzistúoti",
 	"plain": "egzistuoti",
+	"stressedForms": [
+		"egzistúoti"
+	],
+	"plainForms": [
+		"egzistuoti",
+		"egzistuoju",
+		"egzistavau",
+		"egzistuodavau",
+		"egzistuosiu",
+		"egzistuočiau",
+		"egzistuoji",
+		"egzistavai",
+		"egzistuodavai",
+		"egzistuosi",
+		"egzistuotum",
+		"egzistuotumei",
+		"egzistuoja",
+		"egzistavo",
+		"egzistuodavo",
+		"egzistuos",
+		"egzistuotų",
+		"egzistuojame",
+		"egzistuojam",
+		"egzistavome",
+		"egzistavom",
+		"egzistuodavome",
+		"egzistuodavom",
+		"egzistuosime",
+		"egzistuosim",
+		"egzistuotumėme",
+		"egzistuotumėm",
+		"egzistuotume",
+		"egzistuojate",
+		"egzistuojat",
+		"egzistavote",
+		"egzistavot",
+		"egzistuodavote",
+		"egzistuodavot",
+		"egzistuosite",
+		"egzistuosit",
+		"egzistuotumėte",
+		"egzistuotumėt",
+		"egzistuok",
+		"egzistuoki",
+		"egzistuokime",
+		"egzistuokim",
+		"egzistuokite",
+		"egzistuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "egzistúok, egzistúoki",
 					"secondPlural": "egzistúokite, egzistúokit",
 					"firstPlural": "egzistúokime, egzistúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "egzistuoju",
+					"secondSingular": "egzistuoji",
+					"thirdSingular": "egzistuoja",
+					"firstPlural": "egzistuojame, egzistuojam",
+					"secondPlural": "egzistuojate, egzistuojat",
+					"thirdPlural": "egzistuoja"
+				},
+				"past": {
+					"firstSingular": "egzistavau",
+					"secondSingular": "egzistavai",
+					"thirdSingular": "egzistavo",
+					"firstPlural": "egzistavome, egzistavom",
+					"secondPlural": "egzistavote, egzistavot",
+					"thirdPlural": "egzistavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "egzistuodavau",
+					"secondSingular": "egzistuodavai",
+					"thirdSingular": "egzistuodavo",
+					"firstPlural": "egzistuodavome, egzistuodavom",
+					"secondPlural": "egzistuodavote, egzistuodavot",
+					"thirdPlural": "egzistuodavo"
+				},
+				"future": {
+					"firstSingular": "egzistuosiu",
+					"secondSingular": "egzistuosi",
+					"thirdSingular": "egzistuos",
+					"firstPlural": "egzistuosime, egzistuosim",
+					"secondPlural": "egzistuosite, egzistuosit",
+					"thirdPlural": "egzistuos"
+				},
+				"conditional": {
+					"firstSingular": "egzistuočiau",
+					"secondSingular": "egzistuotum, egzistuotumei",
+					"thirdSingular": "egzistuotų",
+					"firstPlural": "egzistuotumėme, egzistuotumėm, egzistuotume",
+					"secondPlural": "egzistuotumėte, egzistuotumėt",
+					"thirdPlural": "egzistuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "egzistuok, egzistuoki",
+					"secondPlural": "egzistuokite, egzistuokit",
+					"firstPlural": "egzistuokime, egzistuokim"
 				}
 			}
 		}

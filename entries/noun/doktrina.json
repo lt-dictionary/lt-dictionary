@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "doktrinà",
 	"plain": "doktrina",
+	"stressedForms": [
+		"doktrinà"
+	],
+	"plainForms": [
+		"doktrina",
+		"doktrinos",
+		"doktrinų",
+		"doktrinai",
+		"doktrinoms",
+		"doktriną",
+		"doktrinas",
+		"doktrinomis",
+		"doktrinoje",
+		"doktrinose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "doktrìnomis",
 					"locative": "doktrìnose",
 					"vocative": "doktrìnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "doktrina",
+					"genitive": "doktrinos",
+					"dative": "doktrinai",
+					"accusative": "doktriną",
+					"instrumental": "doktrina",
+					"locative": "doktrinoje",
+					"vocative": "doktrina"
+				},
+				"plural": {
+					"nominative": "doktrinos",
+					"genitive": "doktrinų",
+					"dative": "doktrinoms",
+					"accusative": "doktrinas",
+					"instrumental": "doktrinomis",
+					"locative": "doktrinose",
+					"vocative": "doktrinos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "skolà",
 	"plain": "skola",
+	"stressedForms": [
+		"skolà"
+	],
+	"plainForms": [
+		"skola",
+		"skolos",
+		"skolų",
+		"skolai",
+		"skoloms",
+		"skolą",
+		"skolas",
+		"skolomis",
+		"skoloje",
+		"skolose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "skolomìs",
 					"locative": "skolosè",
 					"vocative": "skõlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skola",
+					"genitive": "skolos",
+					"dative": "skolai",
+					"accusative": "skolą",
+					"instrumental": "skola",
+					"locative": "skoloje",
+					"vocative": "skola"
+				},
+				"plural": {
+					"nominative": "skolos",
+					"genitive": "skolų",
+					"dative": "skoloms",
+					"accusative": "skolas",
+					"instrumental": "skolomis",
+					"locative": "skolose",
+					"vocative": "skolos"
 				}
 			}
 		}

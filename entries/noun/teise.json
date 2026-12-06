@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "teĩsė",
 	"plain": "teisė",
+	"stressedForms": [
+		"teĩsė"
+	],
+	"plainForms": [
+		"teisė",
+		"teisės",
+		"teisių",
+		"teisei",
+		"teisėms",
+		"teisę",
+		"teises",
+		"teise",
+		"teisėmis",
+		"teisėje",
+		"teisėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "teĩsėmis",
 					"locative": "teĩsėse",
 					"vocative": "teĩsės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teisė",
+					"genitive": "teisės",
+					"dative": "teisei",
+					"accusative": "teisę",
+					"instrumental": "teise",
+					"locative": "teisėje",
+					"vocative": "teise"
+				},
+				"plural": {
+					"nominative": "teisės",
+					"genitive": "teisių",
+					"dative": "teisėms",
+					"accusative": "teises",
+					"instrumental": "teisėmis",
+					"locative": "teisėse",
+					"vocative": "teisės"
 				}
 			}
 		}

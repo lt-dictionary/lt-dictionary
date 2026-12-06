@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stìklas",
 	"plain": "stiklas",
+	"stressedForms": [
+		"stìklas"
+	],
+	"plainForms": [
+		"stiklas",
+		"stiklai",
+		"stiklo",
+		"stiklų",
+		"stiklui",
+		"stiklams",
+		"stiklą",
+		"stiklus",
+		"stiklu",
+		"stiklais",
+		"stikle",
+		"stikluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stiklaĩs",
 					"locative": "stikluosè",
 					"vocative": "stiklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stiklas",
+					"genitive": "stiklo",
+					"dative": "stiklui",
+					"accusative": "stiklą",
+					"instrumental": "stiklu",
+					"locative": "stikle",
+					"vocative": "stikle"
+				},
+				"plural": {
+					"nominative": "stiklai",
+					"genitive": "stiklų",
+					"dative": "stiklams",
+					"accusative": "stiklus",
+					"instrumental": "stiklais",
+					"locative": "stikluose",
+					"vocative": "stiklai"
 				}
 			}
 		}

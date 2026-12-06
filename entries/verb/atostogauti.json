@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atostogáuti",
 	"plain": "atostogauti",
+	"stressedForms": [
+		"atostogáuti"
+	],
+	"plainForms": [
+		"atostogauti",
+		"atostogauju",
+		"atostogavau",
+		"atostogaudavau",
+		"atostogausiu",
+		"atostogaučiau",
+		"atostogauji",
+		"atostogavai",
+		"atostogaudavai",
+		"atostogausi",
+		"atostogautum",
+		"atostogautumei",
+		"atostogauja",
+		"atostogavo",
+		"atostogaudavo",
+		"atostogaus",
+		"atostogautų",
+		"atostogaujame",
+		"atostogaujam",
+		"atostogavome",
+		"atostogavom",
+		"atostogaudavome",
+		"atostogaudavom",
+		"atostogausime",
+		"atostogausim",
+		"atostogautumėme",
+		"atostogautumėm",
+		"atostogautume",
+		"atostogaujate",
+		"atostogaujat",
+		"atostogavote",
+		"atostogavot",
+		"atostogaudavote",
+		"atostogaudavot",
+		"atostogausite",
+		"atostogausit",
+		"atostogautumėte",
+		"atostogautumėt",
+		"atostogauk",
+		"atostogauki",
+		"atostogaukime",
+		"atostogaukim",
+		"atostogaukite",
+		"atostogaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atostogáuk, atostogáuki",
 					"secondPlural": "atostogáukite, atostogáukit",
 					"firstPlural": "atostogáukime, atostogáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atostogauju",
+					"secondSingular": "atostogauji",
+					"thirdSingular": "atostogauja",
+					"firstPlural": "atostogaujame, atostogaujam",
+					"secondPlural": "atostogaujate, atostogaujat",
+					"thirdPlural": "atostogauja"
+				},
+				"past": {
+					"firstSingular": "atostogavau",
+					"secondSingular": "atostogavai",
+					"thirdSingular": "atostogavo",
+					"firstPlural": "atostogavome, atostogavom",
+					"secondPlural": "atostogavote, atostogavot",
+					"thirdPlural": "atostogavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atostogaudavau",
+					"secondSingular": "atostogaudavai",
+					"thirdSingular": "atostogaudavo",
+					"firstPlural": "atostogaudavome, atostogaudavom",
+					"secondPlural": "atostogaudavote, atostogaudavot",
+					"thirdPlural": "atostogaudavo"
+				},
+				"future": {
+					"firstSingular": "atostogausiu",
+					"secondSingular": "atostogausi",
+					"thirdSingular": "atostogaus",
+					"firstPlural": "atostogausime, atostogausim",
+					"secondPlural": "atostogausite, atostogausit",
+					"thirdPlural": "atostogaus"
+				},
+				"conditional": {
+					"firstSingular": "atostogaučiau",
+					"secondSingular": "atostogautum, atostogautumei",
+					"thirdSingular": "atostogautų",
+					"firstPlural": "atostogautumėme, atostogautumėm, atostogautume",
+					"secondPlural": "atostogautumėte, atostogautumėt",
+					"thirdPlural": "atostogautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atostogauk, atostogauki",
+					"secondPlural": "atostogaukite, atostogaukit",
+					"firstPlural": "atostogaukime, atostogaukim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "genocìdas",
 	"plain": "genocidas",
+	"stressedForms": [
+		"genocìdas"
+	],
+	"plainForms": [
+		"genocidas",
+		"genocidai",
+		"genocido",
+		"genocidų",
+		"genocidui",
+		"genocidams",
+		"genocidą",
+		"genocidus",
+		"genocidu",
+		"genocidais",
+		"genocide",
+		"genociduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "genocìdais",
 					"locative": "genocìduose",
 					"vocative": "genocìdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "genocidas",
+					"genitive": "genocido",
+					"dative": "genocidui",
+					"accusative": "genocidą",
+					"instrumental": "genocidu",
+					"locative": "genocide",
+					"vocative": "genocide"
+				},
+				"plural": {
+					"nominative": "genocidai",
+					"genitive": "genocidų",
+					"dative": "genocidams",
+					"accusative": "genocidus",
+					"instrumental": "genocidais",
+					"locative": "genociduose",
+					"vocative": "genocidai"
 				}
 			}
 		}

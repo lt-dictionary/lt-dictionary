@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "taũras",
 	"plain": "tauras",
+	"stressedForms": [
+		"taũras"
+	],
+	"plainForms": [
+		"tauras",
+		"taurai",
+		"tauro",
+		"taurų",
+		"taurui",
+		"taurams",
+		"taurą",
+		"taurus",
+		"tauru",
+		"taurais",
+		"taure",
+		"tauruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "taũrais",
 					"locative": "taũruose",
 					"vocative": "taũrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tauras",
+					"genitive": "tauro",
+					"dative": "taurui",
+					"accusative": "taurą",
+					"instrumental": "tauru",
+					"locative": "taure",
+					"vocative": "taure"
+				},
+				"plural": {
+					"nominative": "taurai",
+					"genitive": "taurų",
+					"dative": "taurams",
+					"accusative": "taurus",
+					"instrumental": "taurais",
+					"locative": "tauruose",
+					"vocative": "taurai"
 				}
 			}
 		}

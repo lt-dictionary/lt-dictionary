@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fotogrãfas",
 	"plain": "fotografas",
+	"stressedForms": [
+		"fotogrãfas"
+	],
+	"plainForms": [
+		"fotografas",
+		"fotografai",
+		"fotografo",
+		"fotografų",
+		"fotografui",
+		"fotografams",
+		"fotografą",
+		"fotografus",
+		"fotografu",
+		"fotografais",
+		"fotografe",
+		"fotografuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fotogrãfais",
 					"locative": "fotogrãfuose",
 					"vocative": "fotogrãfai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fotografas",
+					"genitive": "fotografo",
+					"dative": "fotografui",
+					"accusative": "fotografą",
+					"instrumental": "fotografu",
+					"locative": "fotografe",
+					"vocative": "fotografe"
+				},
+				"plural": {
+					"nominative": "fotografai",
+					"genitive": "fotografų",
+					"dative": "fotografams",
+					"accusative": "fotografus",
+					"instrumental": "fotografais",
+					"locative": "fotografuose",
+					"vocative": "fotografai"
 				}
 			}
 		}

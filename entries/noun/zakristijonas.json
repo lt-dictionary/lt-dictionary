@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "zakristijõnas",
 	"plain": "zakristijonas",
+	"stressedForms": [
+		"zakristijõnas"
+	],
+	"plainForms": [
+		"zakristijonas",
+		"zakristijonai",
+		"zakristijono",
+		"zakristijonų",
+		"zakristijonui",
+		"zakristijonams",
+		"zakristijoną",
+		"zakristijonus",
+		"zakristijonu",
+		"zakristijonais",
+		"zakristijone",
+		"zakristijonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "zakristijõnais",
 					"locative": "zakristijõnuose",
 					"vocative": "zakristijõnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "zakristijonas",
+					"genitive": "zakristijono",
+					"dative": "zakristijonui",
+					"accusative": "zakristijoną",
+					"instrumental": "zakristijonu",
+					"locative": "zakristijone",
+					"vocative": "zakristijone"
+				},
+				"plural": {
+					"nominative": "zakristijonai",
+					"genitive": "zakristijonų",
+					"dative": "zakristijonams",
+					"accusative": "zakristijonus",
+					"instrumental": "zakristijonais",
+					"locative": "zakristijonuose",
+					"vocative": "zakristijonai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "saĩtas",
 	"plain": "saitas",
+	"stressedForms": [
+		"saĩtas"
+	],
+	"plainForms": [
+		"saitas",
+		"saitai",
+		"saito",
+		"saitų",
+		"saitui",
+		"saitams",
+		"saitą",
+		"saitus",
+		"saitu",
+		"saitais",
+		"saite",
+		"saituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "saĩtais",
 					"locative": "saĩtuose",
 					"vocative": "saĩtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "saitas",
+					"genitive": "saito",
+					"dative": "saitui",
+					"accusative": "saitą",
+					"instrumental": "saitu",
+					"locative": "saite",
+					"vocative": "saite"
+				},
+				"plural": {
+					"nominative": "saitai",
+					"genitive": "saitų",
+					"dative": "saitams",
+					"accusative": "saitus",
+					"instrumental": "saitais",
+					"locative": "saituose",
+					"vocative": "saitai"
 				}
 			}
 		}

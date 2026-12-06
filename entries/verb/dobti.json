@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dõbti",
 	"plain": "dobti",
+	"stressedForms": [
+		"dõbti"
+	],
+	"plainForms": [
+		"dobti",
+		"dobiu",
+		"dobiau",
+		"dobdavau",
+		"dobsiu",
+		"dobčiau",
+		"dobi",
+		"dobei",
+		"dobdavai",
+		"dobsi",
+		"dobtum",
+		"dobtumei",
+		"dobia",
+		"dobė",
+		"dobdavo",
+		"dobs",
+		"dobtų",
+		"dobiame",
+		"dobiam",
+		"dobėme",
+		"dobėm",
+		"dobdavome",
+		"dobdavom",
+		"dobsime",
+		"dobsim",
+		"dobtumėme",
+		"dobtumėm",
+		"dobtume",
+		"dobiate",
+		"dobiat",
+		"dobėte",
+		"dobėt",
+		"dobdavote",
+		"dobdavot",
+		"dobsite",
+		"dobsit",
+		"dobtumėte",
+		"dobtumėt",
+		"dobk",
+		"dobki",
+		"dobkime",
+		"dobkim",
+		"dobkite",
+		"dobkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dõbk, dõbki",
 					"secondPlural": "dõbkite, dõbkit",
 					"firstPlural": "dõbkime, dõbkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dobiu",
+					"secondSingular": "dobi",
+					"thirdSingular": "dobia",
+					"firstPlural": "dobiame, dobiam",
+					"secondPlural": "dobiate, dobiat",
+					"thirdPlural": "dobia"
+				},
+				"past": {
+					"firstSingular": "dobiau",
+					"secondSingular": "dobei",
+					"thirdSingular": "dobė",
+					"firstPlural": "dobėme, dobėm",
+					"secondPlural": "dobėte, dobėt",
+					"thirdPlural": "dobė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dobdavau",
+					"secondSingular": "dobdavai",
+					"thirdSingular": "dobdavo",
+					"firstPlural": "dobdavome, dobdavom",
+					"secondPlural": "dobdavote, dobdavot",
+					"thirdPlural": "dobdavo"
+				},
+				"future": {
+					"firstSingular": "dobsiu",
+					"secondSingular": "dobsi",
+					"thirdSingular": "dobs",
+					"firstPlural": "dobsime, dobsim",
+					"secondPlural": "dobsite, dobsit",
+					"thirdPlural": "dobs"
+				},
+				"conditional": {
+					"firstSingular": "dobčiau",
+					"secondSingular": "dobtum, dobtumei",
+					"thirdSingular": "dobtų",
+					"firstPlural": "dobtumėme, dobtumėm, dobtume",
+					"secondPlural": "dobtumėte, dobtumėt",
+					"thirdPlural": "dobtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dobk, dobki",
+					"secondPlural": "dobkite, dobkit",
+					"firstPlural": "dobkime, dobkim"
 				}
 			}
 		}

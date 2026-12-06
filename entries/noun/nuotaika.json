@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "nuõtaika",
 	"plain": "nuotaika",
+	"stressedForms": [
+		"nuõtaika"
+	],
+	"plainForms": [
+		"nuotaika",
+		"nuotaikos",
+		"nuotaikų",
+		"nuotaikai",
+		"nuotaikoms",
+		"nuotaiką",
+		"nuotaikas",
+		"nuotaikomis",
+		"nuotaikoje",
+		"nuotaikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "nuõtaikomis",
 					"locative": "nuõtaikose",
 					"vocative": "nuõtaikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nuotaika",
+					"genitive": "nuotaikos",
+					"dative": "nuotaikai",
+					"accusative": "nuotaiką",
+					"instrumental": "nuotaika",
+					"locative": "nuotaikoje",
+					"vocative": "nuotaika"
+				},
+				"plural": {
+					"nominative": "nuotaikos",
+					"genitive": "nuotaikų",
+					"dative": "nuotaikoms",
+					"accusative": "nuotaikas",
+					"instrumental": "nuotaikomis",
+					"locative": "nuotaikose",
+					"vocative": "nuotaikos"
 				}
 			}
 		}

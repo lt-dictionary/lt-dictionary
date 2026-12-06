@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tatuirúoti",
 	"plain": "tatuiruoti",
+	"stressedForms": [
+		"tatuirúoti"
+	],
+	"plainForms": [
+		"tatuiruoti",
+		"tatuiruoju",
+		"tatuiravau",
+		"tatuiruodavau",
+		"tatuiruosiu",
+		"tatuiruočiau",
+		"tatuiruoji",
+		"tatuiravai",
+		"tatuiruodavai",
+		"tatuiruosi",
+		"tatuiruotum",
+		"tatuiruotumei",
+		"tatuiruoja",
+		"tatuiravo",
+		"tatuiruodavo",
+		"tatuiruos",
+		"tatuiruotų",
+		"tatuiruojame",
+		"tatuiruojam",
+		"tatuiravome",
+		"tatuiravom",
+		"tatuiruodavome",
+		"tatuiruodavom",
+		"tatuiruosime",
+		"tatuiruosim",
+		"tatuiruotumėme",
+		"tatuiruotumėm",
+		"tatuiruotume",
+		"tatuiruojate",
+		"tatuiruojat",
+		"tatuiravote",
+		"tatuiravot",
+		"tatuiruodavote",
+		"tatuiruodavot",
+		"tatuiruosite",
+		"tatuiruosit",
+		"tatuiruotumėte",
+		"tatuiruotumėt",
+		"tatuiruok",
+		"tatuiruoki",
+		"tatuiruokime",
+		"tatuiruokim",
+		"tatuiruokite",
+		"tatuiruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tatuirúok, tatuirúoki",
 					"secondPlural": "tatuirúokite, tatuirúokit",
 					"firstPlural": "tatuirúokime, tatuirúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tatuiruoju",
+					"secondSingular": "tatuiruoji",
+					"thirdSingular": "tatuiruoja",
+					"firstPlural": "tatuiruojame, tatuiruojam",
+					"secondPlural": "tatuiruojate, tatuiruojat",
+					"thirdPlural": "tatuiruoja"
+				},
+				"past": {
+					"firstSingular": "tatuiravau",
+					"secondSingular": "tatuiravai",
+					"thirdSingular": "tatuiravo",
+					"firstPlural": "tatuiravome, tatuiravom",
+					"secondPlural": "tatuiravote, tatuiravot",
+					"thirdPlural": "tatuiravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tatuiruodavau",
+					"secondSingular": "tatuiruodavai",
+					"thirdSingular": "tatuiruodavo",
+					"firstPlural": "tatuiruodavome, tatuiruodavom",
+					"secondPlural": "tatuiruodavote, tatuiruodavot",
+					"thirdPlural": "tatuiruodavo"
+				},
+				"future": {
+					"firstSingular": "tatuiruosiu",
+					"secondSingular": "tatuiruosi",
+					"thirdSingular": "tatuiruos",
+					"firstPlural": "tatuiruosime, tatuiruosim",
+					"secondPlural": "tatuiruosite, tatuiruosit",
+					"thirdPlural": "tatuiruos"
+				},
+				"conditional": {
+					"firstSingular": "tatuiruočiau",
+					"secondSingular": "tatuiruotum, tatuiruotumei",
+					"thirdSingular": "tatuiruotų",
+					"firstPlural": "tatuiruotumėme, tatuiruotumėm, tatuiruotume",
+					"secondPlural": "tatuiruotumėte, tatuiruotumėt",
+					"thirdPlural": "tatuiruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tatuiruok, tatuiruoki",
+					"secondPlural": "tatuiruokite, tatuiruokit",
+					"firstPlural": "tatuiruokime, tatuiruokim"
 				}
 			}
 		}

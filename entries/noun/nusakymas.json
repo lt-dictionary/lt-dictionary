@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nusãkymas",
 	"plain": "nusakymas",
+	"stressedForms": [
+		"nusãkymas"
+	],
+	"plainForms": [
+		"nusakymas",
+		"nusakymai",
+		"nusakymo",
+		"nusakymų",
+		"nusakymui",
+		"nusakymams",
+		"nusakymą",
+		"nusakymus",
+		"nusakymu",
+		"nusakymais",
+		"nusakyme",
+		"nusakymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nusãkymais",
 					"locative": "nusãkymuose",
 					"vocative": "nusãkymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nusakymas",
+					"genitive": "nusakymo",
+					"dative": "nusakymui",
+					"accusative": "nusakymą",
+					"instrumental": "nusakymu",
+					"locative": "nusakyme",
+					"vocative": "nusakyme"
+				},
+				"plural": {
+					"nominative": "nusakymai",
+					"genitive": "nusakymų",
+					"dative": "nusakymams",
+					"accusative": "nusakymus",
+					"instrumental": "nusakymais",
+					"locative": "nusakymuose",
+					"vocative": "nusakymai"
 				}
 			}
 		}

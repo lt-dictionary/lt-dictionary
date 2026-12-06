@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "braškiáuti",
 	"plain": "braškiauti",
+	"stressedForms": [
+		"braškiáuti"
+	],
+	"plainForms": [
+		"braškiauti",
+		"braškiauju",
+		"braškiavau",
+		"braškiaudavau",
+		"braškiausiu",
+		"braškiaučiau",
+		"braškiauji",
+		"braškiavai",
+		"braškiaudavai",
+		"braškiausi",
+		"braškiautum",
+		"braškiautumei",
+		"braškiauja",
+		"braškiavo",
+		"braškiaudavo",
+		"braškiaus",
+		"braškiautų",
+		"braškiaujame",
+		"braškiaujam",
+		"braškiavome",
+		"braškiavom",
+		"braškiaudavome",
+		"braškiaudavom",
+		"braškiausime",
+		"braškiausim",
+		"braškiautumėme",
+		"braškiautumėm",
+		"braškiautume",
+		"braškiaujate",
+		"braškiaujat",
+		"braškiavote",
+		"braškiavot",
+		"braškiaudavote",
+		"braškiaudavot",
+		"braškiausite",
+		"braškiausit",
+		"braškiautumėte",
+		"braškiautumėt",
+		"braškiauk",
+		"braškiauki",
+		"braškiaukime",
+		"braškiaukim",
+		"braškiaukite",
+		"braškiaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "braškiáuk, braškiáuki",
 					"secondPlural": "braškiáukite, braškiáukit",
 					"firstPlural": "braškiáukime, braškiáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "braškiauju",
+					"secondSingular": "braškiauji",
+					"thirdSingular": "braškiauja",
+					"firstPlural": "braškiaujame, braškiaujam",
+					"secondPlural": "braškiaujate, braškiaujat",
+					"thirdPlural": "braškiauja"
+				},
+				"past": {
+					"firstSingular": "braškiavau",
+					"secondSingular": "braškiavai",
+					"thirdSingular": "braškiavo",
+					"firstPlural": "braškiavome, braškiavom",
+					"secondPlural": "braškiavote, braškiavot",
+					"thirdPlural": "braškiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "braškiaudavau",
+					"secondSingular": "braškiaudavai",
+					"thirdSingular": "braškiaudavo",
+					"firstPlural": "braškiaudavome, braškiaudavom",
+					"secondPlural": "braškiaudavote, braškiaudavot",
+					"thirdPlural": "braškiaudavo"
+				},
+				"future": {
+					"firstSingular": "braškiausiu",
+					"secondSingular": "braškiausi",
+					"thirdSingular": "braškiaus",
+					"firstPlural": "braškiausime, braškiausim",
+					"secondPlural": "braškiausite, braškiausit",
+					"thirdPlural": "braškiaus"
+				},
+				"conditional": {
+					"firstSingular": "braškiaučiau",
+					"secondSingular": "braškiautum, braškiautumei",
+					"thirdSingular": "braškiautų",
+					"firstPlural": "braškiautumėme, braškiautumėm, braškiautume",
+					"secondPlural": "braškiautumėte, braškiautumėt",
+					"thirdPlural": "braškiautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "braškiauk, braškiauki",
+					"secondPlural": "braškiaukite, braškiaukit",
+					"firstPlural": "braškiaukime, braškiaukim"
 				}
 			}
 		}

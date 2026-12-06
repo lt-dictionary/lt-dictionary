@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "resideñcija",
 	"plain": "residencija",
+	"stressedForms": [
+		"resideñcija"
+	],
+	"plainForms": [
+		"residencija",
+		"residencijos",
+		"residencijų",
+		"residencijai",
+		"residencijoms",
+		"residenciją",
+		"residencijas",
+		"residencijomis",
+		"residencijoje",
+		"residencijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "resideñcijomis",
 					"locative": "resideñcijose",
 					"vocative": "resideñcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "residencija",
+					"genitive": "residencijos",
+					"dative": "residencijai",
+					"accusative": "residenciją",
+					"instrumental": "residencija",
+					"locative": "residencijoje",
+					"vocative": "residencija"
+				},
+				"plural": {
+					"nominative": "residencijos",
+					"genitive": "residencijų",
+					"dative": "residencijoms",
+					"accusative": "residencijas",
+					"instrumental": "residencijomis",
+					"locative": "residencijose",
+					"vocative": "residencijos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "makarõnas",
 	"plain": "makaronas",
+	"stressedForms": [
+		"makarõnas"
+	],
+	"plainForms": [
+		"makaronas",
+		"makaronai",
+		"makarono",
+		"makaronų",
+		"makaronui",
+		"makaronams",
+		"makaroną",
+		"makaronus",
+		"makaronu",
+		"makaronais",
+		"makarone",
+		"makaronuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "makarõnais",
 					"locative": "makarõnuose",
 					"vocative": "makarõnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "makaronas",
+					"genitive": "makarono",
+					"dative": "makaronui",
+					"accusative": "makaroną",
+					"instrumental": "makaronu",
+					"locative": "makarone",
+					"vocative": "makarone"
+				},
+				"plural": {
+					"nominative": "makaronai",
+					"genitive": "makaronų",
+					"dative": "makaronams",
+					"accusative": "makaronus",
+					"instrumental": "makaronais",
+					"locative": "makaronuose",
+					"vocative": "makaronai"
 				}
 			}
 		}

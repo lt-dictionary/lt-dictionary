@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šãpas",
 	"plain": "šapas",
+	"stressedForms": [
+		"šãpas"
+	],
+	"plainForms": [
+		"šapas",
+		"šapai",
+		"šapo",
+		"šapų",
+		"šapui",
+		"šapams",
+		"šapą",
+		"šapus",
+		"šapu",
+		"šapais",
+		"šape",
+		"šapuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šapaĩs",
 					"locative": "šapuosè",
 					"vocative": "šapaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šapas",
+					"genitive": "šapo",
+					"dative": "šapui",
+					"accusative": "šapą",
+					"instrumental": "šapu",
+					"locative": "šape",
+					"vocative": "šape"
+				},
+				"plural": {
+					"nominative": "šapai",
+					"genitive": "šapų",
+					"dative": "šapams",
+					"accusative": "šapus",
+					"instrumental": "šapais",
+					"locative": "šapuose",
+					"vocative": "šapai"
 				}
 			}
 		}

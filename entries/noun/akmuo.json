@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "akmuõ",
 	"plain": "akmuo",
+	"stressedForms": [
+		"akmuõ"
+	],
+	"plainForms": [
+		"akmuo",
+		"akmenys",
+		"akmens",
+		"akmenų",
+		"akmeniui",
+		"akmenims",
+		"akmenį",
+		"akmenis",
+		"akmeniu",
+		"akmenimis",
+		"akmenyje",
+		"akmenyse",
+		"akmenie"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "akmenimìs",
 					"locative": "akmenysè",
 					"vocative": "ãkmenys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akmuo",
+					"genitive": "akmens",
+					"dative": "akmeniui",
+					"accusative": "akmenį",
+					"instrumental": "akmeniu",
+					"locative": "akmenyje",
+					"vocative": "akmenie"
+				},
+				"plural": {
+					"nominative": "akmenys",
+					"genitive": "akmenų",
+					"dative": "akmenims",
+					"accusative": "akmenis",
+					"instrumental": "akmenimis",
+					"locative": "akmenyse",
+					"vocative": "akmenys"
 				}
 			}
 		}

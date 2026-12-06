@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lankýti",
 	"plain": "lankyti",
+	"stressedForms": [
+		"lankýti"
+	],
+	"plainForms": [
+		"lankyti",
+		"lankau",
+		"lankiau",
+		"lankydavau",
+		"lankysiu",
+		"lankyčiau",
+		"lankai",
+		"lankei",
+		"lankydavai",
+		"lankysi",
+		"lankytum",
+		"lankytumei",
+		"lanko",
+		"lankė",
+		"lankydavo",
+		"lankys",
+		"lankytų",
+		"lankome",
+		"lankom",
+		"lankėme",
+		"lankėm",
+		"lankydavome",
+		"lankydavom",
+		"lankysime",
+		"lankysim",
+		"lankytumėme",
+		"lankytumėm",
+		"lankytume",
+		"lankote",
+		"lankot",
+		"lankėte",
+		"lankėt",
+		"lankydavote",
+		"lankydavot",
+		"lankysite",
+		"lankysit",
+		"lankytumėte",
+		"lankytumėt",
+		"lankyk",
+		"lankyki",
+		"lankykime",
+		"lankykim",
+		"lankykite",
+		"lankykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lankýk, lankýki",
 					"secondPlural": "lankýkite, lankýkit",
 					"firstPlural": "lankýkime, lankýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lankau",
+					"secondSingular": "lankai",
+					"thirdSingular": "lanko",
+					"firstPlural": "lankome, lankom",
+					"secondPlural": "lankote, lankot",
+					"thirdPlural": "lanko"
+				},
+				"past": {
+					"firstSingular": "lankiau",
+					"secondSingular": "lankei",
+					"thirdSingular": "lankė",
+					"firstPlural": "lankėme, lankėm",
+					"secondPlural": "lankėte, lankėt",
+					"thirdPlural": "lankė"
+				},
+				"pastFrequent": {
+					"firstSingular": "lankydavau",
+					"secondSingular": "lankydavai",
+					"thirdSingular": "lankydavo",
+					"firstPlural": "lankydavome, lankydavom",
+					"secondPlural": "lankydavote, lankydavot",
+					"thirdPlural": "lankydavo"
+				},
+				"future": {
+					"firstSingular": "lankysiu",
+					"secondSingular": "lankysi",
+					"thirdSingular": "lankys",
+					"firstPlural": "lankysime, lankysim",
+					"secondPlural": "lankysite, lankysit",
+					"thirdPlural": "lankys"
+				},
+				"conditional": {
+					"firstSingular": "lankyčiau",
+					"secondSingular": "lankytum, lankytumei",
+					"thirdSingular": "lankytų",
+					"firstPlural": "lankytumėme, lankytumėm, lankytume",
+					"secondPlural": "lankytumėte, lankytumėt",
+					"thirdPlural": "lankytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lankyk, lankyki",
+					"secondPlural": "lankykite, lankykit",
+					"firstPlural": "lankykime, lankykim"
 				}
 			}
 		}

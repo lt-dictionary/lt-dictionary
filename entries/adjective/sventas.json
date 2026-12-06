@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "šveñtas",
 	"plain": "šventas",
+	"stressedForms": [
+		"šveñtas"
+	],
+	"plainForms": [
+		"šventas",
+		"šventi",
+		"šventa",
+		"šventos",
+		"švento",
+		"šventų",
+		"šventam",
+		"šventiems",
+		"šventai",
+		"šventoms",
+		"šventą",
+		"šventus",
+		"šventu",
+		"šventais",
+		"šventomis",
+		"šventame",
+		"šventuose",
+		"šventoje",
+		"šventose",
+		"šventasis",
+		"šventieji",
+		"šventoji",
+		"šventosios",
+		"šventojo",
+		"šventųjų",
+		"šventajam",
+		"šventiesiems",
+		"šventajai",
+		"šventosioms",
+		"šventąjį",
+		"šventuosius",
+		"šventąją",
+		"šventąsias",
+		"šventuoju",
+		"šventaisiais",
+		"šventąja",
+		"šventosiomis",
+		"šventajame",
+		"šventuosiuose",
+		"šventojoje",
+		"šventosiose",
+		"šventesnis",
+		"šventesni",
+		"šventesnė",
+		"šventesnės",
+		"šventesnio",
+		"šventesnių",
+		"šventesniam",
+		"šventesniems",
+		"šventesnei",
+		"šventesnėms",
+		"šventesnį",
+		"šventesnius",
+		"šventesnę",
+		"šventesnes",
+		"šventesniu",
+		"šventesniais",
+		"šventesne",
+		"šventesnėmis",
+		"šventesniame",
+		"šventesniuose",
+		"šventesnėje",
+		"šventesnėse",
+		"švenčiausias",
+		"švenčiausi",
+		"švenčiausia",
+		"švenčiausios",
+		"švenčiausio",
+		"švenčiausių",
+		"švenčiausiam",
+		"švenčiausiems",
+		"švenčiausiai",
+		"švenčiausioms",
+		"švenčiausią",
+		"švenčiausius",
+		"švenčiausiu",
+		"švenčiausiais",
+		"švenčiausiomis",
+		"švenčiausiame",
+		"švenčiausiuose",
+		"švenčiausioje",
+		"švenčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "švenčiáusiomis",
 					"locative": "švenčiáusiose",
 					"vocative": "švenčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šventas",
+					"genitive": "švento",
+					"dative": "šventam",
+					"accusative": "šventą",
+					"instrumental": "šventu",
+					"locative": "šventame",
+					"vocative": "šventas"
+				},
+				"masculine.plural": {
+					"nominative": "šventi",
+					"genitive": "šventų",
+					"dative": "šventiems",
+					"accusative": "šventus",
+					"instrumental": "šventais",
+					"locative": "šventuose",
+					"vocative": "šventi"
+				},
+				"feminine.singular": {
+					"nominative": "šventa",
+					"genitive": "šventos",
+					"dative": "šventai",
+					"accusative": "šventą",
+					"instrumental": "šventa",
+					"locative": "šventoje",
+					"vocative": "šventa"
+				},
+				"feminine.plural": {
+					"nominative": "šventos",
+					"genitive": "šventų",
+					"dative": "šventoms",
+					"accusative": "šventas",
+					"instrumental": "šventomis",
+					"locative": "šventose",
+					"vocative": "šventos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šventasis",
+					"genitive": "šventojo",
+					"dative": "šventajam",
+					"accusative": "šventąjį",
+					"instrumental": "šventuoju",
+					"locative": "šventajame",
+					"vocative": "šventasis"
+				},
+				"masculine.plural": {
+					"nominative": "šventieji",
+					"genitive": "šventųjų",
+					"dative": "šventiesiems",
+					"accusative": "šventuosius",
+					"instrumental": "šventaisiais",
+					"locative": "šventuosiuose",
+					"vocative": "šventieji"
+				},
+				"feminine.singular": {
+					"nominative": "šventoji",
+					"genitive": "šventosios",
+					"dative": "šventajai",
+					"accusative": "šventąją",
+					"instrumental": "šventąja",
+					"locative": "šventojoje",
+					"vocative": "šventoji"
+				},
+				"feminine.plural": {
+					"nominative": "šventosios",
+					"genitive": "šventųjų",
+					"dative": "šventosioms",
+					"accusative": "šventąsias",
+					"instrumental": "šventosiomis",
+					"locative": "šventosiose",
+					"vocative": "šventosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "šventesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "šventesnis",
+					"genitive": "šventesnio",
+					"dative": "šventesniam",
+					"accusative": "šventesnį",
+					"instrumental": "šventesniu",
+					"locative": "šventesniame",
+					"vocative": "šventesnis"
+				},
+				"masculine.plural": {
+					"nominative": "šventesni",
+					"genitive": "šventesnių",
+					"dative": "šventesniems",
+					"accusative": "šventesnius",
+					"instrumental": "šventesniais",
+					"locative": "šventesniuose",
+					"vocative": "šventesni"
+				},
+				"feminine.singular": {
+					"nominative": "šventesnė",
+					"genitive": "šventesnės",
+					"dative": "šventesnei",
+					"accusative": "šventesnę",
+					"instrumental": "šventesne",
+					"locative": "šventesnėje",
+					"vocative": "šventesnė"
+				},
+				"feminine.plural": {
+					"nominative": "šventesnės",
+					"genitive": "šventesnių",
+					"dative": "šventesnėms",
+					"accusative": "šventesnes",
+					"instrumental": "šventesnėmis",
+					"locative": "šventesnėse",
+					"vocative": "šventesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "švenčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "švenčiausias",
+					"genitive": "švenčiausio",
+					"dative": "švenčiausiam",
+					"accusative": "švenčiausią",
+					"instrumental": "švenčiausiu",
+					"locative": "švenčiausiame",
+					"vocative": "švenčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "švenčiausi",
+					"genitive": "švenčiausių",
+					"dative": "švenčiausiems",
+					"accusative": "švenčiausius",
+					"instrumental": "švenčiausiais",
+					"locative": "švenčiausiuose",
+					"vocative": "švenčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "švenčiausia",
+					"genitive": "švenčiausios",
+					"dative": "švenčiausiai",
+					"accusative": "švenčiausią",
+					"instrumental": "švenčiausia",
+					"locative": "švenčiausioje",
+					"vocative": "švenčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "švenčiausios",
+					"genitive": "švenčiausių",
+					"dative": "švenčiausioms",
+					"accusative": "švenčiausias",
+					"instrumental": "švenčiausiomis",
+					"locative": "švenčiausiose",
+					"vocative": "švenčiausios"
 				}
 			}
 		}

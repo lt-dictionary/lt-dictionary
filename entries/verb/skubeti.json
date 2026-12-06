@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skubė́ti",
 	"plain": "skubėti",
+	"stressedForms": [
+		"skubė́ti"
+	],
+	"plainForms": [
+		"skubėti",
+		"skubu",
+		"skubėjau",
+		"skubėdavau",
+		"skubėsiu",
+		"skubėčiau",
+		"skubi",
+		"skubėjai",
+		"skubėdavai",
+		"skubėsi",
+		"skubėtum",
+		"skubėtumei",
+		"skuba",
+		"skubėjo",
+		"skubėdavo",
+		"skubės",
+		"skubėtų",
+		"skubame",
+		"skubam",
+		"skubėjome",
+		"skubėjom",
+		"skubėdavome",
+		"skubėdavom",
+		"skubėsime",
+		"skubėsim",
+		"skubėtumėme",
+		"skubėtumėm",
+		"skubėtume",
+		"skubate",
+		"skubat",
+		"skubėjote",
+		"skubėjot",
+		"skubėdavote",
+		"skubėdavot",
+		"skubėsite",
+		"skubėsit",
+		"skubėtumėte",
+		"skubėtumėt",
+		"skubėk",
+		"skubėki",
+		"skubėkime",
+		"skubėkim",
+		"skubėkite",
+		"skubėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skubė́k, skubė́ki",
 					"secondPlural": "skubė́kite, skubė́kit",
 					"firstPlural": "skubė́kime, skubė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skubu",
+					"secondSingular": "skubi",
+					"thirdSingular": "skuba",
+					"firstPlural": "skubame, skubam",
+					"secondPlural": "skubate, skubat",
+					"thirdPlural": "skuba"
+				},
+				"past": {
+					"firstSingular": "skubėjau",
+					"secondSingular": "skubėjai",
+					"thirdSingular": "skubėjo",
+					"firstPlural": "skubėjome, skubėjom",
+					"secondPlural": "skubėjote, skubėjot",
+					"thirdPlural": "skubėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skubėdavau",
+					"secondSingular": "skubėdavai",
+					"thirdSingular": "skubėdavo",
+					"firstPlural": "skubėdavome, skubėdavom",
+					"secondPlural": "skubėdavote, skubėdavot",
+					"thirdPlural": "skubėdavo"
+				},
+				"future": {
+					"firstSingular": "skubėsiu",
+					"secondSingular": "skubėsi",
+					"thirdSingular": "skubės",
+					"firstPlural": "skubėsime, skubėsim",
+					"secondPlural": "skubėsite, skubėsit",
+					"thirdPlural": "skubės"
+				},
+				"conditional": {
+					"firstSingular": "skubėčiau",
+					"secondSingular": "skubėtum, skubėtumei",
+					"thirdSingular": "skubėtų",
+					"firstPlural": "skubėtumėme, skubėtumėm, skubėtume",
+					"secondPlural": "skubėtumėte, skubėtumėt",
+					"thirdPlural": "skubėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skubėk, skubėki",
+					"secondPlural": "skubėkite, skubėkit",
+					"firstPlural": "skubėkime, skubėkim"
 				}
 			}
 		}

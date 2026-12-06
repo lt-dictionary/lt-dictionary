@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "suglùminti",
 	"plain": "sugluminti",
+	"stressedForms": [
+		"suglùminti"
+	],
+	"plainForms": [
+		"sugluminti",
+		"sugluminu",
+		"sugluminau",
+		"suglumindavau",
+		"sugluminsiu",
+		"sugluminčiau",
+		"suglumini",
+		"sugluminai",
+		"suglumindavai",
+		"sugluminsi",
+		"suglumintum",
+		"suglumintumei",
+		"suglumina",
+		"suglumino",
+		"suglumindavo",
+		"suglumins",
+		"suglumintų",
+		"sugluminame",
+		"sugluminam",
+		"sugluminome",
+		"sugluminom",
+		"suglumindavome",
+		"suglumindavom",
+		"sugluminsime",
+		"sugluminsim",
+		"suglumintumėme",
+		"suglumintumėm",
+		"suglumintume",
+		"sugluminate",
+		"sugluminat",
+		"sugluminote",
+		"sugluminot",
+		"suglumindavote",
+		"suglumindavot",
+		"sugluminsite",
+		"sugluminsit",
+		"suglumintumėte",
+		"suglumintumėt",
+		"suglumink",
+		"sugluminki",
+		"sugluminkime",
+		"sugluminkim",
+		"sugluminkite",
+		"sugluminkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "suglùmink, suglùminki",
 					"secondPlural": "suglùminkite, suglùminkit",
 					"firstPlural": "suglùminkime, suglùminkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sugluminu",
+					"secondSingular": "suglumini",
+					"thirdSingular": "suglumina",
+					"firstPlural": "sugluminame, sugluminam",
+					"secondPlural": "sugluminate, sugluminat",
+					"thirdPlural": "suglumina"
+				},
+				"past": {
+					"firstSingular": "sugluminau",
+					"secondSingular": "sugluminai",
+					"thirdSingular": "suglumino",
+					"firstPlural": "sugluminome, sugluminom",
+					"secondPlural": "sugluminote, sugluminot",
+					"thirdPlural": "suglumino"
+				},
+				"pastFrequent": {
+					"firstSingular": "suglumindavau",
+					"secondSingular": "suglumindavai",
+					"thirdSingular": "suglumindavo",
+					"firstPlural": "suglumindavome, suglumindavom",
+					"secondPlural": "suglumindavote, suglumindavot",
+					"thirdPlural": "suglumindavo"
+				},
+				"future": {
+					"firstSingular": "sugluminsiu",
+					"secondSingular": "sugluminsi",
+					"thirdSingular": "suglumins",
+					"firstPlural": "sugluminsime, sugluminsim",
+					"secondPlural": "sugluminsite, sugluminsit",
+					"thirdPlural": "suglumins"
+				},
+				"conditional": {
+					"firstSingular": "sugluminčiau",
+					"secondSingular": "suglumintum, suglumintumei",
+					"thirdSingular": "suglumintų",
+					"firstPlural": "suglumintumėme, suglumintumėm, suglumintume",
+					"secondPlural": "suglumintumėte, suglumintumėt",
+					"thirdPlural": "suglumintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suglumink, sugluminki",
+					"secondPlural": "sugluminkite, sugluminkit",
+					"firstPlural": "sugluminkime, sugluminkim"
 				}
 			}
 		}

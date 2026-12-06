@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "val̃gyti",
 	"plain": "valgyti",
+	"stressedForms": [
+		"val̃gyti"
+	],
+	"plainForms": [
+		"valgyti",
+		"valgau",
+		"valgiau",
+		"valgydavau",
+		"valgysiu",
+		"valgyčiau",
+		"valgai",
+		"valgei",
+		"valgydavai",
+		"valgysi",
+		"valgytum",
+		"valgytumei",
+		"valgo",
+		"valgė",
+		"valgydavo",
+		"valgys",
+		"valgytų",
+		"valgome",
+		"valgom",
+		"valgėme",
+		"valgėm",
+		"valgydavome",
+		"valgydavom",
+		"valgysime",
+		"valgysim",
+		"valgytumėme",
+		"valgytumėm",
+		"valgytume",
+		"valgote",
+		"valgot",
+		"valgėte",
+		"valgėt",
+		"valgydavote",
+		"valgydavot",
+		"valgysite",
+		"valgysit",
+		"valgytumėte",
+		"valgytumėt",
+		"valgyk",
+		"valgyki",
+		"valgykime",
+		"valgykim",
+		"valgykite",
+		"valgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "val̃gyk, val̃gyki",
 					"secondPlural": "val̃gykite, val̃gykit",
 					"firstPlural": "val̃gykime, val̃gykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "valgau",
+					"secondSingular": "valgai",
+					"thirdSingular": "valgo",
+					"firstPlural": "valgome, valgom",
+					"secondPlural": "valgote, valgot",
+					"thirdPlural": "valgo"
+				},
+				"past": {
+					"firstSingular": "valgiau",
+					"secondSingular": "valgei",
+					"thirdSingular": "valgė",
+					"firstPlural": "valgėme, valgėm",
+					"secondPlural": "valgėte, valgėt",
+					"thirdPlural": "valgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "valgydavau",
+					"secondSingular": "valgydavai",
+					"thirdSingular": "valgydavo",
+					"firstPlural": "valgydavome, valgydavom",
+					"secondPlural": "valgydavote, valgydavot",
+					"thirdPlural": "valgydavo"
+				},
+				"future": {
+					"firstSingular": "valgysiu",
+					"secondSingular": "valgysi",
+					"thirdSingular": "valgys",
+					"firstPlural": "valgysime, valgysim",
+					"secondPlural": "valgysite, valgysit",
+					"thirdPlural": "valgys"
+				},
+				"conditional": {
+					"firstSingular": "valgyčiau",
+					"secondSingular": "valgytum, valgytumei",
+					"thirdSingular": "valgytų",
+					"firstPlural": "valgytumėme, valgytumėm, valgytume",
+					"secondPlural": "valgytumėte, valgytumėt",
+					"thirdPlural": "valgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "valgyk, valgyki",
+					"secondPlural": "valgykite, valgykit",
+					"firstPlural": "valgykime, valgykim"
 				}
 			}
 		}

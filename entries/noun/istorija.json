@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "istòrija",
 	"plain": "istorija",
+	"stressedForms": [
+		"istòrija"
+	],
+	"plainForms": [
+		"istorija",
+		"istorijos",
+		"istorijų",
+		"istorijai",
+		"istorijoms",
+		"istoriją",
+		"istorijas",
+		"istorijomis",
+		"istorijoje",
+		"istorijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "istòrijomis",
 					"locative": "istòrijose",
 					"vocative": "istòrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "istorija",
+					"genitive": "istorijos",
+					"dative": "istorijai",
+					"accusative": "istoriją",
+					"instrumental": "istorija",
+					"locative": "istorijoje",
+					"vocative": "istorija"
+				},
+				"plural": {
+					"nominative": "istorijos",
+					"genitive": "istorijų",
+					"dative": "istorijoms",
+					"accusative": "istorijas",
+					"instrumental": "istorijomis",
+					"locative": "istorijose",
+					"vocative": "istorijos"
 				}
 			}
 		}

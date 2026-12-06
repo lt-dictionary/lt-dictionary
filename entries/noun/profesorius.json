@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "profèsorius",
 	"plain": "profesorius",
+	"stressedForms": [
+		"profèsorius"
+	],
+	"plainForms": [
+		"profesorius",
+		"profesoriai",
+		"profesoriaus",
+		"profesorių",
+		"profesoriui",
+		"profesoriams",
+		"profesoriumi",
+		"profesoriais",
+		"profesoriuje",
+		"profesoriuose",
+		"profesoriau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "profèsoriais",
 					"locative": "profèsoriuose",
 					"vocative": "profèsoriai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "profesorius",
+					"genitive": "profesoriaus",
+					"dative": "profesoriui",
+					"accusative": "profesorių",
+					"instrumental": "profesoriumi",
+					"locative": "profesoriuje",
+					"vocative": "profesoriau"
+				},
+				"plural": {
+					"nominative": "profesoriai",
+					"genitive": "profesorių",
+					"dative": "profesoriams",
+					"accusative": "profesorius",
+					"instrumental": "profesoriais",
+					"locative": "profesoriuose",
+					"vocative": "profesoriai"
 				}
 			}
 		}

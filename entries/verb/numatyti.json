@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "numatýti",
 	"plain": "numatyti",
+	"stressedForms": [
+		"numatýti"
+	],
+	"plainForms": [
+		"numatyti",
+		"numatau",
+		"numačiau",
+		"numatydavau",
+		"numatysiu",
+		"numatyčiau",
+		"numatai",
+		"numatei",
+		"numatydavai",
+		"numatysi",
+		"numatytum",
+		"numatytumei",
+		"numato",
+		"numatė",
+		"numatydavo",
+		"numatys",
+		"numatytų",
+		"numatome",
+		"numatom",
+		"numatėme",
+		"numatėm",
+		"numatydavome",
+		"numatydavom",
+		"numatysime",
+		"numatysim",
+		"numatytumėme",
+		"numatytumėm",
+		"numatytume",
+		"numatote",
+		"numatot",
+		"numatėte",
+		"numatėt",
+		"numatydavote",
+		"numatydavot",
+		"numatysite",
+		"numatysit",
+		"numatytumėte",
+		"numatytumėt",
+		"numatyk",
+		"numatyki",
+		"numatykime",
+		"numatykim",
+		"numatykite",
+		"numatykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "numatýk, numatýki",
 					"secondPlural": "numatýkite, numatýkit",
 					"firstPlural": "numatýkime, numatýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "numatau",
+					"secondSingular": "numatai",
+					"thirdSingular": "numato",
+					"firstPlural": "numatome, numatom",
+					"secondPlural": "numatote, numatot",
+					"thirdPlural": "numato"
+				},
+				"past": {
+					"firstSingular": "numačiau",
+					"secondSingular": "numatei",
+					"thirdSingular": "numatė",
+					"firstPlural": "numatėme, numatėm",
+					"secondPlural": "numatėte, numatėt",
+					"thirdPlural": "numatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "numatydavau",
+					"secondSingular": "numatydavai",
+					"thirdSingular": "numatydavo",
+					"firstPlural": "numatydavome, numatydavom",
+					"secondPlural": "numatydavote, numatydavot",
+					"thirdPlural": "numatydavo"
+				},
+				"future": {
+					"firstSingular": "numatysiu",
+					"secondSingular": "numatysi",
+					"thirdSingular": "numatys",
+					"firstPlural": "numatysime, numatysim",
+					"secondPlural": "numatysite, numatysit",
+					"thirdPlural": "numatys"
+				},
+				"conditional": {
+					"firstSingular": "numatyčiau",
+					"secondSingular": "numatytum, numatytumei",
+					"thirdSingular": "numatytų",
+					"firstPlural": "numatytumėme, numatytumėm, numatytume",
+					"secondPlural": "numatytumėte, numatytumėt",
+					"thirdPlural": "numatytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "numatyk, numatyki",
+					"secondPlural": "numatykite, numatykit",
+					"firstPlural": "numatykime, numatykim"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "rūpė́ti",
 	"plain": "rūpėti",
+	"stressedForms": [
+		"rūpė́ti"
+	],
+	"plainForms": [
+		"rūpėti",
+		"rūpiu",
+		"rūpėjau",
+		"rūpėdavau",
+		"rūpėsiu",
+		"rūpėčiau",
+		"rūpi",
+		"rūpėjai",
+		"rūpėdavai",
+		"rūpėsi",
+		"rūpėtum",
+		"rūpėtumei",
+		"rūpėjo",
+		"rūpėdavo",
+		"rūpės",
+		"rūpėtų",
+		"rūpime",
+		"rūpim",
+		"rūpėjome",
+		"rūpėjom",
+		"rūpėdavome",
+		"rūpėdavom",
+		"rūpėsime",
+		"rūpėsim",
+		"rūpėtumėme",
+		"rūpėtumėm",
+		"rūpėtume",
+		"rūpite",
+		"rūpit",
+		"rūpėjote",
+		"rūpėjot",
+		"rūpėdavote",
+		"rūpėdavot",
+		"rūpėsite",
+		"rūpėsit",
+		"rūpėtumėte",
+		"rūpėtumėt",
+		"rūpėk",
+		"rūpėki",
+		"rūpėkime",
+		"rūpėkim",
+		"rūpėkite",
+		"rūpėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "rūpė́k, rūpė́ki",
 					"secondPlural": "rūpė́kite, rūpė́kit",
 					"firstPlural": "rūpė́kime, rūpė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rūpiu",
+					"secondSingular": "rūpi",
+					"thirdSingular": "rūpi",
+					"firstPlural": "rūpime, rūpim",
+					"secondPlural": "rūpite, rūpit",
+					"thirdPlural": "rūpi"
+				},
+				"past": {
+					"firstSingular": "rūpėjau",
+					"secondSingular": "rūpėjai",
+					"thirdSingular": "rūpėjo",
+					"firstPlural": "rūpėjome, rūpėjom",
+					"secondPlural": "rūpėjote, rūpėjot",
+					"thirdPlural": "rūpėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "rūpėdavau",
+					"secondSingular": "rūpėdavai",
+					"thirdSingular": "rūpėdavo",
+					"firstPlural": "rūpėdavome, rūpėdavom",
+					"secondPlural": "rūpėdavote, rūpėdavot",
+					"thirdPlural": "rūpėdavo"
+				},
+				"future": {
+					"firstSingular": "rūpėsiu",
+					"secondSingular": "rūpėsi",
+					"thirdSingular": "rūpės",
+					"firstPlural": "rūpėsime, rūpėsim",
+					"secondPlural": "rūpėsite, rūpėsit",
+					"thirdPlural": "rūpės"
+				},
+				"conditional": {
+					"firstSingular": "rūpėčiau",
+					"secondSingular": "rūpėtum, rūpėtumei",
+					"thirdSingular": "rūpėtų",
+					"firstPlural": "rūpėtumėme, rūpėtumėm, rūpėtume",
+					"secondPlural": "rūpėtumėte, rūpėtumėt",
+					"thirdPlural": "rūpėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rūpėk, rūpėki",
+					"secondPlural": "rūpėkite, rūpėkit",
+					"firstPlural": "rūpėkime, rūpėkim"
 				}
 			}
 		}

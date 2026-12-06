@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "panà",
 	"plain": "pana",
+	"stressedForms": [
+		"panà"
+	],
+	"plainForms": [
+		"pana",
+		"panos",
+		"panų",
+		"panai",
+		"panoms",
+		"paną",
+		"panas",
+		"panomis",
+		"panoje",
+		"panose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pãnomis",
 					"locative": "pãnose",
 					"vocative": "pãnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pana",
+					"genitive": "panos",
+					"dative": "panai",
+					"accusative": "paną",
+					"instrumental": "pana",
+					"locative": "panoje",
+					"vocative": "pana"
+				},
+				"plural": {
+					"nominative": "panos",
+					"genitive": "panų",
+					"dative": "panoms",
+					"accusative": "panas",
+					"instrumental": "panomis",
+					"locative": "panose",
+					"vocative": "panos"
 				}
 			}
 		}

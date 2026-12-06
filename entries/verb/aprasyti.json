@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aprašýti",
 	"plain": "aprašyti",
+	"stressedForms": [
+		"aprašýti"
+	],
+	"plainForms": [
+		"aprašyti",
+		"aprašau",
+		"aprašiau",
+		"aprašydavau",
+		"aprašysiu",
+		"aprašyčiau",
+		"aprašai",
+		"aprašei",
+		"aprašydavai",
+		"aprašysi",
+		"aprašytum",
+		"aprašytumei",
+		"aprašo",
+		"aprašė",
+		"aprašydavo",
+		"aprašys",
+		"aprašytų",
+		"aprašome",
+		"aprašom",
+		"aprašėme",
+		"aprašėm",
+		"aprašydavome",
+		"aprašydavom",
+		"aprašysime",
+		"aprašysim",
+		"aprašytumėme",
+		"aprašytumėm",
+		"aprašytume",
+		"aprašote",
+		"aprašot",
+		"aprašėte",
+		"aprašėt",
+		"aprašydavote",
+		"aprašydavot",
+		"aprašysite",
+		"aprašysit",
+		"aprašytumėte",
+		"aprašytumėt",
+		"aprašyk",
+		"aprašyki",
+		"aprašykime",
+		"aprašykim",
+		"aprašykite",
+		"aprašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aprašýk, aprašýki",
 					"secondPlural": "aprašýkite, aprašýkit",
 					"firstPlural": "aprašýkime, aprašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aprašau",
+					"secondSingular": "aprašai",
+					"thirdSingular": "aprašo",
+					"firstPlural": "aprašome, aprašom",
+					"secondPlural": "aprašote, aprašot",
+					"thirdPlural": "aprašo"
+				},
+				"past": {
+					"firstSingular": "aprašiau",
+					"secondSingular": "aprašei",
+					"thirdSingular": "aprašė",
+					"firstPlural": "aprašėme, aprašėm",
+					"secondPlural": "aprašėte, aprašėt",
+					"thirdPlural": "aprašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "aprašydavau",
+					"secondSingular": "aprašydavai",
+					"thirdSingular": "aprašydavo",
+					"firstPlural": "aprašydavome, aprašydavom",
+					"secondPlural": "aprašydavote, aprašydavot",
+					"thirdPlural": "aprašydavo"
+				},
+				"future": {
+					"firstSingular": "aprašysiu",
+					"secondSingular": "aprašysi",
+					"thirdSingular": "aprašys",
+					"firstPlural": "aprašysime, aprašysim",
+					"secondPlural": "aprašysite, aprašysit",
+					"thirdPlural": "aprašys"
+				},
+				"conditional": {
+					"firstSingular": "aprašyčiau",
+					"secondSingular": "aprašytum, aprašytumei",
+					"thirdSingular": "aprašytų",
+					"firstPlural": "aprašytumėme, aprašytumėm, aprašytume",
+					"secondPlural": "aprašytumėte, aprašytumėt",
+					"thirdPlural": "aprašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aprašyk, aprašyki",
+					"secondPlural": "aprašykite, aprašykit",
+					"firstPlural": "aprašykime, aprašykim"
 				}
 			}
 		}

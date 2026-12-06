@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įjuñgti",
 	"plain": "įjungti",
+	"stressedForms": [
+		"įjuñgti"
+	],
+	"plainForms": [
+		"įjungti",
+		"įjungiu",
+		"įjungiau",
+		"įjungdavau",
+		"įjungsiu",
+		"įjungčiau",
+		"įjungi",
+		"įjungei",
+		"įjungdavai",
+		"įjungsi",
+		"įjungtum",
+		"įjungtumei",
+		"įjungia",
+		"įjungė",
+		"įjungdavo",
+		"įjungs",
+		"įjungtų",
+		"įjungiame",
+		"įjungiam",
+		"įjungėme",
+		"įjungėm",
+		"įjungdavome",
+		"įjungdavom",
+		"įjungsime",
+		"įjungsim",
+		"įjungtumėme",
+		"įjungtumėm",
+		"įjungtume",
+		"įjungiate",
+		"įjungiat",
+		"įjungėte",
+		"įjungėt",
+		"įjungdavote",
+		"įjungdavot",
+		"įjungsite",
+		"įjungsit",
+		"įjungtumėte",
+		"įjungtumėt",
+		"įjunk",
+		"įjunki",
+		"įjunkime",
+		"įjunkim",
+		"įjunkite",
+		"įjunkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įjuñk, įjuñki",
 					"secondPlural": "įjuñkite, įjuñkit",
 					"firstPlural": "įjuñkime, įjuñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įjungiu",
+					"secondSingular": "įjungi",
+					"thirdSingular": "įjungia",
+					"firstPlural": "įjungiame, įjungiam",
+					"secondPlural": "įjungiate, įjungiat",
+					"thirdPlural": "įjungia"
+				},
+				"past": {
+					"firstSingular": "įjungiau",
+					"secondSingular": "įjungei",
+					"thirdSingular": "įjungė",
+					"firstPlural": "įjungėme, įjungėm",
+					"secondPlural": "įjungėte, įjungėt",
+					"thirdPlural": "įjungė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įjungdavau",
+					"secondSingular": "įjungdavai",
+					"thirdSingular": "įjungdavo",
+					"firstPlural": "įjungdavome, įjungdavom",
+					"secondPlural": "įjungdavote, įjungdavot",
+					"thirdPlural": "įjungdavo"
+				},
+				"future": {
+					"firstSingular": "įjungsiu",
+					"secondSingular": "įjungsi",
+					"thirdSingular": "įjungs",
+					"firstPlural": "įjungsime, įjungsim",
+					"secondPlural": "įjungsite, įjungsit",
+					"thirdPlural": "įjungs"
+				},
+				"conditional": {
+					"firstSingular": "įjungčiau",
+					"secondSingular": "įjungtum, įjungtumei",
+					"thirdSingular": "įjungtų",
+					"firstPlural": "įjungtumėme, įjungtumėm, įjungtume",
+					"secondPlural": "įjungtumėte, įjungtumėt",
+					"thirdPlural": "įjungtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įjunk, įjunki",
+					"secondPlural": "įjunkite, įjunkit",
+					"firstPlural": "įjunkime, įjunkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "jóti",
 	"plain": "joti",
+	"stressedForms": [
+		"jóti"
+	],
+	"plainForms": [
+		"joti",
+		"joju",
+		"jojau",
+		"jodavau",
+		"josiu",
+		"jočiau",
+		"joji",
+		"jojai",
+		"jodavai",
+		"josi",
+		"jotum",
+		"jotumei",
+		"joja",
+		"jojo",
+		"jodavo",
+		"jos",
+		"jotų",
+		"jojame",
+		"jojam",
+		"jojome",
+		"jojom",
+		"jodavome",
+		"jodavom",
+		"josime",
+		"josim",
+		"jotumėme",
+		"jotumėm",
+		"jotume",
+		"jojate",
+		"jojat",
+		"jojote",
+		"jojot",
+		"jodavote",
+		"jodavot",
+		"josite",
+		"josit",
+		"jotumėte",
+		"jotumėt",
+		"jok",
+		"joki",
+		"jokime",
+		"jokim",
+		"jokite",
+		"jokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "jók, jóki",
 					"secondPlural": "jókite, jókit",
 					"firstPlural": "jókime, jókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "joju",
+					"secondSingular": "joji",
+					"thirdSingular": "joja",
+					"firstPlural": "jojame, jojam",
+					"secondPlural": "jojate, jojat",
+					"thirdPlural": "joja"
+				},
+				"past": {
+					"firstSingular": "jojau",
+					"secondSingular": "jojai",
+					"thirdSingular": "jojo",
+					"firstPlural": "jojome, jojom",
+					"secondPlural": "jojote, jojot",
+					"thirdPlural": "jojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "jodavau",
+					"secondSingular": "jodavai",
+					"thirdSingular": "jodavo",
+					"firstPlural": "jodavome, jodavom",
+					"secondPlural": "jodavote, jodavot",
+					"thirdPlural": "jodavo"
+				},
+				"future": {
+					"firstSingular": "josiu",
+					"secondSingular": "josi",
+					"thirdSingular": "jos",
+					"firstPlural": "josime, josim",
+					"secondPlural": "josite, josit",
+					"thirdPlural": "jos"
+				},
+				"conditional": {
+					"firstSingular": "jočiau",
+					"secondSingular": "jotum, jotumei",
+					"thirdSingular": "jotų",
+					"firstPlural": "jotumėme, jotumėm, jotume",
+					"secondPlural": "jotumėte, jotumėt",
+					"thirdPlural": "jotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "jok, joki",
+					"secondPlural": "jokite, jokit",
+					"firstPlural": "jokime, jokim"
 				}
 			}
 		}

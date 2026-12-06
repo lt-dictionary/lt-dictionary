@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ištarìmas",
 	"plain": "ištarimas",
+	"stressedForms": [
+		"ištarìmas"
+	],
+	"plainForms": [
+		"ištarimas",
+		"ištarimai",
+		"ištarimo",
+		"ištarimų",
+		"ištarimui",
+		"ištarimams",
+		"ištarimą",
+		"ištarimus",
+		"ištarimu",
+		"ištarimais",
+		"ištarime",
+		"ištarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ištarìmais",
 					"locative": "ištarìmuose",
 					"vocative": "ištarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ištarimas",
+					"genitive": "ištarimo",
+					"dative": "ištarimui",
+					"accusative": "ištarimą",
+					"instrumental": "ištarimu",
+					"locative": "ištarime",
+					"vocative": "ištarime"
+				},
+				"plural": {
+					"nominative": "ištarimai",
+					"genitive": "ištarimų",
+					"dative": "ištarimams",
+					"accusative": "ištarimus",
+					"instrumental": "ištarimais",
+					"locative": "ištarimuose",
+					"vocative": "ištarimai"
 				}
 			}
 		}

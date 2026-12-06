@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "leidyklà",
 	"plain": "leidykla",
+	"stressedForms": [
+		"leidyklà"
+	],
+	"plainForms": [
+		"leidykla",
+		"leidyklos",
+		"leidyklų",
+		"leidyklai",
+		"leidykloms",
+		"leidyklą",
+		"leidyklas",
+		"leidyklomis",
+		"leidykloje",
+		"leidyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "leidỹklomis",
 					"locative": "leidỹklose",
 					"vocative": "leidỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "leidykla",
+					"genitive": "leidyklos",
+					"dative": "leidyklai",
+					"accusative": "leidyklą",
+					"instrumental": "leidykla",
+					"locative": "leidykloje",
+					"vocative": "leidykla"
+				},
+				"plural": {
+					"nominative": "leidyklos",
+					"genitive": "leidyklų",
+					"dative": "leidykloms",
+					"accusative": "leidyklas",
+					"instrumental": "leidyklomis",
+					"locative": "leidyklose",
+					"vocative": "leidyklos"
 				}
 			}
 		}

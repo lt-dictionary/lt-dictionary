@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "karãlius",
 	"plain": "karalius",
+	"stressedForms": [
+		"karãlius"
+	],
+	"plainForms": [
+		"karalius",
+		"karaliai",
+		"karaliaus",
+		"karalių",
+		"karaliui",
+		"karaliams",
+		"karaliumi",
+		"karaliais",
+		"karaliuje",
+		"karaliuose",
+		"karaliau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "karãliais",
 					"locative": "karãliuose",
 					"vocative": "karãliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karalius",
+					"genitive": "karaliaus",
+					"dative": "karaliui",
+					"accusative": "karalių",
+					"instrumental": "karaliumi",
+					"locative": "karaliuje",
+					"vocative": "karaliau"
+				},
+				"plural": {
+					"nominative": "karaliai",
+					"genitive": "karalių",
+					"dative": "karaliams",
+					"accusative": "karalius",
+					"instrumental": "karaliais",
+					"locative": "karaliuose",
+					"vocative": "karaliai"
 				}
 			}
 		}

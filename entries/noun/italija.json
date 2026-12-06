@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Itãlija",
 	"plain": "Italija",
+	"stressedForms": [
+		"Itãlija"
+	],
+	"plainForms": [
+		"Italija",
+		"Italijos",
+		"Italijų",
+		"Italijai",
+		"Italijoms",
+		"Italiją",
+		"Italijas",
+		"Italijomis",
+		"Italijoje",
+		"Italijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Itãlijomis",
 					"locative": "Itãlijose",
 					"vocative": "Itãlijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Italija",
+					"genitive": "Italijos",
+					"dative": "Italijai",
+					"accusative": "Italiją",
+					"instrumental": "Italija",
+					"locative": "Italijoje",
+					"vocative": "Italija"
+				},
+				"plural": {
+					"nominative": "Italijos",
+					"genitive": "Italijų",
+					"dative": "Italijoms",
+					"accusative": "Italijas",
+					"instrumental": "Italijomis",
+					"locative": "Italijose",
+					"vocative": "Italijos"
 				}
 			}
 		}

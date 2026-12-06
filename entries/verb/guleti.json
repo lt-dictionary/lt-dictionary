@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "gulė́ti",
 	"plain": "gulėti",
+	"stressedForms": [
+		"gulė́ti"
+	],
+	"plainForms": [
+		"gulėti",
+		"guliu",
+		"gulėjau",
+		"gulėdavau",
+		"gulėsiu",
+		"gulėčiau",
+		"guli",
+		"gulėjai",
+		"gulėdavai",
+		"gulėsi",
+		"gulėtum",
+		"gulėtumei",
+		"gulėjo",
+		"gulėdavo",
+		"gulės",
+		"gulėtų",
+		"gulime",
+		"gulim",
+		"gulėjome",
+		"gulėjom",
+		"gulėdavome",
+		"gulėdavom",
+		"gulėsime",
+		"gulėsim",
+		"gulėtumėme",
+		"gulėtumėm",
+		"gulėtume",
+		"gulite",
+		"gulit",
+		"gulėjote",
+		"gulėjot",
+		"gulėdavote",
+		"gulėdavot",
+		"gulėsite",
+		"gulėsit",
+		"gulėtumėte",
+		"gulėtumėt",
+		"gulėk",
+		"gulėki",
+		"gulėkime",
+		"gulėkim",
+		"gulėkite",
+		"gulėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "gulė́k, gulė́ki",
 					"secondPlural": "gulė́kite, gulė́kit",
 					"firstPlural": "gulė́kime, gulė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "guliu",
+					"secondSingular": "guli",
+					"thirdSingular": "guli",
+					"firstPlural": "gulime, gulim",
+					"secondPlural": "gulite, gulit",
+					"thirdPlural": "guli"
+				},
+				"past": {
+					"firstSingular": "gulėjau",
+					"secondSingular": "gulėjai",
+					"thirdSingular": "gulėjo",
+					"firstPlural": "gulėjome, gulėjom",
+					"secondPlural": "gulėjote, gulėjot",
+					"thirdPlural": "gulėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gulėdavau",
+					"secondSingular": "gulėdavai",
+					"thirdSingular": "gulėdavo",
+					"firstPlural": "gulėdavome, gulėdavom",
+					"secondPlural": "gulėdavote, gulėdavot",
+					"thirdPlural": "gulėdavo"
+				},
+				"future": {
+					"firstSingular": "gulėsiu",
+					"secondSingular": "gulėsi",
+					"thirdSingular": "gulės",
+					"firstPlural": "gulėsime, gulėsim",
+					"secondPlural": "gulėsite, gulėsit",
+					"thirdPlural": "gulės"
+				},
+				"conditional": {
+					"firstSingular": "gulėčiau",
+					"secondSingular": "gulėtum, gulėtumei",
+					"thirdSingular": "gulėtų",
+					"firstPlural": "gulėtumėme, gulėtumėm, gulėtume",
+					"secondPlural": "gulėtumėte, gulėtumėt",
+					"thirdPlural": "gulėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gulėk, gulėki",
+					"secondPlural": "gulėkite, gulėkit",
+					"firstPlural": "gulėkime, gulėkim"
 				}
 			}
 		}

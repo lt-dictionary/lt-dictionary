@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "píeva",
 	"plain": "pieva",
+	"stressedForms": [
+		"píeva"
+	],
+	"plainForms": [
+		"pieva",
+		"pievos",
+		"pievų",
+		"pievai",
+		"pievoms",
+		"pievą",
+		"pievas",
+		"pievomis",
+		"pievoje",
+		"pievose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "píevomis",
 					"locative": "píevose",
 					"vocative": "píevos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pieva",
+					"genitive": "pievos",
+					"dative": "pievai",
+					"accusative": "pievą",
+					"instrumental": "pieva",
+					"locative": "pievoje",
+					"vocative": "pieva"
+				},
+				"plural": {
+					"nominative": "pievos",
+					"genitive": "pievų",
+					"dative": "pievoms",
+					"accusative": "pievas",
+					"instrumental": "pievomis",
+					"locative": "pievose",
+					"vocative": "pievos"
 				}
 			}
 		}

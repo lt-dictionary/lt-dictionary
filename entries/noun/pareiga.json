@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pareigà",
 	"plain": "pareiga",
+	"stressedForms": [
+		"pareigà"
+	],
+	"plainForms": [
+		"pareiga",
+		"pareigos",
+		"pareigų",
+		"pareigai",
+		"pareigoms",
+		"pareigą",
+		"pareigas",
+		"pareigomis",
+		"pareigoje",
+		"pareigose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pareigomìs",
 					"locative": "pareigosè",
 					"vocative": "pareĩgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pareiga",
+					"genitive": "pareigos",
+					"dative": "pareigai",
+					"accusative": "pareigą",
+					"instrumental": "pareiga",
+					"locative": "pareigoje",
+					"vocative": "pareiga"
+				},
+				"plural": {
+					"nominative": "pareigos",
+					"genitive": "pareigų",
+					"dative": "pareigoms",
+					"accusative": "pareigas",
+					"instrumental": "pareigomis",
+					"locative": "pareigose",
+					"vocative": "pareigos"
 				}
 			}
 		}

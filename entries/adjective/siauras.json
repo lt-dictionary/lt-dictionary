@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "siaũras",
 	"plain": "siauras",
+	"stressedForms": [
+		"siaũras"
+	],
+	"plainForms": [
+		"siauras",
+		"siauri",
+		"siaura",
+		"siauros",
+		"siauro",
+		"siaurų",
+		"siauram",
+		"siauriems",
+		"siaurai",
+		"siauroms",
+		"siaurą",
+		"siaurus",
+		"siauru",
+		"siaurais",
+		"siauromis",
+		"siaurame",
+		"siauruose",
+		"siauroje",
+		"siaurose",
+		"siaurasis",
+		"siaurieji",
+		"siauroji",
+		"siaurosios",
+		"siaurojo",
+		"siaurųjų",
+		"siaurajam",
+		"siauriesiems",
+		"siaurajai",
+		"siaurosioms",
+		"siaurąjį",
+		"siauruosius",
+		"siaurąją",
+		"siaurąsias",
+		"siauruoju",
+		"siauraisiais",
+		"siaurąja",
+		"siaurosiomis",
+		"siaurajame",
+		"siauruosiuose",
+		"siaurojoje",
+		"siaurosiose",
+		"siauresnis",
+		"siauresni",
+		"siauresnė",
+		"siauresnės",
+		"siauresnio",
+		"siauresnių",
+		"siauresniam",
+		"siauresniems",
+		"siauresnei",
+		"siauresnėms",
+		"siauresnį",
+		"siauresnius",
+		"siauresnę",
+		"siauresnes",
+		"siauresniu",
+		"siauresniais",
+		"siauresne",
+		"siauresnėmis",
+		"siauresniame",
+		"siauresniuose",
+		"siauresnėje",
+		"siauresnėse",
+		"siauriausias",
+		"siauriausi",
+		"siauriausia",
+		"siauriausios",
+		"siauriausio",
+		"siauriausių",
+		"siauriausiam",
+		"siauriausiems",
+		"siauriausiai",
+		"siauriausioms",
+		"siauriausią",
+		"siauriausius",
+		"siauriausiu",
+		"siauriausiais",
+		"siauriausiomis",
+		"siauriausiame",
+		"siauriausiuose",
+		"siauriausioje",
+		"siauriausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "siauriáusiomis",
 					"locative": "siauriáusiose",
 					"vocative": "siauriáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "siauras",
+					"genitive": "siauro",
+					"dative": "siauram",
+					"accusative": "siaurą",
+					"instrumental": "siauru",
+					"locative": "siaurame",
+					"vocative": "siauras"
+				},
+				"masculine.plural": {
+					"nominative": "siauri",
+					"genitive": "siaurų",
+					"dative": "siauriems",
+					"accusative": "siaurus",
+					"instrumental": "siaurais",
+					"locative": "siauruose",
+					"vocative": "siauri"
+				},
+				"feminine.singular": {
+					"nominative": "siaura",
+					"genitive": "siauros",
+					"dative": "siaurai",
+					"accusative": "siaurą",
+					"instrumental": "siaura",
+					"locative": "siauroje",
+					"vocative": "siaura"
+				},
+				"feminine.plural": {
+					"nominative": "siauros",
+					"genitive": "siaurų",
+					"dative": "siauroms",
+					"accusative": "siauras",
+					"instrumental": "siauromis",
+					"locative": "siaurose",
+					"vocative": "siauros"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "siaurasis",
+					"genitive": "siaurojo",
+					"dative": "siaurajam",
+					"accusative": "siaurąjį",
+					"instrumental": "siauruoju",
+					"locative": "siaurajame",
+					"vocative": "siaurasis"
+				},
+				"masculine.plural": {
+					"nominative": "siaurieji",
+					"genitive": "siaurųjų",
+					"dative": "siauriesiems",
+					"accusative": "siauruosius",
+					"instrumental": "siauraisiais",
+					"locative": "siauruosiuose",
+					"vocative": "siaurieji"
+				},
+				"feminine.singular": {
+					"nominative": "siauroji",
+					"genitive": "siaurosios",
+					"dative": "siaurajai",
+					"accusative": "siaurąją",
+					"instrumental": "siaurąja",
+					"locative": "siaurojoje",
+					"vocative": "siauroji"
+				},
+				"feminine.plural": {
+					"nominative": "siaurosios",
+					"genitive": "siaurųjų",
+					"dative": "siaurosioms",
+					"accusative": "siaurąsias",
+					"instrumental": "siaurosiomis",
+					"locative": "siaurosiose",
+					"vocative": "siaurosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "siauresnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "siauresnis",
+					"genitive": "siauresnio",
+					"dative": "siauresniam",
+					"accusative": "siauresnį",
+					"instrumental": "siauresniu",
+					"locative": "siauresniame",
+					"vocative": "siauresnis"
+				},
+				"masculine.plural": {
+					"nominative": "siauresni",
+					"genitive": "siauresnių",
+					"dative": "siauresniems",
+					"accusative": "siauresnius",
+					"instrumental": "siauresniais",
+					"locative": "siauresniuose",
+					"vocative": "siauresni"
+				},
+				"feminine.singular": {
+					"nominative": "siauresnė",
+					"genitive": "siauresnės",
+					"dative": "siauresnei",
+					"accusative": "siauresnę",
+					"instrumental": "siauresne",
+					"locative": "siauresnėje",
+					"vocative": "siauresnė"
+				},
+				"feminine.plural": {
+					"nominative": "siauresnės",
+					"genitive": "siauresnių",
+					"dative": "siauresnėms",
+					"accusative": "siauresnes",
+					"instrumental": "siauresnėmis",
+					"locative": "siauresnėse",
+					"vocative": "siauresnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "siauriausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "siauriausias",
+					"genitive": "siauriausio",
+					"dative": "siauriausiam",
+					"accusative": "siauriausią",
+					"instrumental": "siauriausiu",
+					"locative": "siauriausiame",
+					"vocative": "siauriausias"
+				},
+				"masculine.plural": {
+					"nominative": "siauriausi",
+					"genitive": "siauriausių",
+					"dative": "siauriausiems",
+					"accusative": "siauriausius",
+					"instrumental": "siauriausiais",
+					"locative": "siauriausiuose",
+					"vocative": "siauriausi"
+				},
+				"feminine.singular": {
+					"nominative": "siauriausia",
+					"genitive": "siauriausios",
+					"dative": "siauriausiai",
+					"accusative": "siauriausią",
+					"instrumental": "siauriausia",
+					"locative": "siauriausioje",
+					"vocative": "siauriausia"
+				},
+				"feminine.plural": {
+					"nominative": "siauriausios",
+					"genitive": "siauriausių",
+					"dative": "siauriausioms",
+					"accusative": "siauriausias",
+					"instrumental": "siauriausiomis",
+					"locative": "siauriausiose",
+					"vocative": "siauriausios"
 				}
 			}
 		}

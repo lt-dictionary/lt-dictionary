@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tràktorininkas",
 	"plain": "traktorininkas",
+	"stressedForms": [
+		"tràktorininkas"
+	],
+	"plainForms": [
+		"traktorininkas",
+		"traktorininkai",
+		"traktorininko",
+		"traktorininkų",
+		"traktorininkui",
+		"traktorininkams",
+		"traktorininką",
+		"traktorininkus",
+		"traktorininku",
+		"traktorininkais",
+		"traktorininke",
+		"traktorininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tràktorininkais",
 					"locative": "tràktorininkuose",
 					"vocative": "tràktorininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "traktorininkas",
+					"genitive": "traktorininko",
+					"dative": "traktorininkui",
+					"accusative": "traktorininką",
+					"instrumental": "traktorininku",
+					"locative": "traktorininke",
+					"vocative": "traktorininke"
+				},
+				"plural": {
+					"nominative": "traktorininkai",
+					"genitive": "traktorininkų",
+					"dative": "traktorininkams",
+					"accusative": "traktorininkus",
+					"instrumental": "traktorininkais",
+					"locative": "traktorininkuose",
+					"vocative": "traktorininkai"
 				}
 			}
 		}

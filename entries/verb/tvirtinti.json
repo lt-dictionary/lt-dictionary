@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tvir̃tinti",
 	"plain": "tvirtinti",
+	"stressedForms": [
+		"tvir̃tinti"
+	],
+	"plainForms": [
+		"tvirtinti",
+		"tvirtinu",
+		"tvirtinau",
+		"tvirtindavau",
+		"tvirtinsiu",
+		"tvirtinčiau",
+		"tvirtini",
+		"tvirtinai",
+		"tvirtindavai",
+		"tvirtinsi",
+		"tvirtintum",
+		"tvirtintumei",
+		"tvirtina",
+		"tvirtino",
+		"tvirtindavo",
+		"tvirtins",
+		"tvirtintų",
+		"tvirtiname",
+		"tvirtinam",
+		"tvirtinome",
+		"tvirtinom",
+		"tvirtindavome",
+		"tvirtindavom",
+		"tvirtinsime",
+		"tvirtinsim",
+		"tvirtintumėme",
+		"tvirtintumėm",
+		"tvirtintume",
+		"tvirtinate",
+		"tvirtinat",
+		"tvirtinote",
+		"tvirtinot",
+		"tvirtindavote",
+		"tvirtindavot",
+		"tvirtinsite",
+		"tvirtinsit",
+		"tvirtintumėte",
+		"tvirtintumėt",
+		"tvirtink",
+		"tvirtinki",
+		"tvirtinkime",
+		"tvirtinkim",
+		"tvirtinkite",
+		"tvirtinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tvir̃tink, tvir̃tinki",
 					"secondPlural": "tvir̃tinkite, tvir̃tinkit",
 					"firstPlural": "tvir̃tinkime, tvir̃tinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tvirtinu",
+					"secondSingular": "tvirtini",
+					"thirdSingular": "tvirtina",
+					"firstPlural": "tvirtiname, tvirtinam",
+					"secondPlural": "tvirtinate, tvirtinat",
+					"thirdPlural": "tvirtina"
+				},
+				"past": {
+					"firstSingular": "tvirtinau",
+					"secondSingular": "tvirtinai",
+					"thirdSingular": "tvirtino",
+					"firstPlural": "tvirtinome, tvirtinom",
+					"secondPlural": "tvirtinote, tvirtinot",
+					"thirdPlural": "tvirtino"
+				},
+				"pastFrequent": {
+					"firstSingular": "tvirtindavau",
+					"secondSingular": "tvirtindavai",
+					"thirdSingular": "tvirtindavo",
+					"firstPlural": "tvirtindavome, tvirtindavom",
+					"secondPlural": "tvirtindavote, tvirtindavot",
+					"thirdPlural": "tvirtindavo"
+				},
+				"future": {
+					"firstSingular": "tvirtinsiu",
+					"secondSingular": "tvirtinsi",
+					"thirdSingular": "tvirtins",
+					"firstPlural": "tvirtinsime, tvirtinsim",
+					"secondPlural": "tvirtinsite, tvirtinsit",
+					"thirdPlural": "tvirtins"
+				},
+				"conditional": {
+					"firstSingular": "tvirtinčiau",
+					"secondSingular": "tvirtintum, tvirtintumei",
+					"thirdSingular": "tvirtintų",
+					"firstPlural": "tvirtintumėme, tvirtintumėm, tvirtintume",
+					"secondPlural": "tvirtintumėte, tvirtintumėt",
+					"thirdPlural": "tvirtintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tvirtink, tvirtinki",
+					"secondPlural": "tvirtinkite, tvirtinkit",
+					"firstPlural": "tvirtinkime, tvirtinkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kãtilas",
 	"plain": "katilas",
+	"stressedForms": [
+		"kãtilas"
+	],
+	"plainForms": [
+		"katilas",
+		"katilai",
+		"katilo",
+		"katilų",
+		"katilui",
+		"katilams",
+		"katilą",
+		"katilus",
+		"katilu",
+		"katilais",
+		"katile",
+		"katiluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "katilaĩs",
 					"locative": "katiluosè",
 					"vocative": "katilaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "katilas",
+					"genitive": "katilo",
+					"dative": "katilui",
+					"accusative": "katilą",
+					"instrumental": "katilu",
+					"locative": "katile",
+					"vocative": "katile"
+				},
+				"plural": {
+					"nominative": "katilai",
+					"genitive": "katilų",
+					"dative": "katilams",
+					"accusative": "katilus",
+					"instrumental": "katilais",
+					"locative": "katiluose",
+					"vocative": "katilai"
 				}
 			}
 		}

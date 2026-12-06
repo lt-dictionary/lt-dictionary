@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ateĩti",
 	"plain": "ateiti",
+	"stressedForms": [
+		"ateĩti"
+	],
+	"plainForms": [
+		"ateiti",
+		"ateinu",
+		"atėjau",
+		"ateidavau",
+		"ateisiu",
+		"ateičiau",
+		"ateini",
+		"atėjai",
+		"ateidavai",
+		"ateisi",
+		"ateitum",
+		"ateitumei",
+		"ateina",
+		"atėjo",
+		"ateidavo",
+		"ateis",
+		"ateitų",
+		"ateiname",
+		"ateinam",
+		"atėjome",
+		"atėjom",
+		"ateidavome",
+		"ateidavom",
+		"ateisime",
+		"ateisim",
+		"ateitumėme",
+		"ateitumėm",
+		"ateitume",
+		"ateinate",
+		"ateinat",
+		"atėjote",
+		"atėjot",
+		"ateidavote",
+		"ateidavot",
+		"ateisite",
+		"ateisit",
+		"ateitumėte",
+		"ateitumėt",
+		"ateik",
+		"ateiki",
+		"ateikime",
+		"ateikim",
+		"ateikite",
+		"ateikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ateĩk, ateĩki",
 					"secondPlural": "ateĩkite, ateĩkit",
 					"firstPlural": "ateĩkime, ateĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ateinu",
+					"secondSingular": "ateini",
+					"thirdSingular": "ateina",
+					"firstPlural": "ateiname, ateinam",
+					"secondPlural": "ateinate, ateinat",
+					"thirdPlural": "ateina"
+				},
+				"past": {
+					"firstSingular": "atėjau",
+					"secondSingular": "atėjai",
+					"thirdSingular": "atėjo",
+					"firstPlural": "atėjome, atėjom",
+					"secondPlural": "atėjote, atėjot",
+					"thirdPlural": "atėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ateidavau",
+					"secondSingular": "ateidavai",
+					"thirdSingular": "ateidavo",
+					"firstPlural": "ateidavome, ateidavom",
+					"secondPlural": "ateidavote, ateidavot",
+					"thirdPlural": "ateidavo"
+				},
+				"future": {
+					"firstSingular": "ateisiu",
+					"secondSingular": "ateisi",
+					"thirdSingular": "ateis",
+					"firstPlural": "ateisime, ateisim",
+					"secondPlural": "ateisite, ateisit",
+					"thirdPlural": "ateis"
+				},
+				"conditional": {
+					"firstSingular": "ateičiau",
+					"secondSingular": "ateitum, ateitumei",
+					"thirdSingular": "ateitų",
+					"firstPlural": "ateitumėme, ateitumėm, ateitume",
+					"secondPlural": "ateitumėte, ateitumėt",
+					"thirdPlural": "ateitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ateik, ateiki",
+					"secondPlural": "ateikite, ateikit",
+					"firstPlural": "ateikime, ateikim"
 				}
 			}
 		}

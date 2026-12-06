@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "steñgti",
 	"plain": "stengti",
+	"stressedForms": [
+		"steñgti"
+	],
+	"plainForms": [
+		"stengti",
+		"stengiu",
+		"stengiau",
+		"stengdavau",
+		"stengsiu",
+		"stengčiau",
+		"stengi",
+		"stengei",
+		"stengdavai",
+		"stengsi",
+		"stengtum",
+		"stengtumei",
+		"stengia",
+		"stengė",
+		"stengdavo",
+		"stengs",
+		"stengtų",
+		"stengiame",
+		"stengiam",
+		"stengėme",
+		"stengėm",
+		"stengdavome",
+		"stengdavom",
+		"stengsime",
+		"stengsim",
+		"stengtumėme",
+		"stengtumėm",
+		"stengtume",
+		"stengiate",
+		"stengiat",
+		"stengėte",
+		"stengėt",
+		"stengdavote",
+		"stengdavot",
+		"stengsite",
+		"stengsit",
+		"stengtumėte",
+		"stengtumėt",
+		"stenk",
+		"stenki",
+		"stenkime",
+		"stenkim",
+		"stenkite",
+		"stenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "steñk, steñki",
 					"secondPlural": "steñkite, steñkit",
 					"firstPlural": "steñkime, steñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stengiu",
+					"secondSingular": "stengi",
+					"thirdSingular": "stengia",
+					"firstPlural": "stengiame, stengiam",
+					"secondPlural": "stengiate, stengiat",
+					"thirdPlural": "stengia"
+				},
+				"past": {
+					"firstSingular": "stengiau",
+					"secondSingular": "stengei",
+					"thirdSingular": "stengė",
+					"firstPlural": "stengėme, stengėm",
+					"secondPlural": "stengėte, stengėt",
+					"thirdPlural": "stengė"
+				},
+				"pastFrequent": {
+					"firstSingular": "stengdavau",
+					"secondSingular": "stengdavai",
+					"thirdSingular": "stengdavo",
+					"firstPlural": "stengdavome, stengdavom",
+					"secondPlural": "stengdavote, stengdavot",
+					"thirdPlural": "stengdavo"
+				},
+				"future": {
+					"firstSingular": "stengsiu",
+					"secondSingular": "stengsi",
+					"thirdSingular": "stengs",
+					"firstPlural": "stengsime, stengsim",
+					"secondPlural": "stengsite, stengsit",
+					"thirdPlural": "stengs"
+				},
+				"conditional": {
+					"firstSingular": "stengčiau",
+					"secondSingular": "stengtum, stengtumei",
+					"thirdSingular": "stengtų",
+					"firstPlural": "stengtumėme, stengtumėm, stengtume",
+					"secondPlural": "stengtumėte, stengtumėt",
+					"thirdPlural": "stengtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stenk, stenki",
+					"secondPlural": "stenkite, stenkit",
+					"firstPlural": "stenkime, stenkim"
 				}
 			}
 		}

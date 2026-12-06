@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kanceliãrija",
 	"plain": "kanceliarija",
+	"stressedForms": [
+		"kanceliãrija"
+	],
+	"plainForms": [
+		"kanceliarija",
+		"kanceliarijos",
+		"kanceliarijų",
+		"kanceliarijai",
+		"kanceliarijoms",
+		"kanceliariją",
+		"kanceliarijas",
+		"kanceliarijomis",
+		"kanceliarijoje",
+		"kanceliarijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kanceliãrijomis",
 					"locative": "kanceliãrijose",
 					"vocative": "kanceliãrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kanceliarija",
+					"genitive": "kanceliarijos",
+					"dative": "kanceliarijai",
+					"accusative": "kanceliariją",
+					"instrumental": "kanceliarija",
+					"locative": "kanceliarijoje",
+					"vocative": "kanceliarija"
+				},
+				"plural": {
+					"nominative": "kanceliarijos",
+					"genitive": "kanceliarijų",
+					"dative": "kanceliarijoms",
+					"accusative": "kanceliarijas",
+					"instrumental": "kanceliarijomis",
+					"locative": "kanceliarijose",
+					"vocative": "kanceliarijos"
 				}
 			}
 		}

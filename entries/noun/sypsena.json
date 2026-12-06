@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šypsenà",
 	"plain": "šypsena",
+	"stressedForms": [
+		"šypsenà"
+	],
+	"plainForms": [
+		"šypsena",
+		"šypsenos",
+		"šypsenų",
+		"šypsenai",
+		"šypsenoms",
+		"šypseną",
+		"šypsenas",
+		"šypsenomis",
+		"šypsenoje",
+		"šypsenose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šypsenomìs",
 					"locative": "šypsenosè",
 					"vocative": "šỹpsenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šypsena",
+					"genitive": "šypsenos",
+					"dative": "šypsenai",
+					"accusative": "šypseną",
+					"instrumental": "šypsena",
+					"locative": "šypsenoje",
+					"vocative": "šypsena"
+				},
+				"plural": {
+					"nominative": "šypsenos",
+					"genitive": "šypsenų",
+					"dative": "šypsenoms",
+					"accusative": "šypsenas",
+					"instrumental": "šypsenomis",
+					"locative": "šypsenose",
+					"vocative": "šypsenos"
 				}
 			}
 		}

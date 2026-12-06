@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "ètninis",
 	"plain": "etninis",
+	"stressedForms": [
+		"ètninis"
+	],
+	"plainForms": [
+		"etninis",
+		"etniniai",
+		"etninė",
+		"etninės",
+		"etninio",
+		"etninių",
+		"etniniam",
+		"etniniams",
+		"etninei",
+		"etninėms",
+		"etninį",
+		"etninius",
+		"etninę",
+		"etnines",
+		"etniniu",
+		"etniniais",
+		"etnine",
+		"etninėmis",
+		"etniniame",
+		"etniniuose",
+		"etninėje",
+		"etninėse",
+		"etninysis",
+		"etninieji",
+		"etninioji",
+		"etniniosios",
+		"etniniojo",
+		"etniniųjų",
+		"etniniajam",
+		"etniniesiems",
+		"etniniajai",
+		"etniniosioms",
+		"etninįjį",
+		"etniniuosius",
+		"etniniąją",
+		"etniniąsias",
+		"etniniuoju",
+		"etniniaisiais",
+		"etniniąja",
+		"etniniosiomis",
+		"etniniajame",
+		"etniniuosiuose",
+		"etniniojoje",
+		"etniniosiose",
+		"etninesnis",
+		"etninesni",
+		"etninesnė",
+		"etninesnės",
+		"etninesnio",
+		"etninesnių",
+		"etninesniam",
+		"etninesniems",
+		"etninesnei",
+		"etninesnėms",
+		"etninesnį",
+		"etninesnius",
+		"etninesnę",
+		"etninesnes",
+		"etninesniu",
+		"etninesniais",
+		"etninesne",
+		"etninesnėmis",
+		"etninesniame",
+		"etninesniuose",
+		"etninesnėje",
+		"etninesnėse",
+		"etniniausias",
+		"etniniausi",
+		"etniniausia",
+		"etniniausios",
+		"etniniausio",
+		"etniniausių",
+		"etniniausiam",
+		"etniniausiems",
+		"etniniausiai",
+		"etniniausioms",
+		"etniniausią",
+		"etniniausius",
+		"etniniausiu",
+		"etniniausiais",
+		"etniniausiomis",
+		"etniniausiame",
+		"etniniausiuose",
+		"etniniausioje",
+		"etniniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "etniniáusiomis",
 					"locative": "etniniáusiose",
 					"vocative": "etniniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "etninis",
+					"genitive": "etninio",
+					"dative": "etniniam",
+					"accusative": "etninį",
+					"instrumental": "etniniu",
+					"locative": "etniniame",
+					"vocative": "etninis"
+				},
+				"masculine.plural": {
+					"nominative": "etniniai",
+					"genitive": "etninių",
+					"dative": "etniniams",
+					"accusative": "etninius",
+					"instrumental": "etniniais",
+					"locative": "etniniuose",
+					"vocative": "etniniai"
+				},
+				"feminine.singular": {
+					"nominative": "etninė",
+					"genitive": "etninės",
+					"dative": "etninei",
+					"accusative": "etninę",
+					"instrumental": "etnine",
+					"locative": "etninėje",
+					"vocative": "etninė"
+				},
+				"feminine.plural": {
+					"nominative": "etninės",
+					"genitive": "etninių",
+					"dative": "etninėms",
+					"accusative": "etnines",
+					"instrumental": "etninėmis",
+					"locative": "etninėse",
+					"vocative": "etninės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "etninysis",
+					"genitive": "etniniojo",
+					"dative": "etniniajam",
+					"accusative": "etninįjį",
+					"instrumental": "etniniuoju",
+					"locative": "etniniajame",
+					"vocative": "etninysis"
+				},
+				"masculine.plural": {
+					"nominative": "etninieji",
+					"genitive": "etniniųjų",
+					"dative": "etniniesiems",
+					"accusative": "etniniuosius",
+					"instrumental": "etniniaisiais",
+					"locative": "etniniuosiuose",
+					"vocative": "etninieji"
+				},
+				"feminine.singular": {
+					"nominative": "etninioji",
+					"genitive": "etniniosios",
+					"dative": "etniniajai",
+					"accusative": "etniniąją",
+					"instrumental": "etniniąja",
+					"locative": "etniniojoje",
+					"vocative": "etninioji"
+				},
+				"feminine.plural": {
+					"nominative": "etniniosios",
+					"genitive": "etniniųjų",
+					"dative": "etniniosioms",
+					"accusative": "etniniąsias",
+					"instrumental": "etniniosiomis",
+					"locative": "etniniosiose",
+					"vocative": "etniniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "etninesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "etninesnis",
+					"genitive": "etninesnio",
+					"dative": "etninesniam",
+					"accusative": "etninesnį",
+					"instrumental": "etninesniu",
+					"locative": "etninesniame",
+					"vocative": "etninesnis"
+				},
+				"masculine.plural": {
+					"nominative": "etninesni",
+					"genitive": "etninesnių",
+					"dative": "etninesniems",
+					"accusative": "etninesnius",
+					"instrumental": "etninesniais",
+					"locative": "etninesniuose",
+					"vocative": "etninesni"
+				},
+				"feminine.singular": {
+					"nominative": "etninesnė",
+					"genitive": "etninesnės",
+					"dative": "etninesnei",
+					"accusative": "etninesnę",
+					"instrumental": "etninesne",
+					"locative": "etninesnėje",
+					"vocative": "etninesnė"
+				},
+				"feminine.plural": {
+					"nominative": "etninesnės",
+					"genitive": "etninesnių",
+					"dative": "etninesnėms",
+					"accusative": "etninesnes",
+					"instrumental": "etninesnėmis",
+					"locative": "etninesnėse",
+					"vocative": "etninesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "etniniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "etniniausias",
+					"genitive": "etniniausio",
+					"dative": "etniniausiam",
+					"accusative": "etniniausią",
+					"instrumental": "etniniausiu",
+					"locative": "etniniausiame",
+					"vocative": "etniniausias"
+				},
+				"masculine.plural": {
+					"nominative": "etniniausi",
+					"genitive": "etniniausių",
+					"dative": "etniniausiems",
+					"accusative": "etniniausius",
+					"instrumental": "etniniausiais",
+					"locative": "etniniausiuose",
+					"vocative": "etniniausi"
+				},
+				"feminine.singular": {
+					"nominative": "etniniausia",
+					"genitive": "etniniausios",
+					"dative": "etniniausiai",
+					"accusative": "etniniausią",
+					"instrumental": "etniniausia",
+					"locative": "etniniausioje",
+					"vocative": "etniniausia"
+				},
+				"feminine.plural": {
+					"nominative": "etniniausios",
+					"genitive": "etniniausių",
+					"dative": "etniniausioms",
+					"accusative": "etniniausias",
+					"instrumental": "etniniausiomis",
+					"locative": "etniniausiose",
+					"vocative": "etniniausios"
 				}
 			}
 		}

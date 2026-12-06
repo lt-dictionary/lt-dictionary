@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išlaikýti",
 	"plain": "išlaikyti",
+	"stressedForms": [
+		"išlaikýti"
+	],
+	"plainForms": [
+		"išlaikyti",
+		"išlaikau",
+		"išlaikiau",
+		"išlaikydavau",
+		"išlaikysiu",
+		"išlaikyčiau",
+		"išlaikai",
+		"išlaikei",
+		"išlaikydavai",
+		"išlaikysi",
+		"išlaikytum",
+		"išlaikytumei",
+		"išlaiko",
+		"išlaikė",
+		"išlaikydavo",
+		"išlaikys",
+		"išlaikytų",
+		"išlaikome",
+		"išlaikom",
+		"išlaikėme",
+		"išlaikėm",
+		"išlaikydavome",
+		"išlaikydavom",
+		"išlaikysime",
+		"išlaikysim",
+		"išlaikytumėme",
+		"išlaikytumėm",
+		"išlaikytume",
+		"išlaikote",
+		"išlaikot",
+		"išlaikėte",
+		"išlaikėt",
+		"išlaikydavote",
+		"išlaikydavot",
+		"išlaikysite",
+		"išlaikysit",
+		"išlaikytumėte",
+		"išlaikytumėt",
+		"išlaikyk",
+		"išlaikyki",
+		"išlaikykime",
+		"išlaikykim",
+		"išlaikykite",
+		"išlaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išlaikýk, išlaikýki",
 					"secondPlural": "išlaikýkite, išlaikýkit",
 					"firstPlural": "išlaikýkime, išlaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išlaikau",
+					"secondSingular": "išlaikai",
+					"thirdSingular": "išlaiko",
+					"firstPlural": "išlaikome, išlaikom",
+					"secondPlural": "išlaikote, išlaikot",
+					"thirdPlural": "išlaiko"
+				},
+				"past": {
+					"firstSingular": "išlaikiau",
+					"secondSingular": "išlaikei",
+					"thirdSingular": "išlaikė",
+					"firstPlural": "išlaikėme, išlaikėm",
+					"secondPlural": "išlaikėte, išlaikėt",
+					"thirdPlural": "išlaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išlaikydavau",
+					"secondSingular": "išlaikydavai",
+					"thirdSingular": "išlaikydavo",
+					"firstPlural": "išlaikydavome, išlaikydavom",
+					"secondPlural": "išlaikydavote, išlaikydavot",
+					"thirdPlural": "išlaikydavo"
+				},
+				"future": {
+					"firstSingular": "išlaikysiu",
+					"secondSingular": "išlaikysi",
+					"thirdSingular": "išlaikys",
+					"firstPlural": "išlaikysime, išlaikysim",
+					"secondPlural": "išlaikysite, išlaikysit",
+					"thirdPlural": "išlaikys"
+				},
+				"conditional": {
+					"firstSingular": "išlaikyčiau",
+					"secondSingular": "išlaikytum, išlaikytumei",
+					"thirdSingular": "išlaikytų",
+					"firstPlural": "išlaikytumėme, išlaikytumėm, išlaikytume",
+					"secondPlural": "išlaikytumėte, išlaikytumėt",
+					"thirdPlural": "išlaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išlaikyk, išlaikyki",
+					"secondPlural": "išlaikykite, išlaikykit",
+					"firstPlural": "išlaikykime, išlaikykim"
 				}
 			}
 		}

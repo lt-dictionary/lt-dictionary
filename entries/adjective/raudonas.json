@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "raudónas",
 	"plain": "raudonas",
+	"stressedForms": [
+		"raudónas"
+	],
+	"plainForms": [
+		"raudonas",
+		"raudoni",
+		"raudona",
+		"raudonos",
+		"raudono",
+		"raudonų",
+		"raudonam",
+		"raudoniems",
+		"raudonai",
+		"raudonoms",
+		"raudoną",
+		"raudonus",
+		"raudonu",
+		"raudonais",
+		"raudonomis",
+		"raudoname",
+		"raudonuose",
+		"raudonoje",
+		"raudonose",
+		"raudonasis",
+		"raudonieji",
+		"raudonoji",
+		"raudonosios",
+		"raudonojo",
+		"raudonųjų",
+		"raudonajam",
+		"raudoniesiems",
+		"raudonajai",
+		"raudonosioms",
+		"raudonąjį",
+		"raudonuosius",
+		"raudonąją",
+		"raudonąsias",
+		"raudonuoju",
+		"raudonaisiais",
+		"raudonąja",
+		"raudonosiomis",
+		"raudonajame",
+		"raudonuosiuose",
+		"raudonojoje",
+		"raudonosiose",
+		"raudonesnis",
+		"raudonesni",
+		"raudonesnė",
+		"raudonesnės",
+		"raudonesnio",
+		"raudonesnių",
+		"raudonesniam",
+		"raudonesniems",
+		"raudonesnei",
+		"raudonesnėms",
+		"raudonesnį",
+		"raudonesnius",
+		"raudonesnę",
+		"raudonesnes",
+		"raudonesniu",
+		"raudonesniais",
+		"raudonesne",
+		"raudonesnėmis",
+		"raudonesniame",
+		"raudonesniuose",
+		"raudonesnėje",
+		"raudonesnėse",
+		"raudoniausias",
+		"raudoniausi",
+		"raudoniausia",
+		"raudoniausios",
+		"raudoniausio",
+		"raudoniausių",
+		"raudoniausiam",
+		"raudoniausiems",
+		"raudoniausiai",
+		"raudoniausioms",
+		"raudoniausią",
+		"raudoniausius",
+		"raudoniausiu",
+		"raudoniausiais",
+		"raudoniausiomis",
+		"raudoniausiame",
+		"raudoniausiuose",
+		"raudoniausioje",
+		"raudoniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "raudoniáusiomis",
 					"locative": "raudoniáusiose",
 					"vocative": "raudoniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "raudonas",
+					"genitive": "raudono",
+					"dative": "raudonam",
+					"accusative": "raudoną",
+					"instrumental": "raudonu",
+					"locative": "raudoname",
+					"vocative": "raudonas"
+				},
+				"masculine.plural": {
+					"nominative": "raudoni",
+					"genitive": "raudonų",
+					"dative": "raudoniems",
+					"accusative": "raudonus",
+					"instrumental": "raudonais",
+					"locative": "raudonuose",
+					"vocative": "raudoni"
+				},
+				"feminine.singular": {
+					"nominative": "raudona",
+					"genitive": "raudonos",
+					"dative": "raudonai",
+					"accusative": "raudoną",
+					"instrumental": "raudona",
+					"locative": "raudonoje",
+					"vocative": "raudona"
+				},
+				"feminine.plural": {
+					"nominative": "raudonos",
+					"genitive": "raudonų",
+					"dative": "raudonoms",
+					"accusative": "raudonas",
+					"instrumental": "raudonomis",
+					"locative": "raudonose",
+					"vocative": "raudonos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "raudonasis",
+					"genitive": "raudonojo",
+					"dative": "raudonajam",
+					"accusative": "raudonąjį",
+					"instrumental": "raudonuoju",
+					"locative": "raudonajame",
+					"vocative": "raudonasis"
+				},
+				"masculine.plural": {
+					"nominative": "raudonieji",
+					"genitive": "raudonųjų",
+					"dative": "raudoniesiems",
+					"accusative": "raudonuosius",
+					"instrumental": "raudonaisiais",
+					"locative": "raudonuosiuose",
+					"vocative": "raudonieji"
+				},
+				"feminine.singular": {
+					"nominative": "raudonoji",
+					"genitive": "raudonosios",
+					"dative": "raudonajai",
+					"accusative": "raudonąją",
+					"instrumental": "raudonąja",
+					"locative": "raudonojoje",
+					"vocative": "raudonoji"
+				},
+				"feminine.plural": {
+					"nominative": "raudonosios",
+					"genitive": "raudonųjų",
+					"dative": "raudonosioms",
+					"accusative": "raudonąsias",
+					"instrumental": "raudonosiomis",
+					"locative": "raudonosiose",
+					"vocative": "raudonosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "raudonesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "raudonesnis",
+					"genitive": "raudonesnio",
+					"dative": "raudonesniam",
+					"accusative": "raudonesnį",
+					"instrumental": "raudonesniu",
+					"locative": "raudonesniame",
+					"vocative": "raudonesnis"
+				},
+				"masculine.plural": {
+					"nominative": "raudonesni",
+					"genitive": "raudonesnių",
+					"dative": "raudonesniems",
+					"accusative": "raudonesnius",
+					"instrumental": "raudonesniais",
+					"locative": "raudonesniuose",
+					"vocative": "raudonesni"
+				},
+				"feminine.singular": {
+					"nominative": "raudonesnė",
+					"genitive": "raudonesnės",
+					"dative": "raudonesnei",
+					"accusative": "raudonesnę",
+					"instrumental": "raudonesne",
+					"locative": "raudonesnėje",
+					"vocative": "raudonesnė"
+				},
+				"feminine.plural": {
+					"nominative": "raudonesnės",
+					"genitive": "raudonesnių",
+					"dative": "raudonesnėms",
+					"accusative": "raudonesnes",
+					"instrumental": "raudonesnėmis",
+					"locative": "raudonesnėse",
+					"vocative": "raudonesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "raudoniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "raudoniausias",
+					"genitive": "raudoniausio",
+					"dative": "raudoniausiam",
+					"accusative": "raudoniausią",
+					"instrumental": "raudoniausiu",
+					"locative": "raudoniausiame",
+					"vocative": "raudoniausias"
+				},
+				"masculine.plural": {
+					"nominative": "raudoniausi",
+					"genitive": "raudoniausių",
+					"dative": "raudoniausiems",
+					"accusative": "raudoniausius",
+					"instrumental": "raudoniausiais",
+					"locative": "raudoniausiuose",
+					"vocative": "raudoniausi"
+				},
+				"feminine.singular": {
+					"nominative": "raudoniausia",
+					"genitive": "raudoniausios",
+					"dative": "raudoniausiai",
+					"accusative": "raudoniausią",
+					"instrumental": "raudoniausia",
+					"locative": "raudoniausioje",
+					"vocative": "raudoniausia"
+				},
+				"feminine.plural": {
+					"nominative": "raudoniausios",
+					"genitive": "raudoniausių",
+					"dative": "raudoniausioms",
+					"accusative": "raudoniausias",
+					"instrumental": "raudoniausiomis",
+					"locative": "raudoniausiose",
+					"vocative": "raudoniausios"
 				}
 			}
 		}

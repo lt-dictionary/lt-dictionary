@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "súomiškas",
 	"plain": "suomiškas",
+	"stressedForms": [
+		"súomiškas"
+	],
+	"plainForms": [
+		"suomiškas",
+		"suomiški",
+		"suomiška",
+		"suomiškos",
+		"suomiško",
+		"suomiškų",
+		"suomiškam",
+		"suomiškiems",
+		"suomiškai",
+		"suomiškoms",
+		"suomišką",
+		"suomiškus",
+		"suomišku",
+		"suomiškais",
+		"suomiškomis",
+		"suomiškame",
+		"suomiškuose",
+		"suomiškoje",
+		"suomiškose",
+		"suomiškasis",
+		"suomiškieji",
+		"suomiškoji",
+		"suomiškosios",
+		"suomiškojo",
+		"suomiškųjų",
+		"suomiškajam",
+		"suomiškiesiems",
+		"suomiškajai",
+		"suomiškosioms",
+		"suomiškąjį",
+		"suomiškuosius",
+		"suomiškąją",
+		"suomiškąsias",
+		"suomiškuoju",
+		"suomiškaisiais",
+		"suomiškąja",
+		"suomiškosiomis",
+		"suomiškajame",
+		"suomiškuosiuose",
+		"suomiškojoje",
+		"suomiškosiose",
+		"suomiškesnis",
+		"suomiškesni",
+		"suomiškesnė",
+		"suomiškesnės",
+		"suomiškesnio",
+		"suomiškesnių",
+		"suomiškesniam",
+		"suomiškesniems",
+		"suomiškesnei",
+		"suomiškesnėms",
+		"suomiškesnį",
+		"suomiškesnius",
+		"suomiškesnę",
+		"suomiškesnes",
+		"suomiškesniu",
+		"suomiškesniais",
+		"suomiškesne",
+		"suomiškesnėmis",
+		"suomiškesniame",
+		"suomiškesniuose",
+		"suomiškesnėje",
+		"suomiškesnėse",
+		"suomiškiausias",
+		"suomiškiausi",
+		"suomiškiausia",
+		"suomiškiausios",
+		"suomiškiausio",
+		"suomiškiausių",
+		"suomiškiausiam",
+		"suomiškiausiems",
+		"suomiškiausiai",
+		"suomiškiausioms",
+		"suomiškiausią",
+		"suomiškiausius",
+		"suomiškiausiu",
+		"suomiškiausiais",
+		"suomiškiausiomis",
+		"suomiškiausiame",
+		"suomiškiausiuose",
+		"suomiškiausioje",
+		"suomiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "suomiškiáusiomis",
 					"locative": "suomiškiáusiose",
 					"vocative": "suomiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "suomiškas",
+					"genitive": "suomiško",
+					"dative": "suomiškam",
+					"accusative": "suomišką",
+					"instrumental": "suomišku",
+					"locative": "suomiškame",
+					"vocative": "suomiškas"
+				},
+				"masculine.plural": {
+					"nominative": "suomiški",
+					"genitive": "suomiškų",
+					"dative": "suomiškiems",
+					"accusative": "suomiškus",
+					"instrumental": "suomiškais",
+					"locative": "suomiškuose",
+					"vocative": "suomiški"
+				},
+				"feminine.singular": {
+					"nominative": "suomiška",
+					"genitive": "suomiškos",
+					"dative": "suomiškai",
+					"accusative": "suomišką",
+					"instrumental": "suomiška",
+					"locative": "suomiškoje",
+					"vocative": "suomiška"
+				},
+				"feminine.plural": {
+					"nominative": "suomiškos",
+					"genitive": "suomiškų",
+					"dative": "suomiškoms",
+					"accusative": "suomiškas",
+					"instrumental": "suomiškomis",
+					"locative": "suomiškose",
+					"vocative": "suomiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "suomiškasis",
+					"genitive": "suomiškojo",
+					"dative": "suomiškajam",
+					"accusative": "suomiškąjį",
+					"instrumental": "suomiškuoju",
+					"locative": "suomiškajame",
+					"vocative": "suomiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "suomiškieji",
+					"genitive": "suomiškųjų",
+					"dative": "suomiškiesiems",
+					"accusative": "suomiškuosius",
+					"instrumental": "suomiškaisiais",
+					"locative": "suomiškuosiuose",
+					"vocative": "suomiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "suomiškoji",
+					"genitive": "suomiškosios",
+					"dative": "suomiškajai",
+					"accusative": "suomiškąją",
+					"instrumental": "suomiškąja",
+					"locative": "suomiškojoje",
+					"vocative": "suomiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "suomiškosios",
+					"genitive": "suomiškųjų",
+					"dative": "suomiškosioms",
+					"accusative": "suomiškąsias",
+					"instrumental": "suomiškosiomis",
+					"locative": "suomiškosiose",
+					"vocative": "suomiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "suomiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "suomiškesnis",
+					"genitive": "suomiškesnio",
+					"dative": "suomiškesniam",
+					"accusative": "suomiškesnį",
+					"instrumental": "suomiškesniu",
+					"locative": "suomiškesniame",
+					"vocative": "suomiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "suomiškesni",
+					"genitive": "suomiškesnių",
+					"dative": "suomiškesniems",
+					"accusative": "suomiškesnius",
+					"instrumental": "suomiškesniais",
+					"locative": "suomiškesniuose",
+					"vocative": "suomiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "suomiškesnė",
+					"genitive": "suomiškesnės",
+					"dative": "suomiškesnei",
+					"accusative": "suomiškesnę",
+					"instrumental": "suomiškesne",
+					"locative": "suomiškesnėje",
+					"vocative": "suomiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "suomiškesnės",
+					"genitive": "suomiškesnių",
+					"dative": "suomiškesnėms",
+					"accusative": "suomiškesnes",
+					"instrumental": "suomiškesnėmis",
+					"locative": "suomiškesnėse",
+					"vocative": "suomiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "suomiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "suomiškiausias",
+					"genitive": "suomiškiausio",
+					"dative": "suomiškiausiam",
+					"accusative": "suomiškiausią",
+					"instrumental": "suomiškiausiu",
+					"locative": "suomiškiausiame",
+					"vocative": "suomiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "suomiškiausi",
+					"genitive": "suomiškiausių",
+					"dative": "suomiškiausiems",
+					"accusative": "suomiškiausius",
+					"instrumental": "suomiškiausiais",
+					"locative": "suomiškiausiuose",
+					"vocative": "suomiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "suomiškiausia",
+					"genitive": "suomiškiausios",
+					"dative": "suomiškiausiai",
+					"accusative": "suomiškiausią",
+					"instrumental": "suomiškiausia",
+					"locative": "suomiškiausioje",
+					"vocative": "suomiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "suomiškiausios",
+					"genitive": "suomiškiausių",
+					"dative": "suomiškiausioms",
+					"accusative": "suomiškiausias",
+					"instrumental": "suomiškiausiomis",
+					"locative": "suomiškiausiose",
+					"vocative": "suomiškiausios"
 				}
 			}
 		}

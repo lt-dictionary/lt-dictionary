@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "praválgyti",
 	"plain": "pravalgyti",
+	"stressedForms": [
+		"praválgyti"
+	],
+	"plainForms": [
+		"pravalgyti",
+		"pravalgau",
+		"pravalgiau",
+		"pravalgydavau",
+		"pravalgysiu",
+		"pravalgyčiau",
+		"pravalgai",
+		"pravalgei",
+		"pravalgydavai",
+		"pravalgysi",
+		"pravalgytum",
+		"pravalgytumei",
+		"pravalgo",
+		"pravalgė",
+		"pravalgydavo",
+		"pravalgys",
+		"pravalgytų",
+		"pravalgome",
+		"pravalgom",
+		"pravalgėme",
+		"pravalgėm",
+		"pravalgydavome",
+		"pravalgydavom",
+		"pravalgysime",
+		"pravalgysim",
+		"pravalgytumėme",
+		"pravalgytumėm",
+		"pravalgytume",
+		"pravalgote",
+		"pravalgot",
+		"pravalgėte",
+		"pravalgėt",
+		"pravalgydavote",
+		"pravalgydavot",
+		"pravalgysite",
+		"pravalgysit",
+		"pravalgytumėte",
+		"pravalgytumėt",
+		"pravalgyk",
+		"pravalgyki",
+		"pravalgykime",
+		"pravalgykim",
+		"pravalgykite",
+		"pravalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "praválgyk, praválgyki",
 					"secondPlural": "praválgykite, praválgykit",
 					"firstPlural": "praválgykime, praválgykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pravalgau",
+					"secondSingular": "pravalgai",
+					"thirdSingular": "pravalgo",
+					"firstPlural": "pravalgome, pravalgom",
+					"secondPlural": "pravalgote, pravalgot",
+					"thirdPlural": "pravalgo"
+				},
+				"past": {
+					"firstSingular": "pravalgiau",
+					"secondSingular": "pravalgei",
+					"thirdSingular": "pravalgė",
+					"firstPlural": "pravalgėme, pravalgėm",
+					"secondPlural": "pravalgėte, pravalgėt",
+					"thirdPlural": "pravalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pravalgydavau",
+					"secondSingular": "pravalgydavai",
+					"thirdSingular": "pravalgydavo",
+					"firstPlural": "pravalgydavome, pravalgydavom",
+					"secondPlural": "pravalgydavote, pravalgydavot",
+					"thirdPlural": "pravalgydavo"
+				},
+				"future": {
+					"firstSingular": "pravalgysiu",
+					"secondSingular": "pravalgysi",
+					"thirdSingular": "pravalgys",
+					"firstPlural": "pravalgysime, pravalgysim",
+					"secondPlural": "pravalgysite, pravalgysit",
+					"thirdPlural": "pravalgys"
+				},
+				"conditional": {
+					"firstSingular": "pravalgyčiau",
+					"secondSingular": "pravalgytum, pravalgytumei",
+					"thirdSingular": "pravalgytų",
+					"firstPlural": "pravalgytumėme, pravalgytumėm, pravalgytume",
+					"secondPlural": "pravalgytumėte, pravalgytumėt",
+					"thirdPlural": "pravalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pravalgyk, pravalgyki",
+					"secondPlural": "pravalgykite, pravalgykit",
+					"firstPlural": "pravalgykime, pravalgykim"
 				}
 			}
 		}

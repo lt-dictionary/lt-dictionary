@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "atòminis",
 	"plain": "atominis",
+	"stressedForms": [
+		"atòminis"
+	],
+	"plainForms": [
+		"atominis",
+		"atominiai",
+		"atominė",
+		"atominės",
+		"atominio",
+		"atominių",
+		"atominiam",
+		"atominiams",
+		"atominei",
+		"atominėms",
+		"atominį",
+		"atominius",
+		"atominę",
+		"atomines",
+		"atominiu",
+		"atominiais",
+		"atomine",
+		"atominėmis",
+		"atominiame",
+		"atominiuose",
+		"atominėje",
+		"atominėse",
+		"atominysis",
+		"atominieji",
+		"atominioji",
+		"atominiosios",
+		"atominiojo",
+		"atominiųjų",
+		"atominiajam",
+		"atominiesiems",
+		"atominiajai",
+		"atominiosioms",
+		"atominįjį",
+		"atominiuosius",
+		"atominiąją",
+		"atominiąsias",
+		"atominiuoju",
+		"atominiaisiais",
+		"atominiąja",
+		"atominiosiomis",
+		"atominiajame",
+		"atominiuosiuose",
+		"atominiojoje",
+		"atominiosiose",
+		"atominesnis",
+		"atominesni",
+		"atominesnė",
+		"atominesnės",
+		"atominesnio",
+		"atominesnių",
+		"atominesniam",
+		"atominesniems",
+		"atominesnei",
+		"atominesnėms",
+		"atominesnį",
+		"atominesnius",
+		"atominesnę",
+		"atominesnes",
+		"atominesniu",
+		"atominesniais",
+		"atominesne",
+		"atominesnėmis",
+		"atominesniame",
+		"atominesniuose",
+		"atominesnėje",
+		"atominesnėse",
+		"atominiausias",
+		"atominiausi",
+		"atominiausia",
+		"atominiausios",
+		"atominiausio",
+		"atominiausių",
+		"atominiausiam",
+		"atominiausiems",
+		"atominiausiai",
+		"atominiausioms",
+		"atominiausią",
+		"atominiausius",
+		"atominiausiu",
+		"atominiausiais",
+		"atominiausiomis",
+		"atominiausiame",
+		"atominiausiuose",
+		"atominiausioje",
+		"atominiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "atominiáusiomis",
 					"locative": "atominiáusiose",
 					"vocative": "atominiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atominis",
+					"genitive": "atominio",
+					"dative": "atominiam",
+					"accusative": "atominį",
+					"instrumental": "atominiu",
+					"locative": "atominiame",
+					"vocative": "atominis"
+				},
+				"masculine.plural": {
+					"nominative": "atominiai",
+					"genitive": "atominių",
+					"dative": "atominiams",
+					"accusative": "atominius",
+					"instrumental": "atominiais",
+					"locative": "atominiuose",
+					"vocative": "atominiai"
+				},
+				"feminine.singular": {
+					"nominative": "atominė",
+					"genitive": "atominės",
+					"dative": "atominei",
+					"accusative": "atominę",
+					"instrumental": "atomine",
+					"locative": "atominėje",
+					"vocative": "atominė"
+				},
+				"feminine.plural": {
+					"nominative": "atominės",
+					"genitive": "atominių",
+					"dative": "atominėms",
+					"accusative": "atomines",
+					"instrumental": "atominėmis",
+					"locative": "atominėse",
+					"vocative": "atominės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atominysis",
+					"genitive": "atominiojo",
+					"dative": "atominiajam",
+					"accusative": "atominįjį",
+					"instrumental": "atominiuoju",
+					"locative": "atominiajame",
+					"vocative": "atominysis"
+				},
+				"masculine.plural": {
+					"nominative": "atominieji",
+					"genitive": "atominiųjų",
+					"dative": "atominiesiems",
+					"accusative": "atominiuosius",
+					"instrumental": "atominiaisiais",
+					"locative": "atominiuosiuose",
+					"vocative": "atominieji"
+				},
+				"feminine.singular": {
+					"nominative": "atominioji",
+					"genitive": "atominiosios",
+					"dative": "atominiajai",
+					"accusative": "atominiąją",
+					"instrumental": "atominiąja",
+					"locative": "atominiojoje",
+					"vocative": "atominioji"
+				},
+				"feminine.plural": {
+					"nominative": "atominiosios",
+					"genitive": "atominiųjų",
+					"dative": "atominiosioms",
+					"accusative": "atominiąsias",
+					"instrumental": "atominiosiomis",
+					"locative": "atominiosiose",
+					"vocative": "atominiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "atominesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atominesnis",
+					"genitive": "atominesnio",
+					"dative": "atominesniam",
+					"accusative": "atominesnį",
+					"instrumental": "atominesniu",
+					"locative": "atominesniame",
+					"vocative": "atominesnis"
+				},
+				"masculine.plural": {
+					"nominative": "atominesni",
+					"genitive": "atominesnių",
+					"dative": "atominesniems",
+					"accusative": "atominesnius",
+					"instrumental": "atominesniais",
+					"locative": "atominesniuose",
+					"vocative": "atominesni"
+				},
+				"feminine.singular": {
+					"nominative": "atominesnė",
+					"genitive": "atominesnės",
+					"dative": "atominesnei",
+					"accusative": "atominesnę",
+					"instrumental": "atominesne",
+					"locative": "atominesnėje",
+					"vocative": "atominesnė"
+				},
+				"feminine.plural": {
+					"nominative": "atominesnės",
+					"genitive": "atominesnių",
+					"dative": "atominesnėms",
+					"accusative": "atominesnes",
+					"instrumental": "atominesnėmis",
+					"locative": "atominesnėse",
+					"vocative": "atominesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "atominiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atominiausias",
+					"genitive": "atominiausio",
+					"dative": "atominiausiam",
+					"accusative": "atominiausią",
+					"instrumental": "atominiausiu",
+					"locative": "atominiausiame",
+					"vocative": "atominiausias"
+				},
+				"masculine.plural": {
+					"nominative": "atominiausi",
+					"genitive": "atominiausių",
+					"dative": "atominiausiems",
+					"accusative": "atominiausius",
+					"instrumental": "atominiausiais",
+					"locative": "atominiausiuose",
+					"vocative": "atominiausi"
+				},
+				"feminine.singular": {
+					"nominative": "atominiausia",
+					"genitive": "atominiausios",
+					"dative": "atominiausiai",
+					"accusative": "atominiausią",
+					"instrumental": "atominiausia",
+					"locative": "atominiausioje",
+					"vocative": "atominiausia"
+				},
+				"feminine.plural": {
+					"nominative": "atominiausios",
+					"genitive": "atominiausių",
+					"dative": "atominiausioms",
+					"accusative": "atominiausias",
+					"instrumental": "atominiausiomis",
+					"locative": "atominiausiose",
+					"vocative": "atominiausios"
 				}
 			}
 		}

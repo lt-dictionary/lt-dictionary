@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "geogrãfija",
 	"plain": "geografija",
+	"stressedForms": [
+		"geogrãfija"
+	],
+	"plainForms": [
+		"geografija",
+		"geografijos",
+		"geografijų",
+		"geografijai",
+		"geografijoms",
+		"geografiją",
+		"geografijas",
+		"geografijomis",
+		"geografijoje",
+		"geografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "geogrãfijomis",
 					"locative": "geogrãfijose",
 					"vocative": "geogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "geografija",
+					"genitive": "geografijos",
+					"dative": "geografijai",
+					"accusative": "geografiją",
+					"instrumental": "geografija",
+					"locative": "geografijoje",
+					"vocative": "geografija"
+				},
+				"plural": {
+					"nominative": "geografijos",
+					"genitive": "geografijų",
+					"dative": "geografijoms",
+					"accusative": "geografijas",
+					"instrumental": "geografijomis",
+					"locative": "geografijose",
+					"vocative": "geografijos"
 				}
 			}
 		}

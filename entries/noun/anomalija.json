@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "anomãlija",
 	"plain": "anomalija",
+	"stressedForms": [
+		"anomãlija"
+	],
+	"plainForms": [
+		"anomalija",
+		"anomalijos",
+		"anomalijų",
+		"anomalijai",
+		"anomalijoms",
+		"anomaliją",
+		"anomalijas",
+		"anomalijomis",
+		"anomalijoje",
+		"anomalijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "anomãlijomis",
 					"locative": "anomãlijose",
 					"vocative": "anomãlijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "anomalija",
+					"genitive": "anomalijos",
+					"dative": "anomalijai",
+					"accusative": "anomaliją",
+					"instrumental": "anomalija",
+					"locative": "anomalijoje",
+					"vocative": "anomalija"
+				},
+				"plural": {
+					"nominative": "anomalijos",
+					"genitive": "anomalijų",
+					"dative": "anomalijoms",
+					"accusative": "anomalijas",
+					"instrumental": "anomalijomis",
+					"locative": "anomalijose",
+					"vocative": "anomalijos"
 				}
 			}
 		}

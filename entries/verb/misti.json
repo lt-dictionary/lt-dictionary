@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mìsti",
 	"plain": "misti",
+	"stressedForms": [
+		"mìsti"
+	],
+	"plainForms": [
+		"misti",
+		"mistu",
+		"mitau",
+		"misdavau",
+		"misiu",
+		"misčiau",
+		"mitai",
+		"misdavai",
+		"misi",
+		"mistum",
+		"mistumei",
+		"mista",
+		"mito",
+		"misdavo",
+		"mis",
+		"mistų",
+		"mistame",
+		"mistam",
+		"mitome",
+		"mitom",
+		"misdavome",
+		"misdavom",
+		"misime",
+		"misim",
+		"mistumėme",
+		"mistumėm",
+		"mistume",
+		"mistate",
+		"mistat",
+		"mitote",
+		"mitot",
+		"misdavote",
+		"misdavot",
+		"misite",
+		"misit",
+		"mistumėte",
+		"mistumėt",
+		"misk",
+		"miski",
+		"miskime",
+		"miskim",
+		"miskite",
+		"miskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mìsk, mìski",
 					"secondPlural": "mìskite, mìskit",
 					"firstPlural": "mìskime, mìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mistu",
+					"secondSingular": "misti",
+					"thirdSingular": "mista",
+					"firstPlural": "mistame, mistam",
+					"secondPlural": "mistate, mistat",
+					"thirdPlural": "mista"
+				},
+				"past": {
+					"firstSingular": "mitau",
+					"secondSingular": "mitai",
+					"thirdSingular": "mito",
+					"firstPlural": "mitome, mitom",
+					"secondPlural": "mitote, mitot",
+					"thirdPlural": "mito"
+				},
+				"pastFrequent": {
+					"firstSingular": "misdavau",
+					"secondSingular": "misdavai",
+					"thirdSingular": "misdavo",
+					"firstPlural": "misdavome, misdavom",
+					"secondPlural": "misdavote, misdavot",
+					"thirdPlural": "misdavo"
+				},
+				"future": {
+					"firstSingular": "misiu",
+					"secondSingular": "misi",
+					"thirdSingular": "mis",
+					"firstPlural": "misime, misim",
+					"secondPlural": "misite, misit",
+					"thirdPlural": "mis"
+				},
+				"conditional": {
+					"firstSingular": "misčiau",
+					"secondSingular": "mistum, mistumei",
+					"thirdSingular": "mistų",
+					"firstPlural": "mistumėme, mistumėm, mistume",
+					"secondPlural": "mistumėte, mistumėt",
+					"thirdPlural": "mistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "misk, miski",
+					"secondPlural": "miskite, miskit",
+					"firstPlural": "miskime, miskim"
 				}
 			}
 		}

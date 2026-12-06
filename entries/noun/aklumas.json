@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aklùmas",
 	"plain": "aklumas",
+	"stressedForms": [
+		"aklùmas"
+	],
+	"plainForms": [
+		"aklumas",
+		"aklumai",
+		"aklumo",
+		"aklumų",
+		"aklumui",
+		"aklumams",
+		"aklumą",
+		"aklumus",
+		"aklumu",
+		"aklumais",
+		"aklume",
+		"aklumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aklùmais",
 					"locative": "aklùmuose",
 					"vocative": "aklùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aklumas",
+					"genitive": "aklumo",
+					"dative": "aklumui",
+					"accusative": "aklumą",
+					"instrumental": "aklumu",
+					"locative": "aklume",
+					"vocative": "aklume"
+				},
+				"plural": {
+					"nominative": "aklumai",
+					"genitive": "aklumų",
+					"dative": "aklumams",
+					"accusative": "aklumus",
+					"instrumental": "aklumais",
+					"locative": "aklumuose",
+					"vocative": "aklumai"
 				}
 			}
 		}

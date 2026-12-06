@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "karìnis",
 	"plain": "karinis",
+	"stressedForms": [
+		"karìnis"
+	],
+	"plainForms": [
+		"karinis",
+		"kariniai",
+		"karinė",
+		"karinės",
+		"karinio",
+		"karinių",
+		"kariniam",
+		"kariniams",
+		"karinei",
+		"karinėms",
+		"karinį",
+		"karinius",
+		"karinę",
+		"karines",
+		"kariniu",
+		"kariniais",
+		"karine",
+		"karinėmis",
+		"kariniame",
+		"kariniuose",
+		"karinėje",
+		"karinėse",
+		"karinysis",
+		"karinieji",
+		"karinioji",
+		"kariniosios",
+		"kariniojo",
+		"kariniųjų",
+		"kariniajam",
+		"kariniesiems",
+		"kariniajai",
+		"kariniosioms",
+		"karinįjį",
+		"kariniuosius",
+		"kariniąją",
+		"kariniąsias",
+		"kariniuoju",
+		"kariniaisiais",
+		"kariniąja",
+		"kariniosiomis",
+		"kariniajame",
+		"kariniuosiuose",
+		"kariniojoje",
+		"kariniosiose",
+		"karinesnis",
+		"karinesni",
+		"karinesnė",
+		"karinesnės",
+		"karinesnio",
+		"karinesnių",
+		"karinesniam",
+		"karinesniems",
+		"karinesnei",
+		"karinesnėms",
+		"karinesnį",
+		"karinesnius",
+		"karinesnę",
+		"karinesnes",
+		"karinesniu",
+		"karinesniais",
+		"karinesne",
+		"karinesnėmis",
+		"karinesniame",
+		"karinesniuose",
+		"karinesnėje",
+		"karinesnėse",
+		"kariniausias",
+		"kariniausi",
+		"kariniausia",
+		"kariniausios",
+		"kariniausio",
+		"kariniausių",
+		"kariniausiam",
+		"kariniausiems",
+		"kariniausiai",
+		"kariniausioms",
+		"kariniausią",
+		"kariniausius",
+		"kariniausiu",
+		"kariniausiais",
+		"kariniausiomis",
+		"kariniausiame",
+		"kariniausiuose",
+		"kariniausioje",
+		"kariniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "kariniáusiomis",
 					"locative": "kariniáusiose",
 					"vocative": "kariniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "karinis",
+					"genitive": "karinio",
+					"dative": "kariniam",
+					"accusative": "karinį",
+					"instrumental": "kariniu",
+					"locative": "kariniame",
+					"vocative": "karinis"
+				},
+				"masculine.plural": {
+					"nominative": "kariniai",
+					"genitive": "karinių",
+					"dative": "kariniams",
+					"accusative": "karinius",
+					"instrumental": "kariniais",
+					"locative": "kariniuose",
+					"vocative": "kariniai"
+				},
+				"feminine.singular": {
+					"nominative": "karinė",
+					"genitive": "karinės",
+					"dative": "karinei",
+					"accusative": "karinę",
+					"instrumental": "karine",
+					"locative": "karinėje",
+					"vocative": "karinė"
+				},
+				"feminine.plural": {
+					"nominative": "karinės",
+					"genitive": "karinių",
+					"dative": "karinėms",
+					"accusative": "karines",
+					"instrumental": "karinėmis",
+					"locative": "karinėse",
+					"vocative": "karinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "karinysis",
+					"genitive": "kariniojo",
+					"dative": "kariniajam",
+					"accusative": "karinįjį",
+					"instrumental": "kariniuoju",
+					"locative": "kariniajame",
+					"vocative": "karinysis"
+				},
+				"masculine.plural": {
+					"nominative": "karinieji",
+					"genitive": "kariniųjų",
+					"dative": "kariniesiems",
+					"accusative": "kariniuosius",
+					"instrumental": "kariniaisiais",
+					"locative": "kariniuosiuose",
+					"vocative": "karinieji"
+				},
+				"feminine.singular": {
+					"nominative": "karinioji",
+					"genitive": "kariniosios",
+					"dative": "kariniajai",
+					"accusative": "kariniąją",
+					"instrumental": "kariniąja",
+					"locative": "kariniojoje",
+					"vocative": "karinioji"
+				},
+				"feminine.plural": {
+					"nominative": "kariniosios",
+					"genitive": "kariniųjų",
+					"dative": "kariniosioms",
+					"accusative": "kariniąsias",
+					"instrumental": "kariniosiomis",
+					"locative": "kariniosiose",
+					"vocative": "kariniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "karinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "karinesnis",
+					"genitive": "karinesnio",
+					"dative": "karinesniam",
+					"accusative": "karinesnį",
+					"instrumental": "karinesniu",
+					"locative": "karinesniame",
+					"vocative": "karinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "karinesni",
+					"genitive": "karinesnių",
+					"dative": "karinesniems",
+					"accusative": "karinesnius",
+					"instrumental": "karinesniais",
+					"locative": "karinesniuose",
+					"vocative": "karinesni"
+				},
+				"feminine.singular": {
+					"nominative": "karinesnė",
+					"genitive": "karinesnės",
+					"dative": "karinesnei",
+					"accusative": "karinesnę",
+					"instrumental": "karinesne",
+					"locative": "karinesnėje",
+					"vocative": "karinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "karinesnės",
+					"genitive": "karinesnių",
+					"dative": "karinesnėms",
+					"accusative": "karinesnes",
+					"instrumental": "karinesnėmis",
+					"locative": "karinesnėse",
+					"vocative": "karinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "kariniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "kariniausias",
+					"genitive": "kariniausio",
+					"dative": "kariniausiam",
+					"accusative": "kariniausią",
+					"instrumental": "kariniausiu",
+					"locative": "kariniausiame",
+					"vocative": "kariniausias"
+				},
+				"masculine.plural": {
+					"nominative": "kariniausi",
+					"genitive": "kariniausių",
+					"dative": "kariniausiems",
+					"accusative": "kariniausius",
+					"instrumental": "kariniausiais",
+					"locative": "kariniausiuose",
+					"vocative": "kariniausi"
+				},
+				"feminine.singular": {
+					"nominative": "kariniausia",
+					"genitive": "kariniausios",
+					"dative": "kariniausiai",
+					"accusative": "kariniausią",
+					"instrumental": "kariniausia",
+					"locative": "kariniausioje",
+					"vocative": "kariniausia"
+				},
+				"feminine.plural": {
+					"nominative": "kariniausios",
+					"genitive": "kariniausių",
+					"dative": "kariniausioms",
+					"accusative": "kariniausias",
+					"instrumental": "kariniausiomis",
+					"locative": "kariniausiose",
+					"vocative": "kariniausios"
 				}
 			}
 		}

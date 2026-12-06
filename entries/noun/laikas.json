@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩkas",
 	"plain": "laikas",
+	"stressedForms": [
+		"laĩkas"
+	],
+	"plainForms": [
+		"laikas",
+		"laikai",
+		"laiko",
+		"laikų",
+		"laikui",
+		"laikams",
+		"laiką",
+		"laikus",
+		"laiku",
+		"laikais",
+		"laike",
+		"laikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laikaĩs",
 					"locative": "laikuosè",
 					"vocative": "laikaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laikas",
+					"genitive": "laiko",
+					"dative": "laikui",
+					"accusative": "laiką",
+					"instrumental": "laiku",
+					"locative": "laike",
+					"vocative": "laike"
+				},
+				"plural": {
+					"nominative": "laikai",
+					"genitive": "laikų",
+					"dative": "laikams",
+					"accusative": "laikus",
+					"instrumental": "laikais",
+					"locative": "laikuose",
+					"vocative": "laikai"
 				}
 			}
 		}

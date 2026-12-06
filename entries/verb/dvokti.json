@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "dvõkti",
 	"plain": "dvokti",
+	"stressedForms": [
+		"dvõkti"
+	],
+	"plainForms": [
+		"dvokti",
+		"dvokiu",
+		"dvokiau",
+		"dvokdavau",
+		"dvoksiu",
+		"dvokčiau",
+		"dvoki",
+		"dvokei",
+		"dvokdavai",
+		"dvoksi",
+		"dvoktum",
+		"dvoktumei",
+		"dvokia",
+		"dvokė",
+		"dvokdavo",
+		"dvoks",
+		"dvoktų",
+		"dvokiame",
+		"dvokiam",
+		"dvokėme",
+		"dvokėm",
+		"dvokdavome",
+		"dvokdavom",
+		"dvoksime",
+		"dvoksim",
+		"dvoktumėme",
+		"dvoktumėm",
+		"dvoktume",
+		"dvokiate",
+		"dvokiat",
+		"dvokėte",
+		"dvokėt",
+		"dvokdavote",
+		"dvokdavot",
+		"dvoksite",
+		"dvoksit",
+		"dvoktumėte",
+		"dvoktumėt",
+		"dvok",
+		"dvokime",
+		"dvokim",
+		"dvokite",
+		"dvokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "dvõk, dvõki",
 					"secondPlural": "dvõkite, dvõkit",
 					"firstPlural": "dvõkime, dvõkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dvokiu",
+					"secondSingular": "dvoki",
+					"thirdSingular": "dvokia",
+					"firstPlural": "dvokiame, dvokiam",
+					"secondPlural": "dvokiate, dvokiat",
+					"thirdPlural": "dvokia"
+				},
+				"past": {
+					"firstSingular": "dvokiau",
+					"secondSingular": "dvokei",
+					"thirdSingular": "dvokė",
+					"firstPlural": "dvokėme, dvokėm",
+					"secondPlural": "dvokėte, dvokėt",
+					"thirdPlural": "dvokė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dvokdavau",
+					"secondSingular": "dvokdavai",
+					"thirdSingular": "dvokdavo",
+					"firstPlural": "dvokdavome, dvokdavom",
+					"secondPlural": "dvokdavote, dvokdavot",
+					"thirdPlural": "dvokdavo"
+				},
+				"future": {
+					"firstSingular": "dvoksiu",
+					"secondSingular": "dvoksi",
+					"thirdSingular": "dvoks",
+					"firstPlural": "dvoksime, dvoksim",
+					"secondPlural": "dvoksite, dvoksit",
+					"thirdPlural": "dvoks"
+				},
+				"conditional": {
+					"firstSingular": "dvokčiau",
+					"secondSingular": "dvoktum, dvoktumei",
+					"thirdSingular": "dvoktų",
+					"firstPlural": "dvoktumėme, dvoktumėm, dvoktume",
+					"secondPlural": "dvoktumėte, dvoktumėt",
+					"thirdPlural": "dvoktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dvok, dvoki",
+					"secondPlural": "dvokite, dvokit",
+					"firstPlural": "dvokime, dvokim"
 				}
 			}
 		}

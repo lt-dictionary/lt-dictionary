@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prognozúoti",
 	"plain": "prognozuoti",
+	"stressedForms": [
+		"prognozúoti"
+	],
+	"plainForms": [
+		"prognozuoti",
+		"prognozuoju",
+		"prognozavau",
+		"prognozuodavau",
+		"prognozuosiu",
+		"prognozuočiau",
+		"prognozuoji",
+		"prognozavai",
+		"prognozuodavai",
+		"prognozuosi",
+		"prognozuotum",
+		"prognozuotumei",
+		"prognozuoja",
+		"prognozavo",
+		"prognozuodavo",
+		"prognozuos",
+		"prognozuotų",
+		"prognozuojame",
+		"prognozuojam",
+		"prognozavome",
+		"prognozavom",
+		"prognozuodavome",
+		"prognozuodavom",
+		"prognozuosime",
+		"prognozuosim",
+		"prognozuotumėme",
+		"prognozuotumėm",
+		"prognozuotume",
+		"prognozuojate",
+		"prognozuojat",
+		"prognozavote",
+		"prognozavot",
+		"prognozuodavote",
+		"prognozuodavot",
+		"prognozuosite",
+		"prognozuosit",
+		"prognozuotumėte",
+		"prognozuotumėt",
+		"prognozuok",
+		"prognozuoki",
+		"prognozuokime",
+		"prognozuokim",
+		"prognozuokite",
+		"prognozuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prognozúok, prognozúoki",
 					"secondPlural": "prognozúokite, prognozúokit",
 					"firstPlural": "prognozúokime, prognozúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prognozuoju",
+					"secondSingular": "prognozuoji",
+					"thirdSingular": "prognozuoja",
+					"firstPlural": "prognozuojame, prognozuojam",
+					"secondPlural": "prognozuojate, prognozuojat",
+					"thirdPlural": "prognozuoja"
+				},
+				"past": {
+					"firstSingular": "prognozavau",
+					"secondSingular": "prognozavai",
+					"thirdSingular": "prognozavo",
+					"firstPlural": "prognozavome, prognozavom",
+					"secondPlural": "prognozavote, prognozavot",
+					"thirdPlural": "prognozavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prognozuodavau",
+					"secondSingular": "prognozuodavai",
+					"thirdSingular": "prognozuodavo",
+					"firstPlural": "prognozuodavome, prognozuodavom",
+					"secondPlural": "prognozuodavote, prognozuodavot",
+					"thirdPlural": "prognozuodavo"
+				},
+				"future": {
+					"firstSingular": "prognozuosiu",
+					"secondSingular": "prognozuosi",
+					"thirdSingular": "prognozuos",
+					"firstPlural": "prognozuosime, prognozuosim",
+					"secondPlural": "prognozuosite, prognozuosit",
+					"thirdPlural": "prognozuos"
+				},
+				"conditional": {
+					"firstSingular": "prognozuočiau",
+					"secondSingular": "prognozuotum, prognozuotumei",
+					"thirdSingular": "prognozuotų",
+					"firstPlural": "prognozuotumėme, prognozuotumėm, prognozuotume",
+					"secondPlural": "prognozuotumėte, prognozuotumėt",
+					"thirdPlural": "prognozuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prognozuok, prognozuoki",
+					"secondPlural": "prognozuokite, prognozuokit",
+					"firstPlural": "prognozuokime, prognozuokim"
 				}
 			}
 		}

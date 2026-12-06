@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fòndas",
 	"plain": "fondas",
+	"stressedForms": [
+		"fòndas"
+	],
+	"plainForms": [
+		"fondas",
+		"fondai",
+		"fondo",
+		"fondų",
+		"fondui",
+		"fondams",
+		"fondą",
+		"fondus",
+		"fondu",
+		"fondais",
+		"fonde",
+		"fonduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fòndais",
 					"locative": "fònduose",
 					"vocative": "fòndai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fondas",
+					"genitive": "fondo",
+					"dative": "fondui",
+					"accusative": "fondą",
+					"instrumental": "fondu",
+					"locative": "fonde",
+					"vocative": "fonde"
+				},
+				"plural": {
+					"nominative": "fondai",
+					"genitive": "fondų",
+					"dative": "fondams",
+					"accusative": "fondus",
+					"instrumental": "fondais",
+					"locative": "fonduose",
+					"vocative": "fondai"
 				}
 			}
 		}

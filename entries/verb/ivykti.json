@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įvỹkti",
 	"plain": "įvykti",
+	"stressedForms": [
+		"įvỹkti"
+	],
+	"plainForms": [
+		"įvykti",
+		"įvykstu",
+		"įvykau",
+		"įvykdavau",
+		"įvyksiu",
+		"įvykčiau",
+		"įvyksti",
+		"įvykai",
+		"įvykdavai",
+		"įvyksi",
+		"įvyktum",
+		"įvyktumei",
+		"įvyksta",
+		"įvyko",
+		"įvykdavo",
+		"įvyks",
+		"įvyktų",
+		"įvykstame",
+		"įvykstam",
+		"įvykome",
+		"įvykom",
+		"įvykdavome",
+		"įvykdavom",
+		"įvyksime",
+		"įvyksim",
+		"įvyktumėme",
+		"įvyktumėm",
+		"įvyktume",
+		"įvykstate",
+		"įvykstat",
+		"įvykote",
+		"įvykot",
+		"įvykdavote",
+		"įvykdavot",
+		"įvyksite",
+		"įvyksit",
+		"įvyktumėte",
+		"įvyktumėt",
+		"įvyk",
+		"įvyki",
+		"įvykime",
+		"įvykim",
+		"įvykite",
+		"įvykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įvỹk, įvỹki",
 					"secondPlural": "įvỹkite, įvỹkit",
 					"firstPlural": "įvỹkime, įvỹkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įvykstu",
+					"secondSingular": "įvyksti",
+					"thirdSingular": "įvyksta",
+					"firstPlural": "įvykstame, įvykstam",
+					"secondPlural": "įvykstate, įvykstat",
+					"thirdPlural": "įvyksta"
+				},
+				"past": {
+					"firstSingular": "įvykau",
+					"secondSingular": "įvykai",
+					"thirdSingular": "įvyko",
+					"firstPlural": "įvykome, įvykom",
+					"secondPlural": "įvykote, įvykot",
+					"thirdPlural": "įvyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "įvykdavau",
+					"secondSingular": "įvykdavai",
+					"thirdSingular": "įvykdavo",
+					"firstPlural": "įvykdavome, įvykdavom",
+					"secondPlural": "įvykdavote, įvykdavot",
+					"thirdPlural": "įvykdavo"
+				},
+				"future": {
+					"firstSingular": "įvyksiu",
+					"secondSingular": "įvyksi",
+					"thirdSingular": "įvyks",
+					"firstPlural": "įvyksime, įvyksim",
+					"secondPlural": "įvyksite, įvyksit",
+					"thirdPlural": "įvyks"
+				},
+				"conditional": {
+					"firstSingular": "įvykčiau",
+					"secondSingular": "įvyktum, įvyktumei",
+					"thirdSingular": "įvyktų",
+					"firstPlural": "įvyktumėme, įvyktumėm, įvyktume",
+					"secondPlural": "įvyktumėte, įvyktumėt",
+					"thirdPlural": "įvyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įvyk, įvyki",
+					"secondPlural": "įvykite, įvykit",
+					"firstPlural": "įvykime, įvykim"
 				}
 			}
 		}

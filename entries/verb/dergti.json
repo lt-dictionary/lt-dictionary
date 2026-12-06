@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "der̃gti",
 	"plain": "dergti",
+	"stressedForms": [
+		"der̃gti"
+	],
+	"plainForms": [
+		"dergti",
+		"dergiu",
+		"dergiau",
+		"dergdavau",
+		"dergsiu",
+		"dergčiau",
+		"dergi",
+		"dergei",
+		"dergdavai",
+		"dergsi",
+		"dergtum",
+		"dergtumei",
+		"dergia",
+		"dergė",
+		"dergdavo",
+		"dergs",
+		"dergtų",
+		"dergiame",
+		"dergiam",
+		"dergėme",
+		"dergėm",
+		"dergdavome",
+		"dergdavom",
+		"dergsime",
+		"dergsim",
+		"dergtumėme",
+		"dergtumėm",
+		"dergtume",
+		"dergiate",
+		"dergiat",
+		"dergėte",
+		"dergėt",
+		"dergdavote",
+		"dergdavot",
+		"dergsite",
+		"dergsit",
+		"dergtumėte",
+		"dergtumėt",
+		"derk",
+		"derki",
+		"derkime",
+		"derkim",
+		"derkite",
+		"derkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "der̃k, der̃ki",
 					"secondPlural": "der̃kite, der̃kit",
 					"firstPlural": "der̃kime, der̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dergiu",
+					"secondSingular": "dergi",
+					"thirdSingular": "dergia",
+					"firstPlural": "dergiame, dergiam",
+					"secondPlural": "dergiate, dergiat",
+					"thirdPlural": "dergia"
+				},
+				"past": {
+					"firstSingular": "dergiau",
+					"secondSingular": "dergei",
+					"thirdSingular": "dergė",
+					"firstPlural": "dergėme, dergėm",
+					"secondPlural": "dergėte, dergėt",
+					"thirdPlural": "dergė"
+				},
+				"pastFrequent": {
+					"firstSingular": "dergdavau",
+					"secondSingular": "dergdavai",
+					"thirdSingular": "dergdavo",
+					"firstPlural": "dergdavome, dergdavom",
+					"secondPlural": "dergdavote, dergdavot",
+					"thirdPlural": "dergdavo"
+				},
+				"future": {
+					"firstSingular": "dergsiu",
+					"secondSingular": "dergsi",
+					"thirdSingular": "dergs",
+					"firstPlural": "dergsime, dergsim",
+					"secondPlural": "dergsite, dergsit",
+					"thirdPlural": "dergs"
+				},
+				"conditional": {
+					"firstSingular": "dergčiau",
+					"secondSingular": "dergtum, dergtumei",
+					"thirdSingular": "dergtų",
+					"firstPlural": "dergtumėme, dergtumėm, dergtume",
+					"secondPlural": "dergtumėte, dergtumėt",
+					"thirdPlural": "dergtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "derk, derki",
+					"secondPlural": "derkite, derkit",
+					"firstPlural": "derkime, derkim"
 				}
 			}
 		}

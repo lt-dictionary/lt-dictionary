@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "stiprùs",
 	"plain": "stiprus",
+	"stressedForms": [
+		"stiprùs"
+	],
+	"plainForms": [
+		"stiprus",
+		"stiprūs",
+		"stipri",
+		"stiprios",
+		"stipraus",
+		"stiprių",
+		"stipriam",
+		"stipriems",
+		"stipriai",
+		"stiprioms",
+		"stiprų",
+		"stiprius",
+		"stiprią",
+		"stiprias",
+		"stipriu",
+		"stipriais",
+		"stipria",
+		"stipriomis",
+		"stipriame",
+		"stipriuose",
+		"stiprioje",
+		"stipriose",
+		"stiprusis",
+		"stiprieji",
+		"stiprioji",
+		"stipriosios",
+		"stipriojo",
+		"stipriųjų",
+		"stipriajam",
+		"stipriesiems",
+		"stipriajai",
+		"stipriosioms",
+		"stiprųjį",
+		"stipriuosius",
+		"stipriąją",
+		"stipriąsias",
+		"stipriuoju",
+		"stipriaisiais",
+		"stipriąja",
+		"stipriosiomis",
+		"stipriajame",
+		"stipriuosiuose",
+		"stipriojoje",
+		"stipriosiose",
+		"stipresnis",
+		"stipresni",
+		"stipresnė",
+		"stipresnės",
+		"stipresnio",
+		"stipresnių",
+		"stipresniam",
+		"stipresniems",
+		"stipresnei",
+		"stipresnėms",
+		"stipresnį",
+		"stipresnius",
+		"stipresnę",
+		"stipresnes",
+		"stipresniu",
+		"stipresniais",
+		"stipresne",
+		"stipresnėmis",
+		"stipresniame",
+		"stipresniuose",
+		"stipresnėje",
+		"stipresnėse",
+		"stipriausias",
+		"stipriausi",
+		"stipriausia",
+		"stipriausios",
+		"stipriausio",
+		"stipriausių",
+		"stipriausiam",
+		"stipriausiems",
+		"stipriausiai",
+		"stipriausioms",
+		"stipriausią",
+		"stipriausius",
+		"stipriausiu",
+		"stipriausiais",
+		"stipriausiomis",
+		"stipriausiame",
+		"stipriausiuose",
+		"stipriausioje",
+		"stipriausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "stipriáusiomis",
 					"locative": "stipriáusiose",
 					"vocative": "stipriáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "stiprus",
+					"genitive": "stipraus",
+					"dative": "stipriam",
+					"accusative": "stiprų",
+					"instrumental": "stipriu",
+					"locative": "stipriame",
+					"vocative": "stiprus"
+				},
+				"masculine.plural": {
+					"nominative": "stiprūs",
+					"genitive": "stiprių",
+					"dative": "stipriems",
+					"accusative": "stiprius",
+					"instrumental": "stipriais",
+					"locative": "stipriuose",
+					"vocative": "stiprūs"
+				},
+				"feminine.singular": {
+					"nominative": "stipri",
+					"genitive": "stiprios",
+					"dative": "stipriai",
+					"accusative": "stiprią",
+					"instrumental": "stipria",
+					"locative": "stiprioje",
+					"vocative": "stipri"
+				},
+				"feminine.plural": {
+					"nominative": "stiprios",
+					"genitive": "stiprių",
+					"dative": "stiprioms",
+					"accusative": "stiprias",
+					"instrumental": "stipriomis",
+					"locative": "stipriose",
+					"vocative": "stiprios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "stiprusis",
+					"genitive": "stipriojo",
+					"dative": "stipriajam",
+					"accusative": "stiprųjį",
+					"instrumental": "stipriuoju",
+					"locative": "stipriajame",
+					"vocative": "stiprusis"
+				},
+				"masculine.plural": {
+					"nominative": "stiprieji",
+					"genitive": "stipriųjų",
+					"dative": "stipriesiems",
+					"accusative": "stipriuosius",
+					"instrumental": "stipriaisiais",
+					"locative": "stipriuosiuose",
+					"vocative": "stiprieji"
+				},
+				"feminine.singular": {
+					"nominative": "stiprioji",
+					"genitive": "stipriosios",
+					"dative": "stipriajai",
+					"accusative": "stipriąją",
+					"instrumental": "stipriąja",
+					"locative": "stipriojoje",
+					"vocative": "stiprioji"
+				},
+				"feminine.plural": {
+					"nominative": "stipriosios",
+					"genitive": "stipriųjų",
+					"dative": "stipriosioms",
+					"accusative": "stipriąsias",
+					"instrumental": "stipriosiomis",
+					"locative": "stipriosiose",
+					"vocative": "stipriosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "stipresnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "stipresnis",
+					"genitive": "stipresnio",
+					"dative": "stipresniam",
+					"accusative": "stipresnį",
+					"instrumental": "stipresniu",
+					"locative": "stipresniame",
+					"vocative": "stipresnis"
+				},
+				"masculine.plural": {
+					"nominative": "stipresni",
+					"genitive": "stipresnių",
+					"dative": "stipresniems",
+					"accusative": "stipresnius",
+					"instrumental": "stipresniais",
+					"locative": "stipresniuose",
+					"vocative": "stipresni"
+				},
+				"feminine.singular": {
+					"nominative": "stipresnė",
+					"genitive": "stipresnės",
+					"dative": "stipresnei",
+					"accusative": "stipresnę",
+					"instrumental": "stipresne",
+					"locative": "stipresnėje",
+					"vocative": "stipresnė"
+				},
+				"feminine.plural": {
+					"nominative": "stipresnės",
+					"genitive": "stipresnių",
+					"dative": "stipresnėms",
+					"accusative": "stipresnes",
+					"instrumental": "stipresnėmis",
+					"locative": "stipresnėse",
+					"vocative": "stipresnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "stipriausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "stipriausias",
+					"genitive": "stipriausio",
+					"dative": "stipriausiam",
+					"accusative": "stipriausią",
+					"instrumental": "stipriausiu",
+					"locative": "stipriausiame",
+					"vocative": "stipriausias"
+				},
+				"masculine.plural": {
+					"nominative": "stipriausi",
+					"genitive": "stipriausių",
+					"dative": "stipriausiems",
+					"accusative": "stipriausius",
+					"instrumental": "stipriausiais",
+					"locative": "stipriausiuose",
+					"vocative": "stipriausi"
+				},
+				"feminine.singular": {
+					"nominative": "stipriausia",
+					"genitive": "stipriausios",
+					"dative": "stipriausiai",
+					"accusative": "stipriausią",
+					"instrumental": "stipriausia",
+					"locative": "stipriausioje",
+					"vocative": "stipriausia"
+				},
+				"feminine.plural": {
+					"nominative": "stipriausios",
+					"genitive": "stipriausių",
+					"dative": "stipriausioms",
+					"accusative": "stipriausias",
+					"instrumental": "stipriausiomis",
+					"locative": "stipriausiose",
+					"vocative": "stipriausios"
 				}
 			}
 		}

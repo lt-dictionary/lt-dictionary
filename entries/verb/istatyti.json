@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įstatýti",
 	"plain": "įstatyti",
+	"stressedForms": [
+		"įstatýti"
+	],
+	"plainForms": [
+		"įstatyti",
+		"įstatau",
+		"įstačiau",
+		"įstatydavau",
+		"įstatysiu",
+		"įstatyčiau",
+		"įstatai",
+		"įstatei",
+		"įstatydavai",
+		"įstatysi",
+		"įstatytum",
+		"įstatytumei",
+		"įstato",
+		"įstatė",
+		"įstatydavo",
+		"įstatys",
+		"įstatytų",
+		"įstatome",
+		"įstatom",
+		"įstatėme",
+		"įstatėm",
+		"įstatydavome",
+		"įstatydavom",
+		"įstatysime",
+		"įstatysim",
+		"įstatytumėme",
+		"įstatytumėm",
+		"įstatytume",
+		"įstatote",
+		"įstatot",
+		"įstatėte",
+		"įstatėt",
+		"įstatydavote",
+		"įstatydavot",
+		"įstatysite",
+		"įstatysit",
+		"įstatytumėte",
+		"įstatytumėt",
+		"įstatyk",
+		"įstatyki",
+		"įstatykime",
+		"įstatykim",
+		"įstatykite",
+		"įstatykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įstatýk, įstatýki",
 					"secondPlural": "įstatýkite, įstatýkit",
 					"firstPlural": "įstatýkime, įstatýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įstatau",
+					"secondSingular": "įstatai",
+					"thirdSingular": "įstato",
+					"firstPlural": "įstatome, įstatom",
+					"secondPlural": "įstatote, įstatot",
+					"thirdPlural": "įstato"
+				},
+				"past": {
+					"firstSingular": "įstačiau",
+					"secondSingular": "įstatei",
+					"thirdSingular": "įstatė",
+					"firstPlural": "įstatėme, įstatėm",
+					"secondPlural": "įstatėte, įstatėt",
+					"thirdPlural": "įstatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "įstatydavau",
+					"secondSingular": "įstatydavai",
+					"thirdSingular": "įstatydavo",
+					"firstPlural": "įstatydavome, įstatydavom",
+					"secondPlural": "įstatydavote, įstatydavot",
+					"thirdPlural": "įstatydavo"
+				},
+				"future": {
+					"firstSingular": "įstatysiu",
+					"secondSingular": "įstatysi",
+					"thirdSingular": "įstatys",
+					"firstPlural": "įstatysime, įstatysim",
+					"secondPlural": "įstatysite, įstatysit",
+					"thirdPlural": "įstatys"
+				},
+				"conditional": {
+					"firstSingular": "įstatyčiau",
+					"secondSingular": "įstatytum, įstatytumei",
+					"thirdSingular": "įstatytų",
+					"firstPlural": "įstatytumėme, įstatytumėm, įstatytume",
+					"secondPlural": "įstatytumėte, įstatytumėt",
+					"thirdPlural": "įstatytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įstatyk, įstatyki",
+					"secondPlural": "įstatykite, įstatykit",
+					"firstPlural": "įstatykime, įstatykim"
 				}
 			}
 		}

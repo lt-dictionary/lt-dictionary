@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rim̃ti",
 	"plain": "rimti",
+	"stressedForms": [
+		"rim̃ti"
+	],
+	"plainForms": [
+		"rimti",
+		"rimstu",
+		"rimau",
+		"rimdavau",
+		"rimsiu",
+		"rimčiau",
+		"rimsti",
+		"rimai",
+		"rimdavai",
+		"rimsi",
+		"rimtum",
+		"rimtumei",
+		"rimsta",
+		"rimo",
+		"rimdavo",
+		"rims",
+		"rimtų",
+		"rimstame",
+		"rimstam",
+		"rimome",
+		"rimom",
+		"rimdavome",
+		"rimdavom",
+		"rimsime",
+		"rimsim",
+		"rimtumėme",
+		"rimtumėm",
+		"rimtume",
+		"rimstate",
+		"rimstat",
+		"rimote",
+		"rimot",
+		"rimdavote",
+		"rimdavot",
+		"rimsite",
+		"rimsit",
+		"rimtumėte",
+		"rimtumėt",
+		"rimk",
+		"rimki",
+		"rimkime",
+		"rimkim",
+		"rimkite",
+		"rimkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rim̃k, rim̃ki",
 					"secondPlural": "rim̃kite, rim̃kit",
 					"firstPlural": "rim̃kime, rim̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rimstu",
+					"secondSingular": "rimsti",
+					"thirdSingular": "rimsta",
+					"firstPlural": "rimstame, rimstam",
+					"secondPlural": "rimstate, rimstat",
+					"thirdPlural": "rimsta"
+				},
+				"past": {
+					"firstSingular": "rimau",
+					"secondSingular": "rimai",
+					"thirdSingular": "rimo",
+					"firstPlural": "rimome, rimom",
+					"secondPlural": "rimote, rimot",
+					"thirdPlural": "rimo"
+				},
+				"pastFrequent": {
+					"firstSingular": "rimdavau",
+					"secondSingular": "rimdavai",
+					"thirdSingular": "rimdavo",
+					"firstPlural": "rimdavome, rimdavom",
+					"secondPlural": "rimdavote, rimdavot",
+					"thirdPlural": "rimdavo"
+				},
+				"future": {
+					"firstSingular": "rimsiu",
+					"secondSingular": "rimsi",
+					"thirdSingular": "rims",
+					"firstPlural": "rimsime, rimsim",
+					"secondPlural": "rimsite, rimsit",
+					"thirdPlural": "rims"
+				},
+				"conditional": {
+					"firstSingular": "rimčiau",
+					"secondSingular": "rimtum, rimtumei",
+					"thirdSingular": "rimtų",
+					"firstPlural": "rimtumėme, rimtumėm, rimtume",
+					"secondPlural": "rimtumėte, rimtumėt",
+					"thirdPlural": "rimtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rimk, rimki",
+					"secondPlural": "rimkite, rimkit",
+					"firstPlural": "rimkime, rimkim"
 				}
 			}
 		}

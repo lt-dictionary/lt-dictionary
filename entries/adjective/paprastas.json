@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "pàprastas",
 	"plain": "paprastas",
+	"stressedForms": [
+		"pàprastas"
+	],
+	"plainForms": [
+		"paprastas",
+		"paprasti",
+		"paprasta",
+		"paprastos",
+		"paprasto",
+		"paprastų",
+		"paprastam",
+		"paprastiems",
+		"paprastai",
+		"paprastoms",
+		"paprastą",
+		"paprastus",
+		"paprastu",
+		"paprastais",
+		"paprastomis",
+		"paprastame",
+		"paprastuose",
+		"paprastoje",
+		"paprastose",
+		"paprastasis",
+		"paprastieji",
+		"paprastoji",
+		"paprastosios",
+		"paprastojo",
+		"paprastųjų",
+		"paprastajam",
+		"paprastiesiems",
+		"paprastajai",
+		"paprastosioms",
+		"paprastąjį",
+		"paprastuosius",
+		"paprastąją",
+		"paprastąsias",
+		"paprastuoju",
+		"paprastaisiais",
+		"paprastąja",
+		"paprastosiomis",
+		"paprastajame",
+		"paprastuosiuose",
+		"paprastojoje",
+		"paprastosiose",
+		"paprastesnis",
+		"paprastesni",
+		"paprastesnė",
+		"paprastesnės",
+		"paprastesnio",
+		"paprastesnių",
+		"paprastesniam",
+		"paprastesniems",
+		"paprastesnei",
+		"paprastesnėms",
+		"paprastesnį",
+		"paprastesnius",
+		"paprastesnę",
+		"paprastesnes",
+		"paprastesniu",
+		"paprastesniais",
+		"paprastesne",
+		"paprastesnėmis",
+		"paprastesniame",
+		"paprastesniuose",
+		"paprastesnėje",
+		"paprastesnėse",
+		"paprasčiausias",
+		"paprasčiausi",
+		"paprasčiausia",
+		"paprasčiausios",
+		"paprasčiausio",
+		"paprasčiausių",
+		"paprasčiausiam",
+		"paprasčiausiems",
+		"paprasčiausiai",
+		"paprasčiausioms",
+		"paprasčiausią",
+		"paprasčiausius",
+		"paprasčiausiu",
+		"paprasčiausiais",
+		"paprasčiausiomis",
+		"paprasčiausiame",
+		"paprasčiausiuose",
+		"paprasčiausioje",
+		"paprasčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "paprasčiáusiomis",
 					"locative": "paprasčiáusiose",
 					"vocative": "paprasčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "paprastas",
+					"genitive": "paprasto",
+					"dative": "paprastam",
+					"accusative": "paprastą",
+					"instrumental": "paprastu",
+					"locative": "paprastame",
+					"vocative": "paprastas"
+				},
+				"masculine.plural": {
+					"nominative": "paprasti",
+					"genitive": "paprastų",
+					"dative": "paprastiems",
+					"accusative": "paprastus",
+					"instrumental": "paprastais",
+					"locative": "paprastuose",
+					"vocative": "paprasti"
+				},
+				"feminine.singular": {
+					"nominative": "paprasta",
+					"genitive": "paprastos",
+					"dative": "paprastai",
+					"accusative": "paprastą",
+					"instrumental": "paprasta",
+					"locative": "paprastoje",
+					"vocative": "paprasta"
+				},
+				"feminine.plural": {
+					"nominative": "paprastos",
+					"genitive": "paprastų",
+					"dative": "paprastoms",
+					"accusative": "paprastas",
+					"instrumental": "paprastomis",
+					"locative": "paprastose",
+					"vocative": "paprastos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "paprastasis",
+					"genitive": "paprastojo",
+					"dative": "paprastajam",
+					"accusative": "paprastąjį",
+					"instrumental": "paprastuoju",
+					"locative": "paprastajame",
+					"vocative": "paprastasis"
+				},
+				"masculine.plural": {
+					"nominative": "paprastieji",
+					"genitive": "paprastųjų",
+					"dative": "paprastiesiems",
+					"accusative": "paprastuosius",
+					"instrumental": "paprastaisiais",
+					"locative": "paprastuosiuose",
+					"vocative": "paprastieji"
+				},
+				"feminine.singular": {
+					"nominative": "paprastoji",
+					"genitive": "paprastosios",
+					"dative": "paprastajai",
+					"accusative": "paprastąją",
+					"instrumental": "paprastąja",
+					"locative": "paprastojoje",
+					"vocative": "paprastoji"
+				},
+				"feminine.plural": {
+					"nominative": "paprastosios",
+					"genitive": "paprastųjų",
+					"dative": "paprastosioms",
+					"accusative": "paprastąsias",
+					"instrumental": "paprastosiomis",
+					"locative": "paprastosiose",
+					"vocative": "paprastosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "paprastesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "paprastesnis",
+					"genitive": "paprastesnio",
+					"dative": "paprastesniam",
+					"accusative": "paprastesnį",
+					"instrumental": "paprastesniu",
+					"locative": "paprastesniame",
+					"vocative": "paprastesnis"
+				},
+				"masculine.plural": {
+					"nominative": "paprastesni",
+					"genitive": "paprastesnių",
+					"dative": "paprastesniems",
+					"accusative": "paprastesnius",
+					"instrumental": "paprastesniais",
+					"locative": "paprastesniuose",
+					"vocative": "paprastesni"
+				},
+				"feminine.singular": {
+					"nominative": "paprastesnė",
+					"genitive": "paprastesnės",
+					"dative": "paprastesnei",
+					"accusative": "paprastesnę",
+					"instrumental": "paprastesne",
+					"locative": "paprastesnėje",
+					"vocative": "paprastesnė"
+				},
+				"feminine.plural": {
+					"nominative": "paprastesnės",
+					"genitive": "paprastesnių",
+					"dative": "paprastesnėms",
+					"accusative": "paprastesnes",
+					"instrumental": "paprastesnėmis",
+					"locative": "paprastesnėse",
+					"vocative": "paprastesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "paprasčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "paprasčiausias",
+					"genitive": "paprasčiausio",
+					"dative": "paprasčiausiam",
+					"accusative": "paprasčiausią",
+					"instrumental": "paprasčiausiu",
+					"locative": "paprasčiausiame",
+					"vocative": "paprasčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "paprasčiausi",
+					"genitive": "paprasčiausių",
+					"dative": "paprasčiausiems",
+					"accusative": "paprasčiausius",
+					"instrumental": "paprasčiausiais",
+					"locative": "paprasčiausiuose",
+					"vocative": "paprasčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "paprasčiausia",
+					"genitive": "paprasčiausios",
+					"dative": "paprasčiausiai",
+					"accusative": "paprasčiausią",
+					"instrumental": "paprasčiausia",
+					"locative": "paprasčiausioje",
+					"vocative": "paprasčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "paprasčiausios",
+					"genitive": "paprasčiausių",
+					"dative": "paprasčiausioms",
+					"accusative": "paprasčiausias",
+					"instrumental": "paprasčiausiomis",
+					"locative": "paprasčiausiose",
+					"vocative": "paprasčiausios"
 				}
 			}
 		}

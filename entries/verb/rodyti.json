@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ródyti",
 	"plain": "rodyti",
+	"stressedForms": [
+		"ródyti"
+	],
+	"plainForms": [
+		"rodyti",
+		"rodau",
+		"rodžiau",
+		"rodydavau",
+		"rodysiu",
+		"rodyčiau",
+		"rodai",
+		"rodei",
+		"rodydavai",
+		"rodysi",
+		"rodytum",
+		"rodytumei",
+		"rodo",
+		"rodė",
+		"rodydavo",
+		"rodys",
+		"rodytų",
+		"rodome",
+		"rodom",
+		"rodėme",
+		"rodėm",
+		"rodydavome",
+		"rodydavom",
+		"rodysime",
+		"rodysim",
+		"rodytumėme",
+		"rodytumėm",
+		"rodytume",
+		"rodote",
+		"rodot",
+		"rodėte",
+		"rodėt",
+		"rodydavote",
+		"rodydavot",
+		"rodysite",
+		"rodysit",
+		"rodytumėte",
+		"rodytumėt",
+		"rodyk",
+		"rodyki",
+		"rodykime",
+		"rodykim",
+		"rodykite",
+		"rodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ródyk, ródyki",
 					"secondPlural": "ródykite, ródykit",
 					"firstPlural": "ródykime, ródykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rodau",
+					"secondSingular": "rodai",
+					"thirdSingular": "rodo",
+					"firstPlural": "rodome, rodom",
+					"secondPlural": "rodote, rodot",
+					"thirdPlural": "rodo"
+				},
+				"past": {
+					"firstSingular": "rodžiau",
+					"secondSingular": "rodei",
+					"thirdSingular": "rodė",
+					"firstPlural": "rodėme, rodėm",
+					"secondPlural": "rodėte, rodėt",
+					"thirdPlural": "rodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rodydavau",
+					"secondSingular": "rodydavai",
+					"thirdSingular": "rodydavo",
+					"firstPlural": "rodydavome, rodydavom",
+					"secondPlural": "rodydavote, rodydavot",
+					"thirdPlural": "rodydavo"
+				},
+				"future": {
+					"firstSingular": "rodysiu",
+					"secondSingular": "rodysi",
+					"thirdSingular": "rodys",
+					"firstPlural": "rodysime, rodysim",
+					"secondPlural": "rodysite, rodysit",
+					"thirdPlural": "rodys"
+				},
+				"conditional": {
+					"firstSingular": "rodyčiau",
+					"secondSingular": "rodytum, rodytumei",
+					"thirdSingular": "rodytų",
+					"firstPlural": "rodytumėme, rodytumėm, rodytume",
+					"secondPlural": "rodytumėte, rodytumėt",
+					"thirdPlural": "rodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rodyk, rodyki",
+					"secondPlural": "rodykite, rodykit",
+					"firstPlural": "rodykime, rodykim"
 				}
 			}
 		}

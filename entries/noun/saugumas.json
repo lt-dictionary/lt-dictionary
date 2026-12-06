@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "saugùmas",
 	"plain": "saugumas",
+	"stressedForms": [
+		"saugùmas"
+	],
+	"plainForms": [
+		"saugumas",
+		"saugumai",
+		"saugumo",
+		"saugumų",
+		"saugumui",
+		"saugumams",
+		"saugumą",
+		"saugumus",
+		"saugumu",
+		"saugumais",
+		"saugume",
+		"saugumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "saugùmais",
 					"locative": "saugùmuose",
 					"vocative": "saugùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "saugumas",
+					"genitive": "saugumo",
+					"dative": "saugumui",
+					"accusative": "saugumą",
+					"instrumental": "saugumu",
+					"locative": "saugume",
+					"vocative": "saugume"
+				},
+				"plural": {
+					"nominative": "saugumai",
+					"genitive": "saugumų",
+					"dative": "saugumams",
+					"accusative": "saugumus",
+					"instrumental": "saugumais",
+					"locative": "saugumuose",
+					"vocative": "saugumai"
 				}
 			}
 		}

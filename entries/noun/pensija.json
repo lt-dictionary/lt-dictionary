@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "peñsija",
 	"plain": "pensija",
+	"stressedForms": [
+		"peñsija"
+	],
+	"plainForms": [
+		"pensija",
+		"pensijos",
+		"pensijų",
+		"pensijai",
+		"pensijoms",
+		"pensiją",
+		"pensijas",
+		"pensijomis",
+		"pensijoje",
+		"pensijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "peñsijomis",
 					"locative": "peñsijose",
 					"vocative": "peñsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pensija",
+					"genitive": "pensijos",
+					"dative": "pensijai",
+					"accusative": "pensiją",
+					"instrumental": "pensija",
+					"locative": "pensijoje",
+					"vocative": "pensija"
+				},
+				"plural": {
+					"nominative": "pensijos",
+					"genitive": "pensijų",
+					"dative": "pensijoms",
+					"accusative": "pensijas",
+					"instrumental": "pensijomis",
+					"locative": "pensijose",
+					"vocative": "pensijos"
 				}
 			}
 		}

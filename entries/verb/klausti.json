@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "kláusti",
 	"plain": "klausti",
+	"stressedForms": [
+		"kláusti"
+	],
+	"plainForms": [
+		"klausti",
+		"klausiu",
+		"klausiau",
+		"klausdavau",
+		"klausčiau",
+		"klausi",
+		"klausei",
+		"klausdavai",
+		"klaustum",
+		"klaustumei",
+		"klausia",
+		"klausė",
+		"klausdavo",
+		"klaus",
+		"klaustų",
+		"klausiame",
+		"klausiam",
+		"klausėme",
+		"klausėm",
+		"klausdavome",
+		"klausdavom",
+		"klausime",
+		"klausim",
+		"klaustumėme",
+		"klaustumėm",
+		"klaustume",
+		"klausiate",
+		"klausiat",
+		"klausėte",
+		"klausėt",
+		"klausdavote",
+		"klausdavot",
+		"klausite",
+		"klausit",
+		"klaustumėte",
+		"klaustumėt",
+		"klausk",
+		"klauski",
+		"klauskime",
+		"klauskim",
+		"klauskite",
+		"klauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "kláusk, kláuski",
 					"secondPlural": "kláuskite, kláuskit",
 					"firstPlural": "kláuskime, kláuskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klausiu",
+					"secondSingular": "klausi",
+					"thirdSingular": "klausia",
+					"firstPlural": "klausiame, klausiam",
+					"secondPlural": "klausiate, klausiat",
+					"thirdPlural": "klausia"
+				},
+				"past": {
+					"firstSingular": "klausiau",
+					"secondSingular": "klausei",
+					"thirdSingular": "klausė",
+					"firstPlural": "klausėme, klausėm",
+					"secondPlural": "klausėte, klausėt",
+					"thirdPlural": "klausė"
+				},
+				"pastFrequent": {
+					"firstSingular": "klausdavau",
+					"secondSingular": "klausdavai",
+					"thirdSingular": "klausdavo",
+					"firstPlural": "klausdavome, klausdavom",
+					"secondPlural": "klausdavote, klausdavot",
+					"thirdPlural": "klausdavo"
+				},
+				"future": {
+					"firstSingular": "klausiu",
+					"secondSingular": "klausi",
+					"thirdSingular": "klaus",
+					"firstPlural": "klausime, klausim",
+					"secondPlural": "klausite, klausit",
+					"thirdPlural": "klaus"
+				},
+				"conditional": {
+					"firstSingular": "klausčiau",
+					"secondSingular": "klaustum, klaustumei",
+					"thirdSingular": "klaustų",
+					"firstPlural": "klaustumėme, klaustumėm, klaustume",
+					"secondPlural": "klaustumėte, klaustumėt",
+					"thirdPlural": "klaustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klausk, klauski",
+					"secondPlural": "klauskite, klauskit",
+					"firstPlural": "klauskime, klauskim"
 				}
 			}
 		}

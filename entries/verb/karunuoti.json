@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "karūnúoti",
 	"plain": "karūnuoti",
+	"stressedForms": [
+		"karūnúoti"
+	],
+	"plainForms": [
+		"karūnuoti",
+		"karūnuoju",
+		"karūnavau",
+		"karūnuodavau",
+		"karūnuosiu",
+		"karūnuočiau",
+		"karūnuoji",
+		"karūnavai",
+		"karūnuodavai",
+		"karūnuosi",
+		"karūnuotum",
+		"karūnuotumei",
+		"karūnuoja",
+		"karūnavo",
+		"karūnuodavo",
+		"karūnuos",
+		"karūnuotų",
+		"karūnuojame",
+		"karūnuojam",
+		"karūnavome",
+		"karūnavom",
+		"karūnuodavome",
+		"karūnuodavom",
+		"karūnuosime",
+		"karūnuosim",
+		"karūnuotumėme",
+		"karūnuotumėm",
+		"karūnuotume",
+		"karūnuojate",
+		"karūnuojat",
+		"karūnavote",
+		"karūnavot",
+		"karūnuodavote",
+		"karūnuodavot",
+		"karūnuosite",
+		"karūnuosit",
+		"karūnuotumėte",
+		"karūnuotumėt",
+		"karūnuok",
+		"karūnuoki",
+		"karūnuokime",
+		"karūnuokim",
+		"karūnuokite",
+		"karūnuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "karūnúok, karūnúoki",
 					"secondPlural": "karūnúokite, karūnúokit",
 					"firstPlural": "karūnúokime, karūnúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "karūnuoju",
+					"secondSingular": "karūnuoji",
+					"thirdSingular": "karūnuoja",
+					"firstPlural": "karūnuojame, karūnuojam",
+					"secondPlural": "karūnuojate, karūnuojat",
+					"thirdPlural": "karūnuoja"
+				},
+				"past": {
+					"firstSingular": "karūnavau",
+					"secondSingular": "karūnavai",
+					"thirdSingular": "karūnavo",
+					"firstPlural": "karūnavome, karūnavom",
+					"secondPlural": "karūnavote, karūnavot",
+					"thirdPlural": "karūnavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "karūnuodavau",
+					"secondSingular": "karūnuodavai",
+					"thirdSingular": "karūnuodavo",
+					"firstPlural": "karūnuodavome, karūnuodavom",
+					"secondPlural": "karūnuodavote, karūnuodavot",
+					"thirdPlural": "karūnuodavo"
+				},
+				"future": {
+					"firstSingular": "karūnuosiu",
+					"secondSingular": "karūnuosi",
+					"thirdSingular": "karūnuos",
+					"firstPlural": "karūnuosime, karūnuosim",
+					"secondPlural": "karūnuosite, karūnuosit",
+					"thirdPlural": "karūnuos"
+				},
+				"conditional": {
+					"firstSingular": "karūnuočiau",
+					"secondSingular": "karūnuotum, karūnuotumei",
+					"thirdSingular": "karūnuotų",
+					"firstPlural": "karūnuotumėme, karūnuotumėm, karūnuotume",
+					"secondPlural": "karūnuotumėte, karūnuotumėt",
+					"thirdPlural": "karūnuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "karūnuok, karūnuoki",
+					"secondPlural": "karūnuokite, karūnuokit",
+					"firstPlural": "karūnuokime, karūnuokim"
 				}
 			}
 		}

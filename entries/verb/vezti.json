@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vèžti",
 	"plain": "vežti",
+	"stressedForms": [
+		"vèžti"
+	],
+	"plainForms": [
+		"vežti",
+		"vežu",
+		"vežiau",
+		"veždavau",
+		"vešiu",
+		"vežčiau",
+		"veži",
+		"vežei",
+		"veždavai",
+		"veši",
+		"vežtum",
+		"vežtumei",
+		"veža",
+		"vežė",
+		"veždavo",
+		"veš",
+		"vežtų",
+		"vežame",
+		"vežam",
+		"vežėme",
+		"vežėm",
+		"veždavome",
+		"veždavom",
+		"vešime",
+		"vešim",
+		"vežtumėme",
+		"vežtumėm",
+		"vežtume",
+		"vežate",
+		"vežat",
+		"vežėte",
+		"vežėt",
+		"veždavote",
+		"veždavot",
+		"vešite",
+		"vešit",
+		"vežtumėte",
+		"vežtumėt",
+		"vežk",
+		"vežki",
+		"vežkime",
+		"vežkim",
+		"vežkite",
+		"vežkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vèžk, vèžki",
 					"secondPlural": "vèžkite, vèžkit",
 					"firstPlural": "vèžkime, vèžkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vežu",
+					"secondSingular": "veži",
+					"thirdSingular": "veža",
+					"firstPlural": "vežame, vežam",
+					"secondPlural": "vežate, vežat",
+					"thirdPlural": "veža"
+				},
+				"past": {
+					"firstSingular": "vežiau",
+					"secondSingular": "vežei",
+					"thirdSingular": "vežė",
+					"firstPlural": "vežėme, vežėm",
+					"secondPlural": "vežėte, vežėt",
+					"thirdPlural": "vežė"
+				},
+				"pastFrequent": {
+					"firstSingular": "veždavau",
+					"secondSingular": "veždavai",
+					"thirdSingular": "veždavo",
+					"firstPlural": "veždavome, veždavom",
+					"secondPlural": "veždavote, veždavot",
+					"thirdPlural": "veždavo"
+				},
+				"future": {
+					"firstSingular": "vešiu",
+					"secondSingular": "veši",
+					"thirdSingular": "veš",
+					"firstPlural": "vešime, vešim",
+					"secondPlural": "vešite, vešit",
+					"thirdPlural": "veš"
+				},
+				"conditional": {
+					"firstSingular": "vežčiau",
+					"secondSingular": "vežtum, vežtumei",
+					"thirdSingular": "vežtų",
+					"firstPlural": "vežtumėme, vežtumėm, vežtume",
+					"secondPlural": "vežtumėte, vežtumėt",
+					"thirdPlural": "vežtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vežk, vežki",
+					"secondPlural": "vežkite, vežkit",
+					"firstPlural": "vežkime, vežkim"
 				}
 			}
 		}

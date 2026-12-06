@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "šaltìnis",
 	"plain": "šaltinis",
+	"stressedForms": [
+		"šaltìnis"
+	],
+	"plainForms": [
+		"šaltinis",
+		"šaltiniai",
+		"šaltinio",
+		"šaltinių",
+		"šaltiniui",
+		"šaltiniams",
+		"šaltinį",
+		"šaltinius",
+		"šaltiniu",
+		"šaltiniais",
+		"šaltinyje",
+		"šaltiniuose",
+		"šaltini"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "šaltìniais",
 					"locative": "šaltìniuose",
 					"vocative": "šaltìniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šaltinis",
+					"genitive": "šaltinio",
+					"dative": "šaltiniui",
+					"accusative": "šaltinį",
+					"instrumental": "šaltiniu",
+					"locative": "šaltinyje",
+					"vocative": "šaltini"
+				},
+				"plural": {
+					"nominative": "šaltiniai",
+					"genitive": "šaltinių",
+					"dative": "šaltiniams",
+					"accusative": "šaltinius",
+					"instrumental": "šaltiniais",
+					"locative": "šaltiniuose",
+					"vocative": "šaltiniai"
 				}
 			}
 		}

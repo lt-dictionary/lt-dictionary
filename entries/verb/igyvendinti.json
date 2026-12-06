@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įgyvéndinti",
 	"plain": "įgyvendinti",
+	"stressedForms": [
+		"įgyvéndinti"
+	],
+	"plainForms": [
+		"įgyvendinti",
+		"įgyvendinu",
+		"įgyvendinau",
+		"įgyvendindavau",
+		"įgyvendinsiu",
+		"įgyvendinčiau",
+		"įgyvendini",
+		"įgyvendinai",
+		"įgyvendindavai",
+		"įgyvendinsi",
+		"įgyvendintum",
+		"įgyvendintumei",
+		"įgyvendina",
+		"įgyvendino",
+		"įgyvendindavo",
+		"įgyvendins",
+		"įgyvendintų",
+		"įgyvendiname",
+		"įgyvendinam",
+		"įgyvendinome",
+		"įgyvendinom",
+		"įgyvendindavome",
+		"įgyvendindavom",
+		"įgyvendinsime",
+		"įgyvendinsim",
+		"įgyvendintumėme",
+		"įgyvendintumėm",
+		"įgyvendintume",
+		"įgyvendinate",
+		"įgyvendinat",
+		"įgyvendinote",
+		"įgyvendinot",
+		"įgyvendindavote",
+		"įgyvendindavot",
+		"įgyvendinsite",
+		"įgyvendinsit",
+		"įgyvendintumėte",
+		"įgyvendintumėt",
+		"įgyvendink",
+		"įgyvendinki",
+		"įgyvendinkime",
+		"įgyvendinkim",
+		"įgyvendinkite",
+		"įgyvendinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įgyvéndink, įgyvéndinki",
 					"secondPlural": "įgyvéndinkite, įgyvéndinkit",
 					"firstPlural": "įgyvéndinkime, įgyvéndinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įgyvendinu",
+					"secondSingular": "įgyvendini",
+					"thirdSingular": "įgyvendina",
+					"firstPlural": "įgyvendiname, įgyvendinam",
+					"secondPlural": "įgyvendinate, įgyvendinat",
+					"thirdPlural": "įgyvendina"
+				},
+				"past": {
+					"firstSingular": "įgyvendinau",
+					"secondSingular": "įgyvendinai",
+					"thirdSingular": "įgyvendino",
+					"firstPlural": "įgyvendinome, įgyvendinom",
+					"secondPlural": "įgyvendinote, įgyvendinot",
+					"thirdPlural": "įgyvendino"
+				},
+				"pastFrequent": {
+					"firstSingular": "įgyvendindavau",
+					"secondSingular": "įgyvendindavai",
+					"thirdSingular": "įgyvendindavo",
+					"firstPlural": "įgyvendindavome, įgyvendindavom",
+					"secondPlural": "įgyvendindavote, įgyvendindavot",
+					"thirdPlural": "įgyvendindavo"
+				},
+				"future": {
+					"firstSingular": "įgyvendinsiu",
+					"secondSingular": "įgyvendinsi",
+					"thirdSingular": "įgyvendins",
+					"firstPlural": "įgyvendinsime, įgyvendinsim",
+					"secondPlural": "įgyvendinsite, įgyvendinsit",
+					"thirdPlural": "įgyvendins"
+				},
+				"conditional": {
+					"firstSingular": "įgyvendinčiau",
+					"secondSingular": "įgyvendintum, įgyvendintumei",
+					"thirdSingular": "įgyvendintų",
+					"firstPlural": "įgyvendintumėme, įgyvendintumėm, įgyvendintume",
+					"secondPlural": "įgyvendintumėte, įgyvendintumėt",
+					"thirdPlural": "įgyvendintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įgyvendink, įgyvendinki",
+					"secondPlural": "įgyvendinkite, įgyvendinkit",
+					"firstPlural": "įgyvendinkime, įgyvendinkim"
 				}
 			}
 		}

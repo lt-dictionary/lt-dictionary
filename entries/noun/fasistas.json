@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fašìstas",
 	"plain": "fašistas",
+	"stressedForms": [
+		"fašìstas"
+	],
+	"plainForms": [
+		"fašistas",
+		"fašistai",
+		"fašisto",
+		"fašistų",
+		"fašistui",
+		"fašistams",
+		"fašistą",
+		"fašistus",
+		"fašistu",
+		"fašistais",
+		"fašiste",
+		"fašistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fašìstais",
 					"locative": "fašìstuose",
 					"vocative": "fašìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fašistas",
+					"genitive": "fašisto",
+					"dative": "fašistui",
+					"accusative": "fašistą",
+					"instrumental": "fašistu",
+					"locative": "fašiste",
+					"vocative": "fašiste"
+				},
+				"plural": {
+					"nominative": "fašistai",
+					"genitive": "fašistų",
+					"dative": "fašistams",
+					"accusative": "fašistus",
+					"instrumental": "fašistais",
+					"locative": "fašistuose",
+					"vocative": "fašistai"
 				}
 			}
 		}

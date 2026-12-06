@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pritar̃ti",
 	"plain": "pritarti",
+	"stressedForms": [
+		"pritar̃ti"
+	],
+	"plainForms": [
+		"pritarti",
+		"pritariu",
+		"pritariau",
+		"pritardavau",
+		"pritarsiu",
+		"pritarčiau",
+		"pritari",
+		"pritarei",
+		"pritardavai",
+		"pritarsi",
+		"pritartum",
+		"pritartumei",
+		"pritaria",
+		"pritarė",
+		"pritardavo",
+		"pritars",
+		"pritartų",
+		"pritariame",
+		"pritariam",
+		"pritarėme",
+		"pritarėm",
+		"pritardavome",
+		"pritardavom",
+		"pritarsime",
+		"pritarsim",
+		"pritartumėme",
+		"pritartumėm",
+		"pritartume",
+		"pritariate",
+		"pritariat",
+		"pritarėte",
+		"pritarėt",
+		"pritardavote",
+		"pritardavot",
+		"pritarsite",
+		"pritarsit",
+		"pritartumėte",
+		"pritartumėt",
+		"pritark",
+		"pritarki",
+		"pritarkime",
+		"pritarkim",
+		"pritarkite",
+		"pritarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pritar̃k, pritar̃ki",
 					"secondPlural": "pritar̃kite, pritar̃kit",
 					"firstPlural": "pritar̃kime, pritar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pritariu",
+					"secondSingular": "pritari",
+					"thirdSingular": "pritaria",
+					"firstPlural": "pritariame, pritariam",
+					"secondPlural": "pritariate, pritariat",
+					"thirdPlural": "pritaria"
+				},
+				"past": {
+					"firstSingular": "pritariau",
+					"secondSingular": "pritarei",
+					"thirdSingular": "pritarė",
+					"firstPlural": "pritarėme, pritarėm",
+					"secondPlural": "pritarėte, pritarėt",
+					"thirdPlural": "pritarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pritardavau",
+					"secondSingular": "pritardavai",
+					"thirdSingular": "pritardavo",
+					"firstPlural": "pritardavome, pritardavom",
+					"secondPlural": "pritardavote, pritardavot",
+					"thirdPlural": "pritardavo"
+				},
+				"future": {
+					"firstSingular": "pritarsiu",
+					"secondSingular": "pritarsi",
+					"thirdSingular": "pritars",
+					"firstPlural": "pritarsime, pritarsim",
+					"secondPlural": "pritarsite, pritarsit",
+					"thirdPlural": "pritars"
+				},
+				"conditional": {
+					"firstSingular": "pritarčiau",
+					"secondSingular": "pritartum, pritartumei",
+					"thirdSingular": "pritartų",
+					"firstPlural": "pritartumėme, pritartumėm, pritartume",
+					"secondPlural": "pritartumėte, pritartumėt",
+					"thirdPlural": "pritartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pritark, pritarki",
+					"secondPlural": "pritarkite, pritarkit",
+					"firstPlural": "pritarkime, pritarkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsitìkti",
 	"plain": "atsitikti",
+	"stressedForms": [
+		"atsitìkti"
+	],
+	"plainForms": [
+		"atsitikti",
+		"atsitinku",
+		"atsitikau",
+		"atsitikdavau",
+		"atsitiksiu",
+		"atsitikčiau",
+		"atsitinki",
+		"atsitikai",
+		"atsitikdavai",
+		"atsitiksi",
+		"atsitiktum",
+		"atsitiktumei",
+		"atsitinka",
+		"atsitiko",
+		"atsitikdavo",
+		"atsitiks",
+		"atsitiktų",
+		"atsitinkame",
+		"atsitinkam",
+		"atsitikome",
+		"atsitikom",
+		"atsitikdavome",
+		"atsitikdavom",
+		"atsitiksime",
+		"atsitiksim",
+		"atsitiktumėme",
+		"atsitiktumėm",
+		"atsitiktume",
+		"atsitinkate",
+		"atsitinkat",
+		"atsitikote",
+		"atsitikot",
+		"atsitikdavote",
+		"atsitikdavot",
+		"atsitiksite",
+		"atsitiksit",
+		"atsitiktumėte",
+		"atsitiktumėt",
+		"atsitik",
+		"atsitiki",
+		"atsitikime",
+		"atsitikim",
+		"atsitikite",
+		"atsitikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsitìk, atsitìki",
 					"secondPlural": "atsitìkite, atsitìkit",
 					"firstPlural": "atsitìkime, atsitìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsitinku",
+					"secondSingular": "atsitinki",
+					"thirdSingular": "atsitinka",
+					"firstPlural": "atsitinkame, atsitinkam",
+					"secondPlural": "atsitinkate, atsitinkat",
+					"thirdPlural": "atsitinka"
+				},
+				"past": {
+					"firstSingular": "atsitikau",
+					"secondSingular": "atsitikai",
+					"thirdSingular": "atsitiko",
+					"firstPlural": "atsitikome, atsitikom",
+					"secondPlural": "atsitikote, atsitikot",
+					"thirdPlural": "atsitiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsitikdavau",
+					"secondSingular": "atsitikdavai",
+					"thirdSingular": "atsitikdavo",
+					"firstPlural": "atsitikdavome, atsitikdavom",
+					"secondPlural": "atsitikdavote, atsitikdavot",
+					"thirdPlural": "atsitikdavo"
+				},
+				"future": {
+					"firstSingular": "atsitiksiu",
+					"secondSingular": "atsitiksi",
+					"thirdSingular": "atsitiks",
+					"firstPlural": "atsitiksime, atsitiksim",
+					"secondPlural": "atsitiksite, atsitiksit",
+					"thirdPlural": "atsitiks"
+				},
+				"conditional": {
+					"firstSingular": "atsitikčiau",
+					"secondSingular": "atsitiktum, atsitiktumei",
+					"thirdSingular": "atsitiktų",
+					"firstPlural": "atsitiktumėme, atsitiktumėm, atsitiktume",
+					"secondPlural": "atsitiktumėte, atsitiktumėt",
+					"thirdPlural": "atsitiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsitik, atsitiki",
+					"secondPlural": "atsitikite, atsitikit",
+					"firstPlural": "atsitikime, atsitikim"
 				}
 			}
 		}

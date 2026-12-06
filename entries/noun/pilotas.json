@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pilòtas",
 	"plain": "pilotas",
+	"stressedForms": [
+		"pilòtas"
+	],
+	"plainForms": [
+		"pilotas",
+		"pilotai",
+		"piloto",
+		"pilotų",
+		"pilotui",
+		"pilotams",
+		"pilotą",
+		"pilotus",
+		"pilotu",
+		"pilotais",
+		"pilote",
+		"pilotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pilòtais",
 					"locative": "pilòtuose",
 					"vocative": "pilòtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pilotas",
+					"genitive": "piloto",
+					"dative": "pilotui",
+					"accusative": "pilotą",
+					"instrumental": "pilotu",
+					"locative": "pilote",
+					"vocative": "pilote"
+				},
+				"plural": {
+					"nominative": "pilotai",
+					"genitive": "pilotų",
+					"dative": "pilotams",
+					"accusative": "pilotus",
+					"instrumental": "pilotais",
+					"locative": "pilotuose",
+					"vocative": "pilotai"
 				}
 			}
 		}

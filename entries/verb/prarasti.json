@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "praràsti",
 	"plain": "prarasti",
+	"stressedForms": [
+		"praràsti"
+	],
+	"plainForms": [
+		"prarasti",
+		"prarandu",
+		"praradau",
+		"prarasdavau",
+		"prarasiu",
+		"prarasčiau",
+		"prarandi",
+		"praradai",
+		"prarasdavai",
+		"prarasi",
+		"prarastum",
+		"prarastumei",
+		"praranda",
+		"prarado",
+		"prarasdavo",
+		"praras",
+		"prarastų",
+		"prarandame",
+		"prarandam",
+		"praradome",
+		"praradom",
+		"prarasdavome",
+		"prarasdavom",
+		"prarasime",
+		"prarasim",
+		"prarastumėme",
+		"prarastumėm",
+		"prarastume",
+		"prarandate",
+		"prarandat",
+		"praradote",
+		"praradot",
+		"prarasdavote",
+		"prarasdavot",
+		"prarasite",
+		"prarasit",
+		"prarastumėte",
+		"prarastumėt",
+		"prarask",
+		"praraski",
+		"praraskime",
+		"praraskim",
+		"praraskite",
+		"praraskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "praràsk, praràski",
 					"secondPlural": "praràskite, praràskit",
 					"firstPlural": "praràskime, praràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prarandu",
+					"secondSingular": "prarandi",
+					"thirdSingular": "praranda",
+					"firstPlural": "prarandame, prarandam",
+					"secondPlural": "prarandate, prarandat",
+					"thirdPlural": "praranda"
+				},
+				"past": {
+					"firstSingular": "praradau",
+					"secondSingular": "praradai",
+					"thirdSingular": "prarado",
+					"firstPlural": "praradome, praradom",
+					"secondPlural": "praradote, praradot",
+					"thirdPlural": "prarado"
+				},
+				"pastFrequent": {
+					"firstSingular": "prarasdavau",
+					"secondSingular": "prarasdavai",
+					"thirdSingular": "prarasdavo",
+					"firstPlural": "prarasdavome, prarasdavom",
+					"secondPlural": "prarasdavote, prarasdavot",
+					"thirdPlural": "prarasdavo"
+				},
+				"future": {
+					"firstSingular": "prarasiu",
+					"secondSingular": "prarasi",
+					"thirdSingular": "praras",
+					"firstPlural": "prarasime, prarasim",
+					"secondPlural": "prarasite, prarasit",
+					"thirdPlural": "praras"
+				},
+				"conditional": {
+					"firstSingular": "prarasčiau",
+					"secondSingular": "prarastum, prarastumei",
+					"thirdSingular": "prarastų",
+					"firstPlural": "prarastumėme, prarastumėm, prarastume",
+					"secondPlural": "prarastumėte, prarastumėt",
+					"thirdPlural": "prarastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prarask, praraski",
+					"secondPlural": "praraskite, praraskit",
+					"firstPlural": "praraskime, praraskim"
 				}
 			}
 		}

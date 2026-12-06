@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "melãgis",
 	"plain": "melagis",
+	"stressedForms": [
+		"melãgis"
+	],
+	"plainForms": [
+		"melagis",
+		"melagiai",
+		"melagio",
+		"melagių",
+		"melagiui",
+		"melagiams",
+		"melagį",
+		"melagius",
+		"melagiu",
+		"melagiais",
+		"melagyje",
+		"melagiuose",
+		"melagi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "melãgiais",
 					"locative": "melãgiuose",
 					"vocative": "melãgiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "melagis",
+					"genitive": "melagio",
+					"dative": "melagiui",
+					"accusative": "melagį",
+					"instrumental": "melagiu",
+					"locative": "melagyje",
+					"vocative": "melagi"
+				},
+				"plural": {
+					"nominative": "melagiai",
+					"genitive": "melagių",
+					"dative": "melagiams",
+					"accusative": "melagius",
+					"instrumental": "melagiais",
+					"locative": "melagiuose",
+					"vocative": "melagiai"
 				}
 			}
 		}

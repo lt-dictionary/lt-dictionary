@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stõtas",
 	"plain": "stotas",
+	"stressedForms": [
+		"stõtas"
+	],
+	"plainForms": [
+		"stotas",
+		"stotai",
+		"stoto",
+		"stotų",
+		"stotui",
+		"stotams",
+		"stotą",
+		"stotus",
+		"stotu",
+		"stotais",
+		"stote",
+		"stotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stõtais",
 					"locative": "stõtuose",
 					"vocative": "stõtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stotas",
+					"genitive": "stoto",
+					"dative": "stotui",
+					"accusative": "stotą",
+					"instrumental": "stotu",
+					"locative": "stote",
+					"vocative": "stote"
+				},
+				"plural": {
+					"nominative": "stotai",
+					"genitive": "stotų",
+					"dative": "stotams",
+					"accusative": "stotus",
+					"instrumental": "stotais",
+					"locative": "stotuose",
+					"vocative": "stotai"
 				}
 			}
 		}

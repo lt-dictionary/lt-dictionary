@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "agrãstas",
 	"plain": "agrastas",
+	"stressedForms": [
+		"agrãstas"
+	],
+	"plainForms": [
+		"agrastas",
+		"agrastai",
+		"agrasto",
+		"agrastų",
+		"agrastui",
+		"agrastams",
+		"agrastą",
+		"agrastus",
+		"agrastu",
+		"agrastais",
+		"agraste",
+		"agrastuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "agrãstais",
 					"locative": "agrãstuose",
 					"vocative": "agrãstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "agrastas",
+					"genitive": "agrasto",
+					"dative": "agrastui",
+					"accusative": "agrastą",
+					"instrumental": "agrastu",
+					"locative": "agraste",
+					"vocative": "agraste"
+				},
+				"plural": {
+					"nominative": "agrastai",
+					"genitive": "agrastų",
+					"dative": "agrastams",
+					"accusative": "agrastus",
+					"instrumental": "agrastais",
+					"locative": "agrastuose",
+					"vocative": "agrastai"
 				}
 			}
 		}

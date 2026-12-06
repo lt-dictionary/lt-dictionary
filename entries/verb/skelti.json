@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skel̃ti",
 	"plain": "skelti",
+	"stressedForms": [
+		"skel̃ti"
+	],
+	"plainForms": [
+		"skelti",
+		"skeliu",
+		"skėliau",
+		"skeldavau",
+		"skelsiu",
+		"skelčiau",
+		"skeli",
+		"skėlei",
+		"skeldavai",
+		"skelsi",
+		"skeltum",
+		"skeltumei",
+		"skelia",
+		"skėlė",
+		"skeldavo",
+		"skels",
+		"skeltų",
+		"skeliame",
+		"skeliam",
+		"skėlėme",
+		"skėlėm",
+		"skeldavome",
+		"skeldavom",
+		"skelsime",
+		"skelsim",
+		"skeltumėme",
+		"skeltumėm",
+		"skeltume",
+		"skeliate",
+		"skeliat",
+		"skėlėte",
+		"skėlėt",
+		"skeldavote",
+		"skeldavot",
+		"skelsite",
+		"skelsit",
+		"skeltumėte",
+		"skeltumėt",
+		"skelk",
+		"skelki",
+		"skelkime",
+		"skelkim",
+		"skelkite",
+		"skelkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skel̃k, skel̃ki",
 					"secondPlural": "skel̃kite, skel̃kit",
 					"firstPlural": "skel̃kime, skel̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skeliu",
+					"secondSingular": "skeli",
+					"thirdSingular": "skelia",
+					"firstPlural": "skeliame, skeliam",
+					"secondPlural": "skeliate, skeliat",
+					"thirdPlural": "skelia"
+				},
+				"past": {
+					"firstSingular": "skėliau",
+					"secondSingular": "skėlei",
+					"thirdSingular": "skėlė",
+					"firstPlural": "skėlėme, skėlėm",
+					"secondPlural": "skėlėte, skėlėt",
+					"thirdPlural": "skėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skeldavau",
+					"secondSingular": "skeldavai",
+					"thirdSingular": "skeldavo",
+					"firstPlural": "skeldavome, skeldavom",
+					"secondPlural": "skeldavote, skeldavot",
+					"thirdPlural": "skeldavo"
+				},
+				"future": {
+					"firstSingular": "skelsiu",
+					"secondSingular": "skelsi",
+					"thirdSingular": "skels",
+					"firstPlural": "skelsime, skelsim",
+					"secondPlural": "skelsite, skelsit",
+					"thirdPlural": "skels"
+				},
+				"conditional": {
+					"firstSingular": "skelčiau",
+					"secondSingular": "skeltum, skeltumei",
+					"thirdSingular": "skeltų",
+					"firstPlural": "skeltumėme, skeltumėm, skeltume",
+					"secondPlural": "skeltumėte, skeltumėt",
+					"thirdPlural": "skeltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skelk, skelki",
+					"secondPlural": "skelkite, skelkit",
+					"firstPlural": "skelkime, skelkim"
 				}
 			}
 		}

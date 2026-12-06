@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bijóti",
 	"plain": "bijoti",
+	"stressedForms": [
+		"bijóti"
+	],
+	"plainForms": [
+		"bijoti",
+		"bijau",
+		"bijojau",
+		"bijodavau",
+		"bijosiu",
+		"bijočiau",
+		"bijai",
+		"bijojai",
+		"bijodavai",
+		"bijosi",
+		"bijotum",
+		"bijotumei",
+		"bijo",
+		"bijojo",
+		"bijodavo",
+		"bijos",
+		"bijotų",
+		"bijome",
+		"bijom",
+		"bijojome",
+		"bijojom",
+		"bijodavome",
+		"bijodavom",
+		"bijosime",
+		"bijosim",
+		"bijotumėme",
+		"bijotumėm",
+		"bijotume",
+		"bijote",
+		"bijot",
+		"bijojote",
+		"bijojot",
+		"bijodavote",
+		"bijodavot",
+		"bijosite",
+		"bijosit",
+		"bijotumėte",
+		"bijotumėt",
+		"bijok",
+		"bijoki",
+		"bijokime",
+		"bijokim",
+		"bijokite",
+		"bijokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bijók, bijóki",
 					"secondPlural": "bijókite, bijókit",
 					"firstPlural": "bijókime, bijókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bijau",
+					"secondSingular": "bijai",
+					"thirdSingular": "bijo",
+					"firstPlural": "bijome, bijom",
+					"secondPlural": "bijote, bijot",
+					"thirdPlural": "bijo"
+				},
+				"past": {
+					"firstSingular": "bijojau",
+					"secondSingular": "bijojai",
+					"thirdSingular": "bijojo",
+					"firstPlural": "bijojome, bijojom",
+					"secondPlural": "bijojote, bijojot",
+					"thirdPlural": "bijojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bijodavau",
+					"secondSingular": "bijodavai",
+					"thirdSingular": "bijodavo",
+					"firstPlural": "bijodavome, bijodavom",
+					"secondPlural": "bijodavote, bijodavot",
+					"thirdPlural": "bijodavo"
+				},
+				"future": {
+					"firstSingular": "bijosiu",
+					"secondSingular": "bijosi",
+					"thirdSingular": "bijos",
+					"firstPlural": "bijosime, bijosim",
+					"secondPlural": "bijosite, bijosit",
+					"thirdPlural": "bijos"
+				},
+				"conditional": {
+					"firstSingular": "bijočiau",
+					"secondSingular": "bijotum, bijotumei",
+					"thirdSingular": "bijotų",
+					"firstPlural": "bijotumėme, bijotumėm, bijotume",
+					"secondPlural": "bijotumėte, bijotumėt",
+					"thirdPlural": "bijotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bijok, bijoki",
+					"secondPlural": "bijokite, bijokit",
+					"firstPlural": "bijokime, bijokim"
 				}
 			}
 		}

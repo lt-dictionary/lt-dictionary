@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãštininkas",
 	"plain": "paštininkas",
+	"stressedForms": [
+		"pãštininkas"
+	],
+	"plainForms": [
+		"paštininkas",
+		"paštininkai",
+		"paštininko",
+		"paštininkų",
+		"paštininkui",
+		"paštininkams",
+		"paštininką",
+		"paštininkus",
+		"paštininku",
+		"paštininkais",
+		"paštininke",
+		"paštininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pãštininkais",
 					"locative": "pãštininkuose",
 					"vocative": "pãštininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paštininkas",
+					"genitive": "paštininko",
+					"dative": "paštininkui",
+					"accusative": "paštininką",
+					"instrumental": "paštininku",
+					"locative": "paštininke",
+					"vocative": "paštininke"
+				},
+				"plural": {
+					"nominative": "paštininkai",
+					"genitive": "paštininkų",
+					"dative": "paštininkams",
+					"accusative": "paštininkus",
+					"instrumental": "paštininkais",
+					"locative": "paštininkuose",
+					"vocative": "paštininkai"
 				}
 			}
 		}

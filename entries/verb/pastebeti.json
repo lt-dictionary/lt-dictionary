@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "pastebė́ti",
 	"plain": "pastebėti",
+	"stressedForms": [
+		"pastebė́ti"
+	],
+	"plainForms": [
+		"pastebėti",
+		"pastebiu",
+		"pastebėjau",
+		"pastebėdavau",
+		"pastebėsiu",
+		"pastebėčiau",
+		"pastebi",
+		"pastebėjai",
+		"pastebėdavai",
+		"pastebėsi",
+		"pastebėtum",
+		"pastebėtumei",
+		"pastebėjo",
+		"pastebėdavo",
+		"pastebės",
+		"pastebėtų",
+		"pastebime",
+		"pastebim",
+		"pastebėjome",
+		"pastebėjom",
+		"pastebėdavome",
+		"pastebėdavom",
+		"pastebėsime",
+		"pastebėsim",
+		"pastebėtumėme",
+		"pastebėtumėm",
+		"pastebėtume",
+		"pastebite",
+		"pastebit",
+		"pastebėjote",
+		"pastebėjot",
+		"pastebėdavote",
+		"pastebėdavot",
+		"pastebėsite",
+		"pastebėsit",
+		"pastebėtumėte",
+		"pastebėtumėt",
+		"pastebėk",
+		"pastebėki",
+		"pastebėkime",
+		"pastebėkim",
+		"pastebėkite",
+		"pastebėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "pastebė́k, pastebė́ki",
 					"secondPlural": "pastebė́kite, pastebė́kit",
 					"firstPlural": "pastebė́kime, pastebė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pastebiu",
+					"secondSingular": "pastebi",
+					"thirdSingular": "pastebi",
+					"firstPlural": "pastebime, pastebim",
+					"secondPlural": "pastebite, pastebit",
+					"thirdPlural": "pastebi"
+				},
+				"past": {
+					"firstSingular": "pastebėjau",
+					"secondSingular": "pastebėjai",
+					"thirdSingular": "pastebėjo",
+					"firstPlural": "pastebėjome, pastebėjom",
+					"secondPlural": "pastebėjote, pastebėjot",
+					"thirdPlural": "pastebėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pastebėdavau",
+					"secondSingular": "pastebėdavai",
+					"thirdSingular": "pastebėdavo",
+					"firstPlural": "pastebėdavome, pastebėdavom",
+					"secondPlural": "pastebėdavote, pastebėdavot",
+					"thirdPlural": "pastebėdavo"
+				},
+				"future": {
+					"firstSingular": "pastebėsiu",
+					"secondSingular": "pastebėsi",
+					"thirdSingular": "pastebės",
+					"firstPlural": "pastebėsime, pastebėsim",
+					"secondPlural": "pastebėsite, pastebėsit",
+					"thirdPlural": "pastebės"
+				},
+				"conditional": {
+					"firstSingular": "pastebėčiau",
+					"secondSingular": "pastebėtum, pastebėtumei",
+					"thirdSingular": "pastebėtų",
+					"firstPlural": "pastebėtumėme, pastebėtumėm, pastebėtume",
+					"secondPlural": "pastebėtumėte, pastebėtumėt",
+					"thirdPlural": "pastebėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pastebėk, pastebėki",
+					"secondPlural": "pastebėkite, pastebėkit",
+					"firstPlural": "pastebėkime, pastebėkim"
 				}
 			}
 		}

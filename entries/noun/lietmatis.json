@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "liẽtmatis",
 	"plain": "lietmatis",
+	"stressedForms": [
+		"liẽtmatis"
+	],
+	"plainForms": [
+		"lietmatis",
+		"lietmačiai",
+		"lietmačio",
+		"lietmačių",
+		"lietmačiui",
+		"lietmačiams",
+		"lietmatį",
+		"lietmačius",
+		"lietmačiu",
+		"lietmačiais",
+		"lietmatyje",
+		"lietmačiuose",
+		"lietmati"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "liẽtmačiais",
 					"locative": "liẽtmačiuose",
 					"vocative": "liẽtmačiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lietmatis",
+					"genitive": "lietmačio",
+					"dative": "lietmačiui",
+					"accusative": "lietmatį",
+					"instrumental": "lietmačiu",
+					"locative": "lietmatyje",
+					"vocative": "lietmati"
+				},
+				"plural": {
+					"nominative": "lietmačiai",
+					"genitive": "lietmačių",
+					"dative": "lietmačiams",
+					"accusative": "lietmačius",
+					"instrumental": "lietmačiais",
+					"locative": "lietmačiuose",
+					"vocative": "lietmačiai"
 				}
 			}
 		}

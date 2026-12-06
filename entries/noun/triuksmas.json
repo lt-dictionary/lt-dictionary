@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "triùkšmas",
 	"plain": "triukšmas",
+	"stressedForms": [
+		"triùkšmas"
+	],
+	"plainForms": [
+		"triukšmas",
+		"triukšmai",
+		"triukšmo",
+		"triukšmų",
+		"triukšmui",
+		"triukšmams",
+		"triukšmą",
+		"triukšmus",
+		"triukšmu",
+		"triukšmais",
+		"triukšme",
+		"triukšmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "triùkšmais",
 					"locative": "triùkšmuose",
 					"vocative": "triùkšmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "triukšmas",
+					"genitive": "triukšmo",
+					"dative": "triukšmui",
+					"accusative": "triukšmą",
+					"instrumental": "triukšmu",
+					"locative": "triukšme",
+					"vocative": "triukšme"
+				},
+				"plural": {
+					"nominative": "triukšmai",
+					"genitive": "triukšmų",
+					"dative": "triukšmams",
+					"accusative": "triukšmus",
+					"instrumental": "triukšmais",
+					"locative": "triukšmuose",
+					"vocative": "triukšmai"
 				}
 			}
 		}

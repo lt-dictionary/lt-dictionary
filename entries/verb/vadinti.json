@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vadìnti",
 	"plain": "vadinti",
+	"stressedForms": [
+		"vadìnti"
+	],
+	"plainForms": [
+		"vadinti",
+		"vadinu",
+		"vadinau",
+		"vadindavau",
+		"vadinsiu",
+		"vadinčiau",
+		"vadini",
+		"vadinai",
+		"vadindavai",
+		"vadinsi",
+		"vadintum",
+		"vadintumei",
+		"vadina",
+		"vadino",
+		"vadindavo",
+		"vadins",
+		"vadintų",
+		"vadiname",
+		"vadinam",
+		"vadinome",
+		"vadinom",
+		"vadindavome",
+		"vadindavom",
+		"vadinsime",
+		"vadinsim",
+		"vadintumėme",
+		"vadintumėm",
+		"vadintume",
+		"vadinate",
+		"vadinat",
+		"vadinote",
+		"vadinot",
+		"vadindavote",
+		"vadindavot",
+		"vadinsite",
+		"vadinsit",
+		"vadintumėte",
+		"vadintumėt",
+		"vadink",
+		"vadinki",
+		"vadinkime",
+		"vadinkim",
+		"vadinkite",
+		"vadinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vadìnk, vadìnki",
 					"secondPlural": "vadìnkite, vadìnkit",
 					"firstPlural": "vadìnkime, vadìnkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vadinu",
+					"secondSingular": "vadini",
+					"thirdSingular": "vadina",
+					"firstPlural": "vadiname, vadinam",
+					"secondPlural": "vadinate, vadinat",
+					"thirdPlural": "vadina"
+				},
+				"past": {
+					"firstSingular": "vadinau",
+					"secondSingular": "vadinai",
+					"thirdSingular": "vadino",
+					"firstPlural": "vadinome, vadinom",
+					"secondPlural": "vadinote, vadinot",
+					"thirdPlural": "vadino"
+				},
+				"pastFrequent": {
+					"firstSingular": "vadindavau",
+					"secondSingular": "vadindavai",
+					"thirdSingular": "vadindavo",
+					"firstPlural": "vadindavome, vadindavom",
+					"secondPlural": "vadindavote, vadindavot",
+					"thirdPlural": "vadindavo"
+				},
+				"future": {
+					"firstSingular": "vadinsiu",
+					"secondSingular": "vadinsi",
+					"thirdSingular": "vadins",
+					"firstPlural": "vadinsime, vadinsim",
+					"secondPlural": "vadinsite, vadinsit",
+					"thirdPlural": "vadins"
+				},
+				"conditional": {
+					"firstSingular": "vadinčiau",
+					"secondSingular": "vadintum, vadintumei",
+					"thirdSingular": "vadintų",
+					"firstPlural": "vadintumėme, vadintumėm, vadintume",
+					"secondPlural": "vadintumėte, vadintumėt",
+					"thirdPlural": "vadintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vadink, vadinki",
+					"secondPlural": "vadinkite, vadinkit",
+					"firstPlural": "vadinkime, vadinkim"
 				}
 			}
 		}

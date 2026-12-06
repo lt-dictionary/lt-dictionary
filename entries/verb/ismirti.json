@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išmir̃ti",
 	"plain": "išmirti",
+	"stressedForms": [
+		"išmir̃ti"
+	],
+	"plainForms": [
+		"išmirti",
+		"išmirštu",
+		"išmiriau",
+		"išmirdavau",
+		"išmirsiu",
+		"išmirčiau",
+		"išmiršti",
+		"išmirei",
+		"išmirdavai",
+		"išmirsi",
+		"išmirtum",
+		"išmirtumei",
+		"išmiršta",
+		"išmirė",
+		"išmirdavo",
+		"išmirs",
+		"išmirtų",
+		"išmirštame",
+		"išmirštam",
+		"išmirėme",
+		"išmirėm",
+		"išmirdavome",
+		"išmirdavom",
+		"išmirsime",
+		"išmirsim",
+		"išmirtumėme",
+		"išmirtumėm",
+		"išmirtume",
+		"išmirštate",
+		"išmirštat",
+		"išmirėte",
+		"išmirėt",
+		"išmirdavote",
+		"išmirdavot",
+		"išmirsite",
+		"išmirsit",
+		"išmirtumėte",
+		"išmirtumėt",
+		"išmirk",
+		"išmirki",
+		"išmirkime",
+		"išmirkim",
+		"išmirkite",
+		"išmirkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išmir̃k, išmir̃ki",
 					"secondPlural": "išmir̃kite, išmir̃kit",
 					"firstPlural": "išmir̃kime, išmir̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išmirštu",
+					"secondSingular": "išmiršti",
+					"thirdSingular": "išmiršta",
+					"firstPlural": "išmirštame, išmirštam",
+					"secondPlural": "išmirštate, išmirštat",
+					"thirdPlural": "išmiršta"
+				},
+				"past": {
+					"firstSingular": "išmiriau",
+					"secondSingular": "išmirei",
+					"thirdSingular": "išmirė",
+					"firstPlural": "išmirėme, išmirėm",
+					"secondPlural": "išmirėte, išmirėt",
+					"thirdPlural": "išmirė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išmirdavau",
+					"secondSingular": "išmirdavai",
+					"thirdSingular": "išmirdavo",
+					"firstPlural": "išmirdavome, išmirdavom",
+					"secondPlural": "išmirdavote, išmirdavot",
+					"thirdPlural": "išmirdavo"
+				},
+				"future": {
+					"firstSingular": "išmirsiu",
+					"secondSingular": "išmirsi",
+					"thirdSingular": "išmirs",
+					"firstPlural": "išmirsime, išmirsim",
+					"secondPlural": "išmirsite, išmirsit",
+					"thirdPlural": "išmirs"
+				},
+				"conditional": {
+					"firstSingular": "išmirčiau",
+					"secondSingular": "išmirtum, išmirtumei",
+					"thirdSingular": "išmirtų",
+					"firstPlural": "išmirtumėme, išmirtumėm, išmirtume",
+					"secondPlural": "išmirtumėte, išmirtumėt",
+					"thirdPlural": "išmirtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išmirk, išmirki",
+					"secondPlural": "išmirkite, išmirkit",
+					"firstPlural": "išmirkime, išmirkim"
 				}
 			}
 		}

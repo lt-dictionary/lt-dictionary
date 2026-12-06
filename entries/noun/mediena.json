@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "medíena",
 	"plain": "mediena",
+	"stressedForms": [
+		"medíena"
+	],
+	"plainForms": [
+		"mediena",
+		"medienos",
+		"medienų",
+		"medienai",
+		"medienoms",
+		"medieną",
+		"medienas",
+		"medienomis",
+		"medienoje",
+		"medienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "medíenomis",
 					"locative": "medíenose",
 					"vocative": "medíenos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mediena",
+					"genitive": "medienos",
+					"dative": "medienai",
+					"accusative": "medieną",
+					"instrumental": "mediena",
+					"locative": "medienoje",
+					"vocative": "mediena"
+				},
+				"plural": {
+					"nominative": "medienos",
+					"genitive": "medienų",
+					"dative": "medienoms",
+					"accusative": "medienas",
+					"instrumental": "medienomis",
+					"locative": "medienose",
+					"vocative": "medienos"
 				}
 			}
 		}

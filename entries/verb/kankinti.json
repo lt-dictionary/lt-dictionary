@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kankiñti",
 	"plain": "kankinti",
+	"stressedForms": [
+		"kankiñti"
+	],
+	"plainForms": [
+		"kankinti",
+		"kankinu",
+		"kankinau",
+		"kankindavau",
+		"kankinsiu",
+		"kankinčiau",
+		"kankini",
+		"kankinai",
+		"kankindavai",
+		"kankinsi",
+		"kankintum",
+		"kankintumei",
+		"kankina",
+		"kankino",
+		"kankindavo",
+		"kankins",
+		"kankintų",
+		"kankiname",
+		"kankinam",
+		"kankinome",
+		"kankinom",
+		"kankindavome",
+		"kankindavom",
+		"kankinsime",
+		"kankinsim",
+		"kankintumėme",
+		"kankintumėm",
+		"kankintume",
+		"kankinate",
+		"kankinat",
+		"kankinote",
+		"kankinot",
+		"kankindavote",
+		"kankindavot",
+		"kankinsite",
+		"kankinsit",
+		"kankintumėte",
+		"kankintumėt",
+		"kankink",
+		"kankinki",
+		"kankinkime",
+		"kankinkim",
+		"kankinkite",
+		"kankinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kankiñk, kankiñki",
 					"secondPlural": "kankiñkite, kankiñkit",
 					"firstPlural": "kankiñkime, kankiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kankinu",
+					"secondSingular": "kankini",
+					"thirdSingular": "kankina",
+					"firstPlural": "kankiname, kankinam",
+					"secondPlural": "kankinate, kankinat",
+					"thirdPlural": "kankina"
+				},
+				"past": {
+					"firstSingular": "kankinau",
+					"secondSingular": "kankinai",
+					"thirdSingular": "kankino",
+					"firstPlural": "kankinome, kankinom",
+					"secondPlural": "kankinote, kankinot",
+					"thirdPlural": "kankino"
+				},
+				"pastFrequent": {
+					"firstSingular": "kankindavau",
+					"secondSingular": "kankindavai",
+					"thirdSingular": "kankindavo",
+					"firstPlural": "kankindavome, kankindavom",
+					"secondPlural": "kankindavote, kankindavot",
+					"thirdPlural": "kankindavo"
+				},
+				"future": {
+					"firstSingular": "kankinsiu",
+					"secondSingular": "kankinsi",
+					"thirdSingular": "kankins",
+					"firstPlural": "kankinsime, kankinsim",
+					"secondPlural": "kankinsite, kankinsit",
+					"thirdPlural": "kankins"
+				},
+				"conditional": {
+					"firstSingular": "kankinčiau",
+					"secondSingular": "kankintum, kankintumei",
+					"thirdSingular": "kankintų",
+					"firstPlural": "kankintumėme, kankintumėm, kankintume",
+					"secondPlural": "kankintumėte, kankintumėt",
+					"thirdPlural": "kankintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kankink, kankinki",
+					"secondPlural": "kankinkite, kankinkit",
+					"firstPlural": "kankinkime, kankinkim"
 				}
 			}
 		}

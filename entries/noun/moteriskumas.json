@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "moteriškùmas",
 	"plain": "moteriškumas",
+	"stressedForms": [
+		"moteriškùmas"
+	],
+	"plainForms": [
+		"moteriškumas",
+		"moteriškumai",
+		"moteriškumo",
+		"moteriškumų",
+		"moteriškumui",
+		"moteriškumams",
+		"moteriškumą",
+		"moteriškumus",
+		"moteriškumu",
+		"moteriškumais",
+		"moteriškume",
+		"moteriškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "moteriškùmais",
 					"locative": "moteriškùmuose",
 					"vocative": "moteriškùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "moteriškumas",
+					"genitive": "moteriškumo",
+					"dative": "moteriškumui",
+					"accusative": "moteriškumą",
+					"instrumental": "moteriškumu",
+					"locative": "moteriškume",
+					"vocative": "moteriškume"
+				},
+				"plural": {
+					"nominative": "moteriškumai",
+					"genitive": "moteriškumų",
+					"dative": "moteriškumams",
+					"accusative": "moteriškumus",
+					"instrumental": "moteriškumais",
+					"locative": "moteriškumuose",
+					"vocative": "moteriškumai"
 				}
 			}
 		}

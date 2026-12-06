@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "paleontològija",
 	"plain": "paleontologija",
+	"stressedForms": [
+		"paleontològija"
+	],
+	"plainForms": [
+		"paleontologija",
+		"paleontologijos",
+		"paleontologijų",
+		"paleontologijai",
+		"paleontologijoms",
+		"paleontologiją",
+		"paleontologijas",
+		"paleontologijomis",
+		"paleontologijoje",
+		"paleontologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "paleontològijomis",
 					"locative": "paleontològijose",
 					"vocative": "paleontològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paleontologija",
+					"genitive": "paleontologijos",
+					"dative": "paleontologijai",
+					"accusative": "paleontologiją",
+					"instrumental": "paleontologija",
+					"locative": "paleontologijoje",
+					"vocative": "paleontologija"
+				},
+				"plural": {
+					"nominative": "paleontologijos",
+					"genitive": "paleontologijų",
+					"dative": "paleontologijoms",
+					"accusative": "paleontologijas",
+					"instrumental": "paleontologijomis",
+					"locative": "paleontologijose",
+					"vocative": "paleontologijos"
 				}
 			}
 		}

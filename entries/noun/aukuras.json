@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áukuras",
 	"plain": "aukuras",
+	"stressedForms": [
+		"áukuras"
+	],
+	"plainForms": [
+		"aukuras",
+		"aukurai",
+		"aukuro",
+		"aukurų",
+		"aukurui",
+		"aukurams",
+		"aukurą",
+		"aukurus",
+		"aukuru",
+		"aukurais",
+		"aukure",
+		"aukuruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aukuraĩs",
 					"locative": "aukuruosè",
 					"vocative": "aukuraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aukuras",
+					"genitive": "aukuro",
+					"dative": "aukurui",
+					"accusative": "aukurą",
+					"instrumental": "aukuru",
+					"locative": "aukure",
+					"vocative": "aukure"
+				},
+				"plural": {
+					"nominative": "aukurai",
+					"genitive": "aukurų",
+					"dative": "aukurams",
+					"accusative": "aukurus",
+					"instrumental": "aukurais",
+					"locative": "aukuruose",
+					"vocative": "aukurai"
 				}
 			}
 		}

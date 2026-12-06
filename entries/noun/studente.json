@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "studeñtė",
 	"plain": "studentė",
+	"stressedForms": [
+		"studeñtė"
+	],
+	"plainForms": [
+		"studentė",
+		"studentės",
+		"studenčių",
+		"studentei",
+		"studentėms",
+		"studentę",
+		"studentes",
+		"studente",
+		"studentėmis",
+		"studentėje",
+		"studentėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "studeñtėmis",
 					"locative": "studeñtėse",
 					"vocative": "studeñtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "studentė",
+					"genitive": "studentės",
+					"dative": "studentei",
+					"accusative": "studentę",
+					"instrumental": "studente",
+					"locative": "studentėje",
+					"vocative": "studente"
+				},
+				"plural": {
+					"nominative": "studentės",
+					"genitive": "studenčių",
+					"dative": "studentėms",
+					"accusative": "studentes",
+					"instrumental": "studentėmis",
+					"locative": "studentėse",
+					"vocative": "studentės"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "póti",
 	"plain": "poti",
+	"stressedForms": [
+		"póti"
+	],
+	"plainForms": [
+		"poti",
+		"poju",
+		"pojau",
+		"podavau",
+		"posiu",
+		"počiau",
+		"poji",
+		"pojai",
+		"podavai",
+		"posi",
+		"potum",
+		"potumei",
+		"poja",
+		"pojo",
+		"podavo",
+		"pos",
+		"potų",
+		"pojame",
+		"pojam",
+		"pojome",
+		"pojom",
+		"podavome",
+		"podavom",
+		"posime",
+		"posim",
+		"potumėme",
+		"potumėm",
+		"potume",
+		"pojate",
+		"pojat",
+		"pojote",
+		"pojot",
+		"podavote",
+		"podavot",
+		"posite",
+		"posit",
+		"potumėte",
+		"potumėt",
+		"pok",
+		"poki",
+		"pokime",
+		"pokim",
+		"pokite",
+		"pokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pók, póki",
 					"secondPlural": "pókite, pókit",
 					"firstPlural": "pókime, pókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "poju",
+					"secondSingular": "poji",
+					"thirdSingular": "poja",
+					"firstPlural": "pojame, pojam",
+					"secondPlural": "pojate, pojat",
+					"thirdPlural": "poja"
+				},
+				"past": {
+					"firstSingular": "pojau",
+					"secondSingular": "pojai",
+					"thirdSingular": "pojo",
+					"firstPlural": "pojome, pojom",
+					"secondPlural": "pojote, pojot",
+					"thirdPlural": "pojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "podavau",
+					"secondSingular": "podavai",
+					"thirdSingular": "podavo",
+					"firstPlural": "podavome, podavom",
+					"secondPlural": "podavote, podavot",
+					"thirdPlural": "podavo"
+				},
+				"future": {
+					"firstSingular": "posiu",
+					"secondSingular": "posi",
+					"thirdSingular": "pos",
+					"firstPlural": "posime, posim",
+					"secondPlural": "posite, posit",
+					"thirdPlural": "pos"
+				},
+				"conditional": {
+					"firstSingular": "počiau",
+					"secondSingular": "potum, potumei",
+					"thirdSingular": "potų",
+					"firstPlural": "potumėme, potumėm, potume",
+					"secondPlural": "potumėte, potumėt",
+					"thirdPlural": "potų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pok, poki",
+					"secondPlural": "pokite, pokit",
+					"firstPlural": "pokime, pokim"
 				}
 			}
 		}

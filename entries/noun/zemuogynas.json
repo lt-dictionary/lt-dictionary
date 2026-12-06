@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žemuogýnas",
 	"plain": "žemuogynas",
+	"stressedForms": [
+		"žemuogýnas"
+	],
+	"plainForms": [
+		"žemuogynas",
+		"žemuogynai",
+		"žemuogyno",
+		"žemuogynų",
+		"žemuogynui",
+		"žemuogynams",
+		"žemuogyną",
+		"žemuogynus",
+		"žemuogynu",
+		"žemuogynais",
+		"žemuogyne",
+		"žemuogynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žemuogýnais",
 					"locative": "žemuogýnuose",
 					"vocative": "žemuogýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemuogynas",
+					"genitive": "žemuogyno",
+					"dative": "žemuogynui",
+					"accusative": "žemuogyną",
+					"instrumental": "žemuogynu",
+					"locative": "žemuogyne",
+					"vocative": "žemuogyne"
+				},
+				"plural": {
+					"nominative": "žemuogynai",
+					"genitive": "žemuogynų",
+					"dative": "žemuogynams",
+					"accusative": "žemuogynus",
+					"instrumental": "žemuogynais",
+					"locative": "žemuogynuose",
+					"vocative": "žemuogynai"
 				}
 			}
 		}

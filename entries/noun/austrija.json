@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Áustrija",
 	"plain": "Austrija",
+	"stressedForms": [
+		"Áustrija"
+	],
+	"plainForms": [
+		"Austrija",
+		"Austrijos",
+		"Austrijų",
+		"Austrijai",
+		"Austrijoms",
+		"Austriją",
+		"Austrijas",
+		"Austrijomis",
+		"Austrijoje",
+		"Austrijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Áustrijomis",
 					"locative": "Áustrijose",
 					"vocative": "Áustrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Austrija",
+					"genitive": "Austrijos",
+					"dative": "Austrijai",
+					"accusative": "Austriją",
+					"instrumental": "Austrija",
+					"locative": "Austrijoje",
+					"vocative": "Austrija"
+				},
+				"plural": {
+					"nominative": "Austrijos",
+					"genitive": "Austrijų",
+					"dative": "Austrijoms",
+					"accusative": "Austrijas",
+					"instrumental": "Austrijomis",
+					"locative": "Austrijose",
+					"vocative": "Austrijos"
 				}
 			}
 		}

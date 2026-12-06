@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "výriškas",
 	"plain": "vyriškas",
+	"stressedForms": [
+		"výriškas"
+	],
+	"plainForms": [
+		"vyriškas",
+		"vyriški",
+		"vyriška",
+		"vyriškos",
+		"vyriško",
+		"vyriškų",
+		"vyriškam",
+		"vyriškiems",
+		"vyriškai",
+		"vyriškoms",
+		"vyrišką",
+		"vyriškus",
+		"vyrišku",
+		"vyriškais",
+		"vyriškomis",
+		"vyriškame",
+		"vyriškuose",
+		"vyriškoje",
+		"vyriškose",
+		"vyriškasis",
+		"vyriškieji",
+		"vyriškoji",
+		"vyriškosios",
+		"vyriškojo",
+		"vyriškųjų",
+		"vyriškajam",
+		"vyriškiesiems",
+		"vyriškajai",
+		"vyriškosioms",
+		"vyriškąjį",
+		"vyriškuosius",
+		"vyriškąją",
+		"vyriškąsias",
+		"vyriškuoju",
+		"vyriškaisiais",
+		"vyriškąja",
+		"vyriškosiomis",
+		"vyriškajame",
+		"vyriškuosiuose",
+		"vyriškojoje",
+		"vyriškosiose",
+		"vyriškesnis",
+		"vyriškesni",
+		"vyriškesnė",
+		"vyriškesnės",
+		"vyriškesnio",
+		"vyriškesnių",
+		"vyriškesniam",
+		"vyriškesniems",
+		"vyriškesnei",
+		"vyriškesnėms",
+		"vyriškesnį",
+		"vyriškesnius",
+		"vyriškesnę",
+		"vyriškesnes",
+		"vyriškesniu",
+		"vyriškesniais",
+		"vyriškesne",
+		"vyriškesnėmis",
+		"vyriškesniame",
+		"vyriškesniuose",
+		"vyriškesnėje",
+		"vyriškesnėse",
+		"vyriškiausias",
+		"vyriškiausi",
+		"vyriškiausia",
+		"vyriškiausios",
+		"vyriškiausio",
+		"vyriškiausių",
+		"vyriškiausiam",
+		"vyriškiausiems",
+		"vyriškiausiai",
+		"vyriškiausioms",
+		"vyriškiausią",
+		"vyriškiausius",
+		"vyriškiausiu",
+		"vyriškiausiais",
+		"vyriškiausiomis",
+		"vyriškiausiame",
+		"vyriškiausiuose",
+		"vyriškiausioje",
+		"vyriškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "vyriškiáusiomis",
 					"locative": "vyriškiáusiose",
 					"vocative": "vyriškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vyriškas",
+					"genitive": "vyriško",
+					"dative": "vyriškam",
+					"accusative": "vyrišką",
+					"instrumental": "vyrišku",
+					"locative": "vyriškame",
+					"vocative": "vyriškas"
+				},
+				"masculine.plural": {
+					"nominative": "vyriški",
+					"genitive": "vyriškų",
+					"dative": "vyriškiems",
+					"accusative": "vyriškus",
+					"instrumental": "vyriškais",
+					"locative": "vyriškuose",
+					"vocative": "vyriški"
+				},
+				"feminine.singular": {
+					"nominative": "vyriška",
+					"genitive": "vyriškos",
+					"dative": "vyriškai",
+					"accusative": "vyrišką",
+					"instrumental": "vyriška",
+					"locative": "vyriškoje",
+					"vocative": "vyriška"
+				},
+				"feminine.plural": {
+					"nominative": "vyriškos",
+					"genitive": "vyriškų",
+					"dative": "vyriškoms",
+					"accusative": "vyriškas",
+					"instrumental": "vyriškomis",
+					"locative": "vyriškose",
+					"vocative": "vyriškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vyriškasis",
+					"genitive": "vyriškojo",
+					"dative": "vyriškajam",
+					"accusative": "vyriškąjį",
+					"instrumental": "vyriškuoju",
+					"locative": "vyriškajame",
+					"vocative": "vyriškasis"
+				},
+				"masculine.plural": {
+					"nominative": "vyriškieji",
+					"genitive": "vyriškųjų",
+					"dative": "vyriškiesiems",
+					"accusative": "vyriškuosius",
+					"instrumental": "vyriškaisiais",
+					"locative": "vyriškuosiuose",
+					"vocative": "vyriškieji"
+				},
+				"feminine.singular": {
+					"nominative": "vyriškoji",
+					"genitive": "vyriškosios",
+					"dative": "vyriškajai",
+					"accusative": "vyriškąją",
+					"instrumental": "vyriškąja",
+					"locative": "vyriškojoje",
+					"vocative": "vyriškoji"
+				},
+				"feminine.plural": {
+					"nominative": "vyriškosios",
+					"genitive": "vyriškųjų",
+					"dative": "vyriškosioms",
+					"accusative": "vyriškąsias",
+					"instrumental": "vyriškosiomis",
+					"locative": "vyriškosiose",
+					"vocative": "vyriškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vyriškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vyriškesnis",
+					"genitive": "vyriškesnio",
+					"dative": "vyriškesniam",
+					"accusative": "vyriškesnį",
+					"instrumental": "vyriškesniu",
+					"locative": "vyriškesniame",
+					"vocative": "vyriškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vyriškesni",
+					"genitive": "vyriškesnių",
+					"dative": "vyriškesniems",
+					"accusative": "vyriškesnius",
+					"instrumental": "vyriškesniais",
+					"locative": "vyriškesniuose",
+					"vocative": "vyriškesni"
+				},
+				"feminine.singular": {
+					"nominative": "vyriškesnė",
+					"genitive": "vyriškesnės",
+					"dative": "vyriškesnei",
+					"accusative": "vyriškesnę",
+					"instrumental": "vyriškesne",
+					"locative": "vyriškesnėje",
+					"vocative": "vyriškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vyriškesnės",
+					"genitive": "vyriškesnių",
+					"dative": "vyriškesnėms",
+					"accusative": "vyriškesnes",
+					"instrumental": "vyriškesnėmis",
+					"locative": "vyriškesnėse",
+					"vocative": "vyriškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vyriškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vyriškiausias",
+					"genitive": "vyriškiausio",
+					"dative": "vyriškiausiam",
+					"accusative": "vyriškiausią",
+					"instrumental": "vyriškiausiu",
+					"locative": "vyriškiausiame",
+					"vocative": "vyriškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "vyriškiausi",
+					"genitive": "vyriškiausių",
+					"dative": "vyriškiausiems",
+					"accusative": "vyriškiausius",
+					"instrumental": "vyriškiausiais",
+					"locative": "vyriškiausiuose",
+					"vocative": "vyriškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "vyriškiausia",
+					"genitive": "vyriškiausios",
+					"dative": "vyriškiausiai",
+					"accusative": "vyriškiausią",
+					"instrumental": "vyriškiausia",
+					"locative": "vyriškiausioje",
+					"vocative": "vyriškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "vyriškiausios",
+					"genitive": "vyriškiausių",
+					"dative": "vyriškiausioms",
+					"accusative": "vyriškiausias",
+					"instrumental": "vyriškiausiomis",
+					"locative": "vyriškiausiose",
+					"vocative": "vyriškiausios"
 				}
 			}
 		}

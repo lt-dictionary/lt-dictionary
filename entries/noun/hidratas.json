@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "hidrãtas",
 	"plain": "hidratas",
+	"stressedForms": [
+		"hidrãtas"
+	],
+	"plainForms": [
+		"hidratas",
+		"hidratai",
+		"hidrato",
+		"hidratų",
+		"hidratui",
+		"hidratams",
+		"hidratą",
+		"hidratus",
+		"hidratu",
+		"hidratais",
+		"hidrate",
+		"hidratuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "hidrãtais",
 					"locative": "hidrãtuose",
 					"vocative": "hidrãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "hidratas",
+					"genitive": "hidrato",
+					"dative": "hidratui",
+					"accusative": "hidratą",
+					"instrumental": "hidratu",
+					"locative": "hidrate",
+					"vocative": "hidrate"
+				},
+				"plural": {
+					"nominative": "hidratai",
+					"genitive": "hidratų",
+					"dative": "hidratams",
+					"accusative": "hidratus",
+					"instrumental": "hidratais",
+					"locative": "hidratuose",
+					"vocative": "hidratai"
 				}
 			}
 		}

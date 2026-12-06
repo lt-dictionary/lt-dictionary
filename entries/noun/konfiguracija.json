@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "konfigūrãcija",
 	"plain": "konfigūracija",
+	"stressedForms": [
+		"konfigūrãcija"
+	],
+	"plainForms": [
+		"konfigūracija",
+		"konfigūracijos",
+		"konfigūracijų",
+		"konfigūracijai",
+		"konfigūracijoms",
+		"konfigūraciją",
+		"konfigūracijas",
+		"konfigūracijomis",
+		"konfigūracijoje",
+		"konfigūracijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "konfigūrãcijomis",
 					"locative": "konfigūrãcijose",
 					"vocative": "konfigūrãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konfigūracija",
+					"genitive": "konfigūracijos",
+					"dative": "konfigūracijai",
+					"accusative": "konfigūraciją",
+					"instrumental": "konfigūracija",
+					"locative": "konfigūracijoje",
+					"vocative": "konfigūracija"
+				},
+				"plural": {
+					"nominative": "konfigūracijos",
+					"genitive": "konfigūracijų",
+					"dative": "konfigūracijoms",
+					"accusative": "konfigūracijas",
+					"instrumental": "konfigūracijomis",
+					"locative": "konfigūracijose",
+					"vocative": "konfigūracijos"
 				}
 			}
 		}

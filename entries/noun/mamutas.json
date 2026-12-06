@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mamùtas",
 	"plain": "mamutas",
+	"stressedForms": [
+		"mamùtas"
+	],
+	"plainForms": [
+		"mamutas",
+		"mamutai",
+		"mamuto",
+		"mamutų",
+		"mamutui",
+		"mamutams",
+		"mamutą",
+		"mamutus",
+		"mamutu",
+		"mamutais",
+		"mamute",
+		"mamutuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mamùtais",
 					"locative": "mamùtuose",
 					"vocative": "mamùtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mamutas",
+					"genitive": "mamuto",
+					"dative": "mamutui",
+					"accusative": "mamutą",
+					"instrumental": "mamutu",
+					"locative": "mamute",
+					"vocative": "mamute"
+				},
+				"plural": {
+					"nominative": "mamutai",
+					"genitive": "mamutų",
+					"dative": "mamutams",
+					"accusative": "mamutus",
+					"instrumental": "mamutais",
+					"locative": "mamutuose",
+					"vocative": "mamutai"
 				}
 			}
 		}

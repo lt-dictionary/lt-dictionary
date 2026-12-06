@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "enciklopèdija",
 	"plain": "enciklopedija",
+	"stressedForms": [
+		"enciklopèdija"
+	],
+	"plainForms": [
+		"enciklopedija",
+		"enciklopedijos",
+		"enciklopedijų",
+		"enciklopedijai",
+		"enciklopedijoms",
+		"enciklopediją",
+		"enciklopedijas",
+		"enciklopedijomis",
+		"enciklopedijoje",
+		"enciklopedijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "enciklopèdijomis",
 					"locative": "enciklopèdijose",
 					"vocative": "enciklopèdijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "enciklopedija",
+					"genitive": "enciklopedijos",
+					"dative": "enciklopedijai",
+					"accusative": "enciklopediją",
+					"instrumental": "enciklopedija",
+					"locative": "enciklopedijoje",
+					"vocative": "enciklopedija"
+				},
+				"plural": {
+					"nominative": "enciklopedijos",
+					"genitive": "enciklopedijų",
+					"dative": "enciklopedijoms",
+					"accusative": "enciklopedijas",
+					"instrumental": "enciklopedijomis",
+					"locative": "enciklopedijose",
+					"vocative": "enciklopedijos"
 				}
 			}
 		}

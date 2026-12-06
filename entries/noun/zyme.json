@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žymė̃",
 	"plain": "žymė",
+	"stressedForms": [
+		"žymė̃"
+	],
+	"plainForms": [
+		"žymė",
+		"žymės",
+		"žymių",
+		"žymei",
+		"žymėms",
+		"žymę",
+		"žymes",
+		"žyme",
+		"žymėmis",
+		"žymėje",
+		"žymėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "žymėmìs",
 					"locative": "žymėsè",
 					"vocative": "žỹmės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žymė",
+					"genitive": "žymės",
+					"dative": "žymei",
+					"accusative": "žymę",
+					"instrumental": "žyme",
+					"locative": "žymėje",
+					"vocative": "žyme"
+				},
+				"plural": {
+					"nominative": "žymės",
+					"genitive": "žymių",
+					"dative": "žymėms",
+					"accusative": "žymes",
+					"instrumental": "žymėmis",
+					"locative": "žymėse",
+					"vocative": "žymės"
 				}
 			}
 		}

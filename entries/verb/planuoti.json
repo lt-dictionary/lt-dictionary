@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "planúoti",
 	"plain": "planuoti",
+	"stressedForms": [
+		"planúoti"
+	],
+	"plainForms": [
+		"planuoti",
+		"planuoju",
+		"planavau",
+		"planuodavau",
+		"planuosiu",
+		"planuočiau",
+		"planuoji",
+		"planavai",
+		"planuodavai",
+		"planuosi",
+		"planuotum",
+		"planuotumei",
+		"planuoja",
+		"planavo",
+		"planuodavo",
+		"planuos",
+		"planuotų",
+		"planuojame",
+		"planuojam",
+		"planavome",
+		"planavom",
+		"planuodavome",
+		"planuodavom",
+		"planuosime",
+		"planuosim",
+		"planuotumėme",
+		"planuotumėm",
+		"planuotume",
+		"planuojate",
+		"planuojat",
+		"planavote",
+		"planavot",
+		"planuodavote",
+		"planuodavot",
+		"planuosite",
+		"planuosit",
+		"planuotumėte",
+		"planuotumėt",
+		"planuok",
+		"planuoki",
+		"planuokime",
+		"planuokim",
+		"planuokite",
+		"planuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "planúok, planúoki",
 					"secondPlural": "planúokite, planúokit",
 					"firstPlural": "planúokime, planúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "planuoju",
+					"secondSingular": "planuoji",
+					"thirdSingular": "planuoja",
+					"firstPlural": "planuojame, planuojam",
+					"secondPlural": "planuojate, planuojat",
+					"thirdPlural": "planuoja"
+				},
+				"past": {
+					"firstSingular": "planavau",
+					"secondSingular": "planavai",
+					"thirdSingular": "planavo",
+					"firstPlural": "planavome, planavom",
+					"secondPlural": "planavote, planavot",
+					"thirdPlural": "planavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "planuodavau",
+					"secondSingular": "planuodavai",
+					"thirdSingular": "planuodavo",
+					"firstPlural": "planuodavome, planuodavom",
+					"secondPlural": "planuodavote, planuodavot",
+					"thirdPlural": "planuodavo"
+				},
+				"future": {
+					"firstSingular": "planuosiu",
+					"secondSingular": "planuosi",
+					"thirdSingular": "planuos",
+					"firstPlural": "planuosime, planuosim",
+					"secondPlural": "planuosite, planuosit",
+					"thirdPlural": "planuos"
+				},
+				"conditional": {
+					"firstSingular": "planuočiau",
+					"secondSingular": "planuotum, planuotumei",
+					"thirdSingular": "planuotų",
+					"firstPlural": "planuotumėme, planuotumėm, planuotume",
+					"secondPlural": "planuotumėte, planuotumėt",
+					"thirdPlural": "planuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "planuok, planuoki",
+					"secondPlural": "planuokite, planuokit",
+					"firstPlural": "planuokime, planuokim"
 				}
 			}
 		}

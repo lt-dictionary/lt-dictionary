@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsakýti",
 	"plain": "atsakyti",
+	"stressedForms": [
+		"atsakýti"
+	],
+	"plainForms": [
+		"atsakyti",
+		"atsakau",
+		"atsakiau",
+		"atsakydavau",
+		"atsakysiu",
+		"atsakyčiau",
+		"atsakai",
+		"atsakei",
+		"atsakydavai",
+		"atsakysi",
+		"atsakytum",
+		"atsakytumei",
+		"atsako",
+		"atsakė",
+		"atsakydavo",
+		"atsakys",
+		"atsakytų",
+		"atsakome",
+		"atsakom",
+		"atsakėme",
+		"atsakėm",
+		"atsakydavome",
+		"atsakydavom",
+		"atsakysime",
+		"atsakysim",
+		"atsakytumėme",
+		"atsakytumėm",
+		"atsakytume",
+		"atsakote",
+		"atsakot",
+		"atsakėte",
+		"atsakėt",
+		"atsakydavote",
+		"atsakydavot",
+		"atsakysite",
+		"atsakysit",
+		"atsakytumėte",
+		"atsakytumėt",
+		"atsakyk",
+		"atsakyki",
+		"atsakykime",
+		"atsakykim",
+		"atsakykite",
+		"atsakykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsakýk, atsakýki",
 					"secondPlural": "atsakýkite, atsakýkit",
 					"firstPlural": "atsakýkime, atsakýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsakau",
+					"secondSingular": "atsakai",
+					"thirdSingular": "atsako",
+					"firstPlural": "atsakome, atsakom",
+					"secondPlural": "atsakote, atsakot",
+					"thirdPlural": "atsako"
+				},
+				"past": {
+					"firstSingular": "atsakiau",
+					"secondSingular": "atsakei",
+					"thirdSingular": "atsakė",
+					"firstPlural": "atsakėme, atsakėm",
+					"secondPlural": "atsakėte, atsakėt",
+					"thirdPlural": "atsakė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsakydavau",
+					"secondSingular": "atsakydavai",
+					"thirdSingular": "atsakydavo",
+					"firstPlural": "atsakydavome, atsakydavom",
+					"secondPlural": "atsakydavote, atsakydavot",
+					"thirdPlural": "atsakydavo"
+				},
+				"future": {
+					"firstSingular": "atsakysiu",
+					"secondSingular": "atsakysi",
+					"thirdSingular": "atsakys",
+					"firstPlural": "atsakysime, atsakysim",
+					"secondPlural": "atsakysite, atsakysit",
+					"thirdPlural": "atsakys"
+				},
+				"conditional": {
+					"firstSingular": "atsakyčiau",
+					"secondSingular": "atsakytum, atsakytumei",
+					"thirdSingular": "atsakytų",
+					"firstPlural": "atsakytumėme, atsakytumėm, atsakytume",
+					"secondPlural": "atsakytumėte, atsakytumėt",
+					"thirdPlural": "atsakytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsakyk, atsakyki",
+					"secondPlural": "atsakykite, atsakykit",
+					"firstPlural": "atsakykime, atsakykim"
 				}
 			}
 		}

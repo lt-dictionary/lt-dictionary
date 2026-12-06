@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kam̃pas",
 	"plain": "kampas",
+	"stressedForms": [
+		"kam̃pas"
+	],
+	"plainForms": [
+		"kampas",
+		"kampai",
+		"kampo",
+		"kampų",
+		"kampui",
+		"kampams",
+		"kampą",
+		"kampus",
+		"kampu",
+		"kampais",
+		"kampe",
+		"kampuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kampaĩs",
 					"locative": "kampuosè",
 					"vocative": "kampaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kampas",
+					"genitive": "kampo",
+					"dative": "kampui",
+					"accusative": "kampą",
+					"instrumental": "kampu",
+					"locative": "kampe",
+					"vocative": "kampe"
+				},
+				"plural": {
+					"nominative": "kampai",
+					"genitive": "kampų",
+					"dative": "kampams",
+					"accusative": "kampus",
+					"instrumental": "kampais",
+					"locative": "kampuose",
+					"vocative": "kampai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rankà",
 	"plain": "ranka",
+	"stressedForms": [
+		"rankà"
+	],
+	"plainForms": [
+		"ranka",
+		"rankos",
+		"rankų",
+		"rankai",
+		"rankoms",
+		"ranką",
+		"rankas",
+		"rankomis",
+		"rankoje",
+		"rankose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rañkomis",
 					"locative": "rañkose",
 					"vocative": "rañkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ranka",
+					"genitive": "rankos",
+					"dative": "rankai",
+					"accusative": "ranką",
+					"instrumental": "ranka",
+					"locative": "rankoje",
+					"vocative": "ranka"
+				},
+				"plural": {
+					"nominative": "rankos",
+					"genitive": "rankų",
+					"dative": "rankoms",
+					"accusative": "rankas",
+					"instrumental": "rankomis",
+					"locative": "rankose",
+					"vocative": "rankos"
 				}
 			}
 		}

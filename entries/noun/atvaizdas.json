@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãtvaizdas",
 	"plain": "atvaizdas",
+	"stressedForms": [
+		"ãtvaizdas"
+	],
+	"plainForms": [
+		"atvaizdas",
+		"atvaizdai",
+		"atvaizdo",
+		"atvaizdų",
+		"atvaizdui",
+		"atvaizdams",
+		"atvaizdą",
+		"atvaizdus",
+		"atvaizdu",
+		"atvaizdais",
+		"atvaizde",
+		"atvaizduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atvaizdaĩs",
 					"locative": "atvaizduosè",
 					"vocative": "atvaizdaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atvaizdas",
+					"genitive": "atvaizdo",
+					"dative": "atvaizdui",
+					"accusative": "atvaizdą",
+					"instrumental": "atvaizdu",
+					"locative": "atvaizde",
+					"vocative": "atvaizde"
+				},
+				"plural": {
+					"nominative": "atvaizdai",
+					"genitive": "atvaizdų",
+					"dative": "atvaizdams",
+					"accusative": "atvaizdus",
+					"instrumental": "atvaizdais",
+					"locative": "atvaizduose",
+					"vocative": "atvaizdai"
 				}
 			}
 		}

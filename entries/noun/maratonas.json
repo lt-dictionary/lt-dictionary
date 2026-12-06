@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "maratònas",
 	"plain": "maratonas",
+	"stressedForms": [
+		"maratònas"
+	],
+	"plainForms": [
+		"maratonas",
+		"maratonai",
+		"maratono",
+		"maratonų",
+		"maratonui",
+		"maratonams",
+		"maratoną",
+		"maratonus",
+		"maratonu",
+		"maratonais",
+		"maratone",
+		"maratonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "maratònais",
 					"locative": "maratònuose",
 					"vocative": "maratònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "maratonas",
+					"genitive": "maratono",
+					"dative": "maratonui",
+					"accusative": "maratoną",
+					"instrumental": "maratonu",
+					"locative": "maratone",
+					"vocative": "maratone"
+				},
+				"plural": {
+					"nominative": "maratonai",
+					"genitive": "maratonų",
+					"dative": "maratonams",
+					"accusative": "maratonus",
+					"instrumental": "maratonais",
+					"locative": "maratonuose",
+					"vocative": "maratonai"
 				}
 			}
 		}

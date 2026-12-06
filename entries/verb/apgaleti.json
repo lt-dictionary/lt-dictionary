@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "apgalė́ti",
 	"plain": "apgalėti",
+	"stressedForms": [
+		"apgalė́ti"
+	],
+	"plainForms": [
+		"apgalėti",
+		"apgaliu",
+		"apgalėjau",
+		"apgalėdavau",
+		"apgalėsiu",
+		"apgalėčiau",
+		"apgali",
+		"apgalėjai",
+		"apgalėdavai",
+		"apgalėsi",
+		"apgalėtum",
+		"apgalėtumei",
+		"apgalėjo",
+		"apgalėdavo",
+		"apgalės",
+		"apgalėtų",
+		"apgalime",
+		"apgalim",
+		"apgalėjome",
+		"apgalėjom",
+		"apgalėdavome",
+		"apgalėdavom",
+		"apgalėsime",
+		"apgalėsim",
+		"apgalėtumėme",
+		"apgalėtumėm",
+		"apgalėtume",
+		"apgalite",
+		"apgalit",
+		"apgalėjote",
+		"apgalėjot",
+		"apgalėdavote",
+		"apgalėdavot",
+		"apgalėsite",
+		"apgalėsit",
+		"apgalėtumėte",
+		"apgalėtumėt",
+		"apgalėk",
+		"apgalėki",
+		"apgalėkime",
+		"apgalėkim",
+		"apgalėkite",
+		"apgalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "apgalė́k, apgalė́ki",
 					"secondPlural": "apgalė́kite, apgalė́kit",
 					"firstPlural": "apgalė́kime, apgalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apgaliu",
+					"secondSingular": "apgali",
+					"thirdSingular": "apgali",
+					"firstPlural": "apgalime, apgalim",
+					"secondPlural": "apgalite, apgalit",
+					"thirdPlural": "apgali"
+				},
+				"past": {
+					"firstSingular": "apgalėjau",
+					"secondSingular": "apgalėjai",
+					"thirdSingular": "apgalėjo",
+					"firstPlural": "apgalėjome, apgalėjom",
+					"secondPlural": "apgalėjote, apgalėjot",
+					"thirdPlural": "apgalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apgalėdavau",
+					"secondSingular": "apgalėdavai",
+					"thirdSingular": "apgalėdavo",
+					"firstPlural": "apgalėdavome, apgalėdavom",
+					"secondPlural": "apgalėdavote, apgalėdavot",
+					"thirdPlural": "apgalėdavo"
+				},
+				"future": {
+					"firstSingular": "apgalėsiu",
+					"secondSingular": "apgalėsi",
+					"thirdSingular": "apgalės",
+					"firstPlural": "apgalėsime, apgalėsim",
+					"secondPlural": "apgalėsite, apgalėsit",
+					"thirdPlural": "apgalės"
+				},
+				"conditional": {
+					"firstSingular": "apgalėčiau",
+					"secondSingular": "apgalėtum, apgalėtumei",
+					"thirdSingular": "apgalėtų",
+					"firstPlural": "apgalėtumėme, apgalėtumėm, apgalėtume",
+					"secondPlural": "apgalėtumėte, apgalėtumėt",
+					"thirdPlural": "apgalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apgalėk, apgalėki",
+					"secondPlural": "apgalėkite, apgalėkit",
+					"firstPlural": "apgalėkime, apgalėkim"
 				}
 			}
 		}

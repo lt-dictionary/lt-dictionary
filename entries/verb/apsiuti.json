@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apsiū́ti",
 	"plain": "apsiūti",
+	"stressedForms": [
+		"apsiū́ti"
+	],
+	"plainForms": [
+		"apsiūti",
+		"apsiuvu",
+		"apsiuvau",
+		"apsiūdavau",
+		"apsiūsiu",
+		"apsiūčiau",
+		"apsiuvi",
+		"apsiuvai",
+		"apsiūdavai",
+		"apsiūsi",
+		"apsiūtum",
+		"apsiūtumei",
+		"apsiuva",
+		"apsiuvo",
+		"apsiūdavo",
+		"apsiūs",
+		"apsiūtų",
+		"apsiuvame",
+		"apsiuvam",
+		"apsiuvome",
+		"apsiuvom",
+		"apsiūdavome",
+		"apsiūdavom",
+		"apsiūsime",
+		"apsiūsim",
+		"apsiūtumėme",
+		"apsiūtumėm",
+		"apsiūtume",
+		"apsiuvate",
+		"apsiuvat",
+		"apsiuvote",
+		"apsiuvot",
+		"apsiūdavote",
+		"apsiūdavot",
+		"apsiūsite",
+		"apsiūsit",
+		"apsiūtumėte",
+		"apsiūtumėt",
+		"apsiūk",
+		"apsiūki",
+		"apsiūkime",
+		"apsiūkim",
+		"apsiūkite",
+		"apsiūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apsiū́k, apsiū́ki",
 					"secondPlural": "apsiū́kite, apsiū́kit",
 					"firstPlural": "apsiū́kime, apsiū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apsiuvu",
+					"secondSingular": "apsiuvi",
+					"thirdSingular": "apsiuva",
+					"firstPlural": "apsiuvame, apsiuvam",
+					"secondPlural": "apsiuvate, apsiuvat",
+					"thirdPlural": "apsiuva"
+				},
+				"past": {
+					"firstSingular": "apsiuvau",
+					"secondSingular": "apsiuvai",
+					"thirdSingular": "apsiuvo",
+					"firstPlural": "apsiuvome, apsiuvom",
+					"secondPlural": "apsiuvote, apsiuvot",
+					"thirdPlural": "apsiuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apsiūdavau",
+					"secondSingular": "apsiūdavai",
+					"thirdSingular": "apsiūdavo",
+					"firstPlural": "apsiūdavome, apsiūdavom",
+					"secondPlural": "apsiūdavote, apsiūdavot",
+					"thirdPlural": "apsiūdavo"
+				},
+				"future": {
+					"firstSingular": "apsiūsiu",
+					"secondSingular": "apsiūsi",
+					"thirdSingular": "apsiūs",
+					"firstPlural": "apsiūsime, apsiūsim",
+					"secondPlural": "apsiūsite, apsiūsit",
+					"thirdPlural": "apsiūs"
+				},
+				"conditional": {
+					"firstSingular": "apsiūčiau",
+					"secondSingular": "apsiūtum, apsiūtumei",
+					"thirdSingular": "apsiūtų",
+					"firstPlural": "apsiūtumėme, apsiūtumėm, apsiūtume",
+					"secondPlural": "apsiūtumėte, apsiūtumėt",
+					"thirdPlural": "apsiūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apsiūk, apsiūki",
+					"secondPlural": "apsiūkite, apsiūkit",
+					"firstPlural": "apsiūkime, apsiūkim"
 				}
 			}
 		}

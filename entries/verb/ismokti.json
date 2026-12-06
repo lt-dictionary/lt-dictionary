@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išmókti",
 	"plain": "išmokti",
+	"stressedForms": [
+		"išmókti"
+	],
+	"plainForms": [
+		"išmokti",
+		"išmokstu",
+		"išmokau",
+		"išmokdavau",
+		"išmoksiu",
+		"išmokčiau",
+		"išmoksti",
+		"išmokai",
+		"išmokdavai",
+		"išmoksi",
+		"išmoktum",
+		"išmoktumei",
+		"išmoksta",
+		"išmoko",
+		"išmokdavo",
+		"išmoks",
+		"išmoktų",
+		"išmokstame",
+		"išmokstam",
+		"išmokome",
+		"išmokom",
+		"išmokdavome",
+		"išmokdavom",
+		"išmoksime",
+		"išmoksim",
+		"išmoktumėme",
+		"išmoktumėm",
+		"išmoktume",
+		"išmokstate",
+		"išmokstat",
+		"išmokote",
+		"išmokot",
+		"išmokdavote",
+		"išmokdavot",
+		"išmoksite",
+		"išmoksit",
+		"išmoktumėte",
+		"išmoktumėt",
+		"išmok",
+		"išmoki",
+		"išmokime",
+		"išmokim",
+		"išmokite",
+		"išmokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išmók, išmóki",
 					"secondPlural": "išmókite, išmókit",
 					"firstPlural": "išmókime, išmókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išmokstu",
+					"secondSingular": "išmoksti",
+					"thirdSingular": "išmoksta",
+					"firstPlural": "išmokstame, išmokstam",
+					"secondPlural": "išmokstate, išmokstat",
+					"thirdPlural": "išmoksta"
+				},
+				"past": {
+					"firstSingular": "išmokau",
+					"secondSingular": "išmokai",
+					"thirdSingular": "išmoko",
+					"firstPlural": "išmokome, išmokom",
+					"secondPlural": "išmokote, išmokot",
+					"thirdPlural": "išmoko"
+				},
+				"pastFrequent": {
+					"firstSingular": "išmokdavau",
+					"secondSingular": "išmokdavai",
+					"thirdSingular": "išmokdavo",
+					"firstPlural": "išmokdavome, išmokdavom",
+					"secondPlural": "išmokdavote, išmokdavot",
+					"thirdPlural": "išmokdavo"
+				},
+				"future": {
+					"firstSingular": "išmoksiu",
+					"secondSingular": "išmoksi",
+					"thirdSingular": "išmoks",
+					"firstPlural": "išmoksime, išmoksim",
+					"secondPlural": "išmoksite, išmoksit",
+					"thirdPlural": "išmoks"
+				},
+				"conditional": {
+					"firstSingular": "išmokčiau",
+					"secondSingular": "išmoktum, išmoktumei",
+					"thirdSingular": "išmoktų",
+					"firstPlural": "išmoktumėme, išmoktumėm, išmoktume",
+					"secondPlural": "išmoktumėte, išmoktumėt",
+					"thirdPlural": "išmoktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išmok, išmoki",
+					"secondPlural": "išmokite, išmokit",
+					"firstPlural": "išmokime, išmokim"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "álkanas",
 	"plain": "alkanas",
+	"stressedForms": [
+		"álkanas"
+	],
+	"plainForms": [
+		"alkanas",
+		"alkani",
+		"alkana",
+		"alkanos",
+		"alkano",
+		"alkanų",
+		"alkanam",
+		"alkaniems",
+		"alkanai",
+		"alkanoms",
+		"alkaną",
+		"alkanus",
+		"alkanu",
+		"alkanais",
+		"alkanomis",
+		"alkaname",
+		"alkanuose",
+		"alkanoje",
+		"alkanose",
+		"alkanasis",
+		"alkanieji",
+		"alkanoji",
+		"alkanosios",
+		"alkanojo",
+		"alkanųjų",
+		"alkanajam",
+		"alkaniesiems",
+		"alkanajai",
+		"alkanosioms",
+		"alkanąjį",
+		"alkanuosius",
+		"alkanąją",
+		"alkanąsias",
+		"alkanuoju",
+		"alkanaisiais",
+		"alkanąja",
+		"alkanosiomis",
+		"alkanajame",
+		"alkanuosiuose",
+		"alkanojoje",
+		"alkanosiose",
+		"alkanesnis",
+		"alkanesni",
+		"alkanesnė",
+		"alkanesnės",
+		"alkanesnio",
+		"alkanesnių",
+		"alkanesniam",
+		"alkanesniems",
+		"alkanesnei",
+		"alkanesnėms",
+		"alkanesnį",
+		"alkanesnius",
+		"alkanesnę",
+		"alkanesnes",
+		"alkanesniu",
+		"alkanesniais",
+		"alkanesne",
+		"alkanesnėmis",
+		"alkanesniame",
+		"alkanesniuose",
+		"alkanesnėje",
+		"alkanesnėse",
+		"alkaniausias",
+		"alkaniausi",
+		"alkaniausia",
+		"alkaniausios",
+		"alkaniausio",
+		"alkaniausių",
+		"alkaniausiam",
+		"alkaniausiems",
+		"alkaniausiai",
+		"alkaniausioms",
+		"alkaniausią",
+		"alkaniausius",
+		"alkaniausiu",
+		"alkaniausiais",
+		"alkaniausiomis",
+		"alkaniausiame",
+		"alkaniausiuose",
+		"alkaniausioje",
+		"alkaniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "alkaniáusiomis",
 					"locative": "alkaniáusiose",
 					"vocative": "alkaniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "alkanas",
+					"genitive": "alkano",
+					"dative": "alkanam",
+					"accusative": "alkaną",
+					"instrumental": "alkanu",
+					"locative": "alkaname",
+					"vocative": "alkanas"
+				},
+				"masculine.plural": {
+					"nominative": "alkani",
+					"genitive": "alkanų",
+					"dative": "alkaniems",
+					"accusative": "alkanus",
+					"instrumental": "alkanais",
+					"locative": "alkanuose",
+					"vocative": "alkani"
+				},
+				"feminine.singular": {
+					"nominative": "alkana",
+					"genitive": "alkanos",
+					"dative": "alkanai",
+					"accusative": "alkaną",
+					"instrumental": "alkana",
+					"locative": "alkanoje",
+					"vocative": "alkana"
+				},
+				"feminine.plural": {
+					"nominative": "alkanos",
+					"genitive": "alkanų",
+					"dative": "alkanoms",
+					"accusative": "alkanas",
+					"instrumental": "alkanomis",
+					"locative": "alkanose",
+					"vocative": "alkanos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "alkanasis",
+					"genitive": "alkanojo",
+					"dative": "alkanajam",
+					"accusative": "alkanąjį",
+					"instrumental": "alkanuoju",
+					"locative": "alkanajame",
+					"vocative": "alkanasis"
+				},
+				"masculine.plural": {
+					"nominative": "alkanieji",
+					"genitive": "alkanųjų",
+					"dative": "alkaniesiems",
+					"accusative": "alkanuosius",
+					"instrumental": "alkanaisiais",
+					"locative": "alkanuosiuose",
+					"vocative": "alkanieji"
+				},
+				"feminine.singular": {
+					"nominative": "alkanoji",
+					"genitive": "alkanosios",
+					"dative": "alkanajai",
+					"accusative": "alkanąją",
+					"instrumental": "alkanąja",
+					"locative": "alkanojoje",
+					"vocative": "alkanoji"
+				},
+				"feminine.plural": {
+					"nominative": "alkanosios",
+					"genitive": "alkanųjų",
+					"dative": "alkanosioms",
+					"accusative": "alkanąsias",
+					"instrumental": "alkanosiomis",
+					"locative": "alkanosiose",
+					"vocative": "alkanosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "alkanesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "alkanesnis",
+					"genitive": "alkanesnio",
+					"dative": "alkanesniam",
+					"accusative": "alkanesnį",
+					"instrumental": "alkanesniu",
+					"locative": "alkanesniame",
+					"vocative": "alkanesnis"
+				},
+				"masculine.plural": {
+					"nominative": "alkanesni",
+					"genitive": "alkanesnių",
+					"dative": "alkanesniems",
+					"accusative": "alkanesnius",
+					"instrumental": "alkanesniais",
+					"locative": "alkanesniuose",
+					"vocative": "alkanesni"
+				},
+				"feminine.singular": {
+					"nominative": "alkanesnė",
+					"genitive": "alkanesnės",
+					"dative": "alkanesnei",
+					"accusative": "alkanesnę",
+					"instrumental": "alkanesne",
+					"locative": "alkanesnėje",
+					"vocative": "alkanesnė"
+				},
+				"feminine.plural": {
+					"nominative": "alkanesnės",
+					"genitive": "alkanesnių",
+					"dative": "alkanesnėms",
+					"accusative": "alkanesnes",
+					"instrumental": "alkanesnėmis",
+					"locative": "alkanesnėse",
+					"vocative": "alkanesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "alkaniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "alkaniausias",
+					"genitive": "alkaniausio",
+					"dative": "alkaniausiam",
+					"accusative": "alkaniausią",
+					"instrumental": "alkaniausiu",
+					"locative": "alkaniausiame",
+					"vocative": "alkaniausias"
+				},
+				"masculine.plural": {
+					"nominative": "alkaniausi",
+					"genitive": "alkaniausių",
+					"dative": "alkaniausiems",
+					"accusative": "alkaniausius",
+					"instrumental": "alkaniausiais",
+					"locative": "alkaniausiuose",
+					"vocative": "alkaniausi"
+				},
+				"feminine.singular": {
+					"nominative": "alkaniausia",
+					"genitive": "alkaniausios",
+					"dative": "alkaniausiai",
+					"accusative": "alkaniausią",
+					"instrumental": "alkaniausia",
+					"locative": "alkaniausioje",
+					"vocative": "alkaniausia"
+				},
+				"feminine.plural": {
+					"nominative": "alkaniausios",
+					"genitive": "alkaniausių",
+					"dative": "alkaniausioms",
+					"accusative": "alkaniausias",
+					"instrumental": "alkaniausiomis",
+					"locative": "alkaniausiose",
+					"vocative": "alkaniausios"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "augalijà",
 	"plain": "augalija",
+	"stressedForms": [
+		"augalijà"
+	],
+	"plainForms": [
+		"augalija",
+		"augalijos",
+		"augalijų",
+		"augalijai",
+		"augalijoms",
+		"augaliją",
+		"augalijas",
+		"augalijomis",
+		"augalijoje",
+		"augalijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "augalìjomis",
 					"locative": "augalìjose",
 					"vocative": "augalìjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "augalija",
+					"genitive": "augalijos",
+					"dative": "augalijai",
+					"accusative": "augaliją",
+					"instrumental": "augalija",
+					"locative": "augalijoje",
+					"vocative": "augalija"
+				},
+				"plural": {
+					"nominative": "augalijos",
+					"genitive": "augalijų",
+					"dative": "augalijoms",
+					"accusative": "augalijas",
+					"instrumental": "augalijomis",
+					"locative": "augalijose",
+					"vocative": "augalijos"
 				}
 			}
 		}

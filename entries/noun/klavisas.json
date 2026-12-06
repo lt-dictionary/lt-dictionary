@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "klavìšas",
 	"plain": "klavišas",
+	"stressedForms": [
+		"klavìšas"
+	],
+	"plainForms": [
+		"klavišas",
+		"klavišai",
+		"klavišo",
+		"klavišų",
+		"klavišui",
+		"klavišams",
+		"klavišą",
+		"klavišus",
+		"klavišu",
+		"klavišais",
+		"klaviše",
+		"klavišuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "klavìšais",
 					"locative": "klavìšuose",
 					"vocative": "klavìšai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klavišas",
+					"genitive": "klavišo",
+					"dative": "klavišui",
+					"accusative": "klavišą",
+					"instrumental": "klavišu",
+					"locative": "klaviše",
+					"vocative": "klaviše"
+				},
+				"plural": {
+					"nominative": "klavišai",
+					"genitive": "klavišų",
+					"dative": "klavišams",
+					"accusative": "klavišus",
+					"instrumental": "klavišais",
+					"locative": "klavišuose",
+					"vocative": "klavišai"
 				}
 			}
 		}

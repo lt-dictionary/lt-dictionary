@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dir̃ginti",
 	"plain": "dirginti",
+	"stressedForms": [
+		"dir̃ginti"
+	],
+	"plainForms": [
+		"dirginti",
+		"dirginu",
+		"dirginau",
+		"dirgindavau",
+		"dirginsiu",
+		"dirginčiau",
+		"dirgini",
+		"dirginai",
+		"dirgindavai",
+		"dirginsi",
+		"dirgintum",
+		"dirgintumei",
+		"dirgina",
+		"dirgino",
+		"dirgindavo",
+		"dirgins",
+		"dirgintų",
+		"dirginame",
+		"dirginam",
+		"dirginome",
+		"dirginom",
+		"dirgindavome",
+		"dirgindavom",
+		"dirginsime",
+		"dirginsim",
+		"dirgintumėme",
+		"dirgintumėm",
+		"dirgintume",
+		"dirginate",
+		"dirginat",
+		"dirginote",
+		"dirginot",
+		"dirgindavote",
+		"dirgindavot",
+		"dirginsite",
+		"dirginsit",
+		"dirgintumėte",
+		"dirgintumėt",
+		"dirgink",
+		"dirginki",
+		"dirginkime",
+		"dirginkim",
+		"dirginkite",
+		"dirginkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dir̃gink, dir̃ginki",
 					"secondPlural": "dir̃ginkite, dir̃ginkit",
 					"firstPlural": "dir̃ginkime, dir̃ginkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dirginu",
+					"secondSingular": "dirgini",
+					"thirdSingular": "dirgina",
+					"firstPlural": "dirginame, dirginam",
+					"secondPlural": "dirginate, dirginat",
+					"thirdPlural": "dirgina"
+				},
+				"past": {
+					"firstSingular": "dirginau",
+					"secondSingular": "dirginai",
+					"thirdSingular": "dirgino",
+					"firstPlural": "dirginome, dirginom",
+					"secondPlural": "dirginote, dirginot",
+					"thirdPlural": "dirgino"
+				},
+				"pastFrequent": {
+					"firstSingular": "dirgindavau",
+					"secondSingular": "dirgindavai",
+					"thirdSingular": "dirgindavo",
+					"firstPlural": "dirgindavome, dirgindavom",
+					"secondPlural": "dirgindavote, dirgindavot",
+					"thirdPlural": "dirgindavo"
+				},
+				"future": {
+					"firstSingular": "dirginsiu",
+					"secondSingular": "dirginsi",
+					"thirdSingular": "dirgins",
+					"firstPlural": "dirginsime, dirginsim",
+					"secondPlural": "dirginsite, dirginsit",
+					"thirdPlural": "dirgins"
+				},
+				"conditional": {
+					"firstSingular": "dirginčiau",
+					"secondSingular": "dirgintum, dirgintumei",
+					"thirdSingular": "dirgintų",
+					"firstPlural": "dirgintumėme, dirgintumėm, dirgintume",
+					"secondPlural": "dirgintumėte, dirgintumėt",
+					"thirdPlural": "dirgintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dirgink, dirginki",
+					"secondPlural": "dirginkite, dirginkit",
+					"firstPlural": "dirginkime, dirginkim"
 				}
 			}
 		}

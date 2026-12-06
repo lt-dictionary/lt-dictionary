@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vìskis",
 	"plain": "viskis",
+	"stressedForms": [
+		"vìskis"
+	],
+	"plainForms": [
+		"viskis",
+		"viskiai",
+		"viskio",
+		"viskių",
+		"viskiui",
+		"viskiams",
+		"viskį",
+		"viskius",
+		"viskiu",
+		"viskiais",
+		"viskyje",
+		"viskiuose",
+		"viski"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vìskiais",
 					"locative": "vìskiuose",
 					"vocative": "vìskiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "viskis",
+					"genitive": "viskio",
+					"dative": "viskiui",
+					"accusative": "viskį",
+					"instrumental": "viskiu",
+					"locative": "viskyje",
+					"vocative": "viski"
+				},
+				"plural": {
+					"nominative": "viskiai",
+					"genitive": "viskių",
+					"dative": "viskiams",
+					"accusative": "viskius",
+					"instrumental": "viskiais",
+					"locative": "viskiuose",
+					"vocative": "viskiai"
 				}
 			}
 		}

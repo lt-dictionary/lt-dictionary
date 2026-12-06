@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užsiregistrúoti",
 	"plain": "užsiregistruoti",
+	"stressedForms": [
+		"užsiregistrúoti"
+	],
+	"plainForms": [
+		"užsiregistruoti",
+		"užsiregistruoju",
+		"užsiregistravau",
+		"užsiregistruodavau",
+		"užsiregistruosiu",
+		"užsiregistruočiau",
+		"užsiregistruoji",
+		"užsiregistravai",
+		"užsiregistruodavai",
+		"užsiregistruosi",
+		"užsiregistruotum",
+		"užsiregistruotumei",
+		"užsiregistruoja",
+		"užsiregistravo",
+		"užsiregistruodavo",
+		"užsiregistruos",
+		"užsiregistruotų",
+		"užsiregistruojame",
+		"užsiregistruojam",
+		"užsiregistravome",
+		"užsiregistravom",
+		"užsiregistruodavome",
+		"užsiregistruodavom",
+		"užsiregistruosime",
+		"užsiregistruosim",
+		"užsiregistruotumėme",
+		"užsiregistruotumėm",
+		"užsiregistruotume",
+		"užsiregistruojate",
+		"užsiregistruojat",
+		"užsiregistravote",
+		"užsiregistravot",
+		"užsiregistruodavote",
+		"užsiregistruodavot",
+		"užsiregistruosite",
+		"užsiregistruosit",
+		"užsiregistruotumėte",
+		"užsiregistruotumėt",
+		"užsiregistruok",
+		"užsiregistruoki",
+		"užsiregistruokime",
+		"užsiregistruokim",
+		"užsiregistruokite",
+		"užsiregistruokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užsiregistrúok, užsiregistrúoki",
 					"secondPlural": "užsiregistrúokite, užsiregistrúokit",
 					"firstPlural": "užsiregistrúokime, užsiregistrúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užsiregistruoju",
+					"secondSingular": "užsiregistruoji",
+					"thirdSingular": "užsiregistruoja",
+					"firstPlural": "užsiregistruojame, užsiregistruojam",
+					"secondPlural": "užsiregistruojate, užsiregistruojat",
+					"thirdPlural": "užsiregistruoja"
+				},
+				"past": {
+					"firstSingular": "užsiregistravau",
+					"secondSingular": "užsiregistravai",
+					"thirdSingular": "užsiregistravo",
+					"firstPlural": "užsiregistravome, užsiregistravom",
+					"secondPlural": "užsiregistravote, užsiregistravot",
+					"thirdPlural": "užsiregistravo"
+				},
+				"pastFrequent": {
+					"firstSingular": "užsiregistruodavau",
+					"secondSingular": "užsiregistruodavai",
+					"thirdSingular": "užsiregistruodavo",
+					"firstPlural": "užsiregistruodavome, užsiregistruodavom",
+					"secondPlural": "užsiregistruodavote, užsiregistruodavot",
+					"thirdPlural": "užsiregistruodavo"
+				},
+				"future": {
+					"firstSingular": "užsiregistruosiu",
+					"secondSingular": "užsiregistruosi",
+					"thirdSingular": "užsiregistruos",
+					"firstPlural": "užsiregistruosime, užsiregistruosim",
+					"secondPlural": "užsiregistruosite, užsiregistruosit",
+					"thirdPlural": "užsiregistruos"
+				},
+				"conditional": {
+					"firstSingular": "užsiregistruočiau",
+					"secondSingular": "užsiregistruotum, užsiregistruotumei",
+					"thirdSingular": "užsiregistruotų",
+					"firstPlural": "užsiregistruotumėme, užsiregistruotumėm, užsiregistruotume",
+					"secondPlural": "užsiregistruotumėte, užsiregistruotumėt",
+					"thirdPlural": "užsiregistruotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užsiregistruok, užsiregistruoki",
+					"secondPlural": "užsiregistruokite, užsiregistruokit",
+					"firstPlural": "užsiregistruokime, užsiregistruokim"
 				}
 			}
 		}

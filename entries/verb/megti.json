@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mė́gti",
 	"plain": "mėgti",
+	"stressedForms": [
+		"mė́gti"
+	],
+	"plainForms": [
+		"mėgti",
+		"mėgstu",
+		"mėgau",
+		"mėgdavau",
+		"mėgsiu",
+		"mėgčiau",
+		"mėgsti",
+		"mėgai",
+		"mėgdavai",
+		"mėgsi",
+		"mėgtum",
+		"mėgtumei",
+		"mėgsta",
+		"mėgo",
+		"mėgdavo",
+		"mėgs",
+		"mėgtų",
+		"mėgstame",
+		"mėgstam",
+		"mėgome",
+		"mėgom",
+		"mėgdavome",
+		"mėgdavom",
+		"mėgsime",
+		"mėgsim",
+		"mėgtumėme",
+		"mėgtumėm",
+		"mėgtume",
+		"mėgstate",
+		"mėgstat",
+		"mėgote",
+		"mėgot",
+		"mėgdavote",
+		"mėgdavot",
+		"mėgsite",
+		"mėgsit",
+		"mėgtumėte",
+		"mėgtumėt",
+		"mėk",
+		"mėki",
+		"mėkime",
+		"mėkim",
+		"mėkite",
+		"mėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mė́k, mė́ki",
 					"secondPlural": "mė́kite, mė́kit",
 					"firstPlural": "mė́kime, mė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mėgstu",
+					"secondSingular": "mėgsti",
+					"thirdSingular": "mėgsta",
+					"firstPlural": "mėgstame, mėgstam",
+					"secondPlural": "mėgstate, mėgstat",
+					"thirdPlural": "mėgsta"
+				},
+				"past": {
+					"firstSingular": "mėgau",
+					"secondSingular": "mėgai",
+					"thirdSingular": "mėgo",
+					"firstPlural": "mėgome, mėgom",
+					"secondPlural": "mėgote, mėgot",
+					"thirdPlural": "mėgo"
+				},
+				"pastFrequent": {
+					"firstSingular": "mėgdavau",
+					"secondSingular": "mėgdavai",
+					"thirdSingular": "mėgdavo",
+					"firstPlural": "mėgdavome, mėgdavom",
+					"secondPlural": "mėgdavote, mėgdavot",
+					"thirdPlural": "mėgdavo"
+				},
+				"future": {
+					"firstSingular": "mėgsiu",
+					"secondSingular": "mėgsi",
+					"thirdSingular": "mėgs",
+					"firstPlural": "mėgsime, mėgsim",
+					"secondPlural": "mėgsite, mėgsit",
+					"thirdPlural": "mėgs"
+				},
+				"conditional": {
+					"firstSingular": "mėgčiau",
+					"secondSingular": "mėgtum, mėgtumei",
+					"thirdSingular": "mėgtų",
+					"firstPlural": "mėgtumėme, mėgtumėm, mėgtume",
+					"secondPlural": "mėgtumėte, mėgtumėt",
+					"thirdPlural": "mėgtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mėk, mėki",
+					"secondPlural": "mėkite, mėkit",
+					"firstPlural": "mėkime, mėkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "krãštas",
 	"plain": "kraštas",
+	"stressedForms": [
+		"krãštas"
+	],
+	"plainForms": [
+		"kraštas",
+		"kraštai",
+		"krašto",
+		"kraštų",
+		"kraštui",
+		"kraštams",
+		"kraštą",
+		"kraštus",
+		"kraštu",
+		"kraštais",
+		"krašte",
+		"kraštuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kraštaĩs",
 					"locative": "kraštuosè",
 					"vocative": "kraštaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kraštas",
+					"genitive": "krašto",
+					"dative": "kraštui",
+					"accusative": "kraštą",
+					"instrumental": "kraštu",
+					"locative": "krašte",
+					"vocative": "krašte"
+				},
+				"plural": {
+					"nominative": "kraštai",
+					"genitive": "kraštų",
+					"dative": "kraštams",
+					"accusative": "kraštus",
+					"instrumental": "kraštais",
+					"locative": "kraštuose",
+					"vocative": "kraštai"
 				}
 			}
 		}

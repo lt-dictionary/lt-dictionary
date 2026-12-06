@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šárka",
 	"plain": "šarka",
+	"stressedForms": [
+		"šárka"
+	],
+	"plainForms": [
+		"šarka",
+		"šarkos",
+		"šarkų",
+		"šarkai",
+		"šarkoms",
+		"šarką",
+		"šarkas",
+		"šarkomis",
+		"šarkoje",
+		"šarkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šárkomis",
 					"locative": "šárkose",
 					"vocative": "šárkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šarka",
+					"genitive": "šarkos",
+					"dative": "šarkai",
+					"accusative": "šarką",
+					"instrumental": "šarka",
+					"locative": "šarkoje",
+					"vocative": "šarka"
+				},
+				"plural": {
+					"nominative": "šarkos",
+					"genitive": "šarkų",
+					"dative": "šarkoms",
+					"accusative": "šarkas",
+					"instrumental": "šarkomis",
+					"locative": "šarkose",
+					"vocative": "šarkos"
 				}
 			}
 		}

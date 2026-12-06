@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "begalìnis",
 	"plain": "begalinis",
+	"stressedForms": [
+		"begalìnis"
+	],
+	"plainForms": [
+		"begalinis",
+		"begaliniai",
+		"begalinė",
+		"begalinės",
+		"begalinio",
+		"begalinių",
+		"begaliniam",
+		"begaliniams",
+		"begalinei",
+		"begalinėms",
+		"begalinį",
+		"begalinius",
+		"begalinę",
+		"begalines",
+		"begaliniu",
+		"begaliniais",
+		"begaline",
+		"begalinėmis",
+		"begaliniame",
+		"begaliniuose",
+		"begalinėje",
+		"begalinėse",
+		"begalinysis",
+		"begalinieji",
+		"begalinioji",
+		"begaliniosios",
+		"begaliniojo",
+		"begaliniųjų",
+		"begaliniajam",
+		"begaliniesiems",
+		"begaliniajai",
+		"begaliniosioms",
+		"begalinįjį",
+		"begaliniuosius",
+		"begaliniąją",
+		"begaliniąsias",
+		"begaliniuoju",
+		"begaliniaisiais",
+		"begaliniąja",
+		"begaliniosiomis",
+		"begaliniajame",
+		"begaliniuosiuose",
+		"begaliniojoje",
+		"begaliniosiose",
+		"begalinesnis",
+		"begalinesni",
+		"begalinesnė",
+		"begalinesnės",
+		"begalinesnio",
+		"begalinesnių",
+		"begalinesniam",
+		"begalinesniems",
+		"begalinesnei",
+		"begalinesnėms",
+		"begalinesnį",
+		"begalinesnius",
+		"begalinesnę",
+		"begalinesnes",
+		"begalinesniu",
+		"begalinesniais",
+		"begalinesne",
+		"begalinesnėmis",
+		"begalinesniame",
+		"begalinesniuose",
+		"begalinesnėje",
+		"begalinesnėse",
+		"begaliniausias",
+		"begaliniausi",
+		"begaliniausia",
+		"begaliniausios",
+		"begaliniausio",
+		"begaliniausių",
+		"begaliniausiam",
+		"begaliniausiems",
+		"begaliniausiai",
+		"begaliniausioms",
+		"begaliniausią",
+		"begaliniausius",
+		"begaliniausiu",
+		"begaliniausiais",
+		"begaliniausiomis",
+		"begaliniausiame",
+		"begaliniausiuose",
+		"begaliniausioje",
+		"begaliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "begaliniáusiomis",
 					"locative": "begaliniáusiose",
 					"vocative": "begaliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "begalinis",
+					"genitive": "begalinio",
+					"dative": "begaliniam",
+					"accusative": "begalinį",
+					"instrumental": "begaliniu",
+					"locative": "begaliniame",
+					"vocative": "begalinis"
+				},
+				"masculine.plural": {
+					"nominative": "begaliniai",
+					"genitive": "begalinių",
+					"dative": "begaliniams",
+					"accusative": "begalinius",
+					"instrumental": "begaliniais",
+					"locative": "begaliniuose",
+					"vocative": "begaliniai"
+				},
+				"feminine.singular": {
+					"nominative": "begalinė",
+					"genitive": "begalinės",
+					"dative": "begalinei",
+					"accusative": "begalinę",
+					"instrumental": "begaline",
+					"locative": "begalinėje",
+					"vocative": "begalinė"
+				},
+				"feminine.plural": {
+					"nominative": "begalinės",
+					"genitive": "begalinių",
+					"dative": "begalinėms",
+					"accusative": "begalines",
+					"instrumental": "begalinėmis",
+					"locative": "begalinėse",
+					"vocative": "begalinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "begalinysis",
+					"genitive": "begaliniojo",
+					"dative": "begaliniajam",
+					"accusative": "begalinįjį",
+					"instrumental": "begaliniuoju",
+					"locative": "begaliniajame",
+					"vocative": "begalinysis"
+				},
+				"masculine.plural": {
+					"nominative": "begalinieji",
+					"genitive": "begaliniųjų",
+					"dative": "begaliniesiems",
+					"accusative": "begaliniuosius",
+					"instrumental": "begaliniaisiais",
+					"locative": "begaliniuosiuose",
+					"vocative": "begalinieji"
+				},
+				"feminine.singular": {
+					"nominative": "begalinioji",
+					"genitive": "begaliniosios",
+					"dative": "begaliniajai",
+					"accusative": "begaliniąją",
+					"instrumental": "begaliniąja",
+					"locative": "begaliniojoje",
+					"vocative": "begalinioji"
+				},
+				"feminine.plural": {
+					"nominative": "begaliniosios",
+					"genitive": "begaliniųjų",
+					"dative": "begaliniosioms",
+					"accusative": "begaliniąsias",
+					"instrumental": "begaliniosiomis",
+					"locative": "begaliniosiose",
+					"vocative": "begaliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "begalinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "begalinesnis",
+					"genitive": "begalinesnio",
+					"dative": "begalinesniam",
+					"accusative": "begalinesnį",
+					"instrumental": "begalinesniu",
+					"locative": "begalinesniame",
+					"vocative": "begalinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "begalinesni",
+					"genitive": "begalinesnių",
+					"dative": "begalinesniems",
+					"accusative": "begalinesnius",
+					"instrumental": "begalinesniais",
+					"locative": "begalinesniuose",
+					"vocative": "begalinesni"
+				},
+				"feminine.singular": {
+					"nominative": "begalinesnė",
+					"genitive": "begalinesnės",
+					"dative": "begalinesnei",
+					"accusative": "begalinesnę",
+					"instrumental": "begalinesne",
+					"locative": "begalinesnėje",
+					"vocative": "begalinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "begalinesnės",
+					"genitive": "begalinesnių",
+					"dative": "begalinesnėms",
+					"accusative": "begalinesnes",
+					"instrumental": "begalinesnėmis",
+					"locative": "begalinesnėse",
+					"vocative": "begalinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "begaliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "begaliniausias",
+					"genitive": "begaliniausio",
+					"dative": "begaliniausiam",
+					"accusative": "begaliniausią",
+					"instrumental": "begaliniausiu",
+					"locative": "begaliniausiame",
+					"vocative": "begaliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "begaliniausi",
+					"genitive": "begaliniausių",
+					"dative": "begaliniausiems",
+					"accusative": "begaliniausius",
+					"instrumental": "begaliniausiais",
+					"locative": "begaliniausiuose",
+					"vocative": "begaliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "begaliniausia",
+					"genitive": "begaliniausios",
+					"dative": "begaliniausiai",
+					"accusative": "begaliniausią",
+					"instrumental": "begaliniausia",
+					"locative": "begaliniausioje",
+					"vocative": "begaliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "begaliniausios",
+					"genitive": "begaliniausių",
+					"dative": "begaliniausioms",
+					"accusative": "begaliniausias",
+					"instrumental": "begaliniausiomis",
+					"locative": "begaliniausiose",
+					"vocative": "begaliniausios"
 				}
 			}
 		}

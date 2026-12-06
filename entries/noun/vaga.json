@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vagà",
 	"plain": "vaga",
+	"stressedForms": [
+		"vagà"
+	],
+	"plainForms": [
+		"vaga",
+		"vagos",
+		"vagų",
+		"vagai",
+		"vagoms",
+		"vagą",
+		"vagas",
+		"vagomis",
+		"vagoje",
+		"vagose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vagomìs",
 					"locative": "vagosè",
 					"vocative": "vãgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaga",
+					"genitive": "vagos",
+					"dative": "vagai",
+					"accusative": "vagą",
+					"instrumental": "vaga",
+					"locative": "vagoje",
+					"vocative": "vaga"
+				},
+				"plural": {
+					"nominative": "vagos",
+					"genitive": "vagų",
+					"dative": "vagoms",
+					"accusative": "vagas",
+					"instrumental": "vagomis",
+					"locative": "vagose",
+					"vocative": "vagos"
 				}
 			}
 		}

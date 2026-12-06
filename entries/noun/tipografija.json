@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "tipogrãfija",
 	"plain": "tipografija",
+	"stressedForms": [
+		"tipogrãfija"
+	],
+	"plainForms": [
+		"tipografija",
+		"tipografijos",
+		"tipografijų",
+		"tipografijai",
+		"tipografijoms",
+		"tipografiją",
+		"tipografijas",
+		"tipografijomis",
+		"tipografijoje",
+		"tipografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "tipogrãfijomis",
 					"locative": "tipogrãfijose",
 					"vocative": "tipogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tipografija",
+					"genitive": "tipografijos",
+					"dative": "tipografijai",
+					"accusative": "tipografiją",
+					"instrumental": "tipografija",
+					"locative": "tipografijoje",
+					"vocative": "tipografija"
+				},
+				"plural": {
+					"nominative": "tipografijos",
+					"genitive": "tipografijų",
+					"dative": "tipografijoms",
+					"accusative": "tipografijas",
+					"instrumental": "tipografijomis",
+					"locative": "tipografijose",
+					"vocative": "tipografijos"
 				}
 			}
 		}

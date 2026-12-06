@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "lengvaatlètis",
 	"plain": "lengvaatletis",
+	"stressedForms": [
+		"lengvaatlètis"
+	],
+	"plainForms": [
+		"lengvaatletis",
+		"lengvaatlečiai",
+		"lengvaatlečio",
+		"lengvaatlečių",
+		"lengvaatlečiui",
+		"lengvaatlečiams",
+		"lengvaatletį",
+		"lengvaatlečius",
+		"lengvaatlečiu",
+		"lengvaatlečiais",
+		"lengvaatletyje",
+		"lengvaatlečiuose",
+		"lengvaatleti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "lengvaatlèčiais",
 					"locative": "lengvaatlèčiuose",
 					"vocative": "lengvaatlèčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lengvaatletis",
+					"genitive": "lengvaatlečio",
+					"dative": "lengvaatlečiui",
+					"accusative": "lengvaatletį",
+					"instrumental": "lengvaatlečiu",
+					"locative": "lengvaatletyje",
+					"vocative": "lengvaatleti"
+				},
+				"plural": {
+					"nominative": "lengvaatlečiai",
+					"genitive": "lengvaatlečių",
+					"dative": "lengvaatlečiams",
+					"accusative": "lengvaatlečius",
+					"instrumental": "lengvaatlečiais",
+					"locative": "lengvaatlečiuose",
+					"vocative": "lengvaatlečiai"
 				}
 			}
 		}

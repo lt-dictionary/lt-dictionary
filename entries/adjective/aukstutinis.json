@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "aukštutìnis",
 	"plain": "aukštutinis",
+	"stressedForms": [
+		"aukštutìnis"
+	],
+	"plainForms": [
+		"aukštutinis",
+		"aukštutiniai",
+		"aukštutinė",
+		"aukštutinės",
+		"aukštutinio",
+		"aukštutinių",
+		"aukštutiniam",
+		"aukštutiniams",
+		"aukštutinei",
+		"aukštutinėms",
+		"aukštutinį",
+		"aukštutinius",
+		"aukštutinę",
+		"aukštutines",
+		"aukštutiniu",
+		"aukštutiniais",
+		"aukštutine",
+		"aukštutinėmis",
+		"aukštutiniame",
+		"aukštutiniuose",
+		"aukštutinėje",
+		"aukštutinėse",
+		"aukštutinysis",
+		"aukštutinieji",
+		"aukštutinioji",
+		"aukštutiniosios",
+		"aukštutiniojo",
+		"aukštutiniųjų",
+		"aukštutiniajam",
+		"aukštutiniesiems",
+		"aukštutiniajai",
+		"aukštutiniosioms",
+		"aukštutinįjį",
+		"aukštutiniuosius",
+		"aukštutiniąją",
+		"aukštutiniąsias",
+		"aukštutiniuoju",
+		"aukštutiniaisiais",
+		"aukštutiniąja",
+		"aukštutiniosiomis",
+		"aukštutiniajame",
+		"aukštutiniuosiuose",
+		"aukštutiniojoje",
+		"aukštutiniosiose",
+		"aukštutinesnis",
+		"aukštutinesni",
+		"aukštutinesnė",
+		"aukštutinesnės",
+		"aukštutinesnio",
+		"aukštutinesnių",
+		"aukštutinesniam",
+		"aukštutinesniems",
+		"aukštutinesnei",
+		"aukštutinesnėms",
+		"aukštutinesnį",
+		"aukštutinesnius",
+		"aukštutinesnę",
+		"aukštutinesnes",
+		"aukštutinesniu",
+		"aukštutinesniais",
+		"aukštutinesne",
+		"aukštutinesnėmis",
+		"aukštutinesniame",
+		"aukštutinesniuose",
+		"aukštutinesnėje",
+		"aukštutinesnėse",
+		"aukštutiniausias",
+		"aukštutiniausi",
+		"aukštutiniausia",
+		"aukštutiniausios",
+		"aukštutiniausio",
+		"aukštutiniausių",
+		"aukštutiniausiam",
+		"aukštutiniausiems",
+		"aukštutiniausiai",
+		"aukštutiniausioms",
+		"aukštutiniausią",
+		"aukštutiniausius",
+		"aukštutiniausiu",
+		"aukštutiniausiais",
+		"aukštutiniausiomis",
+		"aukštutiniausiame",
+		"aukštutiniausiuose",
+		"aukštutiniausioje",
+		"aukštutiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "aukštutiniáusiomis",
 					"locative": "aukštutiniáusiose",
 					"vocative": "aukštutiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštutinis",
+					"genitive": "aukštutinio",
+					"dative": "aukštutiniam",
+					"accusative": "aukštutinį",
+					"instrumental": "aukštutiniu",
+					"locative": "aukštutiniame",
+					"vocative": "aukštutinis"
+				},
+				"masculine.plural": {
+					"nominative": "aukštutiniai",
+					"genitive": "aukštutinių",
+					"dative": "aukštutiniams",
+					"accusative": "aukštutinius",
+					"instrumental": "aukštutiniais",
+					"locative": "aukštutiniuose",
+					"vocative": "aukštutiniai"
+				},
+				"feminine.singular": {
+					"nominative": "aukštutinė",
+					"genitive": "aukštutinės",
+					"dative": "aukštutinei",
+					"accusative": "aukštutinę",
+					"instrumental": "aukštutine",
+					"locative": "aukštutinėje",
+					"vocative": "aukštutinė"
+				},
+				"feminine.plural": {
+					"nominative": "aukštutinės",
+					"genitive": "aukštutinių",
+					"dative": "aukštutinėms",
+					"accusative": "aukštutines",
+					"instrumental": "aukštutinėmis",
+					"locative": "aukštutinėse",
+					"vocative": "aukštutinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštutinysis",
+					"genitive": "aukštutiniojo",
+					"dative": "aukštutiniajam",
+					"accusative": "aukštutinįjį",
+					"instrumental": "aukštutiniuoju",
+					"locative": "aukštutiniajame",
+					"vocative": "aukštutinysis"
+				},
+				"masculine.plural": {
+					"nominative": "aukštutinieji",
+					"genitive": "aukštutiniųjų",
+					"dative": "aukštutiniesiems",
+					"accusative": "aukštutiniuosius",
+					"instrumental": "aukštutiniaisiais",
+					"locative": "aukštutiniuosiuose",
+					"vocative": "aukštutinieji"
+				},
+				"feminine.singular": {
+					"nominative": "aukštutinioji",
+					"genitive": "aukštutiniosios",
+					"dative": "aukštutiniajai",
+					"accusative": "aukštutiniąją",
+					"instrumental": "aukštutiniąja",
+					"locative": "aukštutiniojoje",
+					"vocative": "aukštutinioji"
+				},
+				"feminine.plural": {
+					"nominative": "aukštutiniosios",
+					"genitive": "aukštutiniųjų",
+					"dative": "aukštutiniosioms",
+					"accusative": "aukštutiniąsias",
+					"instrumental": "aukštutiniosiomis",
+					"locative": "aukštutiniosiose",
+					"vocative": "aukštutiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "aukštutinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštutinesnis",
+					"genitive": "aukštutinesnio",
+					"dative": "aukštutinesniam",
+					"accusative": "aukštutinesnį",
+					"instrumental": "aukštutinesniu",
+					"locative": "aukštutinesniame",
+					"vocative": "aukštutinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "aukštutinesni",
+					"genitive": "aukštutinesnių",
+					"dative": "aukštutinesniems",
+					"accusative": "aukštutinesnius",
+					"instrumental": "aukštutinesniais",
+					"locative": "aukštutinesniuose",
+					"vocative": "aukštutinesni"
+				},
+				"feminine.singular": {
+					"nominative": "aukštutinesnė",
+					"genitive": "aukštutinesnės",
+					"dative": "aukštutinesnei",
+					"accusative": "aukštutinesnę",
+					"instrumental": "aukštutinesne",
+					"locative": "aukštutinesnėje",
+					"vocative": "aukštutinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "aukštutinesnės",
+					"genitive": "aukštutinesnių",
+					"dative": "aukštutinesnėms",
+					"accusative": "aukštutinesnes",
+					"instrumental": "aukštutinesnėmis",
+					"locative": "aukštutinesnėse",
+					"vocative": "aukštutinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "aukštutiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "aukštutiniausias",
+					"genitive": "aukštutiniausio",
+					"dative": "aukštutiniausiam",
+					"accusative": "aukštutiniausią",
+					"instrumental": "aukštutiniausiu",
+					"locative": "aukštutiniausiame",
+					"vocative": "aukštutiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "aukštutiniausi",
+					"genitive": "aukštutiniausių",
+					"dative": "aukštutiniausiems",
+					"accusative": "aukštutiniausius",
+					"instrumental": "aukštutiniausiais",
+					"locative": "aukštutiniausiuose",
+					"vocative": "aukštutiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "aukštutiniausia",
+					"genitive": "aukštutiniausios",
+					"dative": "aukštutiniausiai",
+					"accusative": "aukštutiniausią",
+					"instrumental": "aukštutiniausia",
+					"locative": "aukštutiniausioje",
+					"vocative": "aukštutiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "aukštutiniausios",
+					"genitive": "aukštutiniausių",
+					"dative": "aukštutiniausioms",
+					"accusative": "aukštutiniausias",
+					"instrumental": "aukštutiniausiomis",
+					"locative": "aukštutiniausiose",
+					"vocative": "aukštutiniausios"
 				}
 			}
 		}

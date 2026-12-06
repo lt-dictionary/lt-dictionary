@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "mẽdis",
 	"plain": "medis",
+	"stressedForms": [
+		"mẽdis"
+	],
+	"plainForms": [
+		"medis",
+		"medžiai",
+		"medžio",
+		"medžių",
+		"medžiui",
+		"medžiams",
+		"medį",
+		"medžius",
+		"medžiu",
+		"medžiais",
+		"medyje",
+		"medžiuose",
+		"medi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "mẽdžiais",
 					"locative": "mẽdžiuose",
 					"vocative": "mẽdžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "medis",
+					"genitive": "medžio",
+					"dative": "medžiui",
+					"accusative": "medį",
+					"instrumental": "medžiu",
+					"locative": "medyje",
+					"vocative": "medi"
+				},
+				"plural": {
+					"nominative": "medžiai",
+					"genitive": "medžių",
+					"dative": "medžiams",
+					"accusative": "medžius",
+					"instrumental": "medžiais",
+					"locative": "medžiuose",
+					"vocative": "medžiai"
 				}
 			}
 		}

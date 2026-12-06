@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apmaũti",
 	"plain": "apmauti",
+	"stressedForms": [
+		"apmaũti"
+	],
+	"plainForms": [
+		"apmauti",
+		"apmaunu",
+		"apmoviau",
+		"apmaudavau",
+		"apmausiu",
+		"apmaučiau",
+		"apmauni",
+		"apmovei",
+		"apmaudavai",
+		"apmausi",
+		"apmautum",
+		"apmautumei",
+		"apmauna",
+		"apmovė",
+		"apmaudavo",
+		"apmaus",
+		"apmautų",
+		"apmauname",
+		"apmaunam",
+		"apmovėme",
+		"apmovėm",
+		"apmaudavome",
+		"apmaudavom",
+		"apmausime",
+		"apmausim",
+		"apmautumėme",
+		"apmautumėm",
+		"apmautume",
+		"apmaunate",
+		"apmaunat",
+		"apmovėte",
+		"apmovėt",
+		"apmaudavote",
+		"apmaudavot",
+		"apmausite",
+		"apmausit",
+		"apmautumėte",
+		"apmautumėt",
+		"apmauk",
+		"apmauki",
+		"apmaukime",
+		"apmaukim",
+		"apmaukite",
+		"apmaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apmaũk, apmaũki",
 					"secondPlural": "apmaũkite, apmaũkit",
 					"firstPlural": "apmaũkime, apmaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apmaunu",
+					"secondSingular": "apmauni",
+					"thirdSingular": "apmauna",
+					"firstPlural": "apmauname, apmaunam",
+					"secondPlural": "apmaunate, apmaunat",
+					"thirdPlural": "apmauna"
+				},
+				"past": {
+					"firstSingular": "apmoviau",
+					"secondSingular": "apmovei",
+					"thirdSingular": "apmovė",
+					"firstPlural": "apmovėme, apmovėm",
+					"secondPlural": "apmovėte, apmovėt",
+					"thirdPlural": "apmovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "apmaudavau",
+					"secondSingular": "apmaudavai",
+					"thirdSingular": "apmaudavo",
+					"firstPlural": "apmaudavome, apmaudavom",
+					"secondPlural": "apmaudavote, apmaudavot",
+					"thirdPlural": "apmaudavo"
+				},
+				"future": {
+					"firstSingular": "apmausiu",
+					"secondSingular": "apmausi",
+					"thirdSingular": "apmaus",
+					"firstPlural": "apmausime, apmausim",
+					"secondPlural": "apmausite, apmausit",
+					"thirdPlural": "apmaus"
+				},
+				"conditional": {
+					"firstSingular": "apmaučiau",
+					"secondSingular": "apmautum, apmautumei",
+					"thirdSingular": "apmautų",
+					"firstPlural": "apmautumėme, apmautumėm, apmautume",
+					"secondPlural": "apmautumėte, apmautumėt",
+					"thirdPlural": "apmautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apmauk, apmauki",
+					"secondPlural": "apmaukite, apmaukit",
+					"firstPlural": "apmaukime, apmaukim"
 				}
 			}
 		}

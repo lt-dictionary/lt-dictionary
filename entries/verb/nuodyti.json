@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "núodyti",
 	"plain": "nuodyti",
+	"stressedForms": [
+		"núodyti"
+	],
+	"plainForms": [
+		"nuodyti",
+		"nuodiju",
+		"nuodijau",
+		"nuodydavau",
+		"nuodysiu",
+		"nuodyčiau",
+		"nuodiji",
+		"nuodijai",
+		"nuodydavai",
+		"nuodysi",
+		"nuodytum",
+		"nuodytumei",
+		"nuodija",
+		"nuodijo",
+		"nuodydavo",
+		"nuodys",
+		"nuodytų",
+		"nuodijame",
+		"nuodijam",
+		"nuodijome",
+		"nuodijom",
+		"nuodydavome",
+		"nuodydavom",
+		"nuodysime",
+		"nuodysim",
+		"nuodytumėme",
+		"nuodytumėm",
+		"nuodytume",
+		"nuodijate",
+		"nuodijat",
+		"nuodijote",
+		"nuodijot",
+		"nuodydavote",
+		"nuodydavot",
+		"nuodysite",
+		"nuodysit",
+		"nuodytumėte",
+		"nuodytumėt",
+		"nuodyk",
+		"nuodyki",
+		"nuodykime",
+		"nuodykim",
+		"nuodykite",
+		"nuodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "núodyk, núodyki",
 					"secondPlural": "núodykite, núodykit",
 					"firstPlural": "núodykime, núodykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuodiju",
+					"secondSingular": "nuodiji",
+					"thirdSingular": "nuodija",
+					"firstPlural": "nuodijame, nuodijam",
+					"secondPlural": "nuodijate, nuodijat",
+					"thirdPlural": "nuodija"
+				},
+				"past": {
+					"firstSingular": "nuodijau",
+					"secondSingular": "nuodijai",
+					"thirdSingular": "nuodijo",
+					"firstPlural": "nuodijome, nuodijom",
+					"secondPlural": "nuodijote, nuodijot",
+					"thirdPlural": "nuodijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuodydavau",
+					"secondSingular": "nuodydavai",
+					"thirdSingular": "nuodydavo",
+					"firstPlural": "nuodydavome, nuodydavom",
+					"secondPlural": "nuodydavote, nuodydavot",
+					"thirdPlural": "nuodydavo"
+				},
+				"future": {
+					"firstSingular": "nuodysiu",
+					"secondSingular": "nuodysi",
+					"thirdSingular": "nuodys",
+					"firstPlural": "nuodysime, nuodysim",
+					"secondPlural": "nuodysite, nuodysit",
+					"thirdPlural": "nuodys"
+				},
+				"conditional": {
+					"firstSingular": "nuodyčiau",
+					"secondSingular": "nuodytum, nuodytumei",
+					"thirdSingular": "nuodytų",
+					"firstPlural": "nuodytumėme, nuodytumėm, nuodytume",
+					"secondPlural": "nuodytumėte, nuodytumėt",
+					"thirdPlural": "nuodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuodyk, nuodyki",
+					"secondPlural": "nuodykite, nuodykit",
+					"firstPlural": "nuodykime, nuodykim"
 				}
 			}
 		}

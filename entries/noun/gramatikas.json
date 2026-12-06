@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gramãtikas",
 	"plain": "gramatikas",
+	"stressedForms": [
+		"gramãtikas"
+	],
+	"plainForms": [
+		"gramatikas",
+		"gramatikai",
+		"gramatiko",
+		"gramatikų",
+		"gramatikui",
+		"gramatikams",
+		"gramatiką",
+		"gramatikus",
+		"gramatiku",
+		"gramatikais",
+		"gramatike",
+		"gramatikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gramãtikais",
 					"locative": "gramãtikuose",
 					"vocative": "gramãtikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gramatikas",
+					"genitive": "gramatiko",
+					"dative": "gramatikui",
+					"accusative": "gramatiką",
+					"instrumental": "gramatiku",
+					"locative": "gramatike",
+					"vocative": "gramatike"
+				},
+				"plural": {
+					"nominative": "gramatikai",
+					"genitive": "gramatikų",
+					"dative": "gramatikams",
+					"accusative": "gramatikus",
+					"instrumental": "gramatikais",
+					"locative": "gramatikuose",
+					"vocative": "gramatikai"
 				}
 			}
 		}

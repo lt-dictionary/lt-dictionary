@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aliatỹvas",
 	"plain": "aliatyvas",
+	"stressedForms": [
+		"aliatỹvas"
+	],
+	"plainForms": [
+		"aliatyvas",
+		"aliatyvai",
+		"aliatyvo",
+		"aliatyvų",
+		"aliatyvui",
+		"aliatyvams",
+		"aliatyvą",
+		"aliatyvus",
+		"aliatyvu",
+		"aliatyvais",
+		"aliatyve",
+		"aliatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aliatỹvais",
 					"locative": "aliatỹvuose",
 					"vocative": "aliatỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aliatyvas",
+					"genitive": "aliatyvo",
+					"dative": "aliatyvui",
+					"accusative": "aliatyvą",
+					"instrumental": "aliatyvu",
+					"locative": "aliatyve",
+					"vocative": "aliatyve"
+				},
+				"plural": {
+					"nominative": "aliatyvai",
+					"genitive": "aliatyvų",
+					"dative": "aliatyvams",
+					"accusative": "aliatyvus",
+					"instrumental": "aliatyvais",
+					"locative": "aliatyvuose",
+					"vocative": "aliatyvai"
 				}
 			}
 		}

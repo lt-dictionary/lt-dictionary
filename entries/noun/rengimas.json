@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rengìmas",
 	"plain": "rengimas",
+	"stressedForms": [
+		"rengìmas"
+	],
+	"plainForms": [
+		"rengimas",
+		"rengimai",
+		"rengimo",
+		"rengimų",
+		"rengimui",
+		"rengimams",
+		"rengimą",
+		"rengimus",
+		"rengimu",
+		"rengimais",
+		"rengime",
+		"rengimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rengìmais",
 					"locative": "rengìmuose",
 					"vocative": "rengìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rengimas",
+					"genitive": "rengimo",
+					"dative": "rengimui",
+					"accusative": "rengimą",
+					"instrumental": "rengimu",
+					"locative": "rengime",
+					"vocative": "rengime"
+				},
+				"plural": {
+					"nominative": "rengimai",
+					"genitive": "rengimų",
+					"dative": "rengimams",
+					"accusative": "rengimus",
+					"instrumental": "rengimais",
+					"locative": "rengimuose",
+					"vocative": "rengimai"
 				}
 			}
 		}

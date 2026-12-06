@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atléisti",
 	"plain": "atleisti",
+	"stressedForms": [
+		"atléisti"
+	],
+	"plainForms": [
+		"atleisti",
+		"atleidžiu",
+		"atleidau",
+		"atleisdavau",
+		"atleisiu",
+		"atleisčiau",
+		"atleidi",
+		"atleidai",
+		"atleisdavai",
+		"atleisi",
+		"atleistum",
+		"atleistumei",
+		"atleidžia",
+		"atleido",
+		"atleisdavo",
+		"atleis",
+		"atleistų",
+		"atleidžiame",
+		"atleidžiam",
+		"atleidome",
+		"atleidom",
+		"atleisdavome",
+		"atleisdavom",
+		"atleisime",
+		"atleisim",
+		"atleistumėme",
+		"atleistumėm",
+		"atleistume",
+		"atleidžiate",
+		"atleidžiat",
+		"atleidote",
+		"atleidot",
+		"atleisdavote",
+		"atleisdavot",
+		"atleisite",
+		"atleisit",
+		"atleistumėte",
+		"atleistumėt",
+		"atleisk",
+		"atleiski",
+		"atleiskime",
+		"atleiskim",
+		"atleiskite",
+		"atleiskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atléisk, atléiski",
 					"secondPlural": "atléiskite, atléiskit",
 					"firstPlural": "atléiskime, atléiskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atleidžiu",
+					"secondSingular": "atleidi",
+					"thirdSingular": "atleidžia",
+					"firstPlural": "atleidžiame, atleidžiam",
+					"secondPlural": "atleidžiate, atleidžiat",
+					"thirdPlural": "atleidžia"
+				},
+				"past": {
+					"firstSingular": "atleidau",
+					"secondSingular": "atleidai",
+					"thirdSingular": "atleido",
+					"firstPlural": "atleidome, atleidom",
+					"secondPlural": "atleidote, atleidot",
+					"thirdPlural": "atleido"
+				},
+				"pastFrequent": {
+					"firstSingular": "atleisdavau",
+					"secondSingular": "atleisdavai",
+					"thirdSingular": "atleisdavo",
+					"firstPlural": "atleisdavome, atleisdavom",
+					"secondPlural": "atleisdavote, atleisdavot",
+					"thirdPlural": "atleisdavo"
+				},
+				"future": {
+					"firstSingular": "atleisiu",
+					"secondSingular": "atleisi",
+					"thirdSingular": "atleis",
+					"firstPlural": "atleisime, atleisim",
+					"secondPlural": "atleisite, atleisit",
+					"thirdPlural": "atleis"
+				},
+				"conditional": {
+					"firstSingular": "atleisčiau",
+					"secondSingular": "atleistum, atleistumei",
+					"thirdSingular": "atleistų",
+					"firstPlural": "atleistumėme, atleistumėm, atleistume",
+					"secondPlural": "atleistumėte, atleistumėt",
+					"thirdPlural": "atleistų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atleisk, atleiski",
+					"secondPlural": "atleiskite, atleiskit",
+					"firstPlural": "atleiskime, atleiskim"
 				}
 			}
 		}

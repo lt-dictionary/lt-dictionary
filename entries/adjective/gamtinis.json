@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "gamtìnis",
 	"plain": "gamtinis",
+	"stressedForms": [
+		"gamtìnis"
+	],
+	"plainForms": [
+		"gamtinis",
+		"gamtiniai",
+		"gamtinė",
+		"gamtinės",
+		"gamtinio",
+		"gamtinių",
+		"gamtiniam",
+		"gamtiniams",
+		"gamtinei",
+		"gamtinėms",
+		"gamtinį",
+		"gamtinius",
+		"gamtinę",
+		"gamtines",
+		"gamtiniu",
+		"gamtiniais",
+		"gamtine",
+		"gamtinėmis",
+		"gamtiniame",
+		"gamtiniuose",
+		"gamtinėje",
+		"gamtinėse",
+		"gamtinysis",
+		"gamtinieji",
+		"gamtinioji",
+		"gamtiniosios",
+		"gamtiniojo",
+		"gamtiniųjų",
+		"gamtiniajam",
+		"gamtiniesiems",
+		"gamtiniajai",
+		"gamtiniosioms",
+		"gamtinįjį",
+		"gamtiniuosius",
+		"gamtiniąją",
+		"gamtiniąsias",
+		"gamtiniuoju",
+		"gamtiniaisiais",
+		"gamtiniąja",
+		"gamtiniosiomis",
+		"gamtiniajame",
+		"gamtiniuosiuose",
+		"gamtiniojoje",
+		"gamtiniosiose",
+		"gamtinesnis",
+		"gamtinesni",
+		"gamtinesnė",
+		"gamtinesnės",
+		"gamtinesnio",
+		"gamtinesnių",
+		"gamtinesniam",
+		"gamtinesniems",
+		"gamtinesnei",
+		"gamtinesnėms",
+		"gamtinesnį",
+		"gamtinesnius",
+		"gamtinesnę",
+		"gamtinesnes",
+		"gamtinesniu",
+		"gamtinesniais",
+		"gamtinesne",
+		"gamtinesnėmis",
+		"gamtinesniame",
+		"gamtinesniuose",
+		"gamtinesnėje",
+		"gamtinesnėse",
+		"gamtiniausias",
+		"gamtiniausi",
+		"gamtiniausia",
+		"gamtiniausios",
+		"gamtiniausio",
+		"gamtiniausių",
+		"gamtiniausiam",
+		"gamtiniausiems",
+		"gamtiniausiai",
+		"gamtiniausioms",
+		"gamtiniausią",
+		"gamtiniausius",
+		"gamtiniausiu",
+		"gamtiniausiais",
+		"gamtiniausiomis",
+		"gamtiniausiame",
+		"gamtiniausiuose",
+		"gamtiniausioje",
+		"gamtiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "gamtiniáusiomis",
 					"locative": "gamtiniáusiose",
 					"vocative": "gamtiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gamtinis",
+					"genitive": "gamtinio",
+					"dative": "gamtiniam",
+					"accusative": "gamtinį",
+					"instrumental": "gamtiniu",
+					"locative": "gamtiniame",
+					"vocative": "gamtinis"
+				},
+				"masculine.plural": {
+					"nominative": "gamtiniai",
+					"genitive": "gamtinių",
+					"dative": "gamtiniams",
+					"accusative": "gamtinius",
+					"instrumental": "gamtiniais",
+					"locative": "gamtiniuose",
+					"vocative": "gamtiniai"
+				},
+				"feminine.singular": {
+					"nominative": "gamtinė",
+					"genitive": "gamtinės",
+					"dative": "gamtinei",
+					"accusative": "gamtinę",
+					"instrumental": "gamtine",
+					"locative": "gamtinėje",
+					"vocative": "gamtinė"
+				},
+				"feminine.plural": {
+					"nominative": "gamtinės",
+					"genitive": "gamtinių",
+					"dative": "gamtinėms",
+					"accusative": "gamtines",
+					"instrumental": "gamtinėmis",
+					"locative": "gamtinėse",
+					"vocative": "gamtinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gamtinysis",
+					"genitive": "gamtiniojo",
+					"dative": "gamtiniajam",
+					"accusative": "gamtinįjį",
+					"instrumental": "gamtiniuoju",
+					"locative": "gamtiniajame",
+					"vocative": "gamtinysis"
+				},
+				"masculine.plural": {
+					"nominative": "gamtinieji",
+					"genitive": "gamtiniųjų",
+					"dative": "gamtiniesiems",
+					"accusative": "gamtiniuosius",
+					"instrumental": "gamtiniaisiais",
+					"locative": "gamtiniuosiuose",
+					"vocative": "gamtinieji"
+				},
+				"feminine.singular": {
+					"nominative": "gamtinioji",
+					"genitive": "gamtiniosios",
+					"dative": "gamtiniajai",
+					"accusative": "gamtiniąją",
+					"instrumental": "gamtiniąja",
+					"locative": "gamtiniojoje",
+					"vocative": "gamtinioji"
+				},
+				"feminine.plural": {
+					"nominative": "gamtiniosios",
+					"genitive": "gamtiniųjų",
+					"dative": "gamtiniosioms",
+					"accusative": "gamtiniąsias",
+					"instrumental": "gamtiniosiomis",
+					"locative": "gamtiniosiose",
+					"vocative": "gamtiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "gamtinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gamtinesnis",
+					"genitive": "gamtinesnio",
+					"dative": "gamtinesniam",
+					"accusative": "gamtinesnį",
+					"instrumental": "gamtinesniu",
+					"locative": "gamtinesniame",
+					"vocative": "gamtinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "gamtinesni",
+					"genitive": "gamtinesnių",
+					"dative": "gamtinesniems",
+					"accusative": "gamtinesnius",
+					"instrumental": "gamtinesniais",
+					"locative": "gamtinesniuose",
+					"vocative": "gamtinesni"
+				},
+				"feminine.singular": {
+					"nominative": "gamtinesnė",
+					"genitive": "gamtinesnės",
+					"dative": "gamtinesnei",
+					"accusative": "gamtinesnę",
+					"instrumental": "gamtinesne",
+					"locative": "gamtinesnėje",
+					"vocative": "gamtinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "gamtinesnės",
+					"genitive": "gamtinesnių",
+					"dative": "gamtinesnėms",
+					"accusative": "gamtinesnes",
+					"instrumental": "gamtinesnėmis",
+					"locative": "gamtinesnėse",
+					"vocative": "gamtinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "gamtiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "gamtiniausias",
+					"genitive": "gamtiniausio",
+					"dative": "gamtiniausiam",
+					"accusative": "gamtiniausią",
+					"instrumental": "gamtiniausiu",
+					"locative": "gamtiniausiame",
+					"vocative": "gamtiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "gamtiniausi",
+					"genitive": "gamtiniausių",
+					"dative": "gamtiniausiems",
+					"accusative": "gamtiniausius",
+					"instrumental": "gamtiniausiais",
+					"locative": "gamtiniausiuose",
+					"vocative": "gamtiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "gamtiniausia",
+					"genitive": "gamtiniausios",
+					"dative": "gamtiniausiai",
+					"accusative": "gamtiniausią",
+					"instrumental": "gamtiniausia",
+					"locative": "gamtiniausioje",
+					"vocative": "gamtiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "gamtiniausios",
+					"genitive": "gamtiniausių",
+					"dative": "gamtiniausioms",
+					"accusative": "gamtiniausias",
+					"instrumental": "gamtiniausiomis",
+					"locative": "gamtiniausiose",
+					"vocative": "gamtiniausios"
 				}
 			}
 		}

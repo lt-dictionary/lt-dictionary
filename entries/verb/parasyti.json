@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "parašýti",
 	"plain": "parašyti",
+	"stressedForms": [
+		"parašýti"
+	],
+	"plainForms": [
+		"parašyti",
+		"parašau",
+		"parašiau",
+		"parašydavau",
+		"parašysiu",
+		"parašyčiau",
+		"parašai",
+		"parašei",
+		"parašydavai",
+		"parašysi",
+		"parašytum",
+		"parašytumei",
+		"parašo",
+		"parašė",
+		"parašydavo",
+		"parašys",
+		"parašytų",
+		"parašome",
+		"parašom",
+		"parašėme",
+		"parašėm",
+		"parašydavome",
+		"parašydavom",
+		"parašysime",
+		"parašysim",
+		"parašytumėme",
+		"parašytumėm",
+		"parašytume",
+		"parašote",
+		"parašot",
+		"parašėte",
+		"parašėt",
+		"parašydavote",
+		"parašydavot",
+		"parašysite",
+		"parašysit",
+		"parašytumėte",
+		"parašytumėt",
+		"parašyk",
+		"parašyki",
+		"parašykime",
+		"parašykim",
+		"parašykite",
+		"parašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "parašýk, parašýki",
 					"secondPlural": "parašýkite, parašýkit",
 					"firstPlural": "parašýkime, parašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "parašau",
+					"secondSingular": "parašai",
+					"thirdSingular": "parašo",
+					"firstPlural": "parašome, parašom",
+					"secondPlural": "parašote, parašot",
+					"thirdPlural": "parašo"
+				},
+				"past": {
+					"firstSingular": "parašiau",
+					"secondSingular": "parašei",
+					"thirdSingular": "parašė",
+					"firstPlural": "parašėme, parašėm",
+					"secondPlural": "parašėte, parašėt",
+					"thirdPlural": "parašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "parašydavau",
+					"secondSingular": "parašydavai",
+					"thirdSingular": "parašydavo",
+					"firstPlural": "parašydavome, parašydavom",
+					"secondPlural": "parašydavote, parašydavot",
+					"thirdPlural": "parašydavo"
+				},
+				"future": {
+					"firstSingular": "parašysiu",
+					"secondSingular": "parašysi",
+					"thirdSingular": "parašys",
+					"firstPlural": "parašysime, parašysim",
+					"secondPlural": "parašysite, parašysit",
+					"thirdPlural": "parašys"
+				},
+				"conditional": {
+					"firstSingular": "parašyčiau",
+					"secondSingular": "parašytum, parašytumei",
+					"thirdSingular": "parašytų",
+					"firstPlural": "parašytumėme, parašytumėm, parašytume",
+					"secondPlural": "parašytumėte, parašytumėt",
+					"thirdPlural": "parašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "parašyk, parašyki",
+					"secondPlural": "parašykite, parašykit",
+					"firstPlural": "parašykime, parašykim"
 				}
 			}
 		}

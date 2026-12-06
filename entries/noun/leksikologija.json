@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "leksikològija",
 	"plain": "leksikologija",
+	"stressedForms": [
+		"leksikològija"
+	],
+	"plainForms": [
+		"leksikologija",
+		"leksikologijos",
+		"leksikologijų",
+		"leksikologijai",
+		"leksikologijoms",
+		"leksikologiją",
+		"leksikologijas",
+		"leksikologijomis",
+		"leksikologijoje",
+		"leksikologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "leksikològijomis",
 					"locative": "leksikològijose",
 					"vocative": "leksikològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "leksikologija",
+					"genitive": "leksikologijos",
+					"dative": "leksikologijai",
+					"accusative": "leksikologiją",
+					"instrumental": "leksikologija",
+					"locative": "leksikologijoje",
+					"vocative": "leksikologija"
+				},
+				"plural": {
+					"nominative": "leksikologijos",
+					"genitive": "leksikologijų",
+					"dative": "leksikologijoms",
+					"accusative": "leksikologijas",
+					"instrumental": "leksikologijomis",
+					"locative": "leksikologijose",
+					"vocative": "leksikologijos"
 				}
 			}
 		}

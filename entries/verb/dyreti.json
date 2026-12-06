@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "dyrė́ti",
 	"plain": "dyrėti",
+	"stressedForms": [
+		"dyrė́ti"
+	],
+	"plainForms": [
+		"dyrėti",
+		"dyriu",
+		"dyrėjau",
+		"dyrėdavau",
+		"dyrėsiu",
+		"dyrėčiau",
+		"dyri",
+		"dyrėjai",
+		"dyrėdavai",
+		"dyrėsi",
+		"dyrėtum",
+		"dyrėtumei",
+		"dyrėjo",
+		"dyrėdavo",
+		"dyrės",
+		"dyrėtų",
+		"dyrime",
+		"dyrim",
+		"dyrėjome",
+		"dyrėjom",
+		"dyrėdavome",
+		"dyrėdavom",
+		"dyrėsime",
+		"dyrėsim",
+		"dyrėtumėme",
+		"dyrėtumėm",
+		"dyrėtume",
+		"dyrite",
+		"dyrit",
+		"dyrėjote",
+		"dyrėjot",
+		"dyrėdavote",
+		"dyrėdavot",
+		"dyrėsite",
+		"dyrėsit",
+		"dyrėtumėte",
+		"dyrėtumėt",
+		"dyrėk",
+		"dyrėki",
+		"dyrėkime",
+		"dyrėkim",
+		"dyrėkite",
+		"dyrėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "dyrė́k, dyrė́ki",
 					"secondPlural": "dyrė́kite, dyrė́kit",
 					"firstPlural": "dyrė́kime, dyrė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dyriu",
+					"secondSingular": "dyri",
+					"thirdSingular": "dyri",
+					"firstPlural": "dyrime, dyrim",
+					"secondPlural": "dyrite, dyrit",
+					"thirdPlural": "dyri"
+				},
+				"past": {
+					"firstSingular": "dyrėjau",
+					"secondSingular": "dyrėjai",
+					"thirdSingular": "dyrėjo",
+					"firstPlural": "dyrėjome, dyrėjom",
+					"secondPlural": "dyrėjote, dyrėjot",
+					"thirdPlural": "dyrėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dyrėdavau",
+					"secondSingular": "dyrėdavai",
+					"thirdSingular": "dyrėdavo",
+					"firstPlural": "dyrėdavome, dyrėdavom",
+					"secondPlural": "dyrėdavote, dyrėdavot",
+					"thirdPlural": "dyrėdavo"
+				},
+				"future": {
+					"firstSingular": "dyrėsiu",
+					"secondSingular": "dyrėsi",
+					"thirdSingular": "dyrės",
+					"firstPlural": "dyrėsime, dyrėsim",
+					"secondPlural": "dyrėsite, dyrėsit",
+					"thirdPlural": "dyrės"
+				},
+				"conditional": {
+					"firstSingular": "dyrėčiau",
+					"secondSingular": "dyrėtum, dyrėtumei",
+					"thirdSingular": "dyrėtų",
+					"firstPlural": "dyrėtumėme, dyrėtumėm, dyrėtume",
+					"secondPlural": "dyrėtumėte, dyrėtumėt",
+					"thirdPlural": "dyrėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dyrėk, dyrėki",
+					"secondPlural": "dyrėkite, dyrėkit",
+					"firstPlural": "dyrėkime, dyrėkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skrósti",
 	"plain": "skrosti",
+	"stressedForms": [
+		"skrósti"
+	],
+	"plainForms": [
+		"skrosti",
+		"skrodžiu",
+		"skrodžiau",
+		"skrosdavau",
+		"skrosiu",
+		"skrosčiau",
+		"skrodi",
+		"skrodei",
+		"skrosdavai",
+		"skrosi",
+		"skrostum",
+		"skrostumei",
+		"skrodžia",
+		"skrodė",
+		"skrosdavo",
+		"skros",
+		"skrostų",
+		"skrodžiame",
+		"skrodžiam",
+		"skrodėme",
+		"skrodėm",
+		"skrosdavome",
+		"skrosdavom",
+		"skrosime",
+		"skrosim",
+		"skrostumėme",
+		"skrostumėm",
+		"skrostume",
+		"skrodžiate",
+		"skrodžiat",
+		"skrodėte",
+		"skrodėt",
+		"skrosdavote",
+		"skrosdavot",
+		"skrosite",
+		"skrosit",
+		"skrostumėte",
+		"skrostumėt",
+		"skrosk",
+		"skroski",
+		"skroskime",
+		"skroskim",
+		"skroskite",
+		"skroskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skrósk, skróski",
 					"secondPlural": "skróskite, skróskit",
 					"firstPlural": "skróskime, skróskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skrodžiu",
+					"secondSingular": "skrodi",
+					"thirdSingular": "skrodžia",
+					"firstPlural": "skrodžiame, skrodžiam",
+					"secondPlural": "skrodžiate, skrodžiat",
+					"thirdPlural": "skrodžia"
+				},
+				"past": {
+					"firstSingular": "skrodžiau",
+					"secondSingular": "skrodei",
+					"thirdSingular": "skrodė",
+					"firstPlural": "skrodėme, skrodėm",
+					"secondPlural": "skrodėte, skrodėt",
+					"thirdPlural": "skrodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "skrosdavau",
+					"secondSingular": "skrosdavai",
+					"thirdSingular": "skrosdavo",
+					"firstPlural": "skrosdavome, skrosdavom",
+					"secondPlural": "skrosdavote, skrosdavot",
+					"thirdPlural": "skrosdavo"
+				},
+				"future": {
+					"firstSingular": "skrosiu",
+					"secondSingular": "skrosi",
+					"thirdSingular": "skros",
+					"firstPlural": "skrosime, skrosim",
+					"secondPlural": "skrosite, skrosit",
+					"thirdPlural": "skros"
+				},
+				"conditional": {
+					"firstSingular": "skrosčiau",
+					"secondSingular": "skrostum, skrostumei",
+					"thirdSingular": "skrostų",
+					"firstPlural": "skrostumėme, skrostumėm, skrostume",
+					"secondPlural": "skrostumėte, skrostumėt",
+					"thirdPlural": "skrostų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skrosk, skroski",
+					"secondPlural": "skroskite, skroskit",
+					"firstPlural": "skroskime, skroskim"
 				}
 			}
 		}

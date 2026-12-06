@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atrodýti",
 	"plain": "atrodyti",
+	"stressedForms": [
+		"atrodýti"
+	],
+	"plainForms": [
+		"atrodyti",
+		"atrodau",
+		"atrodžiau",
+		"atrodydavau",
+		"atrodysiu",
+		"atrodyčiau",
+		"atrodai",
+		"atrodei",
+		"atrodydavai",
+		"atrodysi",
+		"atrodytum",
+		"atrodytumei",
+		"atrodo",
+		"atrodė",
+		"atrodydavo",
+		"atrodys",
+		"atrodytų",
+		"atrodome",
+		"atrodom",
+		"atrodėme",
+		"atrodėm",
+		"atrodydavome",
+		"atrodydavom",
+		"atrodysime",
+		"atrodysim",
+		"atrodytumėme",
+		"atrodytumėm",
+		"atrodytume",
+		"atrodote",
+		"atrodot",
+		"atrodėte",
+		"atrodėt",
+		"atrodydavote",
+		"atrodydavot",
+		"atrodysite",
+		"atrodysit",
+		"atrodytumėte",
+		"atrodytumėt",
+		"atrodyk",
+		"atrodyki",
+		"atrodykime",
+		"atrodykim",
+		"atrodykite",
+		"atrodykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atrodýk, atrodýki",
 					"secondPlural": "atrodýkite, atrodýkit",
 					"firstPlural": "atrodýkime, atrodýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atrodau",
+					"secondSingular": "atrodai",
+					"thirdSingular": "atrodo",
+					"firstPlural": "atrodome, atrodom",
+					"secondPlural": "atrodote, atrodot",
+					"thirdPlural": "atrodo"
+				},
+				"past": {
+					"firstSingular": "atrodžiau",
+					"secondSingular": "atrodei",
+					"thirdSingular": "atrodė",
+					"firstPlural": "atrodėme, atrodėm",
+					"secondPlural": "atrodėte, atrodėt",
+					"thirdPlural": "atrodė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atrodydavau",
+					"secondSingular": "atrodydavai",
+					"thirdSingular": "atrodydavo",
+					"firstPlural": "atrodydavome, atrodydavom",
+					"secondPlural": "atrodydavote, atrodydavot",
+					"thirdPlural": "atrodydavo"
+				},
+				"future": {
+					"firstSingular": "atrodysiu",
+					"secondSingular": "atrodysi",
+					"thirdSingular": "atrodys",
+					"firstPlural": "atrodysime, atrodysim",
+					"secondPlural": "atrodysite, atrodysit",
+					"thirdPlural": "atrodys"
+				},
+				"conditional": {
+					"firstSingular": "atrodyčiau",
+					"secondSingular": "atrodytum, atrodytumei",
+					"thirdSingular": "atrodytų",
+					"firstPlural": "atrodytumėme, atrodytumėm, atrodytume",
+					"secondPlural": "atrodytumėte, atrodytumėt",
+					"thirdPlural": "atrodytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atrodyk, atrodyki",
+					"secondPlural": "atrodykite, atrodykit",
+					"firstPlural": "atrodykime, atrodykim"
 				}
 			}
 		}

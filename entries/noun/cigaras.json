@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "cigãras",
 	"plain": "cigaras",
+	"stressedForms": [
+		"cigãras"
+	],
+	"plainForms": [
+		"cigaras",
+		"cigarai",
+		"cigaro",
+		"cigarų",
+		"cigarui",
+		"cigarams",
+		"cigarą",
+		"cigarus",
+		"cigaru",
+		"cigarais",
+		"cigare",
+		"cigaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "cigãrais",
 					"locative": "cigãruose",
 					"vocative": "cigãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "cigaras",
+					"genitive": "cigaro",
+					"dative": "cigarui",
+					"accusative": "cigarą",
+					"instrumental": "cigaru",
+					"locative": "cigare",
+					"vocative": "cigare"
+				},
+				"plural": {
+					"nominative": "cigarai",
+					"genitive": "cigarų",
+					"dative": "cigarams",
+					"accusative": "cigarus",
+					"instrumental": "cigarais",
+					"locative": "cigaruose",
+					"vocative": "cigarai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dil̃ti",
 	"plain": "dilti",
+	"stressedForms": [
+		"dil̃ti"
+	],
+	"plainForms": [
+		"dilti",
+		"dylu",
+		"dilau",
+		"dildavau",
+		"dilsiu",
+		"dilčiau",
+		"dyli",
+		"dilai",
+		"dildavai",
+		"dilsi",
+		"diltum",
+		"diltumei",
+		"dyla",
+		"dilo",
+		"dildavo",
+		"dils",
+		"diltų",
+		"dylame",
+		"dylam",
+		"dilome",
+		"dilom",
+		"dildavome",
+		"dildavom",
+		"dilsime",
+		"dilsim",
+		"diltumėme",
+		"diltumėm",
+		"diltume",
+		"dylate",
+		"dylat",
+		"dilote",
+		"dilot",
+		"dildavote",
+		"dildavot",
+		"dilsite",
+		"dilsit",
+		"diltumėte",
+		"diltumėt",
+		"dilk",
+		"dilki",
+		"dilkime",
+		"dilkim",
+		"dilkite",
+		"dilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dil̃k, dil̃ki",
 					"secondPlural": "dil̃kite, dil̃kit",
 					"firstPlural": "dil̃kime, dil̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dylu",
+					"secondSingular": "dyli",
+					"thirdSingular": "dyla",
+					"firstPlural": "dylame, dylam",
+					"secondPlural": "dylate, dylat",
+					"thirdPlural": "dyla"
+				},
+				"past": {
+					"firstSingular": "dilau",
+					"secondSingular": "dilai",
+					"thirdSingular": "dilo",
+					"firstPlural": "dilome, dilom",
+					"secondPlural": "dilote, dilot",
+					"thirdPlural": "dilo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dildavau",
+					"secondSingular": "dildavai",
+					"thirdSingular": "dildavo",
+					"firstPlural": "dildavome, dildavom",
+					"secondPlural": "dildavote, dildavot",
+					"thirdPlural": "dildavo"
+				},
+				"future": {
+					"firstSingular": "dilsiu",
+					"secondSingular": "dilsi",
+					"thirdSingular": "dils",
+					"firstPlural": "dilsime, dilsim",
+					"secondPlural": "dilsite, dilsit",
+					"thirdPlural": "dils"
+				},
+				"conditional": {
+					"firstSingular": "dilčiau",
+					"secondSingular": "diltum, diltumei",
+					"thirdSingular": "diltų",
+					"firstPlural": "diltumėme, diltumėm, diltume",
+					"secondPlural": "diltumėte, diltumėt",
+					"thirdPlural": "diltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dilk, dilki",
+					"secondPlural": "dilkite, dilkit",
+					"firstPlural": "dilkime, dilkim"
 				}
 			}
 		}

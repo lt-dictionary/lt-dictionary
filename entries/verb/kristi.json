@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "krìsti",
 	"plain": "kristi",
+	"stressedForms": [
+		"krìsti"
+	],
+	"plainForms": [
+		"kristi",
+		"krintu",
+		"kritau",
+		"krisdavau",
+		"krisiu",
+		"krisčiau",
+		"krinti",
+		"kritai",
+		"krisdavai",
+		"krisi",
+		"kristum",
+		"kristumei",
+		"krinta",
+		"krito",
+		"krisdavo",
+		"kris",
+		"kristų",
+		"krintame",
+		"krintam",
+		"kritome",
+		"kritom",
+		"krisdavome",
+		"krisdavom",
+		"krisime",
+		"krisim",
+		"kristumėme",
+		"kristumėm",
+		"kristume",
+		"krintate",
+		"krintat",
+		"kritote",
+		"kritot",
+		"krisdavote",
+		"krisdavot",
+		"krisite",
+		"krisit",
+		"kristumėte",
+		"kristumėt",
+		"krisk",
+		"kriski",
+		"kriskime",
+		"kriskim",
+		"kriskite",
+		"kriskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "krìsk, krìski",
 					"secondPlural": "krìskite, krìskit",
 					"firstPlural": "krìskime, krìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krintu",
+					"secondSingular": "krinti",
+					"thirdSingular": "krinta",
+					"firstPlural": "krintame, krintam",
+					"secondPlural": "krintate, krintat",
+					"thirdPlural": "krinta"
+				},
+				"past": {
+					"firstSingular": "kritau",
+					"secondSingular": "kritai",
+					"thirdSingular": "krito",
+					"firstPlural": "kritome, kritom",
+					"secondPlural": "kritote, kritot",
+					"thirdPlural": "krito"
+				},
+				"pastFrequent": {
+					"firstSingular": "krisdavau",
+					"secondSingular": "krisdavai",
+					"thirdSingular": "krisdavo",
+					"firstPlural": "krisdavome, krisdavom",
+					"secondPlural": "krisdavote, krisdavot",
+					"thirdPlural": "krisdavo"
+				},
+				"future": {
+					"firstSingular": "krisiu",
+					"secondSingular": "krisi",
+					"thirdSingular": "kris",
+					"firstPlural": "krisime, krisim",
+					"secondPlural": "krisite, krisit",
+					"thirdPlural": "kris"
+				},
+				"conditional": {
+					"firstSingular": "krisčiau",
+					"secondSingular": "kristum, kristumei",
+					"thirdSingular": "kristų",
+					"firstPlural": "kristumėme, kristumėm, kristume",
+					"secondPlural": "kristumėte, kristumėt",
+					"thirdPlural": "kristų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "krisk, kriski",
+					"secondPlural": "kriskite, kriskit",
+					"firstPlural": "kriskime, kriskim"
 				}
 			}
 		}

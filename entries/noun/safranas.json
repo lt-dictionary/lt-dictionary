@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šafrãnas",
 	"plain": "šafranas",
+	"stressedForms": [
+		"šafrãnas"
+	],
+	"plainForms": [
+		"šafranas",
+		"šafranai",
+		"šafrano",
+		"šafranų",
+		"šafranui",
+		"šafranams",
+		"šafraną",
+		"šafranus",
+		"šafranu",
+		"šafranais",
+		"šafrane",
+		"šafranuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šafrãnais",
 					"locative": "šafrãnuose",
 					"vocative": "šafrãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šafranas",
+					"genitive": "šafrano",
+					"dative": "šafranui",
+					"accusative": "šafraną",
+					"instrumental": "šafranu",
+					"locative": "šafrane",
+					"vocative": "šafrane"
+				},
+				"plural": {
+					"nominative": "šafranai",
+					"genitive": "šafranų",
+					"dative": "šafranams",
+					"accusative": "šafranus",
+					"instrumental": "šafranais",
+					"locative": "šafranuose",
+					"vocative": "šafranai"
 				}
 			}
 		}

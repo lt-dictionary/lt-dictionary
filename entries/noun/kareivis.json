@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kareĩvis",
 	"plain": "kareivis",
+	"stressedForms": [
+		"kareĩvis"
+	],
+	"plainForms": [
+		"kareivis",
+		"kareiviai",
+		"kareivio",
+		"kareivių",
+		"kareiviui",
+		"kareiviams",
+		"kareivį",
+		"kareivius",
+		"kareiviu",
+		"kareiviais",
+		"kareivyje",
+		"kareiviuose",
+		"kareivi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kareĩviais",
 					"locative": "kareĩviuose",
 					"vocative": "kareĩviai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kareivis",
+					"genitive": "kareivio",
+					"dative": "kareiviui",
+					"accusative": "kareivį",
+					"instrumental": "kareiviu",
+					"locative": "kareivyje",
+					"vocative": "kareivi"
+				},
+				"plural": {
+					"nominative": "kareiviai",
+					"genitive": "kareivių",
+					"dative": "kareiviams",
+					"accusative": "kareivius",
+					"instrumental": "kareiviais",
+					"locative": "kareiviuose",
+					"vocative": "kareiviai"
 				}
 			}
 		}

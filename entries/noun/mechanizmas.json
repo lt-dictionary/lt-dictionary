@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mechanìzmas",
 	"plain": "mechanizmas",
+	"stressedForms": [
+		"mechanìzmas"
+	],
+	"plainForms": [
+		"mechanizmas",
+		"mechanizmai",
+		"mechanizmo",
+		"mechanizmų",
+		"mechanizmui",
+		"mechanizmams",
+		"mechanizmą",
+		"mechanizmus",
+		"mechanizmu",
+		"mechanizmais",
+		"mechanizme",
+		"mechanizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mechanìzmais",
 					"locative": "mechanìzmuose",
 					"vocative": "mechanìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mechanizmas",
+					"genitive": "mechanizmo",
+					"dative": "mechanizmui",
+					"accusative": "mechanizmą",
+					"instrumental": "mechanizmu",
+					"locative": "mechanizme",
+					"vocative": "mechanizme"
+				},
+				"plural": {
+					"nominative": "mechanizmai",
+					"genitive": "mechanizmų",
+					"dative": "mechanizmams",
+					"accusative": "mechanizmus",
+					"instrumental": "mechanizmais",
+					"locative": "mechanizmuose",
+					"vocative": "mechanizmai"
 				}
 			}
 		}

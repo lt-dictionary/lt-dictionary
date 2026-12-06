@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "laikótarpis",
 	"plain": "laikotarpis",
+	"stressedForms": [
+		"laikótarpis"
+	],
+	"plainForms": [
+		"laikotarpis",
+		"laikotarpiai",
+		"laikotarpio",
+		"laikotarpių",
+		"laikotarpiui",
+		"laikotarpiams",
+		"laikotarpį",
+		"laikotarpius",
+		"laikotarpiu",
+		"laikotarpiais",
+		"laikotarpyje",
+		"laikotarpiuose",
+		"laikotarpi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "laikótarpiais",
 					"locative": "laikótarpiuose",
 					"vocative": "laikótarpiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laikotarpis",
+					"genitive": "laikotarpio",
+					"dative": "laikotarpiui",
+					"accusative": "laikotarpį",
+					"instrumental": "laikotarpiu",
+					"locative": "laikotarpyje",
+					"vocative": "laikotarpi"
+				},
+				"plural": {
+					"nominative": "laikotarpiai",
+					"genitive": "laikotarpių",
+					"dative": "laikotarpiams",
+					"accusative": "laikotarpius",
+					"instrumental": "laikotarpiais",
+					"locative": "laikotarpiuose",
+					"vocative": "laikotarpiai"
 				}
 			}
 		}

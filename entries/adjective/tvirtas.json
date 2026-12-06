@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "tvìrtas",
 	"plain": "tvirtas",
+	"stressedForms": [
+		"tvìrtas"
+	],
+	"plainForms": [
+		"tvirtas",
+		"tvirti",
+		"tvirta",
+		"tvirtos",
+		"tvirto",
+		"tvirtų",
+		"tvirtam",
+		"tvirtiems",
+		"tvirtai",
+		"tvirtoms",
+		"tvirtą",
+		"tvirtus",
+		"tvirtu",
+		"tvirtais",
+		"tvirtomis",
+		"tvirtame",
+		"tvirtuose",
+		"tvirtoje",
+		"tvirtose",
+		"tvirtasis",
+		"tvirtieji",
+		"tvirtoji",
+		"tvirtosios",
+		"tvirtojo",
+		"tvirtųjų",
+		"tvirtajam",
+		"tvirtiesiems",
+		"tvirtajai",
+		"tvirtosioms",
+		"tvirtąjį",
+		"tvirtuosius",
+		"tvirtąją",
+		"tvirtąsias",
+		"tvirtuoju",
+		"tvirtaisiais",
+		"tvirtąja",
+		"tvirtosiomis",
+		"tvirtajame",
+		"tvirtuosiuose",
+		"tvirtojoje",
+		"tvirtosiose",
+		"tvirtesnis",
+		"tvirtesni",
+		"tvirtesnė",
+		"tvirtesnės",
+		"tvirtesnio",
+		"tvirtesnių",
+		"tvirtesniam",
+		"tvirtesniems",
+		"tvirtesnei",
+		"tvirtesnėms",
+		"tvirtesnį",
+		"tvirtesnius",
+		"tvirtesnę",
+		"tvirtesnes",
+		"tvirtesniu",
+		"tvirtesniais",
+		"tvirtesne",
+		"tvirtesnėmis",
+		"tvirtesniame",
+		"tvirtesniuose",
+		"tvirtesnėje",
+		"tvirtesnėse",
+		"tvirčiausias",
+		"tvirčiausi",
+		"tvirčiausia",
+		"tvirčiausios",
+		"tvirčiausio",
+		"tvirčiausių",
+		"tvirčiausiam",
+		"tvirčiausiems",
+		"tvirčiausiai",
+		"tvirčiausioms",
+		"tvirčiausią",
+		"tvirčiausius",
+		"tvirčiausiu",
+		"tvirčiausiais",
+		"tvirčiausiomis",
+		"tvirčiausiame",
+		"tvirčiausiuose",
+		"tvirčiausioje",
+		"tvirčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "tvirčiáusiomis",
 					"locative": "tvirčiáusiose",
 					"vocative": "tvirčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tvirtas",
+					"genitive": "tvirto",
+					"dative": "tvirtam",
+					"accusative": "tvirtą",
+					"instrumental": "tvirtu",
+					"locative": "tvirtame",
+					"vocative": "tvirtas"
+				},
+				"masculine.plural": {
+					"nominative": "tvirti",
+					"genitive": "tvirtų",
+					"dative": "tvirtiems",
+					"accusative": "tvirtus",
+					"instrumental": "tvirtais",
+					"locative": "tvirtuose",
+					"vocative": "tvirti"
+				},
+				"feminine.singular": {
+					"nominative": "tvirta",
+					"genitive": "tvirtos",
+					"dative": "tvirtai",
+					"accusative": "tvirtą",
+					"instrumental": "tvirta",
+					"locative": "tvirtoje",
+					"vocative": "tvirta"
+				},
+				"feminine.plural": {
+					"nominative": "tvirtos",
+					"genitive": "tvirtų",
+					"dative": "tvirtoms",
+					"accusative": "tvirtas",
+					"instrumental": "tvirtomis",
+					"locative": "tvirtose",
+					"vocative": "tvirtos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tvirtasis",
+					"genitive": "tvirtojo",
+					"dative": "tvirtajam",
+					"accusative": "tvirtąjį",
+					"instrumental": "tvirtuoju",
+					"locative": "tvirtajame",
+					"vocative": "tvirtasis"
+				},
+				"masculine.plural": {
+					"nominative": "tvirtieji",
+					"genitive": "tvirtųjų",
+					"dative": "tvirtiesiems",
+					"accusative": "tvirtuosius",
+					"instrumental": "tvirtaisiais",
+					"locative": "tvirtuosiuose",
+					"vocative": "tvirtieji"
+				},
+				"feminine.singular": {
+					"nominative": "tvirtoji",
+					"genitive": "tvirtosios",
+					"dative": "tvirtajai",
+					"accusative": "tvirtąją",
+					"instrumental": "tvirtąja",
+					"locative": "tvirtojoje",
+					"vocative": "tvirtoji"
+				},
+				"feminine.plural": {
+					"nominative": "tvirtosios",
+					"genitive": "tvirtųjų",
+					"dative": "tvirtosioms",
+					"accusative": "tvirtąsias",
+					"instrumental": "tvirtosiomis",
+					"locative": "tvirtosiose",
+					"vocative": "tvirtosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tvirtesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tvirtesnis",
+					"genitive": "tvirtesnio",
+					"dative": "tvirtesniam",
+					"accusative": "tvirtesnį",
+					"instrumental": "tvirtesniu",
+					"locative": "tvirtesniame",
+					"vocative": "tvirtesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tvirtesni",
+					"genitive": "tvirtesnių",
+					"dative": "tvirtesniems",
+					"accusative": "tvirtesnius",
+					"instrumental": "tvirtesniais",
+					"locative": "tvirtesniuose",
+					"vocative": "tvirtesni"
+				},
+				"feminine.singular": {
+					"nominative": "tvirtesnė",
+					"genitive": "tvirtesnės",
+					"dative": "tvirtesnei",
+					"accusative": "tvirtesnę",
+					"instrumental": "tvirtesne",
+					"locative": "tvirtesnėje",
+					"vocative": "tvirtesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tvirtesnės",
+					"genitive": "tvirtesnių",
+					"dative": "tvirtesnėms",
+					"accusative": "tvirtesnes",
+					"instrumental": "tvirtesnėmis",
+					"locative": "tvirtesnėse",
+					"vocative": "tvirtesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tvirčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tvirčiausias",
+					"genitive": "tvirčiausio",
+					"dative": "tvirčiausiam",
+					"accusative": "tvirčiausią",
+					"instrumental": "tvirčiausiu",
+					"locative": "tvirčiausiame",
+					"vocative": "tvirčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "tvirčiausi",
+					"genitive": "tvirčiausių",
+					"dative": "tvirčiausiems",
+					"accusative": "tvirčiausius",
+					"instrumental": "tvirčiausiais",
+					"locative": "tvirčiausiuose",
+					"vocative": "tvirčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "tvirčiausia",
+					"genitive": "tvirčiausios",
+					"dative": "tvirčiausiai",
+					"accusative": "tvirčiausią",
+					"instrumental": "tvirčiausia",
+					"locative": "tvirčiausioje",
+					"vocative": "tvirčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "tvirčiausios",
+					"genitive": "tvirčiausių",
+					"dative": "tvirčiausioms",
+					"accusative": "tvirčiausias",
+					"instrumental": "tvirčiausiomis",
+					"locative": "tvirčiausiose",
+					"vocative": "tvirčiausios"
 				}
 			}
 		}

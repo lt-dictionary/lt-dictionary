@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "silsė́ti",
 	"plain": "silsėti",
+	"stressedForms": [
+		"silsė́ti"
+	],
+	"plainForms": [
+		"silsėti",
+		"silsiu",
+		"silsėjau",
+		"silsėdavau",
+		"silsėsiu",
+		"silsėčiau",
+		"silsi",
+		"silsėjai",
+		"silsėdavai",
+		"silsėsi",
+		"silsėtum",
+		"silsėtumei",
+		"silsėjo",
+		"silsėdavo",
+		"silsės",
+		"silsėtų",
+		"silsime",
+		"silsim",
+		"silsėjome",
+		"silsėjom",
+		"silsėdavome",
+		"silsėdavom",
+		"silsėsime",
+		"silsėsim",
+		"silsėtumėme",
+		"silsėtumėm",
+		"silsėtume",
+		"silsite",
+		"silsit",
+		"silsėjote",
+		"silsėjot",
+		"silsėdavote",
+		"silsėdavot",
+		"silsėsite",
+		"silsėsit",
+		"silsėtumėte",
+		"silsėtumėt",
+		"silsėk",
+		"silsėki",
+		"silsėkime",
+		"silsėkim",
+		"silsėkite",
+		"silsėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "silsė́k, silsė́ki",
 					"secondPlural": "silsė́kite, silsė́kit",
 					"firstPlural": "silsė́kime, silsė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "silsiu",
+					"secondSingular": "silsi",
+					"thirdSingular": "silsi",
+					"firstPlural": "silsime, silsim",
+					"secondPlural": "silsite, silsit",
+					"thirdPlural": "silsi"
+				},
+				"past": {
+					"firstSingular": "silsėjau",
+					"secondSingular": "silsėjai",
+					"thirdSingular": "silsėjo",
+					"firstPlural": "silsėjome, silsėjom",
+					"secondPlural": "silsėjote, silsėjot",
+					"thirdPlural": "silsėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "silsėdavau",
+					"secondSingular": "silsėdavai",
+					"thirdSingular": "silsėdavo",
+					"firstPlural": "silsėdavome, silsėdavom",
+					"secondPlural": "silsėdavote, silsėdavot",
+					"thirdPlural": "silsėdavo"
+				},
+				"future": {
+					"firstSingular": "silsėsiu",
+					"secondSingular": "silsėsi",
+					"thirdSingular": "silsės",
+					"firstPlural": "silsėsime, silsėsim",
+					"secondPlural": "silsėsite, silsėsit",
+					"thirdPlural": "silsės"
+				},
+				"conditional": {
+					"firstSingular": "silsėčiau",
+					"secondSingular": "silsėtum, silsėtumei",
+					"thirdSingular": "silsėtų",
+					"firstPlural": "silsėtumėme, silsėtumėm, silsėtume",
+					"secondPlural": "silsėtumėte, silsėtumėt",
+					"thirdPlural": "silsėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "silsėk, silsėki",
+					"secondPlural": "silsėkite, silsėkit",
+					"firstPlural": "silsėkime, silsėkim"
 				}
 			}
 		}

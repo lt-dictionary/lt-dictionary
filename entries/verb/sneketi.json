@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šnekė́ti",
 	"plain": "šnekėti",
+	"stressedForms": [
+		"šnekė́ti"
+	],
+	"plainForms": [
+		"šnekėti",
+		"šneku",
+		"šnekėjau",
+		"šnekėdavau",
+		"šnekėsiu",
+		"šnekėčiau",
+		"šneki",
+		"šnekėjai",
+		"šnekėdavai",
+		"šnekėsi",
+		"šnekėtum",
+		"šnekėtumei",
+		"šneka",
+		"šnekėjo",
+		"šnekėdavo",
+		"šnekės",
+		"šnekėtų",
+		"šnekame",
+		"šnekam",
+		"šnekėjome",
+		"šnekėjom",
+		"šnekėdavome",
+		"šnekėdavom",
+		"šnekėsime",
+		"šnekėsim",
+		"šnekėtumėme",
+		"šnekėtumėm",
+		"šnekėtume",
+		"šnekate",
+		"šnekat",
+		"šnekėjote",
+		"šnekėjot",
+		"šnekėdavote",
+		"šnekėdavot",
+		"šnekėsite",
+		"šnekėsit",
+		"šnekėtumėte",
+		"šnekėtumėt",
+		"šnekėk",
+		"šnekėki",
+		"šnekėkime",
+		"šnekėkim",
+		"šnekėkite",
+		"šnekėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šnekė́k, šnekė́ki",
 					"secondPlural": "šnekė́kite, šnekė́kit",
 					"firstPlural": "šnekė́kime, šnekė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šneku",
+					"secondSingular": "šneki",
+					"thirdSingular": "šneka",
+					"firstPlural": "šnekame, šnekam",
+					"secondPlural": "šnekate, šnekat",
+					"thirdPlural": "šneka"
+				},
+				"past": {
+					"firstSingular": "šnekėjau",
+					"secondSingular": "šnekėjai",
+					"thirdSingular": "šnekėjo",
+					"firstPlural": "šnekėjome, šnekėjom",
+					"secondPlural": "šnekėjote, šnekėjot",
+					"thirdPlural": "šnekėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "šnekėdavau",
+					"secondSingular": "šnekėdavai",
+					"thirdSingular": "šnekėdavo",
+					"firstPlural": "šnekėdavome, šnekėdavom",
+					"secondPlural": "šnekėdavote, šnekėdavot",
+					"thirdPlural": "šnekėdavo"
+				},
+				"future": {
+					"firstSingular": "šnekėsiu",
+					"secondSingular": "šnekėsi",
+					"thirdSingular": "šnekės",
+					"firstPlural": "šnekėsime, šnekėsim",
+					"secondPlural": "šnekėsite, šnekėsit",
+					"thirdPlural": "šnekės"
+				},
+				"conditional": {
+					"firstSingular": "šnekėčiau",
+					"secondSingular": "šnekėtum, šnekėtumei",
+					"thirdSingular": "šnekėtų",
+					"firstPlural": "šnekėtumėme, šnekėtumėm, šnekėtume",
+					"secondPlural": "šnekėtumėte, šnekėtumėt",
+					"thirdPlural": "šnekėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šnekėk, šnekėki",
+					"secondPlural": "šnekėkite, šnekėkit",
+					"firstPlural": "šnekėkime, šnekėkim"
 				}
 			}
 		}

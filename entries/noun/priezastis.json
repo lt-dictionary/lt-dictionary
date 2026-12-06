@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "príežastis",
 	"plain": "priežastis",
+	"stressedForms": [
+		"príežastis"
+	],
+	"plainForms": [
+		"priežastis",
+		"priežastys",
+		"priežasties",
+		"priežasčių",
+		"priežasčiai",
+		"priežastims",
+		"priežastį",
+		"priežastimi",
+		"priežastimis",
+		"priežastyje",
+		"priežastyse",
+		"priežastie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "príežastimis",
 					"locative": "príežastyse",
 					"vocative": "príežastys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priežastis",
+					"genitive": "priežasties",
+					"dative": "priežasčiai",
+					"accusative": "priežastį",
+					"instrumental": "priežastimi",
+					"locative": "priežastyje",
+					"vocative": "priežastie"
+				},
+				"plural": {
+					"nominative": "priežastys",
+					"genitive": "priežasčių",
+					"dative": "priežastims",
+					"accusative": "priežastis",
+					"instrumental": "priežastimis",
+					"locative": "priežastyse",
+					"vocative": "priežastys"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "teãtras",
 	"plain": "teatras",
+	"stressedForms": [
+		"teãtras"
+	],
+	"plainForms": [
+		"teatras",
+		"teatrai",
+		"teatro",
+		"teatrų",
+		"teatrui",
+		"teatrams",
+		"teatrą",
+		"teatrus",
+		"teatru",
+		"teatrais",
+		"teatre",
+		"teatruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "teãtrais",
 					"locative": "teãtruose",
 					"vocative": "teãtrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teatras",
+					"genitive": "teatro",
+					"dative": "teatrui",
+					"accusative": "teatrą",
+					"instrumental": "teatru",
+					"locative": "teatre",
+					"vocative": "teatre"
+				},
+				"plural": {
+					"nominative": "teatrai",
+					"genitive": "teatrų",
+					"dative": "teatrams",
+					"accusative": "teatrus",
+					"instrumental": "teatrais",
+					"locative": "teatruose",
+					"vocative": "teatrai"
 				}
 			}
 		}

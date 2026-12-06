@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kriẽti",
 	"plain": "krieti",
+	"stressedForms": [
+		"kriẽti"
+	],
+	"plainForms": [
+		"krieti",
+		"krieju",
+		"kriejau",
+		"kriedavau",
+		"kriesiu",
+		"kriečiau",
+		"krieji",
+		"kriejai",
+		"kriedavai",
+		"kriesi",
+		"krietum",
+		"krietumei",
+		"krieja",
+		"kriejo",
+		"kriedavo",
+		"kries",
+		"krietų",
+		"kriejame",
+		"kriejam",
+		"kriejome",
+		"kriejom",
+		"kriedavome",
+		"kriedavom",
+		"kriesime",
+		"kriesim",
+		"krietumėme",
+		"krietumėm",
+		"krietume",
+		"kriejate",
+		"kriejat",
+		"kriejote",
+		"kriejot",
+		"kriedavote",
+		"kriedavot",
+		"kriesite",
+		"kriesit",
+		"krietumėte",
+		"krietumėt",
+		"kriek",
+		"krieki",
+		"kriekime",
+		"kriekim",
+		"kriekite",
+		"kriekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kriẽk, kriẽki",
 					"secondPlural": "kriẽkite, kriẽkit",
 					"firstPlural": "kriẽkime, kriẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "krieju",
+					"secondSingular": "krieji",
+					"thirdSingular": "krieja",
+					"firstPlural": "kriejame, kriejam",
+					"secondPlural": "kriejate, kriejat",
+					"thirdPlural": "krieja"
+				},
+				"past": {
+					"firstSingular": "kriejau",
+					"secondSingular": "kriejai",
+					"thirdSingular": "kriejo",
+					"firstPlural": "kriejome, kriejom",
+					"secondPlural": "kriejote, kriejot",
+					"thirdPlural": "kriejo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kriedavau",
+					"secondSingular": "kriedavai",
+					"thirdSingular": "kriedavo",
+					"firstPlural": "kriedavome, kriedavom",
+					"secondPlural": "kriedavote, kriedavot",
+					"thirdPlural": "kriedavo"
+				},
+				"future": {
+					"firstSingular": "kriesiu",
+					"secondSingular": "kriesi",
+					"thirdSingular": "kries",
+					"firstPlural": "kriesime, kriesim",
+					"secondPlural": "kriesite, kriesit",
+					"thirdPlural": "kries"
+				},
+				"conditional": {
+					"firstSingular": "kriečiau",
+					"secondSingular": "krietum, krietumei",
+					"thirdSingular": "krietų",
+					"firstPlural": "krietumėme, krietumėm, krietume",
+					"secondPlural": "krietumėte, krietumėt",
+					"thirdPlural": "krietų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kriek, krieki",
+					"secondPlural": "kriekite, kriekit",
+					"firstPlural": "kriekime, kriekim"
 				}
 			}
 		}

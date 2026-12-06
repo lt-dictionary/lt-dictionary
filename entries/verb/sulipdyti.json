@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sulìpdyti",
 	"plain": "sulipdyti",
+	"stressedForms": [
+		"sulìpdyti"
+	],
+	"plainForms": [
+		"sulipdyti",
+		"sulipdau",
+		"sulipdžiau",
+		"sulipdydavau",
+		"sulipdysiu",
+		"sulipdyčiau",
+		"sulipdai",
+		"sulipdei",
+		"sulipdydavai",
+		"sulipdysi",
+		"sulipdytum",
+		"sulipdytumei",
+		"sulipdo",
+		"sulipdė",
+		"sulipdydavo",
+		"sulipdys",
+		"sulipdytų",
+		"sulipdome",
+		"sulipdom",
+		"sulipdėme",
+		"sulipdėm",
+		"sulipdydavome",
+		"sulipdydavom",
+		"sulipdysime",
+		"sulipdysim",
+		"sulipdytumėme",
+		"sulipdytumėm",
+		"sulipdytume",
+		"sulipdote",
+		"sulipdot",
+		"sulipdėte",
+		"sulipdėt",
+		"sulipdydavote",
+		"sulipdydavot",
+		"sulipdysite",
+		"sulipdysit",
+		"sulipdytumėte",
+		"sulipdytumėt",
+		"sulipdyk",
+		"sulipdyki",
+		"sulipdykime",
+		"sulipdykim",
+		"sulipdykite",
+		"sulipdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sulìpdyk, sulìpdyki",
 					"secondPlural": "sulìpdykite, sulìpdykit",
 					"firstPlural": "sulìpdykime, sulìpdykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sulipdau",
+					"secondSingular": "sulipdai",
+					"thirdSingular": "sulipdo",
+					"firstPlural": "sulipdome, sulipdom",
+					"secondPlural": "sulipdote, sulipdot",
+					"thirdPlural": "sulipdo"
+				},
+				"past": {
+					"firstSingular": "sulipdžiau",
+					"secondSingular": "sulipdei",
+					"thirdSingular": "sulipdė",
+					"firstPlural": "sulipdėme, sulipdėm",
+					"secondPlural": "sulipdėte, sulipdėt",
+					"thirdPlural": "sulipdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sulipdydavau",
+					"secondSingular": "sulipdydavai",
+					"thirdSingular": "sulipdydavo",
+					"firstPlural": "sulipdydavome, sulipdydavom",
+					"secondPlural": "sulipdydavote, sulipdydavot",
+					"thirdPlural": "sulipdydavo"
+				},
+				"future": {
+					"firstSingular": "sulipdysiu",
+					"secondSingular": "sulipdysi",
+					"thirdSingular": "sulipdys",
+					"firstPlural": "sulipdysime, sulipdysim",
+					"secondPlural": "sulipdysite, sulipdysit",
+					"thirdPlural": "sulipdys"
+				},
+				"conditional": {
+					"firstSingular": "sulipdyčiau",
+					"secondSingular": "sulipdytum, sulipdytumei",
+					"thirdSingular": "sulipdytų",
+					"firstPlural": "sulipdytumėme, sulipdytumėm, sulipdytume",
+					"secondPlural": "sulipdytumėte, sulipdytumėt",
+					"thirdPlural": "sulipdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sulipdyk, sulipdyki",
+					"secondPlural": "sulipdykite, sulipdykit",
+					"firstPlural": "sulipdykime, sulipdykim"
 				}
 			}
 		}

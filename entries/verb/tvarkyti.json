@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tvarkýti",
 	"plain": "tvarkyti",
+	"stressedForms": [
+		"tvarkýti"
+	],
+	"plainForms": [
+		"tvarkyti",
+		"tvarkau",
+		"tvarkiau",
+		"tvarkydavau",
+		"tvarkysiu",
+		"tvarkyčiau",
+		"tvarkai",
+		"tvarkei",
+		"tvarkydavai",
+		"tvarkysi",
+		"tvarkytum",
+		"tvarkytumei",
+		"tvarko",
+		"tvarkė",
+		"tvarkydavo",
+		"tvarkys",
+		"tvarkytų",
+		"tvarkome",
+		"tvarkom",
+		"tvarkėme",
+		"tvarkėm",
+		"tvarkydavome",
+		"tvarkydavom",
+		"tvarkysime",
+		"tvarkysim",
+		"tvarkytumėme",
+		"tvarkytumėm",
+		"tvarkytume",
+		"tvarkote",
+		"tvarkot",
+		"tvarkėte",
+		"tvarkėt",
+		"tvarkydavote",
+		"tvarkydavot",
+		"tvarkysite",
+		"tvarkysit",
+		"tvarkytumėte",
+		"tvarkytumėt",
+		"tvarkyk",
+		"tvarkyki",
+		"tvarkykime",
+		"tvarkykim",
+		"tvarkykite",
+		"tvarkykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tvarkýk, tvarkýki",
 					"secondPlural": "tvarkýkite, tvarkýkit",
 					"firstPlural": "tvarkýkime, tvarkýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tvarkau",
+					"secondSingular": "tvarkai",
+					"thirdSingular": "tvarko",
+					"firstPlural": "tvarkome, tvarkom",
+					"secondPlural": "tvarkote, tvarkot",
+					"thirdPlural": "tvarko"
+				},
+				"past": {
+					"firstSingular": "tvarkiau",
+					"secondSingular": "tvarkei",
+					"thirdSingular": "tvarkė",
+					"firstPlural": "tvarkėme, tvarkėm",
+					"secondPlural": "tvarkėte, tvarkėt",
+					"thirdPlural": "tvarkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "tvarkydavau",
+					"secondSingular": "tvarkydavai",
+					"thirdSingular": "tvarkydavo",
+					"firstPlural": "tvarkydavome, tvarkydavom",
+					"secondPlural": "tvarkydavote, tvarkydavot",
+					"thirdPlural": "tvarkydavo"
+				},
+				"future": {
+					"firstSingular": "tvarkysiu",
+					"secondSingular": "tvarkysi",
+					"thirdSingular": "tvarkys",
+					"firstPlural": "tvarkysime, tvarkysim",
+					"secondPlural": "tvarkysite, tvarkysit",
+					"thirdPlural": "tvarkys"
+				},
+				"conditional": {
+					"firstSingular": "tvarkyčiau",
+					"secondSingular": "tvarkytum, tvarkytumei",
+					"thirdSingular": "tvarkytų",
+					"firstPlural": "tvarkytumėme, tvarkytumėm, tvarkytume",
+					"secondPlural": "tvarkytumėte, tvarkytumėt",
+					"thirdPlural": "tvarkytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tvarkyk, tvarkyki",
+					"secondPlural": "tvarkykite, tvarkykit",
+					"firstPlural": "tvarkykime, tvarkykim"
 				}
 			}
 		}

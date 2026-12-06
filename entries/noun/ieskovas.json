@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ieškóvas",
 	"plain": "ieškovas",
+	"stressedForms": [
+		"ieškóvas"
+	],
+	"plainForms": [
+		"ieškovas",
+		"ieškovai",
+		"ieškovo",
+		"ieškovų",
+		"ieškovui",
+		"ieškovams",
+		"ieškovą",
+		"ieškovus",
+		"ieškovu",
+		"ieškovais",
+		"ieškove",
+		"ieškovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ieškóvais",
 					"locative": "ieškóvuose",
 					"vocative": "ieškóvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ieškovas",
+					"genitive": "ieškovo",
+					"dative": "ieškovui",
+					"accusative": "ieškovą",
+					"instrumental": "ieškovu",
+					"locative": "ieškove",
+					"vocative": "ieškove"
+				},
+				"plural": {
+					"nominative": "ieškovai",
+					"genitive": "ieškovų",
+					"dative": "ieškovams",
+					"accusative": "ieškovus",
+					"instrumental": "ieškovais",
+					"locative": "ieškovuose",
+					"vocative": "ieškovai"
 				}
 			}
 		}

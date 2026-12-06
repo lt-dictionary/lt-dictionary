@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ekològija",
 	"plain": "ekologija",
+	"stressedForms": [
+		"ekològija"
+	],
+	"plainForms": [
+		"ekologija",
+		"ekologijos",
+		"ekologijų",
+		"ekologijai",
+		"ekologijoms",
+		"ekologiją",
+		"ekologijas",
+		"ekologijomis",
+		"ekologijoje",
+		"ekologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ekològijomis",
 					"locative": "ekològijose",
 					"vocative": "ekològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ekologija",
+					"genitive": "ekologijos",
+					"dative": "ekologijai",
+					"accusative": "ekologiją",
+					"instrumental": "ekologija",
+					"locative": "ekologijoje",
+					"vocative": "ekologija"
+				},
+				"plural": {
+					"nominative": "ekologijos",
+					"genitive": "ekologijų",
+					"dative": "ekologijoms",
+					"accusative": "ekologijas",
+					"instrumental": "ekologijomis",
+					"locative": "ekologijose",
+					"vocative": "ekologijos"
 				}
 			}
 		}

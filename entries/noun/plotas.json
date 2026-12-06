@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "plõtas",
 	"plain": "plotas",
+	"stressedForms": [
+		"plõtas"
+	],
+	"plainForms": [
+		"plotas",
+		"plotai",
+		"ploto",
+		"plotų",
+		"plotui",
+		"plotams",
+		"plotą",
+		"plotus",
+		"plotu",
+		"plotais",
+		"plote",
+		"plotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "plõtais",
 					"locative": "plõtuose",
 					"vocative": "plõtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plotas",
+					"genitive": "ploto",
+					"dative": "plotui",
+					"accusative": "plotą",
+					"instrumental": "plotu",
+					"locative": "plote",
+					"vocative": "plote"
+				},
+				"plural": {
+					"nominative": "plotai",
+					"genitive": "plotų",
+					"dative": "plotams",
+					"accusative": "plotus",
+					"instrumental": "plotais",
+					"locative": "plotuose",
+					"vocative": "plotai"
 				}
 			}
 		}

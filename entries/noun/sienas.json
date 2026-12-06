@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šiẽnas",
 	"plain": "šienas",
+	"stressedForms": [
+		"šiẽnas"
+	],
+	"plainForms": [
+		"šienas",
+		"šienai",
+		"šieno",
+		"šienų",
+		"šienui",
+		"šienams",
+		"šieną",
+		"šienus",
+		"šienu",
+		"šienais",
+		"šiene",
+		"šienuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šienaĩs",
 					"locative": "šienuosè",
 					"vocative": "šienaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šienas",
+					"genitive": "šieno",
+					"dative": "šienui",
+					"accusative": "šieną",
+					"instrumental": "šienu",
+					"locative": "šiene",
+					"vocative": "šiene"
+				},
+				"plural": {
+					"nominative": "šienai",
+					"genitive": "šienų",
+					"dative": "šienams",
+					"accusative": "šienus",
+					"instrumental": "šienais",
+					"locative": "šienuose",
+					"vocative": "šienai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kóvas",
 	"plain": "kovas",
+	"stressedForms": [
+		"kóvas"
+	],
+	"plainForms": [
+		"kovas",
+		"kovai",
+		"kovo",
+		"kovų",
+		"kovui",
+		"kovams",
+		"kovą",
+		"kovus",
+		"kovu",
+		"kovais",
+		"kove",
+		"kovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kóvais",
 					"locative": "kóvuose",
 					"vocative": "kóvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kovas",
+					"genitive": "kovo",
+					"dative": "kovui",
+					"accusative": "kovą",
+					"instrumental": "kovu",
+					"locative": "kove",
+					"vocative": "kove"
+				},
+				"plural": {
+					"nominative": "kovai",
+					"genitive": "kovų",
+					"dative": "kovams",
+					"accusative": "kovus",
+					"instrumental": "kovais",
+					"locative": "kovuose",
+					"vocative": "kovai"
 				}
 			}
 		}

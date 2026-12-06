@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "varìnis",
 	"plain": "varinis",
+	"stressedForms": [
+		"varìnis"
+	],
+	"plainForms": [
+		"varinis",
+		"variniai",
+		"varinė",
+		"varinės",
+		"varinio",
+		"varinių",
+		"variniam",
+		"variniams",
+		"varinei",
+		"varinėms",
+		"varinį",
+		"varinius",
+		"varinę",
+		"varines",
+		"variniu",
+		"variniais",
+		"varine",
+		"varinėmis",
+		"variniame",
+		"variniuose",
+		"varinėje",
+		"varinėse",
+		"varinysis",
+		"varinieji",
+		"varinioji",
+		"variniosios",
+		"variniojo",
+		"variniųjų",
+		"variniajam",
+		"variniesiems",
+		"variniajai",
+		"variniosioms",
+		"varinįjį",
+		"variniuosius",
+		"variniąją",
+		"variniąsias",
+		"variniuoju",
+		"variniaisiais",
+		"variniąja",
+		"variniosiomis",
+		"variniajame",
+		"variniuosiuose",
+		"variniojoje",
+		"variniosiose",
+		"varinesnis",
+		"varinesni",
+		"varinesnė",
+		"varinesnės",
+		"varinesnio",
+		"varinesnių",
+		"varinesniam",
+		"varinesniems",
+		"varinesnei",
+		"varinesnėms",
+		"varinesnį",
+		"varinesnius",
+		"varinesnę",
+		"varinesnes",
+		"varinesniu",
+		"varinesniais",
+		"varinesne",
+		"varinesnėmis",
+		"varinesniame",
+		"varinesniuose",
+		"varinesnėje",
+		"varinesnėse",
+		"variniausias",
+		"variniausi",
+		"variniausia",
+		"variniausios",
+		"variniausio",
+		"variniausių",
+		"variniausiam",
+		"variniausiems",
+		"variniausiai",
+		"variniausioms",
+		"variniausią",
+		"variniausius",
+		"variniausiu",
+		"variniausiais",
+		"variniausiomis",
+		"variniausiame",
+		"variniausiuose",
+		"variniausioje",
+		"variniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "variniáusiomis",
 					"locative": "variniáusiose",
 					"vocative": "variniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "varinis",
+					"genitive": "varinio",
+					"dative": "variniam",
+					"accusative": "varinį",
+					"instrumental": "variniu",
+					"locative": "variniame",
+					"vocative": "varinis"
+				},
+				"masculine.plural": {
+					"nominative": "variniai",
+					"genitive": "varinių",
+					"dative": "variniams",
+					"accusative": "varinius",
+					"instrumental": "variniais",
+					"locative": "variniuose",
+					"vocative": "variniai"
+				},
+				"feminine.singular": {
+					"nominative": "varinė",
+					"genitive": "varinės",
+					"dative": "varinei",
+					"accusative": "varinę",
+					"instrumental": "varine",
+					"locative": "varinėje",
+					"vocative": "varinė"
+				},
+				"feminine.plural": {
+					"nominative": "varinės",
+					"genitive": "varinių",
+					"dative": "varinėms",
+					"accusative": "varines",
+					"instrumental": "varinėmis",
+					"locative": "varinėse",
+					"vocative": "varinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "varinysis",
+					"genitive": "variniojo",
+					"dative": "variniajam",
+					"accusative": "varinįjį",
+					"instrumental": "variniuoju",
+					"locative": "variniajame",
+					"vocative": "varinysis"
+				},
+				"masculine.plural": {
+					"nominative": "varinieji",
+					"genitive": "variniųjų",
+					"dative": "variniesiems",
+					"accusative": "variniuosius",
+					"instrumental": "variniaisiais",
+					"locative": "variniuosiuose",
+					"vocative": "varinieji"
+				},
+				"feminine.singular": {
+					"nominative": "varinioji",
+					"genitive": "variniosios",
+					"dative": "variniajai",
+					"accusative": "variniąją",
+					"instrumental": "variniąja",
+					"locative": "variniojoje",
+					"vocative": "varinioji"
+				},
+				"feminine.plural": {
+					"nominative": "variniosios",
+					"genitive": "variniųjų",
+					"dative": "variniosioms",
+					"accusative": "variniąsias",
+					"instrumental": "variniosiomis",
+					"locative": "variniosiose",
+					"vocative": "variniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "varinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "varinesnis",
+					"genitive": "varinesnio",
+					"dative": "varinesniam",
+					"accusative": "varinesnį",
+					"instrumental": "varinesniu",
+					"locative": "varinesniame",
+					"vocative": "varinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "varinesni",
+					"genitive": "varinesnių",
+					"dative": "varinesniems",
+					"accusative": "varinesnius",
+					"instrumental": "varinesniais",
+					"locative": "varinesniuose",
+					"vocative": "varinesni"
+				},
+				"feminine.singular": {
+					"nominative": "varinesnė",
+					"genitive": "varinesnės",
+					"dative": "varinesnei",
+					"accusative": "varinesnę",
+					"instrumental": "varinesne",
+					"locative": "varinesnėje",
+					"vocative": "varinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "varinesnės",
+					"genitive": "varinesnių",
+					"dative": "varinesnėms",
+					"accusative": "varinesnes",
+					"instrumental": "varinesnėmis",
+					"locative": "varinesnėse",
+					"vocative": "varinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "variniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "variniausias",
+					"genitive": "variniausio",
+					"dative": "variniausiam",
+					"accusative": "variniausią",
+					"instrumental": "variniausiu",
+					"locative": "variniausiame",
+					"vocative": "variniausias"
+				},
+				"masculine.plural": {
+					"nominative": "variniausi",
+					"genitive": "variniausių",
+					"dative": "variniausiems",
+					"accusative": "variniausius",
+					"instrumental": "variniausiais",
+					"locative": "variniausiuose",
+					"vocative": "variniausi"
+				},
+				"feminine.singular": {
+					"nominative": "variniausia",
+					"genitive": "variniausios",
+					"dative": "variniausiai",
+					"accusative": "variniausią",
+					"instrumental": "variniausia",
+					"locative": "variniausioje",
+					"vocative": "variniausia"
+				},
+				"feminine.plural": {
+					"nominative": "variniausios",
+					"genitive": "variniausių",
+					"dative": "variniausioms",
+					"accusative": "variniausias",
+					"instrumental": "variniausiomis",
+					"locative": "variniausiose",
+					"vocative": "variniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "cirùlninkas",
 	"plain": "cirulninkas",
+	"stressedForms": [
+		"cirùlninkas"
+	],
+	"plainForms": [
+		"cirulninkas",
+		"cirulninkai",
+		"cirulninko",
+		"cirulninkų",
+		"cirulninkui",
+		"cirulninkams",
+		"cirulninką",
+		"cirulninkus",
+		"cirulninku",
+		"cirulninkais",
+		"cirulninke",
+		"cirulninkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "cirùlninkais",
 					"locative": "cirùlninkuose",
 					"vocative": "cirùlninkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "cirulninkas",
+					"genitive": "cirulninko",
+					"dative": "cirulninkui",
+					"accusative": "cirulninką",
+					"instrumental": "cirulninku",
+					"locative": "cirulninke",
+					"vocative": "cirulninke"
+				},
+				"plural": {
+					"nominative": "cirulninkai",
+					"genitive": "cirulninkų",
+					"dative": "cirulninkams",
+					"accusative": "cirulninkus",
+					"instrumental": "cirulninkais",
+					"locative": "cirulninkuose",
+					"vocative": "cirulninkai"
 				}
 			}
 		}

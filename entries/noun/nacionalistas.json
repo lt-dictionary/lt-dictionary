@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nacionalìstas",
 	"plain": "nacionalistas",
+	"stressedForms": [
+		"nacionalìstas"
+	],
+	"plainForms": [
+		"nacionalistas",
+		"nacionalistai",
+		"nacionalisto",
+		"nacionalistų",
+		"nacionalistui",
+		"nacionalistams",
+		"nacionalistą",
+		"nacionalistus",
+		"nacionalistu",
+		"nacionalistais",
+		"nacionaliste",
+		"nacionalistuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nacionalìstais",
 					"locative": "nacionalìstuose",
 					"vocative": "nacionalìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nacionalistas",
+					"genitive": "nacionalisto",
+					"dative": "nacionalistui",
+					"accusative": "nacionalistą",
+					"instrumental": "nacionalistu",
+					"locative": "nacionaliste",
+					"vocative": "nacionaliste"
+				},
+				"plural": {
+					"nominative": "nacionalistai",
+					"genitive": "nacionalistų",
+					"dative": "nacionalistams",
+					"accusative": "nacionalistus",
+					"instrumental": "nacionalistais",
+					"locative": "nacionalistuose",
+					"vocative": "nacionalistai"
 				}
 			}
 		}

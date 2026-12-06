@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pū́ti",
 	"plain": "pūti",
+	"stressedForms": [
+		"pū́ti"
+	],
+	"plainForms": [
+		"pūti",
+		"pūvu",
+		"puvau",
+		"pūdavau",
+		"pūsiu",
+		"pūčiau",
+		"pūvi",
+		"puvai",
+		"pūdavai",
+		"pūsi",
+		"pūtum",
+		"pūtumei",
+		"pūva",
+		"puvo",
+		"pūdavo",
+		"pūs",
+		"pūtų",
+		"pūvame",
+		"pūvam",
+		"puvome",
+		"puvom",
+		"pūdavome",
+		"pūdavom",
+		"pūsime",
+		"pūsim",
+		"pūtumėme",
+		"pūtumėm",
+		"pūtume",
+		"pūvate",
+		"pūvat",
+		"puvote",
+		"puvot",
+		"pūdavote",
+		"pūdavot",
+		"pūsite",
+		"pūsit",
+		"pūtumėte",
+		"pūtumėt",
+		"pūk",
+		"pūki",
+		"pūkime",
+		"pūkim",
+		"pūkite",
+		"pūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pū́k, pū́ki",
 					"secondPlural": "pū́kite, pū́kit",
 					"firstPlural": "pū́kime, pū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pūvu",
+					"secondSingular": "pūvi",
+					"thirdSingular": "pūva",
+					"firstPlural": "pūvame, pūvam",
+					"secondPlural": "pūvate, pūvat",
+					"thirdPlural": "pūva"
+				},
+				"past": {
+					"firstSingular": "puvau",
+					"secondSingular": "puvai",
+					"thirdSingular": "puvo",
+					"firstPlural": "puvome, puvom",
+					"secondPlural": "puvote, puvot",
+					"thirdPlural": "puvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pūdavau",
+					"secondSingular": "pūdavai",
+					"thirdSingular": "pūdavo",
+					"firstPlural": "pūdavome, pūdavom",
+					"secondPlural": "pūdavote, pūdavot",
+					"thirdPlural": "pūdavo"
+				},
+				"future": {
+					"firstSingular": "pūsiu",
+					"secondSingular": "pūsi",
+					"thirdSingular": "pūs",
+					"firstPlural": "pūsime, pūsim",
+					"secondPlural": "pūsite, pūsit",
+					"thirdPlural": "pūs"
+				},
+				"conditional": {
+					"firstSingular": "pūčiau",
+					"secondSingular": "pūtum, pūtumei",
+					"thirdSingular": "pūtų",
+					"firstPlural": "pūtumėme, pūtumėm, pūtume",
+					"secondPlural": "pūtumėte, pūtumėt",
+					"thirdPlural": "pūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pūk, pūki",
+					"secondPlural": "pūkite, pūkit",
+					"firstPlural": "pūkime, pūkim"
 				}
 			}
 		}

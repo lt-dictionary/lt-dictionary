@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "galvóti",
 	"plain": "galvoti",
+	"stressedForms": [
+		"galvóti"
+	],
+	"plainForms": [
+		"galvoti",
+		"galvoju",
+		"galvojau",
+		"galvodavau",
+		"galvosiu",
+		"galvočiau",
+		"galvoji",
+		"galvojai",
+		"galvodavai",
+		"galvosi",
+		"galvotum",
+		"galvotumei",
+		"galvoja",
+		"galvojo",
+		"galvodavo",
+		"galvos",
+		"galvotų",
+		"galvojame",
+		"galvojam",
+		"galvojome",
+		"galvojom",
+		"galvodavome",
+		"galvodavom",
+		"galvosime",
+		"galvosim",
+		"galvotumėme",
+		"galvotumėm",
+		"galvotume",
+		"galvojate",
+		"galvojat",
+		"galvojote",
+		"galvojot",
+		"galvodavote",
+		"galvodavot",
+		"galvosite",
+		"galvosit",
+		"galvotumėte",
+		"galvotumėt",
+		"galvok",
+		"galvoki",
+		"galvokime",
+		"galvokim",
+		"galvokite",
+		"galvokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "galvók, galvóki",
 					"secondPlural": "galvókite, galvókit",
 					"firstPlural": "galvókime, galvókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "galvoju",
+					"secondSingular": "galvoji",
+					"thirdSingular": "galvoja",
+					"firstPlural": "galvojame, galvojam",
+					"secondPlural": "galvojate, galvojat",
+					"thirdPlural": "galvoja"
+				},
+				"past": {
+					"firstSingular": "galvojau",
+					"secondSingular": "galvojai",
+					"thirdSingular": "galvojo",
+					"firstPlural": "galvojome, galvojom",
+					"secondPlural": "galvojote, galvojot",
+					"thirdPlural": "galvojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "galvodavau",
+					"secondSingular": "galvodavai",
+					"thirdSingular": "galvodavo",
+					"firstPlural": "galvodavome, galvodavom",
+					"secondPlural": "galvodavote, galvodavot",
+					"thirdPlural": "galvodavo"
+				},
+				"future": {
+					"firstSingular": "galvosiu",
+					"secondSingular": "galvosi",
+					"thirdSingular": "galvos",
+					"firstPlural": "galvosime, galvosim",
+					"secondPlural": "galvosite, galvosit",
+					"thirdPlural": "galvos"
+				},
+				"conditional": {
+					"firstSingular": "galvočiau",
+					"secondSingular": "galvotum, galvotumei",
+					"thirdSingular": "galvotų",
+					"firstPlural": "galvotumėme, galvotumėm, galvotume",
+					"secondPlural": "galvotumėte, galvotumėt",
+					"thirdPlural": "galvotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "galvok, galvoki",
+					"secondPlural": "galvokite, galvokit",
+					"firstPlural": "galvokime, galvokim"
 				}
 			}
 		}

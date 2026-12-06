@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pridė́ti",
 	"plain": "pridėti",
+	"stressedForms": [
+		"pridė́ti"
+	],
+	"plainForms": [
+		"pridėti",
+		"pridedu",
+		"pridėjau",
+		"pridėdavau",
+		"pridėsiu",
+		"pridėčiau",
+		"pridedi",
+		"pridėjai",
+		"pridėdavai",
+		"pridėsi",
+		"pridėtum",
+		"pridėtumei",
+		"prideda",
+		"pridėjo",
+		"pridėdavo",
+		"pridės",
+		"pridėtų",
+		"pridedame",
+		"pridedam",
+		"pridėjome",
+		"pridėjom",
+		"pridėdavome",
+		"pridėdavom",
+		"pridėsime",
+		"pridėsim",
+		"pridėtumėme",
+		"pridėtumėm",
+		"pridėtume",
+		"pridedate",
+		"pridedat",
+		"pridėjote",
+		"pridėjot",
+		"pridėdavote",
+		"pridėdavot",
+		"pridėsite",
+		"pridėsit",
+		"pridėtumėte",
+		"pridėtumėt",
+		"pridėk",
+		"pridėki",
+		"pridėkime",
+		"pridėkim",
+		"pridėkite",
+		"pridėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pridė́k, pridė́ki",
 					"secondPlural": "pridė́kite, pridė́kit",
 					"firstPlural": "pridė́kime, pridė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pridedu",
+					"secondSingular": "pridedi",
+					"thirdSingular": "prideda",
+					"firstPlural": "pridedame, pridedam",
+					"secondPlural": "pridedate, pridedat",
+					"thirdPlural": "prideda"
+				},
+				"past": {
+					"firstSingular": "pridėjau",
+					"secondSingular": "pridėjai",
+					"thirdSingular": "pridėjo",
+					"firstPlural": "pridėjome, pridėjom",
+					"secondPlural": "pridėjote, pridėjot",
+					"thirdPlural": "pridėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pridėdavau",
+					"secondSingular": "pridėdavai",
+					"thirdSingular": "pridėdavo",
+					"firstPlural": "pridėdavome, pridėdavom",
+					"secondPlural": "pridėdavote, pridėdavot",
+					"thirdPlural": "pridėdavo"
+				},
+				"future": {
+					"firstSingular": "pridėsiu",
+					"secondSingular": "pridėsi",
+					"thirdSingular": "pridės",
+					"firstPlural": "pridėsime, pridėsim",
+					"secondPlural": "pridėsite, pridėsit",
+					"thirdPlural": "pridės"
+				},
+				"conditional": {
+					"firstSingular": "pridėčiau",
+					"secondSingular": "pridėtum, pridėtumei",
+					"thirdSingular": "pridėtų",
+					"firstPlural": "pridėtumėme, pridėtumėm, pridėtume",
+					"secondPlural": "pridėtumėte, pridėtumėt",
+					"thirdPlural": "pridėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pridėk, pridėki",
+					"secondPlural": "pridėkite, pridėkit",
+					"firstPlural": "pridėkime, pridėkim"
 				}
 			}
 		}

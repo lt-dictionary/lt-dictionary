@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "mìksėti",
 	"plain": "miksėti",
+	"stressedForms": [
+		"mìksėti"
+	],
+	"plainForms": [
+		"miksėti",
+		"miksiu",
+		"miksėjau",
+		"miksėdavau",
+		"miksėsiu",
+		"miksėčiau",
+		"miksi",
+		"miksėjai",
+		"miksėdavai",
+		"miksėsi",
+		"miksėtum",
+		"miksėtumei",
+		"miksėjo",
+		"miksėdavo",
+		"miksės",
+		"miksėtų",
+		"miksime",
+		"miksim",
+		"miksėjome",
+		"miksėjom",
+		"miksėdavome",
+		"miksėdavom",
+		"miksėsime",
+		"miksėsim",
+		"miksėtumėme",
+		"miksėtumėm",
+		"miksėtume",
+		"miksite",
+		"miksit",
+		"miksėjote",
+		"miksėjot",
+		"miksėdavote",
+		"miksėdavot",
+		"miksėsite",
+		"miksėsit",
+		"miksėtumėte",
+		"miksėtumėt",
+		"miksėk",
+		"miksėki",
+		"miksėkime",
+		"miksėkim",
+		"miksėkite",
+		"miksėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "mìksėk, mìksėki",
 					"secondPlural": "mìksėkite, mìksėkit",
 					"firstPlural": "mìksėkime, mìksėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "miksiu",
+					"secondSingular": "miksi",
+					"thirdSingular": "miksi",
+					"firstPlural": "miksime, miksim",
+					"secondPlural": "miksite, miksit",
+					"thirdPlural": "miksi"
+				},
+				"past": {
+					"firstSingular": "miksėjau",
+					"secondSingular": "miksėjai",
+					"thirdSingular": "miksėjo",
+					"firstPlural": "miksėjome, miksėjom",
+					"secondPlural": "miksėjote, miksėjot",
+					"thirdPlural": "miksėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "miksėdavau",
+					"secondSingular": "miksėdavai",
+					"thirdSingular": "miksėdavo",
+					"firstPlural": "miksėdavome, miksėdavom",
+					"secondPlural": "miksėdavote, miksėdavot",
+					"thirdPlural": "miksėdavo"
+				},
+				"future": {
+					"firstSingular": "miksėsiu",
+					"secondSingular": "miksėsi",
+					"thirdSingular": "miksės",
+					"firstPlural": "miksėsime, miksėsim",
+					"secondPlural": "miksėsite, miksėsit",
+					"thirdPlural": "miksės"
+				},
+				"conditional": {
+					"firstSingular": "miksėčiau",
+					"secondSingular": "miksėtum, miksėtumei",
+					"thirdSingular": "miksėtų",
+					"firstPlural": "miksėtumėme, miksėtumėm, miksėtume",
+					"secondPlural": "miksėtumėte, miksėtumėt",
+					"thirdPlural": "miksėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "miksėk, miksėki",
+					"secondPlural": "miksėkite, miksėkit",
+					"firstPlural": "miksėkime, miksėkim"
 				}
 			}
 		}

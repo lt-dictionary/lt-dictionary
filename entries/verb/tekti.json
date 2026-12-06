@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tèkti",
 	"plain": "tekti",
+	"stressedForms": [
+		"tèkti"
+	],
+	"plainForms": [
+		"tekti",
+		"tenku",
+		"tekau",
+		"tekdavau",
+		"teksiu",
+		"tekčiau",
+		"tenki",
+		"tekai",
+		"tekdavai",
+		"teksi",
+		"tektum",
+		"tektumei",
+		"tenka",
+		"teko",
+		"tekdavo",
+		"teks",
+		"tektų",
+		"tenkame",
+		"tenkam",
+		"tekome",
+		"tekom",
+		"tekdavome",
+		"tekdavom",
+		"teksime",
+		"teksim",
+		"tektumėme",
+		"tektumėm",
+		"tektume",
+		"tenkate",
+		"tenkat",
+		"tekote",
+		"tekot",
+		"tekdavote",
+		"tekdavot",
+		"teksite",
+		"teksit",
+		"tektumėte",
+		"tektumėt",
+		"tek",
+		"teki",
+		"tekime",
+		"tekim",
+		"tekite",
+		"tekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tèk, tèki",
 					"secondPlural": "tèkite, tèkit",
 					"firstPlural": "tèkime, tèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tenku",
+					"secondSingular": "tenki",
+					"thirdSingular": "tenka",
+					"firstPlural": "tenkame, tenkam",
+					"secondPlural": "tenkate, tenkat",
+					"thirdPlural": "tenka"
+				},
+				"past": {
+					"firstSingular": "tekau",
+					"secondSingular": "tekai",
+					"thirdSingular": "teko",
+					"firstPlural": "tekome, tekom",
+					"secondPlural": "tekote, tekot",
+					"thirdPlural": "teko"
+				},
+				"pastFrequent": {
+					"firstSingular": "tekdavau",
+					"secondSingular": "tekdavai",
+					"thirdSingular": "tekdavo",
+					"firstPlural": "tekdavome, tekdavom",
+					"secondPlural": "tekdavote, tekdavot",
+					"thirdPlural": "tekdavo"
+				},
+				"future": {
+					"firstSingular": "teksiu",
+					"secondSingular": "teksi",
+					"thirdSingular": "teks",
+					"firstPlural": "teksime, teksim",
+					"secondPlural": "teksite, teksit",
+					"thirdPlural": "teks"
+				},
+				"conditional": {
+					"firstSingular": "tekčiau",
+					"secondSingular": "tektum, tektumei",
+					"thirdSingular": "tektų",
+					"firstPlural": "tektumėme, tektumėm, tektume",
+					"secondPlural": "tektumėte, tektumėt",
+					"thirdPlural": "tektų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tek, teki",
+					"secondPlural": "tekite, tekit",
+					"firstPlural": "tekime, tekim"
 				}
 			}
 		}

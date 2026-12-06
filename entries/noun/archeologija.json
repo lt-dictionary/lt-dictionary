@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "archeològija",
 	"plain": "archeologija",
+	"stressedForms": [
+		"archeològija"
+	],
+	"plainForms": [
+		"archeologija",
+		"archeologijos",
+		"archeologijų",
+		"archeologijai",
+		"archeologijoms",
+		"archeologiją",
+		"archeologijas",
+		"archeologijomis",
+		"archeologijoje",
+		"archeologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "archeològijomis",
 					"locative": "archeològijose",
 					"vocative": "archeològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "archeologija",
+					"genitive": "archeologijos",
+					"dative": "archeologijai",
+					"accusative": "archeologiją",
+					"instrumental": "archeologija",
+					"locative": "archeologijoje",
+					"vocative": "archeologija"
+				},
+				"plural": {
+					"nominative": "archeologijos",
+					"genitive": "archeologijų",
+					"dative": "archeologijoms",
+					"accusative": "archeologijas",
+					"instrumental": "archeologijomis",
+					"locative": "archeologijose",
+					"vocative": "archeologijos"
 				}
 			}
 		}

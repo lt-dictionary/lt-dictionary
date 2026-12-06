@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kùrpius",
 	"plain": "kurpius",
+	"stressedForms": [
+		"kùrpius"
+	],
+	"plainForms": [
+		"kurpius",
+		"kurpiai",
+		"kurpiaus",
+		"kurpių",
+		"kurpiui",
+		"kurpiams",
+		"kurpiumi",
+		"kurpiais",
+		"kurpiuje",
+		"kurpiuose",
+		"kurpiau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "kùrpiais",
 					"locative": "kùrpiuose",
 					"vocative": "kùrpiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kurpius",
+					"genitive": "kurpiaus",
+					"dative": "kurpiui",
+					"accusative": "kurpių",
+					"instrumental": "kurpiumi",
+					"locative": "kurpiuje",
+					"vocative": "kurpiau"
+				},
+				"plural": {
+					"nominative": "kurpiai",
+					"genitive": "kurpių",
+					"dative": "kurpiams",
+					"accusative": "kurpius",
+					"instrumental": "kurpiais",
+					"locative": "kurpiuose",
+					"vocative": "kurpiai"
 				}
 			}
 		}

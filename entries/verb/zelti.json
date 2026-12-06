@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žélti",
 	"plain": "želti",
+	"stressedForms": [
+		"žélti"
+	],
+	"plainForms": [
+		"želti",
+		"želiu",
+		"žėliau",
+		"želdavau",
+		"želsiu",
+		"želčiau",
+		"želi",
+		"žėlei",
+		"želdavai",
+		"želsi",
+		"želtum",
+		"želtumei",
+		"želia",
+		"žėlė",
+		"želdavo",
+		"žels",
+		"želtų",
+		"želiame",
+		"želiam",
+		"žėlėme",
+		"žėlėm",
+		"želdavome",
+		"želdavom",
+		"želsime",
+		"želsim",
+		"želtumėme",
+		"želtumėm",
+		"želtume",
+		"želiate",
+		"želiat",
+		"žėlėte",
+		"žėlėt",
+		"želdavote",
+		"želdavot",
+		"želsite",
+		"želsit",
+		"želtumėte",
+		"želtumėt",
+		"želk",
+		"želki",
+		"želkime",
+		"želkim",
+		"želkite",
+		"želkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žélk, žélki",
 					"secondPlural": "žélkite, žélkit",
 					"firstPlural": "žélkime, žélkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "želiu",
+					"secondSingular": "želi",
+					"thirdSingular": "želia",
+					"firstPlural": "želiame, želiam",
+					"secondPlural": "želiate, želiat",
+					"thirdPlural": "želia"
+				},
+				"past": {
+					"firstSingular": "žėliau",
+					"secondSingular": "žėlei",
+					"thirdSingular": "žėlė",
+					"firstPlural": "žėlėme, žėlėm",
+					"secondPlural": "žėlėte, žėlėt",
+					"thirdPlural": "žėlė"
+				},
+				"pastFrequent": {
+					"firstSingular": "želdavau",
+					"secondSingular": "želdavai",
+					"thirdSingular": "želdavo",
+					"firstPlural": "želdavome, želdavom",
+					"secondPlural": "želdavote, želdavot",
+					"thirdPlural": "želdavo"
+				},
+				"future": {
+					"firstSingular": "želsiu",
+					"secondSingular": "želsi",
+					"thirdSingular": "žels",
+					"firstPlural": "želsime, želsim",
+					"secondPlural": "želsite, želsit",
+					"thirdPlural": "žels"
+				},
+				"conditional": {
+					"firstSingular": "želčiau",
+					"secondSingular": "želtum, želtumei",
+					"thirdSingular": "želtų",
+					"firstPlural": "želtumėme, želtumėm, želtume",
+					"secondPlural": "želtumėte, želtumėt",
+					"thirdPlural": "želtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "želk, želki",
+					"secondPlural": "želkite, želkit",
+					"firstPlural": "želkime, želkim"
 				}
 			}
 		}

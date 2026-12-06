@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "giesmė̃",
 	"plain": "giesmė",
+	"stressedForms": [
+		"giesmė̃"
+	],
+	"plainForms": [
+		"giesmė",
+		"giesmės",
+		"giesmių",
+		"giesmei",
+		"giesmėms",
+		"giesmę",
+		"giesmes",
+		"giesme",
+		"giesmėmis",
+		"giesmėje",
+		"giesmėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "giesmėmìs",
 					"locative": "giesmėsè",
 					"vocative": "giẽsmės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "giesmė",
+					"genitive": "giesmės",
+					"dative": "giesmei",
+					"accusative": "giesmę",
+					"instrumental": "giesme",
+					"locative": "giesmėje",
+					"vocative": "giesme"
+				},
+				"plural": {
+					"nominative": "giesmės",
+					"genitive": "giesmių",
+					"dative": "giesmėms",
+					"accusative": "giesmes",
+					"instrumental": "giesmėmis",
+					"locative": "giesmėse",
+					"vocative": "giesmės"
 				}
 			}
 		}

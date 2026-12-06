@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "diñgti",
 	"plain": "dingti",
+	"stressedForms": [
+		"diñgti"
+	],
+	"plainForms": [
+		"dingti",
+		"dingstu",
+		"dingau",
+		"dingdavau",
+		"dingsiu",
+		"dingčiau",
+		"dingsti",
+		"dingai",
+		"dingdavai",
+		"dingsi",
+		"dingtum",
+		"dingtumei",
+		"dingsta",
+		"dingo",
+		"dingdavo",
+		"dings",
+		"dingtų",
+		"dingstame",
+		"dingstam",
+		"dingome",
+		"dingom",
+		"dingdavome",
+		"dingdavom",
+		"dingsime",
+		"dingsim",
+		"dingtumėme",
+		"dingtumėm",
+		"dingtume",
+		"dingstate",
+		"dingstat",
+		"dingote",
+		"dingot",
+		"dingdavote",
+		"dingdavot",
+		"dingsite",
+		"dingsit",
+		"dingtumėte",
+		"dingtumėt",
+		"dink",
+		"dinki",
+		"dinkime",
+		"dinkim",
+		"dinkite",
+		"dinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "diñk, diñki",
 					"secondPlural": "diñkite, diñkit",
 					"firstPlural": "diñkime, diñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dingstu",
+					"secondSingular": "dingsti",
+					"thirdSingular": "dingsta",
+					"firstPlural": "dingstame, dingstam",
+					"secondPlural": "dingstate, dingstat",
+					"thirdPlural": "dingsta"
+				},
+				"past": {
+					"firstSingular": "dingau",
+					"secondSingular": "dingai",
+					"thirdSingular": "dingo",
+					"firstPlural": "dingome, dingom",
+					"secondPlural": "dingote, dingot",
+					"thirdPlural": "dingo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dingdavau",
+					"secondSingular": "dingdavai",
+					"thirdSingular": "dingdavo",
+					"firstPlural": "dingdavome, dingdavom",
+					"secondPlural": "dingdavote, dingdavot",
+					"thirdPlural": "dingdavo"
+				},
+				"future": {
+					"firstSingular": "dingsiu",
+					"secondSingular": "dingsi",
+					"thirdSingular": "dings",
+					"firstPlural": "dingsime, dingsim",
+					"secondPlural": "dingsite, dingsit",
+					"thirdPlural": "dings"
+				},
+				"conditional": {
+					"firstSingular": "dingčiau",
+					"secondSingular": "dingtum, dingtumei",
+					"thirdSingular": "dingtų",
+					"firstPlural": "dingtumėme, dingtumėm, dingtume",
+					"secondPlural": "dingtumėte, dingtumėt",
+					"thirdPlural": "dingtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dink, dinki",
+					"secondPlural": "dinkite, dinkit",
+					"firstPlural": "dinkime, dinkim"
 				}
 			}
 		}

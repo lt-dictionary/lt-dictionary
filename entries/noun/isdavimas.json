@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "išdavìmas",
 	"plain": "išdavimas",
+	"stressedForms": [
+		"išdavìmas"
+	],
+	"plainForms": [
+		"išdavimas",
+		"išdavimai",
+		"išdavimo",
+		"išdavimų",
+		"išdavimui",
+		"išdavimams",
+		"išdavimą",
+		"išdavimus",
+		"išdavimu",
+		"išdavimais",
+		"išdavime",
+		"išdavimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "išdavìmais",
 					"locative": "išdavìmuose",
 					"vocative": "išdavìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "išdavimas",
+					"genitive": "išdavimo",
+					"dative": "išdavimui",
+					"accusative": "išdavimą",
+					"instrumental": "išdavimu",
+					"locative": "išdavime",
+					"vocative": "išdavime"
+				},
+				"plural": {
+					"nominative": "išdavimai",
+					"genitive": "išdavimų",
+					"dative": "išdavimams",
+					"accusative": "išdavimus",
+					"instrumental": "išdavimais",
+					"locative": "išdavimuose",
+					"vocative": "išdavimai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vertìmas",
 	"plain": "vertimas",
+	"stressedForms": [
+		"vertìmas"
+	],
+	"plainForms": [
+		"vertimas",
+		"vertimai",
+		"vertimo",
+		"vertimų",
+		"vertimui",
+		"vertimams",
+		"vertimą",
+		"vertimus",
+		"vertimu",
+		"vertimais",
+		"vertime",
+		"vertimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vertìmais",
 					"locative": "vertìmuose",
 					"vocative": "vertìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vertimas",
+					"genitive": "vertimo",
+					"dative": "vertimui",
+					"accusative": "vertimą",
+					"instrumental": "vertimu",
+					"locative": "vertime",
+					"vocative": "vertime"
+				},
+				"plural": {
+					"nominative": "vertimai",
+					"genitive": "vertimų",
+					"dative": "vertimams",
+					"accusative": "vertimus",
+					"instrumental": "vertimais",
+					"locative": "vertimuose",
+					"vocative": "vertimai"
 				}
 			}
 		}

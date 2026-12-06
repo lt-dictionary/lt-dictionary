@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "befòrmis",
 	"plain": "beformis",
+	"stressedForms": [
+		"befòrmis"
+	],
+	"plainForms": [
+		"beformis",
+		"beformiai",
+		"beformė",
+		"beformės",
+		"beformio",
+		"beformių",
+		"beformiam",
+		"beformiams",
+		"beformei",
+		"beformėms",
+		"beformį",
+		"beformius",
+		"beformę",
+		"beformes",
+		"beformiu",
+		"beformiais",
+		"beforme",
+		"beformėmis",
+		"beformiame",
+		"beformiuose",
+		"beformėje",
+		"beformėse",
+		"beformysis",
+		"beformieji",
+		"beformioji",
+		"beformiosios",
+		"beformiojo",
+		"beformiųjų",
+		"beformiajam",
+		"beformiesiems",
+		"beformiajai",
+		"beformiosioms",
+		"beformįjį",
+		"beformiuosius",
+		"beformiąją",
+		"beformiąsias",
+		"beformiuoju",
+		"beformiaisiais",
+		"beformiąja",
+		"beformiosiomis",
+		"beformiajame",
+		"beformiuosiuose",
+		"beformiojoje",
+		"beformiosiose",
+		"beformesnis",
+		"beformesni",
+		"beformesnė",
+		"beformesnės",
+		"beformesnio",
+		"beformesnių",
+		"beformesniam",
+		"beformesniems",
+		"beformesnei",
+		"beformesnėms",
+		"beformesnį",
+		"beformesnius",
+		"beformesnę",
+		"beformesnes",
+		"beformesniu",
+		"beformesniais",
+		"beformesne",
+		"beformesnėmis",
+		"beformesniame",
+		"beformesniuose",
+		"beformesnėje",
+		"beformesnėse",
+		"beformiausias",
+		"beformiausi",
+		"beformiausia",
+		"beformiausios",
+		"beformiausio",
+		"beformiausių",
+		"beformiausiam",
+		"beformiausiems",
+		"beformiausiai",
+		"beformiausioms",
+		"beformiausią",
+		"beformiausius",
+		"beformiausiu",
+		"beformiausiais",
+		"beformiausiomis",
+		"beformiausiame",
+		"beformiausiuose",
+		"beformiausioje",
+		"beformiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "beformiáusiomis",
 					"locative": "beformiáusiose",
 					"vocative": "beformiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "beformis",
+					"genitive": "beformio",
+					"dative": "beformiam",
+					"accusative": "beformį",
+					"instrumental": "beformiu",
+					"locative": "beformiame",
+					"vocative": "beformis"
+				},
+				"masculine.plural": {
+					"nominative": "beformiai",
+					"genitive": "beformių",
+					"dative": "beformiams",
+					"accusative": "beformius",
+					"instrumental": "beformiais",
+					"locative": "beformiuose",
+					"vocative": "beformiai"
+				},
+				"feminine.singular": {
+					"nominative": "beformė",
+					"genitive": "beformės",
+					"dative": "beformei",
+					"accusative": "beformę",
+					"instrumental": "beforme",
+					"locative": "beformėje",
+					"vocative": "beformė"
+				},
+				"feminine.plural": {
+					"nominative": "beformės",
+					"genitive": "beformių",
+					"dative": "beformėms",
+					"accusative": "beformes",
+					"instrumental": "beformėmis",
+					"locative": "beformėse",
+					"vocative": "beformės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "beformysis",
+					"genitive": "beformiojo",
+					"dative": "beformiajam",
+					"accusative": "beformįjį",
+					"instrumental": "beformiuoju",
+					"locative": "beformiajame",
+					"vocative": "beformysis"
+				},
+				"masculine.plural": {
+					"nominative": "beformieji",
+					"genitive": "beformiųjų",
+					"dative": "beformiesiems",
+					"accusative": "beformiuosius",
+					"instrumental": "beformiaisiais",
+					"locative": "beformiuosiuose",
+					"vocative": "beformieji"
+				},
+				"feminine.singular": {
+					"nominative": "beformioji",
+					"genitive": "beformiosios",
+					"dative": "beformiajai",
+					"accusative": "beformiąją",
+					"instrumental": "beformiąja",
+					"locative": "beformiojoje",
+					"vocative": "beformioji"
+				},
+				"feminine.plural": {
+					"nominative": "beformiosios",
+					"genitive": "beformiųjų",
+					"dative": "beformiosioms",
+					"accusative": "beformiąsias",
+					"instrumental": "beformiosiomis",
+					"locative": "beformiosiose",
+					"vocative": "beformiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "beformesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "beformesnis",
+					"genitive": "beformesnio",
+					"dative": "beformesniam",
+					"accusative": "beformesnį",
+					"instrumental": "beformesniu",
+					"locative": "beformesniame",
+					"vocative": "beformesnis"
+				},
+				"masculine.plural": {
+					"nominative": "beformesni",
+					"genitive": "beformesnių",
+					"dative": "beformesniems",
+					"accusative": "beformesnius",
+					"instrumental": "beformesniais",
+					"locative": "beformesniuose",
+					"vocative": "beformesni"
+				},
+				"feminine.singular": {
+					"nominative": "beformesnė",
+					"genitive": "beformesnės",
+					"dative": "beformesnei",
+					"accusative": "beformesnę",
+					"instrumental": "beformesne",
+					"locative": "beformesnėje",
+					"vocative": "beformesnė"
+				},
+				"feminine.plural": {
+					"nominative": "beformesnės",
+					"genitive": "beformesnių",
+					"dative": "beformesnėms",
+					"accusative": "beformesnes",
+					"instrumental": "beformesnėmis",
+					"locative": "beformesnėse",
+					"vocative": "beformesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "beformiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "beformiausias",
+					"genitive": "beformiausio",
+					"dative": "beformiausiam",
+					"accusative": "beformiausią",
+					"instrumental": "beformiausiu",
+					"locative": "beformiausiame",
+					"vocative": "beformiausias"
+				},
+				"masculine.plural": {
+					"nominative": "beformiausi",
+					"genitive": "beformiausių",
+					"dative": "beformiausiems",
+					"accusative": "beformiausius",
+					"instrumental": "beformiausiais",
+					"locative": "beformiausiuose",
+					"vocative": "beformiausi"
+				},
+				"feminine.singular": {
+					"nominative": "beformiausia",
+					"genitive": "beformiausios",
+					"dative": "beformiausiai",
+					"accusative": "beformiausią",
+					"instrumental": "beformiausia",
+					"locative": "beformiausioje",
+					"vocative": "beformiausia"
+				},
+				"feminine.plural": {
+					"nominative": "beformiausios",
+					"genitive": "beformiausių",
+					"dative": "beformiausioms",
+					"accusative": "beformiausias",
+					"instrumental": "beformiausiomis",
+					"locative": "beformiausiose",
+					"vocative": "beformiausios"
 				}
 			}
 		}

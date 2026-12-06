@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kãmera",
 	"plain": "kamera",
+	"stressedForms": [
+		"kãmera"
+	],
+	"plainForms": [
+		"kamera",
+		"kameros",
+		"kamerų",
+		"kamerai",
+		"kameroms",
+		"kamerą",
+		"kameras",
+		"kameromis",
+		"kameroje",
+		"kamerose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kãmeromis",
 					"locative": "kãmerose",
 					"vocative": "kãmeros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kamera",
+					"genitive": "kameros",
+					"dative": "kamerai",
+					"accusative": "kamerą",
+					"instrumental": "kamera",
+					"locative": "kameroje",
+					"vocative": "kamera"
+				},
+				"plural": {
+					"nominative": "kameros",
+					"genitive": "kamerų",
+					"dative": "kameroms",
+					"accusative": "kameras",
+					"instrumental": "kameromis",
+					"locative": "kamerose",
+					"vocative": "kameros"
 				}
 			}
 		}

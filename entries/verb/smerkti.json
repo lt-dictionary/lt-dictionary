@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "smer̃kti",
 	"plain": "smerkti",
+	"stressedForms": [
+		"smer̃kti"
+	],
+	"plainForms": [
+		"smerkti",
+		"smerkiu",
+		"smerkiau",
+		"smerkdavau",
+		"smerksiu",
+		"smerkčiau",
+		"smerki",
+		"smerkei",
+		"smerkdavai",
+		"smerksi",
+		"smerktum",
+		"smerktumei",
+		"smerkia",
+		"smerkė",
+		"smerkdavo",
+		"smerks",
+		"smerktų",
+		"smerkiame",
+		"smerkiam",
+		"smerkėme",
+		"smerkėm",
+		"smerkdavome",
+		"smerkdavom",
+		"smerksime",
+		"smerksim",
+		"smerktumėme",
+		"smerktumėm",
+		"smerktume",
+		"smerkiate",
+		"smerkiat",
+		"smerkėte",
+		"smerkėt",
+		"smerkdavote",
+		"smerkdavot",
+		"smerksite",
+		"smerksit",
+		"smerktumėte",
+		"smerktumėt",
+		"smerk",
+		"smerkime",
+		"smerkim",
+		"smerkite",
+		"smerkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "smer̃k, smer̃ki",
 					"secondPlural": "smer̃kite, smer̃kit",
 					"firstPlural": "smer̃kime, smer̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "smerkiu",
+					"secondSingular": "smerki",
+					"thirdSingular": "smerkia",
+					"firstPlural": "smerkiame, smerkiam",
+					"secondPlural": "smerkiate, smerkiat",
+					"thirdPlural": "smerkia"
+				},
+				"past": {
+					"firstSingular": "smerkiau",
+					"secondSingular": "smerkei",
+					"thirdSingular": "smerkė",
+					"firstPlural": "smerkėme, smerkėm",
+					"secondPlural": "smerkėte, smerkėt",
+					"thirdPlural": "smerkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "smerkdavau",
+					"secondSingular": "smerkdavai",
+					"thirdSingular": "smerkdavo",
+					"firstPlural": "smerkdavome, smerkdavom",
+					"secondPlural": "smerkdavote, smerkdavot",
+					"thirdPlural": "smerkdavo"
+				},
+				"future": {
+					"firstSingular": "smerksiu",
+					"secondSingular": "smerksi",
+					"thirdSingular": "smerks",
+					"firstPlural": "smerksime, smerksim",
+					"secondPlural": "smerksite, smerksit",
+					"thirdPlural": "smerks"
+				},
+				"conditional": {
+					"firstSingular": "smerkčiau",
+					"secondSingular": "smerktum, smerktumei",
+					"thirdSingular": "smerktų",
+					"firstPlural": "smerktumėme, smerktumėm, smerktume",
+					"secondPlural": "smerktumėte, smerktumėt",
+					"thirdPlural": "smerktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "smerk, smerki",
+					"secondPlural": "smerkite, smerkit",
+					"firstPlural": "smerkime, smerkim"
 				}
 			}
 		}

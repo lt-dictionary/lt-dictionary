@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "var̃gti",
 	"plain": "vargti",
+	"stressedForms": [
+		"var̃gti"
+	],
+	"plainForms": [
+		"vargti",
+		"vargstu",
+		"vargau",
+		"vargdavau",
+		"vargsiu",
+		"vargčiau",
+		"vargsti",
+		"vargai",
+		"vargdavai",
+		"vargsi",
+		"vargtum",
+		"vargtumei",
+		"vargsta",
+		"vargo",
+		"vargdavo",
+		"vargs",
+		"vargtų",
+		"vargstame",
+		"vargstam",
+		"vargome",
+		"vargom",
+		"vargdavome",
+		"vargdavom",
+		"vargsime",
+		"vargsim",
+		"vargtumėme",
+		"vargtumėm",
+		"vargtume",
+		"vargstate",
+		"vargstat",
+		"vargote",
+		"vargot",
+		"vargdavote",
+		"vargdavot",
+		"vargsite",
+		"vargsit",
+		"vargtumėte",
+		"vargtumėt",
+		"vark",
+		"varki",
+		"varkime",
+		"varkim",
+		"varkite",
+		"varkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "var̃k, var̃ki",
 					"secondPlural": "var̃kite, var̃kit",
 					"firstPlural": "var̃kime, var̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vargstu",
+					"secondSingular": "vargsti",
+					"thirdSingular": "vargsta",
+					"firstPlural": "vargstame, vargstam",
+					"secondPlural": "vargstate, vargstat",
+					"thirdPlural": "vargsta"
+				},
+				"past": {
+					"firstSingular": "vargau",
+					"secondSingular": "vargai",
+					"thirdSingular": "vargo",
+					"firstPlural": "vargome, vargom",
+					"secondPlural": "vargote, vargot",
+					"thirdPlural": "vargo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vargdavau",
+					"secondSingular": "vargdavai",
+					"thirdSingular": "vargdavo",
+					"firstPlural": "vargdavome, vargdavom",
+					"secondPlural": "vargdavote, vargdavot",
+					"thirdPlural": "vargdavo"
+				},
+				"future": {
+					"firstSingular": "vargsiu",
+					"secondSingular": "vargsi",
+					"thirdSingular": "vargs",
+					"firstPlural": "vargsime, vargsim",
+					"secondPlural": "vargsite, vargsit",
+					"thirdPlural": "vargs"
+				},
+				"conditional": {
+					"firstSingular": "vargčiau",
+					"secondSingular": "vargtum, vargtumei",
+					"thirdSingular": "vargtų",
+					"firstPlural": "vargtumėme, vargtumėm, vargtume",
+					"secondPlural": "vargtumėte, vargtumėt",
+					"thirdPlural": "vargtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vark, varki",
+					"secondPlural": "varkite, varkit",
+					"firstPlural": "varkime, varkim"
 				}
 			}
 		}

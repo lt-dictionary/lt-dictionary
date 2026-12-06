@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "skrañdis",
 	"plain": "skrandis",
+	"stressedForms": [
+		"skrañdis"
+	],
+	"plainForms": [
+		"skrandis",
+		"skrandžiai",
+		"skrandžio",
+		"skrandžių",
+		"skrandžiui",
+		"skrandžiams",
+		"skrandį",
+		"skrandžius",
+		"skrandžiu",
+		"skrandžiais",
+		"skrandyje",
+		"skrandžiuose",
+		"skrandi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "skrañdžiais",
 					"locative": "skrañdžiuose",
 					"vocative": "skrañdžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skrandis",
+					"genitive": "skrandžio",
+					"dative": "skrandžiui",
+					"accusative": "skrandį",
+					"instrumental": "skrandžiu",
+					"locative": "skrandyje",
+					"vocative": "skrandi"
+				},
+				"plural": {
+					"nominative": "skrandžiai",
+					"genitive": "skrandžių",
+					"dative": "skrandžiams",
+					"accusative": "skrandžius",
+					"instrumental": "skrandžiais",
+					"locative": "skrandžiuose",
+					"vocative": "skrandžiai"
 				}
 			}
 		}

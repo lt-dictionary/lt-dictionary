@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užval̃gyti",
 	"plain": "užvalgyti",
+	"stressedForms": [
+		"užval̃gyti"
+	],
+	"plainForms": [
+		"užvalgyti",
+		"užvalgau",
+		"užvalgiau",
+		"užvalgydavau",
+		"užvalgysiu",
+		"užvalgyčiau",
+		"užvalgai",
+		"užvalgei",
+		"užvalgydavai",
+		"užvalgysi",
+		"užvalgytum",
+		"užvalgytumei",
+		"užvalgo",
+		"užvalgė",
+		"užvalgydavo",
+		"užvalgys",
+		"užvalgytų",
+		"užvalgome",
+		"užvalgom",
+		"užvalgėme",
+		"užvalgėm",
+		"užvalgydavome",
+		"užvalgydavom",
+		"užvalgysime",
+		"užvalgysim",
+		"užvalgytumėme",
+		"užvalgytumėm",
+		"užvalgytume",
+		"užvalgote",
+		"užvalgot",
+		"užvalgėte",
+		"užvalgėt",
+		"užvalgydavote",
+		"užvalgydavot",
+		"užvalgysite",
+		"užvalgysit",
+		"užvalgytumėte",
+		"užvalgytumėt",
+		"užvalgyk",
+		"užvalgyki",
+		"užvalgykime",
+		"užvalgykim",
+		"užvalgykite",
+		"užvalgykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užval̃gyk, užval̃gyki",
 					"secondPlural": "užval̃gykite, užval̃gykit",
 					"firstPlural": "užval̃gykime, užval̃gykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užvalgau",
+					"secondSingular": "užvalgai",
+					"thirdSingular": "užvalgo",
+					"firstPlural": "užvalgome, užvalgom",
+					"secondPlural": "užvalgote, užvalgot",
+					"thirdPlural": "užvalgo"
+				},
+				"past": {
+					"firstSingular": "užvalgiau",
+					"secondSingular": "užvalgei",
+					"thirdSingular": "užvalgė",
+					"firstPlural": "užvalgėme, užvalgėm",
+					"secondPlural": "užvalgėte, užvalgėt",
+					"thirdPlural": "užvalgė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užvalgydavau",
+					"secondSingular": "užvalgydavai",
+					"thirdSingular": "užvalgydavo",
+					"firstPlural": "užvalgydavome, užvalgydavom",
+					"secondPlural": "užvalgydavote, užvalgydavot",
+					"thirdPlural": "užvalgydavo"
+				},
+				"future": {
+					"firstSingular": "užvalgysiu",
+					"secondSingular": "užvalgysi",
+					"thirdSingular": "užvalgys",
+					"firstPlural": "užvalgysime, užvalgysim",
+					"secondPlural": "užvalgysite, užvalgysit",
+					"thirdPlural": "užvalgys"
+				},
+				"conditional": {
+					"firstSingular": "užvalgyčiau",
+					"secondSingular": "užvalgytum, užvalgytumei",
+					"thirdSingular": "užvalgytų",
+					"firstPlural": "užvalgytumėme, užvalgytumėm, užvalgytume",
+					"secondPlural": "užvalgytumėte, užvalgytumėt",
+					"thirdPlural": "užvalgytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užvalgyk, užvalgyki",
+					"secondPlural": "užvalgykite, užvalgykit",
+					"firstPlural": "užvalgykime, užvalgykim"
 				}
 			}
 		}

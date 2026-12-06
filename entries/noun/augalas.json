@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "áugalas",
 	"plain": "augalas",
+	"stressedForms": [
+		"áugalas"
+	],
+	"plainForms": [
+		"augalas",
+		"augalai",
+		"augalo",
+		"augalų",
+		"augalui",
+		"augalams",
+		"augalą",
+		"augalus",
+		"augalu",
+		"augalais",
+		"augale",
+		"augaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "augalaĩs",
 					"locative": "augaluosè",
 					"vocative": "augalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "augalas",
+					"genitive": "augalo",
+					"dative": "augalui",
+					"accusative": "augalą",
+					"instrumental": "augalu",
+					"locative": "augale",
+					"vocative": "augale"
+				},
+				"plural": {
+					"nominative": "augalai",
+					"genitive": "augalų",
+					"dative": "augalams",
+					"accusative": "augalus",
+					"instrumental": "augalais",
+					"locative": "augaluose",
+					"vocative": "augalai"
 				}
 			}
 		}

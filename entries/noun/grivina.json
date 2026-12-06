@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "grìvina",
 	"plain": "grivina",
+	"stressedForms": [
+		"grìvina"
+	],
+	"plainForms": [
+		"grivina",
+		"grivinos",
+		"grivinų",
+		"grivinai",
+		"grivinoms",
+		"griviną",
+		"grivinas",
+		"grivinomis",
+		"grivinoje",
+		"grivinose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "grìvinomis",
 					"locative": "grìvinose",
 					"vocative": "grìvinos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "grivina",
+					"genitive": "grivinos",
+					"dative": "grivinai",
+					"accusative": "griviną",
+					"instrumental": "grivina",
+					"locative": "grivinoje",
+					"vocative": "grivina"
+				},
+				"plural": {
+					"nominative": "grivinos",
+					"genitive": "grivinų",
+					"dative": "grivinoms",
+					"accusative": "grivinas",
+					"instrumental": "grivinomis",
+					"locative": "grivinose",
+					"vocative": "grivinos"
 				}
 			}
 		}

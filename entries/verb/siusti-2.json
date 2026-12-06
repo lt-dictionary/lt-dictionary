@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sių̃sti",
 	"plain": "siųsti",
+	"stressedForms": [
+		"sių̃sti"
+	],
+	"plainForms": [
+		"siųsti",
+		"siunčiu",
+		"siunčiau",
+		"siųsdavau",
+		"siųsiu",
+		"siųsčiau",
+		"siunti",
+		"siuntei",
+		"siųsdavai",
+		"siųsi",
+		"siųstum",
+		"siųstumei",
+		"siunčia",
+		"siuntė",
+		"siųsdavo",
+		"siųs",
+		"siųstų",
+		"siunčiame",
+		"siunčiam",
+		"siuntėme",
+		"siuntėm",
+		"siųsdavome",
+		"siųsdavom",
+		"siųsime",
+		"siųsim",
+		"siųstumėme",
+		"siųstumėm",
+		"siųstume",
+		"siunčiate",
+		"siunčiat",
+		"siuntėte",
+		"siuntėt",
+		"siųsdavote",
+		"siųsdavot",
+		"siųsite",
+		"siųsit",
+		"siųstumėte",
+		"siųstumėt",
+		"siųsk",
+		"siųski",
+		"siųskime",
+		"siųskim",
+		"siųskite",
+		"siųskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sių̃sk, sių̃ski",
 					"secondPlural": "sių̃skite, sių̃skit",
 					"firstPlural": "sių̃skime, sių̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "siunčiu",
+					"secondSingular": "siunti",
+					"thirdSingular": "siunčia",
+					"firstPlural": "siunčiame, siunčiam",
+					"secondPlural": "siunčiate, siunčiat",
+					"thirdPlural": "siunčia"
+				},
+				"past": {
+					"firstSingular": "siunčiau",
+					"secondSingular": "siuntei",
+					"thirdSingular": "siuntė",
+					"firstPlural": "siuntėme, siuntėm",
+					"secondPlural": "siuntėte, siuntėt",
+					"thirdPlural": "siuntė"
+				},
+				"pastFrequent": {
+					"firstSingular": "siųsdavau",
+					"secondSingular": "siųsdavai",
+					"thirdSingular": "siųsdavo",
+					"firstPlural": "siųsdavome, siųsdavom",
+					"secondPlural": "siųsdavote, siųsdavot",
+					"thirdPlural": "siųsdavo"
+				},
+				"future": {
+					"firstSingular": "siųsiu",
+					"secondSingular": "siųsi",
+					"thirdSingular": "siųs",
+					"firstPlural": "siųsime, siųsim",
+					"secondPlural": "siųsite, siųsit",
+					"thirdPlural": "siųs"
+				},
+				"conditional": {
+					"firstSingular": "siųsčiau",
+					"secondSingular": "siųstum, siųstumei",
+					"thirdSingular": "siųstų",
+					"firstPlural": "siųstumėme, siųstumėm, siųstume",
+					"secondPlural": "siųstumėte, siųstumėt",
+					"thirdPlural": "siųstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "siųsk, siųski",
+					"secondPlural": "siųskite, siųskit",
+					"firstPlural": "siųskime, siųskim"
 				}
 			}
 		}

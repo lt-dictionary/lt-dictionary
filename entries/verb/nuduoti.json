@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nudúoti",
 	"plain": "nuduoti",
+	"stressedForms": [
+		"nudúoti"
+	],
+	"plainForms": [
+		"nuduoti",
+		"nuduodu",
+		"nudaviau",
+		"nuduodavau",
+		"nuduosiu",
+		"nuduočiau",
+		"nuduodi",
+		"nudavei",
+		"nuduodavai",
+		"nuduosi",
+		"nuduotum",
+		"nuduotumei",
+		"nuduoda",
+		"nudavė",
+		"nuduodavo",
+		"nuduos",
+		"nuduotų",
+		"nuduodame",
+		"nuduodam",
+		"nudavėme",
+		"nudavėm",
+		"nuduodavome",
+		"nuduodavom",
+		"nuduosime",
+		"nuduosim",
+		"nuduotumėme",
+		"nuduotumėm",
+		"nuduotume",
+		"nuduodate",
+		"nuduodat",
+		"nudavėte",
+		"nudavėt",
+		"nuduodavote",
+		"nuduodavot",
+		"nuduosite",
+		"nuduosit",
+		"nuduotumėte",
+		"nuduotumėt",
+		"nuduok",
+		"nuduoki",
+		"nuduokime",
+		"nuduokim",
+		"nuduokite",
+		"nuduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nudúok, nudúoki",
 					"secondPlural": "nudúokite, nudúokit",
 					"firstPlural": "nudúokime, nudúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nuduodu",
+					"secondSingular": "nuduodi",
+					"thirdSingular": "nuduoda",
+					"firstPlural": "nuduodame, nuduodam",
+					"secondPlural": "nuduodate, nuduodat",
+					"thirdPlural": "nuduoda"
+				},
+				"past": {
+					"firstSingular": "nudaviau",
+					"secondSingular": "nudavei",
+					"thirdSingular": "nudavė",
+					"firstPlural": "nudavėme, nudavėm",
+					"secondPlural": "nudavėte, nudavėt",
+					"thirdPlural": "nudavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nuduodavau",
+					"secondSingular": "nuduodavai",
+					"thirdSingular": "nuduodavo",
+					"firstPlural": "nuduodavome, nuduodavom",
+					"secondPlural": "nuduodavote, nuduodavot",
+					"thirdPlural": "nuduodavo"
+				},
+				"future": {
+					"firstSingular": "nuduosiu",
+					"secondSingular": "nuduosi",
+					"thirdSingular": "nuduos",
+					"firstPlural": "nuduosime, nuduosim",
+					"secondPlural": "nuduosite, nuduosit",
+					"thirdPlural": "nuduos"
+				},
+				"conditional": {
+					"firstSingular": "nuduočiau",
+					"secondSingular": "nuduotum, nuduotumei",
+					"thirdSingular": "nuduotų",
+					"firstPlural": "nuduotumėme, nuduotumėm, nuduotume",
+					"secondPlural": "nuduotumėte, nuduotumėt",
+					"thirdPlural": "nuduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nuduok, nuduoki",
+					"secondPlural": "nuduokite, nuduokit",
+					"firstPlural": "nuduokime, nuduokim"
 				}
 			}
 		}

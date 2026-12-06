@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "pirmãdienis",
 	"plain": "pirmadienis",
+	"stressedForms": [
+		"pirmãdienis"
+	],
+	"plainForms": [
+		"pirmadienis",
+		"pirmadieniai",
+		"pirmadienio",
+		"pirmadienių",
+		"pirmadieniui",
+		"pirmadieniams",
+		"pirmadienį",
+		"pirmadienius",
+		"pirmadieniu",
+		"pirmadieniais",
+		"pirmadienyje",
+		"pirmadieniuose",
+		"pirmadieni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "pirmãdieniais",
 					"locative": "pirmãdieniuose",
 					"vocative": "pirmãdieniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pirmadienis",
+					"genitive": "pirmadienio",
+					"dative": "pirmadieniui",
+					"accusative": "pirmadienį",
+					"instrumental": "pirmadieniu",
+					"locative": "pirmadienyje",
+					"vocative": "pirmadieni"
+				},
+				"plural": {
+					"nominative": "pirmadieniai",
+					"genitive": "pirmadienių",
+					"dative": "pirmadieniams",
+					"accusative": "pirmadienius",
+					"instrumental": "pirmadieniais",
+					"locative": "pirmadieniuose",
+					"vocative": "pirmadieniai"
 				}
 			}
 		}

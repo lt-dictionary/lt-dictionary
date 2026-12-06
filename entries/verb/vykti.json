@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "výkti",
 	"plain": "vykti",
+	"stressedForms": [
+		"výkti"
+	],
+	"plainForms": [
+		"vykti",
+		"vykstu",
+		"vykau",
+		"vykdavau",
+		"vyksiu",
+		"vykčiau",
+		"vyksti",
+		"vykai",
+		"vykdavai",
+		"vyksi",
+		"vyktum",
+		"vyktumei",
+		"vyksta",
+		"vyko",
+		"vykdavo",
+		"vyks",
+		"vyktų",
+		"vykstame",
+		"vykstam",
+		"vykome",
+		"vykom",
+		"vykdavome",
+		"vykdavom",
+		"vyksime",
+		"vyksim",
+		"vyktumėme",
+		"vyktumėm",
+		"vyktume",
+		"vykstate",
+		"vykstat",
+		"vykote",
+		"vykot",
+		"vykdavote",
+		"vykdavot",
+		"vyksite",
+		"vyksit",
+		"vyktumėte",
+		"vyktumėt",
+		"vyk",
+		"vyki",
+		"vykime",
+		"vykim",
+		"vykite",
+		"vykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "výk, výki",
 					"secondPlural": "výkite, výkit",
 					"firstPlural": "výkime, výkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vykstu",
+					"secondSingular": "vyksti",
+					"thirdSingular": "vyksta",
+					"firstPlural": "vykstame, vykstam",
+					"secondPlural": "vykstate, vykstat",
+					"thirdPlural": "vyksta"
+				},
+				"past": {
+					"firstSingular": "vykau",
+					"secondSingular": "vykai",
+					"thirdSingular": "vyko",
+					"firstPlural": "vykome, vykom",
+					"secondPlural": "vykote, vykot",
+					"thirdPlural": "vyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "vykdavau",
+					"secondSingular": "vykdavai",
+					"thirdSingular": "vykdavo",
+					"firstPlural": "vykdavome, vykdavom",
+					"secondPlural": "vykdavote, vykdavot",
+					"thirdPlural": "vykdavo"
+				},
+				"future": {
+					"firstSingular": "vyksiu",
+					"secondSingular": "vyksi",
+					"thirdSingular": "vyks",
+					"firstPlural": "vyksime, vyksim",
+					"secondPlural": "vyksite, vyksit",
+					"thirdPlural": "vyks"
+				},
+				"conditional": {
+					"firstSingular": "vykčiau",
+					"secondSingular": "vyktum, vyktumei",
+					"thirdSingular": "vyktų",
+					"firstPlural": "vyktumėme, vyktumėm, vyktume",
+					"secondPlural": "vyktumėte, vyktumėt",
+					"thirdPlural": "vyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vyk, vyki",
+					"secondPlural": "vykite, vykit",
+					"firstPlural": "vykime, vykim"
 				}
 			}
 		}

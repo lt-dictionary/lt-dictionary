@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užrakìnti",
 	"plain": "užrakinti",
+	"stressedForms": [
+		"užrakìnti"
+	],
+	"plainForms": [
+		"užrakinti",
+		"užrakinu",
+		"užrakinau",
+		"užrakindavau",
+		"užrakinsiu",
+		"užrakinčiau",
+		"užrakini",
+		"užrakinai",
+		"užrakindavai",
+		"užrakinsi",
+		"užrakintum",
+		"užrakintumei",
+		"užrakina",
+		"užrakino",
+		"užrakindavo",
+		"užrakins",
+		"užrakintų",
+		"užrakiname",
+		"užrakinam",
+		"užrakinome",
+		"užrakinom",
+		"užrakindavome",
+		"užrakindavom",
+		"užrakinsime",
+		"užrakinsim",
+		"užrakintumėme",
+		"užrakintumėm",
+		"užrakintume",
+		"užrakinate",
+		"užrakinat",
+		"užrakinote",
+		"užrakinot",
+		"užrakindavote",
+		"užrakindavot",
+		"užrakinsite",
+		"užrakinsit",
+		"užrakintumėte",
+		"užrakintumėt",
+		"užrakink",
+		"užrakinki",
+		"užrakinkime",
+		"užrakinkim",
+		"užrakinkite",
+		"užrakinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užrakìnk, užrakìnki",
 					"secondPlural": "užrakìnkite, užrakìnkit",
 					"firstPlural": "užrakìnkime, užrakìnkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užrakinu",
+					"secondSingular": "užrakini",
+					"thirdSingular": "užrakina",
+					"firstPlural": "užrakiname, užrakinam",
+					"secondPlural": "užrakinate, užrakinat",
+					"thirdPlural": "užrakina"
+				},
+				"past": {
+					"firstSingular": "užrakinau",
+					"secondSingular": "užrakinai",
+					"thirdSingular": "užrakino",
+					"firstPlural": "užrakinome, užrakinom",
+					"secondPlural": "užrakinote, užrakinot",
+					"thirdPlural": "užrakino"
+				},
+				"pastFrequent": {
+					"firstSingular": "užrakindavau",
+					"secondSingular": "užrakindavai",
+					"thirdSingular": "užrakindavo",
+					"firstPlural": "užrakindavome, užrakindavom",
+					"secondPlural": "užrakindavote, užrakindavot",
+					"thirdPlural": "užrakindavo"
+				},
+				"future": {
+					"firstSingular": "užrakinsiu",
+					"secondSingular": "užrakinsi",
+					"thirdSingular": "užrakins",
+					"firstPlural": "užrakinsime, užrakinsim",
+					"secondPlural": "užrakinsite, užrakinsit",
+					"thirdPlural": "užrakins"
+				},
+				"conditional": {
+					"firstSingular": "užrakinčiau",
+					"secondSingular": "užrakintum, užrakintumei",
+					"thirdSingular": "užrakintų",
+					"firstPlural": "užrakintumėme, užrakintumėm, užrakintume",
+					"secondPlural": "užrakintumėte, užrakintumėt",
+					"thirdPlural": "užrakintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užrakink, užrakinki",
+					"secondPlural": "užrakinkite, užrakinkit",
+					"firstPlural": "užrakinkime, užrakinkim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "stovyklà",
 	"plain": "stovykla",
+	"stressedForms": [
+		"stovyklà"
+	],
+	"plainForms": [
+		"stovykla",
+		"stovyklos",
+		"stovyklų",
+		"stovyklai",
+		"stovykloms",
+		"stovyklą",
+		"stovyklas",
+		"stovyklomis",
+		"stovykloje",
+		"stovyklose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "stovỹklomis",
 					"locative": "stovỹklose",
 					"vocative": "stovỹklos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "stovykla",
+					"genitive": "stovyklos",
+					"dative": "stovyklai",
+					"accusative": "stovyklą",
+					"instrumental": "stovykla",
+					"locative": "stovykloje",
+					"vocative": "stovykla"
+				},
+				"plural": {
+					"nominative": "stovyklos",
+					"genitive": "stovyklų",
+					"dative": "stovykloms",
+					"accusative": "stovyklas",
+					"instrumental": "stovyklomis",
+					"locative": "stovyklose",
+					"vocative": "stovyklos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dir̃bti",
 	"plain": "dirbti",
+	"stressedForms": [
+		"dir̃bti"
+	],
+	"plainForms": [
+		"dirbti",
+		"dirbu",
+		"dirbau",
+		"dirbdavau",
+		"dirbsiu",
+		"dirbčiau",
+		"dirbi",
+		"dirbai",
+		"dirbdavai",
+		"dirbsi",
+		"dirbtum",
+		"dirbtumei",
+		"dirba",
+		"dirbo",
+		"dirbdavo",
+		"dirbs",
+		"dirbtų",
+		"dirbame",
+		"dirbam",
+		"dirbome",
+		"dirbom",
+		"dirbdavome",
+		"dirbdavom",
+		"dirbsime",
+		"dirbsim",
+		"dirbtumėme",
+		"dirbtumėm",
+		"dirbtume",
+		"dirbate",
+		"dirbat",
+		"dirbote",
+		"dirbot",
+		"dirbdavote",
+		"dirbdavot",
+		"dirbsite",
+		"dirbsit",
+		"dirbtumėte",
+		"dirbtumėt",
+		"dirbk",
+		"dirbki",
+		"dirbkime",
+		"dirbkim",
+		"dirbkite",
+		"dirbkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dir̃bk, dir̃bki",
 					"secondPlural": "dir̃bkite, dir̃bkit",
 					"firstPlural": "dir̃bkime, dir̃bkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dirbu",
+					"secondSingular": "dirbi",
+					"thirdSingular": "dirba",
+					"firstPlural": "dirbame, dirbam",
+					"secondPlural": "dirbate, dirbat",
+					"thirdPlural": "dirba"
+				},
+				"past": {
+					"firstSingular": "dirbau",
+					"secondSingular": "dirbai",
+					"thirdSingular": "dirbo",
+					"firstPlural": "dirbome, dirbom",
+					"secondPlural": "dirbote, dirbot",
+					"thirdPlural": "dirbo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dirbdavau",
+					"secondSingular": "dirbdavai",
+					"thirdSingular": "dirbdavo",
+					"firstPlural": "dirbdavome, dirbdavom",
+					"secondPlural": "dirbdavote, dirbdavot",
+					"thirdPlural": "dirbdavo"
+				},
+				"future": {
+					"firstSingular": "dirbsiu",
+					"secondSingular": "dirbsi",
+					"thirdSingular": "dirbs",
+					"firstPlural": "dirbsime, dirbsim",
+					"secondPlural": "dirbsite, dirbsit",
+					"thirdPlural": "dirbs"
+				},
+				"conditional": {
+					"firstSingular": "dirbčiau",
+					"secondSingular": "dirbtum, dirbtumei",
+					"thirdSingular": "dirbtų",
+					"firstPlural": "dirbtumėme, dirbtumėm, dirbtume",
+					"secondPlural": "dirbtumėte, dirbtumėt",
+					"thirdPlural": "dirbtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dirbk, dirbki",
+					"secondPlural": "dirbkite, dirbkit",
+					"firstPlural": "dirbkime, dirbkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tebepažìnti",
 	"plain": "tebepažinti",
+	"stressedForms": [
+		"tebepažìnti"
+	],
+	"plainForms": [
+		"tebepažinti",
+		"tebepažįstu",
+		"tebepažinau",
+		"tebepažindavau",
+		"tebepažinsiu",
+		"tebepažinčiau",
+		"tebepažįsti",
+		"tebepažinai",
+		"tebepažindavai",
+		"tebepažinsi",
+		"tebepažintum",
+		"tebepažintumei",
+		"tebepažįsta",
+		"tebepažino",
+		"tebepažindavo",
+		"tebepažins",
+		"tebepažintų",
+		"tebepažįstame",
+		"tebepažįstam",
+		"tebepažinome",
+		"tebepažinom",
+		"tebepažindavome",
+		"tebepažindavom",
+		"tebepažinsime",
+		"tebepažinsim",
+		"tebepažintumėme",
+		"tebepažintumėm",
+		"tebepažintume",
+		"tebepažįstate",
+		"tebepažįstat",
+		"tebepažinote",
+		"tebepažinot",
+		"tebepažindavote",
+		"tebepažindavot",
+		"tebepažinsite",
+		"tebepažinsit",
+		"tebepažintumėte",
+		"tebepažintumėt",
+		"tebepažink",
+		"tebepažinki",
+		"tebepažinkime",
+		"tebepažinkim",
+		"tebepažinkite",
+		"tebepažinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tebepažìnk, tebepažìnki",
 					"secondPlural": "tebepažìnkite, tebepažìnkit",
 					"firstPlural": "tebepažìnkime, tebepažìnkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tebepažįstu",
+					"secondSingular": "tebepažįsti",
+					"thirdSingular": "tebepažįsta",
+					"firstPlural": "tebepažįstame, tebepažįstam",
+					"secondPlural": "tebepažįstate, tebepažįstat",
+					"thirdPlural": "tebepažįsta"
+				},
+				"past": {
+					"firstSingular": "tebepažinau",
+					"secondSingular": "tebepažinai",
+					"thirdSingular": "tebepažino",
+					"firstPlural": "tebepažinome, tebepažinom",
+					"secondPlural": "tebepažinote, tebepažinot",
+					"thirdPlural": "tebepažino"
+				},
+				"pastFrequent": {
+					"firstSingular": "tebepažindavau",
+					"secondSingular": "tebepažindavai",
+					"thirdSingular": "tebepažindavo",
+					"firstPlural": "tebepažindavome, tebepažindavom",
+					"secondPlural": "tebepažindavote, tebepažindavot",
+					"thirdPlural": "tebepažindavo"
+				},
+				"future": {
+					"firstSingular": "tebepažinsiu",
+					"secondSingular": "tebepažinsi",
+					"thirdSingular": "tebepažins",
+					"firstPlural": "tebepažinsime, tebepažinsim",
+					"secondPlural": "tebepažinsite, tebepažinsit",
+					"thirdPlural": "tebepažins"
+				},
+				"conditional": {
+					"firstSingular": "tebepažinčiau",
+					"secondSingular": "tebepažintum, tebepažintumei",
+					"thirdSingular": "tebepažintų",
+					"firstPlural": "tebepažintumėme, tebepažintumėm, tebepažintume",
+					"secondPlural": "tebepažintumėte, tebepažintumėt",
+					"thirdPlural": "tebepažintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tebepažink, tebepažinki",
+					"secondPlural": "tebepažinkite, tebepažinkit",
+					"firstPlural": "tebepažinkime, tebepažinkim"
 				}
 			}
 		}

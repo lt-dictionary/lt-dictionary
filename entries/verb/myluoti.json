@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mylúoti",
 	"plain": "myluoti",
+	"stressedForms": [
+		"mylúoti"
+	],
+	"plainForms": [
+		"myluoti",
+		"myluoju",
+		"mylavau",
+		"myluodavau",
+		"myluosiu",
+		"myluočiau",
+		"myluoji",
+		"mylavai",
+		"myluodavai",
+		"myluosi",
+		"myluotum",
+		"myluotumei",
+		"myluoja",
+		"mylavo",
+		"myluodavo",
+		"myluos",
+		"myluotų",
+		"myluojame",
+		"myluojam",
+		"mylavome",
+		"mylavom",
+		"myluodavome",
+		"myluodavom",
+		"myluosime",
+		"myluosim",
+		"myluotumėme",
+		"myluotumėm",
+		"myluotume",
+		"myluojate",
+		"myluojat",
+		"mylavote",
+		"mylavot",
+		"myluodavote",
+		"myluodavot",
+		"myluosite",
+		"myluosit",
+		"myluotumėte",
+		"myluotumėt",
+		"myluok",
+		"myluoki",
+		"myluokime",
+		"myluokim",
+		"myluokite",
+		"myluokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mylúok, mylúoki",
 					"secondPlural": "mylúokite, mylúokit",
 					"firstPlural": "mylúokime, mylúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "myluoju",
+					"secondSingular": "myluoji",
+					"thirdSingular": "myluoja",
+					"firstPlural": "myluojame, myluojam",
+					"secondPlural": "myluojate, myluojat",
+					"thirdPlural": "myluoja"
+				},
+				"past": {
+					"firstSingular": "mylavau",
+					"secondSingular": "mylavai",
+					"thirdSingular": "mylavo",
+					"firstPlural": "mylavome, mylavom",
+					"secondPlural": "mylavote, mylavot",
+					"thirdPlural": "mylavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "myluodavau",
+					"secondSingular": "myluodavai",
+					"thirdSingular": "myluodavo",
+					"firstPlural": "myluodavome, myluodavom",
+					"secondPlural": "myluodavote, myluodavot",
+					"thirdPlural": "myluodavo"
+				},
+				"future": {
+					"firstSingular": "myluosiu",
+					"secondSingular": "myluosi",
+					"thirdSingular": "myluos",
+					"firstPlural": "myluosime, myluosim",
+					"secondPlural": "myluosite, myluosit",
+					"thirdPlural": "myluos"
+				},
+				"conditional": {
+					"firstSingular": "myluočiau",
+					"secondSingular": "myluotum, myluotumei",
+					"thirdSingular": "myluotų",
+					"firstPlural": "myluotumėme, myluotumėm, myluotume",
+					"secondPlural": "myluotumėte, myluotumėt",
+					"thirdPlural": "myluotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "myluok, myluoki",
+					"secondPlural": "myluokite, myluokit",
+					"firstPlural": "myluokime, myluokim"
 				}
 			}
 		}

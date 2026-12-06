@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "privalė́ti",
 	"plain": "privalėti",
+	"stressedForms": [
+		"privalė́ti"
+	],
+	"plainForms": [
+		"privalėti",
+		"privalau",
+		"privalėjau",
+		"privalėdavau",
+		"privalėsiu",
+		"privalėčiau",
+		"privalai",
+		"privalėjai",
+		"privalėdavai",
+		"privalėsi",
+		"privalėtum",
+		"privalėtumei",
+		"privalo",
+		"privalėjo",
+		"privalėdavo",
+		"privalės",
+		"privalėtų",
+		"privalome",
+		"privalom",
+		"privalėjome",
+		"privalėjom",
+		"privalėdavome",
+		"privalėdavom",
+		"privalėsime",
+		"privalėsim",
+		"privalėtumėme",
+		"privalėtumėm",
+		"privalėtume",
+		"privalote",
+		"privalot",
+		"privalėjote",
+		"privalėjot",
+		"privalėdavote",
+		"privalėdavot",
+		"privalėsite",
+		"privalėsit",
+		"privalėtumėte",
+		"privalėtumėt",
+		"privalėk",
+		"privalėki",
+		"privalėkime",
+		"privalėkim",
+		"privalėkite",
+		"privalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "privalė́k, privalė́ki",
 					"secondPlural": "privalė́kite, privalė́kit",
 					"firstPlural": "privalė́kime, privalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "privalau",
+					"secondSingular": "privalai",
+					"thirdSingular": "privalo",
+					"firstPlural": "privalome, privalom",
+					"secondPlural": "privalote, privalot",
+					"thirdPlural": "privalo"
+				},
+				"past": {
+					"firstSingular": "privalėjau",
+					"secondSingular": "privalėjai",
+					"thirdSingular": "privalėjo",
+					"firstPlural": "privalėjome, privalėjom",
+					"secondPlural": "privalėjote, privalėjot",
+					"thirdPlural": "privalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "privalėdavau",
+					"secondSingular": "privalėdavai",
+					"thirdSingular": "privalėdavo",
+					"firstPlural": "privalėdavome, privalėdavom",
+					"secondPlural": "privalėdavote, privalėdavot",
+					"thirdPlural": "privalėdavo"
+				},
+				"future": {
+					"firstSingular": "privalėsiu",
+					"secondSingular": "privalėsi",
+					"thirdSingular": "privalės",
+					"firstPlural": "privalėsime, privalėsim",
+					"secondPlural": "privalėsite, privalėsit",
+					"thirdPlural": "privalės"
+				},
+				"conditional": {
+					"firstSingular": "privalėčiau",
+					"secondSingular": "privalėtum, privalėtumei",
+					"thirdSingular": "privalėtų",
+					"firstPlural": "privalėtumėme, privalėtumėm, privalėtume",
+					"secondPlural": "privalėtumėte, privalėtumėt",
+					"thirdPlural": "privalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "privalėk, privalėki",
+					"secondPlural": "privalėkite, privalėkit",
+					"firstPlural": "privalėkime, privalėkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "laižýti",
 	"plain": "laižyti",
+	"stressedForms": [
+		"laižýti"
+	],
+	"plainForms": [
+		"laižyti",
+		"laižau",
+		"laižiau",
+		"laižydavau",
+		"laižysiu",
+		"laižyčiau",
+		"laižai",
+		"laižei",
+		"laižydavai",
+		"laižysi",
+		"laižytum",
+		"laižytumei",
+		"laižo",
+		"laižė",
+		"laižydavo",
+		"laižys",
+		"laižytų",
+		"laižome",
+		"laižom",
+		"laižėme",
+		"laižėm",
+		"laižydavome",
+		"laižydavom",
+		"laižysime",
+		"laižysim",
+		"laižytumėme",
+		"laižytumėm",
+		"laižytume",
+		"laižote",
+		"laižot",
+		"laižėte",
+		"laižėt",
+		"laižydavote",
+		"laižydavot",
+		"laižysite",
+		"laižysit",
+		"laižytumėte",
+		"laižytumėt",
+		"laižyk",
+		"laižyki",
+		"laižykime",
+		"laižykim",
+		"laižykite",
+		"laižykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "laižýk, laižýki",
 					"secondPlural": "laižýkite, laižýkit",
 					"firstPlural": "laižýkime, laižýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laižau",
+					"secondSingular": "laižai",
+					"thirdSingular": "laižo",
+					"firstPlural": "laižome, laižom",
+					"secondPlural": "laižote, laižot",
+					"thirdPlural": "laižo"
+				},
+				"past": {
+					"firstSingular": "laižiau",
+					"secondSingular": "laižei",
+					"thirdSingular": "laižė",
+					"firstPlural": "laižėme, laižėm",
+					"secondPlural": "laižėte, laižėt",
+					"thirdPlural": "laižė"
+				},
+				"pastFrequent": {
+					"firstSingular": "laižydavau",
+					"secondSingular": "laižydavai",
+					"thirdSingular": "laižydavo",
+					"firstPlural": "laižydavome, laižydavom",
+					"secondPlural": "laižydavote, laižydavot",
+					"thirdPlural": "laižydavo"
+				},
+				"future": {
+					"firstSingular": "laižysiu",
+					"secondSingular": "laižysi",
+					"thirdSingular": "laižys",
+					"firstPlural": "laižysime, laižysim",
+					"secondPlural": "laižysite, laižysit",
+					"thirdPlural": "laižys"
+				},
+				"conditional": {
+					"firstSingular": "laižyčiau",
+					"secondSingular": "laižytum, laižytumei",
+					"thirdSingular": "laižytų",
+					"firstPlural": "laižytumėme, laižytumėm, laižytume",
+					"secondPlural": "laižytumėte, laižytumėt",
+					"thirdPlural": "laižytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laižyk, laižyki",
+					"secondPlural": "laižykite, laižykit",
+					"firstPlural": "laižykime, laižykim"
 				}
 			}
 		}

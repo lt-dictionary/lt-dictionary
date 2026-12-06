@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gérvinas",
 	"plain": "gervinas",
+	"stressedForms": [
+		"gérvinas"
+	],
+	"plainForms": [
+		"gervinas",
+		"gervinai",
+		"gervino",
+		"gervinų",
+		"gervinui",
+		"gervinams",
+		"gerviną",
+		"gervinus",
+		"gervinu",
+		"gervinais",
+		"gervine",
+		"gervinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gérvinais",
 					"locative": "gérvinuose",
 					"vocative": "gérvinai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gervinas",
+					"genitive": "gervino",
+					"dative": "gervinui",
+					"accusative": "gerviną",
+					"instrumental": "gervinu",
+					"locative": "gervine",
+					"vocative": "gervine"
+				},
+				"plural": {
+					"nominative": "gervinai",
+					"genitive": "gervinų",
+					"dative": "gervinams",
+					"accusative": "gervinus",
+					"instrumental": "gervinais",
+					"locative": "gervinuose",
+					"vocative": "gervinai"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "patéikti",
 	"plain": "pateikti",
+	"stressedForms": [
+		"patéikti"
+	],
+	"plainForms": [
+		"pateikti",
+		"pateikiu",
+		"pateikiau",
+		"pateikdavau",
+		"pateiksiu",
+		"pateikčiau",
+		"pateiki",
+		"pateikei",
+		"pateikdavai",
+		"pateiksi",
+		"pateiktum",
+		"pateiktumei",
+		"pateikia",
+		"pateikė",
+		"pateikdavo",
+		"pateiks",
+		"pateiktų",
+		"pateikiame",
+		"pateikiam",
+		"pateikėme",
+		"pateikėm",
+		"pateikdavome",
+		"pateikdavom",
+		"pateiksime",
+		"pateiksim",
+		"pateiktumėme",
+		"pateiktumėm",
+		"pateiktume",
+		"pateikiate",
+		"pateikiat",
+		"pateikėte",
+		"pateikėt",
+		"pateikdavote",
+		"pateikdavot",
+		"pateiksite",
+		"pateiksit",
+		"pateiktumėte",
+		"pateiktumėt",
+		"pateik",
+		"pateikime",
+		"pateikim",
+		"pateikite",
+		"pateikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "patéik, patéiki",
 					"secondPlural": "patéikite, patéikit",
 					"firstPlural": "patéikime, patéikim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pateikiu",
+					"secondSingular": "pateiki",
+					"thirdSingular": "pateikia",
+					"firstPlural": "pateikiame, pateikiam",
+					"secondPlural": "pateikiate, pateikiat",
+					"thirdPlural": "pateikia"
+				},
+				"past": {
+					"firstSingular": "pateikiau",
+					"secondSingular": "pateikei",
+					"thirdSingular": "pateikė",
+					"firstPlural": "pateikėme, pateikėm",
+					"secondPlural": "pateikėte, pateikėt",
+					"thirdPlural": "pateikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pateikdavau",
+					"secondSingular": "pateikdavai",
+					"thirdSingular": "pateikdavo",
+					"firstPlural": "pateikdavome, pateikdavom",
+					"secondPlural": "pateikdavote, pateikdavot",
+					"thirdPlural": "pateikdavo"
+				},
+				"future": {
+					"firstSingular": "pateiksiu",
+					"secondSingular": "pateiksi",
+					"thirdSingular": "pateiks",
+					"firstPlural": "pateiksime, pateiksim",
+					"secondPlural": "pateiksite, pateiksit",
+					"thirdPlural": "pateiks"
+				},
+				"conditional": {
+					"firstSingular": "pateikčiau",
+					"secondSingular": "pateiktum, pateiktumei",
+					"thirdSingular": "pateiktų",
+					"firstPlural": "pateiktumėme, pateiktumėm, pateiktume",
+					"secondPlural": "pateiktumėte, pateiktumėt",
+					"thirdPlural": "pateiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pateik, pateiki",
+					"secondPlural": "pateikite, pateikit",
+					"firstPlural": "pateikime, pateikim"
 				}
 			}
 		}

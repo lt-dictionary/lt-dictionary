@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ánka",
 	"plain": "anka",
+	"stressedForms": [
+		"ánka"
+	],
+	"plainForms": [
+		"anka",
+		"ankos",
+		"ankų",
+		"ankai",
+		"ankoms",
+		"anką",
+		"ankas",
+		"ankomis",
+		"ankoje",
+		"ankose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ánkomis",
 					"locative": "ánkose",
 					"vocative": "ánkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "anka",
+					"genitive": "ankos",
+					"dative": "ankai",
+					"accusative": "anką",
+					"instrumental": "anka",
+					"locative": "ankoje",
+					"vocative": "anka"
+				},
+				"plural": {
+					"nominative": "ankos",
+					"genitive": "ankų",
+					"dative": "ankoms",
+					"accusative": "ankas",
+					"instrumental": "ankomis",
+					"locative": "ankose",
+					"vocative": "ankos"
 				}
 			}
 		}

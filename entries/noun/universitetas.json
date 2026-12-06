@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "universitètas",
 	"plain": "universitetas",
+	"stressedForms": [
+		"universitètas"
+	],
+	"plainForms": [
+		"universitetas",
+		"universitetai",
+		"universiteto",
+		"universitetų",
+		"universitetui",
+		"universitetams",
+		"universitetą",
+		"universitetus",
+		"universitetu",
+		"universitetais",
+		"universitete",
+		"universitetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "universitètais",
 					"locative": "universitètuose",
 					"vocative": "universitètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "universitetas",
+					"genitive": "universiteto",
+					"dative": "universitetui",
+					"accusative": "universitetą",
+					"instrumental": "universitetu",
+					"locative": "universitete",
+					"vocative": "universitete"
+				},
+				"plural": {
+					"nominative": "universitetai",
+					"genitive": "universitetų",
+					"dative": "universitetams",
+					"accusative": "universitetus",
+					"instrumental": "universitetais",
+					"locative": "universitetuose",
+					"vocative": "universitetai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rangýti",
 	"plain": "rangyti",
+	"stressedForms": [
+		"rangýti"
+	],
+	"plainForms": [
+		"rangyti",
+		"rangau",
+		"rangiau",
+		"rangydavau",
+		"rangysiu",
+		"rangyčiau",
+		"rangai",
+		"rangei",
+		"rangydavai",
+		"rangysi",
+		"rangytum",
+		"rangytumei",
+		"rango",
+		"rangė",
+		"rangydavo",
+		"rangys",
+		"rangytų",
+		"rangome",
+		"rangom",
+		"rangėme",
+		"rangėm",
+		"rangydavome",
+		"rangydavom",
+		"rangysime",
+		"rangysim",
+		"rangytumėme",
+		"rangytumėm",
+		"rangytume",
+		"rangote",
+		"rangot",
+		"rangėte",
+		"rangėt",
+		"rangydavote",
+		"rangydavot",
+		"rangysite",
+		"rangysit",
+		"rangytumėte",
+		"rangytumėt",
+		"rangyk",
+		"rangyki",
+		"rangykime",
+		"rangykim",
+		"rangykite",
+		"rangykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rangýk, rangýki",
 					"secondPlural": "rangýkite, rangýkit",
 					"firstPlural": "rangýkime, rangýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rangau",
+					"secondSingular": "rangai",
+					"thirdSingular": "rango",
+					"firstPlural": "rangome, rangom",
+					"secondPlural": "rangote, rangot",
+					"thirdPlural": "rango"
+				},
+				"past": {
+					"firstSingular": "rangiau",
+					"secondSingular": "rangei",
+					"thirdSingular": "rangė",
+					"firstPlural": "rangėme, rangėm",
+					"secondPlural": "rangėte, rangėt",
+					"thirdPlural": "rangė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rangydavau",
+					"secondSingular": "rangydavai",
+					"thirdSingular": "rangydavo",
+					"firstPlural": "rangydavome, rangydavom",
+					"secondPlural": "rangydavote, rangydavot",
+					"thirdPlural": "rangydavo"
+				},
+				"future": {
+					"firstSingular": "rangysiu",
+					"secondSingular": "rangysi",
+					"thirdSingular": "rangys",
+					"firstPlural": "rangysime, rangysim",
+					"secondPlural": "rangysite, rangysit",
+					"thirdPlural": "rangys"
+				},
+				"conditional": {
+					"firstSingular": "rangyčiau",
+					"secondSingular": "rangytum, rangytumei",
+					"thirdSingular": "rangytų",
+					"firstPlural": "rangytumėme, rangytumėm, rangytume",
+					"secondPlural": "rangytumėte, rangytumėt",
+					"thirdPlural": "rangytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rangyk, rangyki",
+					"secondPlural": "rangykite, rangykit",
+					"firstPlural": "rangykime, rangykim"
 				}
 			}
 		}

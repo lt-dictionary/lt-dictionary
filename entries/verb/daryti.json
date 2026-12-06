@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "darýti",
 	"plain": "daryti",
+	"stressedForms": [
+		"darýti"
+	],
+	"plainForms": [
+		"daryti",
+		"darau",
+		"dariau",
+		"darydavau",
+		"darysiu",
+		"daryčiau",
+		"darai",
+		"darei",
+		"darydavai",
+		"darysi",
+		"darytum",
+		"darytumei",
+		"daro",
+		"darė",
+		"darydavo",
+		"darys",
+		"darytų",
+		"darome",
+		"darom",
+		"darėme",
+		"darėm",
+		"darydavome",
+		"darydavom",
+		"darysime",
+		"darysim",
+		"darytumėme",
+		"darytumėm",
+		"darytume",
+		"darote",
+		"darot",
+		"darėte",
+		"darėt",
+		"darydavote",
+		"darydavot",
+		"darysite",
+		"darysit",
+		"darytumėte",
+		"darytumėt",
+		"daryk",
+		"daryki",
+		"darykime",
+		"darykim",
+		"darykite",
+		"darykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "darýk, darýki",
 					"secondPlural": "darýkite, darýkit",
 					"firstPlural": "darýkime, darýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "darau",
+					"secondSingular": "darai",
+					"thirdSingular": "daro",
+					"firstPlural": "darome, darom",
+					"secondPlural": "darote, darot",
+					"thirdPlural": "daro"
+				},
+				"past": {
+					"firstSingular": "dariau",
+					"secondSingular": "darei",
+					"thirdSingular": "darė",
+					"firstPlural": "darėme, darėm",
+					"secondPlural": "darėte, darėt",
+					"thirdPlural": "darė"
+				},
+				"pastFrequent": {
+					"firstSingular": "darydavau",
+					"secondSingular": "darydavai",
+					"thirdSingular": "darydavo",
+					"firstPlural": "darydavome, darydavom",
+					"secondPlural": "darydavote, darydavot",
+					"thirdPlural": "darydavo"
+				},
+				"future": {
+					"firstSingular": "darysiu",
+					"secondSingular": "darysi",
+					"thirdSingular": "darys",
+					"firstPlural": "darysime, darysim",
+					"secondPlural": "darysite, darysit",
+					"thirdPlural": "darys"
+				},
+				"conditional": {
+					"firstSingular": "daryčiau",
+					"secondSingular": "darytum, darytumei",
+					"thirdSingular": "darytų",
+					"firstPlural": "darytumėme, darytumėm, darytume",
+					"secondPlural": "darytumėte, darytumėt",
+					"thirdPlural": "darytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "daryk, daryki",
+					"secondPlural": "darykite, darykit",
+					"firstPlural": "darykime, darykim"
 				}
 			}
 		}

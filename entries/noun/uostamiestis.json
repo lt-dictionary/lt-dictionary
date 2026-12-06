@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "úostamiestis",
 	"plain": "uostamiestis",
+	"stressedForms": [
+		"úostamiestis"
+	],
+	"plainForms": [
+		"uostamiestis",
+		"uostamiesčiai",
+		"uostamiesčio",
+		"uostamiesčių",
+		"uostamiesčiui",
+		"uostamiesčiams",
+		"uostamiestį",
+		"uostamiesčius",
+		"uostamiesčiu",
+		"uostamiesčiais",
+		"uostamiestyje",
+		"uostamiesčiuose",
+		"uostamiesti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "úostamiesčiais",
 					"locative": "úostamiesčiuose",
 					"vocative": "úostamiesčiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "uostamiestis",
+					"genitive": "uostamiesčio",
+					"dative": "uostamiesčiui",
+					"accusative": "uostamiestį",
+					"instrumental": "uostamiesčiu",
+					"locative": "uostamiestyje",
+					"vocative": "uostamiesti"
+				},
+				"plural": {
+					"nominative": "uostamiesčiai",
+					"genitive": "uostamiesčių",
+					"dative": "uostamiesčiams",
+					"accusative": "uostamiesčius",
+					"instrumental": "uostamiesčiais",
+					"locative": "uostamiesčiuose",
+					"vocative": "uostamiesčiai"
 				}
 			}
 		}

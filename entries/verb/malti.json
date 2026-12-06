@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "mal̃ti",
 	"plain": "malti",
+	"stressedForms": [
+		"mal̃ti"
+	],
+	"plainForms": [
+		"malti",
+		"malu",
+		"maliau",
+		"maldavau",
+		"malsiu",
+		"malčiau",
+		"mali",
+		"malei",
+		"maldavai",
+		"malsi",
+		"maltum",
+		"maltumei",
+		"mala",
+		"malė",
+		"maldavo",
+		"mals",
+		"maltų",
+		"malame",
+		"malam",
+		"malėme",
+		"malėm",
+		"maldavome",
+		"maldavom",
+		"malsime",
+		"malsim",
+		"maltumėme",
+		"maltumėm",
+		"maltume",
+		"malate",
+		"malat",
+		"malėte",
+		"malėt",
+		"maldavote",
+		"maldavot",
+		"malsite",
+		"malsit",
+		"maltumėte",
+		"maltumėt",
+		"malk",
+		"malki",
+		"malkime",
+		"malkim",
+		"malkite",
+		"malkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "mal̃k, mal̃ki",
 					"secondPlural": "mal̃kite, mal̃kit",
 					"firstPlural": "mal̃kime, mal̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "malu",
+					"secondSingular": "mali",
+					"thirdSingular": "mala",
+					"firstPlural": "malame, malam",
+					"secondPlural": "malate, malat",
+					"thirdPlural": "mala"
+				},
+				"past": {
+					"firstSingular": "maliau",
+					"secondSingular": "malei",
+					"thirdSingular": "malė",
+					"firstPlural": "malėme, malėm",
+					"secondPlural": "malėte, malėt",
+					"thirdPlural": "malė"
+				},
+				"pastFrequent": {
+					"firstSingular": "maldavau",
+					"secondSingular": "maldavai",
+					"thirdSingular": "maldavo",
+					"firstPlural": "maldavome, maldavom",
+					"secondPlural": "maldavote, maldavot",
+					"thirdPlural": "maldavo"
+				},
+				"future": {
+					"firstSingular": "malsiu",
+					"secondSingular": "malsi",
+					"thirdSingular": "mals",
+					"firstPlural": "malsime, malsim",
+					"secondPlural": "malsite, malsit",
+					"thirdPlural": "mals"
+				},
+				"conditional": {
+					"firstSingular": "malčiau",
+					"secondSingular": "maltum, maltumei",
+					"thirdSingular": "maltų",
+					"firstPlural": "maltumėme, maltumėm, maltume",
+					"secondPlural": "maltumėte, maltumėt",
+					"thirdPlural": "maltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "malk, malki",
+					"secondPlural": "malkite, malkit",
+					"firstPlural": "malkime, malkim"
 				}
 			}
 		}

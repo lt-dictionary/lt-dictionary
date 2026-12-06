@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pereĩti",
 	"plain": "pereiti",
+	"stressedForms": [
+		"pereĩti"
+	],
+	"plainForms": [
+		"pereiti",
+		"pereinu",
+		"perėjau",
+		"pereidavau",
+		"pereisiu",
+		"pereičiau",
+		"pereini",
+		"perėjai",
+		"pereidavai",
+		"pereisi",
+		"pereitum",
+		"pereitumei",
+		"pereina",
+		"perėjo",
+		"pereidavo",
+		"pereis",
+		"pereitų",
+		"pereiname",
+		"pereinam",
+		"perėjome",
+		"perėjom",
+		"pereidavome",
+		"pereidavom",
+		"pereisime",
+		"pereisim",
+		"pereitumėme",
+		"pereitumėm",
+		"pereitume",
+		"pereinate",
+		"pereinat",
+		"perėjote",
+		"perėjot",
+		"pereidavote",
+		"pereidavot",
+		"pereisite",
+		"pereisit",
+		"pereitumėte",
+		"pereitumėt",
+		"pereik",
+		"pereiki",
+		"pereikime",
+		"pereikim",
+		"pereikite",
+		"pereikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pereĩk, pereĩki",
 					"secondPlural": "pereĩkite, pereĩkit",
 					"firstPlural": "pereĩkime, pereĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pereinu",
+					"secondSingular": "pereini",
+					"thirdSingular": "pereina",
+					"firstPlural": "pereiname, pereinam",
+					"secondPlural": "pereinate, pereinat",
+					"thirdPlural": "pereina"
+				},
+				"past": {
+					"firstSingular": "perėjau",
+					"secondSingular": "perėjai",
+					"thirdSingular": "perėjo",
+					"firstPlural": "perėjome, perėjom",
+					"secondPlural": "perėjote, perėjot",
+					"thirdPlural": "perėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "pereidavau",
+					"secondSingular": "pereidavai",
+					"thirdSingular": "pereidavo",
+					"firstPlural": "pereidavome, pereidavom",
+					"secondPlural": "pereidavote, pereidavot",
+					"thirdPlural": "pereidavo"
+				},
+				"future": {
+					"firstSingular": "pereisiu",
+					"secondSingular": "pereisi",
+					"thirdSingular": "pereis",
+					"firstPlural": "pereisime, pereisim",
+					"secondPlural": "pereisite, pereisit",
+					"thirdPlural": "pereis"
+				},
+				"conditional": {
+					"firstSingular": "pereičiau",
+					"secondSingular": "pereitum, pereitumei",
+					"thirdSingular": "pereitų",
+					"firstPlural": "pereitumėme, pereitumėm, pereitume",
+					"secondPlural": "pereitumėte, pereitumėt",
+					"thirdPlural": "pereitų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pereik, pereiki",
+					"secondPlural": "pereikite, pereikit",
+					"firstPlural": "pereikime, pereikim"
 				}
 			}
 		}

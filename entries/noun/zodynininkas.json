@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žodýnininkas",
 	"plain": "žodynininkas",
+	"stressedForms": [
+		"žodýnininkas"
+	],
+	"plainForms": [
+		"žodynininkas",
+		"žodynininkai",
+		"žodynininko",
+		"žodynininkų",
+		"žodynininkui",
+		"žodynininkams",
+		"žodynininką",
+		"žodynininkus",
+		"žodynininku",
+		"žodynininkais",
+		"žodynininke",
+		"žodynininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žodýnininkais",
 					"locative": "žodýnininkuose",
 					"vocative": "žodýnininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žodynininkas",
+					"genitive": "žodynininko",
+					"dative": "žodynininkui",
+					"accusative": "žodynininką",
+					"instrumental": "žodynininku",
+					"locative": "žodynininke",
+					"vocative": "žodynininke"
+				},
+				"plural": {
+					"nominative": "žodynininkai",
+					"genitive": "žodynininkų",
+					"dative": "žodynininkams",
+					"accusative": "žodynininkus",
+					"instrumental": "žodynininkais",
+					"locative": "žodynininkuose",
+					"vocative": "žodynininkai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "teĩsmas",
 	"plain": "teismas",
+	"stressedForms": [
+		"teĩsmas"
+	],
+	"plainForms": [
+		"teismas",
+		"teismai",
+		"teismo",
+		"teismų",
+		"teismui",
+		"teismams",
+		"teismą",
+		"teismus",
+		"teismu",
+		"teismais",
+		"teisme",
+		"teismuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "teismaĩs",
 					"locative": "teismuosè",
 					"vocative": "teismaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teismas",
+					"genitive": "teismo",
+					"dative": "teismui",
+					"accusative": "teismą",
+					"instrumental": "teismu",
+					"locative": "teisme",
+					"vocative": "teisme"
+				},
+				"plural": {
+					"nominative": "teismai",
+					"genitive": "teismų",
+					"dative": "teismams",
+					"accusative": "teismus",
+					"instrumental": "teismais",
+					"locative": "teismuose",
+					"vocative": "teismai"
 				}
 			}
 		}

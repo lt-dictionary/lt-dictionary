@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nusikaltìmas",
 	"plain": "nusikaltimas",
+	"stressedForms": [
+		"nusikaltìmas"
+	],
+	"plainForms": [
+		"nusikaltimas",
+		"nusikaltimai",
+		"nusikaltimo",
+		"nusikaltimų",
+		"nusikaltimui",
+		"nusikaltimams",
+		"nusikaltimą",
+		"nusikaltimus",
+		"nusikaltimu",
+		"nusikaltimais",
+		"nusikaltime",
+		"nusikaltimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nusikaltìmais",
 					"locative": "nusikaltìmuose",
 					"vocative": "nusikaltìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nusikaltimas",
+					"genitive": "nusikaltimo",
+					"dative": "nusikaltimui",
+					"accusative": "nusikaltimą",
+					"instrumental": "nusikaltimu",
+					"locative": "nusikaltime",
+					"vocative": "nusikaltime"
+				},
+				"plural": {
+					"nominative": "nusikaltimai",
+					"genitive": "nusikaltimų",
+					"dative": "nusikaltimams",
+					"accusative": "nusikaltimus",
+					"instrumental": "nusikaltimais",
+					"locative": "nusikaltimuose",
+					"vocative": "nusikaltimai"
 				}
 			}
 		}

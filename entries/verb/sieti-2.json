@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šíeti",
 	"plain": "šieti",
+	"stressedForms": [
+		"šíeti"
+	],
+	"plainForms": [
+		"šieti",
+		"šieju",
+		"šiejau",
+		"šiedavau",
+		"šiesiu",
+		"šiečiau",
+		"šieji",
+		"šiejai",
+		"šiedavai",
+		"šiesi",
+		"šietum",
+		"šietumei",
+		"šieja",
+		"šiejo",
+		"šiedavo",
+		"šies",
+		"šietų",
+		"šiejame",
+		"šiejam",
+		"šiejome",
+		"šiejom",
+		"šiedavome",
+		"šiedavom",
+		"šiesime",
+		"šiesim",
+		"šietumėme",
+		"šietumėm",
+		"šietume",
+		"šiejate",
+		"šiejat",
+		"šiejote",
+		"šiejot",
+		"šiedavote",
+		"šiedavot",
+		"šiesite",
+		"šiesit",
+		"šietumėte",
+		"šietumėt",
+		"šiek",
+		"šieki",
+		"šiekime",
+		"šiekim",
+		"šiekite",
+		"šiekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šíek, šíeki",
 					"secondPlural": "šíekite, šíekit",
 					"firstPlural": "šíekime, šíekim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šieju",
+					"secondSingular": "šieji",
+					"thirdSingular": "šieja",
+					"firstPlural": "šiejame, šiejam",
+					"secondPlural": "šiejate, šiejat",
+					"thirdPlural": "šieja"
+				},
+				"past": {
+					"firstSingular": "šiejau",
+					"secondSingular": "šiejai",
+					"thirdSingular": "šiejo",
+					"firstPlural": "šiejome, šiejom",
+					"secondPlural": "šiejote, šiejot",
+					"thirdPlural": "šiejo"
+				},
+				"pastFrequent": {
+					"firstSingular": "šiedavau",
+					"secondSingular": "šiedavai",
+					"thirdSingular": "šiedavo",
+					"firstPlural": "šiedavome, šiedavom",
+					"secondPlural": "šiedavote, šiedavot",
+					"thirdPlural": "šiedavo"
+				},
+				"future": {
+					"firstSingular": "šiesiu",
+					"secondSingular": "šiesi",
+					"thirdSingular": "šies",
+					"firstPlural": "šiesime, šiesim",
+					"secondPlural": "šiesite, šiesit",
+					"thirdPlural": "šies"
+				},
+				"conditional": {
+					"firstSingular": "šiečiau",
+					"secondSingular": "šietum, šietumei",
+					"thirdSingular": "šietų",
+					"firstPlural": "šietumėme, šietumėm, šietume",
+					"secondPlural": "šietumėte, šietumėt",
+					"thirdPlural": "šietų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šiek, šieki",
+					"secondPlural": "šiekite, šiekit",
+					"firstPlural": "šiekime, šiekim"
 				}
 			}
 		}

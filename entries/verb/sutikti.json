@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sutìkti",
 	"plain": "sutikti",
+	"stressedForms": [
+		"sutìkti"
+	],
+	"plainForms": [
+		"sutikti",
+		"sutinku",
+		"sutikau",
+		"sutikdavau",
+		"sutiksiu",
+		"sutikčiau",
+		"sutinki",
+		"sutikai",
+		"sutikdavai",
+		"sutiksi",
+		"sutiktum",
+		"sutiktumei",
+		"sutinka",
+		"sutiko",
+		"sutikdavo",
+		"sutiks",
+		"sutiktų",
+		"sutinkame",
+		"sutinkam",
+		"sutikome",
+		"sutikom",
+		"sutikdavome",
+		"sutikdavom",
+		"sutiksime",
+		"sutiksim",
+		"sutiktumėme",
+		"sutiktumėm",
+		"sutiktume",
+		"sutinkate",
+		"sutinkat",
+		"sutikote",
+		"sutikot",
+		"sutikdavote",
+		"sutikdavot",
+		"sutiksite",
+		"sutiksit",
+		"sutiktumėte",
+		"sutiktumėt",
+		"sutik",
+		"sutiki",
+		"sutikime",
+		"sutikim",
+		"sutikite",
+		"sutikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sutìk, sutìki",
 					"secondPlural": "sutìkite, sutìkit",
 					"firstPlural": "sutìkime, sutìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sutinku",
+					"secondSingular": "sutinki",
+					"thirdSingular": "sutinka",
+					"firstPlural": "sutinkame, sutinkam",
+					"secondPlural": "sutinkate, sutinkat",
+					"thirdPlural": "sutinka"
+				},
+				"past": {
+					"firstSingular": "sutikau",
+					"secondSingular": "sutikai",
+					"thirdSingular": "sutiko",
+					"firstPlural": "sutikome, sutikom",
+					"secondPlural": "sutikote, sutikot",
+					"thirdPlural": "sutiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "sutikdavau",
+					"secondSingular": "sutikdavai",
+					"thirdSingular": "sutikdavo",
+					"firstPlural": "sutikdavome, sutikdavom",
+					"secondPlural": "sutikdavote, sutikdavot",
+					"thirdPlural": "sutikdavo"
+				},
+				"future": {
+					"firstSingular": "sutiksiu",
+					"secondSingular": "sutiksi",
+					"thirdSingular": "sutiks",
+					"firstPlural": "sutiksime, sutiksim",
+					"secondPlural": "sutiksite, sutiksit",
+					"thirdPlural": "sutiks"
+				},
+				"conditional": {
+					"firstSingular": "sutikčiau",
+					"secondSingular": "sutiktum, sutiktumei",
+					"thirdSingular": "sutiktų",
+					"firstPlural": "sutiktumėme, sutiktumėm, sutiktume",
+					"secondPlural": "sutiktumėte, sutiktumėt",
+					"thirdPlural": "sutiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sutik, sutiki",
+					"secondPlural": "sutikite, sutikit",
+					"firstPlural": "sutikime, sutikim"
 				}
 			}
 		}

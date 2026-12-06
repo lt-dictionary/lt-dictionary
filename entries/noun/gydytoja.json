@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gýdytoja",
 	"plain": "gydytoja",
+	"stressedForms": [
+		"gýdytoja"
+	],
+	"plainForms": [
+		"gydytoja",
+		"gydytojos",
+		"gydytojų",
+		"gydytojai",
+		"gydytojoms",
+		"gydytoją",
+		"gydytojas",
+		"gydytojomis",
+		"gydytojoje",
+		"gydytojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gýdytojomis",
 					"locative": "gýdytojose",
 					"vocative": "gýdytojos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gydytoja",
+					"genitive": "gydytojos",
+					"dative": "gydytojai",
+					"accusative": "gydytoją",
+					"instrumental": "gydytoja",
+					"locative": "gydytojoje",
+					"vocative": "gydytoja"
+				},
+				"plural": {
+					"nominative": "gydytojos",
+					"genitive": "gydytojų",
+					"dative": "gydytojoms",
+					"accusative": "gydytojas",
+					"instrumental": "gydytojomis",
+					"locative": "gydytojose",
+					"vocative": "gydytojos"
 				}
 			}
 		}

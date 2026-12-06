@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Venerà",
 	"plain": "Venera",
+	"stressedForms": [
+		"Venerà"
+	],
+	"plainForms": [
+		"Venera",
+		"Veneros",
+		"Venerų",
+		"Venerai",
+		"Veneroms",
+		"Venerą",
+		"Veneras",
+		"Veneromis",
+		"Veneroje",
+		"Venerose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Venẽromis",
 					"locative": "Venẽrose",
 					"vocative": "Venẽros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Venera",
+					"genitive": "Veneros",
+					"dative": "Venerai",
+					"accusative": "Venerą",
+					"instrumental": "Venera",
+					"locative": "Veneroje",
+					"vocative": "Venera"
+				},
+				"plural": {
+					"nominative": "Veneros",
+					"genitive": "Venerų",
+					"dative": "Veneroms",
+					"accusative": "Veneras",
+					"instrumental": "Veneromis",
+					"locative": "Venerose",
+					"vocative": "Veneros"
 				}
 			}
 		}

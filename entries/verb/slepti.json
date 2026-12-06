@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "slė̃pti",
 	"plain": "slėpti",
+	"stressedForms": [
+		"slė̃pti"
+	],
+	"plainForms": [
+		"slėpti",
+		"slepiu",
+		"slėpiau",
+		"slėpdavau",
+		"slėpsiu",
+		"slėpčiau",
+		"slepi",
+		"slėpei",
+		"slėpdavai",
+		"slėpsi",
+		"slėptum",
+		"slėptumei",
+		"slepia",
+		"slėpė",
+		"slėpdavo",
+		"slėps",
+		"slėptų",
+		"slepiame",
+		"slepiam",
+		"slėpėme",
+		"slėpėm",
+		"slėpdavome",
+		"slėpdavom",
+		"slėpsime",
+		"slėpsim",
+		"slėptumėme",
+		"slėptumėm",
+		"slėptume",
+		"slepiate",
+		"slepiat",
+		"slėpėte",
+		"slėpėt",
+		"slėpdavote",
+		"slėpdavot",
+		"slėpsite",
+		"slėpsit",
+		"slėptumėte",
+		"slėptumėt",
+		"slėpk",
+		"slėpki",
+		"slėpkime",
+		"slėpkim",
+		"slėpkite",
+		"slėpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "slė̃pk, slė̃pki",
 					"secondPlural": "slė̃pkite, slė̃pkit",
 					"firstPlural": "slė̃pkime, slė̃pkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "slepiu",
+					"secondSingular": "slepi",
+					"thirdSingular": "slepia",
+					"firstPlural": "slepiame, slepiam",
+					"secondPlural": "slepiate, slepiat",
+					"thirdPlural": "slepia"
+				},
+				"past": {
+					"firstSingular": "slėpiau",
+					"secondSingular": "slėpei",
+					"thirdSingular": "slėpė",
+					"firstPlural": "slėpėme, slėpėm",
+					"secondPlural": "slėpėte, slėpėt",
+					"thirdPlural": "slėpė"
+				},
+				"pastFrequent": {
+					"firstSingular": "slėpdavau",
+					"secondSingular": "slėpdavai",
+					"thirdSingular": "slėpdavo",
+					"firstPlural": "slėpdavome, slėpdavom",
+					"secondPlural": "slėpdavote, slėpdavot",
+					"thirdPlural": "slėpdavo"
+				},
+				"future": {
+					"firstSingular": "slėpsiu",
+					"secondSingular": "slėpsi",
+					"thirdSingular": "slėps",
+					"firstPlural": "slėpsime, slėpsim",
+					"secondPlural": "slėpsite, slėpsit",
+					"thirdPlural": "slėps"
+				},
+				"conditional": {
+					"firstSingular": "slėpčiau",
+					"secondSingular": "slėptum, slėptumei",
+					"thirdSingular": "slėptų",
+					"firstPlural": "slėptumėme, slėptumėm, slėptume",
+					"secondPlural": "slėptumėte, slėptumėt",
+					"thirdPlural": "slėptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "slėpk, slėpki",
+					"secondPlural": "slėpkite, slėpkit",
+					"firstPlural": "slėpkime, slėpkim"
 				}
 			}
 		}

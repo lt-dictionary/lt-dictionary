@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "delegãcija",
 	"plain": "delegacija",
+	"stressedForms": [
+		"delegãcija"
+	],
+	"plainForms": [
+		"delegacija",
+		"delegacijos",
+		"delegacijų",
+		"delegacijai",
+		"delegacijoms",
+		"delegaciją",
+		"delegacijas",
+		"delegacijomis",
+		"delegacijoje",
+		"delegacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "delegãcijomis",
 					"locative": "delegãcijose",
 					"vocative": "delegãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "delegacija",
+					"genitive": "delegacijos",
+					"dative": "delegacijai",
+					"accusative": "delegaciją",
+					"instrumental": "delegacija",
+					"locative": "delegacijoje",
+					"vocative": "delegacija"
+				},
+				"plural": {
+					"nominative": "delegacijos",
+					"genitive": "delegacijų",
+					"dative": "delegacijoms",
+					"accusative": "delegacijas",
+					"instrumental": "delegacijomis",
+					"locative": "delegacijose",
+					"vocative": "delegacijos"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vãsarnamis",
 	"plain": "vasarnamis",
+	"stressedForms": [
+		"vãsarnamis"
+	],
+	"plainForms": [
+		"vasarnamis",
+		"vasarnamiai",
+		"vasarnamio",
+		"vasarnamių",
+		"vasarnamiui",
+		"vasarnamiams",
+		"vasarnamį",
+		"vasarnamius",
+		"vasarnamiu",
+		"vasarnamiais",
+		"vasarnamyje",
+		"vasarnamiuose",
+		"vasarnami"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vãsarnamiais",
 					"locative": "vãsarnamiuose",
 					"vocative": "vãsarnamiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vasarnamis",
+					"genitive": "vasarnamio",
+					"dative": "vasarnamiui",
+					"accusative": "vasarnamį",
+					"instrumental": "vasarnamiu",
+					"locative": "vasarnamyje",
+					"vocative": "vasarnami"
+				},
+				"plural": {
+					"nominative": "vasarnamiai",
+					"genitive": "vasarnamių",
+					"dative": "vasarnamiams",
+					"accusative": "vasarnamius",
+					"instrumental": "vasarnamiais",
+					"locative": "vasarnamiuose",
+					"vocative": "vasarnamiai"
 				}
 			}
 		}

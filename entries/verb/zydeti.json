@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "žydė́ti",
 	"plain": "žydėti",
+	"stressedForms": [
+		"žydė́ti"
+	],
+	"plainForms": [
+		"žydėti",
+		"žydžiu",
+		"žydėjau",
+		"žydėdavau",
+		"žydėsiu",
+		"žydėčiau",
+		"žydi",
+		"žydėjai",
+		"žydėdavai",
+		"žydėsi",
+		"žydėtum",
+		"žydėtumei",
+		"žydėjo",
+		"žydėdavo",
+		"žydės",
+		"žydėtų",
+		"žydime",
+		"žydim",
+		"žydėjome",
+		"žydėjom",
+		"žydėdavome",
+		"žydėdavom",
+		"žydėsime",
+		"žydėsim",
+		"žydėtumėme",
+		"žydėtumėm",
+		"žydėtume",
+		"žydite",
+		"žydit",
+		"žydėjote",
+		"žydėjot",
+		"žydėdavote",
+		"žydėdavot",
+		"žydėsite",
+		"žydėsit",
+		"žydėtumėte",
+		"žydėtumėt",
+		"žydėk",
+		"žydėki",
+		"žydėkime",
+		"žydėkim",
+		"žydėkite",
+		"žydėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "žydė́k, žydė́ki",
 					"secondPlural": "žydė́kite, žydė́kit",
 					"firstPlural": "žydė́kime, žydė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žydžiu",
+					"secondSingular": "žydi",
+					"thirdSingular": "žydi",
+					"firstPlural": "žydime, žydim",
+					"secondPlural": "žydite, žydit",
+					"thirdPlural": "žydi"
+				},
+				"past": {
+					"firstSingular": "žydėjau",
+					"secondSingular": "žydėjai",
+					"thirdSingular": "žydėjo",
+					"firstPlural": "žydėjome, žydėjom",
+					"secondPlural": "žydėjote, žydėjot",
+					"thirdPlural": "žydėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žydėdavau",
+					"secondSingular": "žydėdavai",
+					"thirdSingular": "žydėdavo",
+					"firstPlural": "žydėdavome, žydėdavom",
+					"secondPlural": "žydėdavote, žydėdavot",
+					"thirdPlural": "žydėdavo"
+				},
+				"future": {
+					"firstSingular": "žydėsiu",
+					"secondSingular": "žydėsi",
+					"thirdSingular": "žydės",
+					"firstPlural": "žydėsime, žydėsim",
+					"secondPlural": "žydėsite, žydėsit",
+					"thirdPlural": "žydės"
+				},
+				"conditional": {
+					"firstSingular": "žydėčiau",
+					"secondSingular": "žydėtum, žydėtumei",
+					"thirdSingular": "žydėtų",
+					"firstPlural": "žydėtumėme, žydėtumėm, žydėtume",
+					"secondPlural": "žydėtumėte, žydėtumėt",
+					"thirdPlural": "žydėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žydėk, žydėki",
+					"secondPlural": "žydėkite, žydėkit",
+					"firstPlural": "žydėkime, žydėkim"
 				}
 			}
 		}

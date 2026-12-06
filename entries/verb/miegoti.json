@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "miegóti",
 	"plain": "miegoti",
+	"stressedForms": [
+		"miegóti"
+	],
+	"plainForms": [
+		"miegoti",
+		"miegu",
+		"miegojau",
+		"miegodavau",
+		"miegosiu",
+		"miegočiau",
+		"miegi",
+		"miegojai",
+		"miegodavai",
+		"miegosi",
+		"miegotum",
+		"miegotumei",
+		"miega",
+		"miegojo",
+		"miegodavo",
+		"miegos",
+		"miegotų",
+		"miegame",
+		"miegam",
+		"miegojome",
+		"miegojom",
+		"miegodavome",
+		"miegodavom",
+		"miegosime",
+		"miegosim",
+		"miegotumėme",
+		"miegotumėm",
+		"miegotume",
+		"miegate",
+		"miegat",
+		"miegojote",
+		"miegojot",
+		"miegodavote",
+		"miegodavot",
+		"miegosite",
+		"miegosit",
+		"miegotumėte",
+		"miegotumėt",
+		"miegok",
+		"miegoki",
+		"miegokime",
+		"miegokim",
+		"miegokite",
+		"miegokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "miegók, miegóki",
 					"secondPlural": "miegókite, miegókit",
 					"firstPlural": "miegókime, miegókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "miegu",
+					"secondSingular": "miegi",
+					"thirdSingular": "miega",
+					"firstPlural": "miegame, miegam",
+					"secondPlural": "miegate, miegat",
+					"thirdPlural": "miega"
+				},
+				"past": {
+					"firstSingular": "miegojau",
+					"secondSingular": "miegojai",
+					"thirdSingular": "miegojo",
+					"firstPlural": "miegojome, miegojom",
+					"secondPlural": "miegojote, miegojot",
+					"thirdPlural": "miegojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "miegodavau",
+					"secondSingular": "miegodavai",
+					"thirdSingular": "miegodavo",
+					"firstPlural": "miegodavome, miegodavom",
+					"secondPlural": "miegodavote, miegodavot",
+					"thirdPlural": "miegodavo"
+				},
+				"future": {
+					"firstSingular": "miegosiu",
+					"secondSingular": "miegosi",
+					"thirdSingular": "miegos",
+					"firstPlural": "miegosime, miegosim",
+					"secondPlural": "miegosite, miegosit",
+					"thirdPlural": "miegos"
+				},
+				"conditional": {
+					"firstSingular": "miegočiau",
+					"secondSingular": "miegotum, miegotumei",
+					"thirdSingular": "miegotų",
+					"firstPlural": "miegotumėme, miegotumėm, miegotume",
+					"secondPlural": "miegotumėte, miegotumėt",
+					"thirdPlural": "miegotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "miegok, miegoki",
+					"secondPlural": "miegokite, miegokit",
+					"firstPlural": "miegokime, miegokim"
 				}
 			}
 		}

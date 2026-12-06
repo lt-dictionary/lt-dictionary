@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kariúomenė",
 	"plain": "kariuomenė",
+	"stressedForms": [
+		"kariúomenė"
+	],
+	"plainForms": [
+		"kariuomenė",
+		"kariuomenės",
+		"kariuomenių",
+		"kariuomenei",
+		"kariuomenėms",
+		"kariuomenę",
+		"kariuomenes",
+		"kariuomene",
+		"kariuomenėmis",
+		"kariuomenėje",
+		"kariuomenėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kariúomenėmis",
 					"locative": "kariúomenėse",
 					"vocative": "kariúomenės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kariuomenė",
+					"genitive": "kariuomenės",
+					"dative": "kariuomenei",
+					"accusative": "kariuomenę",
+					"instrumental": "kariuomene",
+					"locative": "kariuomenėje",
+					"vocative": "kariuomene"
+				},
+				"plural": {
+					"nominative": "kariuomenės",
+					"genitive": "kariuomenių",
+					"dative": "kariuomenėms",
+					"accusative": "kariuomenes",
+					"instrumental": "kariuomenėmis",
+					"locative": "kariuomenėse",
+					"vocative": "kariuomenės"
 				}
 			}
 		}

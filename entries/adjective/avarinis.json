@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "avãrinis",
 	"plain": "avarinis",
+	"stressedForms": [
+		"avãrinis"
+	],
+	"plainForms": [
+		"avarinis",
+		"avariniai",
+		"avarinė",
+		"avarinės",
+		"avarinio",
+		"avarinių",
+		"avariniam",
+		"avariniams",
+		"avarinei",
+		"avarinėms",
+		"avarinį",
+		"avarinius",
+		"avarinę",
+		"avarines",
+		"avariniu",
+		"avariniais",
+		"avarine",
+		"avarinėmis",
+		"avariniame",
+		"avariniuose",
+		"avarinėje",
+		"avarinėse",
+		"avarinysis",
+		"avarinieji",
+		"avarinioji",
+		"avariniosios",
+		"avariniojo",
+		"avariniųjų",
+		"avariniajam",
+		"avariniesiems",
+		"avariniajai",
+		"avariniosioms",
+		"avarinįjį",
+		"avariniuosius",
+		"avariniąją",
+		"avariniąsias",
+		"avariniuoju",
+		"avariniaisiais",
+		"avariniąja",
+		"avariniosiomis",
+		"avariniajame",
+		"avariniuosiuose",
+		"avariniojoje",
+		"avariniosiose",
+		"avarinesnis",
+		"avarinesni",
+		"avarinesnė",
+		"avarinesnės",
+		"avarinesnio",
+		"avarinesnių",
+		"avarinesniam",
+		"avarinesniems",
+		"avarinesnei",
+		"avarinesnėms",
+		"avarinesnį",
+		"avarinesnius",
+		"avarinesnę",
+		"avarinesnes",
+		"avarinesniu",
+		"avarinesniais",
+		"avarinesne",
+		"avarinesnėmis",
+		"avarinesniame",
+		"avarinesniuose",
+		"avarinesnėje",
+		"avarinesnėse",
+		"avariniausias",
+		"avariniausi",
+		"avariniausia",
+		"avariniausios",
+		"avariniausio",
+		"avariniausių",
+		"avariniausiam",
+		"avariniausiems",
+		"avariniausiai",
+		"avariniausioms",
+		"avariniausią",
+		"avariniausius",
+		"avariniausiu",
+		"avariniausiais",
+		"avariniausiomis",
+		"avariniausiame",
+		"avariniausiuose",
+		"avariniausioje",
+		"avariniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "avariniáusiomis",
 					"locative": "avariniáusiose",
 					"vocative": "avariniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "avarinis",
+					"genitive": "avarinio",
+					"dative": "avariniam",
+					"accusative": "avarinį",
+					"instrumental": "avariniu",
+					"locative": "avariniame",
+					"vocative": "avarinis"
+				},
+				"masculine.plural": {
+					"nominative": "avariniai",
+					"genitive": "avarinių",
+					"dative": "avariniams",
+					"accusative": "avarinius",
+					"instrumental": "avariniais",
+					"locative": "avariniuose",
+					"vocative": "avariniai"
+				},
+				"feminine.singular": {
+					"nominative": "avarinė",
+					"genitive": "avarinės",
+					"dative": "avarinei",
+					"accusative": "avarinę",
+					"instrumental": "avarine",
+					"locative": "avarinėje",
+					"vocative": "avarinė"
+				},
+				"feminine.plural": {
+					"nominative": "avarinės",
+					"genitive": "avarinių",
+					"dative": "avarinėms",
+					"accusative": "avarines",
+					"instrumental": "avarinėmis",
+					"locative": "avarinėse",
+					"vocative": "avarinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "avarinysis",
+					"genitive": "avariniojo",
+					"dative": "avariniajam",
+					"accusative": "avarinįjį",
+					"instrumental": "avariniuoju",
+					"locative": "avariniajame",
+					"vocative": "avarinysis"
+				},
+				"masculine.plural": {
+					"nominative": "avarinieji",
+					"genitive": "avariniųjų",
+					"dative": "avariniesiems",
+					"accusative": "avariniuosius",
+					"instrumental": "avariniaisiais",
+					"locative": "avariniuosiuose",
+					"vocative": "avarinieji"
+				},
+				"feminine.singular": {
+					"nominative": "avarinioji",
+					"genitive": "avariniosios",
+					"dative": "avariniajai",
+					"accusative": "avariniąją",
+					"instrumental": "avariniąja",
+					"locative": "avariniojoje",
+					"vocative": "avarinioji"
+				},
+				"feminine.plural": {
+					"nominative": "avariniosios",
+					"genitive": "avariniųjų",
+					"dative": "avariniosioms",
+					"accusative": "avariniąsias",
+					"instrumental": "avariniosiomis",
+					"locative": "avariniosiose",
+					"vocative": "avariniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "avarinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "avarinesnis",
+					"genitive": "avarinesnio",
+					"dative": "avarinesniam",
+					"accusative": "avarinesnį",
+					"instrumental": "avarinesniu",
+					"locative": "avarinesniame",
+					"vocative": "avarinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "avarinesni",
+					"genitive": "avarinesnių",
+					"dative": "avarinesniems",
+					"accusative": "avarinesnius",
+					"instrumental": "avarinesniais",
+					"locative": "avarinesniuose",
+					"vocative": "avarinesni"
+				},
+				"feminine.singular": {
+					"nominative": "avarinesnė",
+					"genitive": "avarinesnės",
+					"dative": "avarinesnei",
+					"accusative": "avarinesnę",
+					"instrumental": "avarinesne",
+					"locative": "avarinesnėje",
+					"vocative": "avarinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "avarinesnės",
+					"genitive": "avarinesnių",
+					"dative": "avarinesnėms",
+					"accusative": "avarinesnes",
+					"instrumental": "avarinesnėmis",
+					"locative": "avarinesnėse",
+					"vocative": "avarinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "avariniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "avariniausias",
+					"genitive": "avariniausio",
+					"dative": "avariniausiam",
+					"accusative": "avariniausią",
+					"instrumental": "avariniausiu",
+					"locative": "avariniausiame",
+					"vocative": "avariniausias"
+				},
+				"masculine.plural": {
+					"nominative": "avariniausi",
+					"genitive": "avariniausių",
+					"dative": "avariniausiems",
+					"accusative": "avariniausius",
+					"instrumental": "avariniausiais",
+					"locative": "avariniausiuose",
+					"vocative": "avariniausi"
+				},
+				"feminine.singular": {
+					"nominative": "avariniausia",
+					"genitive": "avariniausios",
+					"dative": "avariniausiai",
+					"accusative": "avariniausią",
+					"instrumental": "avariniausia",
+					"locative": "avariniausioje",
+					"vocative": "avariniausia"
+				},
+				"feminine.plural": {
+					"nominative": "avariniausios",
+					"genitive": "avariniausių",
+					"dative": "avariniausioms",
+					"accusative": "avariniausias",
+					"instrumental": "avariniausiomis",
+					"locative": "avariniausiose",
+					"vocative": "avariniausios"
 				}
 			}
 		}

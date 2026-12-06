@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kal̃tinti",
 	"plain": "kaltinti",
+	"stressedForms": [
+		"kal̃tinti"
+	],
+	"plainForms": [
+		"kaltinti",
+		"kaltinu",
+		"kaltinau",
+		"kaltindavau",
+		"kaltinsiu",
+		"kaltinčiau",
+		"kaltini",
+		"kaltinai",
+		"kaltindavai",
+		"kaltinsi",
+		"kaltintum",
+		"kaltintumei",
+		"kaltina",
+		"kaltino",
+		"kaltindavo",
+		"kaltins",
+		"kaltintų",
+		"kaltiname",
+		"kaltinam",
+		"kaltinome",
+		"kaltinom",
+		"kaltindavome",
+		"kaltindavom",
+		"kaltinsime",
+		"kaltinsim",
+		"kaltintumėme",
+		"kaltintumėm",
+		"kaltintume",
+		"kaltinate",
+		"kaltinat",
+		"kaltinote",
+		"kaltinot",
+		"kaltindavote",
+		"kaltindavot",
+		"kaltinsite",
+		"kaltinsit",
+		"kaltintumėte",
+		"kaltintumėt",
+		"kaltink",
+		"kaltinki",
+		"kaltinkime",
+		"kaltinkim",
+		"kaltinkite",
+		"kaltinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kal̃tink, kal̃tinki",
 					"secondPlural": "kal̃tinkite, kal̃tinkit",
 					"firstPlural": "kal̃tinkime, kal̃tinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaltinu",
+					"secondSingular": "kaltini",
+					"thirdSingular": "kaltina",
+					"firstPlural": "kaltiname, kaltinam",
+					"secondPlural": "kaltinate, kaltinat",
+					"thirdPlural": "kaltina"
+				},
+				"past": {
+					"firstSingular": "kaltinau",
+					"secondSingular": "kaltinai",
+					"thirdSingular": "kaltino",
+					"firstPlural": "kaltinome, kaltinom",
+					"secondPlural": "kaltinote, kaltinot",
+					"thirdPlural": "kaltino"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaltindavau",
+					"secondSingular": "kaltindavai",
+					"thirdSingular": "kaltindavo",
+					"firstPlural": "kaltindavome, kaltindavom",
+					"secondPlural": "kaltindavote, kaltindavot",
+					"thirdPlural": "kaltindavo"
+				},
+				"future": {
+					"firstSingular": "kaltinsiu",
+					"secondSingular": "kaltinsi",
+					"thirdSingular": "kaltins",
+					"firstPlural": "kaltinsime, kaltinsim",
+					"secondPlural": "kaltinsite, kaltinsit",
+					"thirdPlural": "kaltins"
+				},
+				"conditional": {
+					"firstSingular": "kaltinčiau",
+					"secondSingular": "kaltintum, kaltintumei",
+					"thirdSingular": "kaltintų",
+					"firstPlural": "kaltintumėme, kaltintumėm, kaltintume",
+					"secondPlural": "kaltintumėte, kaltintumėt",
+					"thirdPlural": "kaltintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kaltink, kaltinki",
+					"secondPlural": "kaltinkite, kaltinkit",
+					"firstPlural": "kaltinkime, kaltinkim"
 				}
 			}
 		}

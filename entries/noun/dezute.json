@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "dėžùtė",
 	"plain": "dėžutė",
+	"stressedForms": [
+		"dėžùtė"
+	],
+	"plainForms": [
+		"dėžutė",
+		"dėžutės",
+		"dėžučių",
+		"dėžutei",
+		"dėžutėms",
+		"dėžutę",
+		"dėžutes",
+		"dėžute",
+		"dėžutėmis",
+		"dėžutėje",
+		"dėžutėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "dėžùtėmis",
 					"locative": "dėžùtėse",
 					"vocative": "dėžùtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dėžutė",
+					"genitive": "dėžutės",
+					"dative": "dėžutei",
+					"accusative": "dėžutę",
+					"instrumental": "dėžute",
+					"locative": "dėžutėje",
+					"vocative": "dėžute"
+				},
+				"plural": {
+					"nominative": "dėžutės",
+					"genitive": "dėžučių",
+					"dative": "dėžutėms",
+					"accusative": "dėžutes",
+					"instrumental": "dėžutėmis",
+					"locative": "dėžutėse",
+					"vocative": "dėžutės"
 				}
 			}
 		}

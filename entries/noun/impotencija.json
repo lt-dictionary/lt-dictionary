@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "impoténcija",
 	"plain": "impotencija",
+	"stressedForms": [
+		"impoténcija"
+	],
+	"plainForms": [
+		"impotencija",
+		"impotencijos",
+		"impotencijų",
+		"impotencijai",
+		"impotencijoms",
+		"impotenciją",
+		"impotencijas",
+		"impotencijomis",
+		"impotencijoje",
+		"impotencijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "impoténcijomis",
 					"locative": "impoténcijose",
 					"vocative": "impoténcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "impotencija",
+					"genitive": "impotencijos",
+					"dative": "impotencijai",
+					"accusative": "impotenciją",
+					"instrumental": "impotencija",
+					"locative": "impotencijoje",
+					"vocative": "impotencija"
+				},
+				"plural": {
+					"nominative": "impotencijos",
+					"genitive": "impotencijų",
+					"dative": "impotencijoms",
+					"accusative": "impotencijas",
+					"instrumental": "impotencijomis",
+					"locative": "impotencijose",
+					"vocative": "impotencijos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "galė́ti",
 	"plain": "galėti",
+	"stressedForms": [
+		"galė́ti"
+	],
+	"plainForms": [
+		"galėti",
+		"galiu",
+		"galėjau",
+		"galėdavau",
+		"galėsiu",
+		"galėčiau",
+		"gali",
+		"galėjai",
+		"galėdavai",
+		"galėsi",
+		"galėtum",
+		"galėtumei",
+		"galėjo",
+		"galėdavo",
+		"galės",
+		"galėtų",
+		"galime",
+		"galim",
+		"galėjome",
+		"galėjom",
+		"galėdavome",
+		"galėdavom",
+		"galėsime",
+		"galėsim",
+		"galėtumėme",
+		"galėtumėm",
+		"galėtume",
+		"galite",
+		"galit",
+		"galėjote",
+		"galėjot",
+		"galėdavote",
+		"galėdavot",
+		"galėsite",
+		"galėsit",
+		"galėtumėte",
+		"galėtumėt",
+		"galėk",
+		"galėki",
+		"galėkime",
+		"galėkim",
+		"galėkite",
+		"galėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "galė́k, galė́ki",
 					"secondPlural": "galė́kite, galė́kit",
 					"firstPlural": "galė́kime, galė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "galiu",
+					"secondSingular": "gali",
+					"thirdSingular": "gali",
+					"firstPlural": "galime, galim",
+					"secondPlural": "galite, galit",
+					"thirdPlural": "gali"
+				},
+				"past": {
+					"firstSingular": "galėjau",
+					"secondSingular": "galėjai",
+					"thirdSingular": "galėjo",
+					"firstPlural": "galėjome, galėjom",
+					"secondPlural": "galėjote, galėjot",
+					"thirdPlural": "galėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "galėdavau",
+					"secondSingular": "galėdavai",
+					"thirdSingular": "galėdavo",
+					"firstPlural": "galėdavome, galėdavom",
+					"secondPlural": "galėdavote, galėdavot",
+					"thirdPlural": "galėdavo"
+				},
+				"future": {
+					"firstSingular": "galėsiu",
+					"secondSingular": "galėsi",
+					"thirdSingular": "galės",
+					"firstPlural": "galėsime, galėsim",
+					"secondPlural": "galėsite, galėsit",
+					"thirdPlural": "galės"
+				},
+				"conditional": {
+					"firstSingular": "galėčiau",
+					"secondSingular": "galėtum, galėtumei",
+					"thirdSingular": "galėtų",
+					"firstPlural": "galėtumėme, galėtumėm, galėtume",
+					"secondPlural": "galėtumėte, galėtumėt",
+					"thirdPlural": "galėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "galėk, galėki",
+					"secondPlural": "galėkite, galėkit",
+					"firstPlural": "galėkime, galėkim"
 				}
 			}
 		}

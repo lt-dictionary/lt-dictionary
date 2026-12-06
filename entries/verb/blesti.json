@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "blę́sti",
 	"plain": "blęsti",
+	"stressedForms": [
+		"blę́sti"
+	],
+	"plainForms": [
+		"blęsti",
+		"blęstu",
+		"blėsau",
+		"blęsdavau",
+		"blęsiu",
+		"blęsčiau",
+		"blėsai",
+		"blęsdavai",
+		"blęsi",
+		"blęstum",
+		"blęstumei",
+		"blęsta",
+		"blėso",
+		"blęsdavo",
+		"blęs",
+		"blęstų",
+		"blęstame",
+		"blęstam",
+		"blėsome",
+		"blėsom",
+		"blęsdavome",
+		"blęsdavom",
+		"blęsime",
+		"blęsim",
+		"blęstumėme",
+		"blęstumėm",
+		"blęstume",
+		"blęstate",
+		"blęstat",
+		"blėsote",
+		"blėsot",
+		"blęsdavote",
+		"blęsdavot",
+		"blęsite",
+		"blęsit",
+		"blęstumėte",
+		"blęstumėt",
+		"blęsk",
+		"blęski",
+		"blęskime",
+		"blęskim",
+		"blęskite",
+		"blęskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "blę́sk, blę́ski",
 					"secondPlural": "blę́skite, blę́skit",
 					"firstPlural": "blę́skime, blę́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "blęstu",
+					"secondSingular": "blęsti",
+					"thirdSingular": "blęsta",
+					"firstPlural": "blęstame, blęstam",
+					"secondPlural": "blęstate, blęstat",
+					"thirdPlural": "blęsta"
+				},
+				"past": {
+					"firstSingular": "blėsau",
+					"secondSingular": "blėsai",
+					"thirdSingular": "blėso",
+					"firstPlural": "blėsome, blėsom",
+					"secondPlural": "blėsote, blėsot",
+					"thirdPlural": "blėso"
+				},
+				"pastFrequent": {
+					"firstSingular": "blęsdavau",
+					"secondSingular": "blęsdavai",
+					"thirdSingular": "blęsdavo",
+					"firstPlural": "blęsdavome, blęsdavom",
+					"secondPlural": "blęsdavote, blęsdavot",
+					"thirdPlural": "blęsdavo"
+				},
+				"future": {
+					"firstSingular": "blęsiu",
+					"secondSingular": "blęsi",
+					"thirdSingular": "blęs",
+					"firstPlural": "blęsime, blęsim",
+					"secondPlural": "blęsite, blęsit",
+					"thirdPlural": "blęs"
+				},
+				"conditional": {
+					"firstSingular": "blęsčiau",
+					"secondSingular": "blęstum, blęstumei",
+					"thirdSingular": "blęstų",
+					"firstPlural": "blęstumėme, blęstumėm, blęstume",
+					"secondPlural": "blęstumėte, blęstumėt",
+					"thirdPlural": "blęstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "blęsk, blęski",
+					"secondPlural": "blęskite, blęskit",
+					"firstPlural": "blęskime, blęskim"
 				}
 			}
 		}

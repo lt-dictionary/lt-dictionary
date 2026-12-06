@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Rumùnija",
 	"plain": "Rumunija",
+	"stressedForms": [
+		"Rumùnija"
+	],
+	"plainForms": [
+		"Rumunija",
+		"Rumunijos",
+		"Rumunijų",
+		"Rumunijai",
+		"Rumunijoms",
+		"Rumuniją",
+		"Rumunijas",
+		"Rumunijomis",
+		"Rumunijoje",
+		"Rumunijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Rumùnijomis",
 					"locative": "Rumùnijose",
 					"vocative": "Rumùnijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Rumunija",
+					"genitive": "Rumunijos",
+					"dative": "Rumunijai",
+					"accusative": "Rumuniją",
+					"instrumental": "Rumunija",
+					"locative": "Rumunijoje",
+					"vocative": "Rumunija"
+				},
+				"plural": {
+					"nominative": "Rumunijos",
+					"genitive": "Rumunijų",
+					"dative": "Rumunijoms",
+					"accusative": "Rumunijas",
+					"instrumental": "Rumunijomis",
+					"locative": "Rumunijose",
+					"vocative": "Rumunijos"
 				}
 			}
 		}

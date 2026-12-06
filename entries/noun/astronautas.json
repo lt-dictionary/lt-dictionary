@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "astronáutas",
 	"plain": "astronautas",
+	"stressedForms": [
+		"astronáutas"
+	],
+	"plainForms": [
+		"astronautas",
+		"astronautai",
+		"astronauto",
+		"astronautų",
+		"astronautui",
+		"astronautams",
+		"astronautą",
+		"astronautus",
+		"astronautu",
+		"astronautais",
+		"astronaute",
+		"astronautuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "astronáutais",
 					"locative": "astronáutuose",
 					"vocative": "astronáutai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "astronautas",
+					"genitive": "astronauto",
+					"dative": "astronautui",
+					"accusative": "astronautą",
+					"instrumental": "astronautu",
+					"locative": "astronaute",
+					"vocative": "astronaute"
+				},
+				"plural": {
+					"nominative": "astronautai",
+					"genitive": "astronautų",
+					"dative": "astronautams",
+					"accusative": "astronautus",
+					"instrumental": "astronautais",
+					"locative": "astronautuose",
+					"vocative": "astronautai"
 				}
 			}
 		}

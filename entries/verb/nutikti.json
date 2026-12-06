@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nutìkti",
 	"plain": "nutikti",
+	"stressedForms": [
+		"nutìkti"
+	],
+	"plainForms": [
+		"nutikti",
+		"nutinku",
+		"nutikau",
+		"nutikdavau",
+		"nutiksiu",
+		"nutikčiau",
+		"nutinki",
+		"nutikai",
+		"nutikdavai",
+		"nutiksi",
+		"nutiktum",
+		"nutiktumei",
+		"nutinka",
+		"nutiko",
+		"nutikdavo",
+		"nutiks",
+		"nutiktų",
+		"nutinkame",
+		"nutinkam",
+		"nutikome",
+		"nutikom",
+		"nutikdavome",
+		"nutikdavom",
+		"nutiksime",
+		"nutiksim",
+		"nutiktumėme",
+		"nutiktumėm",
+		"nutiktume",
+		"nutinkate",
+		"nutinkat",
+		"nutikote",
+		"nutikot",
+		"nutikdavote",
+		"nutikdavot",
+		"nutiksite",
+		"nutiksit",
+		"nutiktumėte",
+		"nutiktumėt",
+		"nutik",
+		"nutiki",
+		"nutikime",
+		"nutikim",
+		"nutikite",
+		"nutikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nutìk, nutìki",
 					"secondPlural": "nutìkite, nutìkit",
 					"firstPlural": "nutìkime, nutìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nutinku",
+					"secondSingular": "nutinki",
+					"thirdSingular": "nutinka",
+					"firstPlural": "nutinkame, nutinkam",
+					"secondPlural": "nutinkate, nutinkat",
+					"thirdPlural": "nutinka"
+				},
+				"past": {
+					"firstSingular": "nutikau",
+					"secondSingular": "nutikai",
+					"thirdSingular": "nutiko",
+					"firstPlural": "nutikome, nutikom",
+					"secondPlural": "nutikote, nutikot",
+					"thirdPlural": "nutiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "nutikdavau",
+					"secondSingular": "nutikdavai",
+					"thirdSingular": "nutikdavo",
+					"firstPlural": "nutikdavome, nutikdavom",
+					"secondPlural": "nutikdavote, nutikdavot",
+					"thirdPlural": "nutikdavo"
+				},
+				"future": {
+					"firstSingular": "nutiksiu",
+					"secondSingular": "nutiksi",
+					"thirdSingular": "nutiks",
+					"firstPlural": "nutiksime, nutiksim",
+					"secondPlural": "nutiksite, nutiksit",
+					"thirdPlural": "nutiks"
+				},
+				"conditional": {
+					"firstSingular": "nutikčiau",
+					"secondSingular": "nutiktum, nutiktumei",
+					"thirdSingular": "nutiktų",
+					"firstPlural": "nutiktumėme, nutiktumėm, nutiktume",
+					"secondPlural": "nutiktumėte, nutiktumėt",
+					"thirdPlural": "nutiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nutik, nutiki",
+					"secondPlural": "nutikite, nutikit",
+					"firstPlural": "nutikime, nutikim"
 				}
 			}
 		}

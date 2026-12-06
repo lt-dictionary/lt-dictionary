@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šãlikas",
 	"plain": "šalikas",
+	"stressedForms": [
+		"šãlikas"
+	],
+	"plainForms": [
+		"šalikas",
+		"šalikai",
+		"šaliko",
+		"šalikų",
+		"šalikui",
+		"šalikams",
+		"šaliką",
+		"šalikus",
+		"šaliku",
+		"šalikais",
+		"šalike",
+		"šalikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šãlikais",
 					"locative": "šãlikuose",
 					"vocative": "šãlikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šalikas",
+					"genitive": "šaliko",
+					"dative": "šalikui",
+					"accusative": "šaliką",
+					"instrumental": "šaliku",
+					"locative": "šalike",
+					"vocative": "šalike"
+				},
+				"plural": {
+					"nominative": "šalikai",
+					"genitive": "šalikų",
+					"dative": "šalikams",
+					"accusative": "šalikus",
+					"instrumental": "šalikais",
+					"locative": "šalikuose",
+					"vocative": "šalikai"
 				}
 			}
 		}

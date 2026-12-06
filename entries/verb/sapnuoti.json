@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sapnúoti",
 	"plain": "sapnuoti",
+	"stressedForms": [
+		"sapnúoti"
+	],
+	"plainForms": [
+		"sapnuoti",
+		"sapnuoju",
+		"sapnavau",
+		"sapnuodavau",
+		"sapnuosiu",
+		"sapnuočiau",
+		"sapnuoji",
+		"sapnavai",
+		"sapnuodavai",
+		"sapnuosi",
+		"sapnuotum",
+		"sapnuotumei",
+		"sapnuoja",
+		"sapnavo",
+		"sapnuodavo",
+		"sapnuos",
+		"sapnuotų",
+		"sapnuojame",
+		"sapnuojam",
+		"sapnavome",
+		"sapnavom",
+		"sapnuodavome",
+		"sapnuodavom",
+		"sapnuosime",
+		"sapnuosim",
+		"sapnuotumėme",
+		"sapnuotumėm",
+		"sapnuotume",
+		"sapnuojate",
+		"sapnuojat",
+		"sapnavote",
+		"sapnavot",
+		"sapnuodavote",
+		"sapnuodavot",
+		"sapnuosite",
+		"sapnuosit",
+		"sapnuotumėte",
+		"sapnuotumėt",
+		"sapnuok",
+		"sapnuoki",
+		"sapnuokime",
+		"sapnuokim",
+		"sapnuokite",
+		"sapnuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sapnúok, sapnúoki",
 					"secondPlural": "sapnúokite, sapnúokit",
 					"firstPlural": "sapnúokime, sapnúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sapnuoju",
+					"secondSingular": "sapnuoji",
+					"thirdSingular": "sapnuoja",
+					"firstPlural": "sapnuojame, sapnuojam",
+					"secondPlural": "sapnuojate, sapnuojat",
+					"thirdPlural": "sapnuoja"
+				},
+				"past": {
+					"firstSingular": "sapnavau",
+					"secondSingular": "sapnavai",
+					"thirdSingular": "sapnavo",
+					"firstPlural": "sapnavome, sapnavom",
+					"secondPlural": "sapnavote, sapnavot",
+					"thirdPlural": "sapnavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sapnuodavau",
+					"secondSingular": "sapnuodavai",
+					"thirdSingular": "sapnuodavo",
+					"firstPlural": "sapnuodavome, sapnuodavom",
+					"secondPlural": "sapnuodavote, sapnuodavot",
+					"thirdPlural": "sapnuodavo"
+				},
+				"future": {
+					"firstSingular": "sapnuosiu",
+					"secondSingular": "sapnuosi",
+					"thirdSingular": "sapnuos",
+					"firstPlural": "sapnuosime, sapnuosim",
+					"secondPlural": "sapnuosite, sapnuosit",
+					"thirdPlural": "sapnuos"
+				},
+				"conditional": {
+					"firstSingular": "sapnuočiau",
+					"secondSingular": "sapnuotum, sapnuotumei",
+					"thirdSingular": "sapnuotų",
+					"firstPlural": "sapnuotumėme, sapnuotumėm, sapnuotume",
+					"secondPlural": "sapnuotumėte, sapnuotumėt",
+					"thirdPlural": "sapnuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sapnuok, sapnuoki",
+					"secondPlural": "sapnuokite, sapnuokit",
+					"firstPlural": "sapnuokime, sapnuokim"
 				}
 			}
 		}

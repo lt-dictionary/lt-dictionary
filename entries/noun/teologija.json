@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "teològija",
 	"plain": "teologija",
+	"stressedForms": [
+		"teològija"
+	],
+	"plainForms": [
+		"teologija",
+		"teologijos",
+		"teologijų",
+		"teologijai",
+		"teologijoms",
+		"teologiją",
+		"teologijas",
+		"teologijomis",
+		"teologijoje",
+		"teologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "teològijomis",
 					"locative": "teològijose",
 					"vocative": "teològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teologija",
+					"genitive": "teologijos",
+					"dative": "teologijai",
+					"accusative": "teologiją",
+					"instrumental": "teologija",
+					"locative": "teologijoje",
+					"vocative": "teologija"
+				},
+				"plural": {
+					"nominative": "teologijos",
+					"genitive": "teologijų",
+					"dative": "teologijoms",
+					"accusative": "teologijas",
+					"instrumental": "teologijomis",
+					"locative": "teologijose",
+					"vocative": "teologijos"
 				}
 			}
 		}

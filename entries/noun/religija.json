@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "relìgija",
 	"plain": "religija",
+	"stressedForms": [
+		"relìgija"
+	],
+	"plainForms": [
+		"religija",
+		"religijos",
+		"religijų",
+		"religijai",
+		"religijoms",
+		"religiją",
+		"religijas",
+		"religijomis",
+		"religijoje",
+		"religijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "relìgijomis",
 					"locative": "relìgijose",
 					"vocative": "relìgijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "religija",
+					"genitive": "religijos",
+					"dative": "religijai",
+					"accusative": "religiją",
+					"instrumental": "religija",
+					"locative": "religijoje",
+					"vocative": "religija"
+				},
+				"plural": {
+					"nominative": "religijos",
+					"genitive": "religijų",
+					"dative": "religijoms",
+					"accusative": "religijas",
+					"instrumental": "religijomis",
+					"locative": "religijose",
+					"vocative": "religijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apkabiñti",
 	"plain": "apkabinti",
+	"stressedForms": [
+		"apkabiñti"
+	],
+	"plainForms": [
+		"apkabinti",
+		"apkabinu",
+		"apkabinau",
+		"apkabindavau",
+		"apkabinsiu",
+		"apkabinčiau",
+		"apkabini",
+		"apkabinai",
+		"apkabindavai",
+		"apkabinsi",
+		"apkabintum",
+		"apkabintumei",
+		"apkabina",
+		"apkabino",
+		"apkabindavo",
+		"apkabins",
+		"apkabintų",
+		"apkabiname",
+		"apkabinam",
+		"apkabinome",
+		"apkabinom",
+		"apkabindavome",
+		"apkabindavom",
+		"apkabinsime",
+		"apkabinsim",
+		"apkabintumėme",
+		"apkabintumėm",
+		"apkabintume",
+		"apkabinate",
+		"apkabinat",
+		"apkabinote",
+		"apkabinot",
+		"apkabindavote",
+		"apkabindavot",
+		"apkabinsite",
+		"apkabinsit",
+		"apkabintumėte",
+		"apkabintumėt",
+		"apkabink",
+		"apkabinki",
+		"apkabinkime",
+		"apkabinkim",
+		"apkabinkite",
+		"apkabinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apkabiñk, apkabiñki",
 					"secondPlural": "apkabiñkite, apkabiñkit",
 					"firstPlural": "apkabiñkime, apkabiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apkabinu",
+					"secondSingular": "apkabini",
+					"thirdSingular": "apkabina",
+					"firstPlural": "apkabiname, apkabinam",
+					"secondPlural": "apkabinate, apkabinat",
+					"thirdPlural": "apkabina"
+				},
+				"past": {
+					"firstSingular": "apkabinau",
+					"secondSingular": "apkabinai",
+					"thirdSingular": "apkabino",
+					"firstPlural": "apkabinome, apkabinom",
+					"secondPlural": "apkabinote, apkabinot",
+					"thirdPlural": "apkabino"
+				},
+				"pastFrequent": {
+					"firstSingular": "apkabindavau",
+					"secondSingular": "apkabindavai",
+					"thirdSingular": "apkabindavo",
+					"firstPlural": "apkabindavome, apkabindavom",
+					"secondPlural": "apkabindavote, apkabindavot",
+					"thirdPlural": "apkabindavo"
+				},
+				"future": {
+					"firstSingular": "apkabinsiu",
+					"secondSingular": "apkabinsi",
+					"thirdSingular": "apkabins",
+					"firstPlural": "apkabinsime, apkabinsim",
+					"secondPlural": "apkabinsite, apkabinsit",
+					"thirdPlural": "apkabins"
+				},
+				"conditional": {
+					"firstSingular": "apkabinčiau",
+					"secondSingular": "apkabintum, apkabintumei",
+					"thirdSingular": "apkabintų",
+					"firstPlural": "apkabintumėme, apkabintumėm, apkabintume",
+					"secondPlural": "apkabintumėte, apkabintumėt",
+					"thirdPlural": "apkabintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apkabink, apkabinki",
+					"secondPlural": "apkabinkite, apkabinkit",
+					"firstPlural": "apkabinkime, apkabinkim"
 				}
 			}
 		}

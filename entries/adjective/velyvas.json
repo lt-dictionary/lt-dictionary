@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "vėlývas",
 	"plain": "vėlyvas",
+	"stressedForms": [
+		"vėlývas"
+	],
+	"plainForms": [
+		"vėlyvas",
+		"vėlyvi",
+		"vėlyva",
+		"vėlyvos",
+		"vėlyvo",
+		"vėlyvų",
+		"vėlyvam",
+		"vėlyviems",
+		"vėlyvai",
+		"vėlyvoms",
+		"vėlyvą",
+		"vėlyvus",
+		"vėlyvu",
+		"vėlyvais",
+		"vėlyvomis",
+		"vėlyvame",
+		"vėlyvuose",
+		"vėlyvoje",
+		"vėlyvose",
+		"vėlyvasis",
+		"vėlyvieji",
+		"vėlyvoji",
+		"vėlyvosios",
+		"vėlyvojo",
+		"vėlyvųjų",
+		"vėlyvajam",
+		"vėlyviesiems",
+		"vėlyvajai",
+		"vėlyvosioms",
+		"vėlyvąjį",
+		"vėlyvuosius",
+		"vėlyvąją",
+		"vėlyvąsias",
+		"vėlyvuoju",
+		"vėlyvaisiais",
+		"vėlyvąja",
+		"vėlyvosiomis",
+		"vėlyvajame",
+		"vėlyvuosiuose",
+		"vėlyvojoje",
+		"vėlyvosiose",
+		"vėlyvesnis",
+		"vėlyvesni",
+		"vėlyvesnė",
+		"vėlyvesnės",
+		"vėlyvesnio",
+		"vėlyvesnių",
+		"vėlyvesniam",
+		"vėlyvesniems",
+		"vėlyvesnei",
+		"vėlyvesnėms",
+		"vėlyvesnį",
+		"vėlyvesnius",
+		"vėlyvesnę",
+		"vėlyvesnes",
+		"vėlyvesniu",
+		"vėlyvesniais",
+		"vėlyvesne",
+		"vėlyvesnėmis",
+		"vėlyvesniame",
+		"vėlyvesniuose",
+		"vėlyvesnėje",
+		"vėlyvesnėse",
+		"vėlyviausias",
+		"vėlyviausi",
+		"vėlyviausia",
+		"vėlyviausios",
+		"vėlyviausio",
+		"vėlyviausių",
+		"vėlyviausiam",
+		"vėlyviausiems",
+		"vėlyviausiai",
+		"vėlyviausioms",
+		"vėlyviausią",
+		"vėlyviausius",
+		"vėlyviausiu",
+		"vėlyviausiais",
+		"vėlyviausiomis",
+		"vėlyviausiame",
+		"vėlyviausiuose",
+		"vėlyviausioje",
+		"vėlyviausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "vėlyviáusiomis",
 					"locative": "vėlyviáusiose",
 					"vocative": "vėlyviáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėlyvas",
+					"genitive": "vėlyvo",
+					"dative": "vėlyvam",
+					"accusative": "vėlyvą",
+					"instrumental": "vėlyvu",
+					"locative": "vėlyvame",
+					"vocative": "vėlyvas"
+				},
+				"masculine.plural": {
+					"nominative": "vėlyvi",
+					"genitive": "vėlyvų",
+					"dative": "vėlyviems",
+					"accusative": "vėlyvus",
+					"instrumental": "vėlyvais",
+					"locative": "vėlyvuose",
+					"vocative": "vėlyvi"
+				},
+				"feminine.singular": {
+					"nominative": "vėlyva",
+					"genitive": "vėlyvos",
+					"dative": "vėlyvai",
+					"accusative": "vėlyvą",
+					"instrumental": "vėlyva",
+					"locative": "vėlyvoje",
+					"vocative": "vėlyva"
+				},
+				"feminine.plural": {
+					"nominative": "vėlyvos",
+					"genitive": "vėlyvų",
+					"dative": "vėlyvoms",
+					"accusative": "vėlyvas",
+					"instrumental": "vėlyvomis",
+					"locative": "vėlyvose",
+					"vocative": "vėlyvos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėlyvasis",
+					"genitive": "vėlyvojo",
+					"dative": "vėlyvajam",
+					"accusative": "vėlyvąjį",
+					"instrumental": "vėlyvuoju",
+					"locative": "vėlyvajame",
+					"vocative": "vėlyvasis"
+				},
+				"masculine.plural": {
+					"nominative": "vėlyvieji",
+					"genitive": "vėlyvųjų",
+					"dative": "vėlyviesiems",
+					"accusative": "vėlyvuosius",
+					"instrumental": "vėlyvaisiais",
+					"locative": "vėlyvuosiuose",
+					"vocative": "vėlyvieji"
+				},
+				"feminine.singular": {
+					"nominative": "vėlyvoji",
+					"genitive": "vėlyvosios",
+					"dative": "vėlyvajai",
+					"accusative": "vėlyvąją",
+					"instrumental": "vėlyvąja",
+					"locative": "vėlyvojoje",
+					"vocative": "vėlyvoji"
+				},
+				"feminine.plural": {
+					"nominative": "vėlyvosios",
+					"genitive": "vėlyvųjų",
+					"dative": "vėlyvosioms",
+					"accusative": "vėlyvąsias",
+					"instrumental": "vėlyvosiomis",
+					"locative": "vėlyvosiose",
+					"vocative": "vėlyvosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vėlyvesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėlyvesnis",
+					"genitive": "vėlyvesnio",
+					"dative": "vėlyvesniam",
+					"accusative": "vėlyvesnį",
+					"instrumental": "vėlyvesniu",
+					"locative": "vėlyvesniame",
+					"vocative": "vėlyvesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vėlyvesni",
+					"genitive": "vėlyvesnių",
+					"dative": "vėlyvesniems",
+					"accusative": "vėlyvesnius",
+					"instrumental": "vėlyvesniais",
+					"locative": "vėlyvesniuose",
+					"vocative": "vėlyvesni"
+				},
+				"feminine.singular": {
+					"nominative": "vėlyvesnė",
+					"genitive": "vėlyvesnės",
+					"dative": "vėlyvesnei",
+					"accusative": "vėlyvesnę",
+					"instrumental": "vėlyvesne",
+					"locative": "vėlyvesnėje",
+					"vocative": "vėlyvesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vėlyvesnės",
+					"genitive": "vėlyvesnių",
+					"dative": "vėlyvesnėms",
+					"accusative": "vėlyvesnes",
+					"instrumental": "vėlyvesnėmis",
+					"locative": "vėlyvesnėse",
+					"vocative": "vėlyvesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vėlyviausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vėlyviausias",
+					"genitive": "vėlyviausio",
+					"dative": "vėlyviausiam",
+					"accusative": "vėlyviausią",
+					"instrumental": "vėlyviausiu",
+					"locative": "vėlyviausiame",
+					"vocative": "vėlyviausias"
+				},
+				"masculine.plural": {
+					"nominative": "vėlyviausi",
+					"genitive": "vėlyviausių",
+					"dative": "vėlyviausiems",
+					"accusative": "vėlyviausius",
+					"instrumental": "vėlyviausiais",
+					"locative": "vėlyviausiuose",
+					"vocative": "vėlyviausi"
+				},
+				"feminine.singular": {
+					"nominative": "vėlyviausia",
+					"genitive": "vėlyviausios",
+					"dative": "vėlyviausiai",
+					"accusative": "vėlyviausią",
+					"instrumental": "vėlyviausia",
+					"locative": "vėlyviausioje",
+					"vocative": "vėlyviausia"
+				},
+				"feminine.plural": {
+					"nominative": "vėlyviausios",
+					"genitive": "vėlyviausių",
+					"dative": "vėlyviausioms",
+					"accusative": "vėlyviausias",
+					"instrumental": "vėlyviausiomis",
+					"locative": "vėlyviausiose",
+					"vocative": "vėlyviausios"
 				}
 			}
 		}

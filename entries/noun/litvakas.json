@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "litvãkas",
 	"plain": "litvakas",
+	"stressedForms": [
+		"litvãkas"
+	],
+	"plainForms": [
+		"litvakas",
+		"litvakai",
+		"litvako",
+		"litvakų",
+		"litvakui",
+		"litvakams",
+		"litvaką",
+		"litvakus",
+		"litvaku",
+		"litvakais",
+		"litvake",
+		"litvakuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "litvãkais",
 					"locative": "litvãkuose",
 					"vocative": "litvãkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "litvakas",
+					"genitive": "litvako",
+					"dative": "litvakui",
+					"accusative": "litvaką",
+					"instrumental": "litvaku",
+					"locative": "litvake",
+					"vocative": "litvake"
+				},
+				"plural": {
+					"nominative": "litvakai",
+					"genitive": "litvakų",
+					"dative": "litvakams",
+					"accusative": "litvakus",
+					"instrumental": "litvakais",
+					"locative": "litvakuose",
+					"vocative": "litvakai"
 				}
 			}
 		}

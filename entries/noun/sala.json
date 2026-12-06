@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "salà",
 	"plain": "sala",
+	"stressedForms": [
+		"salà"
+	],
+	"plainForms": [
+		"sala",
+		"salos",
+		"salų",
+		"salai",
+		"saloms",
+		"salą",
+		"salas",
+		"salomis",
+		"saloje",
+		"salose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "salomìs",
 					"locative": "salosè",
 					"vocative": "sãlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sala",
+					"genitive": "salos",
+					"dative": "salai",
+					"accusative": "salą",
+					"instrumental": "sala",
+					"locative": "saloje",
+					"vocative": "sala"
+				},
+				"plural": {
+					"nominative": "salos",
+					"genitive": "salų",
+					"dative": "saloms",
+					"accusative": "salas",
+					"instrumental": "salomis",
+					"locative": "salose",
+					"vocative": "salos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "katalìkas",
 	"plain": "katalikas",
+	"stressedForms": [
+		"katalìkas"
+	],
+	"plainForms": [
+		"katalikas",
+		"katalikai",
+		"kataliko",
+		"katalikų",
+		"katalikui",
+		"katalikams",
+		"kataliką",
+		"katalikus",
+		"kataliku",
+		"katalikais",
+		"katalike",
+		"katalikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "katalìkais",
 					"locative": "katalìkuose",
 					"vocative": "katalìkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "katalikas",
+					"genitive": "kataliko",
+					"dative": "katalikui",
+					"accusative": "kataliką",
+					"instrumental": "kataliku",
+					"locative": "katalike",
+					"vocative": "katalike"
+				},
+				"plural": {
+					"nominative": "katalikai",
+					"genitive": "katalikų",
+					"dative": "katalikams",
+					"accusative": "katalikus",
+					"instrumental": "katalikais",
+					"locative": "katalikuose",
+					"vocative": "katalikai"
 				}
 			}
 		}

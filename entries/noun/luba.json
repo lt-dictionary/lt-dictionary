@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lubà",
 	"plain": "luba",
+	"stressedForms": [
+		"lubà"
+	],
+	"plainForms": [
+		"luba",
+		"lubos",
+		"lubų",
+		"lubai",
+		"luboms",
+		"lubą",
+		"lubas",
+		"lubomis",
+		"luboje",
+		"lubose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lubomìs",
 					"locative": "lubosè",
 					"vocative": "lùbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "luba",
+					"genitive": "lubos",
+					"dative": "lubai",
+					"accusative": "lubą",
+					"instrumental": "luba",
+					"locative": "luboje",
+					"vocative": "luba"
+				},
+				"plural": {
+					"nominative": "lubos",
+					"genitive": "lubų",
+					"dative": "luboms",
+					"accusative": "lubas",
+					"instrumental": "lubomis",
+					"locative": "lubose",
+					"vocative": "lubos"
 				}
 			}
 		}

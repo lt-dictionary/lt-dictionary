@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "briñkti",
 	"plain": "brinkti",
+	"stressedForms": [
+		"briñkti"
+	],
+	"plainForms": [
+		"brinkti",
+		"brinkstu",
+		"brinkau",
+		"brinkdavau",
+		"brinksiu",
+		"brinkčiau",
+		"brinksti",
+		"brinkai",
+		"brinkdavai",
+		"brinksi",
+		"brinktum",
+		"brinktumei",
+		"brinksta",
+		"brinko",
+		"brinkdavo",
+		"brinks",
+		"brinktų",
+		"brinkstame",
+		"brinkstam",
+		"brinkome",
+		"brinkom",
+		"brinkdavome",
+		"brinkdavom",
+		"brinksime",
+		"brinksim",
+		"brinktumėme",
+		"brinktumėm",
+		"brinktume",
+		"brinkstate",
+		"brinkstat",
+		"brinkote",
+		"brinkot",
+		"brinkdavote",
+		"brinkdavot",
+		"brinksite",
+		"brinksit",
+		"brinktumėte",
+		"brinktumėt",
+		"brink",
+		"brinki",
+		"brinkime",
+		"brinkim",
+		"brinkite",
+		"brinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "briñk, briñki",
 					"secondPlural": "briñkite, briñkit",
 					"firstPlural": "briñkime, briñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "brinkstu",
+					"secondSingular": "brinksti",
+					"thirdSingular": "brinksta",
+					"firstPlural": "brinkstame, brinkstam",
+					"secondPlural": "brinkstate, brinkstat",
+					"thirdPlural": "brinksta"
+				},
+				"past": {
+					"firstSingular": "brinkau",
+					"secondSingular": "brinkai",
+					"thirdSingular": "brinko",
+					"firstPlural": "brinkome, brinkom",
+					"secondPlural": "brinkote, brinkot",
+					"thirdPlural": "brinko"
+				},
+				"pastFrequent": {
+					"firstSingular": "brinkdavau",
+					"secondSingular": "brinkdavai",
+					"thirdSingular": "brinkdavo",
+					"firstPlural": "brinkdavome, brinkdavom",
+					"secondPlural": "brinkdavote, brinkdavot",
+					"thirdPlural": "brinkdavo"
+				},
+				"future": {
+					"firstSingular": "brinksiu",
+					"secondSingular": "brinksi",
+					"thirdSingular": "brinks",
+					"firstPlural": "brinksime, brinksim",
+					"secondPlural": "brinksite, brinksit",
+					"thirdPlural": "brinks"
+				},
+				"conditional": {
+					"firstSingular": "brinkčiau",
+					"secondSingular": "brinktum, brinktumei",
+					"thirdSingular": "brinktų",
+					"firstPlural": "brinktumėme, brinktumėm, brinktume",
+					"secondPlural": "brinktumėte, brinktumėt",
+					"thirdPlural": "brinktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brink, brinki",
+					"secondPlural": "brinkite, brinkit",
+					"firstPlural": "brinkime, brinkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "teĩgti",
 	"plain": "teigti",
+	"stressedForms": [
+		"teĩgti"
+	],
+	"plainForms": [
+		"teigti",
+		"teigiu",
+		"teigiau",
+		"teigdavau",
+		"teigsiu",
+		"teigčiau",
+		"teigi",
+		"teigei",
+		"teigdavai",
+		"teigsi",
+		"teigtum",
+		"teigtumei",
+		"teigia",
+		"teigė",
+		"teigdavo",
+		"teigs",
+		"teigtų",
+		"teigiame",
+		"teigiam",
+		"teigėme",
+		"teigėm",
+		"teigdavome",
+		"teigdavom",
+		"teigsime",
+		"teigsim",
+		"teigtumėme",
+		"teigtumėm",
+		"teigtume",
+		"teigiate",
+		"teigiat",
+		"teigėte",
+		"teigėt",
+		"teigdavote",
+		"teigdavot",
+		"teigsite",
+		"teigsit",
+		"teigtumėte",
+		"teigtumėt",
+		"teik",
+		"teiki",
+		"teikime",
+		"teikim",
+		"teikite",
+		"teikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "teĩk, teĩki",
 					"secondPlural": "teĩkite, teĩkit",
 					"firstPlural": "teĩkime, teĩkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "teigiu",
+					"secondSingular": "teigi",
+					"thirdSingular": "teigia",
+					"firstPlural": "teigiame, teigiam",
+					"secondPlural": "teigiate, teigiat",
+					"thirdPlural": "teigia"
+				},
+				"past": {
+					"firstSingular": "teigiau",
+					"secondSingular": "teigei",
+					"thirdSingular": "teigė",
+					"firstPlural": "teigėme, teigėm",
+					"secondPlural": "teigėte, teigėt",
+					"thirdPlural": "teigė"
+				},
+				"pastFrequent": {
+					"firstSingular": "teigdavau",
+					"secondSingular": "teigdavai",
+					"thirdSingular": "teigdavo",
+					"firstPlural": "teigdavome, teigdavom",
+					"secondPlural": "teigdavote, teigdavot",
+					"thirdPlural": "teigdavo"
+				},
+				"future": {
+					"firstSingular": "teigsiu",
+					"secondSingular": "teigsi",
+					"thirdSingular": "teigs",
+					"firstPlural": "teigsime, teigsim",
+					"secondPlural": "teigsite, teigsit",
+					"thirdPlural": "teigs"
+				},
+				"conditional": {
+					"firstSingular": "teigčiau",
+					"secondSingular": "teigtum, teigtumei",
+					"thirdSingular": "teigtų",
+					"firstPlural": "teigtumėme, teigtumėm, teigtume",
+					"secondPlural": "teigtumėte, teigtumėt",
+					"thirdPlural": "teigtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "teik, teiki",
+					"secondPlural": "teikite, teikit",
+					"firstPlural": "teikime, teikim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "stártas",
 	"plain": "startas",
+	"stressedForms": [
+		"stártas"
+	],
+	"plainForms": [
+		"startas",
+		"startai",
+		"starto",
+		"startų",
+		"startui",
+		"startams",
+		"startą",
+		"startus",
+		"startu",
+		"startais",
+		"starte",
+		"startuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "stártais",
 					"locative": "stártuose",
 					"vocative": "stártai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "startas",
+					"genitive": "starto",
+					"dative": "startui",
+					"accusative": "startą",
+					"instrumental": "startu",
+					"locative": "starte",
+					"vocative": "starte"
+				},
+				"plural": {
+					"nominative": "startai",
+					"genitive": "startų",
+					"dative": "startams",
+					"accusative": "startus",
+					"instrumental": "startais",
+					"locative": "startuose",
+					"vocative": "startai"
 				}
 			}
 		}

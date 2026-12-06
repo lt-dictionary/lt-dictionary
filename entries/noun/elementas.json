@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "elemeñtas",
 	"plain": "elementas",
+	"stressedForms": [
+		"elemeñtas"
+	],
+	"plainForms": [
+		"elementas",
+		"elementai",
+		"elemento",
+		"elementų",
+		"elementui",
+		"elementams",
+		"elementą",
+		"elementus",
+		"elementu",
+		"elementais",
+		"elemente",
+		"elementuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "elemeñtais",
 					"locative": "elemeñtuose",
 					"vocative": "elemeñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "elementas",
+					"genitive": "elemento",
+					"dative": "elementui",
+					"accusative": "elementą",
+					"instrumental": "elementu",
+					"locative": "elemente",
+					"vocative": "elemente"
+				},
+				"plural": {
+					"nominative": "elementai",
+					"genitive": "elementų",
+					"dative": "elementams",
+					"accusative": "elementus",
+					"instrumental": "elementais",
+					"locative": "elementuose",
+					"vocative": "elementai"
 				}
 			}
 		}

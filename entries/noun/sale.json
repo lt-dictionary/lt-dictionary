@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "sãlė",
 	"plain": "salė",
+	"stressedForms": [
+		"sãlė"
+	],
+	"plainForms": [
+		"salė",
+		"salės",
+		"salių",
+		"salei",
+		"salėms",
+		"salę",
+		"sales",
+		"sale",
+		"salėmis",
+		"salėje",
+		"salėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "sãlėmis",
 					"locative": "sãlėse",
 					"vocative": "sãlės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "salė",
+					"genitive": "salės",
+					"dative": "salei",
+					"accusative": "salę",
+					"instrumental": "sale",
+					"locative": "salėje",
+					"vocative": "sale"
+				},
+				"plural": {
+					"nominative": "salės",
+					"genitive": "salių",
+					"dative": "salėms",
+					"accusative": "sales",
+					"instrumental": "salėmis",
+					"locative": "salėse",
+					"vocative": "salės"
 				}
 			}
 		}

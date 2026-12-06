@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "brandà",
 	"plain": "branda",
+	"stressedForms": [
+		"brandà"
+	],
+	"plainForms": [
+		"branda",
+		"brandos",
+		"brandų",
+		"brandai",
+		"brandoms",
+		"brandą",
+		"brandas",
+		"brandomis",
+		"brandoje",
+		"brandose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "brañdomis",
 					"locative": "brañdose",
 					"vocative": "brañdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "branda",
+					"genitive": "brandos",
+					"dative": "brandai",
+					"accusative": "brandą",
+					"instrumental": "branda",
+					"locative": "brandoje",
+					"vocative": "branda"
+				},
+				"plural": {
+					"nominative": "brandos",
+					"genitive": "brandų",
+					"dative": "brandoms",
+					"accusative": "brandas",
+					"instrumental": "brandomis",
+					"locative": "brandose",
+					"vocative": "brandos"
 				}
 			}
 		}

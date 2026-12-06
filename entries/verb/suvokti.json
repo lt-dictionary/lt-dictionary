@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "suvókti",
 	"plain": "suvokti",
+	"stressedForms": [
+		"suvókti"
+	],
+	"plainForms": [
+		"suvokti",
+		"suvokiu",
+		"suvokiau",
+		"suvokdavau",
+		"suvoksiu",
+		"suvokčiau",
+		"suvoki",
+		"suvokei",
+		"suvokdavai",
+		"suvoksi",
+		"suvoktum",
+		"suvoktumei",
+		"suvokia",
+		"suvokė",
+		"suvokdavo",
+		"suvoks",
+		"suvoktų",
+		"suvokiame",
+		"suvokiam",
+		"suvokėme",
+		"suvokėm",
+		"suvokdavome",
+		"suvokdavom",
+		"suvoksime",
+		"suvoksim",
+		"suvoktumėme",
+		"suvoktumėm",
+		"suvoktume",
+		"suvokiate",
+		"suvokiat",
+		"suvokėte",
+		"suvokėt",
+		"suvokdavote",
+		"suvokdavot",
+		"suvoksite",
+		"suvoksit",
+		"suvoktumėte",
+		"suvoktumėt",
+		"suvok",
+		"suvokime",
+		"suvokim",
+		"suvokite",
+		"suvokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "suvók, suvóki",
 					"secondPlural": "suvókite, suvókit",
 					"firstPlural": "suvókime, suvókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suvokiu",
+					"secondSingular": "suvoki",
+					"thirdSingular": "suvokia",
+					"firstPlural": "suvokiame, suvokiam",
+					"secondPlural": "suvokiate, suvokiat",
+					"thirdPlural": "suvokia"
+				},
+				"past": {
+					"firstSingular": "suvokiau",
+					"secondSingular": "suvokei",
+					"thirdSingular": "suvokė",
+					"firstPlural": "suvokėme, suvokėm",
+					"secondPlural": "suvokėte, suvokėt",
+					"thirdPlural": "suvokė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suvokdavau",
+					"secondSingular": "suvokdavai",
+					"thirdSingular": "suvokdavo",
+					"firstPlural": "suvokdavome, suvokdavom",
+					"secondPlural": "suvokdavote, suvokdavot",
+					"thirdPlural": "suvokdavo"
+				},
+				"future": {
+					"firstSingular": "suvoksiu",
+					"secondSingular": "suvoksi",
+					"thirdSingular": "suvoks",
+					"firstPlural": "suvoksime, suvoksim",
+					"secondPlural": "suvoksite, suvoksit",
+					"thirdPlural": "suvoks"
+				},
+				"conditional": {
+					"firstSingular": "suvokčiau",
+					"secondSingular": "suvoktum, suvoktumei",
+					"thirdSingular": "suvoktų",
+					"firstPlural": "suvoktumėme, suvoktumėm, suvoktume",
+					"secondPlural": "suvoktumėte, suvoktumėt",
+					"thirdPlural": "suvoktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suvok, suvoki",
+					"secondPlural": "suvokite, suvokit",
+					"firstPlural": "suvokime, suvokim"
 				}
 			}
 		}

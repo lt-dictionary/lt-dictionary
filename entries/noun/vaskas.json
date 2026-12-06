@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vãškas",
 	"plain": "vaškas",
+	"stressedForms": [
+		"vãškas"
+	],
+	"plainForms": [
+		"vaškas",
+		"vaškai",
+		"vaško",
+		"vaškų",
+		"vaškui",
+		"vaškams",
+		"vašką",
+		"vaškus",
+		"vašku",
+		"vaškais",
+		"vaške",
+		"vaškuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vaškaĩs",
 					"locative": "vaškuosè",
 					"vocative": "vaškaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaškas",
+					"genitive": "vaško",
+					"dative": "vaškui",
+					"accusative": "vašką",
+					"instrumental": "vašku",
+					"locative": "vaške",
+					"vocative": "vaške"
+				},
+				"plural": {
+					"nominative": "vaškai",
+					"genitive": "vaškų",
+					"dative": "vaškams",
+					"accusative": "vaškus",
+					"instrumental": "vaškais",
+					"locative": "vaškuose",
+					"vocative": "vaškai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "detektỹvas",
 	"plain": "detektyvas",
+	"stressedForms": [
+		"detektỹvas"
+	],
+	"plainForms": [
+		"detektyvas",
+		"detektyvai",
+		"detektyvo",
+		"detektyvų",
+		"detektyvui",
+		"detektyvams",
+		"detektyvą",
+		"detektyvus",
+		"detektyvu",
+		"detektyvais",
+		"detektyve",
+		"detektyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "detektỹvais",
 					"locative": "detektỹvuose",
 					"vocative": "detektỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "detektyvas",
+					"genitive": "detektyvo",
+					"dative": "detektyvui",
+					"accusative": "detektyvą",
+					"instrumental": "detektyvu",
+					"locative": "detektyve",
+					"vocative": "detektyve"
+				},
+				"plural": {
+					"nominative": "detektyvai",
+					"genitive": "detektyvų",
+					"dative": "detektyvams",
+					"accusative": "detektyvus",
+					"instrumental": "detektyvais",
+					"locative": "detektyvuose",
+					"vocative": "detektyvai"
 				}
 			}
 		}

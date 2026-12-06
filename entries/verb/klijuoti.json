@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "klijúoti",
 	"plain": "klijuoti",
+	"stressedForms": [
+		"klijúoti"
+	],
+	"plainForms": [
+		"klijuoti",
+		"klijuoju",
+		"klijavau",
+		"klijuodavau",
+		"klijuosiu",
+		"klijuočiau",
+		"klijuoji",
+		"klijavai",
+		"klijuodavai",
+		"klijuosi",
+		"klijuotum",
+		"klijuotumei",
+		"klijuoja",
+		"klijavo",
+		"klijuodavo",
+		"klijuos",
+		"klijuotų",
+		"klijuojame",
+		"klijuojam",
+		"klijavome",
+		"klijavom",
+		"klijuodavome",
+		"klijuodavom",
+		"klijuosime",
+		"klijuosim",
+		"klijuotumėme",
+		"klijuotumėm",
+		"klijuotume",
+		"klijuojate",
+		"klijuojat",
+		"klijavote",
+		"klijavot",
+		"klijuodavote",
+		"klijuodavot",
+		"klijuosite",
+		"klijuosit",
+		"klijuotumėte",
+		"klijuotumėt",
+		"klijuok",
+		"klijuoki",
+		"klijuokime",
+		"klijuokim",
+		"klijuokite",
+		"klijuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "klijúok, klijúoki",
 					"secondPlural": "klijúokite, klijúokit",
 					"firstPlural": "klijúokime, klijúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klijuoju",
+					"secondSingular": "klijuoji",
+					"thirdSingular": "klijuoja",
+					"firstPlural": "klijuojame, klijuojam",
+					"secondPlural": "klijuojate, klijuojat",
+					"thirdPlural": "klijuoja"
+				},
+				"past": {
+					"firstSingular": "klijavau",
+					"secondSingular": "klijavai",
+					"thirdSingular": "klijavo",
+					"firstPlural": "klijavome, klijavom",
+					"secondPlural": "klijavote, klijavot",
+					"thirdPlural": "klijavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klijuodavau",
+					"secondSingular": "klijuodavai",
+					"thirdSingular": "klijuodavo",
+					"firstPlural": "klijuodavome, klijuodavom",
+					"secondPlural": "klijuodavote, klijuodavot",
+					"thirdPlural": "klijuodavo"
+				},
+				"future": {
+					"firstSingular": "klijuosiu",
+					"secondSingular": "klijuosi",
+					"thirdSingular": "klijuos",
+					"firstPlural": "klijuosime, klijuosim",
+					"secondPlural": "klijuosite, klijuosit",
+					"thirdPlural": "klijuos"
+				},
+				"conditional": {
+					"firstSingular": "klijuočiau",
+					"secondSingular": "klijuotum, klijuotumei",
+					"thirdSingular": "klijuotų",
+					"firstPlural": "klijuotumėme, klijuotumėm, klijuotume",
+					"secondPlural": "klijuotumėte, klijuotumėt",
+					"thirdPlural": "klijuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klijuok, klijuoki",
+					"secondPlural": "klijuokite, klijuokit",
+					"firstPlural": "klijuokime, klijuokim"
 				}
 			}
 		}

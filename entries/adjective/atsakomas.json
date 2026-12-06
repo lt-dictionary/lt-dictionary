@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "atsãkomas",
 	"plain": "atsakomas",
+	"stressedForms": [
+		"atsãkomas"
+	],
+	"plainForms": [
+		"atsakomas",
+		"atsakomi",
+		"atsakoma",
+		"atsakomos",
+		"atsakomo",
+		"atsakomų",
+		"atsakomam",
+		"atsakomiems",
+		"atsakomai",
+		"atsakomoms",
+		"atsakomą",
+		"atsakomus",
+		"atsakomu",
+		"atsakomais",
+		"atsakomomis",
+		"atsakomame",
+		"atsakomuose",
+		"atsakomoje",
+		"atsakomose",
+		"atsakomasis",
+		"atsakomieji",
+		"atsakomoji",
+		"atsakomosios",
+		"atsakomojo",
+		"atsakomųjų",
+		"atsakomajam",
+		"atsakomiesiems",
+		"atsakomajai",
+		"atsakomosioms",
+		"atsakomąjį",
+		"atsakomuosius",
+		"atsakomąją",
+		"atsakomąsias",
+		"atsakomuoju",
+		"atsakomaisiais",
+		"atsakomąja",
+		"atsakomosiomis",
+		"atsakomajame",
+		"atsakomuosiuose",
+		"atsakomojoje",
+		"atsakomosiose",
+		"atsakomesnis",
+		"atsakomesni",
+		"atsakomesnė",
+		"atsakomesnės",
+		"atsakomesnio",
+		"atsakomesnių",
+		"atsakomesniam",
+		"atsakomesniems",
+		"atsakomesnei",
+		"atsakomesnėms",
+		"atsakomesnį",
+		"atsakomesnius",
+		"atsakomesnę",
+		"atsakomesnes",
+		"atsakomesniu",
+		"atsakomesniais",
+		"atsakomesne",
+		"atsakomesnėmis",
+		"atsakomesniame",
+		"atsakomesniuose",
+		"atsakomesnėje",
+		"atsakomesnėse",
+		"atsakomiausias",
+		"atsakomiausi",
+		"atsakomiausia",
+		"atsakomiausios",
+		"atsakomiausio",
+		"atsakomiausių",
+		"atsakomiausiam",
+		"atsakomiausiems",
+		"atsakomiausiai",
+		"atsakomiausioms",
+		"atsakomiausią",
+		"atsakomiausius",
+		"atsakomiausiu",
+		"atsakomiausiais",
+		"atsakomiausiomis",
+		"atsakomiausiame",
+		"atsakomiausiuose",
+		"atsakomiausioje",
+		"atsakomiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "atsakomiáusiomis",
 					"locative": "atsakomiáusiose",
 					"vocative": "atsakomiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atsakomas",
+					"genitive": "atsakomo",
+					"dative": "atsakomam",
+					"accusative": "atsakomą",
+					"instrumental": "atsakomu",
+					"locative": "atsakomame",
+					"vocative": "atsakomas"
+				},
+				"masculine.plural": {
+					"nominative": "atsakomi",
+					"genitive": "atsakomų",
+					"dative": "atsakomiems",
+					"accusative": "atsakomus",
+					"instrumental": "atsakomais",
+					"locative": "atsakomuose",
+					"vocative": "atsakomi"
+				},
+				"feminine.singular": {
+					"nominative": "atsakoma",
+					"genitive": "atsakomos",
+					"dative": "atsakomai",
+					"accusative": "atsakomą",
+					"instrumental": "atsakoma",
+					"locative": "atsakomoje",
+					"vocative": "atsakoma"
+				},
+				"feminine.plural": {
+					"nominative": "atsakomos",
+					"genitive": "atsakomų",
+					"dative": "atsakomoms",
+					"accusative": "atsakomas",
+					"instrumental": "atsakomomis",
+					"locative": "atsakomose",
+					"vocative": "atsakomos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atsakomasis",
+					"genitive": "atsakomojo",
+					"dative": "atsakomajam",
+					"accusative": "atsakomąjį",
+					"instrumental": "atsakomuoju",
+					"locative": "atsakomajame",
+					"vocative": "atsakomasis"
+				},
+				"masculine.plural": {
+					"nominative": "atsakomieji",
+					"genitive": "atsakomųjų",
+					"dative": "atsakomiesiems",
+					"accusative": "atsakomuosius",
+					"instrumental": "atsakomaisiais",
+					"locative": "atsakomuosiuose",
+					"vocative": "atsakomieji"
+				},
+				"feminine.singular": {
+					"nominative": "atsakomoji",
+					"genitive": "atsakomosios",
+					"dative": "atsakomajai",
+					"accusative": "atsakomąją",
+					"instrumental": "atsakomąja",
+					"locative": "atsakomojoje",
+					"vocative": "atsakomoji"
+				},
+				"feminine.plural": {
+					"nominative": "atsakomosios",
+					"genitive": "atsakomųjų",
+					"dative": "atsakomosioms",
+					"accusative": "atsakomąsias",
+					"instrumental": "atsakomosiomis",
+					"locative": "atsakomosiose",
+					"vocative": "atsakomosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "atsakomesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atsakomesnis",
+					"genitive": "atsakomesnio",
+					"dative": "atsakomesniam",
+					"accusative": "atsakomesnį",
+					"instrumental": "atsakomesniu",
+					"locative": "atsakomesniame",
+					"vocative": "atsakomesnis"
+				},
+				"masculine.plural": {
+					"nominative": "atsakomesni",
+					"genitive": "atsakomesnių",
+					"dative": "atsakomesniems",
+					"accusative": "atsakomesnius",
+					"instrumental": "atsakomesniais",
+					"locative": "atsakomesniuose",
+					"vocative": "atsakomesni"
+				},
+				"feminine.singular": {
+					"nominative": "atsakomesnė",
+					"genitive": "atsakomesnės",
+					"dative": "atsakomesnei",
+					"accusative": "atsakomesnę",
+					"instrumental": "atsakomesne",
+					"locative": "atsakomesnėje",
+					"vocative": "atsakomesnė"
+				},
+				"feminine.plural": {
+					"nominative": "atsakomesnės",
+					"genitive": "atsakomesnių",
+					"dative": "atsakomesnėms",
+					"accusative": "atsakomesnes",
+					"instrumental": "atsakomesnėmis",
+					"locative": "atsakomesnėse",
+					"vocative": "atsakomesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "atsakomiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "atsakomiausias",
+					"genitive": "atsakomiausio",
+					"dative": "atsakomiausiam",
+					"accusative": "atsakomiausią",
+					"instrumental": "atsakomiausiu",
+					"locative": "atsakomiausiame",
+					"vocative": "atsakomiausias"
+				},
+				"masculine.plural": {
+					"nominative": "atsakomiausi",
+					"genitive": "atsakomiausių",
+					"dative": "atsakomiausiems",
+					"accusative": "atsakomiausius",
+					"instrumental": "atsakomiausiais",
+					"locative": "atsakomiausiuose",
+					"vocative": "atsakomiausi"
+				},
+				"feminine.singular": {
+					"nominative": "atsakomiausia",
+					"genitive": "atsakomiausios",
+					"dative": "atsakomiausiai",
+					"accusative": "atsakomiausią",
+					"instrumental": "atsakomiausia",
+					"locative": "atsakomiausioje",
+					"vocative": "atsakomiausia"
+				},
+				"feminine.plural": {
+					"nominative": "atsakomiausios",
+					"genitive": "atsakomiausių",
+					"dative": "atsakomiausioms",
+					"accusative": "atsakomiausias",
+					"instrumental": "atsakomiausiomis",
+					"locative": "atsakomiausiose",
+					"vocative": "atsakomiausios"
 				}
 			}
 		}

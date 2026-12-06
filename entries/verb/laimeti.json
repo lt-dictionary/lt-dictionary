@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "laimė́ti",
 	"plain": "laimėti",
+	"stressedForms": [
+		"laimė́ti"
+	],
+	"plainForms": [
+		"laimėti",
+		"laimiu",
+		"laimėjau",
+		"laimėdavau",
+		"laimėsiu",
+		"laimėčiau",
+		"laimi",
+		"laimėjai",
+		"laimėdavai",
+		"laimėsi",
+		"laimėtum",
+		"laimėtumei",
+		"laimėjo",
+		"laimėdavo",
+		"laimės",
+		"laimėtų",
+		"laimime",
+		"laimim",
+		"laimėjome",
+		"laimėjom",
+		"laimėdavome",
+		"laimėdavom",
+		"laimėsime",
+		"laimėsim",
+		"laimėtumėme",
+		"laimėtumėm",
+		"laimėtume",
+		"laimite",
+		"laimit",
+		"laimėjote",
+		"laimėjot",
+		"laimėdavote",
+		"laimėdavot",
+		"laimėsite",
+		"laimėsit",
+		"laimėtumėte",
+		"laimėtumėt",
+		"laimėk",
+		"laimėki",
+		"laimėkime",
+		"laimėkim",
+		"laimėkite",
+		"laimėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "laimė́k, laimė́ki",
 					"secondPlural": "laimė́kite, laimė́kit",
 					"firstPlural": "laimė́kime, laimė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laimiu",
+					"secondSingular": "laimi",
+					"thirdSingular": "laimi",
+					"firstPlural": "laimime, laimim",
+					"secondPlural": "laimite, laimit",
+					"thirdPlural": "laimi"
+				},
+				"past": {
+					"firstSingular": "laimėjau",
+					"secondSingular": "laimėjai",
+					"thirdSingular": "laimėjo",
+					"firstPlural": "laimėjome, laimėjom",
+					"secondPlural": "laimėjote, laimėjot",
+					"thirdPlural": "laimėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "laimėdavau",
+					"secondSingular": "laimėdavai",
+					"thirdSingular": "laimėdavo",
+					"firstPlural": "laimėdavome, laimėdavom",
+					"secondPlural": "laimėdavote, laimėdavot",
+					"thirdPlural": "laimėdavo"
+				},
+				"future": {
+					"firstSingular": "laimėsiu",
+					"secondSingular": "laimėsi",
+					"thirdSingular": "laimės",
+					"firstPlural": "laimėsime, laimėsim",
+					"secondPlural": "laimėsite, laimėsit",
+					"thirdPlural": "laimės"
+				},
+				"conditional": {
+					"firstSingular": "laimėčiau",
+					"secondSingular": "laimėtum, laimėtumei",
+					"thirdSingular": "laimėtų",
+					"firstPlural": "laimėtumėme, laimėtumėm, laimėtume",
+					"secondPlural": "laimėtumėte, laimėtumėt",
+					"thirdPlural": "laimėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laimėk, laimėki",
+					"secondPlural": "laimėkite, laimėkit",
+					"firstPlural": "laimėkime, laimėkim"
 				}
 			}
 		}

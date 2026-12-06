@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "braidýti",
 	"plain": "braidyti",
+	"stressedForms": [
+		"braidýti"
+	],
+	"plainForms": [
+		"braidyti",
+		"braidau",
+		"braidžiau",
+		"braidydavau",
+		"braidysiu",
+		"braidyčiau",
+		"braidai",
+		"braidei",
+		"braidydavai",
+		"braidysi",
+		"braidytum",
+		"braidytumei",
+		"braido",
+		"braidė",
+		"braidydavo",
+		"braidys",
+		"braidytų",
+		"braidome",
+		"braidom",
+		"braidėme",
+		"braidėm",
+		"braidydavome",
+		"braidydavom",
+		"braidysime",
+		"braidysim",
+		"braidytumėme",
+		"braidytumėm",
+		"braidytume",
+		"braidote",
+		"braidot",
+		"braidėte",
+		"braidėt",
+		"braidydavote",
+		"braidydavot",
+		"braidysite",
+		"braidysit",
+		"braidytumėte",
+		"braidytumėt",
+		"braidyk",
+		"braidyki",
+		"braidykime",
+		"braidykim",
+		"braidykite",
+		"braidykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "braidýk, braidýki",
 					"secondPlural": "braidýkite, braidýkit",
 					"firstPlural": "braidýkime, braidýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "braidau",
+					"secondSingular": "braidai",
+					"thirdSingular": "braido",
+					"firstPlural": "braidome, braidom",
+					"secondPlural": "braidote, braidot",
+					"thirdPlural": "braido"
+				},
+				"past": {
+					"firstSingular": "braidžiau",
+					"secondSingular": "braidei",
+					"thirdSingular": "braidė",
+					"firstPlural": "braidėme, braidėm",
+					"secondPlural": "braidėte, braidėt",
+					"thirdPlural": "braidė"
+				},
+				"pastFrequent": {
+					"firstSingular": "braidydavau",
+					"secondSingular": "braidydavai",
+					"thirdSingular": "braidydavo",
+					"firstPlural": "braidydavome, braidydavom",
+					"secondPlural": "braidydavote, braidydavot",
+					"thirdPlural": "braidydavo"
+				},
+				"future": {
+					"firstSingular": "braidysiu",
+					"secondSingular": "braidysi",
+					"thirdSingular": "braidys",
+					"firstPlural": "braidysime, braidysim",
+					"secondPlural": "braidysite, braidysit",
+					"thirdPlural": "braidys"
+				},
+				"conditional": {
+					"firstSingular": "braidyčiau",
+					"secondSingular": "braidytum, braidytumei",
+					"thirdSingular": "braidytų",
+					"firstPlural": "braidytumėme, braidytumėm, braidytume",
+					"secondPlural": "braidytumėte, braidytumėt",
+					"thirdPlural": "braidytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "braidyk, braidyki",
+					"secondPlural": "braidykite, braidykit",
+					"firstPlural": "braidykime, braidykim"
 				}
 			}
 		}

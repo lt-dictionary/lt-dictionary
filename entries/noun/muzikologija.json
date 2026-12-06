@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "muzikològija",
 	"plain": "muzikologija",
+	"stressedForms": [
+		"muzikològija"
+	],
+	"plainForms": [
+		"muzikologija",
+		"muzikologijos",
+		"muzikologijų",
+		"muzikologijai",
+		"muzikologijoms",
+		"muzikologiją",
+		"muzikologijas",
+		"muzikologijomis",
+		"muzikologijoje",
+		"muzikologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "muzikològijomis",
 					"locative": "muzikològijose",
 					"vocative": "muzikològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "muzikologija",
+					"genitive": "muzikologijos",
+					"dative": "muzikologijai",
+					"accusative": "muzikologiją",
+					"instrumental": "muzikologija",
+					"locative": "muzikologijoje",
+					"vocative": "muzikologija"
+				},
+				"plural": {
+					"nominative": "muzikologijos",
+					"genitive": "muzikologijų",
+					"dative": "muzikologijoms",
+					"accusative": "muzikologijas",
+					"instrumental": "muzikologijomis",
+					"locative": "muzikologijose",
+					"vocative": "muzikologijos"
 				}
 			}
 		}

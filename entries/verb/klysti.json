@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "klýsti",
 	"plain": "klysti",
+	"stressedForms": [
+		"klýsti"
+	],
+	"plainForms": [
+		"klysti",
+		"klystu",
+		"klydau",
+		"klysdavau",
+		"klysiu",
+		"klysčiau",
+		"klydai",
+		"klysdavai",
+		"klysi",
+		"klystum",
+		"klystumei",
+		"klysta",
+		"klydo",
+		"klysdavo",
+		"klys",
+		"klystų",
+		"klystame",
+		"klystam",
+		"klydome",
+		"klydom",
+		"klysdavome",
+		"klysdavom",
+		"klysime",
+		"klysim",
+		"klystumėme",
+		"klystumėm",
+		"klystume",
+		"klystate",
+		"klystat",
+		"klydote",
+		"klydot",
+		"klysdavote",
+		"klysdavot",
+		"klysite",
+		"klysit",
+		"klystumėte",
+		"klystumėt",
+		"klysk",
+		"klyski",
+		"klyskime",
+		"klyskim",
+		"klyskite",
+		"klyskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "klýsk, klýski",
 					"secondPlural": "klýskite, klýskit",
 					"firstPlural": "klýskime, klýskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "klystu",
+					"secondSingular": "klysti",
+					"thirdSingular": "klysta",
+					"firstPlural": "klystame, klystam",
+					"secondPlural": "klystate, klystat",
+					"thirdPlural": "klysta"
+				},
+				"past": {
+					"firstSingular": "klydau",
+					"secondSingular": "klydai",
+					"thirdSingular": "klydo",
+					"firstPlural": "klydome, klydom",
+					"secondPlural": "klydote, klydot",
+					"thirdPlural": "klydo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klysdavau",
+					"secondSingular": "klysdavai",
+					"thirdSingular": "klysdavo",
+					"firstPlural": "klysdavome, klysdavom",
+					"secondPlural": "klysdavote, klysdavot",
+					"thirdPlural": "klysdavo"
+				},
+				"future": {
+					"firstSingular": "klysiu",
+					"secondSingular": "klysi",
+					"thirdSingular": "klys",
+					"firstPlural": "klysime, klysim",
+					"secondPlural": "klysite, klysit",
+					"thirdPlural": "klys"
+				},
+				"conditional": {
+					"firstSingular": "klysčiau",
+					"secondSingular": "klystum, klystumei",
+					"thirdSingular": "klystų",
+					"firstPlural": "klystumėme, klystumėm, klystume",
+					"secondPlural": "klystumėte, klystumėt",
+					"thirdPlural": "klystų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klysk, klyski",
+					"secondPlural": "klyskite, klyskit",
+					"firstPlural": "klyskime, klyskim"
 				}
 			}
 		}

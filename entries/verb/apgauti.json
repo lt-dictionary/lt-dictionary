@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apgáuti",
 	"plain": "apgauti",
+	"stressedForms": [
+		"apgáuti"
+	],
+	"plainForms": [
+		"apgauti",
+		"apgaunu",
+		"apgavau",
+		"apgaudavau",
+		"apgausiu",
+		"apgaučiau",
+		"apgauni",
+		"apgavai",
+		"apgaudavai",
+		"apgausi",
+		"apgautum",
+		"apgautumei",
+		"apgauna",
+		"apgavo",
+		"apgaudavo",
+		"apgaus",
+		"apgautų",
+		"apgauname",
+		"apgaunam",
+		"apgavome",
+		"apgavom",
+		"apgaudavome",
+		"apgaudavom",
+		"apgausime",
+		"apgausim",
+		"apgautumėme",
+		"apgautumėm",
+		"apgautume",
+		"apgaunate",
+		"apgaunat",
+		"apgavote",
+		"apgavot",
+		"apgaudavote",
+		"apgaudavot",
+		"apgausite",
+		"apgausit",
+		"apgautumėte",
+		"apgautumėt",
+		"apgauk",
+		"apgauki",
+		"apgaukime",
+		"apgaukim",
+		"apgaukite",
+		"apgaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apgáuk, apgáuki",
 					"secondPlural": "apgáukite, apgáukit",
 					"firstPlural": "apgáukime, apgáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apgaunu",
+					"secondSingular": "apgauni",
+					"thirdSingular": "apgauna",
+					"firstPlural": "apgauname, apgaunam",
+					"secondPlural": "apgaunate, apgaunat",
+					"thirdPlural": "apgauna"
+				},
+				"past": {
+					"firstSingular": "apgavau",
+					"secondSingular": "apgavai",
+					"thirdSingular": "apgavo",
+					"firstPlural": "apgavome, apgavom",
+					"secondPlural": "apgavote, apgavot",
+					"thirdPlural": "apgavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "apgaudavau",
+					"secondSingular": "apgaudavai",
+					"thirdSingular": "apgaudavo",
+					"firstPlural": "apgaudavome, apgaudavom",
+					"secondPlural": "apgaudavote, apgaudavot",
+					"thirdPlural": "apgaudavo"
+				},
+				"future": {
+					"firstSingular": "apgausiu",
+					"secondSingular": "apgausi",
+					"thirdSingular": "apgaus",
+					"firstPlural": "apgausime, apgausim",
+					"secondPlural": "apgausite, apgausit",
+					"thirdPlural": "apgaus"
+				},
+				"conditional": {
+					"firstSingular": "apgaučiau",
+					"secondSingular": "apgautum, apgautumei",
+					"thirdSingular": "apgautų",
+					"firstPlural": "apgautumėme, apgautumėm, apgautume",
+					"secondPlural": "apgautumėte, apgautumėt",
+					"thirdPlural": "apgautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apgauk, apgauki",
+					"secondPlural": "apgaukite, apgaukit",
+					"firstPlural": "apgaukime, apgaukim"
 				}
 			}
 		}

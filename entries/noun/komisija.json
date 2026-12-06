@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "komìsija",
 	"plain": "komisija",
+	"stressedForms": [
+		"komìsija"
+	],
+	"plainForms": [
+		"komisija",
+		"komisijos",
+		"komisijų",
+		"komisijai",
+		"komisijoms",
+		"komisiją",
+		"komisijas",
+		"komisijomis",
+		"komisijoje",
+		"komisijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "komìsijomis",
 					"locative": "komìsijose",
 					"vocative": "komìsijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komisija",
+					"genitive": "komisijos",
+					"dative": "komisijai",
+					"accusative": "komisiją",
+					"instrumental": "komisija",
+					"locative": "komisijoje",
+					"vocative": "komisija"
+				},
+				"plural": {
+					"nominative": "komisijos",
+					"genitive": "komisijų",
+					"dative": "komisijoms",
+					"accusative": "komisijas",
+					"instrumental": "komisijomis",
+					"locative": "komisijose",
+					"vocative": "komisijos"
 				}
 			}
 		}

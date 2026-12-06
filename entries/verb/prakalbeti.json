@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prakalbė́ti",
 	"plain": "prakalbėti",
+	"stressedForms": [
+		"prakalbė́ti"
+	],
+	"plainForms": [
+		"prakalbėti",
+		"prakalbu",
+		"prakalbėjau",
+		"prakalbėdavau",
+		"prakalbėsiu",
+		"prakalbėčiau",
+		"prakalbi",
+		"prakalbėjai",
+		"prakalbėdavai",
+		"prakalbėsi",
+		"prakalbėtum",
+		"prakalbėtumei",
+		"prakalba",
+		"prakalbėjo",
+		"prakalbėdavo",
+		"prakalbės",
+		"prakalbėtų",
+		"prakalbame",
+		"prakalbam",
+		"prakalbėjome",
+		"prakalbėjom",
+		"prakalbėdavome",
+		"prakalbėdavom",
+		"prakalbėsime",
+		"prakalbėsim",
+		"prakalbėtumėme",
+		"prakalbėtumėm",
+		"prakalbėtume",
+		"prakalbate",
+		"prakalbat",
+		"prakalbėjote",
+		"prakalbėjot",
+		"prakalbėdavote",
+		"prakalbėdavot",
+		"prakalbėsite",
+		"prakalbėsit",
+		"prakalbėtumėte",
+		"prakalbėtumėt",
+		"prakalbėk",
+		"prakalbėki",
+		"prakalbėkime",
+		"prakalbėkim",
+		"prakalbėkite",
+		"prakalbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prakalbė́k, prakalbė́ki",
 					"secondPlural": "prakalbė́kite, prakalbė́kit",
 					"firstPlural": "prakalbė́kime, prakalbė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prakalbu",
+					"secondSingular": "prakalbi",
+					"thirdSingular": "prakalba",
+					"firstPlural": "prakalbame, prakalbam",
+					"secondPlural": "prakalbate, prakalbat",
+					"thirdPlural": "prakalba"
+				},
+				"past": {
+					"firstSingular": "prakalbėjau",
+					"secondSingular": "prakalbėjai",
+					"thirdSingular": "prakalbėjo",
+					"firstPlural": "prakalbėjome, prakalbėjom",
+					"secondPlural": "prakalbėjote, prakalbėjot",
+					"thirdPlural": "prakalbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prakalbėdavau",
+					"secondSingular": "prakalbėdavai",
+					"thirdSingular": "prakalbėdavo",
+					"firstPlural": "prakalbėdavome, prakalbėdavom",
+					"secondPlural": "prakalbėdavote, prakalbėdavot",
+					"thirdPlural": "prakalbėdavo"
+				},
+				"future": {
+					"firstSingular": "prakalbėsiu",
+					"secondSingular": "prakalbėsi",
+					"thirdSingular": "prakalbės",
+					"firstPlural": "prakalbėsime, prakalbėsim",
+					"secondPlural": "prakalbėsite, prakalbėsit",
+					"thirdPlural": "prakalbės"
+				},
+				"conditional": {
+					"firstSingular": "prakalbėčiau",
+					"secondSingular": "prakalbėtum, prakalbėtumei",
+					"thirdSingular": "prakalbėtų",
+					"firstPlural": "prakalbėtumėme, prakalbėtumėm, prakalbėtume",
+					"secondPlural": "prakalbėtumėte, prakalbėtumėt",
+					"thirdPlural": "prakalbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prakalbėk, prakalbėki",
+					"secondPlural": "prakalbėkite, prakalbėkit",
+					"firstPlural": "prakalbėkime, prakalbėkim"
 				}
 			}
 		}

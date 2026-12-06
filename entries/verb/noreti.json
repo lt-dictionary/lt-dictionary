@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "norė́ti",
 	"plain": "norėti",
+	"stressedForms": [
+		"norė́ti"
+	],
+	"plainForms": [
+		"norėti",
+		"noriu",
+		"norėjau",
+		"norėdavau",
+		"norėsiu",
+		"norėčiau",
+		"nori",
+		"norėjai",
+		"norėdavai",
+		"norėsi",
+		"norėtum",
+		"norėtumei",
+		"norėjo",
+		"norėdavo",
+		"norės",
+		"norėtų",
+		"norime",
+		"norim",
+		"norėjome",
+		"norėjom",
+		"norėdavome",
+		"norėdavom",
+		"norėsime",
+		"norėsim",
+		"norėtumėme",
+		"norėtumėm",
+		"norėtume",
+		"norite",
+		"norit",
+		"norėjote",
+		"norėjot",
+		"norėdavote",
+		"norėdavot",
+		"norėsite",
+		"norėsit",
+		"norėtumėte",
+		"norėtumėt",
+		"norėk",
+		"norėki",
+		"norėkime",
+		"norėkim",
+		"norėkite",
+		"norėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "norė́k, norė́ki",
 					"secondPlural": "norė́kite, norė́kit",
 					"firstPlural": "norė́kime, norė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "noriu",
+					"secondSingular": "nori",
+					"thirdSingular": "nori",
+					"firstPlural": "norime, norim",
+					"secondPlural": "norite, norit",
+					"thirdPlural": "nori"
+				},
+				"past": {
+					"firstSingular": "norėjau",
+					"secondSingular": "norėjai",
+					"thirdSingular": "norėjo",
+					"firstPlural": "norėjome, norėjom",
+					"secondPlural": "norėjote, norėjot",
+					"thirdPlural": "norėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "norėdavau",
+					"secondSingular": "norėdavai",
+					"thirdSingular": "norėdavo",
+					"firstPlural": "norėdavome, norėdavom",
+					"secondPlural": "norėdavote, norėdavot",
+					"thirdPlural": "norėdavo"
+				},
+				"future": {
+					"firstSingular": "norėsiu",
+					"secondSingular": "norėsi",
+					"thirdSingular": "norės",
+					"firstPlural": "norėsime, norėsim",
+					"secondPlural": "norėsite, norėsit",
+					"thirdPlural": "norės"
+				},
+				"conditional": {
+					"firstSingular": "norėčiau",
+					"secondSingular": "norėtum, norėtumei",
+					"thirdSingular": "norėtų",
+					"firstPlural": "norėtumėme, norėtumėm, norėtume",
+					"secondPlural": "norėtumėte, norėtumėt",
+					"thirdPlural": "norėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "norėk, norėki",
+					"secondPlural": "norėkite, norėkit",
+					"firstPlural": "norėkime, norėkim"
 				}
 			}
 		}

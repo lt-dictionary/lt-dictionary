@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "saujà",
 	"plain": "sauja",
+	"stressedForms": [
+		"saujà"
+	],
+	"plainForms": [
+		"sauja",
+		"saujos",
+		"saujų",
+		"saujai",
+		"saujoms",
+		"saują",
+		"saujas",
+		"saujomis",
+		"saujoje",
+		"saujose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "saujomìs",
 					"locative": "saujosè",
 					"vocative": "saũjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sauja",
+					"genitive": "saujos",
+					"dative": "saujai",
+					"accusative": "saują",
+					"instrumental": "sauja",
+					"locative": "saujoje",
+					"vocative": "sauja"
+				},
+				"plural": {
+					"nominative": "saujos",
+					"genitive": "saujų",
+					"dative": "saujoms",
+					"accusative": "saujas",
+					"instrumental": "saujomis",
+					"locative": "saujose",
+					"vocative": "saujos"
 				}
 			}
 		}

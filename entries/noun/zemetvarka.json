@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žemė́tvarka",
 	"plain": "žemėtvarka",
+	"stressedForms": [
+		"žemė́tvarka"
+	],
+	"plainForms": [
+		"žemėtvarka",
+		"žemėtvarkos",
+		"žemėtvarkų",
+		"žemėtvarkai",
+		"žemėtvarkoms",
+		"žemėtvarką",
+		"žemėtvarkas",
+		"žemėtvarkomis",
+		"žemėtvarkoje",
+		"žemėtvarkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žemė́tvarkomis",
 					"locative": "žemė́tvarkose",
 					"vocative": "žemė́tvarkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žemėtvarka",
+					"genitive": "žemėtvarkos",
+					"dative": "žemėtvarkai",
+					"accusative": "žemėtvarką",
+					"instrumental": "žemėtvarka",
+					"locative": "žemėtvarkoje",
+					"vocative": "žemėtvarka"
+				},
+				"plural": {
+					"nominative": "žemėtvarkos",
+					"genitive": "žemėtvarkų",
+					"dative": "žemėtvarkoms",
+					"accusative": "žemėtvarkas",
+					"instrumental": "žemėtvarkomis",
+					"locative": "žemėtvarkose",
+					"vocative": "žemėtvarkos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šónas",
 	"plain": "šonas",
+	"stressedForms": [
+		"šónas"
+	],
+	"plainForms": [
+		"šonas",
+		"šonai",
+		"šono",
+		"šonų",
+		"šonui",
+		"šonams",
+		"šoną",
+		"šonus",
+		"šonu",
+		"šonais",
+		"šone",
+		"šonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šonaĩs",
 					"locative": "šonuosè",
 					"vocative": "šonaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šonas",
+					"genitive": "šono",
+					"dative": "šonui",
+					"accusative": "šoną",
+					"instrumental": "šonu",
+					"locative": "šone",
+					"vocative": "šone"
+				},
+				"plural": {
+					"nominative": "šonai",
+					"genitive": "šonų",
+					"dative": "šonams",
+					"accusative": "šonus",
+					"instrumental": "šonais",
+					"locative": "šonuose",
+					"vocative": "šonai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "lóva",
 	"plain": "lova",
+	"stressedForms": [
+		"lóva"
+	],
+	"plainForms": [
+		"lova",
+		"lovos",
+		"lovų",
+		"lovai",
+		"lovoms",
+		"lovą",
+		"lovas",
+		"lovomis",
+		"lovoje",
+		"lovose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "lóvomis",
 					"locative": "lóvose",
 					"vocative": "lóvos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lova",
+					"genitive": "lovos",
+					"dative": "lovai",
+					"accusative": "lovą",
+					"instrumental": "lova",
+					"locative": "lovoje",
+					"vocative": "lova"
+				},
+				"plural": {
+					"nominative": "lovos",
+					"genitive": "lovų",
+					"dative": "lovoms",
+					"accusative": "lovas",
+					"instrumental": "lovomis",
+					"locative": "lovose",
+					"vocative": "lovos"
 				}
 			}
 		}

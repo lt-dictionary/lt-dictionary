@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "elektrònas",
 	"plain": "elektronas",
+	"stressedForms": [
+		"elektrònas"
+	],
+	"plainForms": [
+		"elektronas",
+		"elektronai",
+		"elektrono",
+		"elektronų",
+		"elektronui",
+		"elektronams",
+		"elektroną",
+		"elektronus",
+		"elektronu",
+		"elektronais",
+		"elektrone",
+		"elektronuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "elektrònais",
 					"locative": "elektrònuose",
 					"vocative": "elektrònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "elektronas",
+					"genitive": "elektrono",
+					"dative": "elektronui",
+					"accusative": "elektroną",
+					"instrumental": "elektronu",
+					"locative": "elektrone",
+					"vocative": "elektrone"
+				},
+				"plural": {
+					"nominative": "elektronai",
+					"genitive": "elektronų",
+					"dative": "elektronams",
+					"accusative": "elektronus",
+					"instrumental": "elektronais",
+					"locative": "elektronuose",
+					"vocative": "elektronai"
 				}
 			}
 		}

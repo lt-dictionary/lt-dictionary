@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "klaustùkas",
 	"plain": "klaustukas",
+	"stressedForms": [
+		"klaustùkas"
+	],
+	"plainForms": [
+		"klaustukas",
+		"klaustukai",
+		"klaustuko",
+		"klaustukų",
+		"klaustukui",
+		"klaustukams",
+		"klaustuką",
+		"klaustukus",
+		"klaustuku",
+		"klaustukais",
+		"klaustuke",
+		"klaustukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "klaustùkais",
 					"locative": "klaustùkuose",
 					"vocative": "klaustùkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klaustukas",
+					"genitive": "klaustuko",
+					"dative": "klaustukui",
+					"accusative": "klaustuką",
+					"instrumental": "klaustuku",
+					"locative": "klaustuke",
+					"vocative": "klaustuke"
+				},
+				"plural": {
+					"nominative": "klaustukai",
+					"genitive": "klaustukų",
+					"dative": "klaustukams",
+					"accusative": "klaustukus",
+					"instrumental": "klaustukais",
+					"locative": "klaustukuose",
+					"vocative": "klaustukai"
 				}
 			}
 		}

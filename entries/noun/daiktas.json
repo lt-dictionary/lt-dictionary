@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dáiktas",
 	"plain": "daiktas",
+	"stressedForms": [
+		"dáiktas"
+	],
+	"plainForms": [
+		"daiktas",
+		"daiktai",
+		"daikto",
+		"daiktų",
+		"daiktui",
+		"daiktams",
+		"daiktą",
+		"daiktus",
+		"daiktu",
+		"daiktais",
+		"daikte",
+		"daiktuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "daiktaĩs",
 					"locative": "daiktuosè",
 					"vocative": "daiktaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "daiktas",
+					"genitive": "daikto",
+					"dative": "daiktui",
+					"accusative": "daiktą",
+					"instrumental": "daiktu",
+					"locative": "daikte",
+					"vocative": "daikte"
+				},
+				"plural": {
+					"nominative": "daiktai",
+					"genitive": "daiktų",
+					"dative": "daiktams",
+					"accusative": "daiktus",
+					"instrumental": "daiktais",
+					"locative": "daiktuose",
+					"vocative": "daiktai"
 				}
 			}
 		}

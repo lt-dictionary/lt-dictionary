@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "moterìs",
 	"plain": "moteris",
+	"stressedForms": [
+		"moterìs"
+	],
+	"plainForms": [
+		"moteris",
+		"moterys",
+		"moteries",
+		"moterių",
+		"moteriai",
+		"moterims",
+		"moterį",
+		"moterimi",
+		"moterimis",
+		"moteryje",
+		"moteryse",
+		"moterie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "moterimìs",
 					"locative": "moterysè",
 					"vocative": "móterys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "moteris",
+					"genitive": "moteries",
+					"dative": "moteriai",
+					"accusative": "moterį",
+					"instrumental": "moterimi",
+					"locative": "moteryje",
+					"vocative": "moterie"
+				},
+				"plural": {
+					"nominative": "moterys",
+					"genitive": "moterių",
+					"dative": "moterims",
+					"accusative": "moteris",
+					"instrumental": "moterimis",
+					"locative": "moteryse",
+					"vocative": "moterys"
 				}
 			}
 		}

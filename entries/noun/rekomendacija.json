@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rekomendãcija",
 	"plain": "rekomendacija",
+	"stressedForms": [
+		"rekomendãcija"
+	],
+	"plainForms": [
+		"rekomendacija",
+		"rekomendacijos",
+		"rekomendacijų",
+		"rekomendacijai",
+		"rekomendacijoms",
+		"rekomendaciją",
+		"rekomendacijas",
+		"rekomendacijomis",
+		"rekomendacijoje",
+		"rekomendacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rekomendãcijomis",
 					"locative": "rekomendãcijose",
 					"vocative": "rekomendãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rekomendacija",
+					"genitive": "rekomendacijos",
+					"dative": "rekomendacijai",
+					"accusative": "rekomendaciją",
+					"instrumental": "rekomendacija",
+					"locative": "rekomendacijoje",
+					"vocative": "rekomendacija"
+				},
+				"plural": {
+					"nominative": "rekomendacijos",
+					"genitive": "rekomendacijų",
+					"dative": "rekomendacijoms",
+					"accusative": "rekomendacijas",
+					"instrumental": "rekomendacijomis",
+					"locative": "rekomendacijose",
+					"vocative": "rekomendacijos"
 				}
 			}
 		}

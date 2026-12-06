@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šiknà",
 	"plain": "šikna",
+	"stressedForms": [
+		"šiknà"
+	],
+	"plainForms": [
+		"šikna",
+		"šiknos",
+		"šiknų",
+		"šiknai",
+		"šiknoms",
+		"šikną",
+		"šiknas",
+		"šiknomis",
+		"šiknoje",
+		"šiknose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šiknomìs",
 					"locative": "šiknosè",
 					"vocative": "šìknos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šikna",
+					"genitive": "šiknos",
+					"dative": "šiknai",
+					"accusative": "šikną",
+					"instrumental": "šikna",
+					"locative": "šiknoje",
+					"vocative": "šikna"
+				},
+				"plural": {
+					"nominative": "šiknos",
+					"genitive": "šiknų",
+					"dative": "šiknoms",
+					"accusative": "šiknas",
+					"instrumental": "šiknomis",
+					"locative": "šiknose",
+					"vocative": "šiknos"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "advõkas",
 	"plain": "advokas",
+	"stressedForms": [
+		"advõkas"
+	],
+	"plainForms": [
+		"advokas",
+		"advokai",
+		"advoko",
+		"advokų",
+		"advokui",
+		"advokams",
+		"advoką",
+		"advokus",
+		"advoku",
+		"advokais",
+		"advoke",
+		"advokuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "advõkais",
 					"locative": "advõkuose",
 					"vocative": "advõkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "advokas",
+					"genitive": "advoko",
+					"dative": "advokui",
+					"accusative": "advoką",
+					"instrumental": "advoku",
+					"locative": "advoke",
+					"vocative": "advoke"
+				},
+				"plural": {
+					"nominative": "advokai",
+					"genitive": "advokų",
+					"dative": "advokams",
+					"accusative": "advokus",
+					"instrumental": "advokais",
+					"locative": "advokuose",
+					"vocative": "advokai"
 				}
 			}
 		}

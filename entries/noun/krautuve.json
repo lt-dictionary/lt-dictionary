@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "krautùvė",
 	"plain": "krautuvė",
+	"stressedForms": [
+		"krautùvė"
+	],
+	"plainForms": [
+		"krautuvė",
+		"krautuvės",
+		"krautuvių",
+		"krautuvei",
+		"krautuvėms",
+		"krautuvę",
+		"krautuves",
+		"krautuve",
+		"krautuvėmis",
+		"krautuvėje",
+		"krautuvėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "krautùvėmis",
 					"locative": "krautùvėse",
 					"vocative": "krautùvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "krautuvė",
+					"genitive": "krautuvės",
+					"dative": "krautuvei",
+					"accusative": "krautuvę",
+					"instrumental": "krautuve",
+					"locative": "krautuvėje",
+					"vocative": "krautuve"
+				},
+				"plural": {
+					"nominative": "krautuvės",
+					"genitive": "krautuvių",
+					"dative": "krautuvėms",
+					"accusative": "krautuves",
+					"instrumental": "krautuvėmis",
+					"locative": "krautuvėse",
+					"vocative": "krautuvės"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "viẽtininkas",
 	"plain": "vietininkas",
+	"stressedForms": [
+		"viẽtininkas"
+	],
+	"plainForms": [
+		"vietininkas",
+		"vietininkai",
+		"vietininko",
+		"vietininkų",
+		"vietininkui",
+		"vietininkams",
+		"vietininką",
+		"vietininkus",
+		"vietininku",
+		"vietininkais",
+		"vietininke",
+		"vietininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "viẽtininkais",
 					"locative": "viẽtininkuose",
 					"vocative": "viẽtininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vietininkas",
+					"genitive": "vietininko",
+					"dative": "vietininkui",
+					"accusative": "vietininką",
+					"instrumental": "vietininku",
+					"locative": "vietininke",
+					"vocative": "vietininke"
+				},
+				"plural": {
+					"nominative": "vietininkai",
+					"genitive": "vietininkų",
+					"dative": "vietininkams",
+					"accusative": "vietininkus",
+					"instrumental": "vietininkais",
+					"locative": "vietininkuose",
+					"vocative": "vietininkai"
 				}
 			}
 		}

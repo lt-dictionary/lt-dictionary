@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "rumùniškas",
 	"plain": "rumuniškas",
+	"stressedForms": [
+		"rumùniškas"
+	],
+	"plainForms": [
+		"rumuniškas",
+		"rumuniški",
+		"rumuniška",
+		"rumuniškos",
+		"rumuniško",
+		"rumuniškų",
+		"rumuniškam",
+		"rumuniškiems",
+		"rumuniškai",
+		"rumuniškoms",
+		"rumunišką",
+		"rumuniškus",
+		"rumunišku",
+		"rumuniškais",
+		"rumuniškomis",
+		"rumuniškame",
+		"rumuniškuose",
+		"rumuniškoje",
+		"rumuniškose",
+		"rumuniškasis",
+		"rumuniškieji",
+		"rumuniškoji",
+		"rumuniškosios",
+		"rumuniškojo",
+		"rumuniškųjų",
+		"rumuniškajam",
+		"rumuniškiesiems",
+		"rumuniškajai",
+		"rumuniškosioms",
+		"rumuniškąjį",
+		"rumuniškuosius",
+		"rumuniškąją",
+		"rumuniškąsias",
+		"rumuniškuoju",
+		"rumuniškaisiais",
+		"rumuniškąja",
+		"rumuniškosiomis",
+		"rumuniškajame",
+		"rumuniškuosiuose",
+		"rumuniškojoje",
+		"rumuniškosiose",
+		"rumuniškesnis",
+		"rumuniškesni",
+		"rumuniškesnė",
+		"rumuniškesnės",
+		"rumuniškesnio",
+		"rumuniškesnių",
+		"rumuniškesniam",
+		"rumuniškesniems",
+		"rumuniškesnei",
+		"rumuniškesnėms",
+		"rumuniškesnį",
+		"rumuniškesnius",
+		"rumuniškesnę",
+		"rumuniškesnes",
+		"rumuniškesniu",
+		"rumuniškesniais",
+		"rumuniškesne",
+		"rumuniškesnėmis",
+		"rumuniškesniame",
+		"rumuniškesniuose",
+		"rumuniškesnėje",
+		"rumuniškesnėse",
+		"rumuniškiausias",
+		"rumuniškiausi",
+		"rumuniškiausia",
+		"rumuniškiausios",
+		"rumuniškiausio",
+		"rumuniškiausių",
+		"rumuniškiausiam",
+		"rumuniškiausiems",
+		"rumuniškiausiai",
+		"rumuniškiausioms",
+		"rumuniškiausią",
+		"rumuniškiausius",
+		"rumuniškiausiu",
+		"rumuniškiausiais",
+		"rumuniškiausiomis",
+		"rumuniškiausiame",
+		"rumuniškiausiuose",
+		"rumuniškiausioje",
+		"rumuniškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "rumuniškiáusiomis",
 					"locative": "rumuniškiáusiose",
 					"vocative": "rumuniškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rumuniškas",
+					"genitive": "rumuniško",
+					"dative": "rumuniškam",
+					"accusative": "rumunišką",
+					"instrumental": "rumunišku",
+					"locative": "rumuniškame",
+					"vocative": "rumuniškas"
+				},
+				"masculine.plural": {
+					"nominative": "rumuniški",
+					"genitive": "rumuniškų",
+					"dative": "rumuniškiems",
+					"accusative": "rumuniškus",
+					"instrumental": "rumuniškais",
+					"locative": "rumuniškuose",
+					"vocative": "rumuniški"
+				},
+				"feminine.singular": {
+					"nominative": "rumuniška",
+					"genitive": "rumuniškos",
+					"dative": "rumuniškai",
+					"accusative": "rumunišką",
+					"instrumental": "rumuniška",
+					"locative": "rumuniškoje",
+					"vocative": "rumuniška"
+				},
+				"feminine.plural": {
+					"nominative": "rumuniškos",
+					"genitive": "rumuniškų",
+					"dative": "rumuniškoms",
+					"accusative": "rumuniškas",
+					"instrumental": "rumuniškomis",
+					"locative": "rumuniškose",
+					"vocative": "rumuniškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rumuniškasis",
+					"genitive": "rumuniškojo",
+					"dative": "rumuniškajam",
+					"accusative": "rumuniškąjį",
+					"instrumental": "rumuniškuoju",
+					"locative": "rumuniškajame",
+					"vocative": "rumuniškasis"
+				},
+				"masculine.plural": {
+					"nominative": "rumuniškieji",
+					"genitive": "rumuniškųjų",
+					"dative": "rumuniškiesiems",
+					"accusative": "rumuniškuosius",
+					"instrumental": "rumuniškaisiais",
+					"locative": "rumuniškuosiuose",
+					"vocative": "rumuniškieji"
+				},
+				"feminine.singular": {
+					"nominative": "rumuniškoji",
+					"genitive": "rumuniškosios",
+					"dative": "rumuniškajai",
+					"accusative": "rumuniškąją",
+					"instrumental": "rumuniškąja",
+					"locative": "rumuniškojoje",
+					"vocative": "rumuniškoji"
+				},
+				"feminine.plural": {
+					"nominative": "rumuniškosios",
+					"genitive": "rumuniškųjų",
+					"dative": "rumuniškosioms",
+					"accusative": "rumuniškąsias",
+					"instrumental": "rumuniškosiomis",
+					"locative": "rumuniškosiose",
+					"vocative": "rumuniškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "rumuniškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rumuniškesnis",
+					"genitive": "rumuniškesnio",
+					"dative": "rumuniškesniam",
+					"accusative": "rumuniškesnį",
+					"instrumental": "rumuniškesniu",
+					"locative": "rumuniškesniame",
+					"vocative": "rumuniškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "rumuniškesni",
+					"genitive": "rumuniškesnių",
+					"dative": "rumuniškesniems",
+					"accusative": "rumuniškesnius",
+					"instrumental": "rumuniškesniais",
+					"locative": "rumuniškesniuose",
+					"vocative": "rumuniškesni"
+				},
+				"feminine.singular": {
+					"nominative": "rumuniškesnė",
+					"genitive": "rumuniškesnės",
+					"dative": "rumuniškesnei",
+					"accusative": "rumuniškesnę",
+					"instrumental": "rumuniškesne",
+					"locative": "rumuniškesnėje",
+					"vocative": "rumuniškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "rumuniškesnės",
+					"genitive": "rumuniškesnių",
+					"dative": "rumuniškesnėms",
+					"accusative": "rumuniškesnes",
+					"instrumental": "rumuniškesnėmis",
+					"locative": "rumuniškesnėse",
+					"vocative": "rumuniškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "rumuniškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rumuniškiausias",
+					"genitive": "rumuniškiausio",
+					"dative": "rumuniškiausiam",
+					"accusative": "rumuniškiausią",
+					"instrumental": "rumuniškiausiu",
+					"locative": "rumuniškiausiame",
+					"vocative": "rumuniškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "rumuniškiausi",
+					"genitive": "rumuniškiausių",
+					"dative": "rumuniškiausiems",
+					"accusative": "rumuniškiausius",
+					"instrumental": "rumuniškiausiais",
+					"locative": "rumuniškiausiuose",
+					"vocative": "rumuniškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "rumuniškiausia",
+					"genitive": "rumuniškiausios",
+					"dative": "rumuniškiausiai",
+					"accusative": "rumuniškiausią",
+					"instrumental": "rumuniškiausia",
+					"locative": "rumuniškiausioje",
+					"vocative": "rumuniškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "rumuniškiausios",
+					"genitive": "rumuniškiausių",
+					"dative": "rumuniškiausioms",
+					"accusative": "rumuniškiausias",
+					"instrumental": "rumuniškiausiomis",
+					"locative": "rumuniškiausiose",
+					"vocative": "rumuniškiausios"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šarmà",
 	"plain": "šarma",
+	"stressedForms": [
+		"šarmà"
+	],
+	"plainForms": [
+		"šarma",
+		"šarmos",
+		"šarmų",
+		"šarmai",
+		"šarmoms",
+		"šarmą",
+		"šarmas",
+		"šarmomis",
+		"šarmoje",
+		"šarmose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šarmomìs",
 					"locative": "šarmosè",
 					"vocative": "šar̃mos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šarma",
+					"genitive": "šarmos",
+					"dative": "šarmai",
+					"accusative": "šarmą",
+					"instrumental": "šarma",
+					"locative": "šarmoje",
+					"vocative": "šarma"
+				},
+				"plural": {
+					"nominative": "šarmos",
+					"genitive": "šarmų",
+					"dative": "šarmoms",
+					"accusative": "šarmas",
+					"instrumental": "šarmomis",
+					"locative": "šarmose",
+					"vocative": "šarmos"
 				}
 			}
 		}

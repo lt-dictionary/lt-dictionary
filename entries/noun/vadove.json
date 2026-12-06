@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vadòvė",
 	"plain": "vadovė",
+	"stressedForms": [
+		"vadòvė"
+	],
+	"plainForms": [
+		"vadovė",
+		"vadovės",
+		"vadovių",
+		"vadovei",
+		"vadovėms",
+		"vadovę",
+		"vadoves",
+		"vadove",
+		"vadovėmis",
+		"vadovėje",
+		"vadovėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vadòvėmis",
 					"locative": "vadòvėse",
 					"vocative": "vadòvės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vadovė",
+					"genitive": "vadovės",
+					"dative": "vadovei",
+					"accusative": "vadovę",
+					"instrumental": "vadove",
+					"locative": "vadovėje",
+					"vocative": "vadove"
+				},
+				"plural": {
+					"nominative": "vadovės",
+					"genitive": "vadovių",
+					"dative": "vadovėms",
+					"accusative": "vadoves",
+					"instrumental": "vadovėmis",
+					"locative": "vadovėse",
+					"vocative": "vadovės"
 				}
 			}
 		}

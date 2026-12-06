@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "akcentològija",
 	"plain": "akcentologija",
+	"stressedForms": [
+		"akcentològija"
+	],
+	"plainForms": [
+		"akcentologija",
+		"akcentologijos",
+		"akcentologijų",
+		"akcentologijai",
+		"akcentologijoms",
+		"akcentologiją",
+		"akcentologijas",
+		"akcentologijomis",
+		"akcentologijoje",
+		"akcentologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "akcentològijomis",
 					"locative": "akcentològijose",
 					"vocative": "akcentològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akcentologija",
+					"genitive": "akcentologijos",
+					"dative": "akcentologijai",
+					"accusative": "akcentologiją",
+					"instrumental": "akcentologija",
+					"locative": "akcentologijoje",
+					"vocative": "akcentologija"
+				},
+				"plural": {
+					"nominative": "akcentologijos",
+					"genitive": "akcentologijų",
+					"dative": "akcentologijoms",
+					"accusative": "akcentologijas",
+					"instrumental": "akcentologijomis",
+					"locative": "akcentologijose",
+					"vocative": "akcentologijos"
 				}
 			}
 		}

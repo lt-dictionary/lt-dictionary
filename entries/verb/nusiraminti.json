@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nusirãminti",
 	"plain": "nusiraminti",
+	"stressedForms": [
+		"nusirãminti"
+	],
+	"plainForms": [
+		"nusiraminti",
+		"nusiraminu",
+		"nusiraminau",
+		"nusiramindavau",
+		"nusiraminsiu",
+		"nusiraminčiau",
+		"nusiramini",
+		"nusiraminai",
+		"nusiramindavai",
+		"nusiraminsi",
+		"nusiramintum",
+		"nusiramintumei",
+		"nusiramina",
+		"nusiramino",
+		"nusiramindavo",
+		"nusiramins",
+		"nusiramintų",
+		"nusiraminame",
+		"nusiraminam",
+		"nusiraminome",
+		"nusiraminom",
+		"nusiramindavome",
+		"nusiramindavom",
+		"nusiraminsime",
+		"nusiraminsim",
+		"nusiramintumėme",
+		"nusiramintumėm",
+		"nusiramintume",
+		"nusiraminate",
+		"nusiraminat",
+		"nusiraminote",
+		"nusiraminot",
+		"nusiramindavote",
+		"nusiramindavot",
+		"nusiraminsite",
+		"nusiraminsit",
+		"nusiramintumėte",
+		"nusiramintumėt",
+		"nusiramink",
+		"nusiraminki",
+		"nusiraminkime",
+		"nusiraminkim",
+		"nusiraminkite",
+		"nusiraminkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nusirãmink, nusirãminki",
 					"secondPlural": "nusirãminkite, nusirãminkit",
 					"firstPlural": "nusirãminkime, nusirãminkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nusiraminu",
+					"secondSingular": "nusiramini",
+					"thirdSingular": "nusiramina",
+					"firstPlural": "nusiraminame, nusiraminam",
+					"secondPlural": "nusiraminate, nusiraminat",
+					"thirdPlural": "nusiramina"
+				},
+				"past": {
+					"firstSingular": "nusiraminau",
+					"secondSingular": "nusiraminai",
+					"thirdSingular": "nusiramino",
+					"firstPlural": "nusiraminome, nusiraminom",
+					"secondPlural": "nusiraminote, nusiraminot",
+					"thirdPlural": "nusiramino"
+				},
+				"pastFrequent": {
+					"firstSingular": "nusiramindavau",
+					"secondSingular": "nusiramindavai",
+					"thirdSingular": "nusiramindavo",
+					"firstPlural": "nusiramindavome, nusiramindavom",
+					"secondPlural": "nusiramindavote, nusiramindavot",
+					"thirdPlural": "nusiramindavo"
+				},
+				"future": {
+					"firstSingular": "nusiraminsiu",
+					"secondSingular": "nusiraminsi",
+					"thirdSingular": "nusiramins",
+					"firstPlural": "nusiraminsime, nusiraminsim",
+					"secondPlural": "nusiraminsite, nusiraminsit",
+					"thirdPlural": "nusiramins"
+				},
+				"conditional": {
+					"firstSingular": "nusiraminčiau",
+					"secondSingular": "nusiramintum, nusiramintumei",
+					"thirdSingular": "nusiramintų",
+					"firstPlural": "nusiramintumėme, nusiramintumėm, nusiramintume",
+					"secondPlural": "nusiramintumėte, nusiramintumėt",
+					"thirdPlural": "nusiramintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nusiramink, nusiraminki",
+					"secondPlural": "nusiraminkite, nusiraminkit",
+					"firstPlural": "nusiraminkime, nusiraminkim"
 				}
 			}
 		}

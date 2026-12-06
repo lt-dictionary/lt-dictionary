@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vir̃bas",
 	"plain": "virbas",
+	"stressedForms": [
+		"vir̃bas"
+	],
+	"plainForms": [
+		"virbas",
+		"virbai",
+		"virbo",
+		"virbų",
+		"virbui",
+		"virbams",
+		"virbą",
+		"virbus",
+		"virbu",
+		"virbais",
+		"virbe",
+		"virbuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "virbaĩs",
 					"locative": "virbuosè",
 					"vocative": "virbaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "virbas",
+					"genitive": "virbo",
+					"dative": "virbui",
+					"accusative": "virbą",
+					"instrumental": "virbu",
+					"locative": "virbe",
+					"vocative": "virbe"
+				},
+				"plural": {
+					"nominative": "virbai",
+					"genitive": "virbų",
+					"dative": "virbams",
+					"accusative": "virbus",
+					"instrumental": "virbais",
+					"locative": "virbuose",
+					"vocative": "virbai"
 				}
 			}
 		}

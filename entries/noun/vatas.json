@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vãtas",
 	"plain": "vatas",
+	"stressedForms": [
+		"vãtas"
+	],
+	"plainForms": [
+		"vatas",
+		"vatai",
+		"vato",
+		"vatų",
+		"vatui",
+		"vatams",
+		"vatą",
+		"vatus",
+		"vatu",
+		"vatais",
+		"vate",
+		"vatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vãtais",
 					"locative": "vãtuose",
 					"vocative": "vãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vatas",
+					"genitive": "vato",
+					"dative": "vatui",
+					"accusative": "vatą",
+					"instrumental": "vatu",
+					"locative": "vate",
+					"vocative": "vate"
+				},
+				"plural": {
+					"nominative": "vatai",
+					"genitive": "vatų",
+					"dative": "vatams",
+					"accusative": "vatus",
+					"instrumental": "vatais",
+					"locative": "vatuose",
+					"vocative": "vatai"
 				}
 			}
 		}

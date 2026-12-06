@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kárpis",
 	"plain": "karpis",
+	"stressedForms": [
+		"kárpis"
+	],
+	"plainForms": [
+		"karpis",
+		"karpiai",
+		"karpio",
+		"karpių",
+		"karpiui",
+		"karpiams",
+		"karpį",
+		"karpius",
+		"karpiu",
+		"karpiais",
+		"karpyje",
+		"karpiuose",
+		"karpi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kárpiais",
 					"locative": "kárpiuose",
 					"vocative": "kárpiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karpis",
+					"genitive": "karpio",
+					"dative": "karpiui",
+					"accusative": "karpį",
+					"instrumental": "karpiu",
+					"locative": "karpyje",
+					"vocative": "karpi"
+				},
+				"plural": {
+					"nominative": "karpiai",
+					"genitive": "karpių",
+					"dative": "karpiams",
+					"accusative": "karpius",
+					"instrumental": "karpiais",
+					"locative": "karpiuose",
+					"vocative": "karpiai"
 				}
 			}
 		}

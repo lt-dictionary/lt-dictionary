@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "ìlgas",
 	"plain": "ilgas",
+	"stressedForms": [
+		"ìlgas"
+	],
+	"plainForms": [
+		"ilgas",
+		"ilgi",
+		"ilga",
+		"ilgos",
+		"ilgo",
+		"ilgų",
+		"ilgam",
+		"ilgiems",
+		"ilgai",
+		"ilgoms",
+		"ilgą",
+		"ilgus",
+		"ilgu",
+		"ilgais",
+		"ilgomis",
+		"ilgame",
+		"ilguose",
+		"ilgoje",
+		"ilgose",
+		"ilgasis",
+		"ilgieji",
+		"ilgoji",
+		"ilgosios",
+		"ilgojo",
+		"ilgųjų",
+		"ilgajam",
+		"ilgiesiems",
+		"ilgajai",
+		"ilgosioms",
+		"ilgąjį",
+		"ilguosius",
+		"ilgąją",
+		"ilgąsias",
+		"ilguoju",
+		"ilgaisiais",
+		"ilgąja",
+		"ilgosiomis",
+		"ilgajame",
+		"ilguosiuose",
+		"ilgojoje",
+		"ilgosiose",
+		"ilgesnis",
+		"ilgesni",
+		"ilgesnė",
+		"ilgesnės",
+		"ilgesnio",
+		"ilgesnių",
+		"ilgesniam",
+		"ilgesniems",
+		"ilgesnei",
+		"ilgesnėms",
+		"ilgesnį",
+		"ilgesnius",
+		"ilgesnę",
+		"ilgesnes",
+		"ilgesniu",
+		"ilgesniais",
+		"ilgesne",
+		"ilgesnėmis",
+		"ilgesniame",
+		"ilgesniuose",
+		"ilgesnėje",
+		"ilgesnėse",
+		"ilgiausias",
+		"ilgiausi",
+		"ilgiausia",
+		"ilgiausios",
+		"ilgiausio",
+		"ilgiausių",
+		"ilgiausiam",
+		"ilgiausiems",
+		"ilgiausiai",
+		"ilgiausioms",
+		"ilgiausią",
+		"ilgiausius",
+		"ilgiausiu",
+		"ilgiausiais",
+		"ilgiausiomis",
+		"ilgiausiame",
+		"ilgiausiuose",
+		"ilgiausioje",
+		"ilgiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "ilgiáusiomis",
 					"locative": "ilgiáusiose",
 					"vocative": "ilgiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgas",
+					"genitive": "ilgo",
+					"dative": "ilgam",
+					"accusative": "ilgą",
+					"instrumental": "ilgu",
+					"locative": "ilgame",
+					"vocative": "ilgas"
+				},
+				"masculine.plural": {
+					"nominative": "ilgi",
+					"genitive": "ilgų",
+					"dative": "ilgiems",
+					"accusative": "ilgus",
+					"instrumental": "ilgais",
+					"locative": "ilguose",
+					"vocative": "ilgi"
+				},
+				"feminine.singular": {
+					"nominative": "ilga",
+					"genitive": "ilgos",
+					"dative": "ilgai",
+					"accusative": "ilgą",
+					"instrumental": "ilga",
+					"locative": "ilgoje",
+					"vocative": "ilga"
+				},
+				"feminine.plural": {
+					"nominative": "ilgos",
+					"genitive": "ilgų",
+					"dative": "ilgoms",
+					"accusative": "ilgas",
+					"instrumental": "ilgomis",
+					"locative": "ilgose",
+					"vocative": "ilgos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgasis",
+					"genitive": "ilgojo",
+					"dative": "ilgajam",
+					"accusative": "ilgąjį",
+					"instrumental": "ilguoju",
+					"locative": "ilgajame",
+					"vocative": "ilgasis"
+				},
+				"masculine.plural": {
+					"nominative": "ilgieji",
+					"genitive": "ilgųjų",
+					"dative": "ilgiesiems",
+					"accusative": "ilguosius",
+					"instrumental": "ilgaisiais",
+					"locative": "ilguosiuose",
+					"vocative": "ilgieji"
+				},
+				"feminine.singular": {
+					"nominative": "ilgoji",
+					"genitive": "ilgosios",
+					"dative": "ilgajai",
+					"accusative": "ilgąją",
+					"instrumental": "ilgąja",
+					"locative": "ilgojoje",
+					"vocative": "ilgoji"
+				},
+				"feminine.plural": {
+					"nominative": "ilgosios",
+					"genitive": "ilgųjų",
+					"dative": "ilgosioms",
+					"accusative": "ilgąsias",
+					"instrumental": "ilgosiomis",
+					"locative": "ilgosiose",
+					"vocative": "ilgosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "ilgesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgesnis",
+					"genitive": "ilgesnio",
+					"dative": "ilgesniam",
+					"accusative": "ilgesnį",
+					"instrumental": "ilgesniu",
+					"locative": "ilgesniame",
+					"vocative": "ilgesnis"
+				},
+				"masculine.plural": {
+					"nominative": "ilgesni",
+					"genitive": "ilgesnių",
+					"dative": "ilgesniems",
+					"accusative": "ilgesnius",
+					"instrumental": "ilgesniais",
+					"locative": "ilgesniuose",
+					"vocative": "ilgesni"
+				},
+				"feminine.singular": {
+					"nominative": "ilgesnė",
+					"genitive": "ilgesnės",
+					"dative": "ilgesnei",
+					"accusative": "ilgesnę",
+					"instrumental": "ilgesne",
+					"locative": "ilgesnėje",
+					"vocative": "ilgesnė"
+				},
+				"feminine.plural": {
+					"nominative": "ilgesnės",
+					"genitive": "ilgesnių",
+					"dative": "ilgesnėms",
+					"accusative": "ilgesnes",
+					"instrumental": "ilgesnėmis",
+					"locative": "ilgesnėse",
+					"vocative": "ilgesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "ilgiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "ilgiausias",
+					"genitive": "ilgiausio",
+					"dative": "ilgiausiam",
+					"accusative": "ilgiausią",
+					"instrumental": "ilgiausiu",
+					"locative": "ilgiausiame",
+					"vocative": "ilgiausias"
+				},
+				"masculine.plural": {
+					"nominative": "ilgiausi",
+					"genitive": "ilgiausių",
+					"dative": "ilgiausiems",
+					"accusative": "ilgiausius",
+					"instrumental": "ilgiausiais",
+					"locative": "ilgiausiuose",
+					"vocative": "ilgiausi"
+				},
+				"feminine.singular": {
+					"nominative": "ilgiausia",
+					"genitive": "ilgiausios",
+					"dative": "ilgiausiai",
+					"accusative": "ilgiausią",
+					"instrumental": "ilgiausia",
+					"locative": "ilgiausioje",
+					"vocative": "ilgiausia"
+				},
+				"feminine.plural": {
+					"nominative": "ilgiausios",
+					"genitive": "ilgiausių",
+					"dative": "ilgiausioms",
+					"accusative": "ilgiausias",
+					"instrumental": "ilgiausiomis",
+					"locative": "ilgiausiose",
+					"vocative": "ilgiausios"
 				}
 			}
 		}

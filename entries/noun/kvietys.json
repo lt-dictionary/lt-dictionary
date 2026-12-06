@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "kvietỹs",
 	"plain": "kvietys",
+	"stressedForms": [
+		"kvietỹs"
+	],
+	"plainForms": [
+		"kvietys",
+		"kviečiai",
+		"kviečio",
+		"kviečių",
+		"kviečiui",
+		"kviečiams",
+		"kvietį",
+		"kviečius",
+		"kviečiu",
+		"kviečiais",
+		"kvietyje",
+		"kviečiuose",
+		"kviety"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "kviečiaĩs",
 					"locative": "kviečiuosè",
 					"vocative": "kviečiaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kvietys",
+					"genitive": "kviečio",
+					"dative": "kviečiui",
+					"accusative": "kvietį",
+					"instrumental": "kviečiu",
+					"locative": "kvietyje",
+					"vocative": "kviety"
+				},
+				"plural": {
+					"nominative": "kviečiai",
+					"genitive": "kviečių",
+					"dative": "kviečiams",
+					"accusative": "kviečius",
+					"instrumental": "kviečiais",
+					"locative": "kviečiuose",
+					"vocative": "kviečiai"
 				}
 			}
 		}

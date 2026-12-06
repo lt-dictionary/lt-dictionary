@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "išimtìs",
 	"plain": "išimtis",
+	"stressedForms": [
+		"išimtìs"
+	],
+	"plainForms": [
+		"išimtis",
+		"išimtys",
+		"išimties",
+		"išimčių",
+		"išimčiai",
+		"išimtims",
+		"išimtį",
+		"išimtimi",
+		"išimtimis",
+		"išimtyje",
+		"išimtyse",
+		"išimtie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "išimtimìs",
 					"locative": "išimtysè",
 					"vocative": "ìšimtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "išimtis",
+					"genitive": "išimties",
+					"dative": "išimčiai",
+					"accusative": "išimtį",
+					"instrumental": "išimtimi",
+					"locative": "išimtyje",
+					"vocative": "išimtie"
+				},
+				"plural": {
+					"nominative": "išimtys",
+					"genitive": "išimčių",
+					"dative": "išimtims",
+					"accusative": "išimtis",
+					"instrumental": "išimtimis",
+					"locative": "išimtyse",
+					"vocative": "išimtys"
 				}
 			}
 		}

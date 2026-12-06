@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žiedýnas",
 	"plain": "žiedynas",
+	"stressedForms": [
+		"žiedýnas"
+	],
+	"plainForms": [
+		"žiedynas",
+		"žiedynai",
+		"žiedyno",
+		"žiedynų",
+		"žiedynui",
+		"žiedynams",
+		"žiedyną",
+		"žiedynus",
+		"žiedynu",
+		"žiedynais",
+		"žiedyne",
+		"žiedynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žiedýnais",
 					"locative": "žiedýnuose",
 					"vocative": "žiedýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žiedynas",
+					"genitive": "žiedyno",
+					"dative": "žiedynui",
+					"accusative": "žiedyną",
+					"instrumental": "žiedynu",
+					"locative": "žiedyne",
+					"vocative": "žiedyne"
+				},
+				"plural": {
+					"nominative": "žiedynai",
+					"genitive": "žiedynų",
+					"dative": "žiedynams",
+					"accusative": "žiedynus",
+					"instrumental": "žiedynais",
+					"locative": "žiedynuose",
+					"vocative": "žiedynai"
 				}
 			}
 		}

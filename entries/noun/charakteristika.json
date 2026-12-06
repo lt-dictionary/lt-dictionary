@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "charakterìstika",
 	"plain": "charakteristika",
+	"stressedForms": [
+		"charakterìstika"
+	],
+	"plainForms": [
+		"charakteristika",
+		"charakteristikos",
+		"charakteristikų",
+		"charakteristikai",
+		"charakteristikoms",
+		"charakteristiką",
+		"charakteristikas",
+		"charakteristikomis",
+		"charakteristikoje",
+		"charakteristikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "charakterìstikomis",
 					"locative": "charakterìstikose",
 					"vocative": "charakterìstikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "charakteristika",
+					"genitive": "charakteristikos",
+					"dative": "charakteristikai",
+					"accusative": "charakteristiką",
+					"instrumental": "charakteristika",
+					"locative": "charakteristikoje",
+					"vocative": "charakteristika"
+				},
+				"plural": {
+					"nominative": "charakteristikos",
+					"genitive": "charakteristikų",
+					"dative": "charakteristikoms",
+					"accusative": "charakteristikas",
+					"instrumental": "charakteristikomis",
+					"locative": "charakteristikose",
+					"vocative": "charakteristikos"
 				}
 			}
 		}

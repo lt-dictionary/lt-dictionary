@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "interèsas",
 	"plain": "interesas",
+	"stressedForms": [
+		"interèsas"
+	],
+	"plainForms": [
+		"interesas",
+		"interesai",
+		"intereso",
+		"interesų",
+		"interesui",
+		"interesams",
+		"interesą",
+		"interesus",
+		"interesu",
+		"interesais",
+		"interese",
+		"interesuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "interèsais",
 					"locative": "interèsuose",
 					"vocative": "interèsai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "interesas",
+					"genitive": "intereso",
+					"dative": "interesui",
+					"accusative": "interesą",
+					"instrumental": "interesu",
+					"locative": "interese",
+					"vocative": "interese"
+				},
+				"plural": {
+					"nominative": "interesai",
+					"genitive": "interesų",
+					"dative": "interesams",
+					"accusative": "interesus",
+					"instrumental": "interesais",
+					"locative": "interesuose",
+					"vocative": "interesai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kománda",
 	"plain": "komanda",
+	"stressedForms": [
+		"kománda"
+	],
+	"plainForms": [
+		"komanda",
+		"komandos",
+		"komandų",
+		"komandai",
+		"komandoms",
+		"komandą",
+		"komandas",
+		"komandomis",
+		"komandoje",
+		"komandose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "komándomis",
 					"locative": "komándose",
 					"vocative": "komándos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komanda",
+					"genitive": "komandos",
+					"dative": "komandai",
+					"accusative": "komandą",
+					"instrumental": "komanda",
+					"locative": "komandoje",
+					"vocative": "komanda"
+				},
+				"plural": {
+					"nominative": "komandos",
+					"genitive": "komandų",
+					"dative": "komandoms",
+					"accusative": "komandas",
+					"instrumental": "komandomis",
+					"locative": "komandose",
+					"vocative": "komandos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aptar̃ti",
 	"plain": "aptarti",
+	"stressedForms": [
+		"aptar̃ti"
+	],
+	"plainForms": [
+		"aptarti",
+		"aptariu",
+		"aptariau",
+		"aptardavau",
+		"aptarsiu",
+		"aptarčiau",
+		"aptari",
+		"aptarei",
+		"aptardavai",
+		"aptarsi",
+		"aptartum",
+		"aptartumei",
+		"aptaria",
+		"aptarė",
+		"aptardavo",
+		"aptars",
+		"aptartų",
+		"aptariame",
+		"aptariam",
+		"aptarėme",
+		"aptarėm",
+		"aptardavome",
+		"aptardavom",
+		"aptarsime",
+		"aptarsim",
+		"aptartumėme",
+		"aptartumėm",
+		"aptartume",
+		"aptariate",
+		"aptariat",
+		"aptarėte",
+		"aptarėt",
+		"aptardavote",
+		"aptardavot",
+		"aptarsite",
+		"aptarsit",
+		"aptartumėte",
+		"aptartumėt",
+		"aptark",
+		"aptarki",
+		"aptarkime",
+		"aptarkim",
+		"aptarkite",
+		"aptarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aptar̃k, aptar̃ki",
 					"secondPlural": "aptar̃kite, aptar̃kit",
 					"firstPlural": "aptar̃kime, aptar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aptariu",
+					"secondSingular": "aptari",
+					"thirdSingular": "aptaria",
+					"firstPlural": "aptariame, aptariam",
+					"secondPlural": "aptariate, aptariat",
+					"thirdPlural": "aptaria"
+				},
+				"past": {
+					"firstSingular": "aptariau",
+					"secondSingular": "aptarei",
+					"thirdSingular": "aptarė",
+					"firstPlural": "aptarėme, aptarėm",
+					"secondPlural": "aptarėte, aptarėt",
+					"thirdPlural": "aptarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "aptardavau",
+					"secondSingular": "aptardavai",
+					"thirdSingular": "aptardavo",
+					"firstPlural": "aptardavome, aptardavom",
+					"secondPlural": "aptardavote, aptardavot",
+					"thirdPlural": "aptardavo"
+				},
+				"future": {
+					"firstSingular": "aptarsiu",
+					"secondSingular": "aptarsi",
+					"thirdSingular": "aptars",
+					"firstPlural": "aptarsime, aptarsim",
+					"secondPlural": "aptarsite, aptarsit",
+					"thirdPlural": "aptars"
+				},
+				"conditional": {
+					"firstSingular": "aptarčiau",
+					"secondSingular": "aptartum, aptartumei",
+					"thirdSingular": "aptartų",
+					"firstPlural": "aptartumėme, aptartumėm, aptartume",
+					"secondPlural": "aptartumėte, aptartumėt",
+					"thirdPlural": "aptartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aptark, aptarki",
+					"secondPlural": "aptarkite, aptarkit",
+					"firstPlural": "aptarkime, aptarkim"
 				}
 			}
 		}

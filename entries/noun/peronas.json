@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "perònas",
 	"plain": "peronas",
+	"stressedForms": [
+		"perònas"
+	],
+	"plainForms": [
+		"peronas",
+		"peronai",
+		"perono",
+		"peronų",
+		"peronui",
+		"peronams",
+		"peroną",
+		"peronus",
+		"peronu",
+		"peronais",
+		"perone",
+		"peronuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "perònais",
 					"locative": "perònuose",
 					"vocative": "perònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "peronas",
+					"genitive": "perono",
+					"dative": "peronui",
+					"accusative": "peroną",
+					"instrumental": "peronu",
+					"locative": "perone",
+					"vocative": "perone"
+				},
+				"plural": {
+					"nominative": "peronai",
+					"genitive": "peronų",
+					"dative": "peronams",
+					"accusative": "peronus",
+					"instrumental": "peronais",
+					"locative": "peronuose",
+					"vocative": "peronai"
 				}
 			}
 		}

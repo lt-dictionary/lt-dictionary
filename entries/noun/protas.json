@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prõtas",
 	"plain": "protas",
+	"stressedForms": [
+		"prõtas"
+	],
+	"plainForms": [
+		"protas",
+		"protai",
+		"proto",
+		"protų",
+		"protui",
+		"protams",
+		"protą",
+		"protus",
+		"protu",
+		"protais",
+		"prote",
+		"protuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prõtais",
 					"locative": "prõtuose",
 					"vocative": "prõtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "protas",
+					"genitive": "proto",
+					"dative": "protui",
+					"accusative": "protą",
+					"instrumental": "protu",
+					"locative": "prote",
+					"vocative": "prote"
+				},
+				"plural": {
+					"nominative": "protai",
+					"genitive": "protų",
+					"dative": "protams",
+					"accusative": "protus",
+					"instrumental": "protais",
+					"locative": "protuose",
+					"vocative": "protai"
 				}
 			}
 		}

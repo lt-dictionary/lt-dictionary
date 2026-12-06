@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "íetininkas",
 	"plain": "ietininkas",
+	"stressedForms": [
+		"íetininkas"
+	],
+	"plainForms": [
+		"ietininkas",
+		"ietininkai",
+		"ietininko",
+		"ietininkų",
+		"ietininkui",
+		"ietininkams",
+		"ietininką",
+		"ietininkus",
+		"ietininku",
+		"ietininkais",
+		"ietininke",
+		"ietininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "íetininkais",
 					"locative": "íetininkuose",
 					"vocative": "íetininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ietininkas",
+					"genitive": "ietininko",
+					"dative": "ietininkui",
+					"accusative": "ietininką",
+					"instrumental": "ietininku",
+					"locative": "ietininke",
+					"vocative": "ietininke"
+				},
+				"plural": {
+					"nominative": "ietininkai",
+					"genitive": "ietininkų",
+					"dative": "ietininkams",
+					"accusative": "ietininkus",
+					"instrumental": "ietininkais",
+					"locative": "ietininkuose",
+					"vocative": "ietininkai"
 				}
 			}
 		}

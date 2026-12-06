@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "monar̃chija",
 	"plain": "monarchija",
+	"stressedForms": [
+		"monar̃chija"
+	],
+	"plainForms": [
+		"monarchija",
+		"monarchijos",
+		"monarchijų",
+		"monarchijai",
+		"monarchijoms",
+		"monarchiją",
+		"monarchijas",
+		"monarchijomis",
+		"monarchijoje",
+		"monarchijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "monar̃chijomis",
 					"locative": "monar̃chijose",
 					"vocative": "monar̃chijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "monarchija",
+					"genitive": "monarchijos",
+					"dative": "monarchijai",
+					"accusative": "monarchiją",
+					"instrumental": "monarchija",
+					"locative": "monarchijoje",
+					"vocative": "monarchija"
+				},
+				"plural": {
+					"nominative": "monarchijos",
+					"genitive": "monarchijų",
+					"dative": "monarchijoms",
+					"accusative": "monarchijas",
+					"instrumental": "monarchijomis",
+					"locative": "monarchijose",
+					"vocative": "monarchijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "iškeliáuti",
 	"plain": "iškeliauti",
+	"stressedForms": [
+		"iškeliáuti"
+	],
+	"plainForms": [
+		"iškeliauti",
+		"iškeliauju",
+		"iškeliavau",
+		"iškeliaudavau",
+		"iškeliausiu",
+		"iškeliaučiau",
+		"iškeliauji",
+		"iškeliavai",
+		"iškeliaudavai",
+		"iškeliausi",
+		"iškeliautum",
+		"iškeliautumei",
+		"iškeliauja",
+		"iškeliavo",
+		"iškeliaudavo",
+		"iškeliaus",
+		"iškeliautų",
+		"iškeliaujame",
+		"iškeliaujam",
+		"iškeliavome",
+		"iškeliavom",
+		"iškeliaudavome",
+		"iškeliaudavom",
+		"iškeliausime",
+		"iškeliausim",
+		"iškeliautumėme",
+		"iškeliautumėm",
+		"iškeliautume",
+		"iškeliaujate",
+		"iškeliaujat",
+		"iškeliavote",
+		"iškeliavot",
+		"iškeliaudavote",
+		"iškeliaudavot",
+		"iškeliausite",
+		"iškeliausit",
+		"iškeliautumėte",
+		"iškeliautumėt",
+		"iškeliauk",
+		"iškeliauki",
+		"iškeliaukime",
+		"iškeliaukim",
+		"iškeliaukite",
+		"iškeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "iškeliáuk, iškeliáuki",
 					"secondPlural": "iškeliáukite, iškeliáukit",
 					"firstPlural": "iškeliáukime, iškeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "iškeliauju",
+					"secondSingular": "iškeliauji",
+					"thirdSingular": "iškeliauja",
+					"firstPlural": "iškeliaujame, iškeliaujam",
+					"secondPlural": "iškeliaujate, iškeliaujat",
+					"thirdPlural": "iškeliauja"
+				},
+				"past": {
+					"firstSingular": "iškeliavau",
+					"secondSingular": "iškeliavai",
+					"thirdSingular": "iškeliavo",
+					"firstPlural": "iškeliavome, iškeliavom",
+					"secondPlural": "iškeliavote, iškeliavot",
+					"thirdPlural": "iškeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "iškeliaudavau",
+					"secondSingular": "iškeliaudavai",
+					"thirdSingular": "iškeliaudavo",
+					"firstPlural": "iškeliaudavome, iškeliaudavom",
+					"secondPlural": "iškeliaudavote, iškeliaudavot",
+					"thirdPlural": "iškeliaudavo"
+				},
+				"future": {
+					"firstSingular": "iškeliausiu",
+					"secondSingular": "iškeliausi",
+					"thirdSingular": "iškeliaus",
+					"firstPlural": "iškeliausime, iškeliausim",
+					"secondPlural": "iškeliausite, iškeliausit",
+					"thirdPlural": "iškeliaus"
+				},
+				"conditional": {
+					"firstSingular": "iškeliaučiau",
+					"secondSingular": "iškeliautum, iškeliautumei",
+					"thirdSingular": "iškeliautų",
+					"firstPlural": "iškeliautumėme, iškeliautumėm, iškeliautume",
+					"secondPlural": "iškeliautumėte, iškeliautumėt",
+					"thirdPlural": "iškeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "iškeliauk, iškeliauki",
+					"secondPlural": "iškeliaukite, iškeliaukit",
+					"firstPlural": "iškeliaukime, iškeliaukim"
 				}
 			}
 		}

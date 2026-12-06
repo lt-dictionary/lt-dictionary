@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "agentūrà",
 	"plain": "agentūra",
+	"stressedForms": [
+		"agentūrà"
+	],
+	"plainForms": [
+		"agentūra",
+		"agentūros",
+		"agentūrų",
+		"agentūrai",
+		"agentūroms",
+		"agentūrą",
+		"agentūras",
+		"agentūromis",
+		"agentūroje",
+		"agentūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "agentū̃romis",
 					"locative": "agentū̃rose",
 					"vocative": "agentū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "agentūra",
+					"genitive": "agentūros",
+					"dative": "agentūrai",
+					"accusative": "agentūrą",
+					"instrumental": "agentūra",
+					"locative": "agentūroje",
+					"vocative": "agentūra"
+				},
+				"plural": {
+					"nominative": "agentūros",
+					"genitive": "agentūrų",
+					"dative": "agentūroms",
+					"accusative": "agentūras",
+					"instrumental": "agentūromis",
+					"locative": "agentūrose",
+					"vocative": "agentūros"
 				}
 			}
 		}

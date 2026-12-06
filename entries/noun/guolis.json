@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "guõlis",
 	"plain": "guolis",
+	"stressedForms": [
+		"guõlis"
+	],
+	"plainForms": [
+		"guolis",
+		"guoliai",
+		"guolio",
+		"guolių",
+		"guoliui",
+		"guoliams",
+		"guolį",
+		"guolius",
+		"guoliu",
+		"guoliais",
+		"guolyje",
+		"guoliuose",
+		"guoli"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "guõliais",
 					"locative": "guõliuose",
 					"vocative": "guõliai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "guolis",
+					"genitive": "guolio",
+					"dative": "guoliui",
+					"accusative": "guolį",
+					"instrumental": "guoliu",
+					"locative": "guolyje",
+					"vocative": "guoli"
+				},
+				"plural": {
+					"nominative": "guoliai",
+					"genitive": "guolių",
+					"dative": "guoliams",
+					"accusative": "guolius",
+					"instrumental": "guoliais",
+					"locative": "guoliuose",
+					"vocative": "guoliai"
 				}
 			}
 		}

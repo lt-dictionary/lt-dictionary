@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fakultètas",
 	"plain": "fakultetas",
+	"stressedForms": [
+		"fakultètas"
+	],
+	"plainForms": [
+		"fakultetas",
+		"fakultetai",
+		"fakulteto",
+		"fakultetų",
+		"fakultetui",
+		"fakultetams",
+		"fakultetą",
+		"fakultetus",
+		"fakultetu",
+		"fakultetais",
+		"fakultete",
+		"fakultetuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fakultètais",
 					"locative": "fakultètuose",
 					"vocative": "fakultètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fakultetas",
+					"genitive": "fakulteto",
+					"dative": "fakultetui",
+					"accusative": "fakultetą",
+					"instrumental": "fakultetu",
+					"locative": "fakultete",
+					"vocative": "fakultete"
+				},
+				"plural": {
+					"nominative": "fakultetai",
+					"genitive": "fakultetų",
+					"dative": "fakultetams",
+					"accusative": "fakultetus",
+					"instrumental": "fakultetais",
+					"locative": "fakultetuose",
+					"vocative": "fakultetai"
 				}
 			}
 		}

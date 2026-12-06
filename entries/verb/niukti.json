@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "niùkti",
 	"plain": "niukti",
+	"stressedForms": [
+		"niùkti"
+	],
+	"plainForms": [
+		"niukti",
+		"niukiu",
+		"niukiau",
+		"niukdavau",
+		"niuksiu",
+		"niukčiau",
+		"niuki",
+		"niukei",
+		"niukdavai",
+		"niuksi",
+		"niuktum",
+		"niuktumei",
+		"niukia",
+		"niukė",
+		"niukdavo",
+		"niuks",
+		"niuktų",
+		"niukiame",
+		"niukiam",
+		"niukėme",
+		"niukėm",
+		"niukdavome",
+		"niukdavom",
+		"niuksime",
+		"niuksim",
+		"niuktumėme",
+		"niuktumėm",
+		"niuktume",
+		"niukiate",
+		"niukiat",
+		"niukėte",
+		"niukėt",
+		"niukdavote",
+		"niukdavot",
+		"niuksite",
+		"niuksit",
+		"niuktumėte",
+		"niuktumėt",
+		"niuk",
+		"niukime",
+		"niukim",
+		"niukite",
+		"niukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "niùk, niùki",
 					"secondPlural": "niùkite, niùkit",
 					"firstPlural": "niùkime, niùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "niukiu",
+					"secondSingular": "niuki",
+					"thirdSingular": "niukia",
+					"firstPlural": "niukiame, niukiam",
+					"secondPlural": "niukiate, niukiat",
+					"thirdPlural": "niukia"
+				},
+				"past": {
+					"firstSingular": "niukiau",
+					"secondSingular": "niukei",
+					"thirdSingular": "niukė",
+					"firstPlural": "niukėme, niukėm",
+					"secondPlural": "niukėte, niukėt",
+					"thirdPlural": "niukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "niukdavau",
+					"secondSingular": "niukdavai",
+					"thirdSingular": "niukdavo",
+					"firstPlural": "niukdavome, niukdavom",
+					"secondPlural": "niukdavote, niukdavot",
+					"thirdPlural": "niukdavo"
+				},
+				"future": {
+					"firstSingular": "niuksiu",
+					"secondSingular": "niuksi",
+					"thirdSingular": "niuks",
+					"firstPlural": "niuksime, niuksim",
+					"secondPlural": "niuksite, niuksit",
+					"thirdPlural": "niuks"
+				},
+				"conditional": {
+					"firstSingular": "niukčiau",
+					"secondSingular": "niuktum, niuktumei",
+					"thirdSingular": "niuktų",
+					"firstPlural": "niuktumėme, niuktumėm, niuktume",
+					"secondPlural": "niuktumėte, niuktumėt",
+					"thirdPlural": "niuktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "niuk, niuki",
+					"secondPlural": "niukite, niukit",
+					"firstPlural": "niukime, niukim"
 				}
 			}
 		}

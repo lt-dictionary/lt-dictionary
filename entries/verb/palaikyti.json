@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "palaikýti",
 	"plain": "palaikyti",
+	"stressedForms": [
+		"palaikýti"
+	],
+	"plainForms": [
+		"palaikyti",
+		"palaikau",
+		"palaikiau",
+		"palaikydavau",
+		"palaikysiu",
+		"palaikyčiau",
+		"palaikai",
+		"palaikei",
+		"palaikydavai",
+		"palaikysi",
+		"palaikytum",
+		"palaikytumei",
+		"palaiko",
+		"palaikė",
+		"palaikydavo",
+		"palaikys",
+		"palaikytų",
+		"palaikome",
+		"palaikom",
+		"palaikėme",
+		"palaikėm",
+		"palaikydavome",
+		"palaikydavom",
+		"palaikysime",
+		"palaikysim",
+		"palaikytumėme",
+		"palaikytumėm",
+		"palaikytume",
+		"palaikote",
+		"palaikot",
+		"palaikėte",
+		"palaikėt",
+		"palaikydavote",
+		"palaikydavot",
+		"palaikysite",
+		"palaikysit",
+		"palaikytumėte",
+		"palaikytumėt",
+		"palaikyk",
+		"palaikyki",
+		"palaikykime",
+		"palaikykim",
+		"palaikykite",
+		"palaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "palaikýk, palaikýki",
 					"secondPlural": "palaikýkite, palaikýkit",
 					"firstPlural": "palaikýkime, palaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "palaikau",
+					"secondSingular": "palaikai",
+					"thirdSingular": "palaiko",
+					"firstPlural": "palaikome, palaikom",
+					"secondPlural": "palaikote, palaikot",
+					"thirdPlural": "palaiko"
+				},
+				"past": {
+					"firstSingular": "palaikiau",
+					"secondSingular": "palaikei",
+					"thirdSingular": "palaikė",
+					"firstPlural": "palaikėme, palaikėm",
+					"secondPlural": "palaikėte, palaikėt",
+					"thirdPlural": "palaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "palaikydavau",
+					"secondSingular": "palaikydavai",
+					"thirdSingular": "palaikydavo",
+					"firstPlural": "palaikydavome, palaikydavom",
+					"secondPlural": "palaikydavote, palaikydavot",
+					"thirdPlural": "palaikydavo"
+				},
+				"future": {
+					"firstSingular": "palaikysiu",
+					"secondSingular": "palaikysi",
+					"thirdSingular": "palaikys",
+					"firstPlural": "palaikysime, palaikysim",
+					"secondPlural": "palaikysite, palaikysit",
+					"thirdPlural": "palaikys"
+				},
+				"conditional": {
+					"firstSingular": "palaikyčiau",
+					"secondSingular": "palaikytum, palaikytumei",
+					"thirdSingular": "palaikytų",
+					"firstPlural": "palaikytumėme, palaikytumėm, palaikytume",
+					"secondPlural": "palaikytumėte, palaikytumėt",
+					"thirdPlural": "palaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "palaikyk, palaikyki",
+					"secondPlural": "palaikykite, palaikykit",
+					"firstPlural": "palaikykime, palaikykim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kàkti",
 	"plain": "kakti",
+	"stressedForms": [
+		"kàkti"
+	],
+	"plainForms": [
+		"kakti",
+		"kanku",
+		"kakau",
+		"kakdavau",
+		"kaksiu",
+		"kakčiau",
+		"kanki",
+		"kakai",
+		"kakdavai",
+		"kaksi",
+		"kaktum",
+		"kaktumei",
+		"kanka",
+		"kako",
+		"kakdavo",
+		"kaks",
+		"kaktų",
+		"kankame",
+		"kankam",
+		"kakome",
+		"kakom",
+		"kakdavome",
+		"kakdavom",
+		"kaksime",
+		"kaksim",
+		"kaktumėme",
+		"kaktumėm",
+		"kaktume",
+		"kankate",
+		"kankat",
+		"kakote",
+		"kakot",
+		"kakdavote",
+		"kakdavot",
+		"kaksite",
+		"kaksit",
+		"kaktumėte",
+		"kaktumėt",
+		"kak",
+		"kaki",
+		"kakime",
+		"kakim",
+		"kakite",
+		"kakit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kàk, kàki",
 					"secondPlural": "kàkite, kàkit",
 					"firstPlural": "kàkime, kàkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kanku",
+					"secondSingular": "kanki",
+					"thirdSingular": "kanka",
+					"firstPlural": "kankame, kankam",
+					"secondPlural": "kankate, kankat",
+					"thirdPlural": "kanka"
+				},
+				"past": {
+					"firstSingular": "kakau",
+					"secondSingular": "kakai",
+					"thirdSingular": "kako",
+					"firstPlural": "kakome, kakom",
+					"secondPlural": "kakote, kakot",
+					"thirdPlural": "kako"
+				},
+				"pastFrequent": {
+					"firstSingular": "kakdavau",
+					"secondSingular": "kakdavai",
+					"thirdSingular": "kakdavo",
+					"firstPlural": "kakdavome, kakdavom",
+					"secondPlural": "kakdavote, kakdavot",
+					"thirdPlural": "kakdavo"
+				},
+				"future": {
+					"firstSingular": "kaksiu",
+					"secondSingular": "kaksi",
+					"thirdSingular": "kaks",
+					"firstPlural": "kaksime, kaksim",
+					"secondPlural": "kaksite, kaksit",
+					"thirdPlural": "kaks"
+				},
+				"conditional": {
+					"firstSingular": "kakčiau",
+					"secondSingular": "kaktum, kaktumei",
+					"thirdSingular": "kaktų",
+					"firstPlural": "kaktumėme, kaktumėm, kaktume",
+					"secondPlural": "kaktumėte, kaktumėt",
+					"thirdPlural": "kaktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kak, kaki",
+					"secondPlural": "kakite, kakit",
+					"firstPlural": "kakime, kakim"
 				}
 			}
 		}

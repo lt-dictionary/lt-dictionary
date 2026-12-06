@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mãtas",
 	"plain": "matas",
+	"stressedForms": [
+		"mãtas"
+	],
+	"plainForms": [
+		"matas",
+		"matai",
+		"mato",
+		"matų",
+		"matui",
+		"matams",
+		"matą",
+		"matus",
+		"matu",
+		"matais",
+		"mate",
+		"matuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mãtais",
 					"locative": "mãtuose",
 					"vocative": "mãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "matas",
+					"genitive": "mato",
+					"dative": "matui",
+					"accusative": "matą",
+					"instrumental": "matu",
+					"locative": "mate",
+					"vocative": "mate"
+				},
+				"plural": {
+					"nominative": "matai",
+					"genitive": "matų",
+					"dative": "matams",
+					"accusative": "matus",
+					"instrumental": "matais",
+					"locative": "matuose",
+					"vocative": "matai"
 				}
 			}
 		}

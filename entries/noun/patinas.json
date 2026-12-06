@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pãtinas",
 	"plain": "patinas",
+	"stressedForms": [
+		"pãtinas"
+	],
+	"plainForms": [
+		"patinas",
+		"patinai",
+		"patino",
+		"patinų",
+		"patinui",
+		"patinams",
+		"patiną",
+		"patinus",
+		"patinu",
+		"patinais",
+		"patine",
+		"patinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pãtinais",
 					"locative": "pãtinuose",
 					"vocative": "pãtinai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "patinas",
+					"genitive": "patino",
+					"dative": "patinui",
+					"accusative": "patiną",
+					"instrumental": "patinu",
+					"locative": "patine",
+					"vocative": "patine"
+				},
+				"plural": {
+					"nominative": "patinai",
+					"genitive": "patinų",
+					"dative": "patinams",
+					"accusative": "patinus",
+					"instrumental": "patinais",
+					"locative": "patinuose",
+					"vocative": "patinai"
 				}
 			}
 		}

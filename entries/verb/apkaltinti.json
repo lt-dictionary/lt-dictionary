@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "apkáltinti",
 	"plain": "apkaltinti",
+	"stressedForms": [
+		"apkáltinti"
+	],
+	"plainForms": [
+		"apkaltinti",
+		"apkaltinu",
+		"apkaltinau",
+		"apkaltindavau",
+		"apkaltinsiu",
+		"apkaltinčiau",
+		"apkaltini",
+		"apkaltinai",
+		"apkaltindavai",
+		"apkaltinsi",
+		"apkaltintum",
+		"apkaltintumei",
+		"apkaltina",
+		"apkaltino",
+		"apkaltindavo",
+		"apkaltins",
+		"apkaltintų",
+		"apkaltiname",
+		"apkaltinam",
+		"apkaltinome",
+		"apkaltinom",
+		"apkaltindavome",
+		"apkaltindavom",
+		"apkaltinsime",
+		"apkaltinsim",
+		"apkaltintumėme",
+		"apkaltintumėm",
+		"apkaltintume",
+		"apkaltinate",
+		"apkaltinat",
+		"apkaltinote",
+		"apkaltinot",
+		"apkaltindavote",
+		"apkaltindavot",
+		"apkaltinsite",
+		"apkaltinsit",
+		"apkaltintumėte",
+		"apkaltintumėt",
+		"apkaltink",
+		"apkaltinki",
+		"apkaltinkime",
+		"apkaltinkim",
+		"apkaltinkite",
+		"apkaltinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "apkáltink, apkáltinki",
 					"secondPlural": "apkáltinkite, apkáltinkit",
 					"firstPlural": "apkáltinkime, apkáltinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apkaltinu",
+					"secondSingular": "apkaltini",
+					"thirdSingular": "apkaltina",
+					"firstPlural": "apkaltiname, apkaltinam",
+					"secondPlural": "apkaltinate, apkaltinat",
+					"thirdPlural": "apkaltina"
+				},
+				"past": {
+					"firstSingular": "apkaltinau",
+					"secondSingular": "apkaltinai",
+					"thirdSingular": "apkaltino",
+					"firstPlural": "apkaltinome, apkaltinom",
+					"secondPlural": "apkaltinote, apkaltinot",
+					"thirdPlural": "apkaltino"
+				},
+				"pastFrequent": {
+					"firstSingular": "apkaltindavau",
+					"secondSingular": "apkaltindavai",
+					"thirdSingular": "apkaltindavo",
+					"firstPlural": "apkaltindavome, apkaltindavom",
+					"secondPlural": "apkaltindavote, apkaltindavot",
+					"thirdPlural": "apkaltindavo"
+				},
+				"future": {
+					"firstSingular": "apkaltinsiu",
+					"secondSingular": "apkaltinsi",
+					"thirdSingular": "apkaltins",
+					"firstPlural": "apkaltinsime, apkaltinsim",
+					"secondPlural": "apkaltinsite, apkaltinsit",
+					"thirdPlural": "apkaltins"
+				},
+				"conditional": {
+					"firstSingular": "apkaltinčiau",
+					"secondSingular": "apkaltintum, apkaltintumei",
+					"thirdSingular": "apkaltintų",
+					"firstPlural": "apkaltintumėme, apkaltintumėm, apkaltintume",
+					"secondPlural": "apkaltintumėte, apkaltintumėt",
+					"thirdPlural": "apkaltintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apkaltink, apkaltinki",
+					"secondPlural": "apkaltinkite, apkaltinkit",
+					"firstPlural": "apkaltinkime, apkaltinkim"
 				}
 			}
 		}

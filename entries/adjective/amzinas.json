@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "amžìnas",
 	"plain": "amžinas",
+	"stressedForms": [
+		"amžìnas"
+	],
+	"plainForms": [
+		"amžinas",
+		"amžini",
+		"amžina",
+		"amžinos",
+		"amžino",
+		"amžinų",
+		"amžinam",
+		"amžiniems",
+		"amžinai",
+		"amžinoms",
+		"amžiną",
+		"amžinus",
+		"amžinu",
+		"amžinais",
+		"amžinomis",
+		"amžiname",
+		"amžinuose",
+		"amžinoje",
+		"amžinose",
+		"amžinasis",
+		"amžinieji",
+		"amžinoji",
+		"amžinosios",
+		"amžinojo",
+		"amžinųjų",
+		"amžinajam",
+		"amžiniesiems",
+		"amžinajai",
+		"amžinosioms",
+		"amžinąjį",
+		"amžinuosius",
+		"amžinąją",
+		"amžinąsias",
+		"amžinuoju",
+		"amžinaisiais",
+		"amžinąja",
+		"amžinosiomis",
+		"amžinajame",
+		"amžinuosiuose",
+		"amžinojoje",
+		"amžinosiose",
+		"amžinesnis",
+		"amžinesni",
+		"amžinesnė",
+		"amžinesnės",
+		"amžinesnio",
+		"amžinesnių",
+		"amžinesniam",
+		"amžinesniems",
+		"amžinesnei",
+		"amžinesnėms",
+		"amžinesnį",
+		"amžinesnius",
+		"amžinesnę",
+		"amžinesnes",
+		"amžinesniu",
+		"amžinesniais",
+		"amžinesne",
+		"amžinesnėmis",
+		"amžinesniame",
+		"amžinesniuose",
+		"amžinesnėje",
+		"amžinesnėse",
+		"amžiniausias",
+		"amžiniausi",
+		"amžiniausia",
+		"amžiniausios",
+		"amžiniausio",
+		"amžiniausių",
+		"amžiniausiam",
+		"amžiniausiems",
+		"amžiniausiai",
+		"amžiniausioms",
+		"amžiniausią",
+		"amžiniausius",
+		"amžiniausiu",
+		"amžiniausiais",
+		"amžiniausiomis",
+		"amžiniausiame",
+		"amžiniausiuose",
+		"amžiniausioje",
+		"amžiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "amžiniáusiomis",
 					"locative": "amžiniáusiose",
 					"vocative": "amžiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "amžinas",
+					"genitive": "amžino",
+					"dative": "amžinam",
+					"accusative": "amžiną",
+					"instrumental": "amžinu",
+					"locative": "amžiname",
+					"vocative": "amžinas"
+				},
+				"masculine.plural": {
+					"nominative": "amžini",
+					"genitive": "amžinų",
+					"dative": "amžiniems",
+					"accusative": "amžinus",
+					"instrumental": "amžinais",
+					"locative": "amžinuose",
+					"vocative": "amžini"
+				},
+				"feminine.singular": {
+					"nominative": "amžina",
+					"genitive": "amžinos",
+					"dative": "amžinai",
+					"accusative": "amžiną",
+					"instrumental": "amžina",
+					"locative": "amžinoje",
+					"vocative": "amžina"
+				},
+				"feminine.plural": {
+					"nominative": "amžinos",
+					"genitive": "amžinų",
+					"dative": "amžinoms",
+					"accusative": "amžinas",
+					"instrumental": "amžinomis",
+					"locative": "amžinose",
+					"vocative": "amžinos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "amžinasis",
+					"genitive": "amžinojo",
+					"dative": "amžinajam",
+					"accusative": "amžinąjį",
+					"instrumental": "amžinuoju",
+					"locative": "amžinajame",
+					"vocative": "amžinasis"
+				},
+				"masculine.plural": {
+					"nominative": "amžinieji",
+					"genitive": "amžinųjų",
+					"dative": "amžiniesiems",
+					"accusative": "amžinuosius",
+					"instrumental": "amžinaisiais",
+					"locative": "amžinuosiuose",
+					"vocative": "amžinieji"
+				},
+				"feminine.singular": {
+					"nominative": "amžinoji",
+					"genitive": "amžinosios",
+					"dative": "amžinajai",
+					"accusative": "amžinąją",
+					"instrumental": "amžinąja",
+					"locative": "amžinojoje",
+					"vocative": "amžinoji"
+				},
+				"feminine.plural": {
+					"nominative": "amžinosios",
+					"genitive": "amžinųjų",
+					"dative": "amžinosioms",
+					"accusative": "amžinąsias",
+					"instrumental": "amžinosiomis",
+					"locative": "amžinosiose",
+					"vocative": "amžinosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "amžinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "amžinesnis",
+					"genitive": "amžinesnio",
+					"dative": "amžinesniam",
+					"accusative": "amžinesnį",
+					"instrumental": "amžinesniu",
+					"locative": "amžinesniame",
+					"vocative": "amžinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "amžinesni",
+					"genitive": "amžinesnių",
+					"dative": "amžinesniems",
+					"accusative": "amžinesnius",
+					"instrumental": "amžinesniais",
+					"locative": "amžinesniuose",
+					"vocative": "amžinesni"
+				},
+				"feminine.singular": {
+					"nominative": "amžinesnė",
+					"genitive": "amžinesnės",
+					"dative": "amžinesnei",
+					"accusative": "amžinesnę",
+					"instrumental": "amžinesne",
+					"locative": "amžinesnėje",
+					"vocative": "amžinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "amžinesnės",
+					"genitive": "amžinesnių",
+					"dative": "amžinesnėms",
+					"accusative": "amžinesnes",
+					"instrumental": "amžinesnėmis",
+					"locative": "amžinesnėse",
+					"vocative": "amžinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "amžiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "amžiniausias",
+					"genitive": "amžiniausio",
+					"dative": "amžiniausiam",
+					"accusative": "amžiniausią",
+					"instrumental": "amžiniausiu",
+					"locative": "amžiniausiame",
+					"vocative": "amžiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "amžiniausi",
+					"genitive": "amžiniausių",
+					"dative": "amžiniausiems",
+					"accusative": "amžiniausius",
+					"instrumental": "amžiniausiais",
+					"locative": "amžiniausiuose",
+					"vocative": "amžiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "amžiniausia",
+					"genitive": "amžiniausios",
+					"dative": "amžiniausiai",
+					"accusative": "amžiniausią",
+					"instrumental": "amžiniausia",
+					"locative": "amžiniausioje",
+					"vocative": "amžiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "amžiniausios",
+					"genitive": "amžiniausių",
+					"dative": "amžiniausioms",
+					"accusative": "amžiniausias",
+					"instrumental": "amžiniausiomis",
+					"locative": "amžiniausiose",
+					"vocative": "amžiniausios"
 				}
 			}
 		}

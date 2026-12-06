@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sáuga",
 	"plain": "sauga",
+	"stressedForms": [
+		"sáuga"
+	],
+	"plainForms": [
+		"sauga",
+		"saugos",
+		"saugų",
+		"saugai",
+		"saugoms",
+		"saugą",
+		"saugas",
+		"saugomis",
+		"saugoje",
+		"saugose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sáugomis",
 					"locative": "sáugose",
 					"vocative": "sáugos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sauga",
+					"genitive": "saugos",
+					"dative": "saugai",
+					"accusative": "saugą",
+					"instrumental": "sauga",
+					"locative": "saugoje",
+					"vocative": "sauga"
+				},
+				"plural": {
+					"nominative": "saugos",
+					"genitive": "saugų",
+					"dative": "saugoms",
+					"accusative": "saugas",
+					"instrumental": "saugomis",
+					"locative": "saugose",
+					"vocative": "saugos"
 				}
 			}
 		}

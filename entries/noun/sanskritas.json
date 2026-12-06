@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sanskrìtas",
 	"plain": "sanskritas",
+	"stressedForms": [
+		"sanskrìtas"
+	],
+	"plainForms": [
+		"sanskritas",
+		"sanskritai",
+		"sanskrito",
+		"sanskritų",
+		"sanskritui",
+		"sanskritams",
+		"sanskritą",
+		"sanskritus",
+		"sanskritu",
+		"sanskritais",
+		"sanskrite",
+		"sanskrituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sanskrìtais",
 					"locative": "sanskrìtuose",
 					"vocative": "sanskrìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sanskritas",
+					"genitive": "sanskrito",
+					"dative": "sanskritui",
+					"accusative": "sanskritą",
+					"instrumental": "sanskritu",
+					"locative": "sanskrite",
+					"vocative": "sanskrite"
+				},
+				"plural": {
+					"nominative": "sanskritai",
+					"genitive": "sanskritų",
+					"dative": "sanskritams",
+					"accusative": "sanskritus",
+					"instrumental": "sanskritais",
+					"locative": "sanskrituose",
+					"vocative": "sanskritai"
 				}
 			}
 		}

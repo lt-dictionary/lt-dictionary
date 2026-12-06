@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žiemà",
 	"plain": "žiema",
+	"stressedForms": [
+		"žiemà"
+	],
+	"plainForms": [
+		"žiema",
+		"žiemos",
+		"žiemų",
+		"žiemai",
+		"žiemoms",
+		"žiemą",
+		"žiemas",
+		"žiemomis",
+		"žiemoje",
+		"žiemose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žiemomìs",
 					"locative": "žiemosè",
 					"vocative": "žiẽmos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žiema",
+					"genitive": "žiemos",
+					"dative": "žiemai",
+					"accusative": "žiemą",
+					"instrumental": "žiema",
+					"locative": "žiemoje",
+					"vocative": "žiema"
+				},
+				"plural": {
+					"nominative": "žiemos",
+					"genitive": "žiemų",
+					"dative": "žiemoms",
+					"accusative": "žiemas",
+					"instrumental": "žiemomis",
+					"locative": "žiemose",
+					"vocative": "žiemos"
 				}
 			}
 		}

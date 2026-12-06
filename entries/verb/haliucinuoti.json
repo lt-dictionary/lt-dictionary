@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "haliucinúoti",
 	"plain": "haliucinuoti",
+	"stressedForms": [
+		"haliucinúoti"
+	],
+	"plainForms": [
+		"haliucinuoti",
+		"haliucinuoju",
+		"haliucinavau",
+		"haliucinuodavau",
+		"haliucinuosiu",
+		"haliucinuočiau",
+		"haliucinuoji",
+		"haliucinavai",
+		"haliucinuodavai",
+		"haliucinuosi",
+		"haliucinuotum",
+		"haliucinuotumei",
+		"haliucinuoja",
+		"haliucinavo",
+		"haliucinuodavo",
+		"haliucinuos",
+		"haliucinuotų",
+		"haliucinuojame",
+		"haliucinuojam",
+		"haliucinavome",
+		"haliucinavom",
+		"haliucinuodavome",
+		"haliucinuodavom",
+		"haliucinuosime",
+		"haliucinuosim",
+		"haliucinuotumėme",
+		"haliucinuotumėm",
+		"haliucinuotume",
+		"haliucinuojate",
+		"haliucinuojat",
+		"haliucinavote",
+		"haliucinavot",
+		"haliucinuodavote",
+		"haliucinuodavot",
+		"haliucinuosite",
+		"haliucinuosit",
+		"haliucinuotumėte",
+		"haliucinuotumėt",
+		"haliucinuok",
+		"haliucinuoki",
+		"haliucinuokime",
+		"haliucinuokim",
+		"haliucinuokite",
+		"haliucinuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "haliucinúok, haliucinúoki",
 					"secondPlural": "haliucinúokite, haliucinúokit",
 					"firstPlural": "haliucinúokime, haliucinúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "haliucinuoju",
+					"secondSingular": "haliucinuoji",
+					"thirdSingular": "haliucinuoja",
+					"firstPlural": "haliucinuojame, haliucinuojam",
+					"secondPlural": "haliucinuojate, haliucinuojat",
+					"thirdPlural": "haliucinuoja"
+				},
+				"past": {
+					"firstSingular": "haliucinavau",
+					"secondSingular": "haliucinavai",
+					"thirdSingular": "haliucinavo",
+					"firstPlural": "haliucinavome, haliucinavom",
+					"secondPlural": "haliucinavote, haliucinavot",
+					"thirdPlural": "haliucinavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "haliucinuodavau",
+					"secondSingular": "haliucinuodavai",
+					"thirdSingular": "haliucinuodavo",
+					"firstPlural": "haliucinuodavome, haliucinuodavom",
+					"secondPlural": "haliucinuodavote, haliucinuodavot",
+					"thirdPlural": "haliucinuodavo"
+				},
+				"future": {
+					"firstSingular": "haliucinuosiu",
+					"secondSingular": "haliucinuosi",
+					"thirdSingular": "haliucinuos",
+					"firstPlural": "haliucinuosime, haliucinuosim",
+					"secondPlural": "haliucinuosite, haliucinuosit",
+					"thirdPlural": "haliucinuos"
+				},
+				"conditional": {
+					"firstSingular": "haliucinuočiau",
+					"secondSingular": "haliucinuotum, haliucinuotumei",
+					"thirdSingular": "haliucinuotų",
+					"firstPlural": "haliucinuotumėme, haliucinuotumėm, haliucinuotume",
+					"secondPlural": "haliucinuotumėte, haliucinuotumėt",
+					"thirdPlural": "haliucinuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "haliucinuok, haliucinuoki",
+					"secondPlural": "haliucinuokite, haliucinuokit",
+					"firstPlural": "haliucinuokime, haliucinuokim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ẽstas",
 	"plain": "estas",
+	"stressedForms": [
+		"ẽstas"
+	],
+	"plainForms": [
+		"estas",
+		"estai",
+		"esto",
+		"estų",
+		"estui",
+		"estams",
+		"estą",
+		"estus",
+		"estu",
+		"estais",
+		"este",
+		"estuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ẽstais",
 					"locative": "ẽstuose",
 					"vocative": "ẽstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "estas",
+					"genitive": "esto",
+					"dative": "estui",
+					"accusative": "estą",
+					"instrumental": "estu",
+					"locative": "este",
+					"vocative": "este"
+				},
+				"plural": {
+					"nominative": "estai",
+					"genitive": "estų",
+					"dative": "estams",
+					"accusative": "estus",
+					"instrumental": "estais",
+					"locative": "estuose",
+					"vocative": "estai"
 				}
 			}
 		}

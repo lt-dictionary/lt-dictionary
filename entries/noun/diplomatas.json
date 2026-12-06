@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "diplomãtas",
 	"plain": "diplomatas",
+	"stressedForms": [
+		"diplomãtas"
+	],
+	"plainForms": [
+		"diplomatas",
+		"diplomatai",
+		"diplomato",
+		"diplomatų",
+		"diplomatui",
+		"diplomatams",
+		"diplomatą",
+		"diplomatus",
+		"diplomatu",
+		"diplomatais",
+		"diplomate",
+		"diplomatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "diplomãtais",
 					"locative": "diplomãtuose",
 					"vocative": "diplomãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "diplomatas",
+					"genitive": "diplomato",
+					"dative": "diplomatui",
+					"accusative": "diplomatą",
+					"instrumental": "diplomatu",
+					"locative": "diplomate",
+					"vocative": "diplomate"
+				},
+				"plural": {
+					"nominative": "diplomatai",
+					"genitive": "diplomatų",
+					"dative": "diplomatams",
+					"accusative": "diplomatus",
+					"instrumental": "diplomatais",
+					"locative": "diplomatuose",
+					"vocative": "diplomatai"
 				}
 			}
 		}

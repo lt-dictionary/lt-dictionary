@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vardãdienis",
 	"plain": "vardadienis",
+	"stressedForms": [
+		"vardãdienis"
+	],
+	"plainForms": [
+		"vardadienis",
+		"vardadieniai",
+		"vardadienio",
+		"vardadienių",
+		"vardadieniui",
+		"vardadieniams",
+		"vardadienį",
+		"vardadienius",
+		"vardadieniu",
+		"vardadieniais",
+		"vardadienyje",
+		"vardadieniuose",
+		"vardadieni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vardãdieniais",
 					"locative": "vardãdieniuose",
 					"vocative": "vardãdieniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vardadienis",
+					"genitive": "vardadienio",
+					"dative": "vardadieniui",
+					"accusative": "vardadienį",
+					"instrumental": "vardadieniu",
+					"locative": "vardadienyje",
+					"vocative": "vardadieni"
+				},
+				"plural": {
+					"nominative": "vardadieniai",
+					"genitive": "vardadienių",
+					"dative": "vardadieniams",
+					"accusative": "vardadienius",
+					"instrumental": "vardadieniais",
+					"locative": "vardadieniuose",
+					"vocative": "vardadieniai"
 				}
 			}
 		}

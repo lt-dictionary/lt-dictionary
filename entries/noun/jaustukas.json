@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "jaustùkas",
 	"plain": "jaustukas",
+	"stressedForms": [
+		"jaustùkas"
+	],
+	"plainForms": [
+		"jaustukas",
+		"jaustukai",
+		"jaustuko",
+		"jaustukų",
+		"jaustukui",
+		"jaustukams",
+		"jaustuką",
+		"jaustukus",
+		"jaustuku",
+		"jaustukais",
+		"jaustuke",
+		"jaustukuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "jaustùkais",
 					"locative": "jaustùkuose",
 					"vocative": "jaustùkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "jaustukas",
+					"genitive": "jaustuko",
+					"dative": "jaustukui",
+					"accusative": "jaustuką",
+					"instrumental": "jaustuku",
+					"locative": "jaustuke",
+					"vocative": "jaustuke"
+				},
+				"plural": {
+					"nominative": "jaustukai",
+					"genitive": "jaustukų",
+					"dative": "jaustukams",
+					"accusative": "jaustukus",
+					"instrumental": "jaustukais",
+					"locative": "jaustukuose",
+					"vocative": "jaustukai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skambė́ti",
 	"plain": "skambėti",
+	"stressedForms": [
+		"skambė́ti"
+	],
+	"plainForms": [
+		"skambėti",
+		"skambu",
+		"skambėjau",
+		"skambėdavau",
+		"skambėsiu",
+		"skambėčiau",
+		"skambi",
+		"skambėjai",
+		"skambėdavai",
+		"skambėsi",
+		"skambėtum",
+		"skambėtumei",
+		"skamba",
+		"skambėjo",
+		"skambėdavo",
+		"skambės",
+		"skambėtų",
+		"skambame",
+		"skambam",
+		"skambėjome",
+		"skambėjom",
+		"skambėdavome",
+		"skambėdavom",
+		"skambėsime",
+		"skambėsim",
+		"skambėtumėme",
+		"skambėtumėm",
+		"skambėtume",
+		"skambate",
+		"skambat",
+		"skambėjote",
+		"skambėjot",
+		"skambėdavote",
+		"skambėdavot",
+		"skambėsite",
+		"skambėsit",
+		"skambėtumėte",
+		"skambėtumėt",
+		"skambėk",
+		"skambėki",
+		"skambėkime",
+		"skambėkim",
+		"skambėkite",
+		"skambėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skambė́k, skambė́ki",
 					"secondPlural": "skambė́kite, skambė́kit",
 					"firstPlural": "skambė́kime, skambė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skambu",
+					"secondSingular": "skambi",
+					"thirdSingular": "skamba",
+					"firstPlural": "skambame, skambam",
+					"secondPlural": "skambate, skambat",
+					"thirdPlural": "skamba"
+				},
+				"past": {
+					"firstSingular": "skambėjau",
+					"secondSingular": "skambėjai",
+					"thirdSingular": "skambėjo",
+					"firstPlural": "skambėjome, skambėjom",
+					"secondPlural": "skambėjote, skambėjot",
+					"thirdPlural": "skambėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skambėdavau",
+					"secondSingular": "skambėdavai",
+					"thirdSingular": "skambėdavo",
+					"firstPlural": "skambėdavome, skambėdavom",
+					"secondPlural": "skambėdavote, skambėdavot",
+					"thirdPlural": "skambėdavo"
+				},
+				"future": {
+					"firstSingular": "skambėsiu",
+					"secondSingular": "skambėsi",
+					"thirdSingular": "skambės",
+					"firstPlural": "skambėsime, skambėsim",
+					"secondPlural": "skambėsite, skambėsit",
+					"thirdPlural": "skambės"
+				},
+				"conditional": {
+					"firstSingular": "skambėčiau",
+					"secondSingular": "skambėtum, skambėtumei",
+					"thirdSingular": "skambėtų",
+					"firstPlural": "skambėtumėme, skambėtumėm, skambėtume",
+					"secondPlural": "skambėtumėte, skambėtumėt",
+					"thirdPlural": "skambėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skambėk, skambėki",
+					"secondPlural": "skambėkite, skambėkit",
+					"firstPlural": "skambėkime, skambėkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "atsãkymas",
 	"plain": "atsakymas",
+	"stressedForms": [
+		"atsãkymas"
+	],
+	"plainForms": [
+		"atsakymas",
+		"atsakymai",
+		"atsakymo",
+		"atsakymų",
+		"atsakymui",
+		"atsakymams",
+		"atsakymą",
+		"atsakymus",
+		"atsakymu",
+		"atsakymais",
+		"atsakyme",
+		"atsakymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atsãkymais",
 					"locative": "atsãkymuose",
 					"vocative": "atsãkymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atsakymas",
+					"genitive": "atsakymo",
+					"dative": "atsakymui",
+					"accusative": "atsakymą",
+					"instrumental": "atsakymu",
+					"locative": "atsakyme",
+					"vocative": "atsakyme"
+				},
+				"plural": {
+					"nominative": "atsakymai",
+					"genitive": "atsakymų",
+					"dative": "atsakymams",
+					"accusative": "atsakymus",
+					"instrumental": "atsakymais",
+					"locative": "atsakymuose",
+					"vocative": "atsakymai"
 				}
 			}
 		}

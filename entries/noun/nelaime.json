@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "neláimė",
 	"plain": "nelaimė",
+	"stressedForms": [
+		"neláimė"
+	],
+	"plainForms": [
+		"nelaimė",
+		"nelaimės",
+		"nelaimių",
+		"nelaimei",
+		"nelaimėms",
+		"nelaimę",
+		"nelaimes",
+		"nelaime",
+		"nelaimėmis",
+		"nelaimėje",
+		"nelaimėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "neláimėmis",
 					"locative": "neláimėse",
 					"vocative": "neláimės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nelaimė",
+					"genitive": "nelaimės",
+					"dative": "nelaimei",
+					"accusative": "nelaimę",
+					"instrumental": "nelaime",
+					"locative": "nelaimėje",
+					"vocative": "nelaime"
+				},
+				"plural": {
+					"nominative": "nelaimės",
+					"genitive": "nelaimių",
+					"dative": "nelaimėms",
+					"accusative": "nelaimes",
+					"instrumental": "nelaimėmis",
+					"locative": "nelaimėse",
+					"vocative": "nelaimės"
 				}
 			}
 		}

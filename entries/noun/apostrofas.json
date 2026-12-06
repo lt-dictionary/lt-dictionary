@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "apostròfas",
 	"plain": "apostrofas",
+	"stressedForms": [
+		"apostròfas"
+	],
+	"plainForms": [
+		"apostrofas",
+		"apostrofai",
+		"apostrofo",
+		"apostrofų",
+		"apostrofui",
+		"apostrofams",
+		"apostrofą",
+		"apostrofus",
+		"apostrofu",
+		"apostrofais",
+		"apostrofe",
+		"apostrofuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apostròfais",
 					"locative": "apostròfuose",
 					"vocative": "apostròfai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apostrofas",
+					"genitive": "apostrofo",
+					"dative": "apostrofui",
+					"accusative": "apostrofą",
+					"instrumental": "apostrofu",
+					"locative": "apostrofe",
+					"vocative": "apostrofe"
+				},
+				"plural": {
+					"nominative": "apostrofai",
+					"genitive": "apostrofų",
+					"dative": "apostrofams",
+					"accusative": "apostrofus",
+					"instrumental": "apostrofais",
+					"locative": "apostrofuose",
+					"vocative": "apostrofai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "griẽti",
 	"plain": "grieti",
+	"stressedForms": [
+		"griẽti"
+	],
+	"plainForms": [
+		"grieti",
+		"grieju",
+		"griejau",
+		"griedavau",
+		"griesiu",
+		"griečiau",
+		"grieji",
+		"griejai",
+		"griedavai",
+		"griesi",
+		"grietum",
+		"grietumei",
+		"grieja",
+		"griejo",
+		"griedavo",
+		"gries",
+		"grietų",
+		"griejame",
+		"griejam",
+		"griejome",
+		"griejom",
+		"griedavome",
+		"griedavom",
+		"griesime",
+		"griesim",
+		"grietumėme",
+		"grietumėm",
+		"grietume",
+		"griejate",
+		"griejat",
+		"griejote",
+		"griejot",
+		"griedavote",
+		"griedavot",
+		"griesite",
+		"griesit",
+		"grietumėte",
+		"grietumėt",
+		"griek",
+		"grieki",
+		"griekime",
+		"griekim",
+		"griekite",
+		"griekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "griẽk, griẽki",
 					"secondPlural": "griẽkite, griẽkit",
 					"firstPlural": "griẽkime, griẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "grieju",
+					"secondSingular": "grieji",
+					"thirdSingular": "grieja",
+					"firstPlural": "griejame, griejam",
+					"secondPlural": "griejate, griejat",
+					"thirdPlural": "grieja"
+				},
+				"past": {
+					"firstSingular": "griejau",
+					"secondSingular": "griejai",
+					"thirdSingular": "griejo",
+					"firstPlural": "griejome, griejom",
+					"secondPlural": "griejote, griejot",
+					"thirdPlural": "griejo"
+				},
+				"pastFrequent": {
+					"firstSingular": "griedavau",
+					"secondSingular": "griedavai",
+					"thirdSingular": "griedavo",
+					"firstPlural": "griedavome, griedavom",
+					"secondPlural": "griedavote, griedavot",
+					"thirdPlural": "griedavo"
+				},
+				"future": {
+					"firstSingular": "griesiu",
+					"secondSingular": "griesi",
+					"thirdSingular": "gries",
+					"firstPlural": "griesime, griesim",
+					"secondPlural": "griesite, griesit",
+					"thirdPlural": "gries"
+				},
+				"conditional": {
+					"firstSingular": "griečiau",
+					"secondSingular": "grietum, grietumei",
+					"thirdSingular": "grietų",
+					"firstPlural": "grietumėme, grietumėm, grietume",
+					"secondPlural": "grietumėte, grietumėt",
+					"thirdPlural": "grietų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "griek, grieki",
+					"secondPlural": "griekite, griekit",
+					"firstPlural": "griekime, griekim"
 				}
 			}
 		}

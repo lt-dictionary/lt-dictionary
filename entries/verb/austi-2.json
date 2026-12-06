@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "aũšti",
 	"plain": "aušti",
+	"stressedForms": [
+		"aũšti"
+	],
+	"plainForms": [
+		"aušti",
+		"auštu",
+		"aušau",
+		"aušdavau",
+		"aušiu",
+		"auščiau",
+		"aušai",
+		"aušdavai",
+		"auši",
+		"auštum",
+		"auštumei",
+		"aušta",
+		"aušo",
+		"aušdavo",
+		"auš",
+		"auštų",
+		"auštame",
+		"auštam",
+		"aušome",
+		"aušom",
+		"aušdavome",
+		"aušdavom",
+		"aušime",
+		"aušim",
+		"auštumėme",
+		"auštumėm",
+		"auštume",
+		"auštate",
+		"auštat",
+		"aušote",
+		"aušot",
+		"aušdavote",
+		"aušdavot",
+		"aušite",
+		"aušit",
+		"auštumėte",
+		"auštumėt",
+		"aušk",
+		"auški",
+		"auškime",
+		"auškim",
+		"auškite",
+		"auškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "aũšk, aũški",
 					"secondPlural": "aũškite, aũškit",
 					"firstPlural": "aũškime, aũškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "auštu",
+					"secondSingular": "aušti",
+					"thirdSingular": "aušta",
+					"firstPlural": "auštame, auštam",
+					"secondPlural": "auštate, auštat",
+					"thirdPlural": "aušta"
+				},
+				"past": {
+					"firstSingular": "aušau",
+					"secondSingular": "aušai",
+					"thirdSingular": "aušo",
+					"firstPlural": "aušome, aušom",
+					"secondPlural": "aušote, aušot",
+					"thirdPlural": "aušo"
+				},
+				"pastFrequent": {
+					"firstSingular": "aušdavau",
+					"secondSingular": "aušdavai",
+					"thirdSingular": "aušdavo",
+					"firstPlural": "aušdavome, aušdavom",
+					"secondPlural": "aušdavote, aušdavot",
+					"thirdPlural": "aušdavo"
+				},
+				"future": {
+					"firstSingular": "aušiu",
+					"secondSingular": "auši",
+					"thirdSingular": "auš",
+					"firstPlural": "aušime, aušim",
+					"secondPlural": "aušite, aušit",
+					"thirdPlural": "auš"
+				},
+				"conditional": {
+					"firstSingular": "auščiau",
+					"secondSingular": "auštum, auštumei",
+					"thirdSingular": "auštų",
+					"firstPlural": "auštumėme, auštumėm, auštume",
+					"secondPlural": "auštumėte, auštumėt",
+					"thirdPlural": "auštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aušk, auški",
+					"secondPlural": "auškite, auškit",
+					"firstPlural": "auškime, auškim"
 				}
 			}
 		}

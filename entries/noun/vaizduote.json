@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vaizduõtė",
 	"plain": "vaizduotė",
+	"stressedForms": [
+		"vaizduõtė"
+	],
+	"plainForms": [
+		"vaizduotė",
+		"vaizduotės",
+		"vaizduočių",
+		"vaizduotei",
+		"vaizduotėms",
+		"vaizduotę",
+		"vaizduotes",
+		"vaizduote",
+		"vaizduotėmis",
+		"vaizduotėje",
+		"vaizduotėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vaizduõtėmis",
 					"locative": "vaizduõtėse",
 					"vocative": "vaizduõtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vaizduotė",
+					"genitive": "vaizduotės",
+					"dative": "vaizduotei",
+					"accusative": "vaizduotę",
+					"instrumental": "vaizduote",
+					"locative": "vaizduotėje",
+					"vocative": "vaizduote"
+				},
+				"plural": {
+					"nominative": "vaizduotės",
+					"genitive": "vaizduočių",
+					"dative": "vaizduotėms",
+					"accusative": "vaizduotes",
+					"instrumental": "vaizduotėmis",
+					"locative": "vaizduotėse",
+					"vocative": "vaizduotės"
 				}
 			}
 		}

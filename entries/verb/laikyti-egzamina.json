@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "laikýti egzãminą",
 	"plain": "laikyti egzaminą",
+	"stressedForms": [
+		"laikýti egzãminą"
+	],
+	"plainForms": [
+		"laikyti egzaminą",
+		"laikau egzaminą",
+		"laikiau egzaminą",
+		"laikydavau egzaminą",
+		"laikysiu egzaminą",
+		"laikyčiau egzaminą",
+		"laikai egzaminą",
+		"laikei egzaminą",
+		"laikydavai egzaminą",
+		"laikysi egzaminą",
+		"laikytum egzaminą",
+		"laikytumei egzaminą",
+		"laiko egzaminą",
+		"laikė egzaminą",
+		"laikydavo egzaminą",
+		"laikys egzaminą",
+		"laikytų egzaminą",
+		"laikome egzaminą",
+		"laikom egzaminą",
+		"laikėme egzaminą",
+		"laikėm egzaminą",
+		"laikydavome egzaminą",
+		"laikydavom egzaminą",
+		"laikysime egzaminą",
+		"laikysim egzaminą",
+		"laikytumėme egzaminą",
+		"laikytumėm egzaminą",
+		"laikytume egzaminą",
+		"laikote egzaminą",
+		"laikot egzaminą",
+		"laikėte egzaminą",
+		"laikėt egzaminą",
+		"laikydavote egzaminą",
+		"laikydavot egzaminą",
+		"laikysite egzaminą",
+		"laikysit egzaminą",
+		"laikytumėte egzaminą",
+		"laikytumėt egzaminą",
+		"laikyk egzaminą",
+		"laikyki egzaminą",
+		"laikykime egzaminą",
+		"laikykim egzaminą",
+		"laikykite egzaminą",
+		"laikykit egzaminą"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "laikýk egzãminą, laikýki egzãminą",
 					"secondPlural": "laikýkite egzãminą, laikýkit egzãminą",
 					"firstPlural": "laikýkime egzãminą, laikýkim egzãminą"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laikau egzaminą",
+					"secondSingular": "laikai egzaminą",
+					"thirdSingular": "laiko egzaminą",
+					"firstPlural": "laikome egzaminą, laikom egzaminą",
+					"secondPlural": "laikote egzaminą, laikot egzaminą",
+					"thirdPlural": "laiko egzaminą"
+				},
+				"past": {
+					"firstSingular": "laikiau egzaminą",
+					"secondSingular": "laikei egzaminą",
+					"thirdSingular": "laikė egzaminą",
+					"firstPlural": "laikėme egzaminą, laikėm egzaminą",
+					"secondPlural": "laikėte egzaminą, laikėt egzaminą",
+					"thirdPlural": "laikė egzaminą"
+				},
+				"pastFrequent": {
+					"firstSingular": "laikydavau egzaminą",
+					"secondSingular": "laikydavai egzaminą",
+					"thirdSingular": "laikydavo egzaminą",
+					"firstPlural": "laikydavome egzaminą, laikydavom egzaminą",
+					"secondPlural": "laikydavote egzaminą, laikydavot egzaminą",
+					"thirdPlural": "laikydavo egzaminą"
+				},
+				"future": {
+					"firstSingular": "laikysiu egzaminą",
+					"secondSingular": "laikysi egzaminą",
+					"thirdSingular": "laikys egzaminą",
+					"firstPlural": "laikysime egzaminą, laikysim egzaminą",
+					"secondPlural": "laikysite egzaminą, laikysit egzaminą",
+					"thirdPlural": "laikys egzaminą"
+				},
+				"conditional": {
+					"firstSingular": "laikyčiau egzaminą",
+					"secondSingular": "laikytum egzaminą, laikytumei egzaminą",
+					"thirdSingular": "laikytų egzaminą",
+					"firstPlural": "laikytumėme egzaminą, laikytumėm egzaminą, laikytume egzaminą",
+					"secondPlural": "laikytumėte egzaminą, laikytumėt egzaminą",
+					"thirdPlural": "laikytų egzaminą"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laikyk egzaminą, laikyki egzaminą",
+					"secondPlural": "laikykite egzaminą, laikykit egzaminą",
+					"firstPlural": "laikykime egzaminą, laikykim egzaminą"
 				}
 			}
 		}

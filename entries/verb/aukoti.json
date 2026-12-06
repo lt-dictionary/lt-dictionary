@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aukóti",
 	"plain": "aukoti",
+	"stressedForms": [
+		"aukóti"
+	],
+	"plainForms": [
+		"aukoti",
+		"aukoju",
+		"aukojau",
+		"aukodavau",
+		"aukosiu",
+		"aukočiau",
+		"aukoji",
+		"aukojai",
+		"aukodavai",
+		"aukosi",
+		"aukotum",
+		"aukotumei",
+		"aukoja",
+		"aukojo",
+		"aukodavo",
+		"aukos",
+		"aukotų",
+		"aukojame",
+		"aukojam",
+		"aukojome",
+		"aukojom",
+		"aukodavome",
+		"aukodavom",
+		"aukosime",
+		"aukosim",
+		"aukotumėme",
+		"aukotumėm",
+		"aukotume",
+		"aukojate",
+		"aukojat",
+		"aukojote",
+		"aukojot",
+		"aukodavote",
+		"aukodavot",
+		"aukosite",
+		"aukosit",
+		"aukotumėte",
+		"aukotumėt",
+		"aukok",
+		"aukoki",
+		"aukokime",
+		"aukokim",
+		"aukokite",
+		"aukokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aukók, aukóki",
 					"secondPlural": "aukókite, aukókit",
 					"firstPlural": "aukókime, aukókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aukoju",
+					"secondSingular": "aukoji",
+					"thirdSingular": "aukoja",
+					"firstPlural": "aukojame, aukojam",
+					"secondPlural": "aukojate, aukojat",
+					"thirdPlural": "aukoja"
+				},
+				"past": {
+					"firstSingular": "aukojau",
+					"secondSingular": "aukojai",
+					"thirdSingular": "aukojo",
+					"firstPlural": "aukojome, aukojom",
+					"secondPlural": "aukojote, aukojot",
+					"thirdPlural": "aukojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "aukodavau",
+					"secondSingular": "aukodavai",
+					"thirdSingular": "aukodavo",
+					"firstPlural": "aukodavome, aukodavom",
+					"secondPlural": "aukodavote, aukodavot",
+					"thirdPlural": "aukodavo"
+				},
+				"future": {
+					"firstSingular": "aukosiu",
+					"secondSingular": "aukosi",
+					"thirdSingular": "aukos",
+					"firstPlural": "aukosime, aukosim",
+					"secondPlural": "aukosite, aukosit",
+					"thirdPlural": "aukos"
+				},
+				"conditional": {
+					"firstSingular": "aukočiau",
+					"secondSingular": "aukotum, aukotumei",
+					"thirdSingular": "aukotų",
+					"firstPlural": "aukotumėme, aukotumėm, aukotume",
+					"secondPlural": "aukotumėte, aukotumėt",
+					"thirdPlural": "aukotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aukok, aukoki",
+					"secondPlural": "aukokite, aukokit",
+					"firstPlural": "aukokime, aukokim"
 				}
 			}
 		}

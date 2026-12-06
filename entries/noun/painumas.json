@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "painùmas",
 	"plain": "painumas",
+	"stressedForms": [
+		"painùmas"
+	],
+	"plainForms": [
+		"painumas",
+		"painumai",
+		"painumo",
+		"painumų",
+		"painumui",
+		"painumams",
+		"painumą",
+		"painumus",
+		"painumu",
+		"painumais",
+		"painume",
+		"painumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "painùmais",
 					"locative": "painùmuose",
 					"vocative": "painùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "painumas",
+					"genitive": "painumo",
+					"dative": "painumui",
+					"accusative": "painumą",
+					"instrumental": "painumu",
+					"locative": "painume",
+					"vocative": "painume"
+				},
+				"plural": {
+					"nominative": "painumai",
+					"genitive": "painumų",
+					"dative": "painumams",
+					"accusative": "painumus",
+					"instrumental": "painumais",
+					"locative": "painumuose",
+					"vocative": "painumai"
 				}
 			}
 		}

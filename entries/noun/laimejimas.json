@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laimė́jimas",
 	"plain": "laimėjimas",
+	"stressedForms": [
+		"laimė́jimas"
+	],
+	"plainForms": [
+		"laimėjimas",
+		"laimėjimai",
+		"laimėjimo",
+		"laimėjimų",
+		"laimėjimui",
+		"laimėjimams",
+		"laimėjimą",
+		"laimėjimus",
+		"laimėjimu",
+		"laimėjimais",
+		"laimėjime",
+		"laimėjimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laimė́jimais",
 					"locative": "laimė́jimuose",
 					"vocative": "laimė́jimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laimėjimas",
+					"genitive": "laimėjimo",
+					"dative": "laimėjimui",
+					"accusative": "laimėjimą",
+					"instrumental": "laimėjimu",
+					"locative": "laimėjime",
+					"vocative": "laimėjime"
+				},
+				"plural": {
+					"nominative": "laimėjimai",
+					"genitive": "laimėjimų",
+					"dative": "laimėjimams",
+					"accusative": "laimėjimus",
+					"instrumental": "laimėjimais",
+					"locative": "laimėjimuose",
+					"vocative": "laimėjimai"
 				}
 			}
 		}

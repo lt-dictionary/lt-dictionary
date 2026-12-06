@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "iñkstas",
 	"plain": "inkstas",
+	"stressedForms": [
+		"iñkstas"
+	],
+	"plainForms": [
+		"inkstas",
+		"inkstai",
+		"inksto",
+		"inkstų",
+		"inkstui",
+		"inkstams",
+		"inkstą",
+		"inkstus",
+		"inkstu",
+		"inkstais",
+		"inkste",
+		"inkstuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "iñkstais",
 					"locative": "iñkstuose",
 					"vocative": "iñkstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "inkstas",
+					"genitive": "inksto",
+					"dative": "inkstui",
+					"accusative": "inkstą",
+					"instrumental": "inkstu",
+					"locative": "inkste",
+					"vocative": "inkste"
+				},
+				"plural": {
+					"nominative": "inkstai",
+					"genitive": "inkstų",
+					"dative": "inkstams",
+					"accusative": "inkstus",
+					"instrumental": "inkstais",
+					"locative": "inkstuose",
+					"vocative": "inkstai"
 				}
 			}
 		}

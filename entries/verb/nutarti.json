@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nutar̃ti",
 	"plain": "nutarti",
+	"stressedForms": [
+		"nutar̃ti"
+	],
+	"plainForms": [
+		"nutarti",
+		"nutariu",
+		"nutariau",
+		"nutardavau",
+		"nutarsiu",
+		"nutarčiau",
+		"nutari",
+		"nutarei",
+		"nutardavai",
+		"nutarsi",
+		"nutartum",
+		"nutartumei",
+		"nutaria",
+		"nutarė",
+		"nutardavo",
+		"nutars",
+		"nutartų",
+		"nutariame",
+		"nutariam",
+		"nutarėme",
+		"nutarėm",
+		"nutardavome",
+		"nutardavom",
+		"nutarsime",
+		"nutarsim",
+		"nutartumėme",
+		"nutartumėm",
+		"nutartume",
+		"nutariate",
+		"nutariat",
+		"nutarėte",
+		"nutarėt",
+		"nutardavote",
+		"nutardavot",
+		"nutarsite",
+		"nutarsit",
+		"nutartumėte",
+		"nutartumėt",
+		"nutark",
+		"nutarki",
+		"nutarkime",
+		"nutarkim",
+		"nutarkite",
+		"nutarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nutar̃k, nutar̃ki",
 					"secondPlural": "nutar̃kite, nutar̃kit",
 					"firstPlural": "nutar̃kime, nutar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nutariu",
+					"secondSingular": "nutari",
+					"thirdSingular": "nutaria",
+					"firstPlural": "nutariame, nutariam",
+					"secondPlural": "nutariate, nutariat",
+					"thirdPlural": "nutaria"
+				},
+				"past": {
+					"firstSingular": "nutariau",
+					"secondSingular": "nutarei",
+					"thirdSingular": "nutarė",
+					"firstPlural": "nutarėme, nutarėm",
+					"secondPlural": "nutarėte, nutarėt",
+					"thirdPlural": "nutarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nutardavau",
+					"secondSingular": "nutardavai",
+					"thirdSingular": "nutardavo",
+					"firstPlural": "nutardavome, nutardavom",
+					"secondPlural": "nutardavote, nutardavot",
+					"thirdPlural": "nutardavo"
+				},
+				"future": {
+					"firstSingular": "nutarsiu",
+					"secondSingular": "nutarsi",
+					"thirdSingular": "nutars",
+					"firstPlural": "nutarsime, nutarsim",
+					"secondPlural": "nutarsite, nutarsit",
+					"thirdPlural": "nutars"
+				},
+				"conditional": {
+					"firstSingular": "nutarčiau",
+					"secondSingular": "nutartum, nutartumei",
+					"thirdSingular": "nutartų",
+					"firstPlural": "nutartumėme, nutartumėm, nutartume",
+					"secondPlural": "nutartumėte, nutartumėt",
+					"thirdPlural": "nutartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nutark, nutarki",
+					"secondPlural": "nutarkite, nutarkit",
+					"firstPlural": "nutarkime, nutarkim"
 				}
 			}
 		}

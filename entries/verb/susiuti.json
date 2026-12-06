@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "susiū́ti",
 	"plain": "susiūti",
+	"stressedForms": [
+		"susiū́ti"
+	],
+	"plainForms": [
+		"susiūti",
+		"susiūvu",
+		"susiuvau",
+		"susiūdavau",
+		"susiūsiu",
+		"susiūčiau",
+		"susiūvi",
+		"susiuvai",
+		"susiūdavai",
+		"susiūsi",
+		"susiūtum",
+		"susiūtumei",
+		"susiūva",
+		"susiuvo",
+		"susiūdavo",
+		"susiūs",
+		"susiūtų",
+		"susiūvame",
+		"susiūvam",
+		"susiuvome",
+		"susiuvom",
+		"susiūdavome",
+		"susiūdavom",
+		"susiūsime",
+		"susiūsim",
+		"susiūtumėme",
+		"susiūtumėm",
+		"susiūtume",
+		"susiūvate",
+		"susiūvat",
+		"susiuvote",
+		"susiuvot",
+		"susiūdavote",
+		"susiūdavot",
+		"susiūsite",
+		"susiūsit",
+		"susiūtumėte",
+		"susiūtumėt",
+		"susiūk",
+		"susiūki",
+		"susiūkime",
+		"susiūkim",
+		"susiūkite",
+		"susiūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "susiū́k, susiū́ki",
 					"secondPlural": "susiū́kite, susiū́kit",
 					"firstPlural": "susiū́kime, susiū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "susiūvu",
+					"secondSingular": "susiūvi",
+					"thirdSingular": "susiūva",
+					"firstPlural": "susiūvame, susiūvam",
+					"secondPlural": "susiūvate, susiūvat",
+					"thirdPlural": "susiūva"
+				},
+				"past": {
+					"firstSingular": "susiuvau",
+					"secondSingular": "susiuvai",
+					"thirdSingular": "susiuvo",
+					"firstPlural": "susiuvome, susiuvom",
+					"secondPlural": "susiuvote, susiuvot",
+					"thirdPlural": "susiuvo"
+				},
+				"pastFrequent": {
+					"firstSingular": "susiūdavau",
+					"secondSingular": "susiūdavai",
+					"thirdSingular": "susiūdavo",
+					"firstPlural": "susiūdavome, susiūdavom",
+					"secondPlural": "susiūdavote, susiūdavot",
+					"thirdPlural": "susiūdavo"
+				},
+				"future": {
+					"firstSingular": "susiūsiu",
+					"secondSingular": "susiūsi",
+					"thirdSingular": "susiūs",
+					"firstPlural": "susiūsime, susiūsim",
+					"secondPlural": "susiūsite, susiūsit",
+					"thirdPlural": "susiūs"
+				},
+				"conditional": {
+					"firstSingular": "susiūčiau",
+					"secondSingular": "susiūtum, susiūtumei",
+					"thirdSingular": "susiūtų",
+					"firstPlural": "susiūtumėme, susiūtumėm, susiūtume",
+					"secondPlural": "susiūtumėte, susiūtumėt",
+					"thirdPlural": "susiūtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "susiūk, susiūki",
+					"secondPlural": "susiūkite, susiūkit",
+					"firstPlural": "susiūkime, susiūkim"
 				}
 			}
 		}

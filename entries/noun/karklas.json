@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kar̃klas",
 	"plain": "karklas",
+	"stressedForms": [
+		"kar̃klas"
+	],
+	"plainForms": [
+		"karklas",
+		"karklai",
+		"karklo",
+		"karklų",
+		"karklui",
+		"karklams",
+		"karklą",
+		"karklus",
+		"karklu",
+		"karklais",
+		"karkle",
+		"karkluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kar̃klais",
 					"locative": "kar̃kluose",
 					"vocative": "kar̃klai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "karklas",
+					"genitive": "karklo",
+					"dative": "karklui",
+					"accusative": "karklą",
+					"instrumental": "karklu",
+					"locative": "karkle",
+					"vocative": "karkle"
+				},
+				"plural": {
+					"nominative": "karklai",
+					"genitive": "karklų",
+					"dative": "karklams",
+					"accusative": "karklus",
+					"instrumental": "karklais",
+					"locative": "karkluose",
+					"vocative": "karklai"
 				}
 			}
 		}

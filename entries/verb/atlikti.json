@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atlìkti",
 	"plain": "atlikti",
+	"stressedForms": [
+		"atlìkti"
+	],
+	"plainForms": [
+		"atlikti",
+		"atlieku",
+		"atlikau",
+		"atlikdavau",
+		"atliksiu",
+		"atlikčiau",
+		"atlieki",
+		"atlikai",
+		"atlikdavai",
+		"atliksi",
+		"atliktum",
+		"atliktumei",
+		"atlieka",
+		"atliko",
+		"atlikdavo",
+		"atliks",
+		"atliktų",
+		"atliekame",
+		"atliekam",
+		"atlikome",
+		"atlikom",
+		"atlikdavome",
+		"atlikdavom",
+		"atliksime",
+		"atliksim",
+		"atliktumėme",
+		"atliktumėm",
+		"atliktume",
+		"atliekate",
+		"atliekat",
+		"atlikote",
+		"atlikot",
+		"atlikdavote",
+		"atlikdavot",
+		"atliksite",
+		"atliksit",
+		"atliktumėte",
+		"atliktumėt",
+		"atlik",
+		"atliki",
+		"atlikime",
+		"atlikim",
+		"atlikite",
+		"atlikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atlìk, atlìki",
 					"secondPlural": "atlìkite, atlìkit",
 					"firstPlural": "atlìkime, atlìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atlieku",
+					"secondSingular": "atlieki",
+					"thirdSingular": "atlieka",
+					"firstPlural": "atliekame, atliekam",
+					"secondPlural": "atliekate, atliekat",
+					"thirdPlural": "atlieka"
+				},
+				"past": {
+					"firstSingular": "atlikau",
+					"secondSingular": "atlikai",
+					"thirdSingular": "atliko",
+					"firstPlural": "atlikome, atlikom",
+					"secondPlural": "atlikote, atlikot",
+					"thirdPlural": "atliko"
+				},
+				"pastFrequent": {
+					"firstSingular": "atlikdavau",
+					"secondSingular": "atlikdavai",
+					"thirdSingular": "atlikdavo",
+					"firstPlural": "atlikdavome, atlikdavom",
+					"secondPlural": "atlikdavote, atlikdavot",
+					"thirdPlural": "atlikdavo"
+				},
+				"future": {
+					"firstSingular": "atliksiu",
+					"secondSingular": "atliksi",
+					"thirdSingular": "atliks",
+					"firstPlural": "atliksime, atliksim",
+					"secondPlural": "atliksite, atliksit",
+					"thirdPlural": "atliks"
+				},
+				"conditional": {
+					"firstSingular": "atlikčiau",
+					"secondSingular": "atliktum, atliktumei",
+					"thirdSingular": "atliktų",
+					"firstPlural": "atliktumėme, atliktumėm, atliktume",
+					"secondPlural": "atliktumėte, atliktumėt",
+					"thirdPlural": "atliktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atlik, atliki",
+					"secondPlural": "atlikite, atlikit",
+					"firstPlural": "atlikime, atlikim"
 				}
 			}
 		}

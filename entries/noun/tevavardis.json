@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "tėvãvardis",
 	"plain": "tėvavardis",
+	"stressedForms": [
+		"tėvãvardis"
+	],
+	"plainForms": [
+		"tėvavardis",
+		"tėvavardžiai",
+		"tėvavardžio",
+		"tėvavardžių",
+		"tėvavardžiui",
+		"tėvavardžiams",
+		"tėvavardį",
+		"tėvavardžius",
+		"tėvavardžiu",
+		"tėvavardžiais",
+		"tėvavardyje",
+		"tėvavardžiuose",
+		"tėvavardi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "tėvãvardžiais",
 					"locative": "tėvãvardžiuose",
 					"vocative": "tėvãvardžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tėvavardis",
+					"genitive": "tėvavardžio",
+					"dative": "tėvavardžiui",
+					"accusative": "tėvavardį",
+					"instrumental": "tėvavardžiu",
+					"locative": "tėvavardyje",
+					"vocative": "tėvavardi"
+				},
+				"plural": {
+					"nominative": "tėvavardžiai",
+					"genitive": "tėvavardžių",
+					"dative": "tėvavardžiams",
+					"accusative": "tėvavardžius",
+					"instrumental": "tėvavardžiais",
+					"locative": "tėvavardžiuose",
+					"vocative": "tėvavardžiai"
 				}
 			}
 		}

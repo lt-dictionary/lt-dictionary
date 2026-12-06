@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fotoaparãtas",
 	"plain": "fotoaparatas",
+	"stressedForms": [
+		"fotoaparãtas"
+	],
+	"plainForms": [
+		"fotoaparatas",
+		"fotoaparatai",
+		"fotoaparato",
+		"fotoaparatų",
+		"fotoaparatui",
+		"fotoaparatams",
+		"fotoaparatą",
+		"fotoaparatus",
+		"fotoaparatu",
+		"fotoaparatais",
+		"fotoaparate",
+		"fotoaparatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fotoaparãtais",
 					"locative": "fotoaparãtuose",
 					"vocative": "fotoaparãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "fotoaparatas",
+					"genitive": "fotoaparato",
+					"dative": "fotoaparatui",
+					"accusative": "fotoaparatą",
+					"instrumental": "fotoaparatu",
+					"locative": "fotoaparate",
+					"vocative": "fotoaparate"
+				},
+				"plural": {
+					"nominative": "fotoaparatai",
+					"genitive": "fotoaparatų",
+					"dative": "fotoaparatams",
+					"accusative": "fotoaparatus",
+					"instrumental": "fotoaparatais",
+					"locative": "fotoaparatuose",
+					"vocative": "fotoaparatai"
 				}
 			}
 		}

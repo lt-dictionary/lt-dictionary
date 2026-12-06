@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trum̃pinti",
 	"plain": "trumpinti",
+	"stressedForms": [
+		"trum̃pinti"
+	],
+	"plainForms": [
+		"trumpinti",
+		"trumpinu",
+		"trumpinau",
+		"trumpindavau",
+		"trumpinsiu",
+		"trumpinčiau",
+		"trumpini",
+		"trumpinai",
+		"trumpindavai",
+		"trumpinsi",
+		"trumpintum",
+		"trumpintumei",
+		"trumpina",
+		"trumpino",
+		"trumpindavo",
+		"trumpins",
+		"trumpintų",
+		"trumpiname",
+		"trumpinam",
+		"trumpinome",
+		"trumpinom",
+		"trumpindavome",
+		"trumpindavom",
+		"trumpinsime",
+		"trumpinsim",
+		"trumpintumėme",
+		"trumpintumėm",
+		"trumpintume",
+		"trumpinate",
+		"trumpinat",
+		"trumpinote",
+		"trumpinot",
+		"trumpindavote",
+		"trumpindavot",
+		"trumpinsite",
+		"trumpinsit",
+		"trumpintumėte",
+		"trumpintumėt",
+		"trumpink",
+		"trumpinki",
+		"trumpinkime",
+		"trumpinkim",
+		"trumpinkite",
+		"trumpinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trum̃pink, trum̃pinki",
 					"secondPlural": "trum̃pinkite, trum̃pinkit",
 					"firstPlural": "trum̃pinkime, trum̃pinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trumpinu",
+					"secondSingular": "trumpini",
+					"thirdSingular": "trumpina",
+					"firstPlural": "trumpiname, trumpinam",
+					"secondPlural": "trumpinate, trumpinat",
+					"thirdPlural": "trumpina"
+				},
+				"past": {
+					"firstSingular": "trumpinau",
+					"secondSingular": "trumpinai",
+					"thirdSingular": "trumpino",
+					"firstPlural": "trumpinome, trumpinom",
+					"secondPlural": "trumpinote, trumpinot",
+					"thirdPlural": "trumpino"
+				},
+				"pastFrequent": {
+					"firstSingular": "trumpindavau",
+					"secondSingular": "trumpindavai",
+					"thirdSingular": "trumpindavo",
+					"firstPlural": "trumpindavome, trumpindavom",
+					"secondPlural": "trumpindavote, trumpindavot",
+					"thirdPlural": "trumpindavo"
+				},
+				"future": {
+					"firstSingular": "trumpinsiu",
+					"secondSingular": "trumpinsi",
+					"thirdSingular": "trumpins",
+					"firstPlural": "trumpinsime, trumpinsim",
+					"secondPlural": "trumpinsite, trumpinsit",
+					"thirdPlural": "trumpins"
+				},
+				"conditional": {
+					"firstSingular": "trumpinčiau",
+					"secondSingular": "trumpintum, trumpintumei",
+					"thirdSingular": "trumpintų",
+					"firstPlural": "trumpintumėme, trumpintumėm, trumpintume",
+					"secondPlural": "trumpintumėte, trumpintumėt",
+					"thirdPlural": "trumpintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trumpink, trumpinki",
+					"secondPlural": "trumpinkite, trumpinkit",
+					"firstPlural": "trumpinkime, trumpinkim"
 				}
 			}
 		}

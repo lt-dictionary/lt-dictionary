@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "rìkti",
 	"plain": "rikti",
+	"stressedForms": [
+		"rìkti"
+	],
+	"plainForms": [
+		"rikti",
+		"rikiu",
+		"rikiau",
+		"rikdavau",
+		"riksiu",
+		"rikčiau",
+		"riki",
+		"rikei",
+		"rikdavai",
+		"riksi",
+		"riktum",
+		"riktumei",
+		"rikia",
+		"rikė",
+		"rikdavo",
+		"riks",
+		"riktų",
+		"rikiame",
+		"rikiam",
+		"rikėme",
+		"rikėm",
+		"rikdavome",
+		"rikdavom",
+		"riksime",
+		"riksim",
+		"riktumėme",
+		"riktumėm",
+		"riktume",
+		"rikiate",
+		"rikiat",
+		"rikėte",
+		"rikėt",
+		"rikdavote",
+		"rikdavot",
+		"riksite",
+		"riksit",
+		"riktumėte",
+		"riktumėt",
+		"rik",
+		"rikime",
+		"rikim",
+		"rikite",
+		"rikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "rìk, rìki",
 					"secondPlural": "rìkite, rìkit",
 					"firstPlural": "rìkime, rìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rikiu",
+					"secondSingular": "riki",
+					"thirdSingular": "rikia",
+					"firstPlural": "rikiame, rikiam",
+					"secondPlural": "rikiate, rikiat",
+					"thirdPlural": "rikia"
+				},
+				"past": {
+					"firstSingular": "rikiau",
+					"secondSingular": "rikei",
+					"thirdSingular": "rikė",
+					"firstPlural": "rikėme, rikėm",
+					"secondPlural": "rikėte, rikėt",
+					"thirdPlural": "rikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rikdavau",
+					"secondSingular": "rikdavai",
+					"thirdSingular": "rikdavo",
+					"firstPlural": "rikdavome, rikdavom",
+					"secondPlural": "rikdavote, rikdavot",
+					"thirdPlural": "rikdavo"
+				},
+				"future": {
+					"firstSingular": "riksiu",
+					"secondSingular": "riksi",
+					"thirdSingular": "riks",
+					"firstPlural": "riksime, riksim",
+					"secondPlural": "riksite, riksit",
+					"thirdPlural": "riks"
+				},
+				"conditional": {
+					"firstSingular": "rikčiau",
+					"secondSingular": "riktum, riktumei",
+					"thirdSingular": "riktų",
+					"firstPlural": "riktumėme, riktumėm, riktume",
+					"secondPlural": "riktumėte, riktumėt",
+					"thirdPlural": "riktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rik, riki",
+					"secondPlural": "rikite, rikit",
+					"firstPlural": "rikime, rikim"
 				}
 			}
 		}

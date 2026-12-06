@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skaudė́ti",
 	"plain": "skaudėti",
+	"stressedForms": [
+		"skaudė́ti"
+	],
+	"plainForms": [
+		"skaudėti",
+		"skaudu",
+		"skaudėjau",
+		"skaudėdavau",
+		"skaudėsiu",
+		"skaudėčiau",
+		"skaudi",
+		"skaudėjai",
+		"skaudėdavai",
+		"skaudėsi",
+		"skaudėtum",
+		"skaudėtumei",
+		"skauda",
+		"skaudėjo",
+		"skaudėdavo",
+		"skaudės",
+		"skaudėtų",
+		"skaudame",
+		"skaudam",
+		"skaudėjome",
+		"skaudėjom",
+		"skaudėdavome",
+		"skaudėdavom",
+		"skaudėsime",
+		"skaudėsim",
+		"skaudėtumėme",
+		"skaudėtumėm",
+		"skaudėtume",
+		"skaudate",
+		"skaudat",
+		"skaudėjote",
+		"skaudėjot",
+		"skaudėdavote",
+		"skaudėdavot",
+		"skaudėsite",
+		"skaudėsit",
+		"skaudėtumėte",
+		"skaudėtumėt",
+		"skaudėk",
+		"skaudėki",
+		"skaudėkime",
+		"skaudėkim",
+		"skaudėkite",
+		"skaudėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skaudė́k, skaudė́ki",
 					"secondPlural": "skaudė́kite, skaudė́kit",
 					"firstPlural": "skaudė́kime, skaudė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skaudu",
+					"secondSingular": "skaudi",
+					"thirdSingular": "skauda",
+					"firstPlural": "skaudame, skaudam",
+					"secondPlural": "skaudate, skaudat",
+					"thirdPlural": "skauda"
+				},
+				"past": {
+					"firstSingular": "skaudėjau",
+					"secondSingular": "skaudėjai",
+					"thirdSingular": "skaudėjo",
+					"firstPlural": "skaudėjome, skaudėjom",
+					"secondPlural": "skaudėjote, skaudėjot",
+					"thirdPlural": "skaudėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skaudėdavau",
+					"secondSingular": "skaudėdavai",
+					"thirdSingular": "skaudėdavo",
+					"firstPlural": "skaudėdavome, skaudėdavom",
+					"secondPlural": "skaudėdavote, skaudėdavot",
+					"thirdPlural": "skaudėdavo"
+				},
+				"future": {
+					"firstSingular": "skaudėsiu",
+					"secondSingular": "skaudėsi",
+					"thirdSingular": "skaudės",
+					"firstPlural": "skaudėsime, skaudėsim",
+					"secondPlural": "skaudėsite, skaudėsit",
+					"thirdPlural": "skaudės"
+				},
+				"conditional": {
+					"firstSingular": "skaudėčiau",
+					"secondSingular": "skaudėtum, skaudėtumei",
+					"thirdSingular": "skaudėtų",
+					"firstPlural": "skaudėtumėme, skaudėtumėm, skaudėtume",
+					"secondPlural": "skaudėtumėte, skaudėtumėt",
+					"thirdPlural": "skaudėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skaudėk, skaudėki",
+					"secondPlural": "skaudėkite, skaudėkit",
+					"firstPlural": "skaudėkime, skaudėkim"
 				}
 			}
 		}

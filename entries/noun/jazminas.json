@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "jazmìnas",
 	"plain": "jazminas",
+	"stressedForms": [
+		"jazmìnas"
+	],
+	"plainForms": [
+		"jazminas",
+		"jazminai",
+		"jazmino",
+		"jazminų",
+		"jazminui",
+		"jazminams",
+		"jazminą",
+		"jazminus",
+		"jazminu",
+		"jazminais",
+		"jazmine",
+		"jazminuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "jazmìnais",
 					"locative": "jazmìnuose",
 					"vocative": "jazmìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "jazminas",
+					"genitive": "jazmino",
+					"dative": "jazminui",
+					"accusative": "jazminą",
+					"instrumental": "jazminu",
+					"locative": "jazmine",
+					"vocative": "jazmine"
+				},
+				"plural": {
+					"nominative": "jazminai",
+					"genitive": "jazminų",
+					"dative": "jazminams",
+					"accusative": "jazminus",
+					"instrumental": "jazminais",
+					"locative": "jazminuose",
+					"vocative": "jazminai"
 				}
 			}
 		}

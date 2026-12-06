@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "stiñgti",
 	"plain": "stingti",
+	"stressedForms": [
+		"stiñgti"
+	],
+	"plainForms": [
+		"stingti",
+		"stingstu",
+		"stingau",
+		"stingdavau",
+		"stingsiu",
+		"stingčiau",
+		"stingsti",
+		"stingai",
+		"stingdavai",
+		"stingsi",
+		"stingtum",
+		"stingtumei",
+		"stingsta",
+		"stingo",
+		"stingdavo",
+		"stings",
+		"stingtų",
+		"stingstame",
+		"stingstam",
+		"stingome",
+		"stingom",
+		"stingdavome",
+		"stingdavom",
+		"stingsime",
+		"stingsim",
+		"stingtumėme",
+		"stingtumėm",
+		"stingtume",
+		"stingstate",
+		"stingstat",
+		"stingote",
+		"stingot",
+		"stingdavote",
+		"stingdavot",
+		"stingsite",
+		"stingsit",
+		"stingtumėte",
+		"stingtumėt",
+		"stink",
+		"stinki",
+		"stinkime",
+		"stinkim",
+		"stinkite",
+		"stinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "stiñk, stiñki",
 					"secondPlural": "stiñkite, stiñkit",
 					"firstPlural": "stiñkime, stiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stingstu",
+					"secondSingular": "stingsti",
+					"thirdSingular": "stingsta",
+					"firstPlural": "stingstame, stingstam",
+					"secondPlural": "stingstate, stingstat",
+					"thirdPlural": "stingsta"
+				},
+				"past": {
+					"firstSingular": "stingau",
+					"secondSingular": "stingai",
+					"thirdSingular": "stingo",
+					"firstPlural": "stingome, stingom",
+					"secondPlural": "stingote, stingot",
+					"thirdPlural": "stingo"
+				},
+				"pastFrequent": {
+					"firstSingular": "stingdavau",
+					"secondSingular": "stingdavai",
+					"thirdSingular": "stingdavo",
+					"firstPlural": "stingdavome, stingdavom",
+					"secondPlural": "stingdavote, stingdavot",
+					"thirdPlural": "stingdavo"
+				},
+				"future": {
+					"firstSingular": "stingsiu",
+					"secondSingular": "stingsi",
+					"thirdSingular": "stings",
+					"firstPlural": "stingsime, stingsim",
+					"secondPlural": "stingsite, stingsit",
+					"thirdPlural": "stings"
+				},
+				"conditional": {
+					"firstSingular": "stingčiau",
+					"secondSingular": "stingtum, stingtumei",
+					"thirdSingular": "stingtų",
+					"firstPlural": "stingtumėme, stingtumėm, stingtume",
+					"secondPlural": "stingtumėte, stingtumėt",
+					"thirdPlural": "stingtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stink, stinki",
+					"secondPlural": "stinkite, stinkit",
+					"firstPlural": "stinkime, stinkim"
 				}
 			}
 		}

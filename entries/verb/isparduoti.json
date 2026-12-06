@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išpardúoti",
 	"plain": "išparduoti",
+	"stressedForms": [
+		"išpardúoti"
+	],
+	"plainForms": [
+		"išparduoti",
+		"išparduodu",
+		"išpardaviau",
+		"išparduodavau",
+		"išparduosiu",
+		"išparduočiau",
+		"išparduodi",
+		"išpardavei",
+		"išparduodavai",
+		"išparduosi",
+		"išparduotum",
+		"išparduotumei",
+		"išparduoda",
+		"išpardavė",
+		"išparduodavo",
+		"išparduos",
+		"išparduotų",
+		"išparduodame",
+		"išparduodam",
+		"išpardavėme",
+		"išpardavėm",
+		"išparduodavome",
+		"išparduodavom",
+		"išparduosime",
+		"išparduosim",
+		"išparduotumėme",
+		"išparduotumėm",
+		"išparduotume",
+		"išparduodate",
+		"išparduodat",
+		"išpardavėte",
+		"išpardavėt",
+		"išparduodavote",
+		"išparduodavot",
+		"išparduosite",
+		"išparduosit",
+		"išparduotumėte",
+		"išparduotumėt",
+		"išparduok",
+		"išparduoki",
+		"išparduokime",
+		"išparduokim",
+		"išparduokite",
+		"išparduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išpardúok, išpardúoki",
 					"secondPlural": "išpardúokite, išpardúokit",
 					"firstPlural": "išpardúokime, išpardúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išparduodu",
+					"secondSingular": "išparduodi",
+					"thirdSingular": "išparduoda",
+					"firstPlural": "išparduodame, išparduodam",
+					"secondPlural": "išparduodate, išparduodat",
+					"thirdPlural": "išparduoda"
+				},
+				"past": {
+					"firstSingular": "išpardaviau",
+					"secondSingular": "išpardavei",
+					"thirdSingular": "išpardavė",
+					"firstPlural": "išpardavėme, išpardavėm",
+					"secondPlural": "išpardavėte, išpardavėt",
+					"thirdPlural": "išpardavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išparduodavau",
+					"secondSingular": "išparduodavai",
+					"thirdSingular": "išparduodavo",
+					"firstPlural": "išparduodavome, išparduodavom",
+					"secondPlural": "išparduodavote, išparduodavot",
+					"thirdPlural": "išparduodavo"
+				},
+				"future": {
+					"firstSingular": "išparduosiu",
+					"secondSingular": "išparduosi",
+					"thirdSingular": "išparduos",
+					"firstPlural": "išparduosime, išparduosim",
+					"secondPlural": "išparduosite, išparduosit",
+					"thirdPlural": "išparduos"
+				},
+				"conditional": {
+					"firstSingular": "išparduočiau",
+					"secondSingular": "išparduotum, išparduotumei",
+					"thirdSingular": "išparduotų",
+					"firstPlural": "išparduotumėme, išparduotumėm, išparduotume",
+					"secondPlural": "išparduotumėte, išparduotumėt",
+					"thirdPlural": "išparduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išparduok, išparduoki",
+					"secondPlural": "išparduokite, išparduokit",
+					"firstPlural": "išparduokime, išparduokim"
 				}
 			}
 		}

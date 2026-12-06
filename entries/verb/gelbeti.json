@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "gélbėti",
 	"plain": "gelbėti",
+	"stressedForms": [
+		"gélbėti"
+	],
+	"plainForms": [
+		"gelbėti",
+		"gelbsčiu",
+		"gelbėjau",
+		"gelbėdavau",
+		"gelbėsiu",
+		"gelbėčiau",
+		"gelbsti",
+		"gelbėjai",
+		"gelbėdavai",
+		"gelbėsi",
+		"gelbėtum",
+		"gelbėtumei",
+		"gelbėjo",
+		"gelbėdavo",
+		"gelbės",
+		"gelbėtų",
+		"gelbstime",
+		"gelbstim",
+		"gelbėjome",
+		"gelbėjom",
+		"gelbėdavome",
+		"gelbėdavom",
+		"gelbėsime",
+		"gelbėsim",
+		"gelbėtumėme",
+		"gelbėtumėm",
+		"gelbėtume",
+		"gelbstite",
+		"gelbstit",
+		"gelbėjote",
+		"gelbėjot",
+		"gelbėdavote",
+		"gelbėdavot",
+		"gelbėsite",
+		"gelbėsit",
+		"gelbėtumėte",
+		"gelbėtumėt",
+		"gelbėk",
+		"gelbėki",
+		"gelbėkime",
+		"gelbėkim",
+		"gelbėkite",
+		"gelbėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "gélbėk, gélbėki",
 					"secondPlural": "gélbėkite, gélbėkit",
 					"firstPlural": "gélbėkime, gélbėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gelbsčiu",
+					"secondSingular": "gelbsti",
+					"thirdSingular": "gelbsti",
+					"firstPlural": "gelbstime, gelbstim",
+					"secondPlural": "gelbstite, gelbstit",
+					"thirdPlural": "gelbsti"
+				},
+				"past": {
+					"firstSingular": "gelbėjau",
+					"secondSingular": "gelbėjai",
+					"thirdSingular": "gelbėjo",
+					"firstPlural": "gelbėjome, gelbėjom",
+					"secondPlural": "gelbėjote, gelbėjot",
+					"thirdPlural": "gelbėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "gelbėdavau",
+					"secondSingular": "gelbėdavai",
+					"thirdSingular": "gelbėdavo",
+					"firstPlural": "gelbėdavome, gelbėdavom",
+					"secondPlural": "gelbėdavote, gelbėdavot",
+					"thirdPlural": "gelbėdavo"
+				},
+				"future": {
+					"firstSingular": "gelbėsiu",
+					"secondSingular": "gelbėsi",
+					"thirdSingular": "gelbės",
+					"firstPlural": "gelbėsime, gelbėsim",
+					"secondPlural": "gelbėsite, gelbėsit",
+					"thirdPlural": "gelbės"
+				},
+				"conditional": {
+					"firstSingular": "gelbėčiau",
+					"secondSingular": "gelbėtum, gelbėtumei",
+					"thirdSingular": "gelbėtų",
+					"firstPlural": "gelbėtumėme, gelbėtumėm, gelbėtume",
+					"secondPlural": "gelbėtumėte, gelbėtumėt",
+					"thirdPlural": "gelbėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gelbėk, gelbėki",
+					"secondPlural": "gelbėkite, gelbėkit",
+					"firstPlural": "gelbėkime, gelbėkim"
 				}
 			}
 		}

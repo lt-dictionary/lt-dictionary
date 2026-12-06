@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "zakrìstija",
 	"plain": "zakristija",
+	"stressedForms": [
+		"zakrìstija"
+	],
+	"plainForms": [
+		"zakristija",
+		"zakristijos",
+		"zakristijų",
+		"zakristijai",
+		"zakristijoms",
+		"zakristiją",
+		"zakristijas",
+		"zakristijomis",
+		"zakristijoje",
+		"zakristijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "zakrìstijomis",
 					"locative": "zakrìstijose",
 					"vocative": "zakrìstijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "zakristija",
+					"genitive": "zakristijos",
+					"dative": "zakristijai",
+					"accusative": "zakristiją",
+					"instrumental": "zakristija",
+					"locative": "zakristijoje",
+					"vocative": "zakristija"
+				},
+				"plural": {
+					"nominative": "zakristijos",
+					"genitive": "zakristijų",
+					"dative": "zakristijoms",
+					"accusative": "zakristijas",
+					"instrumental": "zakristijomis",
+					"locative": "zakristijose",
+					"vocative": "zakristijos"
 				}
 			}
 		}

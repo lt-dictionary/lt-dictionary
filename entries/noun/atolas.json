@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "atòlas",
 	"plain": "atolas",
+	"stressedForms": [
+		"atòlas"
+	],
+	"plainForms": [
+		"atolas",
+		"atolai",
+		"atolo",
+		"atolų",
+		"atolui",
+		"atolams",
+		"atolą",
+		"atolus",
+		"atolu",
+		"atolais",
+		"atole",
+		"atoluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "atòlais",
 					"locative": "atòluose",
 					"vocative": "atòlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atolas",
+					"genitive": "atolo",
+					"dative": "atolui",
+					"accusative": "atolą",
+					"instrumental": "atolu",
+					"locative": "atole",
+					"vocative": "atole"
+				},
+				"plural": {
+					"nominative": "atolai",
+					"genitive": "atolų",
+					"dative": "atolams",
+					"accusative": "atolus",
+					"instrumental": "atolais",
+					"locative": "atoluose",
+					"vocative": "atolai"
 				}
 			}
 		}

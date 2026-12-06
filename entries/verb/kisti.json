@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kìšti",
 	"plain": "kišti",
+	"stressedForms": [
+		"kìšti"
+	],
+	"plainForms": [
+		"kišti",
+		"kišu",
+		"kišau",
+		"kišdavau",
+		"kišiu",
+		"kiščiau",
+		"kiši",
+		"kišai",
+		"kišdavai",
+		"kištum",
+		"kištumei",
+		"kiša",
+		"kišo",
+		"kišdavo",
+		"kiš",
+		"kištų",
+		"kišame",
+		"kišam",
+		"kišome",
+		"kišom",
+		"kišdavome",
+		"kišdavom",
+		"kišime",
+		"kišim",
+		"kištumėme",
+		"kištumėm",
+		"kištume",
+		"kišate",
+		"kišat",
+		"kišote",
+		"kišot",
+		"kišdavote",
+		"kišdavot",
+		"kišite",
+		"kišit",
+		"kištumėte",
+		"kištumėt",
+		"kišk",
+		"kiški",
+		"kiškime",
+		"kiškim",
+		"kiškite",
+		"kiškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kìšk, kìški",
 					"secondPlural": "kìškite, kìškit",
 					"firstPlural": "kìškime, kìškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kišu",
+					"secondSingular": "kiši",
+					"thirdSingular": "kiša",
+					"firstPlural": "kišame, kišam",
+					"secondPlural": "kišate, kišat",
+					"thirdPlural": "kiša"
+				},
+				"past": {
+					"firstSingular": "kišau",
+					"secondSingular": "kišai",
+					"thirdSingular": "kišo",
+					"firstPlural": "kišome, kišom",
+					"secondPlural": "kišote, kišot",
+					"thirdPlural": "kišo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kišdavau",
+					"secondSingular": "kišdavai",
+					"thirdSingular": "kišdavo",
+					"firstPlural": "kišdavome, kišdavom",
+					"secondPlural": "kišdavote, kišdavot",
+					"thirdPlural": "kišdavo"
+				},
+				"future": {
+					"firstSingular": "kišiu",
+					"secondSingular": "kiši",
+					"thirdSingular": "kiš",
+					"firstPlural": "kišime, kišim",
+					"secondPlural": "kišite, kišit",
+					"thirdPlural": "kiš"
+				},
+				"conditional": {
+					"firstSingular": "kiščiau",
+					"secondSingular": "kištum, kištumei",
+					"thirdSingular": "kištų",
+					"firstPlural": "kištumėme, kištumėm, kištume",
+					"secondPlural": "kištumėte, kištumėt",
+					"thirdPlural": "kištų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kišk, kiški",
+					"secondPlural": "kiškite, kiškit",
+					"firstPlural": "kiškime, kiškim"
 				}
 			}
 		}

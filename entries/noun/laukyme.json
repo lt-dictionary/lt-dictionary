@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "laukỹmė",
 	"plain": "laukymė",
+	"stressedForms": [
+		"laukỹmė"
+	],
+	"plainForms": [
+		"laukymė",
+		"laukymės",
+		"laukymių",
+		"laukymei",
+		"laukymėms",
+		"laukymę",
+		"laukymes",
+		"laukyme",
+		"laukymėmis",
+		"laukymėje",
+		"laukymėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "laukỹmėmis",
 					"locative": "laukỹmėse",
 					"vocative": "laukỹmės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laukymė",
+					"genitive": "laukymės",
+					"dative": "laukymei",
+					"accusative": "laukymę",
+					"instrumental": "laukyme",
+					"locative": "laukymėje",
+					"vocative": "laukyme"
+				},
+				"plural": {
+					"nominative": "laukymės",
+					"genitive": "laukymių",
+					"dative": "laukymėms",
+					"accusative": "laukymes",
+					"instrumental": "laukymėmis",
+					"locative": "laukymėse",
+					"vocative": "laukymės"
 				}
 			}
 		}

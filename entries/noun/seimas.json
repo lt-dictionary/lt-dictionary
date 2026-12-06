@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "seĩmas",
 	"plain": "seimas",
+	"stressedForms": [
+		"seĩmas"
+	],
+	"plainForms": [
+		"seimas",
+		"seimai",
+		"seimo",
+		"seimų",
+		"seimui",
+		"seimams",
+		"seimą",
+		"seimus",
+		"seimu",
+		"seimais",
+		"seime",
+		"seimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "seimaĩs",
 					"locative": "seimuosè",
 					"vocative": "seimaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "seimas",
+					"genitive": "seimo",
+					"dative": "seimui",
+					"accusative": "seimą",
+					"instrumental": "seimu",
+					"locative": "seime",
+					"vocative": "seime"
+				},
+				"plural": {
+					"nominative": "seimai",
+					"genitive": "seimų",
+					"dative": "seimams",
+					"accusative": "seimus",
+					"instrumental": "seimais",
+					"locative": "seimuose",
+					"vocative": "seimai"
 				}
 			}
 		}

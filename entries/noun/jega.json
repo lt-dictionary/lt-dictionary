@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "jėgà",
 	"plain": "jėga",
+	"stressedForms": [
+		"jėgà"
+	],
+	"plainForms": [
+		"jėga",
+		"jėgos",
+		"jėgų",
+		"jėgai",
+		"jėgoms",
+		"jėgą",
+		"jėgas",
+		"jėgomis",
+		"jėgoje",
+		"jėgose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "jėgomìs",
 					"locative": "jėgosè",
 					"vocative": "jė̃gos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "jėga",
+					"genitive": "jėgos",
+					"dative": "jėgai",
+					"accusative": "jėgą",
+					"instrumental": "jėga",
+					"locative": "jėgoje",
+					"vocative": "jėga"
+				},
+				"plural": {
+					"nominative": "jėgos",
+					"genitive": "jėgų",
+					"dative": "jėgoms",
+					"accusative": "jėgas",
+					"instrumental": "jėgomis",
+					"locative": "jėgose",
+					"vocative": "jėgos"
 				}
 			}
 		}

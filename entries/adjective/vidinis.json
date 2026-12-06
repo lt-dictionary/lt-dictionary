@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "vidìnis",
 	"plain": "vidinis",
+	"stressedForms": [
+		"vidìnis"
+	],
+	"plainForms": [
+		"vidinis",
+		"vidiniai",
+		"vidinė",
+		"vidinės",
+		"vidinio",
+		"vidinių",
+		"vidiniam",
+		"vidiniams",
+		"vidinei",
+		"vidinėms",
+		"vidinį",
+		"vidinius",
+		"vidinę",
+		"vidines",
+		"vidiniu",
+		"vidiniais",
+		"vidine",
+		"vidinėmis",
+		"vidiniame",
+		"vidiniuose",
+		"vidinėje",
+		"vidinėse",
+		"vidinysis",
+		"vidinieji",
+		"vidinioji",
+		"vidiniosios",
+		"vidiniojo",
+		"vidiniųjų",
+		"vidiniajam",
+		"vidiniesiems",
+		"vidiniajai",
+		"vidiniosioms",
+		"vidinįjį",
+		"vidiniuosius",
+		"vidiniąją",
+		"vidiniąsias",
+		"vidiniuoju",
+		"vidiniaisiais",
+		"vidiniąja",
+		"vidiniosiomis",
+		"vidiniajame",
+		"vidiniuosiuose",
+		"vidiniojoje",
+		"vidiniosiose",
+		"vidinesnis",
+		"vidinesni",
+		"vidinesnė",
+		"vidinesnės",
+		"vidinesnio",
+		"vidinesnių",
+		"vidinesniam",
+		"vidinesniems",
+		"vidinesnei",
+		"vidinesnėms",
+		"vidinesnį",
+		"vidinesnius",
+		"vidinesnę",
+		"vidinesnes",
+		"vidinesniu",
+		"vidinesniais",
+		"vidinesne",
+		"vidinesnėmis",
+		"vidinesniame",
+		"vidinesniuose",
+		"vidinesnėje",
+		"vidinesnėse",
+		"vidiniausias",
+		"vidiniausi",
+		"vidiniausia",
+		"vidiniausios",
+		"vidiniausio",
+		"vidiniausių",
+		"vidiniausiam",
+		"vidiniausiems",
+		"vidiniausiai",
+		"vidiniausioms",
+		"vidiniausią",
+		"vidiniausius",
+		"vidiniausiu",
+		"vidiniausiais",
+		"vidiniausiomis",
+		"vidiniausiame",
+		"vidiniausiuose",
+		"vidiniausioje",
+		"vidiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "vidiniáusiomis",
 					"locative": "vidiniáusiose",
 					"vocative": "vidiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vidinis",
+					"genitive": "vidinio",
+					"dative": "vidiniam",
+					"accusative": "vidinį",
+					"instrumental": "vidiniu",
+					"locative": "vidiniame",
+					"vocative": "vidinis"
+				},
+				"masculine.plural": {
+					"nominative": "vidiniai",
+					"genitive": "vidinių",
+					"dative": "vidiniams",
+					"accusative": "vidinius",
+					"instrumental": "vidiniais",
+					"locative": "vidiniuose",
+					"vocative": "vidiniai"
+				},
+				"feminine.singular": {
+					"nominative": "vidinė",
+					"genitive": "vidinės",
+					"dative": "vidinei",
+					"accusative": "vidinę",
+					"instrumental": "vidine",
+					"locative": "vidinėje",
+					"vocative": "vidinė"
+				},
+				"feminine.plural": {
+					"nominative": "vidinės",
+					"genitive": "vidinių",
+					"dative": "vidinėms",
+					"accusative": "vidines",
+					"instrumental": "vidinėmis",
+					"locative": "vidinėse",
+					"vocative": "vidinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vidinysis",
+					"genitive": "vidiniojo",
+					"dative": "vidiniajam",
+					"accusative": "vidinįjį",
+					"instrumental": "vidiniuoju",
+					"locative": "vidiniajame",
+					"vocative": "vidinysis"
+				},
+				"masculine.plural": {
+					"nominative": "vidinieji",
+					"genitive": "vidiniųjų",
+					"dative": "vidiniesiems",
+					"accusative": "vidiniuosius",
+					"instrumental": "vidiniaisiais",
+					"locative": "vidiniuosiuose",
+					"vocative": "vidinieji"
+				},
+				"feminine.singular": {
+					"nominative": "vidinioji",
+					"genitive": "vidiniosios",
+					"dative": "vidiniajai",
+					"accusative": "vidiniąją",
+					"instrumental": "vidiniąja",
+					"locative": "vidiniojoje",
+					"vocative": "vidinioji"
+				},
+				"feminine.plural": {
+					"nominative": "vidiniosios",
+					"genitive": "vidiniųjų",
+					"dative": "vidiniosioms",
+					"accusative": "vidiniąsias",
+					"instrumental": "vidiniosiomis",
+					"locative": "vidiniosiose",
+					"vocative": "vidiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "vidinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vidinesnis",
+					"genitive": "vidinesnio",
+					"dative": "vidinesniam",
+					"accusative": "vidinesnį",
+					"instrumental": "vidinesniu",
+					"locative": "vidinesniame",
+					"vocative": "vidinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "vidinesni",
+					"genitive": "vidinesnių",
+					"dative": "vidinesniems",
+					"accusative": "vidinesnius",
+					"instrumental": "vidinesniais",
+					"locative": "vidinesniuose",
+					"vocative": "vidinesni"
+				},
+				"feminine.singular": {
+					"nominative": "vidinesnė",
+					"genitive": "vidinesnės",
+					"dative": "vidinesnei",
+					"accusative": "vidinesnę",
+					"instrumental": "vidinesne",
+					"locative": "vidinesnėje",
+					"vocative": "vidinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "vidinesnės",
+					"genitive": "vidinesnių",
+					"dative": "vidinesnėms",
+					"accusative": "vidinesnes",
+					"instrumental": "vidinesnėmis",
+					"locative": "vidinesnėse",
+					"vocative": "vidinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "vidiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "vidiniausias",
+					"genitive": "vidiniausio",
+					"dative": "vidiniausiam",
+					"accusative": "vidiniausią",
+					"instrumental": "vidiniausiu",
+					"locative": "vidiniausiame",
+					"vocative": "vidiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "vidiniausi",
+					"genitive": "vidiniausių",
+					"dative": "vidiniausiems",
+					"accusative": "vidiniausius",
+					"instrumental": "vidiniausiais",
+					"locative": "vidiniausiuose",
+					"vocative": "vidiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "vidiniausia",
+					"genitive": "vidiniausios",
+					"dative": "vidiniausiai",
+					"accusative": "vidiniausią",
+					"instrumental": "vidiniausia",
+					"locative": "vidiniausioje",
+					"vocative": "vidiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "vidiniausios",
+					"genitive": "vidiniausių",
+					"dative": "vidiniausioms",
+					"accusative": "vidiniausias",
+					"instrumental": "vidiniausiomis",
+					"locative": "vidiniausiose",
+					"vocative": "vidiniausios"
 				}
 			}
 		}

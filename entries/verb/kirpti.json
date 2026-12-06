@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kir̃pti",
 	"plain": "kirpti",
+	"stressedForms": [
+		"kir̃pti"
+	],
+	"plainForms": [
+		"kirpti",
+		"kerpu",
+		"kirpau",
+		"kirpdavau",
+		"kirpsiu",
+		"kirpčiau",
+		"kerpi",
+		"kirpai",
+		"kirpdavai",
+		"kirpsi",
+		"kirptum",
+		"kirptumei",
+		"kerpa",
+		"kirpo",
+		"kirpdavo",
+		"kirps",
+		"kirptų",
+		"kerpame",
+		"kerpam",
+		"kirpome",
+		"kirpom",
+		"kirpdavome",
+		"kirpdavom",
+		"kirpsime",
+		"kirpsim",
+		"kirptumėme",
+		"kirptumėm",
+		"kirptume",
+		"kerpate",
+		"kerpat",
+		"kirpote",
+		"kirpot",
+		"kirpdavote",
+		"kirpdavot",
+		"kirpsite",
+		"kirpsit",
+		"kirptumėte",
+		"kirptumėt",
+		"kirpk",
+		"kirpki",
+		"kirpkime",
+		"kirpkim",
+		"kirpkite",
+		"kirpkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kir̃pk, kir̃pki",
 					"secondPlural": "kir̃pkite, kir̃pkit",
 					"firstPlural": "kir̃pkime, kir̃pkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kerpu",
+					"secondSingular": "kerpi",
+					"thirdSingular": "kerpa",
+					"firstPlural": "kerpame, kerpam",
+					"secondPlural": "kerpate, kerpat",
+					"thirdPlural": "kerpa"
+				},
+				"past": {
+					"firstSingular": "kirpau",
+					"secondSingular": "kirpai",
+					"thirdSingular": "kirpo",
+					"firstPlural": "kirpome, kirpom",
+					"secondPlural": "kirpote, kirpot",
+					"thirdPlural": "kirpo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kirpdavau",
+					"secondSingular": "kirpdavai",
+					"thirdSingular": "kirpdavo",
+					"firstPlural": "kirpdavome, kirpdavom",
+					"secondPlural": "kirpdavote, kirpdavot",
+					"thirdPlural": "kirpdavo"
+				},
+				"future": {
+					"firstSingular": "kirpsiu",
+					"secondSingular": "kirpsi",
+					"thirdSingular": "kirps",
+					"firstPlural": "kirpsime, kirpsim",
+					"secondPlural": "kirpsite, kirpsit",
+					"thirdPlural": "kirps"
+				},
+				"conditional": {
+					"firstSingular": "kirpčiau",
+					"secondSingular": "kirptum, kirptumei",
+					"thirdSingular": "kirptų",
+					"firstPlural": "kirptumėme, kirptumėm, kirptume",
+					"secondPlural": "kirptumėte, kirptumėt",
+					"thirdPlural": "kirptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kirpk, kirpki",
+					"secondPlural": "kirpkite, kirpkit",
+					"firstPlural": "kirpkime, kirpkim"
 				}
 			}
 		}

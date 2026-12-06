@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lìpalas",
 	"plain": "lipalas",
+	"stressedForms": [
+		"lìpalas"
+	],
+	"plainForms": [
+		"lipalas",
+		"lipalai",
+		"lipalo",
+		"lipalų",
+		"lipalui",
+		"lipalams",
+		"lipalą",
+		"lipalus",
+		"lipalu",
+		"lipalais",
+		"lipale",
+		"lipaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lìpalais",
 					"locative": "lìpaluose",
 					"vocative": "lìpalai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lipalas",
+					"genitive": "lipalo",
+					"dative": "lipalui",
+					"accusative": "lipalą",
+					"instrumental": "lipalu",
+					"locative": "lipale",
+					"vocative": "lipale"
+				},
+				"plural": {
+					"nominative": "lipalai",
+					"genitive": "lipalų",
+					"dative": "lipalams",
+					"accusative": "lipalus",
+					"instrumental": "lipalais",
+					"locative": "lipaluose",
+					"vocative": "lipalai"
 				}
 			}
 		}

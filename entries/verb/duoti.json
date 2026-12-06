@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dúoti",
 	"plain": "duoti",
+	"stressedForms": [
+		"dúoti"
+	],
+	"plainForms": [
+		"duoti",
+		"duodu",
+		"daviau",
+		"duodavau",
+		"duosiu",
+		"duočiau",
+		"duodi",
+		"davei",
+		"duodavai",
+		"duosi",
+		"duotum",
+		"duotumei",
+		"duoda",
+		"davė",
+		"duodavo",
+		"duos",
+		"duotų",
+		"duodame",
+		"duodam",
+		"davėme",
+		"davėm",
+		"duodavome",
+		"duodavom",
+		"duosime",
+		"duosim",
+		"duotumėme",
+		"duotumėm",
+		"duotume",
+		"duodate",
+		"duodat",
+		"davėte",
+		"davėt",
+		"duodavote",
+		"duodavot",
+		"duosite",
+		"duosit",
+		"duotumėte",
+		"duotumėt",
+		"duok",
+		"duoki",
+		"duokime",
+		"duokim",
+		"duokite",
+		"duokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dúok, dúoki",
 					"secondPlural": "dúokite, dúokit",
 					"firstPlural": "dúokime, dúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "duodu",
+					"secondSingular": "duodi",
+					"thirdSingular": "duoda",
+					"firstPlural": "duodame, duodam",
+					"secondPlural": "duodate, duodat",
+					"thirdPlural": "duoda"
+				},
+				"past": {
+					"firstSingular": "daviau",
+					"secondSingular": "davei",
+					"thirdSingular": "davė",
+					"firstPlural": "davėme, davėm",
+					"secondPlural": "davėte, davėt",
+					"thirdPlural": "davė"
+				},
+				"pastFrequent": {
+					"firstSingular": "duodavau",
+					"secondSingular": "duodavai",
+					"thirdSingular": "duodavo",
+					"firstPlural": "duodavome, duodavom",
+					"secondPlural": "duodavote, duodavot",
+					"thirdPlural": "duodavo"
+				},
+				"future": {
+					"firstSingular": "duosiu",
+					"secondSingular": "duosi",
+					"thirdSingular": "duos",
+					"firstPlural": "duosime, duosim",
+					"secondPlural": "duosite, duosit",
+					"thirdPlural": "duos"
+				},
+				"conditional": {
+					"firstSingular": "duočiau",
+					"secondSingular": "duotum, duotumei",
+					"thirdSingular": "duotų",
+					"firstPlural": "duotumėme, duotumėm, duotume",
+					"secondPlural": "duotumėte, duotumėt",
+					"thirdPlural": "duotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "duok, duoki",
+					"secondPlural": "duokite, duokit",
+					"firstPlural": "duokime, duokim"
 				}
 			}
 		}

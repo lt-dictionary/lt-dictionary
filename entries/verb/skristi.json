@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skrìsti",
 	"plain": "skristi",
+	"stressedForms": [
+		"skrìsti"
+	],
+	"plainForms": [
+		"skristi",
+		"skrendu",
+		"skridau",
+		"skrisdavau",
+		"skrisiu",
+		"skrisčiau",
+		"skrendi",
+		"skridai",
+		"skrisdavai",
+		"skrisi",
+		"skristum",
+		"skristumei",
+		"skrenda",
+		"skrido",
+		"skrisdavo",
+		"skris",
+		"skristų",
+		"skrendame",
+		"skrendam",
+		"skridome",
+		"skridom",
+		"skrisdavome",
+		"skrisdavom",
+		"skrisime",
+		"skrisim",
+		"skristumėme",
+		"skristumėm",
+		"skristume",
+		"skrendate",
+		"skrendat",
+		"skridote",
+		"skridot",
+		"skrisdavote",
+		"skrisdavot",
+		"skrisite",
+		"skrisit",
+		"skristumėte",
+		"skristumėt",
+		"skrisk",
+		"skriski",
+		"skriskime",
+		"skriskim",
+		"skriskite",
+		"skriskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skrìsk, skrìski",
 					"secondPlural": "skrìskite, skrìskit",
 					"firstPlural": "skrìskime, skrìskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skrendu",
+					"secondSingular": "skrendi",
+					"thirdSingular": "skrenda",
+					"firstPlural": "skrendame, skrendam",
+					"secondPlural": "skrendate, skrendat",
+					"thirdPlural": "skrenda"
+				},
+				"past": {
+					"firstSingular": "skridau",
+					"secondSingular": "skridai",
+					"thirdSingular": "skrido",
+					"firstPlural": "skridome, skridom",
+					"secondPlural": "skridote, skridot",
+					"thirdPlural": "skrido"
+				},
+				"pastFrequent": {
+					"firstSingular": "skrisdavau",
+					"secondSingular": "skrisdavai",
+					"thirdSingular": "skrisdavo",
+					"firstPlural": "skrisdavome, skrisdavom",
+					"secondPlural": "skrisdavote, skrisdavot",
+					"thirdPlural": "skrisdavo"
+				},
+				"future": {
+					"firstSingular": "skrisiu",
+					"secondSingular": "skrisi",
+					"thirdSingular": "skris",
+					"firstPlural": "skrisime, skrisim",
+					"secondPlural": "skrisite, skrisit",
+					"thirdPlural": "skris"
+				},
+				"conditional": {
+					"firstSingular": "skrisčiau",
+					"secondSingular": "skristum, skristumei",
+					"thirdSingular": "skristų",
+					"firstPlural": "skristumėme, skristumėm, skristume",
+					"secondPlural": "skristumėte, skristumėt",
+					"thirdPlural": "skristų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skrisk, skriski",
+					"secondPlural": "skriskite, skriskit",
+					"firstPlural": "skriskime, skriskim"
 				}
 			}
 		}

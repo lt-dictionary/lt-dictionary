@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "asmeñvardis",
 	"plain": "asmenvardis",
+	"stressedForms": [
+		"asmeñvardis"
+	],
+	"plainForms": [
+		"asmenvardis",
+		"asmenvardžiai",
+		"asmenvardžio",
+		"asmenvardžių",
+		"asmenvardžiui",
+		"asmenvardžiams",
+		"asmenvardį",
+		"asmenvardžius",
+		"asmenvardžiu",
+		"asmenvardžiais",
+		"asmenvardyje",
+		"asmenvardžiuose",
+		"asmenvardi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "asmeñvardžiais",
 					"locative": "asmeñvardžiuose",
 					"vocative": "asmeñvardžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "asmenvardis",
+					"genitive": "asmenvardžio",
+					"dative": "asmenvardžiui",
+					"accusative": "asmenvardį",
+					"instrumental": "asmenvardžiu",
+					"locative": "asmenvardyje",
+					"vocative": "asmenvardi"
+				},
+				"plural": {
+					"nominative": "asmenvardžiai",
+					"genitive": "asmenvardžių",
+					"dative": "asmenvardžiams",
+					"accusative": "asmenvardžius",
+					"instrumental": "asmenvardžiais",
+					"locative": "asmenvardžiuose",
+					"vocative": "asmenvardžiai"
 				}
 			}
 		}

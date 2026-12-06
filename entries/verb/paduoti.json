@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "padúoti",
 	"plain": "paduoti",
+	"stressedForms": [
+		"padúoti"
+	],
+	"plainForms": [
+		"paduoti",
+		"paduodu",
+		"padaviau",
+		"paduodavau",
+		"paduosiu",
+		"paduočiau",
+		"paduodi",
+		"padavei",
+		"paduodavai",
+		"paduosi",
+		"paduotum",
+		"paduotumei",
+		"paduoda",
+		"padavė",
+		"paduodavo",
+		"paduos",
+		"paduotų",
+		"paduodame",
+		"paduodam",
+		"padavėme",
+		"padavėm",
+		"paduodavome",
+		"paduodavom",
+		"paduosime",
+		"paduosim",
+		"paduotumėme",
+		"paduotumėm",
+		"paduotume",
+		"paduodate",
+		"paduodat",
+		"padavėte",
+		"padavėt",
+		"paduodavote",
+		"paduodavot",
+		"paduosite",
+		"paduosit",
+		"paduotumėte",
+		"paduotumėt",
+		"paduok",
+		"paduoki",
+		"paduokime",
+		"paduokim",
+		"paduokite",
+		"paduokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "padúok, padúoki",
 					"secondPlural": "padúokite, padúokit",
 					"firstPlural": "padúokime, padúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "paduodu",
+					"secondSingular": "paduodi",
+					"thirdSingular": "paduoda",
+					"firstPlural": "paduodame, paduodam",
+					"secondPlural": "paduodate, paduodat",
+					"thirdPlural": "paduoda"
+				},
+				"past": {
+					"firstSingular": "padaviau",
+					"secondSingular": "padavei",
+					"thirdSingular": "padavė",
+					"firstPlural": "padavėme, padavėm",
+					"secondPlural": "padavėte, padavėt",
+					"thirdPlural": "padavė"
+				},
+				"pastFrequent": {
+					"firstSingular": "paduodavau",
+					"secondSingular": "paduodavai",
+					"thirdSingular": "paduodavo",
+					"firstPlural": "paduodavome, paduodavom",
+					"secondPlural": "paduodavote, paduodavot",
+					"thirdPlural": "paduodavo"
+				},
+				"future": {
+					"firstSingular": "paduosiu",
+					"secondSingular": "paduosi",
+					"thirdSingular": "paduos",
+					"firstPlural": "paduosime, paduosim",
+					"secondPlural": "paduosite, paduosit",
+					"thirdPlural": "paduos"
+				},
+				"conditional": {
+					"firstSingular": "paduočiau",
+					"secondSingular": "paduotum, paduotumei",
+					"thirdSingular": "paduotų",
+					"firstPlural": "paduotumėme, paduotumėm, paduotume",
+					"secondPlural": "paduotumėte, paduotumėt",
+					"thirdPlural": "paduotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "paduok, paduoki",
+					"secondPlural": "paduokite, paduokit",
+					"firstPlural": "paduokime, paduokim"
 				}
 			}
 		}

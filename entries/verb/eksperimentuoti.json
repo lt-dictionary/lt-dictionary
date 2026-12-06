@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "eksperimentúoti",
 	"plain": "eksperimentuoti",
+	"stressedForms": [
+		"eksperimentúoti"
+	],
+	"plainForms": [
+		"eksperimentuoti",
+		"eksperimentuoju",
+		"eksperimentavau",
+		"eksperimentuodavau",
+		"eksperimentuosiu",
+		"eksperimentuočiau",
+		"eksperimentuoji",
+		"eksperimentavai",
+		"eksperimentuodavai",
+		"eksperimentuosi",
+		"eksperimentuotum",
+		"eksperimentuotumei",
+		"eksperimentuoja",
+		"eksperimentavo",
+		"eksperimentuodavo",
+		"eksperimentuos",
+		"eksperimentuotų",
+		"eksperimentuojame",
+		"eksperimentuojam",
+		"eksperimentavome",
+		"eksperimentavom",
+		"eksperimentuodavome",
+		"eksperimentuodavom",
+		"eksperimentuosime",
+		"eksperimentuosim",
+		"eksperimentuotumėme",
+		"eksperimentuotumėm",
+		"eksperimentuotume",
+		"eksperimentuojate",
+		"eksperimentuojat",
+		"eksperimentavote",
+		"eksperimentavot",
+		"eksperimentuodavote",
+		"eksperimentuodavot",
+		"eksperimentuosite",
+		"eksperimentuosit",
+		"eksperimentuotumėte",
+		"eksperimentuotumėt",
+		"eksperimentuok",
+		"eksperimentuoki",
+		"eksperimentuokime",
+		"eksperimentuokim",
+		"eksperimentuokite",
+		"eksperimentuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "eksperimentúok, eksperimentúoki",
 					"secondPlural": "eksperimentúokite, eksperimentúokit",
 					"firstPlural": "eksperimentúokime, eksperimentúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "eksperimentuoju",
+					"secondSingular": "eksperimentuoji",
+					"thirdSingular": "eksperimentuoja",
+					"firstPlural": "eksperimentuojame, eksperimentuojam",
+					"secondPlural": "eksperimentuojate, eksperimentuojat",
+					"thirdPlural": "eksperimentuoja"
+				},
+				"past": {
+					"firstSingular": "eksperimentavau",
+					"secondSingular": "eksperimentavai",
+					"thirdSingular": "eksperimentavo",
+					"firstPlural": "eksperimentavome, eksperimentavom",
+					"secondPlural": "eksperimentavote, eksperimentavot",
+					"thirdPlural": "eksperimentavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "eksperimentuodavau",
+					"secondSingular": "eksperimentuodavai",
+					"thirdSingular": "eksperimentuodavo",
+					"firstPlural": "eksperimentuodavome, eksperimentuodavom",
+					"secondPlural": "eksperimentuodavote, eksperimentuodavot",
+					"thirdPlural": "eksperimentuodavo"
+				},
+				"future": {
+					"firstSingular": "eksperimentuosiu",
+					"secondSingular": "eksperimentuosi",
+					"thirdSingular": "eksperimentuos",
+					"firstPlural": "eksperimentuosime, eksperimentuosim",
+					"secondPlural": "eksperimentuosite, eksperimentuosit",
+					"thirdPlural": "eksperimentuos"
+				},
+				"conditional": {
+					"firstSingular": "eksperimentuočiau",
+					"secondSingular": "eksperimentuotum, eksperimentuotumei",
+					"thirdSingular": "eksperimentuotų",
+					"firstPlural": "eksperimentuotumėme, eksperimentuotumėm, eksperimentuotume",
+					"secondPlural": "eksperimentuotumėte, eksperimentuotumėt",
+					"thirdPlural": "eksperimentuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "eksperimentuok, eksperimentuoki",
+					"secondPlural": "eksperimentuokite, eksperimentuokit",
+					"firstPlural": "eksperimentuokime, eksperimentuokim"
 				}
 			}
 		}

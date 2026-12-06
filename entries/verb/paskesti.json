@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "paskę̃sti",
 	"plain": "paskęsti",
+	"stressedForms": [
+		"paskę̃sti"
+	],
+	"plainForms": [
+		"paskęsti",
+		"paskęstu",
+		"paskendau",
+		"paskęsdavau",
+		"paskęsiu",
+		"paskęsčiau",
+		"paskendai",
+		"paskęsdavai",
+		"paskęsi",
+		"paskęstum",
+		"paskęstumei",
+		"paskęsta",
+		"paskendo",
+		"paskęsdavo",
+		"paskęs",
+		"paskęstų",
+		"paskęstame",
+		"paskęstam",
+		"paskendome",
+		"paskendom",
+		"paskęsdavome",
+		"paskęsdavom",
+		"paskęsime",
+		"paskęsim",
+		"paskęstumėme",
+		"paskęstumėm",
+		"paskęstume",
+		"paskęstate",
+		"paskęstat",
+		"paskendote",
+		"paskendot",
+		"paskęsdavote",
+		"paskęsdavot",
+		"paskęsite",
+		"paskęsit",
+		"paskęstumėte",
+		"paskęstumėt",
+		"paskęsk",
+		"paskęski",
+		"paskęskime",
+		"paskęskim",
+		"paskęskite",
+		"paskęskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "paskę̃sk, paskę̃ski",
 					"secondPlural": "paskę̃skite, paskę̃skit",
 					"firstPlural": "paskę̃skime, paskę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "paskęstu",
+					"secondSingular": "paskęsti",
+					"thirdSingular": "paskęsta",
+					"firstPlural": "paskęstame, paskęstam",
+					"secondPlural": "paskęstate, paskęstat",
+					"thirdPlural": "paskęsta"
+				},
+				"past": {
+					"firstSingular": "paskendau",
+					"secondSingular": "paskendai",
+					"thirdSingular": "paskendo",
+					"firstPlural": "paskendome, paskendom",
+					"secondPlural": "paskendote, paskendot",
+					"thirdPlural": "paskendo"
+				},
+				"pastFrequent": {
+					"firstSingular": "paskęsdavau",
+					"secondSingular": "paskęsdavai",
+					"thirdSingular": "paskęsdavo",
+					"firstPlural": "paskęsdavome, paskęsdavom",
+					"secondPlural": "paskęsdavote, paskęsdavot",
+					"thirdPlural": "paskęsdavo"
+				},
+				"future": {
+					"firstSingular": "paskęsiu",
+					"secondSingular": "paskęsi",
+					"thirdSingular": "paskęs",
+					"firstPlural": "paskęsime, paskęsim",
+					"secondPlural": "paskęsite, paskęsit",
+					"thirdPlural": "paskęs"
+				},
+				"conditional": {
+					"firstSingular": "paskęsčiau",
+					"secondSingular": "paskęstum, paskęstumei",
+					"thirdSingular": "paskęstų",
+					"firstPlural": "paskęstumėme, paskęstumėm, paskęstume",
+					"secondPlural": "paskęstumėte, paskęstumėt",
+					"thirdPlural": "paskęstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "paskęsk, paskęski",
+					"secondPlural": "paskęskite, paskęskit",
+					"firstPlural": "paskęskime, paskęskim"
 				}
 			}
 		}

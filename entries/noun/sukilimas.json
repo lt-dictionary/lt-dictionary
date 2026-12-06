@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sukilìmas",
 	"plain": "sukilimas",
+	"stressedForms": [
+		"sukilìmas"
+	],
+	"plainForms": [
+		"sukilimas",
+		"sukilimai",
+		"sukilimo",
+		"sukilimų",
+		"sukilimui",
+		"sukilimams",
+		"sukilimą",
+		"sukilimus",
+		"sukilimu",
+		"sukilimais",
+		"sukilime",
+		"sukilimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sukilìmais",
 					"locative": "sukilìmuose",
 					"vocative": "sukilìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sukilimas",
+					"genitive": "sukilimo",
+					"dative": "sukilimui",
+					"accusative": "sukilimą",
+					"instrumental": "sukilimu",
+					"locative": "sukilime",
+					"vocative": "sukilime"
+				},
+				"plural": {
+					"nominative": "sukilimai",
+					"genitive": "sukilimų",
+					"dative": "sukilimams",
+					"accusative": "sukilimus",
+					"instrumental": "sukilimais",
+					"locative": "sukilimuose",
+					"vocative": "sukilimai"
 				}
 			}
 		}

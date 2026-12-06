@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bildė́ti",
 	"plain": "bildėti",
+	"stressedForms": [
+		"bildė́ti"
+	],
+	"plainForms": [
+		"bildėti",
+		"bildu",
+		"bildėjau",
+		"bildėdavau",
+		"bildėsiu",
+		"bildėčiau",
+		"bildi",
+		"bildėjai",
+		"bildėdavai",
+		"bildėsi",
+		"bildėtum",
+		"bildėtumei",
+		"bilda",
+		"bildėjo",
+		"bildėdavo",
+		"bildės",
+		"bildėtų",
+		"bildame",
+		"bildam",
+		"bildėjome",
+		"bildėjom",
+		"bildėdavome",
+		"bildėdavom",
+		"bildėsime",
+		"bildėsim",
+		"bildėtumėme",
+		"bildėtumėm",
+		"bildėtume",
+		"bildate",
+		"bildat",
+		"bildėjote",
+		"bildėjot",
+		"bildėdavote",
+		"bildėdavot",
+		"bildėsite",
+		"bildėsit",
+		"bildėtumėte",
+		"bildėtumėt",
+		"bildėk",
+		"bildėki",
+		"bildėkime",
+		"bildėkim",
+		"bildėkite",
+		"bildėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bildė́k, bildė́ki",
 					"secondPlural": "bildė́kite, bildė́kit",
 					"firstPlural": "bildė́kime, bildė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bildu",
+					"secondSingular": "bildi",
+					"thirdSingular": "bilda",
+					"firstPlural": "bildame, bildam",
+					"secondPlural": "bildate, bildat",
+					"thirdPlural": "bilda"
+				},
+				"past": {
+					"firstSingular": "bildėjau",
+					"secondSingular": "bildėjai",
+					"thirdSingular": "bildėjo",
+					"firstPlural": "bildėjome, bildėjom",
+					"secondPlural": "bildėjote, bildėjot",
+					"thirdPlural": "bildėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bildėdavau",
+					"secondSingular": "bildėdavai",
+					"thirdSingular": "bildėdavo",
+					"firstPlural": "bildėdavome, bildėdavom",
+					"secondPlural": "bildėdavote, bildėdavot",
+					"thirdPlural": "bildėdavo"
+				},
+				"future": {
+					"firstSingular": "bildėsiu",
+					"secondSingular": "bildėsi",
+					"thirdSingular": "bildės",
+					"firstPlural": "bildėsime, bildėsim",
+					"secondPlural": "bildėsite, bildėsit",
+					"thirdPlural": "bildės"
+				},
+				"conditional": {
+					"firstSingular": "bildėčiau",
+					"secondSingular": "bildėtum, bildėtumei",
+					"thirdSingular": "bildėtų",
+					"firstPlural": "bildėtumėme, bildėtumėm, bildėtume",
+					"secondPlural": "bildėtumėte, bildėtumėt",
+					"thirdPlural": "bildėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bildėk, bildėki",
+					"secondPlural": "bildėkite, bildėkit",
+					"firstPlural": "bildėkime, bildėkim"
 				}
 			}
 		}

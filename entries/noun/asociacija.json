@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "asociãcija",
 	"plain": "asociacija",
+	"stressedForms": [
+		"asociãcija"
+	],
+	"plainForms": [
+		"asociacija",
+		"asociacijos",
+		"asociacijų",
+		"asociacijai",
+		"asociacijoms",
+		"asociaciją",
+		"asociacijas",
+		"asociacijomis",
+		"asociacijoje",
+		"asociacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "asociãcijomis",
 					"locative": "asociãcijose",
 					"vocative": "asociãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "asociacija",
+					"genitive": "asociacijos",
+					"dative": "asociacijai",
+					"accusative": "asociaciją",
+					"instrumental": "asociacija",
+					"locative": "asociacijoje",
+					"vocative": "asociacija"
+				},
+				"plural": {
+					"nominative": "asociacijos",
+					"genitive": "asociacijų",
+					"dative": "asociacijoms",
+					"accusative": "asociacijas",
+					"instrumental": "asociacijomis",
+					"locative": "asociacijose",
+					"vocative": "asociacijos"
 				}
 			}
 		}

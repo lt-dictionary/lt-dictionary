@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "praudà",
 	"plain": "prauda",
+	"stressedForms": [
+		"praudà"
+	],
+	"plainForms": [
+		"prauda",
+		"praudos",
+		"praudų",
+		"praudai",
+		"praudoms",
+		"praudą",
+		"praudas",
+		"praudomis",
+		"praudoje",
+		"praudose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "praũdomis",
 					"locative": "praũdose",
 					"vocative": "praũdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prauda",
+					"genitive": "praudos",
+					"dative": "praudai",
+					"accusative": "praudą",
+					"instrumental": "prauda",
+					"locative": "praudoje",
+					"vocative": "prauda"
+				},
+				"plural": {
+					"nominative": "praudos",
+					"genitive": "praudų",
+					"dative": "praudoms",
+					"accusative": "praudas",
+					"instrumental": "praudomis",
+					"locative": "praudose",
+					"vocative": "praudos"
 				}
 			}
 		}

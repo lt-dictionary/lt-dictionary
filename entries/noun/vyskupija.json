@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "výskupija",
 	"plain": "vyskupija",
+	"stressedForms": [
+		"výskupija"
+	],
+	"plainForms": [
+		"vyskupija",
+		"vyskupijos",
+		"vyskupijų",
+		"vyskupijai",
+		"vyskupijoms",
+		"vyskupiją",
+		"vyskupijas",
+		"vyskupijomis",
+		"vyskupijoje",
+		"vyskupijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "výskupijomis",
 					"locative": "výskupijose",
 					"vocative": "výskupijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vyskupija",
+					"genitive": "vyskupijos",
+					"dative": "vyskupijai",
+					"accusative": "vyskupiją",
+					"instrumental": "vyskupija",
+					"locative": "vyskupijoje",
+					"vocative": "vyskupija"
+				},
+				"plural": {
+					"nominative": "vyskupijos",
+					"genitive": "vyskupijų",
+					"dative": "vyskupijoms",
+					"accusative": "vyskupijas",
+					"instrumental": "vyskupijomis",
+					"locative": "vyskupijose",
+					"vocative": "vyskupijos"
 				}
 			}
 		}

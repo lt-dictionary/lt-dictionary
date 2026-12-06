@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "varýti",
 	"plain": "varyti",
+	"stressedForms": [
+		"varýti"
+	],
+	"plainForms": [
+		"varyti",
+		"varau",
+		"variau",
+		"varydavau",
+		"varysiu",
+		"varyčiau",
+		"varai",
+		"varei",
+		"varydavai",
+		"varysi",
+		"varytum",
+		"varytumei",
+		"varo",
+		"varė",
+		"varydavo",
+		"varys",
+		"varytų",
+		"varome",
+		"varom",
+		"varėme",
+		"varėm",
+		"varydavome",
+		"varydavom",
+		"varysime",
+		"varysim",
+		"varytumėme",
+		"varytumėm",
+		"varytume",
+		"varote",
+		"varot",
+		"varėte",
+		"varėt",
+		"varydavote",
+		"varydavot",
+		"varysite",
+		"varysit",
+		"varytumėte",
+		"varytumėt",
+		"varyk",
+		"varyki",
+		"varykime",
+		"varykim",
+		"varykite",
+		"varykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "varýk, varýki",
 					"secondPlural": "varýkite, varýkit",
 					"firstPlural": "varýkime, varýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "varau",
+					"secondSingular": "varai",
+					"thirdSingular": "varo",
+					"firstPlural": "varome, varom",
+					"secondPlural": "varote, varot",
+					"thirdPlural": "varo"
+				},
+				"past": {
+					"firstSingular": "variau",
+					"secondSingular": "varei",
+					"thirdSingular": "varė",
+					"firstPlural": "varėme, varėm",
+					"secondPlural": "varėte, varėt",
+					"thirdPlural": "varė"
+				},
+				"pastFrequent": {
+					"firstSingular": "varydavau",
+					"secondSingular": "varydavai",
+					"thirdSingular": "varydavo",
+					"firstPlural": "varydavome, varydavom",
+					"secondPlural": "varydavote, varydavot",
+					"thirdPlural": "varydavo"
+				},
+				"future": {
+					"firstSingular": "varysiu",
+					"secondSingular": "varysi",
+					"thirdSingular": "varys",
+					"firstPlural": "varysime, varysim",
+					"secondPlural": "varysite, varysit",
+					"thirdPlural": "varys"
+				},
+				"conditional": {
+					"firstSingular": "varyčiau",
+					"secondSingular": "varytum, varytumei",
+					"thirdSingular": "varytų",
+					"firstPlural": "varytumėme, varytumėm, varytume",
+					"secondPlural": "varytumėte, varytumėt",
+					"thirdPlural": "varytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "varyk, varyki",
+					"secondPlural": "varykite, varykit",
+					"firstPlural": "varykime, varykim"
 				}
 			}
 		}

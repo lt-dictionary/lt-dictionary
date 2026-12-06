@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "generòlas",
 	"plain": "generolas",
+	"stressedForms": [
+		"generòlas"
+	],
+	"plainForms": [
+		"generolas",
+		"generolai",
+		"generolo",
+		"generolų",
+		"generolui",
+		"generolams",
+		"generolą",
+		"generolus",
+		"generolu",
+		"generolais",
+		"generole",
+		"generoluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "generòlais",
 					"locative": "generòluose",
 					"vocative": "generòlai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "generolas",
+					"genitive": "generolo",
+					"dative": "generolui",
+					"accusative": "generolą",
+					"instrumental": "generolu",
+					"locative": "generole",
+					"vocative": "generole"
+				},
+				"plural": {
+					"nominative": "generolai",
+					"genitive": "generolų",
+					"dative": "generolams",
+					"accusative": "generolus",
+					"instrumental": "generolais",
+					"locative": "generoluose",
+					"vocative": "generolai"
 				}
 			}
 		}

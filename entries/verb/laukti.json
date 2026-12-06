@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "láukti",
 	"plain": "laukti",
+	"stressedForms": [
+		"láukti"
+	],
+	"plainForms": [
+		"laukti",
+		"laukiu",
+		"laukiau",
+		"laukdavau",
+		"lauksiu",
+		"laukčiau",
+		"lauki",
+		"laukei",
+		"laukdavai",
+		"lauksi",
+		"lauktum",
+		"lauktumei",
+		"laukia",
+		"laukė",
+		"laukdavo",
+		"lauks",
+		"lauktų",
+		"laukiame",
+		"laukiam",
+		"laukėme",
+		"laukėm",
+		"laukdavome",
+		"laukdavom",
+		"lauksime",
+		"lauksim",
+		"lauktumėme",
+		"lauktumėm",
+		"lauktume",
+		"laukiate",
+		"laukiat",
+		"laukėte",
+		"laukėt",
+		"laukdavote",
+		"laukdavot",
+		"lauksite",
+		"lauksit",
+		"lauktumėte",
+		"lauktumėt",
+		"lauk",
+		"laukime",
+		"laukim",
+		"laukite",
+		"laukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "láuk, láuki",
 					"secondPlural": "láukite, láukit",
 					"firstPlural": "láukime, láukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laukiu",
+					"secondSingular": "lauki",
+					"thirdSingular": "laukia",
+					"firstPlural": "laukiame, laukiam",
+					"secondPlural": "laukiate, laukiat",
+					"thirdPlural": "laukia"
+				},
+				"past": {
+					"firstSingular": "laukiau",
+					"secondSingular": "laukei",
+					"thirdSingular": "laukė",
+					"firstPlural": "laukėme, laukėm",
+					"secondPlural": "laukėte, laukėt",
+					"thirdPlural": "laukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "laukdavau",
+					"secondSingular": "laukdavai",
+					"thirdSingular": "laukdavo",
+					"firstPlural": "laukdavome, laukdavom",
+					"secondPlural": "laukdavote, laukdavot",
+					"thirdPlural": "laukdavo"
+				},
+				"future": {
+					"firstSingular": "lauksiu",
+					"secondSingular": "lauksi",
+					"thirdSingular": "lauks",
+					"firstPlural": "lauksime, lauksim",
+					"secondPlural": "lauksite, lauksit",
+					"thirdPlural": "lauks"
+				},
+				"conditional": {
+					"firstSingular": "laukčiau",
+					"secondSingular": "lauktum, lauktumei",
+					"thirdSingular": "lauktų",
+					"firstPlural": "lauktumėme, lauktumėm, lauktume",
+					"secondPlural": "lauktumėte, lauktumėt",
+					"thirdPlural": "lauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lauk, lauki",
+					"secondPlural": "laukite, laukit",
+					"firstPlural": "laukime, laukim"
 				}
 			}
 		}

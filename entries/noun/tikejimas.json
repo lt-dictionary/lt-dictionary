@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tikė́jimas",
 	"plain": "tikėjimas",
+	"stressedForms": [
+		"tikė́jimas"
+	],
+	"plainForms": [
+		"tikėjimas",
+		"tikėjimai",
+		"tikėjimo",
+		"tikėjimų",
+		"tikėjimui",
+		"tikėjimams",
+		"tikėjimą",
+		"tikėjimus",
+		"tikėjimu",
+		"tikėjimais",
+		"tikėjime",
+		"tikėjimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tikė́jimais",
 					"locative": "tikė́jimuose",
 					"vocative": "tikė́jimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tikėjimas",
+					"genitive": "tikėjimo",
+					"dative": "tikėjimui",
+					"accusative": "tikėjimą",
+					"instrumental": "tikėjimu",
+					"locative": "tikėjime",
+					"vocative": "tikėjime"
+				},
+				"plural": {
+					"nominative": "tikėjimai",
+					"genitive": "tikėjimų",
+					"dative": "tikėjimams",
+					"accusative": "tikėjimus",
+					"instrumental": "tikėjimais",
+					"locative": "tikėjimuose",
+					"vocative": "tikėjimai"
 				}
 			}
 		}

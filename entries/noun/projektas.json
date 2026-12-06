@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "projèktas",
 	"plain": "projektas",
+	"stressedForms": [
+		"projèktas"
+	],
+	"plainForms": [
+		"projektas",
+		"projektai",
+		"projekto",
+		"projektų",
+		"projektui",
+		"projektams",
+		"projektą",
+		"projektus",
+		"projektu",
+		"projektais",
+		"projekte",
+		"projektuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "projèktais",
 					"locative": "projèktuose",
 					"vocative": "projèktai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "projektas",
+					"genitive": "projekto",
+					"dative": "projektui",
+					"accusative": "projektą",
+					"instrumental": "projektu",
+					"locative": "projekte",
+					"vocative": "projekte"
+				},
+				"plural": {
+					"nominative": "projektai",
+					"genitive": "projektų",
+					"dative": "projektams",
+					"accusative": "projektus",
+					"instrumental": "projektais",
+					"locative": "projektuose",
+					"vocative": "projektai"
 				}
 			}
 		}

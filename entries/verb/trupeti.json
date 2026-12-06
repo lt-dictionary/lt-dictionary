@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trupė́ti",
 	"plain": "trupėti",
+	"stressedForms": [
+		"trupė́ti"
+	],
+	"plainForms": [
+		"trupėti",
+		"trupu",
+		"trupėjau",
+		"trupėdavau",
+		"trupėsiu",
+		"trupėčiau",
+		"trupi",
+		"trupėjai",
+		"trupėdavai",
+		"trupėsi",
+		"trupėtum",
+		"trupėtumei",
+		"trupa",
+		"trupėjo",
+		"trupėdavo",
+		"trupės",
+		"trupėtų",
+		"trupame",
+		"trupam",
+		"trupėjome",
+		"trupėjom",
+		"trupėdavome",
+		"trupėdavom",
+		"trupėsime",
+		"trupėsim",
+		"trupėtumėme",
+		"trupėtumėm",
+		"trupėtume",
+		"trupate",
+		"trupat",
+		"trupėjote",
+		"trupėjot",
+		"trupėdavote",
+		"trupėdavot",
+		"trupėsite",
+		"trupėsit",
+		"trupėtumėte",
+		"trupėtumėt",
+		"trupėk",
+		"trupėki",
+		"trupėkime",
+		"trupėkim",
+		"trupėkite",
+		"trupėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trupė́k, trupė́ki",
 					"secondPlural": "trupė́kite, trupė́kit",
 					"firstPlural": "trupė́kime, trupė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trupu",
+					"secondSingular": "trupi",
+					"thirdSingular": "trupa",
+					"firstPlural": "trupame, trupam",
+					"secondPlural": "trupate, trupat",
+					"thirdPlural": "trupa"
+				},
+				"past": {
+					"firstSingular": "trupėjau",
+					"secondSingular": "trupėjai",
+					"thirdSingular": "trupėjo",
+					"firstPlural": "trupėjome, trupėjom",
+					"secondPlural": "trupėjote, trupėjot",
+					"thirdPlural": "trupėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "trupėdavau",
+					"secondSingular": "trupėdavai",
+					"thirdSingular": "trupėdavo",
+					"firstPlural": "trupėdavome, trupėdavom",
+					"secondPlural": "trupėdavote, trupėdavot",
+					"thirdPlural": "trupėdavo"
+				},
+				"future": {
+					"firstSingular": "trupėsiu",
+					"secondSingular": "trupėsi",
+					"thirdSingular": "trupės",
+					"firstPlural": "trupėsime, trupėsim",
+					"secondPlural": "trupėsite, trupėsit",
+					"thirdPlural": "trupės"
+				},
+				"conditional": {
+					"firstSingular": "trupėčiau",
+					"secondSingular": "trupėtum, trupėtumei",
+					"thirdSingular": "trupėtų",
+					"firstPlural": "trupėtumėme, trupėtumėm, trupėtume",
+					"secondPlural": "trupėtumėte, trupėtumėt",
+					"thirdPlural": "trupėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trupėk, trupėki",
+					"secondPlural": "trupėkite, trupėkit",
+					"firstPlural": "trupėkime, trupėkim"
 				}
 			}
 		}

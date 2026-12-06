@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "turìzmas",
 	"plain": "turizmas",
+	"stressedForms": [
+		"turìzmas"
+	],
+	"plainForms": [
+		"turizmas",
+		"turizmai",
+		"turizmo",
+		"turizmų",
+		"turizmui",
+		"turizmams",
+		"turizmą",
+		"turizmus",
+		"turizmu",
+		"turizmais",
+		"turizme",
+		"turizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "turìzmais",
 					"locative": "turìzmuose",
 					"vocative": "turìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "turizmas",
+					"genitive": "turizmo",
+					"dative": "turizmui",
+					"accusative": "turizmą",
+					"instrumental": "turizmu",
+					"locative": "turizme",
+					"vocative": "turizme"
+				},
+				"plural": {
+					"nominative": "turizmai",
+					"genitive": "turizmų",
+					"dative": "turizmams",
+					"accusative": "turizmus",
+					"instrumental": "turizmais",
+					"locative": "turizmuose",
+					"vocative": "turizmai"
 				}
 			}
 		}

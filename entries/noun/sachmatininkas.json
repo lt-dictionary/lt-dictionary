@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šãchmatininkas",
 	"plain": "šachmatininkas",
+	"stressedForms": [
+		"šãchmatininkas"
+	],
+	"plainForms": [
+		"šachmatininkas",
+		"šachmatininkai",
+		"šachmatininko",
+		"šachmatininkų",
+		"šachmatininkui",
+		"šachmatininkams",
+		"šachmatininką",
+		"šachmatininkus",
+		"šachmatininku",
+		"šachmatininkais",
+		"šachmatininke",
+		"šachmatininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šãchmatininkais",
 					"locative": "šãchmatininkuose",
 					"vocative": "šãchmatininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šachmatininkas",
+					"genitive": "šachmatininko",
+					"dative": "šachmatininkui",
+					"accusative": "šachmatininką",
+					"instrumental": "šachmatininku",
+					"locative": "šachmatininke",
+					"vocative": "šachmatininke"
+				},
+				"plural": {
+					"nominative": "šachmatininkai",
+					"genitive": "šachmatininkų",
+					"dative": "šachmatininkams",
+					"accusative": "šachmatininkus",
+					"instrumental": "šachmatininkais",
+					"locative": "šachmatininkuose",
+					"vocative": "šachmatininkai"
 				}
 			}
 		}

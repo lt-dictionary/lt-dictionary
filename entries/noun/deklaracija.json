@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "deklarãcija",
 	"plain": "deklaracija",
+	"stressedForms": [
+		"deklarãcija"
+	],
+	"plainForms": [
+		"deklaracija",
+		"deklaracijos",
+		"deklaracijų",
+		"deklaracijai",
+		"deklaracijoms",
+		"deklaraciją",
+		"deklaracijas",
+		"deklaracijomis",
+		"deklaracijoje",
+		"deklaracijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "deklarãcijomis",
 					"locative": "deklarãcijose",
 					"vocative": "deklarãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "deklaracija",
+					"genitive": "deklaracijos",
+					"dative": "deklaracijai",
+					"accusative": "deklaraciją",
+					"instrumental": "deklaracija",
+					"locative": "deklaracijoje",
+					"vocative": "deklaracija"
+				},
+				"plural": {
+					"nominative": "deklaracijos",
+					"genitive": "deklaracijų",
+					"dative": "deklaracijoms",
+					"accusative": "deklaracijas",
+					"instrumental": "deklaracijomis",
+					"locative": "deklaracijose",
+					"vocative": "deklaracijos"
 				}
 			}
 		}

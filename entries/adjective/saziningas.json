@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "sąžinìngas",
 	"plain": "sąžiningas",
+	"stressedForms": [
+		"sąžinìngas"
+	],
+	"plainForms": [
+		"sąžiningas",
+		"sąžiningi",
+		"sąžininga",
+		"sąžiningos",
+		"sąžiningo",
+		"sąžiningų",
+		"sąžiningam",
+		"sąžiningiems",
+		"sąžiningai",
+		"sąžiningoms",
+		"sąžiningą",
+		"sąžiningus",
+		"sąžiningu",
+		"sąžiningais",
+		"sąžiningomis",
+		"sąžiningame",
+		"sąžininguose",
+		"sąžiningoje",
+		"sąžiningose",
+		"sąžiningasis",
+		"sąžiningieji",
+		"sąžiningoji",
+		"sąžiningosios",
+		"sąžiningojo",
+		"sąžiningųjų",
+		"sąžiningajam",
+		"sąžiningiesiems",
+		"sąžiningajai",
+		"sąžiningosioms",
+		"sąžiningąjį",
+		"sąžininguosius",
+		"sąžiningąją",
+		"sąžiningąsias",
+		"sąžininguoju",
+		"sąžiningaisiais",
+		"sąžiningąja",
+		"sąžiningosiomis",
+		"sąžiningajame",
+		"sąžininguosiuose",
+		"sąžiningojoje",
+		"sąžiningosiose",
+		"sąžiningesnis",
+		"sąžiningesni",
+		"sąžiningesnė",
+		"sąžiningesnės",
+		"sąžiningesnio",
+		"sąžiningesnių",
+		"sąžiningesniam",
+		"sąžiningesniems",
+		"sąžiningesnei",
+		"sąžiningesnėms",
+		"sąžiningesnį",
+		"sąžiningesnius",
+		"sąžiningesnę",
+		"sąžiningesnes",
+		"sąžiningesniu",
+		"sąžiningesniais",
+		"sąžiningesne",
+		"sąžiningesnėmis",
+		"sąžiningesniame",
+		"sąžiningesniuose",
+		"sąžiningesnėje",
+		"sąžiningesnėse",
+		"sąžiningiausias",
+		"sąžiningiausi",
+		"sąžiningiausia",
+		"sąžiningiausios",
+		"sąžiningiausio",
+		"sąžiningiausių",
+		"sąžiningiausiam",
+		"sąžiningiausiems",
+		"sąžiningiausiai",
+		"sąžiningiausioms",
+		"sąžiningiausią",
+		"sąžiningiausius",
+		"sąžiningiausiu",
+		"sąžiningiausiais",
+		"sąžiningiausiomis",
+		"sąžiningiausiame",
+		"sąžiningiausiuose",
+		"sąžiningiausioje",
+		"sąžiningiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "sąžiningiáusiomis",
 					"locative": "sąžiningiáusiose",
 					"vocative": "sąžiningiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sąžiningas",
+					"genitive": "sąžiningo",
+					"dative": "sąžiningam",
+					"accusative": "sąžiningą",
+					"instrumental": "sąžiningu",
+					"locative": "sąžiningame",
+					"vocative": "sąžiningas"
+				},
+				"masculine.plural": {
+					"nominative": "sąžiningi",
+					"genitive": "sąžiningų",
+					"dative": "sąžiningiems",
+					"accusative": "sąžiningus",
+					"instrumental": "sąžiningais",
+					"locative": "sąžininguose",
+					"vocative": "sąžiningi"
+				},
+				"feminine.singular": {
+					"nominative": "sąžininga",
+					"genitive": "sąžiningos",
+					"dative": "sąžiningai",
+					"accusative": "sąžiningą",
+					"instrumental": "sąžininga",
+					"locative": "sąžiningoje",
+					"vocative": "sąžininga"
+				},
+				"feminine.plural": {
+					"nominative": "sąžiningos",
+					"genitive": "sąžiningų",
+					"dative": "sąžiningoms",
+					"accusative": "sąžiningas",
+					"instrumental": "sąžiningomis",
+					"locative": "sąžiningose",
+					"vocative": "sąžiningos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sąžiningasis",
+					"genitive": "sąžiningojo",
+					"dative": "sąžiningajam",
+					"accusative": "sąžiningąjį",
+					"instrumental": "sąžininguoju",
+					"locative": "sąžiningajame",
+					"vocative": "sąžiningasis"
+				},
+				"masculine.plural": {
+					"nominative": "sąžiningieji",
+					"genitive": "sąžiningųjų",
+					"dative": "sąžiningiesiems",
+					"accusative": "sąžininguosius",
+					"instrumental": "sąžiningaisiais",
+					"locative": "sąžininguosiuose",
+					"vocative": "sąžiningieji"
+				},
+				"feminine.singular": {
+					"nominative": "sąžiningoji",
+					"genitive": "sąžiningosios",
+					"dative": "sąžiningajai",
+					"accusative": "sąžiningąją",
+					"instrumental": "sąžiningąja",
+					"locative": "sąžiningojoje",
+					"vocative": "sąžiningoji"
+				},
+				"feminine.plural": {
+					"nominative": "sąžiningosios",
+					"genitive": "sąžiningųjų",
+					"dative": "sąžiningosioms",
+					"accusative": "sąžiningąsias",
+					"instrumental": "sąžiningosiomis",
+					"locative": "sąžiningosiose",
+					"vocative": "sąžiningosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "sąžiningesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sąžiningesnis",
+					"genitive": "sąžiningesnio",
+					"dative": "sąžiningesniam",
+					"accusative": "sąžiningesnį",
+					"instrumental": "sąžiningesniu",
+					"locative": "sąžiningesniame",
+					"vocative": "sąžiningesnis"
+				},
+				"masculine.plural": {
+					"nominative": "sąžiningesni",
+					"genitive": "sąžiningesnių",
+					"dative": "sąžiningesniems",
+					"accusative": "sąžiningesnius",
+					"instrumental": "sąžiningesniais",
+					"locative": "sąžiningesniuose",
+					"vocative": "sąžiningesni"
+				},
+				"feminine.singular": {
+					"nominative": "sąžiningesnė",
+					"genitive": "sąžiningesnės",
+					"dative": "sąžiningesnei",
+					"accusative": "sąžiningesnę",
+					"instrumental": "sąžiningesne",
+					"locative": "sąžiningesnėje",
+					"vocative": "sąžiningesnė"
+				},
+				"feminine.plural": {
+					"nominative": "sąžiningesnės",
+					"genitive": "sąžiningesnių",
+					"dative": "sąžiningesnėms",
+					"accusative": "sąžiningesnes",
+					"instrumental": "sąžiningesnėmis",
+					"locative": "sąžiningesnėse",
+					"vocative": "sąžiningesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "sąžiningiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "sąžiningiausias",
+					"genitive": "sąžiningiausio",
+					"dative": "sąžiningiausiam",
+					"accusative": "sąžiningiausią",
+					"instrumental": "sąžiningiausiu",
+					"locative": "sąžiningiausiame",
+					"vocative": "sąžiningiausias"
+				},
+				"masculine.plural": {
+					"nominative": "sąžiningiausi",
+					"genitive": "sąžiningiausių",
+					"dative": "sąžiningiausiems",
+					"accusative": "sąžiningiausius",
+					"instrumental": "sąžiningiausiais",
+					"locative": "sąžiningiausiuose",
+					"vocative": "sąžiningiausi"
+				},
+				"feminine.singular": {
+					"nominative": "sąžiningiausia",
+					"genitive": "sąžiningiausios",
+					"dative": "sąžiningiausiai",
+					"accusative": "sąžiningiausią",
+					"instrumental": "sąžiningiausia",
+					"locative": "sąžiningiausioje",
+					"vocative": "sąžiningiausia"
+				},
+				"feminine.plural": {
+					"nominative": "sąžiningiausios",
+					"genitive": "sąžiningiausių",
+					"dative": "sąžiningiausioms",
+					"accusative": "sąžiningiausias",
+					"instrumental": "sąžiningiausiomis",
+					"locative": "sąžiningiausiose",
+					"vocative": "sąžiningiausios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sukur̃ti",
 	"plain": "sukurti",
+	"stressedForms": [
+		"sukur̃ti"
+	],
+	"plainForms": [
+		"sukurti",
+		"sukuriu",
+		"sukūriau",
+		"sukurdavau",
+		"sukursiu",
+		"sukurčiau",
+		"sukuri",
+		"sukūrei",
+		"sukurdavai",
+		"sukursi",
+		"sukurtum",
+		"sukurtumei",
+		"sukuria",
+		"sukūrė",
+		"sukurdavo",
+		"sukurs",
+		"sukurtų",
+		"sukuriame",
+		"sukuriam",
+		"sukūrėme",
+		"sukūrėm",
+		"sukurdavome",
+		"sukurdavom",
+		"sukursime",
+		"sukursim",
+		"sukurtumėme",
+		"sukurtumėm",
+		"sukurtume",
+		"sukuriate",
+		"sukuriat",
+		"sukūrėte",
+		"sukūrėt",
+		"sukurdavote",
+		"sukurdavot",
+		"sukursite",
+		"sukursit",
+		"sukurtumėte",
+		"sukurtumėt",
+		"sukurk",
+		"sukurki",
+		"sukurkime",
+		"sukurkim",
+		"sukurkite",
+		"sukurkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sukur̃k, sukur̃ki",
 					"secondPlural": "sukur̃kite, sukur̃kit",
 					"firstPlural": "sukur̃kime, sukur̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sukuriu",
+					"secondSingular": "sukuri",
+					"thirdSingular": "sukuria",
+					"firstPlural": "sukuriame, sukuriam",
+					"secondPlural": "sukuriate, sukuriat",
+					"thirdPlural": "sukuria"
+				},
+				"past": {
+					"firstSingular": "sukūriau",
+					"secondSingular": "sukūrei",
+					"thirdSingular": "sukūrė",
+					"firstPlural": "sukūrėme, sukūrėm",
+					"secondPlural": "sukūrėte, sukūrėt",
+					"thirdPlural": "sukūrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "sukurdavau",
+					"secondSingular": "sukurdavai",
+					"thirdSingular": "sukurdavo",
+					"firstPlural": "sukurdavome, sukurdavom",
+					"secondPlural": "sukurdavote, sukurdavot",
+					"thirdPlural": "sukurdavo"
+				},
+				"future": {
+					"firstSingular": "sukursiu",
+					"secondSingular": "sukursi",
+					"thirdSingular": "sukurs",
+					"firstPlural": "sukursime, sukursim",
+					"secondPlural": "sukursite, sukursit",
+					"thirdPlural": "sukurs"
+				},
+				"conditional": {
+					"firstSingular": "sukurčiau",
+					"secondSingular": "sukurtum, sukurtumei",
+					"thirdSingular": "sukurtų",
+					"firstPlural": "sukurtumėme, sukurtumėm, sukurtume",
+					"secondPlural": "sukurtumėte, sukurtumėt",
+					"thirdPlural": "sukurtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sukurk, sukurki",
+					"secondPlural": "sukurkite, sukurkit",
+					"firstPlural": "sukurkime, sukurkim"
 				}
 			}
 		}

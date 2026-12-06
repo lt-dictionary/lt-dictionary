@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "generãlinis",
 	"plain": "generalinis",
+	"stressedForms": [
+		"generãlinis"
+	],
+	"plainForms": [
+		"generalinis",
+		"generaliniai",
+		"generalinė",
+		"generalinės",
+		"generalinio",
+		"generalinių",
+		"generaliniam",
+		"generaliniams",
+		"generalinei",
+		"generalinėms",
+		"generalinį",
+		"generalinius",
+		"generalinę",
+		"generalines",
+		"generaliniu",
+		"generaliniais",
+		"generaline",
+		"generalinėmis",
+		"generaliniame",
+		"generaliniuose",
+		"generalinėje",
+		"generalinėse",
+		"generalinysis",
+		"generalinieji",
+		"generalinioji",
+		"generaliniosios",
+		"generaliniojo",
+		"generaliniųjų",
+		"generaliniajam",
+		"generaliniesiems",
+		"generaliniajai",
+		"generaliniosioms",
+		"generalinįjį",
+		"generaliniuosius",
+		"generaliniąją",
+		"generaliniąsias",
+		"generaliniuoju",
+		"generaliniaisiais",
+		"generaliniąja",
+		"generaliniosiomis",
+		"generaliniajame",
+		"generaliniuosiuose",
+		"generaliniojoje",
+		"generaliniosiose",
+		"generalinesnis",
+		"generalinesni",
+		"generalinesnė",
+		"generalinesnės",
+		"generalinesnio",
+		"generalinesnių",
+		"generalinesniam",
+		"generalinesniems",
+		"generalinesnei",
+		"generalinesnėms",
+		"generalinesnį",
+		"generalinesnius",
+		"generalinesnę",
+		"generalinesnes",
+		"generalinesniu",
+		"generalinesniais",
+		"generalinesne",
+		"generalinesnėmis",
+		"generalinesniame",
+		"generalinesniuose",
+		"generalinesnėje",
+		"generalinesnėse",
+		"generaliniausias",
+		"generaliniausi",
+		"generaliniausia",
+		"generaliniausios",
+		"generaliniausio",
+		"generaliniausių",
+		"generaliniausiam",
+		"generaliniausiems",
+		"generaliniausiai",
+		"generaliniausioms",
+		"generaliniausią",
+		"generaliniausius",
+		"generaliniausiu",
+		"generaliniausiais",
+		"generaliniausiomis",
+		"generaliniausiame",
+		"generaliniausiuose",
+		"generaliniausioje",
+		"generaliniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "generaliniáusiomis",
 					"locative": "generaliniáusiose",
 					"vocative": "generaliniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "generalinis",
+					"genitive": "generalinio",
+					"dative": "generaliniam",
+					"accusative": "generalinį",
+					"instrumental": "generaliniu",
+					"locative": "generaliniame",
+					"vocative": "generalinis"
+				},
+				"masculine.plural": {
+					"nominative": "generaliniai",
+					"genitive": "generalinių",
+					"dative": "generaliniams",
+					"accusative": "generalinius",
+					"instrumental": "generaliniais",
+					"locative": "generaliniuose",
+					"vocative": "generaliniai"
+				},
+				"feminine.singular": {
+					"nominative": "generalinė",
+					"genitive": "generalinės",
+					"dative": "generalinei",
+					"accusative": "generalinę",
+					"instrumental": "generaline",
+					"locative": "generalinėje",
+					"vocative": "generalinė"
+				},
+				"feminine.plural": {
+					"nominative": "generalinės",
+					"genitive": "generalinių",
+					"dative": "generalinėms",
+					"accusative": "generalines",
+					"instrumental": "generalinėmis",
+					"locative": "generalinėse",
+					"vocative": "generalinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "generalinysis",
+					"genitive": "generaliniojo",
+					"dative": "generaliniajam",
+					"accusative": "generalinįjį",
+					"instrumental": "generaliniuoju",
+					"locative": "generaliniajame",
+					"vocative": "generalinysis"
+				},
+				"masculine.plural": {
+					"nominative": "generalinieji",
+					"genitive": "generaliniųjų",
+					"dative": "generaliniesiems",
+					"accusative": "generaliniuosius",
+					"instrumental": "generaliniaisiais",
+					"locative": "generaliniuosiuose",
+					"vocative": "generalinieji"
+				},
+				"feminine.singular": {
+					"nominative": "generalinioji",
+					"genitive": "generaliniosios",
+					"dative": "generaliniajai",
+					"accusative": "generaliniąją",
+					"instrumental": "generaliniąja",
+					"locative": "generaliniojoje",
+					"vocative": "generalinioji"
+				},
+				"feminine.plural": {
+					"nominative": "generaliniosios",
+					"genitive": "generaliniųjų",
+					"dative": "generaliniosioms",
+					"accusative": "generaliniąsias",
+					"instrumental": "generaliniosiomis",
+					"locative": "generaliniosiose",
+					"vocative": "generaliniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "generalinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "generalinesnis",
+					"genitive": "generalinesnio",
+					"dative": "generalinesniam",
+					"accusative": "generalinesnį",
+					"instrumental": "generalinesniu",
+					"locative": "generalinesniame",
+					"vocative": "generalinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "generalinesni",
+					"genitive": "generalinesnių",
+					"dative": "generalinesniems",
+					"accusative": "generalinesnius",
+					"instrumental": "generalinesniais",
+					"locative": "generalinesniuose",
+					"vocative": "generalinesni"
+				},
+				"feminine.singular": {
+					"nominative": "generalinesnė",
+					"genitive": "generalinesnės",
+					"dative": "generalinesnei",
+					"accusative": "generalinesnę",
+					"instrumental": "generalinesne",
+					"locative": "generalinesnėje",
+					"vocative": "generalinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "generalinesnės",
+					"genitive": "generalinesnių",
+					"dative": "generalinesnėms",
+					"accusative": "generalinesnes",
+					"instrumental": "generalinesnėmis",
+					"locative": "generalinesnėse",
+					"vocative": "generalinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "generaliniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "generaliniausias",
+					"genitive": "generaliniausio",
+					"dative": "generaliniausiam",
+					"accusative": "generaliniausią",
+					"instrumental": "generaliniausiu",
+					"locative": "generaliniausiame",
+					"vocative": "generaliniausias"
+				},
+				"masculine.plural": {
+					"nominative": "generaliniausi",
+					"genitive": "generaliniausių",
+					"dative": "generaliniausiems",
+					"accusative": "generaliniausius",
+					"instrumental": "generaliniausiais",
+					"locative": "generaliniausiuose",
+					"vocative": "generaliniausi"
+				},
+				"feminine.singular": {
+					"nominative": "generaliniausia",
+					"genitive": "generaliniausios",
+					"dative": "generaliniausiai",
+					"accusative": "generaliniausią",
+					"instrumental": "generaliniausia",
+					"locative": "generaliniausioje",
+					"vocative": "generaliniausia"
+				},
+				"feminine.plural": {
+					"nominative": "generaliniausios",
+					"genitive": "generaliniausių",
+					"dative": "generaliniausioms",
+					"accusative": "generaliniausias",
+					"instrumental": "generaliniausiomis",
+					"locative": "generaliniausiose",
+					"vocative": "generaliniausios"
 				}
 			}
 		}

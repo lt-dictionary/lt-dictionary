@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "príemonė",
 	"plain": "priemonė",
+	"stressedForms": [
+		"príemonė"
+	],
+	"plainForms": [
+		"priemonė",
+		"priemonės",
+		"priemonių",
+		"priemonei",
+		"priemonėms",
+		"priemonę",
+		"priemones",
+		"priemone",
+		"priemonėmis",
+		"priemonėje",
+		"priemonėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "príemonėmis",
 					"locative": "príemonėse",
 					"vocative": "príemonės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priemonė",
+					"genitive": "priemonės",
+					"dative": "priemonei",
+					"accusative": "priemonę",
+					"instrumental": "priemone",
+					"locative": "priemonėje",
+					"vocative": "priemone"
+				},
+				"plural": {
+					"nominative": "priemonės",
+					"genitive": "priemonių",
+					"dative": "priemonėms",
+					"accusative": "priemones",
+					"instrumental": "priemonėmis",
+					"locative": "priemonėse",
+					"vocative": "priemonės"
 				}
 			}
 		}

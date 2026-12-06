@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "perspė́ti",
 	"plain": "perspėti",
+	"stressedForms": [
+		"perspė́ti"
+	],
+	"plainForms": [
+		"perspėti",
+		"perspėju",
+		"perspėjau",
+		"perspėdavau",
+		"perspėsiu",
+		"perspėčiau",
+		"perspėji",
+		"perspėjai",
+		"perspėdavai",
+		"perspėsi",
+		"perspėtum",
+		"perspėtumei",
+		"perspėja",
+		"perspėjo",
+		"perspėdavo",
+		"perspės",
+		"perspėtų",
+		"perspėjame",
+		"perspėjam",
+		"perspėjome",
+		"perspėjom",
+		"perspėdavome",
+		"perspėdavom",
+		"perspėsime",
+		"perspėsim",
+		"perspėtumėme",
+		"perspėtumėm",
+		"perspėtume",
+		"perspėjate",
+		"perspėjat",
+		"perspėjote",
+		"perspėjot",
+		"perspėdavote",
+		"perspėdavot",
+		"perspėsite",
+		"perspėsit",
+		"perspėtumėte",
+		"perspėtumėt",
+		"perspėk",
+		"perspėki",
+		"perspėkime",
+		"perspėkim",
+		"perspėkite",
+		"perspėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "perspė́k, perspė́ki",
 					"secondPlural": "perspė́kite, perspė́kit",
 					"firstPlural": "perspė́kime, perspė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "perspėju",
+					"secondSingular": "perspėji",
+					"thirdSingular": "perspėja",
+					"firstPlural": "perspėjame, perspėjam",
+					"secondPlural": "perspėjate, perspėjat",
+					"thirdPlural": "perspėja"
+				},
+				"past": {
+					"firstSingular": "perspėjau",
+					"secondSingular": "perspėjai",
+					"thirdSingular": "perspėjo",
+					"firstPlural": "perspėjome, perspėjom",
+					"secondPlural": "perspėjote, perspėjot",
+					"thirdPlural": "perspėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "perspėdavau",
+					"secondSingular": "perspėdavai",
+					"thirdSingular": "perspėdavo",
+					"firstPlural": "perspėdavome, perspėdavom",
+					"secondPlural": "perspėdavote, perspėdavot",
+					"thirdPlural": "perspėdavo"
+				},
+				"future": {
+					"firstSingular": "perspėsiu",
+					"secondSingular": "perspėsi",
+					"thirdSingular": "perspės",
+					"firstPlural": "perspėsime, perspėsim",
+					"secondPlural": "perspėsite, perspėsit",
+					"thirdPlural": "perspės"
+				},
+				"conditional": {
+					"firstSingular": "perspėčiau",
+					"secondSingular": "perspėtum, perspėtumei",
+					"thirdSingular": "perspėtų",
+					"firstPlural": "perspėtumėme, perspėtumėm, perspėtume",
+					"secondPlural": "perspėtumėte, perspėtumėt",
+					"thirdPlural": "perspėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "perspėk, perspėki",
+					"secondPlural": "perspėkite, perspėkit",
+					"firstPlural": "perspėkime, perspėkim"
 				}
 			}
 		}

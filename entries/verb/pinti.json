@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "piñti",
 	"plain": "pinti",
+	"stressedForms": [
+		"piñti"
+	],
+	"plainForms": [
+		"pinti",
+		"pinu",
+		"pyniau",
+		"pindavau",
+		"pinsiu",
+		"pinčiau",
+		"pini",
+		"pynei",
+		"pindavai",
+		"pinsi",
+		"pintum",
+		"pintumei",
+		"pina",
+		"pynė",
+		"pindavo",
+		"pins",
+		"pintų",
+		"piname",
+		"pinam",
+		"pynėme",
+		"pynėm",
+		"pindavome",
+		"pindavom",
+		"pinsime",
+		"pinsim",
+		"pintumėme",
+		"pintumėm",
+		"pintume",
+		"pinate",
+		"pinat",
+		"pynėte",
+		"pynėt",
+		"pindavote",
+		"pindavot",
+		"pinsite",
+		"pinsit",
+		"pintumėte",
+		"pintumėt",
+		"pink",
+		"pinki",
+		"pinkime",
+		"pinkim",
+		"pinkite",
+		"pinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "piñk, piñki",
 					"secondPlural": "piñkite, piñkit",
 					"firstPlural": "piñkime, piñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pinu",
+					"secondSingular": "pini",
+					"thirdSingular": "pina",
+					"firstPlural": "piname, pinam",
+					"secondPlural": "pinate, pinat",
+					"thirdPlural": "pina"
+				},
+				"past": {
+					"firstSingular": "pyniau",
+					"secondSingular": "pynei",
+					"thirdSingular": "pynė",
+					"firstPlural": "pynėme, pynėm",
+					"secondPlural": "pynėte, pynėt",
+					"thirdPlural": "pynė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pindavau",
+					"secondSingular": "pindavai",
+					"thirdSingular": "pindavo",
+					"firstPlural": "pindavome, pindavom",
+					"secondPlural": "pindavote, pindavot",
+					"thirdPlural": "pindavo"
+				},
+				"future": {
+					"firstSingular": "pinsiu",
+					"secondSingular": "pinsi",
+					"thirdSingular": "pins",
+					"firstPlural": "pinsime, pinsim",
+					"secondPlural": "pinsite, pinsit",
+					"thirdPlural": "pins"
+				},
+				"conditional": {
+					"firstSingular": "pinčiau",
+					"secondSingular": "pintum, pintumei",
+					"thirdSingular": "pintų",
+					"firstPlural": "pintumėme, pintumėm, pintume",
+					"secondPlural": "pintumėte, pintumėt",
+					"thirdPlural": "pintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pink, pinki",
+					"secondPlural": "pinkite, pinkit",
+					"firstPlural": "pinkime, pinkim"
 				}
 			}
 		}

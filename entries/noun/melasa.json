@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "melãsa",
 	"plain": "melasa",
+	"stressedForms": [
+		"melãsa"
+	],
+	"plainForms": [
+		"melasa",
+		"melasos",
+		"melasų",
+		"melasai",
+		"melasoms",
+		"melasą",
+		"melasas",
+		"melasomis",
+		"melasoje",
+		"melasose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "melãsomis",
 					"locative": "melãsose",
 					"vocative": "melãsos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "melasa",
+					"genitive": "melasos",
+					"dative": "melasai",
+					"accusative": "melasą",
+					"instrumental": "melasa",
+					"locative": "melasoje",
+					"vocative": "melasa"
+				},
+				"plural": {
+					"nominative": "melasos",
+					"genitive": "melasų",
+					"dative": "melasoms",
+					"accusative": "melasas",
+					"instrumental": "melasomis",
+					"locative": "melasose",
+					"vocative": "melasos"
 				}
 			}
 		}

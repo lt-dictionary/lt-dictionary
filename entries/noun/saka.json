@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "šakà",
 	"plain": "šaka",
+	"stressedForms": [
+		"šakà"
+	],
+	"plainForms": [
+		"šaka",
+		"šakos",
+		"šakų",
+		"šakai",
+		"šakoms",
+		"šaką",
+		"šakas",
+		"šakomis",
+		"šakoje",
+		"šakose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "šakomìs",
 					"locative": "šakosè",
 					"vocative": "šãkos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šaka",
+					"genitive": "šakos",
+					"dative": "šakai",
+					"accusative": "šaką",
+					"instrumental": "šaka",
+					"locative": "šakoje",
+					"vocative": "šaka"
+				},
+				"plural": {
+					"nominative": "šakos",
+					"genitive": "šakų",
+					"dative": "šakoms",
+					"accusative": "šakas",
+					"instrumental": "šakomis",
+					"locative": "šakose",
+					"vocative": "šakos"
 				}
 			}
 		}

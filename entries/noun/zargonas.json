@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žargònas",
 	"plain": "žargonas",
+	"stressedForms": [
+		"žargònas"
+	],
+	"plainForms": [
+		"žargonas",
+		"žargonai",
+		"žargono",
+		"žargonų",
+		"žargonui",
+		"žargonams",
+		"žargoną",
+		"žargonus",
+		"žargonu",
+		"žargonais",
+		"žargone",
+		"žargonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žargònais",
 					"locative": "žargònuose",
 					"vocative": "žargònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žargonas",
+					"genitive": "žargono",
+					"dative": "žargonui",
+					"accusative": "žargoną",
+					"instrumental": "žargonu",
+					"locative": "žargone",
+					"vocative": "žargone"
+				},
+				"plural": {
+					"nominative": "žargonai",
+					"genitive": "žargonų",
+					"dative": "žargonams",
+					"accusative": "žargonus",
+					"instrumental": "žargonais",
+					"locative": "žargonuose",
+					"vocative": "žargonai"
 				}
 			}
 		}

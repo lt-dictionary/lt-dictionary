@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "iškalbùs",
 	"plain": "iškalbus",
+	"stressedForms": [
+		"iškalbùs"
+	],
+	"plainForms": [
+		"iškalbus",
+		"iškalbūs",
+		"iškalbi",
+		"iškalbios",
+		"iškalbaus",
+		"iškalbių",
+		"iškalbiam",
+		"iškalbiems",
+		"iškalbiai",
+		"iškalbioms",
+		"iškalbų",
+		"iškalbius",
+		"iškalbią",
+		"iškalbias",
+		"iškalbiu",
+		"iškalbiais",
+		"iškalbia",
+		"iškalbiomis",
+		"iškalbiame",
+		"iškalbiuose",
+		"iškalbioje",
+		"iškalbiose",
+		"iškalbusis",
+		"iškalbieji",
+		"iškalbioji",
+		"iškalbiosios",
+		"iškalbiojo",
+		"iškalbiųjų",
+		"iškalbiajam",
+		"iškalbiesiems",
+		"iškalbiajai",
+		"iškalbiosioms",
+		"iškalbųjį",
+		"iškalbiuosius",
+		"iškalbiąją",
+		"iškalbiąsias",
+		"iškalbiuoju",
+		"iškalbiaisiais",
+		"iškalbiąja",
+		"iškalbiosiomis",
+		"iškalbiajame",
+		"iškalbiuosiuose",
+		"iškalbiojoje",
+		"iškalbiosiose",
+		"iškalbesnis",
+		"iškalbesni",
+		"iškalbesnė",
+		"iškalbesnės",
+		"iškalbesnio",
+		"iškalbesnių",
+		"iškalbesniam",
+		"iškalbesniems",
+		"iškalbesnei",
+		"iškalbesnėms",
+		"iškalbesnį",
+		"iškalbesnius",
+		"iškalbesnę",
+		"iškalbesnes",
+		"iškalbesniu",
+		"iškalbesniais",
+		"iškalbesne",
+		"iškalbesnėmis",
+		"iškalbesniame",
+		"iškalbesniuose",
+		"iškalbesnėje",
+		"iškalbesnėse",
+		"iškalbiausias",
+		"iškalbiausi",
+		"iškalbiausia",
+		"iškalbiausios",
+		"iškalbiausio",
+		"iškalbiausių",
+		"iškalbiausiam",
+		"iškalbiausiems",
+		"iškalbiausiai",
+		"iškalbiausioms",
+		"iškalbiausią",
+		"iškalbiausius",
+		"iškalbiausiu",
+		"iškalbiausiais",
+		"iškalbiausiomis",
+		"iškalbiausiame",
+		"iškalbiausiuose",
+		"iškalbiausioje",
+		"iškalbiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "iškalbiáusiomis",
 					"locative": "iškalbiáusiose",
 					"vocative": "iškalbiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "iškalbus",
+					"genitive": "iškalbaus",
+					"dative": "iškalbiam",
+					"accusative": "iškalbų",
+					"instrumental": "iškalbiu",
+					"locative": "iškalbiame",
+					"vocative": "iškalbus"
+				},
+				"masculine.plural": {
+					"nominative": "iškalbūs",
+					"genitive": "iškalbių",
+					"dative": "iškalbiems",
+					"accusative": "iškalbius",
+					"instrumental": "iškalbiais",
+					"locative": "iškalbiuose",
+					"vocative": "iškalbūs"
+				},
+				"feminine.singular": {
+					"nominative": "iškalbi",
+					"genitive": "iškalbios",
+					"dative": "iškalbiai",
+					"accusative": "iškalbią",
+					"instrumental": "iškalbia",
+					"locative": "iškalbioje",
+					"vocative": "iškalbi"
+				},
+				"feminine.plural": {
+					"nominative": "iškalbios",
+					"genitive": "iškalbių",
+					"dative": "iškalbioms",
+					"accusative": "iškalbias",
+					"instrumental": "iškalbiomis",
+					"locative": "iškalbiose",
+					"vocative": "iškalbios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "iškalbusis",
+					"genitive": "iškalbiojo",
+					"dative": "iškalbiajam",
+					"accusative": "iškalbųjį",
+					"instrumental": "iškalbiuoju",
+					"locative": "iškalbiajame",
+					"vocative": "iškalbusis"
+				},
+				"masculine.plural": {
+					"nominative": "iškalbieji",
+					"genitive": "iškalbiųjų",
+					"dative": "iškalbiesiems",
+					"accusative": "iškalbiuosius",
+					"instrumental": "iškalbiaisiais",
+					"locative": "iškalbiuosiuose",
+					"vocative": "iškalbieji"
+				},
+				"feminine.singular": {
+					"nominative": "iškalbioji",
+					"genitive": "iškalbiosios",
+					"dative": "iškalbiajai",
+					"accusative": "iškalbiąją",
+					"instrumental": "iškalbiąja",
+					"locative": "iškalbiojoje",
+					"vocative": "iškalbioji"
+				},
+				"feminine.plural": {
+					"nominative": "iškalbiosios",
+					"genitive": "iškalbiųjų",
+					"dative": "iškalbiosioms",
+					"accusative": "iškalbiąsias",
+					"instrumental": "iškalbiosiomis",
+					"locative": "iškalbiosiose",
+					"vocative": "iškalbiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "iškalbesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "iškalbesnis",
+					"genitive": "iškalbesnio",
+					"dative": "iškalbesniam",
+					"accusative": "iškalbesnį",
+					"instrumental": "iškalbesniu",
+					"locative": "iškalbesniame",
+					"vocative": "iškalbesnis"
+				},
+				"masculine.plural": {
+					"nominative": "iškalbesni",
+					"genitive": "iškalbesnių",
+					"dative": "iškalbesniems",
+					"accusative": "iškalbesnius",
+					"instrumental": "iškalbesniais",
+					"locative": "iškalbesniuose",
+					"vocative": "iškalbesni"
+				},
+				"feminine.singular": {
+					"nominative": "iškalbesnė",
+					"genitive": "iškalbesnės",
+					"dative": "iškalbesnei",
+					"accusative": "iškalbesnę",
+					"instrumental": "iškalbesne",
+					"locative": "iškalbesnėje",
+					"vocative": "iškalbesnė"
+				},
+				"feminine.plural": {
+					"nominative": "iškalbesnės",
+					"genitive": "iškalbesnių",
+					"dative": "iškalbesnėms",
+					"accusative": "iškalbesnes",
+					"instrumental": "iškalbesnėmis",
+					"locative": "iškalbesnėse",
+					"vocative": "iškalbesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "iškalbiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "iškalbiausias",
+					"genitive": "iškalbiausio",
+					"dative": "iškalbiausiam",
+					"accusative": "iškalbiausią",
+					"instrumental": "iškalbiausiu",
+					"locative": "iškalbiausiame",
+					"vocative": "iškalbiausias"
+				},
+				"masculine.plural": {
+					"nominative": "iškalbiausi",
+					"genitive": "iškalbiausių",
+					"dative": "iškalbiausiems",
+					"accusative": "iškalbiausius",
+					"instrumental": "iškalbiausiais",
+					"locative": "iškalbiausiuose",
+					"vocative": "iškalbiausi"
+				},
+				"feminine.singular": {
+					"nominative": "iškalbiausia",
+					"genitive": "iškalbiausios",
+					"dative": "iškalbiausiai",
+					"accusative": "iškalbiausią",
+					"instrumental": "iškalbiausia",
+					"locative": "iškalbiausioje",
+					"vocative": "iškalbiausia"
+				},
+				"feminine.plural": {
+					"nominative": "iškalbiausios",
+					"genitive": "iškalbiausių",
+					"dative": "iškalbiausioms",
+					"accusative": "iškalbiausias",
+					"instrumental": "iškalbiausiomis",
+					"locative": "iškalbiausiose",
+					"vocative": "iškalbiausios"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "apeliãcinis",
 	"plain": "apeliacinis",
+	"stressedForms": [
+		"apeliãcinis"
+	],
+	"plainForms": [
+		"apeliacinis",
+		"apeliaciniai",
+		"apeliacinė",
+		"apeliacinės",
+		"apeliacinio",
+		"apeliacinių",
+		"apeliaciniam",
+		"apeliaciniams",
+		"apeliacinei",
+		"apeliacinėms",
+		"apeliacinį",
+		"apeliacinius",
+		"apeliacinę",
+		"apeliacines",
+		"apeliaciniu",
+		"apeliaciniais",
+		"apeliacine",
+		"apeliacinėmis",
+		"apeliaciniame",
+		"apeliaciniuose",
+		"apeliacinėje",
+		"apeliacinėse",
+		"apeliacinysis",
+		"apeliacinieji",
+		"apeliacinioji",
+		"apeliaciniosios",
+		"apeliaciniojo",
+		"apeliaciniųjų",
+		"apeliaciniajam",
+		"apeliaciniesiems",
+		"apeliaciniajai",
+		"apeliaciniosioms",
+		"apeliacinįjį",
+		"apeliaciniuosius",
+		"apeliaciniąją",
+		"apeliaciniąsias",
+		"apeliaciniuoju",
+		"apeliaciniaisiais",
+		"apeliaciniąja",
+		"apeliaciniosiomis",
+		"apeliaciniajame",
+		"apeliaciniuosiuose",
+		"apeliaciniojoje",
+		"apeliaciniosiose",
+		"apeliacinesnis",
+		"apeliacinesni",
+		"apeliacinesnė",
+		"apeliacinesnės",
+		"apeliacinesnio",
+		"apeliacinesnių",
+		"apeliacinesniam",
+		"apeliacinesniems",
+		"apeliacinesnei",
+		"apeliacinesnėms",
+		"apeliacinesnį",
+		"apeliacinesnius",
+		"apeliacinesnę",
+		"apeliacinesnes",
+		"apeliacinesniu",
+		"apeliacinesniais",
+		"apeliacinesne",
+		"apeliacinesnėmis",
+		"apeliacinesniame",
+		"apeliacinesniuose",
+		"apeliacinesnėje",
+		"apeliacinesnėse",
+		"apeliaciniausias",
+		"apeliaciniausi",
+		"apeliaciniausia",
+		"apeliaciniausios",
+		"apeliaciniausio",
+		"apeliaciniausių",
+		"apeliaciniausiam",
+		"apeliaciniausiems",
+		"apeliaciniausiai",
+		"apeliaciniausioms",
+		"apeliaciniausią",
+		"apeliaciniausius",
+		"apeliaciniausiu",
+		"apeliaciniausiais",
+		"apeliaciniausiomis",
+		"apeliaciniausiame",
+		"apeliaciniausiuose",
+		"apeliaciniausioje",
+		"apeliaciniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "apeliaciniáusiomis",
 					"locative": "apeliaciniáusiose",
 					"vocative": "apeliaciniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "apeliacinis",
+					"genitive": "apeliacinio",
+					"dative": "apeliaciniam",
+					"accusative": "apeliacinį",
+					"instrumental": "apeliaciniu",
+					"locative": "apeliaciniame",
+					"vocative": "apeliacinis"
+				},
+				"masculine.plural": {
+					"nominative": "apeliaciniai",
+					"genitive": "apeliacinių",
+					"dative": "apeliaciniams",
+					"accusative": "apeliacinius",
+					"instrumental": "apeliaciniais",
+					"locative": "apeliaciniuose",
+					"vocative": "apeliaciniai"
+				},
+				"feminine.singular": {
+					"nominative": "apeliacinė",
+					"genitive": "apeliacinės",
+					"dative": "apeliacinei",
+					"accusative": "apeliacinę",
+					"instrumental": "apeliacine",
+					"locative": "apeliacinėje",
+					"vocative": "apeliacinė"
+				},
+				"feminine.plural": {
+					"nominative": "apeliacinės",
+					"genitive": "apeliacinių",
+					"dative": "apeliacinėms",
+					"accusative": "apeliacines",
+					"instrumental": "apeliacinėmis",
+					"locative": "apeliacinėse",
+					"vocative": "apeliacinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "apeliacinysis",
+					"genitive": "apeliaciniojo",
+					"dative": "apeliaciniajam",
+					"accusative": "apeliacinįjį",
+					"instrumental": "apeliaciniuoju",
+					"locative": "apeliaciniajame",
+					"vocative": "apeliacinysis"
+				},
+				"masculine.plural": {
+					"nominative": "apeliacinieji",
+					"genitive": "apeliaciniųjų",
+					"dative": "apeliaciniesiems",
+					"accusative": "apeliaciniuosius",
+					"instrumental": "apeliaciniaisiais",
+					"locative": "apeliaciniuosiuose",
+					"vocative": "apeliacinieji"
+				},
+				"feminine.singular": {
+					"nominative": "apeliacinioji",
+					"genitive": "apeliaciniosios",
+					"dative": "apeliaciniajai",
+					"accusative": "apeliaciniąją",
+					"instrumental": "apeliaciniąja",
+					"locative": "apeliaciniojoje",
+					"vocative": "apeliacinioji"
+				},
+				"feminine.plural": {
+					"nominative": "apeliaciniosios",
+					"genitive": "apeliaciniųjų",
+					"dative": "apeliaciniosioms",
+					"accusative": "apeliaciniąsias",
+					"instrumental": "apeliaciniosiomis",
+					"locative": "apeliaciniosiose",
+					"vocative": "apeliaciniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "apeliacinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "apeliacinesnis",
+					"genitive": "apeliacinesnio",
+					"dative": "apeliacinesniam",
+					"accusative": "apeliacinesnį",
+					"instrumental": "apeliacinesniu",
+					"locative": "apeliacinesniame",
+					"vocative": "apeliacinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "apeliacinesni",
+					"genitive": "apeliacinesnių",
+					"dative": "apeliacinesniems",
+					"accusative": "apeliacinesnius",
+					"instrumental": "apeliacinesniais",
+					"locative": "apeliacinesniuose",
+					"vocative": "apeliacinesni"
+				},
+				"feminine.singular": {
+					"nominative": "apeliacinesnė",
+					"genitive": "apeliacinesnės",
+					"dative": "apeliacinesnei",
+					"accusative": "apeliacinesnę",
+					"instrumental": "apeliacinesne",
+					"locative": "apeliacinesnėje",
+					"vocative": "apeliacinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "apeliacinesnės",
+					"genitive": "apeliacinesnių",
+					"dative": "apeliacinesnėms",
+					"accusative": "apeliacinesnes",
+					"instrumental": "apeliacinesnėmis",
+					"locative": "apeliacinesnėse",
+					"vocative": "apeliacinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "apeliaciniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "apeliaciniausias",
+					"genitive": "apeliaciniausio",
+					"dative": "apeliaciniausiam",
+					"accusative": "apeliaciniausią",
+					"instrumental": "apeliaciniausiu",
+					"locative": "apeliaciniausiame",
+					"vocative": "apeliaciniausias"
+				},
+				"masculine.plural": {
+					"nominative": "apeliaciniausi",
+					"genitive": "apeliaciniausių",
+					"dative": "apeliaciniausiems",
+					"accusative": "apeliaciniausius",
+					"instrumental": "apeliaciniausiais",
+					"locative": "apeliaciniausiuose",
+					"vocative": "apeliaciniausi"
+				},
+				"feminine.singular": {
+					"nominative": "apeliaciniausia",
+					"genitive": "apeliaciniausios",
+					"dative": "apeliaciniausiai",
+					"accusative": "apeliaciniausią",
+					"instrumental": "apeliaciniausia",
+					"locative": "apeliaciniausioje",
+					"vocative": "apeliaciniausia"
+				},
+				"feminine.plural": {
+					"nominative": "apeliaciniausios",
+					"genitive": "apeliaciniausių",
+					"dative": "apeliaciniausioms",
+					"accusative": "apeliaciniausias",
+					"instrumental": "apeliaciniausiomis",
+					"locative": "apeliaciniausiose",
+					"vocative": "apeliaciniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kãklas",
 	"plain": "kaklas",
+	"stressedForms": [
+		"kãklas"
+	],
+	"plainForms": [
+		"kaklas",
+		"kaklai",
+		"kaklo",
+		"kaklų",
+		"kaklui",
+		"kaklams",
+		"kaklą",
+		"kaklus",
+		"kaklu",
+		"kaklais",
+		"kakle",
+		"kakluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kaklaĩs",
 					"locative": "kakluosè",
 					"vocative": "kaklaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaklas",
+					"genitive": "kaklo",
+					"dative": "kaklui",
+					"accusative": "kaklą",
+					"instrumental": "kaklu",
+					"locative": "kakle",
+					"vocative": "kakle"
+				},
+				"plural": {
+					"nominative": "kaklai",
+					"genitive": "kaklų",
+					"dative": "kaklams",
+					"accusative": "kaklus",
+					"instrumental": "kaklais",
+					"locative": "kakluose",
+					"vocative": "kaklai"
 				}
 			}
 		}

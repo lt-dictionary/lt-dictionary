@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "iñdas",
 	"plain": "indas",
+	"stressedForms": [
+		"iñdas"
+	],
+	"plainForms": [
+		"indas",
+		"indai",
+		"indo",
+		"indų",
+		"indui",
+		"indams",
+		"indą",
+		"indus",
+		"indu",
+		"indais",
+		"inde",
+		"induose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "iñdais",
 					"locative": "iñduose",
 					"vocative": "iñdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "indas",
+					"genitive": "indo",
+					"dative": "indui",
+					"accusative": "indą",
+					"instrumental": "indu",
+					"locative": "inde",
+					"vocative": "inde"
+				},
+				"plural": {
+					"nominative": "indai",
+					"genitive": "indų",
+					"dative": "indams",
+					"accusative": "indus",
+					"instrumental": "indais",
+					"locative": "induose",
+					"vocative": "indai"
 				}
 			}
 		}

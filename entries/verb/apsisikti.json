@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "apsišìkti",
 	"plain": "apsišikti",
+	"stressedForms": [
+		"apsišìkti"
+	],
+	"plainForms": [
+		"apsišikti",
+		"apsišiku",
+		"apsišikau",
+		"apsišikdavau",
+		"apsišiksiu",
+		"apsišikčiau",
+		"apsišiki",
+		"apsišikai",
+		"apsišikdavai",
+		"apsišiksi",
+		"apsišiktum",
+		"apsišiktumei",
+		"apsišika",
+		"apsišiko",
+		"apsišikdavo",
+		"apsišiks",
+		"apsišiktų",
+		"apsišikame",
+		"apsišikam",
+		"apsišikome",
+		"apsišikom",
+		"apsišikdavome",
+		"apsišikdavom",
+		"apsišiksime",
+		"apsišiksim",
+		"apsišiktumėme",
+		"apsišiktumėm",
+		"apsišiktume",
+		"apsišikate",
+		"apsišikat",
+		"apsišikote",
+		"apsišikot",
+		"apsišikdavote",
+		"apsišikdavot",
+		"apsišiksite",
+		"apsišiksit",
+		"apsišiktumėte",
+		"apsišiktumėt",
+		"apsišik",
+		"apsišikime",
+		"apsišikim",
+		"apsišikite",
+		"apsišikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "apsišìk, apsišìki",
 					"secondPlural": "apsišìkite, apsišìkit",
 					"firstPlural": "apsišìkime, apsišìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "apsišiku",
+					"secondSingular": "apsišiki",
+					"thirdSingular": "apsišika",
+					"firstPlural": "apsišikame, apsišikam",
+					"secondPlural": "apsišikate, apsišikat",
+					"thirdPlural": "apsišika"
+				},
+				"past": {
+					"firstSingular": "apsišikau",
+					"secondSingular": "apsišikai",
+					"thirdSingular": "apsišiko",
+					"firstPlural": "apsišikome, apsišikom",
+					"secondPlural": "apsišikote, apsišikot",
+					"thirdPlural": "apsišiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "apsišikdavau",
+					"secondSingular": "apsišikdavai",
+					"thirdSingular": "apsišikdavo",
+					"firstPlural": "apsišikdavome, apsišikdavom",
+					"secondPlural": "apsišikdavote, apsišikdavot",
+					"thirdPlural": "apsišikdavo"
+				},
+				"future": {
+					"firstSingular": "apsišiksiu",
+					"secondSingular": "apsišiksi",
+					"thirdSingular": "apsišiks",
+					"firstPlural": "apsišiksime, apsišiksim",
+					"secondPlural": "apsišiksite, apsišiksit",
+					"thirdPlural": "apsišiks"
+				},
+				"conditional": {
+					"firstSingular": "apsišikčiau",
+					"secondSingular": "apsišiktum, apsišiktumei",
+					"thirdSingular": "apsišiktų",
+					"firstPlural": "apsišiktumėme, apsišiktumėm, apsišiktume",
+					"secondPlural": "apsišiktumėte, apsišiktumėt",
+					"thirdPlural": "apsišiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "apsišik, apsišiki",
+					"secondPlural": "apsišikite, apsišikit",
+					"firstPlural": "apsišikime, apsišikim"
 				}
 			}
 		}

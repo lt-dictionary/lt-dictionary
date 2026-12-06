@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kerãmika",
 	"plain": "keramika",
+	"stressedForms": [
+		"kerãmika"
+	],
+	"plainForms": [
+		"keramika",
+		"keramikos",
+		"keramikų",
+		"keramikai",
+		"keramikoms",
+		"keramiką",
+		"keramikas",
+		"keramikomis",
+		"keramikoje",
+		"keramikose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kerãmikomis",
 					"locative": "kerãmikose",
 					"vocative": "kerãmikos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "keramika",
+					"genitive": "keramikos",
+					"dative": "keramikai",
+					"accusative": "keramiką",
+					"instrumental": "keramika",
+					"locative": "keramikoje",
+					"vocative": "keramika"
+				},
+				"plural": {
+					"nominative": "keramikos",
+					"genitive": "keramikų",
+					"dative": "keramikoms",
+					"accusative": "keramikas",
+					"instrumental": "keramikomis",
+					"locative": "keramikose",
+					"vocative": "keramikos"
 				}
 			}
 		}

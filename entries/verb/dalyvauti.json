@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dalyváuti",
 	"plain": "dalyvauti",
+	"stressedForms": [
+		"dalyváuti"
+	],
+	"plainForms": [
+		"dalyvauti",
+		"dalyvauju",
+		"dalyvavau",
+		"dalyvaudavau",
+		"dalyvausiu",
+		"dalyvaučiau",
+		"dalyvauji",
+		"dalyvavai",
+		"dalyvaudavai",
+		"dalyvausi",
+		"dalyvautum",
+		"dalyvautumei",
+		"dalyvauja",
+		"dalyvavo",
+		"dalyvaudavo",
+		"dalyvaus",
+		"dalyvautų",
+		"dalyvaujame",
+		"dalyvaujam",
+		"dalyvavome",
+		"dalyvavom",
+		"dalyvaudavome",
+		"dalyvaudavom",
+		"dalyvausime",
+		"dalyvausim",
+		"dalyvautumėme",
+		"dalyvautumėm",
+		"dalyvautume",
+		"dalyvaujate",
+		"dalyvaujat",
+		"dalyvavote",
+		"dalyvavot",
+		"dalyvaudavote",
+		"dalyvaudavot",
+		"dalyvausite",
+		"dalyvausit",
+		"dalyvautumėte",
+		"dalyvautumėt",
+		"dalyvauk",
+		"dalyvauki",
+		"dalyvaukime",
+		"dalyvaukim",
+		"dalyvaukite",
+		"dalyvaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dalyváuk, dalyváuki",
 					"secondPlural": "dalyváukite, dalyváukit",
 					"firstPlural": "dalyváukime, dalyváukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dalyvauju",
+					"secondSingular": "dalyvauji",
+					"thirdSingular": "dalyvauja",
+					"firstPlural": "dalyvaujame, dalyvaujam",
+					"secondPlural": "dalyvaujate, dalyvaujat",
+					"thirdPlural": "dalyvauja"
+				},
+				"past": {
+					"firstSingular": "dalyvavau",
+					"secondSingular": "dalyvavai",
+					"thirdSingular": "dalyvavo",
+					"firstPlural": "dalyvavome, dalyvavom",
+					"secondPlural": "dalyvavote, dalyvavot",
+					"thirdPlural": "dalyvavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dalyvaudavau",
+					"secondSingular": "dalyvaudavai",
+					"thirdSingular": "dalyvaudavo",
+					"firstPlural": "dalyvaudavome, dalyvaudavom",
+					"secondPlural": "dalyvaudavote, dalyvaudavot",
+					"thirdPlural": "dalyvaudavo"
+				},
+				"future": {
+					"firstSingular": "dalyvausiu",
+					"secondSingular": "dalyvausi",
+					"thirdSingular": "dalyvaus",
+					"firstPlural": "dalyvausime, dalyvausim",
+					"secondPlural": "dalyvausite, dalyvausit",
+					"thirdPlural": "dalyvaus"
+				},
+				"conditional": {
+					"firstSingular": "dalyvaučiau",
+					"secondSingular": "dalyvautum, dalyvautumei",
+					"thirdSingular": "dalyvautų",
+					"firstPlural": "dalyvautumėme, dalyvautumėm, dalyvautume",
+					"secondPlural": "dalyvautumėte, dalyvautumėt",
+					"thirdPlural": "dalyvautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dalyvauk, dalyvauki",
+					"secondPlural": "dalyvaukite, dalyvaukit",
+					"firstPlural": "dalyvaukime, dalyvaukim"
 				}
 			}
 		}

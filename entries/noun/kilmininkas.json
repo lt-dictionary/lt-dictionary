@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kilmìninkas",
 	"plain": "kilmininkas",
+	"stressedForms": [
+		"kilmìninkas"
+	],
+	"plainForms": [
+		"kilmininkas",
+		"kilmininkai",
+		"kilmininko",
+		"kilmininkų",
+		"kilmininkui",
+		"kilmininkams",
+		"kilmininką",
+		"kilmininkus",
+		"kilmininku",
+		"kilmininkais",
+		"kilmininke",
+		"kilmininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kilmìninkais",
 					"locative": "kilmìninkuose",
 					"vocative": "kilmìninkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kilmininkas",
+					"genitive": "kilmininko",
+					"dative": "kilmininkui",
+					"accusative": "kilmininką",
+					"instrumental": "kilmininku",
+					"locative": "kilmininke",
+					"vocative": "kilmininke"
+				},
+				"plural": {
+					"nominative": "kilmininkai",
+					"genitive": "kilmininkų",
+					"dative": "kilmininkams",
+					"accusative": "kilmininkus",
+					"instrumental": "kilmininkais",
+					"locative": "kilmininkuose",
+					"vocative": "kilmininkai"
 				}
 			}
 		}

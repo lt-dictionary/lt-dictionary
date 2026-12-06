@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gestãpininkas",
 	"plain": "gestapininkas",
+	"stressedForms": [
+		"gestãpininkas"
+	],
+	"plainForms": [
+		"gestapininkas",
+		"gestapininkai",
+		"gestapininko",
+		"gestapininkų",
+		"gestapininkui",
+		"gestapininkams",
+		"gestapininką",
+		"gestapininkus",
+		"gestapininku",
+		"gestapininkais",
+		"gestapininke",
+		"gestapininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gestãpininkais",
 					"locative": "gestãpininkuose",
 					"vocative": "gestãpininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gestapininkas",
+					"genitive": "gestapininko",
+					"dative": "gestapininkui",
+					"accusative": "gestapininką",
+					"instrumental": "gestapininku",
+					"locative": "gestapininke",
+					"vocative": "gestapininke"
+				},
+				"plural": {
+					"nominative": "gestapininkai",
+					"genitive": "gestapininkų",
+					"dative": "gestapininkams",
+					"accusative": "gestapininkus",
+					"instrumental": "gestapininkais",
+					"locative": "gestapininkuose",
+					"vocative": "gestapininkai"
 				}
 			}
 		}

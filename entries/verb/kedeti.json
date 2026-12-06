@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kedė́ti",
 	"plain": "kedėti",
+	"stressedForms": [
+		"kedė́ti"
+	],
+	"plainForms": [
+		"kedėti",
+		"kedžiu",
+		"kedėjau",
+		"kedėdavau",
+		"kedėsiu",
+		"kedėčiau",
+		"kedi",
+		"kedėjai",
+		"kedėdavai",
+		"kedėsi",
+		"kedėtum",
+		"kedėtumei",
+		"kedėjo",
+		"kedėdavo",
+		"kedės",
+		"kedėtų",
+		"kedime",
+		"kedim",
+		"kedėjome",
+		"kedėjom",
+		"kedėdavome",
+		"kedėdavom",
+		"kedėsime",
+		"kedėsim",
+		"kedėtumėme",
+		"kedėtumėm",
+		"kedėtume",
+		"kedite",
+		"kedit",
+		"kedėjote",
+		"kedėjot",
+		"kedėdavote",
+		"kedėdavot",
+		"kedėsite",
+		"kedėsit",
+		"kedėtumėte",
+		"kedėtumėt",
+		"kedėk",
+		"kedėki",
+		"kedėkime",
+		"kedėkim",
+		"kedėkite",
+		"kedėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kedė́k, kedė́ki",
 					"secondPlural": "kedė́kite, kedė́kit",
 					"firstPlural": "kedė́kime, kedė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kedžiu",
+					"secondSingular": "kedi",
+					"thirdSingular": "kedi",
+					"firstPlural": "kedime, kedim",
+					"secondPlural": "kedite, kedit",
+					"thirdPlural": "kedi"
+				},
+				"past": {
+					"firstSingular": "kedėjau",
+					"secondSingular": "kedėjai",
+					"thirdSingular": "kedėjo",
+					"firstPlural": "kedėjome, kedėjom",
+					"secondPlural": "kedėjote, kedėjot",
+					"thirdPlural": "kedėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kedėdavau",
+					"secondSingular": "kedėdavai",
+					"thirdSingular": "kedėdavo",
+					"firstPlural": "kedėdavome, kedėdavom",
+					"secondPlural": "kedėdavote, kedėdavot",
+					"thirdPlural": "kedėdavo"
+				},
+				"future": {
+					"firstSingular": "kedėsiu",
+					"secondSingular": "kedėsi",
+					"thirdSingular": "kedės",
+					"firstPlural": "kedėsime, kedėsim",
+					"secondPlural": "kedėsite, kedėsit",
+					"thirdPlural": "kedės"
+				},
+				"conditional": {
+					"firstSingular": "kedėčiau",
+					"secondSingular": "kedėtum, kedėtumei",
+					"thirdSingular": "kedėtų",
+					"firstPlural": "kedėtumėme, kedėtumėm, kedėtume",
+					"secondPlural": "kedėtumėte, kedėtumėt",
+					"thirdPlural": "kedėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kedėk, kedėki",
+					"secondPlural": "kedėkite, kedėkit",
+					"firstPlural": "kedėkime, kedėkim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kim̃šti",
 	"plain": "kimšti",
+	"stressedForms": [
+		"kim̃šti"
+	],
+	"plainForms": [
+		"kimšti",
+		"kemšu",
+		"kimšau",
+		"kimšdavau",
+		"kimšiu",
+		"kimščiau",
+		"kemši",
+		"kimšai",
+		"kimšdavai",
+		"kimši",
+		"kimštum",
+		"kimštumei",
+		"kemša",
+		"kimšo",
+		"kimšdavo",
+		"kimš",
+		"kimštų",
+		"kemšame",
+		"kemšam",
+		"kimšome",
+		"kimšom",
+		"kimšdavome",
+		"kimšdavom",
+		"kimšime",
+		"kimšim",
+		"kimštumėme",
+		"kimštumėm",
+		"kimštume",
+		"kemšate",
+		"kemšat",
+		"kimšote",
+		"kimšot",
+		"kimšdavote",
+		"kimšdavot",
+		"kimšite",
+		"kimšit",
+		"kimštumėte",
+		"kimštumėt",
+		"kimšk",
+		"kimški",
+		"kimškime",
+		"kimškim",
+		"kimškite",
+		"kimškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kim̃šk, kim̃ški",
 					"secondPlural": "kim̃škite, kim̃škit",
 					"firstPlural": "kim̃škime, kim̃škim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kemšu",
+					"secondSingular": "kemši",
+					"thirdSingular": "kemša",
+					"firstPlural": "kemšame, kemšam",
+					"secondPlural": "kemšate, kemšat",
+					"thirdPlural": "kemša"
+				},
+				"past": {
+					"firstSingular": "kimšau",
+					"secondSingular": "kimšai",
+					"thirdSingular": "kimšo",
+					"firstPlural": "kimšome, kimšom",
+					"secondPlural": "kimšote, kimšot",
+					"thirdPlural": "kimšo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kimšdavau",
+					"secondSingular": "kimšdavai",
+					"thirdSingular": "kimšdavo",
+					"firstPlural": "kimšdavome, kimšdavom",
+					"secondPlural": "kimšdavote, kimšdavot",
+					"thirdPlural": "kimšdavo"
+				},
+				"future": {
+					"firstSingular": "kimšiu",
+					"secondSingular": "kimši",
+					"thirdSingular": "kimš",
+					"firstPlural": "kimšime, kimšim",
+					"secondPlural": "kimšite, kimšit",
+					"thirdPlural": "kimš"
+				},
+				"conditional": {
+					"firstSingular": "kimščiau",
+					"secondSingular": "kimštum, kimštumei",
+					"thirdSingular": "kimštų",
+					"firstPlural": "kimštumėme, kimštumėm, kimštume",
+					"secondPlural": "kimštumėte, kimštumėt",
+					"thirdPlural": "kimštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kimšk, kimški",
+					"secondPlural": "kimškite, kimškit",
+					"firstPlural": "kimškime, kimškim"
 				}
 			}
 		}

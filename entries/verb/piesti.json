@@ -4,6 +4,53 @@
 	"pos": "verb",
 	"baseForm": "piẽšti",
 	"plain": "piešti",
+	"stressedForms": [
+		"piẽšti"
+	],
+	"plainForms": [
+		"piešti",
+		"piešiu",
+		"piešiau",
+		"piešdavau",
+		"pieščiau",
+		"pieši",
+		"piešei",
+		"piešdavai",
+		"pieštum",
+		"pieštumei",
+		"piešia",
+		"piešė",
+		"piešdavo",
+		"pieš",
+		"pieštų",
+		"piešiame",
+		"piešiam",
+		"piešėme",
+		"piešėm",
+		"piešdavome",
+		"piešdavom",
+		"piešime",
+		"piešim",
+		"pieštumėme",
+		"pieštumėm",
+		"pieštume",
+		"piešiate",
+		"piešiat",
+		"piešėte",
+		"piešėt",
+		"piešdavote",
+		"piešdavot",
+		"piešite",
+		"piešit",
+		"pieštumėte",
+		"pieštumėt",
+		"piešk",
+		"pieški",
+		"pieškime",
+		"pieškim",
+		"pieškite",
+		"pieškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +130,88 @@
 					"secondSingular": "piẽšk, piẽški",
 					"secondPlural": "piẽškite, piẽškit",
 					"firstPlural": "piẽškime, piẽškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "piešiu",
+					"secondSingular": "pieši",
+					"thirdSingular": "piešia",
+					"firstPlural": "piešiame, piešiam",
+					"secondPlural": "piešiate, piešiat",
+					"thirdPlural": "piešia"
+				},
+				"past": {
+					"firstSingular": "piešiau",
+					"secondSingular": "piešei",
+					"thirdSingular": "piešė",
+					"firstPlural": "piešėme, piešėm",
+					"secondPlural": "piešėte, piešėt",
+					"thirdPlural": "piešė"
+				},
+				"pastFrequent": {
+					"firstSingular": "piešdavau",
+					"secondSingular": "piešdavai",
+					"thirdSingular": "piešdavo",
+					"firstPlural": "piešdavome, piešdavom",
+					"secondPlural": "piešdavote, piešdavot",
+					"thirdPlural": "piešdavo"
+				},
+				"future": {
+					"firstSingular": "piešiu",
+					"secondSingular": "pieši",
+					"thirdSingular": "pieš",
+					"firstPlural": "piešime, piešim",
+					"secondPlural": "piešite, piešit",
+					"thirdPlural": "pieš"
+				},
+				"conditional": {
+					"firstSingular": "pieščiau",
+					"secondSingular": "pieštum, pieštumei",
+					"thirdSingular": "pieštų",
+					"firstPlural": "pieštumėme, pieštumėm, pieštume",
+					"secondPlural": "pieštumėte, pieštumėt",
+					"thirdPlural": "pieštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "piešk, pieški",
+					"secondPlural": "pieškite, pieškit",
+					"firstPlural": "pieškime, pieškim"
 				}
 			}
 		}

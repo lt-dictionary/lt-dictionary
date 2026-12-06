@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tàpti",
 	"plain": "tapti",
+	"stressedForms": [
+		"tàpti"
+	],
+	"plainForms": [
+		"tapti",
+		"tampu",
+		"tapau",
+		"tapdavau",
+		"tapsiu",
+		"tapčiau",
+		"tampi",
+		"tapai",
+		"tapdavai",
+		"tapsi",
+		"taptum",
+		"taptumei",
+		"tampa",
+		"tapo",
+		"tapdavo",
+		"taps",
+		"taptų",
+		"tampame",
+		"tampam",
+		"tapome",
+		"tapom",
+		"tapdavome",
+		"tapdavom",
+		"tapsime",
+		"tapsim",
+		"taptumėme",
+		"taptumėm",
+		"taptume",
+		"tampate",
+		"tampat",
+		"tapote",
+		"tapot",
+		"tapdavote",
+		"tapdavot",
+		"tapsite",
+		"tapsit",
+		"taptumėte",
+		"taptumėt",
+		"tapk",
+		"tapki",
+		"tapkime",
+		"tapkim",
+		"tapkite",
+		"tapkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tàpk, tàpki",
 					"secondPlural": "tàpkite, tàpkit",
 					"firstPlural": "tàpkime, tàpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tampu",
+					"secondSingular": "tampi",
+					"thirdSingular": "tampa",
+					"firstPlural": "tampame, tampam",
+					"secondPlural": "tampate, tampat",
+					"thirdPlural": "tampa"
+				},
+				"past": {
+					"firstSingular": "tapau",
+					"secondSingular": "tapai",
+					"thirdSingular": "tapo",
+					"firstPlural": "tapome, tapom",
+					"secondPlural": "tapote, tapot",
+					"thirdPlural": "tapo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tapdavau",
+					"secondSingular": "tapdavai",
+					"thirdSingular": "tapdavo",
+					"firstPlural": "tapdavome, tapdavom",
+					"secondPlural": "tapdavote, tapdavot",
+					"thirdPlural": "tapdavo"
+				},
+				"future": {
+					"firstSingular": "tapsiu",
+					"secondSingular": "tapsi",
+					"thirdSingular": "taps",
+					"firstPlural": "tapsime, tapsim",
+					"secondPlural": "tapsite, tapsit",
+					"thirdPlural": "taps"
+				},
+				"conditional": {
+					"firstSingular": "tapčiau",
+					"secondSingular": "taptum, taptumei",
+					"thirdSingular": "taptų",
+					"firstPlural": "taptumėme, taptumėm, taptume",
+					"secondPlural": "taptumėte, taptumėt",
+					"thirdPlural": "taptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tapk, tapki",
+					"secondPlural": "tapkite, tapkit",
+					"firstPlural": "tapkime, tapkim"
 				}
 			}
 		}

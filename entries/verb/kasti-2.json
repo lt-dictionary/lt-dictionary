@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ką́sti",
 	"plain": "kąsti",
+	"stressedForms": [
+		"ką́sti"
+	],
+	"plainForms": [
+		"kąsti",
+		"kandu",
+		"kandau",
+		"kąsdavau",
+		"kąsiu",
+		"kąsčiau",
+		"kandi",
+		"kandai",
+		"kąsdavai",
+		"kąsi",
+		"kąstum",
+		"kąstumei",
+		"kanda",
+		"kando",
+		"kąsdavo",
+		"kąs",
+		"kąstų",
+		"kandame",
+		"kandam",
+		"kandome",
+		"kandom",
+		"kąsdavome",
+		"kąsdavom",
+		"kąsime",
+		"kąsim",
+		"kąstumėme",
+		"kąstumėm",
+		"kąstume",
+		"kandate",
+		"kandat",
+		"kandote",
+		"kandot",
+		"kąsdavote",
+		"kąsdavot",
+		"kąsite",
+		"kąsit",
+		"kąstumėte",
+		"kąstumėt",
+		"kąsk",
+		"kąski",
+		"kąskime",
+		"kąskim",
+		"kąskite",
+		"kąskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ką́sk, ką́ski",
 					"secondPlural": "ką́skite, ką́skit",
 					"firstPlural": "ką́skime, ką́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kandu",
+					"secondSingular": "kandi",
+					"thirdSingular": "kanda",
+					"firstPlural": "kandame, kandam",
+					"secondPlural": "kandate, kandat",
+					"thirdPlural": "kanda"
+				},
+				"past": {
+					"firstSingular": "kandau",
+					"secondSingular": "kandai",
+					"thirdSingular": "kando",
+					"firstPlural": "kandome, kandom",
+					"secondPlural": "kandote, kandot",
+					"thirdPlural": "kando"
+				},
+				"pastFrequent": {
+					"firstSingular": "kąsdavau",
+					"secondSingular": "kąsdavai",
+					"thirdSingular": "kąsdavo",
+					"firstPlural": "kąsdavome, kąsdavom",
+					"secondPlural": "kąsdavote, kąsdavot",
+					"thirdPlural": "kąsdavo"
+				},
+				"future": {
+					"firstSingular": "kąsiu",
+					"secondSingular": "kąsi",
+					"thirdSingular": "kąs",
+					"firstPlural": "kąsime, kąsim",
+					"secondPlural": "kąsite, kąsit",
+					"thirdPlural": "kąs"
+				},
+				"conditional": {
+					"firstSingular": "kąsčiau",
+					"secondSingular": "kąstum, kąstumei",
+					"thirdSingular": "kąstų",
+					"firstPlural": "kąstumėme, kąstumėm, kąstume",
+					"secondPlural": "kąstumėte, kąstumėt",
+					"thirdPlural": "kąstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kąsk, kąski",
+					"secondPlural": "kąskite, kąskit",
+					"firstPlural": "kąskime, kąskim"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "daugumà",
 	"plain": "dauguma",
+	"stressedForms": [
+		"daugumà"
+	],
+	"plainForms": [
+		"dauguma",
+		"daugumos",
+		"daugumų",
+		"daugumai",
+		"daugumoms",
+		"daugumą",
+		"daugumas",
+		"daugumomis",
+		"daugumoje",
+		"daugumose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "daugumomìs",
 					"locative": "daugumosè",
 					"vocative": "daũgumos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dauguma",
+					"genitive": "daugumos",
+					"dative": "daugumai",
+					"accusative": "daugumą",
+					"instrumental": "dauguma",
+					"locative": "daugumoje",
+					"vocative": "dauguma"
+				},
+				"plural": {
+					"nominative": "daugumos",
+					"genitive": "daugumų",
+					"dative": "daugumoms",
+					"accusative": "daugumas",
+					"instrumental": "daugumomis",
+					"locative": "daugumose",
+					"vocative": "daugumos"
 				}
 			}
 		}

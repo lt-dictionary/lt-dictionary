@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "tiesùs",
 	"plain": "tiesus",
+	"stressedForms": [
+		"tiesùs"
+	],
+	"plainForms": [
+		"tiesus",
+		"tiesūs",
+		"tiesi",
+		"tiesios",
+		"tiesaus",
+		"tiesių",
+		"tiesiam",
+		"tiesiems",
+		"tiesiai",
+		"tiesioms",
+		"tiesų",
+		"tiesius",
+		"tiesią",
+		"tiesias",
+		"tiesiu",
+		"tiesiais",
+		"tiesia",
+		"tiesiomis",
+		"tiesiame",
+		"tiesiuose",
+		"tiesioje",
+		"tiesiose",
+		"tiesusis",
+		"tiesieji",
+		"tiesioji",
+		"tiesiosios",
+		"tiesiojo",
+		"tiesiųjų",
+		"tiesiajam",
+		"tiesiesiems",
+		"tiesiajai",
+		"tiesiosioms",
+		"tiesųjį",
+		"tiesiuosius",
+		"tiesiąją",
+		"tiesiąsias",
+		"tiesiuoju",
+		"tiesiaisiais",
+		"tiesiąja",
+		"tiesiosiomis",
+		"tiesiajame",
+		"tiesiuosiuose",
+		"tiesiojoje",
+		"tiesiosiose",
+		"tiesesnis",
+		"tiesesni",
+		"tiesesnė",
+		"tiesesnės",
+		"tiesesnio",
+		"tiesesnių",
+		"tiesesniam",
+		"tiesesniems",
+		"tiesesnei",
+		"tiesesnėms",
+		"tiesesnį",
+		"tiesesnius",
+		"tiesesnę",
+		"tiesesnes",
+		"tiesesniu",
+		"tiesesniais",
+		"tiesesne",
+		"tiesesnėmis",
+		"tiesesniame",
+		"tiesesniuose",
+		"tiesesnėje",
+		"tiesesnėse",
+		"tiesiausias",
+		"tiesiausi",
+		"tiesiausia",
+		"tiesiausios",
+		"tiesiausio",
+		"tiesiausių",
+		"tiesiausiam",
+		"tiesiausiems",
+		"tiesiausiai",
+		"tiesiausioms",
+		"tiesiausią",
+		"tiesiausius",
+		"tiesiausiu",
+		"tiesiausiais",
+		"tiesiausiomis",
+		"tiesiausiame",
+		"tiesiausiuose",
+		"tiesiausioje",
+		"tiesiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "tiesiáusiomis",
 					"locative": "tiesiáusiose",
 					"vocative": "tiesiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tiesus",
+					"genitive": "tiesaus",
+					"dative": "tiesiam",
+					"accusative": "tiesų",
+					"instrumental": "tiesiu",
+					"locative": "tiesiame",
+					"vocative": "tiesus"
+				},
+				"masculine.plural": {
+					"nominative": "tiesūs",
+					"genitive": "tiesių",
+					"dative": "tiesiems",
+					"accusative": "tiesius",
+					"instrumental": "tiesiais",
+					"locative": "tiesiuose",
+					"vocative": "tiesūs"
+				},
+				"feminine.singular": {
+					"nominative": "tiesi",
+					"genitive": "tiesios",
+					"dative": "tiesiai",
+					"accusative": "tiesią",
+					"instrumental": "tiesia",
+					"locative": "tiesioje",
+					"vocative": "tiesi"
+				},
+				"feminine.plural": {
+					"nominative": "tiesios",
+					"genitive": "tiesių",
+					"dative": "tiesioms",
+					"accusative": "tiesias",
+					"instrumental": "tiesiomis",
+					"locative": "tiesiose",
+					"vocative": "tiesios"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tiesusis",
+					"genitive": "tiesiojo",
+					"dative": "tiesiajam",
+					"accusative": "tiesųjį",
+					"instrumental": "tiesiuoju",
+					"locative": "tiesiajame",
+					"vocative": "tiesusis"
+				},
+				"masculine.plural": {
+					"nominative": "tiesieji",
+					"genitive": "tiesiųjų",
+					"dative": "tiesiesiems",
+					"accusative": "tiesiuosius",
+					"instrumental": "tiesiaisiais",
+					"locative": "tiesiuosiuose",
+					"vocative": "tiesieji"
+				},
+				"feminine.singular": {
+					"nominative": "tiesioji",
+					"genitive": "tiesiosios",
+					"dative": "tiesiajai",
+					"accusative": "tiesiąją",
+					"instrumental": "tiesiąja",
+					"locative": "tiesiojoje",
+					"vocative": "tiesioji"
+				},
+				"feminine.plural": {
+					"nominative": "tiesiosios",
+					"genitive": "tiesiųjų",
+					"dative": "tiesiosioms",
+					"accusative": "tiesiąsias",
+					"instrumental": "tiesiosiomis",
+					"locative": "tiesiosiose",
+					"vocative": "tiesiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tiesesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tiesesnis",
+					"genitive": "tiesesnio",
+					"dative": "tiesesniam",
+					"accusative": "tiesesnį",
+					"instrumental": "tiesesniu",
+					"locative": "tiesesniame",
+					"vocative": "tiesesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tiesesni",
+					"genitive": "tiesesnių",
+					"dative": "tiesesniems",
+					"accusative": "tiesesnius",
+					"instrumental": "tiesesniais",
+					"locative": "tiesesniuose",
+					"vocative": "tiesesni"
+				},
+				"feminine.singular": {
+					"nominative": "tiesesnė",
+					"genitive": "tiesesnės",
+					"dative": "tiesesnei",
+					"accusative": "tiesesnę",
+					"instrumental": "tiesesne",
+					"locative": "tiesesnėje",
+					"vocative": "tiesesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tiesesnės",
+					"genitive": "tiesesnių",
+					"dative": "tiesesnėms",
+					"accusative": "tiesesnes",
+					"instrumental": "tiesesnėmis",
+					"locative": "tiesesnėse",
+					"vocative": "tiesesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "tiesiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tiesiausias",
+					"genitive": "tiesiausio",
+					"dative": "tiesiausiam",
+					"accusative": "tiesiausią",
+					"instrumental": "tiesiausiu",
+					"locative": "tiesiausiame",
+					"vocative": "tiesiausias"
+				},
+				"masculine.plural": {
+					"nominative": "tiesiausi",
+					"genitive": "tiesiausių",
+					"dative": "tiesiausiems",
+					"accusative": "tiesiausius",
+					"instrumental": "tiesiausiais",
+					"locative": "tiesiausiuose",
+					"vocative": "tiesiausi"
+				},
+				"feminine.singular": {
+					"nominative": "tiesiausia",
+					"genitive": "tiesiausios",
+					"dative": "tiesiausiai",
+					"accusative": "tiesiausią",
+					"instrumental": "tiesiausia",
+					"locative": "tiesiausioje",
+					"vocative": "tiesiausia"
+				},
+				"feminine.plural": {
+					"nominative": "tiesiausios",
+					"genitive": "tiesiausių",
+					"dative": "tiesiausioms",
+					"accusative": "tiesiausias",
+					"instrumental": "tiesiausiomis",
+					"locative": "tiesiausiose",
+					"vocative": "tiesiausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "draudìmas",
 	"plain": "draudimas",
+	"stressedForms": [
+		"draudìmas"
+	],
+	"plainForms": [
+		"draudimas",
+		"draudimai",
+		"draudimo",
+		"draudimų",
+		"draudimui",
+		"draudimams",
+		"draudimą",
+		"draudimus",
+		"draudimu",
+		"draudimais",
+		"draudime",
+		"draudimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "draudìmais",
 					"locative": "draudìmuose",
 					"vocative": "draudìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "draudimas",
+					"genitive": "draudimo",
+					"dative": "draudimui",
+					"accusative": "draudimą",
+					"instrumental": "draudimu",
+					"locative": "draudime",
+					"vocative": "draudime"
+				},
+				"plural": {
+					"nominative": "draudimai",
+					"genitive": "draudimų",
+					"dative": "draudimams",
+					"accusative": "draudimus",
+					"instrumental": "draudimais",
+					"locative": "draudimuose",
+					"vocative": "draudimai"
 				}
 			}
 		}

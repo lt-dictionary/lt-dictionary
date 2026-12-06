@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "molekùlė",
 	"plain": "molekulė",
+	"stressedForms": [
+		"molekùlė"
+	],
+	"plainForms": [
+		"molekulė",
+		"molekulės",
+		"molekulių",
+		"molekulei",
+		"molekulėms",
+		"molekulę",
+		"molekules",
+		"molekule",
+		"molekulėmis",
+		"molekulėje",
+		"molekulėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "molekùlėmis",
 					"locative": "molekùlėse",
 					"vocative": "molekùlės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "molekulė",
+					"genitive": "molekulės",
+					"dative": "molekulei",
+					"accusative": "molekulę",
+					"instrumental": "molekule",
+					"locative": "molekulėje",
+					"vocative": "molekule"
+				},
+				"plural": {
+					"nominative": "molekulės",
+					"genitive": "molekulių",
+					"dative": "molekulėms",
+					"accusative": "molekules",
+					"instrumental": "molekulėmis",
+					"locative": "molekulėse",
+					"vocative": "molekulės"
 				}
 			}
 		}

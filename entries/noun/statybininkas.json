@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "statýbininkas",
 	"plain": "statybininkas",
+	"stressedForms": [
+		"statýbininkas"
+	],
+	"plainForms": [
+		"statybininkas",
+		"statybininkai",
+		"statybininko",
+		"statybininkų",
+		"statybininkui",
+		"statybininkams",
+		"statybininką",
+		"statybininkus",
+		"statybininku",
+		"statybininkais",
+		"statybininke",
+		"statybininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "statýbininkais",
 					"locative": "statýbininkuose",
 					"vocative": "statýbininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "statybininkas",
+					"genitive": "statybininko",
+					"dative": "statybininkui",
+					"accusative": "statybininką",
+					"instrumental": "statybininku",
+					"locative": "statybininke",
+					"vocative": "statybininke"
+				},
+				"plural": {
+					"nominative": "statybininkai",
+					"genitive": "statybininkų",
+					"dative": "statybininkams",
+					"accusative": "statybininkus",
+					"instrumental": "statybininkais",
+					"locative": "statybininkuose",
+					"vocative": "statybininkai"
 				}
 			}
 		}

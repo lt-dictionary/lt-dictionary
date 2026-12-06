@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "miglà",
 	"plain": "migla",
+	"stressedForms": [
+		"miglà"
+	],
+	"plainForms": [
+		"migla",
+		"miglos",
+		"miglų",
+		"miglai",
+		"migloms",
+		"miglą",
+		"miglas",
+		"miglomis",
+		"migloje",
+		"miglose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "miglomìs",
 					"locative": "miglosè",
 					"vocative": "mìglos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "migla",
+					"genitive": "miglos",
+					"dative": "miglai",
+					"accusative": "miglą",
+					"instrumental": "migla",
+					"locative": "migloje",
+					"vocative": "migla"
+				},
+				"plural": {
+					"nominative": "miglos",
+					"genitive": "miglų",
+					"dative": "migloms",
+					"accusative": "miglas",
+					"instrumental": "miglomis",
+					"locative": "miglose",
+					"vocative": "miglos"
 				}
 			}
 		}

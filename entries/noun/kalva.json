@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kalvà",
 	"plain": "kalva",
+	"stressedForms": [
+		"kalvà"
+	],
+	"plainForms": [
+		"kalva",
+		"kalvos",
+		"kalvų",
+		"kalvai",
+		"kalvoms",
+		"kalvą",
+		"kalvas",
+		"kalvomis",
+		"kalvoje",
+		"kalvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kalvomìs",
 					"locative": "kalvosè",
 					"vocative": "kal̃vos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalva",
+					"genitive": "kalvos",
+					"dative": "kalvai",
+					"accusative": "kalvą",
+					"instrumental": "kalva",
+					"locative": "kalvoje",
+					"vocative": "kalva"
+				},
+				"plural": {
+					"nominative": "kalvos",
+					"genitive": "kalvų",
+					"dative": "kalvoms",
+					"accusative": "kalvas",
+					"instrumental": "kalvomis",
+					"locative": "kalvose",
+					"vocative": "kalvos"
 				}
 			}
 		}

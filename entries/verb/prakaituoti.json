@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prakaitúoti",
 	"plain": "prakaituoti",
+	"stressedForms": [
+		"prakaitúoti"
+	],
+	"plainForms": [
+		"prakaituoti",
+		"prakaituoju",
+		"prakaitavau",
+		"prakaituodavau",
+		"prakaituosiu",
+		"prakaituočiau",
+		"prakaituoji",
+		"prakaitavai",
+		"prakaituodavai",
+		"prakaituosi",
+		"prakaituotum",
+		"prakaituotumei",
+		"prakaituoja",
+		"prakaitavo",
+		"prakaituodavo",
+		"prakaituos",
+		"prakaituotų",
+		"prakaituojame",
+		"prakaituojam",
+		"prakaitavome",
+		"prakaitavom",
+		"prakaituodavome",
+		"prakaituodavom",
+		"prakaituosime",
+		"prakaituosim",
+		"prakaituotumėme",
+		"prakaituotumėm",
+		"prakaituotume",
+		"prakaituojate",
+		"prakaituojat",
+		"prakaitavote",
+		"prakaitavot",
+		"prakaituodavote",
+		"prakaituodavot",
+		"prakaituosite",
+		"prakaituosit",
+		"prakaituotumėte",
+		"prakaituotumėt",
+		"prakaituok",
+		"prakaituoki",
+		"prakaituokime",
+		"prakaituokim",
+		"prakaituokite",
+		"prakaituokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prakaitúok, prakaitúoki",
 					"secondPlural": "prakaitúokite, prakaitúokit",
 					"firstPlural": "prakaitúokime, prakaitúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prakaituoju",
+					"secondSingular": "prakaituoji",
+					"thirdSingular": "prakaituoja",
+					"firstPlural": "prakaituojame, prakaituojam",
+					"secondPlural": "prakaituojate, prakaituojat",
+					"thirdPlural": "prakaituoja"
+				},
+				"past": {
+					"firstSingular": "prakaitavau",
+					"secondSingular": "prakaitavai",
+					"thirdSingular": "prakaitavo",
+					"firstPlural": "prakaitavome, prakaitavom",
+					"secondPlural": "prakaitavote, prakaitavot",
+					"thirdPlural": "prakaitavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prakaituodavau",
+					"secondSingular": "prakaituodavai",
+					"thirdSingular": "prakaituodavo",
+					"firstPlural": "prakaituodavome, prakaituodavom",
+					"secondPlural": "prakaituodavote, prakaituodavot",
+					"thirdPlural": "prakaituodavo"
+				},
+				"future": {
+					"firstSingular": "prakaituosiu",
+					"secondSingular": "prakaituosi",
+					"thirdSingular": "prakaituos",
+					"firstPlural": "prakaituosime, prakaituosim",
+					"secondPlural": "prakaituosite, prakaituosit",
+					"thirdPlural": "prakaituos"
+				},
+				"conditional": {
+					"firstSingular": "prakaituočiau",
+					"secondSingular": "prakaituotum, prakaituotumei",
+					"thirdSingular": "prakaituotų",
+					"firstPlural": "prakaituotumėme, prakaituotumėm, prakaituotume",
+					"secondPlural": "prakaituotumėte, prakaituotumėt",
+					"thirdPlural": "prakaituotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prakaituok, prakaituoki",
+					"secondPlural": "prakaituokite, prakaituokit",
+					"firstPlural": "prakaituokime, prakaituokim"
 				}
 			}
 		}

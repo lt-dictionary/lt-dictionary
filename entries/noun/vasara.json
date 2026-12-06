@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "vãsara",
 	"plain": "vasara",
+	"stressedForms": [
+		"vãsara"
+	],
+	"plainForms": [
+		"vasara",
+		"vasaros",
+		"vasarų",
+		"vasarai",
+		"vasaroms",
+		"vasarą",
+		"vasaras",
+		"vasaromis",
+		"vasaroje",
+		"vasarose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "vãsaromis",
 					"locative": "vãsarose",
 					"vocative": "vãsaros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vasara",
+					"genitive": "vasaros",
+					"dative": "vasarai",
+					"accusative": "vasarą",
+					"instrumental": "vasara",
+					"locative": "vasaroje",
+					"vocative": "vasara"
+				},
+				"plural": {
+					"nominative": "vasaros",
+					"genitive": "vasarų",
+					"dative": "vasaroms",
+					"accusative": "vasaras",
+					"instrumental": "vasaromis",
+					"locative": "vasarose",
+					"vocative": "vasaros"
 				}
 			}
 		}

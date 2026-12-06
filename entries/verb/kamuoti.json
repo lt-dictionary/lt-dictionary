@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kamúoti",
 	"plain": "kamuoti",
+	"stressedForms": [
+		"kamúoti"
+	],
+	"plainForms": [
+		"kamuoti",
+		"kamuoju",
+		"kamavau",
+		"kamuodavau",
+		"kamuosiu",
+		"kamuočiau",
+		"kamuoji",
+		"kamavai",
+		"kamuodavai",
+		"kamuosi",
+		"kamuotum",
+		"kamuotumei",
+		"kamuoja",
+		"kamavo",
+		"kamuodavo",
+		"kamuos",
+		"kamuotų",
+		"kamuojame",
+		"kamuojam",
+		"kamavome",
+		"kamavom",
+		"kamuodavome",
+		"kamuodavom",
+		"kamuosime",
+		"kamuosim",
+		"kamuotumėme",
+		"kamuotumėm",
+		"kamuotume",
+		"kamuojate",
+		"kamuojat",
+		"kamavote",
+		"kamavot",
+		"kamuodavote",
+		"kamuodavot",
+		"kamuosite",
+		"kamuosit",
+		"kamuotumėte",
+		"kamuotumėt",
+		"kamuok",
+		"kamuoki",
+		"kamuokime",
+		"kamuokim",
+		"kamuokite",
+		"kamuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kamúok, kamúoki",
 					"secondPlural": "kamúokite, kamúokit",
 					"firstPlural": "kamúokime, kamúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kamuoju",
+					"secondSingular": "kamuoji",
+					"thirdSingular": "kamuoja",
+					"firstPlural": "kamuojame, kamuojam",
+					"secondPlural": "kamuojate, kamuojat",
+					"thirdPlural": "kamuoja"
+				},
+				"past": {
+					"firstSingular": "kamavau",
+					"secondSingular": "kamavai",
+					"thirdSingular": "kamavo",
+					"firstPlural": "kamavome, kamavom",
+					"secondPlural": "kamavote, kamavot",
+					"thirdPlural": "kamavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kamuodavau",
+					"secondSingular": "kamuodavai",
+					"thirdSingular": "kamuodavo",
+					"firstPlural": "kamuodavome, kamuodavom",
+					"secondPlural": "kamuodavote, kamuodavot",
+					"thirdPlural": "kamuodavo"
+				},
+				"future": {
+					"firstSingular": "kamuosiu",
+					"secondSingular": "kamuosi",
+					"thirdSingular": "kamuos",
+					"firstPlural": "kamuosime, kamuosim",
+					"secondPlural": "kamuosite, kamuosit",
+					"thirdPlural": "kamuos"
+				},
+				"conditional": {
+					"firstSingular": "kamuočiau",
+					"secondSingular": "kamuotum, kamuotumei",
+					"thirdSingular": "kamuotų",
+					"firstPlural": "kamuotumėme, kamuotumėm, kamuotume",
+					"secondPlural": "kamuotumėte, kamuotumėt",
+					"thirdPlural": "kamuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kamuok, kamuoki",
+					"secondPlural": "kamuokite, kamuokit",
+					"firstPlural": "kamuokime, kamuokim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãmatas",
 	"plain": "amatas",
+	"stressedForms": [
+		"ãmatas"
+	],
+	"plainForms": [
+		"amatas",
+		"amatai",
+		"amato",
+		"amatų",
+		"amatui",
+		"amatams",
+		"amatą",
+		"amatus",
+		"amatu",
+		"amatais",
+		"amate",
+		"amatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "amataĩs",
 					"locative": "amatuosè",
 					"vocative": "amataĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "amatas",
+					"genitive": "amato",
+					"dative": "amatui",
+					"accusative": "amatą",
+					"instrumental": "amatu",
+					"locative": "amate",
+					"vocative": "amate"
+				},
+				"plural": {
+					"nominative": "amatai",
+					"genitive": "amatų",
+					"dative": "amatams",
+					"accusative": "amatus",
+					"instrumental": "amatais",
+					"locative": "amatuose",
+					"vocative": "amatai"
 				}
 			}
 		}

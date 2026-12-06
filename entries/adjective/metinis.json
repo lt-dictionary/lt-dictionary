@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "mẽtinis",
 	"plain": "metinis",
+	"stressedForms": [
+		"mẽtinis"
+	],
+	"plainForms": [
+		"metinis",
+		"metiniai",
+		"metinė",
+		"metinės",
+		"metinio",
+		"metinių",
+		"metiniam",
+		"metiniams",
+		"metinei",
+		"metinėms",
+		"metinį",
+		"metinius",
+		"metinę",
+		"metines",
+		"metiniu",
+		"metiniais",
+		"metine",
+		"metinėmis",
+		"metiniame",
+		"metiniuose",
+		"metinėje",
+		"metinėse",
+		"metinysis",
+		"metinieji",
+		"metinioji",
+		"metiniosios",
+		"metiniojo",
+		"metiniųjų",
+		"metiniajam",
+		"metiniesiems",
+		"metiniajai",
+		"metiniosioms",
+		"metinįjį",
+		"metiniuosius",
+		"metiniąją",
+		"metiniąsias",
+		"metiniuoju",
+		"metiniaisiais",
+		"metiniąja",
+		"metiniosiomis",
+		"metiniajame",
+		"metiniuosiuose",
+		"metiniojoje",
+		"metiniosiose",
+		"metinesnis",
+		"metinesni",
+		"metinesnė",
+		"metinesnės",
+		"metinesnio",
+		"metinesnių",
+		"metinesniam",
+		"metinesniems",
+		"metinesnei",
+		"metinesnėms",
+		"metinesnį",
+		"metinesnius",
+		"metinesnę",
+		"metinesnes",
+		"metinesniu",
+		"metinesniais",
+		"metinesne",
+		"metinesnėmis",
+		"metinesniame",
+		"metinesniuose",
+		"metinesnėje",
+		"metinesnėse",
+		"metiniausias",
+		"metiniausi",
+		"metiniausia",
+		"metiniausios",
+		"metiniausio",
+		"metiniausių",
+		"metiniausiam",
+		"metiniausiems",
+		"metiniausiai",
+		"metiniausioms",
+		"metiniausią",
+		"metiniausius",
+		"metiniausiu",
+		"metiniausiais",
+		"metiniausiomis",
+		"metiniausiame",
+		"metiniausiuose",
+		"metiniausioje",
+		"metiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "metiniáusiomis",
 					"locative": "metiniáusiose",
 					"vocative": "metiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "metinis",
+					"genitive": "metinio",
+					"dative": "metiniam",
+					"accusative": "metinį",
+					"instrumental": "metiniu",
+					"locative": "metiniame",
+					"vocative": "metinis"
+				},
+				"masculine.plural": {
+					"nominative": "metiniai",
+					"genitive": "metinių",
+					"dative": "metiniams",
+					"accusative": "metinius",
+					"instrumental": "metiniais",
+					"locative": "metiniuose",
+					"vocative": "metiniai"
+				},
+				"feminine.singular": {
+					"nominative": "metinė",
+					"genitive": "metinės",
+					"dative": "metinei",
+					"accusative": "metinę",
+					"instrumental": "metine",
+					"locative": "metinėje",
+					"vocative": "metinė"
+				},
+				"feminine.plural": {
+					"nominative": "metinės",
+					"genitive": "metinių",
+					"dative": "metinėms",
+					"accusative": "metines",
+					"instrumental": "metinėmis",
+					"locative": "metinėse",
+					"vocative": "metinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "metinysis",
+					"genitive": "metiniojo",
+					"dative": "metiniajam",
+					"accusative": "metinįjį",
+					"instrumental": "metiniuoju",
+					"locative": "metiniajame",
+					"vocative": "metinysis"
+				},
+				"masculine.plural": {
+					"nominative": "metinieji",
+					"genitive": "metiniųjų",
+					"dative": "metiniesiems",
+					"accusative": "metiniuosius",
+					"instrumental": "metiniaisiais",
+					"locative": "metiniuosiuose",
+					"vocative": "metinieji"
+				},
+				"feminine.singular": {
+					"nominative": "metinioji",
+					"genitive": "metiniosios",
+					"dative": "metiniajai",
+					"accusative": "metiniąją",
+					"instrumental": "metiniąja",
+					"locative": "metiniojoje",
+					"vocative": "metinioji"
+				},
+				"feminine.plural": {
+					"nominative": "metiniosios",
+					"genitive": "metiniųjų",
+					"dative": "metiniosioms",
+					"accusative": "metiniąsias",
+					"instrumental": "metiniosiomis",
+					"locative": "metiniosiose",
+					"vocative": "metiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "metinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "metinesnis",
+					"genitive": "metinesnio",
+					"dative": "metinesniam",
+					"accusative": "metinesnį",
+					"instrumental": "metinesniu",
+					"locative": "metinesniame",
+					"vocative": "metinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "metinesni",
+					"genitive": "metinesnių",
+					"dative": "metinesniems",
+					"accusative": "metinesnius",
+					"instrumental": "metinesniais",
+					"locative": "metinesniuose",
+					"vocative": "metinesni"
+				},
+				"feminine.singular": {
+					"nominative": "metinesnė",
+					"genitive": "metinesnės",
+					"dative": "metinesnei",
+					"accusative": "metinesnę",
+					"instrumental": "metinesne",
+					"locative": "metinesnėje",
+					"vocative": "metinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "metinesnės",
+					"genitive": "metinesnių",
+					"dative": "metinesnėms",
+					"accusative": "metinesnes",
+					"instrumental": "metinesnėmis",
+					"locative": "metinesnėse",
+					"vocative": "metinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "metiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "metiniausias",
+					"genitive": "metiniausio",
+					"dative": "metiniausiam",
+					"accusative": "metiniausią",
+					"instrumental": "metiniausiu",
+					"locative": "metiniausiame",
+					"vocative": "metiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "metiniausi",
+					"genitive": "metiniausių",
+					"dative": "metiniausiems",
+					"accusative": "metiniausius",
+					"instrumental": "metiniausiais",
+					"locative": "metiniausiuose",
+					"vocative": "metiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "metiniausia",
+					"genitive": "metiniausios",
+					"dative": "metiniausiai",
+					"accusative": "metiniausią",
+					"instrumental": "metiniausia",
+					"locative": "metiniausioje",
+					"vocative": "metiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "metiniausios",
+					"genitive": "metiniausių",
+					"dative": "metiniausioms",
+					"accusative": "metiniausias",
+					"instrumental": "metiniausiomis",
+					"locative": "metiniausiose",
+					"vocative": "metiniausios"
 				}
 			}
 		}

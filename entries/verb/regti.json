@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "règti",
 	"plain": "regti",
+	"stressedForms": [
+		"règti"
+	],
+	"plainForms": [
+		"regti",
+		"regiu",
+		"regiau",
+		"regdavau",
+		"regsiu",
+		"regčiau",
+		"regi",
+		"regei",
+		"regdavai",
+		"regsi",
+		"regtum",
+		"regtumei",
+		"regia",
+		"regė",
+		"regdavo",
+		"regs",
+		"regtų",
+		"regiame",
+		"regiam",
+		"regėme",
+		"regėm",
+		"regdavome",
+		"regdavom",
+		"regsime",
+		"regsim",
+		"regtumėme",
+		"regtumėm",
+		"regtume",
+		"regiate",
+		"regiat",
+		"regėte",
+		"regėt",
+		"regdavote",
+		"regdavot",
+		"regsite",
+		"regsit",
+		"regtumėte",
+		"regtumėt",
+		"rek",
+		"reki",
+		"rekime",
+		"rekim",
+		"rekite",
+		"rekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rèk, rèki",
 					"secondPlural": "rèkite, rèkit",
 					"firstPlural": "rèkime, rèkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "regiu",
+					"secondSingular": "regi",
+					"thirdSingular": "regia",
+					"firstPlural": "regiame, regiam",
+					"secondPlural": "regiate, regiat",
+					"thirdPlural": "regia"
+				},
+				"past": {
+					"firstSingular": "regiau",
+					"secondSingular": "regei",
+					"thirdSingular": "regė",
+					"firstPlural": "regėme, regėm",
+					"secondPlural": "regėte, regėt",
+					"thirdPlural": "regė"
+				},
+				"pastFrequent": {
+					"firstSingular": "regdavau",
+					"secondSingular": "regdavai",
+					"thirdSingular": "regdavo",
+					"firstPlural": "regdavome, regdavom",
+					"secondPlural": "regdavote, regdavot",
+					"thirdPlural": "regdavo"
+				},
+				"future": {
+					"firstSingular": "regsiu",
+					"secondSingular": "regsi",
+					"thirdSingular": "regs",
+					"firstPlural": "regsime, regsim",
+					"secondPlural": "regsite, regsit",
+					"thirdPlural": "regs"
+				},
+				"conditional": {
+					"firstSingular": "regčiau",
+					"secondSingular": "regtum, regtumei",
+					"thirdSingular": "regtų",
+					"firstPlural": "regtumėme, regtumėm, regtume",
+					"secondPlural": "regtumėte, regtumėt",
+					"thirdPlural": "regtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rek, reki",
+					"secondPlural": "rekite, rekit",
+					"firstPlural": "rekime, rekim"
 				}
 			}
 		}

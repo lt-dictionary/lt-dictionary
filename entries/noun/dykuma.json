@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dykumà",
 	"plain": "dykuma",
+	"stressedForms": [
+		"dykumà"
+	],
+	"plainForms": [
+		"dykuma",
+		"dykumos",
+		"dykumų",
+		"dykumai",
+		"dykumoms",
+		"dykumą",
+		"dykumas",
+		"dykumomis",
+		"dykumoje",
+		"dykumose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dykumomìs",
 					"locative": "dykumosè",
 					"vocative": "dỹkumos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dykuma",
+					"genitive": "dykumos",
+					"dative": "dykumai",
+					"accusative": "dykumą",
+					"instrumental": "dykuma",
+					"locative": "dykumoje",
+					"vocative": "dykuma"
+				},
+				"plural": {
+					"nominative": "dykumos",
+					"genitive": "dykumų",
+					"dative": "dykumoms",
+					"accusative": "dykumas",
+					"instrumental": "dykumomis",
+					"locative": "dykumose",
+					"vocative": "dykumos"
 				}
 			}
 		}

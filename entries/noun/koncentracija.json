@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "koncentrãcija",
 	"plain": "koncentracija",
+	"stressedForms": [
+		"koncentrãcija"
+	],
+	"plainForms": [
+		"koncentracija",
+		"koncentracijos",
+		"koncentracijų",
+		"koncentracijai",
+		"koncentracijoms",
+		"koncentraciją",
+		"koncentracijas",
+		"koncentracijomis",
+		"koncentracijoje",
+		"koncentracijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "koncentrãcijomis",
 					"locative": "koncentrãcijose",
 					"vocative": "koncentrãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "koncentracija",
+					"genitive": "koncentracijos",
+					"dative": "koncentracijai",
+					"accusative": "koncentraciją",
+					"instrumental": "koncentracija",
+					"locative": "koncentracijoje",
+					"vocative": "koncentracija"
+				},
+				"plural": {
+					"nominative": "koncentracijos",
+					"genitive": "koncentracijų",
+					"dative": "koncentracijoms",
+					"accusative": "koncentracijas",
+					"instrumental": "koncentracijomis",
+					"locative": "koncentracijose",
+					"vocative": "koncentracijos"
 				}
 			}
 		}

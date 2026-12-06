@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "fãksas",
 	"plain": "faksas",
+	"stressedForms": [
+		"fãksas"
+	],
+	"plainForms": [
+		"faksas",
+		"faksai",
+		"fakso",
+		"faksų",
+		"faksui",
+		"faksams",
+		"faksą",
+		"faksus",
+		"faksu",
+		"faksais",
+		"fakse",
+		"faksuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "fãksais",
 					"locative": "fãksuose",
 					"vocative": "fãksai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "faksas",
+					"genitive": "fakso",
+					"dative": "faksui",
+					"accusative": "faksą",
+					"instrumental": "faksu",
+					"locative": "fakse",
+					"vocative": "fakse"
+				},
+				"plural": {
+					"nominative": "faksai",
+					"genitive": "faksų",
+					"dative": "faksams",
+					"accusative": "faksus",
+					"instrumental": "faksais",
+					"locative": "faksuose",
+					"vocative": "faksai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nustatýti",
 	"plain": "nustatyti",
+	"stressedForms": [
+		"nustatýti"
+	],
+	"plainForms": [
+		"nustatyti",
+		"nustatau",
+		"nustačiau",
+		"nustatydavau",
+		"nustatysiu",
+		"nustatyčiau",
+		"nustatai",
+		"nustatei",
+		"nustatydavai",
+		"nustatysi",
+		"nustatytum",
+		"nustatytumei",
+		"nustato",
+		"nustatė",
+		"nustatydavo",
+		"nustatys",
+		"nustatytų",
+		"nustatome",
+		"nustatom",
+		"nustatėme",
+		"nustatėm",
+		"nustatydavome",
+		"nustatydavom",
+		"nustatysime",
+		"nustatysim",
+		"nustatytumėme",
+		"nustatytumėm",
+		"nustatytume",
+		"nustatote",
+		"nustatot",
+		"nustatėte",
+		"nustatėt",
+		"nustatydavote",
+		"nustatydavot",
+		"nustatysite",
+		"nustatysit",
+		"nustatytumėte",
+		"nustatytumėt",
+		"nustatyk",
+		"nustatyki",
+		"nustatykime",
+		"nustatykim",
+		"nustatykite",
+		"nustatykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nustatýk, nustatýki",
 					"secondPlural": "nustatýkite, nustatýkit",
 					"firstPlural": "nustatýkime, nustatýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nustatau",
+					"secondSingular": "nustatai",
+					"thirdSingular": "nustato",
+					"firstPlural": "nustatome, nustatom",
+					"secondPlural": "nustatote, nustatot",
+					"thirdPlural": "nustato"
+				},
+				"past": {
+					"firstSingular": "nustačiau",
+					"secondSingular": "nustatei",
+					"thirdSingular": "nustatė",
+					"firstPlural": "nustatėme, nustatėm",
+					"secondPlural": "nustatėte, nustatėt",
+					"thirdPlural": "nustatė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nustatydavau",
+					"secondSingular": "nustatydavai",
+					"thirdSingular": "nustatydavo",
+					"firstPlural": "nustatydavome, nustatydavom",
+					"secondPlural": "nustatydavote, nustatydavot",
+					"thirdPlural": "nustatydavo"
+				},
+				"future": {
+					"firstSingular": "nustatysiu",
+					"secondSingular": "nustatysi",
+					"thirdSingular": "nustatys",
+					"firstPlural": "nustatysime, nustatysim",
+					"secondPlural": "nustatysite, nustatysit",
+					"thirdPlural": "nustatys"
+				},
+				"conditional": {
+					"firstSingular": "nustatyčiau",
+					"secondSingular": "nustatytum, nustatytumei",
+					"thirdSingular": "nustatytų",
+					"firstPlural": "nustatytumėme, nustatytumėm, nustatytume",
+					"secondPlural": "nustatytumėte, nustatytumėt",
+					"thirdPlural": "nustatytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nustatyk, nustatyki",
+					"secondPlural": "nustatykite, nustatykit",
+					"firstPlural": "nustatykime, nustatykim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "riñkti",
 	"plain": "rinkti",
+	"stressedForms": [
+		"riñkti"
+	],
+	"plainForms": [
+		"rinkti",
+		"renku",
+		"rinkau",
+		"rinkdavau",
+		"rinksiu",
+		"rinkčiau",
+		"renki",
+		"rinkai",
+		"rinkdavai",
+		"rinksi",
+		"rinktum",
+		"rinktumei",
+		"renka",
+		"rinko",
+		"rinkdavo",
+		"rinks",
+		"rinktų",
+		"renkame",
+		"renkam",
+		"rinkome",
+		"rinkom",
+		"rinkdavome",
+		"rinkdavom",
+		"rinksime",
+		"rinksim",
+		"rinktumėme",
+		"rinktumėm",
+		"rinktume",
+		"renkate",
+		"renkat",
+		"rinkote",
+		"rinkot",
+		"rinkdavote",
+		"rinkdavot",
+		"rinksite",
+		"rinksit",
+		"rinktumėte",
+		"rinktumėt",
+		"rink",
+		"rinki",
+		"rinkime",
+		"rinkim",
+		"rinkite",
+		"rinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "riñk, riñki",
 					"secondPlural": "riñkite, riñkit",
 					"firstPlural": "riñkime, riñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "renku",
+					"secondSingular": "renki",
+					"thirdSingular": "renka",
+					"firstPlural": "renkame, renkam",
+					"secondPlural": "renkate, renkat",
+					"thirdPlural": "renka"
+				},
+				"past": {
+					"firstSingular": "rinkau",
+					"secondSingular": "rinkai",
+					"thirdSingular": "rinko",
+					"firstPlural": "rinkome, rinkom",
+					"secondPlural": "rinkote, rinkot",
+					"thirdPlural": "rinko"
+				},
+				"pastFrequent": {
+					"firstSingular": "rinkdavau",
+					"secondSingular": "rinkdavai",
+					"thirdSingular": "rinkdavo",
+					"firstPlural": "rinkdavome, rinkdavom",
+					"secondPlural": "rinkdavote, rinkdavot",
+					"thirdPlural": "rinkdavo"
+				},
+				"future": {
+					"firstSingular": "rinksiu",
+					"secondSingular": "rinksi",
+					"thirdSingular": "rinks",
+					"firstPlural": "rinksime, rinksim",
+					"secondPlural": "rinksite, rinksit",
+					"thirdPlural": "rinks"
+				},
+				"conditional": {
+					"firstSingular": "rinkčiau",
+					"secondSingular": "rinktum, rinktumei",
+					"thirdSingular": "rinktų",
+					"firstPlural": "rinktumėme, rinktumėm, rinktume",
+					"secondPlural": "rinktumėte, rinktumėt",
+					"thirdPlural": "rinktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rink, rinki",
+					"secondPlural": "rinkite, rinkit",
+					"firstPlural": "rinkime, rinkim"
 				}
 			}
 		}

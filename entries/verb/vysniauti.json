@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "vyšniáuti",
 	"plain": "vyšniauti",
+	"stressedForms": [
+		"vyšniáuti"
+	],
+	"plainForms": [
+		"vyšniauti",
+		"vyšniauju",
+		"vyšniavau",
+		"vyšniaudavau",
+		"vyšniausiu",
+		"vyšniaučiau",
+		"vyšniauji",
+		"vyšniavai",
+		"vyšniaudavai",
+		"vyšniausi",
+		"vyšniautum",
+		"vyšniautumei",
+		"vyšniauja",
+		"vyšniavo",
+		"vyšniaudavo",
+		"vyšniaus",
+		"vyšniautų",
+		"vyšniaujame",
+		"vyšniaujam",
+		"vyšniavome",
+		"vyšniavom",
+		"vyšniaudavome",
+		"vyšniaudavom",
+		"vyšniausime",
+		"vyšniausim",
+		"vyšniautumėme",
+		"vyšniautumėm",
+		"vyšniautume",
+		"vyšniaujate",
+		"vyšniaujat",
+		"vyšniavote",
+		"vyšniavot",
+		"vyšniaudavote",
+		"vyšniaudavot",
+		"vyšniausite",
+		"vyšniausit",
+		"vyšniautumėte",
+		"vyšniautumėt",
+		"vyšniauk",
+		"vyšniauki",
+		"vyšniaukime",
+		"vyšniaukim",
+		"vyšniaukite",
+		"vyšniaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "vyšniáuk, vyšniáuki",
 					"secondPlural": "vyšniáukite, vyšniáukit",
 					"firstPlural": "vyšniáukime, vyšniáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vyšniauju",
+					"secondSingular": "vyšniauji",
+					"thirdSingular": "vyšniauja",
+					"firstPlural": "vyšniaujame, vyšniaujam",
+					"secondPlural": "vyšniaujate, vyšniaujat",
+					"thirdPlural": "vyšniauja"
+				},
+				"past": {
+					"firstSingular": "vyšniavau",
+					"secondSingular": "vyšniavai",
+					"thirdSingular": "vyšniavo",
+					"firstPlural": "vyšniavome, vyšniavom",
+					"secondPlural": "vyšniavote, vyšniavot",
+					"thirdPlural": "vyšniavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "vyšniaudavau",
+					"secondSingular": "vyšniaudavai",
+					"thirdSingular": "vyšniaudavo",
+					"firstPlural": "vyšniaudavome, vyšniaudavom",
+					"secondPlural": "vyšniaudavote, vyšniaudavot",
+					"thirdPlural": "vyšniaudavo"
+				},
+				"future": {
+					"firstSingular": "vyšniausiu",
+					"secondSingular": "vyšniausi",
+					"thirdSingular": "vyšniaus",
+					"firstPlural": "vyšniausime, vyšniausim",
+					"secondPlural": "vyšniausite, vyšniausit",
+					"thirdPlural": "vyšniaus"
+				},
+				"conditional": {
+					"firstSingular": "vyšniaučiau",
+					"secondSingular": "vyšniautum, vyšniautumei",
+					"thirdSingular": "vyšniautų",
+					"firstPlural": "vyšniautumėme, vyšniautumėm, vyšniautume",
+					"secondPlural": "vyšniautumėte, vyšniautumėt",
+					"thirdPlural": "vyšniautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "vyšniauk, vyšniauki",
+					"secondPlural": "vyšniaukite, vyšniaukit",
+					"firstPlural": "vyšniaukime, vyšniaukim"
 				}
 			}
 		}

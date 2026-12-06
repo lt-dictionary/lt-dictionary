@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "sùkti",
 	"plain": "sukti",
+	"stressedForms": [
+		"sùkti"
+	],
+	"plainForms": [
+		"sukti",
+		"suku",
+		"sukau",
+		"sukdavau",
+		"suksiu",
+		"sukčiau",
+		"suki",
+		"sukai",
+		"sukdavai",
+		"suksi",
+		"suktum",
+		"suktumei",
+		"suka",
+		"suko",
+		"sukdavo",
+		"suks",
+		"suktų",
+		"sukame",
+		"sukam",
+		"sukome",
+		"sukom",
+		"sukdavome",
+		"sukdavom",
+		"suksime",
+		"suksim",
+		"suktumėme",
+		"suktumėm",
+		"suktume",
+		"sukate",
+		"sukat",
+		"sukote",
+		"sukot",
+		"sukdavote",
+		"sukdavot",
+		"suksite",
+		"suksit",
+		"suktumėte",
+		"suktumėt",
+		"suk",
+		"sukime",
+		"sukim",
+		"sukite",
+		"sukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "sùk, sùki",
 					"secondPlural": "sùkite, sùkit",
 					"firstPlural": "sùkime, sùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suku",
+					"secondSingular": "suki",
+					"thirdSingular": "suka",
+					"firstPlural": "sukame, sukam",
+					"secondPlural": "sukate, sukat",
+					"thirdPlural": "suka"
+				},
+				"past": {
+					"firstSingular": "sukau",
+					"secondSingular": "sukai",
+					"thirdSingular": "suko",
+					"firstPlural": "sukome, sukom",
+					"secondPlural": "sukote, sukot",
+					"thirdPlural": "suko"
+				},
+				"pastFrequent": {
+					"firstSingular": "sukdavau",
+					"secondSingular": "sukdavai",
+					"thirdSingular": "sukdavo",
+					"firstPlural": "sukdavome, sukdavom",
+					"secondPlural": "sukdavote, sukdavot",
+					"thirdPlural": "sukdavo"
+				},
+				"future": {
+					"firstSingular": "suksiu",
+					"secondSingular": "suksi",
+					"thirdSingular": "suks",
+					"firstPlural": "suksime, suksim",
+					"secondPlural": "suksite, suksit",
+					"thirdPlural": "suks"
+				},
+				"conditional": {
+					"firstSingular": "sukčiau",
+					"secondSingular": "suktum, suktumei",
+					"thirdSingular": "suktų",
+					"firstPlural": "suktumėme, suktumėm, suktume",
+					"secondPlural": "suktumėte, suktumėt",
+					"thirdPlural": "suktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suk, suki",
+					"secondPlural": "sukite, sukit",
+					"firstPlural": "sukime, sukim"
 				}
 			}
 		}

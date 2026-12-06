@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užlaikýti",
 	"plain": "užlaikyti",
+	"stressedForms": [
+		"užlaikýti"
+	],
+	"plainForms": [
+		"užlaikyti",
+		"užlaikau",
+		"užlaikiau",
+		"užlaikydavau",
+		"užlaikysiu",
+		"užlaikyčiau",
+		"užlaikai",
+		"užlaikei",
+		"užlaikydavai",
+		"užlaikysi",
+		"užlaikytum",
+		"užlaikytumei",
+		"užlaiko",
+		"užlaikė",
+		"užlaikydavo",
+		"užlaikys",
+		"užlaikytų",
+		"užlaikome",
+		"užlaikom",
+		"užlaikėme",
+		"užlaikėm",
+		"užlaikydavome",
+		"užlaikydavom",
+		"užlaikysime",
+		"užlaikysim",
+		"užlaikytumėme",
+		"užlaikytumėm",
+		"užlaikytume",
+		"užlaikote",
+		"užlaikot",
+		"užlaikėte",
+		"užlaikėt",
+		"užlaikydavote",
+		"užlaikydavot",
+		"užlaikysite",
+		"užlaikysit",
+		"užlaikytumėte",
+		"užlaikytumėt",
+		"užlaikyk",
+		"užlaikyki",
+		"užlaikykime",
+		"užlaikykim",
+		"užlaikykite",
+		"užlaikykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užlaikýk, užlaikýki",
 					"secondPlural": "užlaikýkite, užlaikýkit",
 					"firstPlural": "užlaikýkime, užlaikýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užlaikau",
+					"secondSingular": "užlaikai",
+					"thirdSingular": "užlaiko",
+					"firstPlural": "užlaikome, užlaikom",
+					"secondPlural": "užlaikote, užlaikot",
+					"thirdPlural": "užlaiko"
+				},
+				"past": {
+					"firstSingular": "užlaikiau",
+					"secondSingular": "užlaikei",
+					"thirdSingular": "užlaikė",
+					"firstPlural": "užlaikėme, užlaikėm",
+					"secondPlural": "užlaikėte, užlaikėt",
+					"thirdPlural": "užlaikė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užlaikydavau",
+					"secondSingular": "užlaikydavai",
+					"thirdSingular": "užlaikydavo",
+					"firstPlural": "užlaikydavome, užlaikydavom",
+					"secondPlural": "užlaikydavote, užlaikydavot",
+					"thirdPlural": "užlaikydavo"
+				},
+				"future": {
+					"firstSingular": "užlaikysiu",
+					"secondSingular": "užlaikysi",
+					"thirdSingular": "užlaikys",
+					"firstPlural": "užlaikysime, užlaikysim",
+					"secondPlural": "užlaikysite, užlaikysit",
+					"thirdPlural": "užlaikys"
+				},
+				"conditional": {
+					"firstSingular": "užlaikyčiau",
+					"secondSingular": "užlaikytum, užlaikytumei",
+					"thirdSingular": "užlaikytų",
+					"firstPlural": "užlaikytumėme, užlaikytumėm, užlaikytume",
+					"secondPlural": "užlaikytumėte, užlaikytumėt",
+					"thirdPlural": "užlaikytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užlaikyk, užlaikyki",
+					"secondPlural": "užlaikykite, užlaikykit",
+					"firstPlural": "užlaikykime, užlaikykim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "teĩsininkas",
 	"plain": "teisininkas",
+	"stressedForms": [
+		"teĩsininkas"
+	],
+	"plainForms": [
+		"teisininkas",
+		"teisininkai",
+		"teisininko",
+		"teisininkų",
+		"teisininkui",
+		"teisininkams",
+		"teisininką",
+		"teisininkus",
+		"teisininku",
+		"teisininkais",
+		"teisininke",
+		"teisininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "teĩsininkais",
 					"locative": "teĩsininkuose",
 					"vocative": "teĩsininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "teisininkas",
+					"genitive": "teisininko",
+					"dative": "teisininkui",
+					"accusative": "teisininką",
+					"instrumental": "teisininku",
+					"locative": "teisininke",
+					"vocative": "teisininke"
+				},
+				"plural": {
+					"nominative": "teisininkai",
+					"genitive": "teisininkų",
+					"dative": "teisininkams",
+					"accusative": "teisininkus",
+					"instrumental": "teisininkais",
+					"locative": "teisininkuose",
+					"vocative": "teisininkai"
 				}
 			}
 		}

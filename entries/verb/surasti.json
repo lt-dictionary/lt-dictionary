@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "suràsti",
 	"plain": "surasti",
+	"stressedForms": [
+		"suràsti"
+	],
+	"plainForms": [
+		"surasti",
+		"surandu",
+		"suradau",
+		"surasdavau",
+		"surasiu",
+		"surasčiau",
+		"surandi",
+		"suradai",
+		"surasdavai",
+		"surasi",
+		"surastum",
+		"surastumei",
+		"suranda",
+		"surado",
+		"surasdavo",
+		"suras",
+		"surastų",
+		"surandame",
+		"surandam",
+		"suradome",
+		"suradom",
+		"surasdavome",
+		"surasdavom",
+		"surasime",
+		"surasim",
+		"surastumėme",
+		"surastumėm",
+		"surastume",
+		"surandate",
+		"surandat",
+		"suradote",
+		"suradot",
+		"surasdavote",
+		"surasdavot",
+		"surasite",
+		"surasit",
+		"surastumėte",
+		"surastumėt",
+		"surask",
+		"suraski",
+		"suraskime",
+		"suraskim",
+		"suraskite",
+		"suraskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "suràsk, suràski",
 					"secondPlural": "suràskite, suràskit",
 					"firstPlural": "suràskime, suràskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "surandu",
+					"secondSingular": "surandi",
+					"thirdSingular": "suranda",
+					"firstPlural": "surandame, surandam",
+					"secondPlural": "surandate, surandat",
+					"thirdPlural": "suranda"
+				},
+				"past": {
+					"firstSingular": "suradau",
+					"secondSingular": "suradai",
+					"thirdSingular": "surado",
+					"firstPlural": "suradome, suradom",
+					"secondPlural": "suradote, suradot",
+					"thirdPlural": "surado"
+				},
+				"pastFrequent": {
+					"firstSingular": "surasdavau",
+					"secondSingular": "surasdavai",
+					"thirdSingular": "surasdavo",
+					"firstPlural": "surasdavome, surasdavom",
+					"secondPlural": "surasdavote, surasdavot",
+					"thirdPlural": "surasdavo"
+				},
+				"future": {
+					"firstSingular": "surasiu",
+					"secondSingular": "surasi",
+					"thirdSingular": "suras",
+					"firstPlural": "surasime, surasim",
+					"secondPlural": "surasite, surasit",
+					"thirdPlural": "suras"
+				},
+				"conditional": {
+					"firstSingular": "surasčiau",
+					"secondSingular": "surastum, surastumei",
+					"thirdSingular": "surastų",
+					"firstPlural": "surastumėme, surastumėm, surastume",
+					"secondPlural": "surastumėte, surastumėt",
+					"thirdPlural": "surastų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "surask, suraski",
+					"secondPlural": "suraskite, suraskit",
+					"firstPlural": "suraskime, suraskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "avìs",
 	"plain": "avis",
+	"stressedForms": [
+		"avìs"
+	],
+	"plainForms": [
+		"avis",
+		"avys",
+		"avies",
+		"avių",
+		"aviai",
+		"avims",
+		"avį",
+		"avimi",
+		"avimis",
+		"avyje",
+		"avyse",
+		"avie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "avimìs",
 					"locative": "avysè",
 					"vocative": "ãvys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "avis",
+					"genitive": "avies",
+					"dative": "aviai",
+					"accusative": "avį",
+					"instrumental": "avimi",
+					"locative": "avyje",
+					"vocative": "avie"
+				},
+				"plural": {
+					"nominative": "avys",
+					"genitive": "avių",
+					"dative": "avims",
+					"accusative": "avis",
+					"instrumental": "avimis",
+					"locative": "avyse",
+					"vocative": "avys"
 				}
 			}
 		}

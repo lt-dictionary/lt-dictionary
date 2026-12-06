@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dalýti",
 	"plain": "dalyti",
+	"stressedForms": [
+		"dalýti"
+	],
+	"plainForms": [
+		"dalyti",
+		"daliju",
+		"dalijau",
+		"dalydavau",
+		"dalysiu",
+		"dalyčiau",
+		"daliji",
+		"dalijai",
+		"dalydavai",
+		"dalysi",
+		"dalytum",
+		"dalytumei",
+		"dalija",
+		"dalijo",
+		"dalydavo",
+		"dalys",
+		"dalytų",
+		"dalijame",
+		"dalijam",
+		"dalijome",
+		"dalijom",
+		"dalydavome",
+		"dalydavom",
+		"dalysime",
+		"dalysim",
+		"dalytumėme",
+		"dalytumėm",
+		"dalytume",
+		"dalijate",
+		"dalijat",
+		"dalijote",
+		"dalijot",
+		"dalydavote",
+		"dalydavot",
+		"dalysite",
+		"dalysit",
+		"dalytumėte",
+		"dalytumėt",
+		"dalyk",
+		"dalyki",
+		"dalykime",
+		"dalykim",
+		"dalykite",
+		"dalykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dalýk, dalýki",
 					"secondPlural": "dalýkite, dalýkit",
 					"firstPlural": "dalýkime, dalýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "daliju",
+					"secondSingular": "daliji",
+					"thirdSingular": "dalija",
+					"firstPlural": "dalijame, dalijam",
+					"secondPlural": "dalijate, dalijat",
+					"thirdPlural": "dalija"
+				},
+				"past": {
+					"firstSingular": "dalijau",
+					"secondSingular": "dalijai",
+					"thirdSingular": "dalijo",
+					"firstPlural": "dalijome, dalijom",
+					"secondPlural": "dalijote, dalijot",
+					"thirdPlural": "dalijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dalydavau",
+					"secondSingular": "dalydavai",
+					"thirdSingular": "dalydavo",
+					"firstPlural": "dalydavome, dalydavom",
+					"secondPlural": "dalydavote, dalydavot",
+					"thirdPlural": "dalydavo"
+				},
+				"future": {
+					"firstSingular": "dalysiu",
+					"secondSingular": "dalysi",
+					"thirdSingular": "dalys",
+					"firstPlural": "dalysime, dalysim",
+					"secondPlural": "dalysite, dalysit",
+					"thirdPlural": "dalys"
+				},
+				"conditional": {
+					"firstSingular": "dalyčiau",
+					"secondSingular": "dalytum, dalytumei",
+					"thirdSingular": "dalytų",
+					"firstPlural": "dalytumėme, dalytumėm, dalytume",
+					"secondPlural": "dalytumėte, dalytumėt",
+					"thirdPlural": "dalytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dalyk, dalyki",
+					"secondPlural": "dalykite, dalykit",
+					"firstPlural": "dalykime, dalykim"
 				}
 			}
 		}

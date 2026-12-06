@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "prokuratūrà",
 	"plain": "prokuratūra",
+	"stressedForms": [
+		"prokuratūrà"
+	],
+	"plainForms": [
+		"prokuratūra",
+		"prokuratūros",
+		"prokuratūrų",
+		"prokuratūrai",
+		"prokuratūroms",
+		"prokuratūrą",
+		"prokuratūras",
+		"prokuratūromis",
+		"prokuratūroje",
+		"prokuratūrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "prokuratū̃romis",
 					"locative": "prokuratū̃rose",
 					"vocative": "prokuratū̃ros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prokuratūra",
+					"genitive": "prokuratūros",
+					"dative": "prokuratūrai",
+					"accusative": "prokuratūrą",
+					"instrumental": "prokuratūra",
+					"locative": "prokuratūroje",
+					"vocative": "prokuratūra"
+				},
+				"plural": {
+					"nominative": "prokuratūros",
+					"genitive": "prokuratūrų",
+					"dative": "prokuratūroms",
+					"accusative": "prokuratūras",
+					"instrumental": "prokuratūromis",
+					"locative": "prokuratūrose",
+					"vocative": "prokuratūros"
 				}
 			}
 		}

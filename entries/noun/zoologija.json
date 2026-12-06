@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "zoològija",
 	"plain": "zoologija",
+	"stressedForms": [
+		"zoològija"
+	],
+	"plainForms": [
+		"zoologija",
+		"zoologijos",
+		"zoologijų",
+		"zoologijai",
+		"zoologijoms",
+		"zoologiją",
+		"zoologijas",
+		"zoologijomis",
+		"zoologijoje",
+		"zoologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "zoològijomis",
 					"locative": "zoològijose",
 					"vocative": "zoològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "zoologija",
+					"genitive": "zoologijos",
+					"dative": "zoologijai",
+					"accusative": "zoologiją",
+					"instrumental": "zoologija",
+					"locative": "zoologijoje",
+					"vocative": "zoologija"
+				},
+				"plural": {
+					"nominative": "zoologijos",
+					"genitive": "zoologijų",
+					"dative": "zoologijoms",
+					"accusative": "zoologijas",
+					"instrumental": "zoologijomis",
+					"locative": "zoologijose",
+					"vocative": "zoologijos"
 				}
 			}
 		}

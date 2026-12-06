@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lìftas",
 	"plain": "liftas",
+	"stressedForms": [
+		"lìftas"
+	],
+	"plainForms": [
+		"liftas",
+		"liftai",
+		"lifto",
+		"liftų",
+		"liftui",
+		"liftams",
+		"liftą",
+		"liftus",
+		"liftu",
+		"liftais",
+		"lifte",
+		"liftuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lìftais",
 					"locative": "lìftuose",
 					"vocative": "lìftai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liftas",
+					"genitive": "lifto",
+					"dative": "liftui",
+					"accusative": "liftą",
+					"instrumental": "liftu",
+					"locative": "lifte",
+					"vocative": "lifte"
+				},
+				"plural": {
+					"nominative": "liftai",
+					"genitive": "liftų",
+					"dative": "liftams",
+					"accusative": "liftus",
+					"instrumental": "liftais",
+					"locative": "liftuose",
+					"vocative": "liftai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "konstitùcija",
 	"plain": "konstitucija",
+	"stressedForms": [
+		"konstitùcija"
+	],
+	"plainForms": [
+		"konstitucija",
+		"konstitucijos",
+		"konstitucijų",
+		"konstitucijai",
+		"konstitucijoms",
+		"konstituciją",
+		"konstitucijas",
+		"konstitucijomis",
+		"konstitucijoje",
+		"konstitucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "konstitùcijomis",
 					"locative": "konstitùcijose",
 					"vocative": "konstitùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konstitucija",
+					"genitive": "konstitucijos",
+					"dative": "konstitucijai",
+					"accusative": "konstituciją",
+					"instrumental": "konstitucija",
+					"locative": "konstitucijoje",
+					"vocative": "konstitucija"
+				},
+				"plural": {
+					"nominative": "konstitucijos",
+					"genitive": "konstitucijų",
+					"dative": "konstitucijoms",
+					"accusative": "konstitucijas",
+					"instrumental": "konstitucijomis",
+					"locative": "konstitucijose",
+					"vocative": "konstitucijos"
 				}
 			}
 		}

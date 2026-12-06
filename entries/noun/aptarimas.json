@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aptarìmas",
 	"plain": "aptarimas",
+	"stressedForms": [
+		"aptarìmas"
+	],
+	"plainForms": [
+		"aptarimas",
+		"aptarimai",
+		"aptarimo",
+		"aptarimų",
+		"aptarimui",
+		"aptarimams",
+		"aptarimą",
+		"aptarimus",
+		"aptarimu",
+		"aptarimais",
+		"aptarime",
+		"aptarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aptarìmais",
 					"locative": "aptarìmuose",
 					"vocative": "aptarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aptarimas",
+					"genitive": "aptarimo",
+					"dative": "aptarimui",
+					"accusative": "aptarimą",
+					"instrumental": "aptarimu",
+					"locative": "aptarime",
+					"vocative": "aptarime"
+				},
+				"plural": {
+					"nominative": "aptarimai",
+					"genitive": "aptarimų",
+					"dative": "aptarimams",
+					"accusative": "aptarimus",
+					"instrumental": "aptarimais",
+					"locative": "aptarimuose",
+					"vocative": "aptarimai"
 				}
 			}
 		}

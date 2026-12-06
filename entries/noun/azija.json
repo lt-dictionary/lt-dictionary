@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Ãzija",
 	"plain": "Azija",
+	"stressedForms": [
+		"Ãzija"
+	],
+	"plainForms": [
+		"Azija",
+		"Azijos",
+		"Azijų",
+		"Azijai",
+		"Azijoms",
+		"Aziją",
+		"Azijas",
+		"Azijomis",
+		"Azijoje",
+		"Azijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Ãzijomis",
 					"locative": "Ãzijose",
 					"vocative": "Ãzijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Azija",
+					"genitive": "Azijos",
+					"dative": "Azijai",
+					"accusative": "Aziją",
+					"instrumental": "Azija",
+					"locative": "Azijoje",
+					"vocative": "Azija"
+				},
+				"plural": {
+					"nominative": "Azijos",
+					"genitive": "Azijų",
+					"dative": "Azijoms",
+					"accusative": "Azijas",
+					"instrumental": "Azijomis",
+					"locative": "Azijose",
+					"vocative": "Azijos"
 				}
 			}
 		}

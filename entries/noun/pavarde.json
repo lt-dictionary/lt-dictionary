@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "pavardė̃",
 	"plain": "pavardė",
+	"stressedForms": [
+		"pavardė̃"
+	],
+	"plainForms": [
+		"pavardė",
+		"pavardės",
+		"pavardžių",
+		"pavardei",
+		"pavardėms",
+		"pavardę",
+		"pavardes",
+		"pavarde",
+		"pavardėmis",
+		"pavardėje",
+		"pavardėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "pavardėmìs",
 					"locative": "pavardėsè",
 					"vocative": "pãvardės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pavardė",
+					"genitive": "pavardės",
+					"dative": "pavardei",
+					"accusative": "pavardę",
+					"instrumental": "pavarde",
+					"locative": "pavardėje",
+					"vocative": "pavarde"
+				},
+				"plural": {
+					"nominative": "pavardės",
+					"genitive": "pavardžių",
+					"dative": "pavardėms",
+					"accusative": "pavardes",
+					"instrumental": "pavardėmis",
+					"locative": "pavardėse",
+					"vocative": "pavardės"
 				}
 			}
 		}

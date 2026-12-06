@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bezdė́ti",
 	"plain": "bezdėti",
+	"stressedForms": [
+		"bezdė́ti"
+	],
+	"plainForms": [
+		"bezdėti",
+		"bezdu",
+		"bezdėjau",
+		"bezdėdavau",
+		"bezdėsiu",
+		"bezdėčiau",
+		"bezdi",
+		"bezdėjai",
+		"bezdėdavai",
+		"bezdėsi",
+		"bezdėtum",
+		"bezdėtumei",
+		"bezda",
+		"bezdėjo",
+		"bezdėdavo",
+		"bezdės",
+		"bezdėtų",
+		"bezdame",
+		"bezdam",
+		"bezdėjome",
+		"bezdėjom",
+		"bezdėdavome",
+		"bezdėdavom",
+		"bezdėsime",
+		"bezdėsim",
+		"bezdėtumėme",
+		"bezdėtumėm",
+		"bezdėtume",
+		"bezdate",
+		"bezdat",
+		"bezdėjote",
+		"bezdėjot",
+		"bezdėdavote",
+		"bezdėdavot",
+		"bezdėsite",
+		"bezdėsit",
+		"bezdėtumėte",
+		"bezdėtumėt",
+		"bezdėk",
+		"bezdėki",
+		"bezdėkime",
+		"bezdėkim",
+		"bezdėkite",
+		"bezdėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bezdė́k, bezdė́ki",
 					"secondPlural": "bezdė́kite, bezdė́kit",
 					"firstPlural": "bezdė́kime, bezdė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bezdu",
+					"secondSingular": "bezdi",
+					"thirdSingular": "bezda",
+					"firstPlural": "bezdame, bezdam",
+					"secondPlural": "bezdate, bezdat",
+					"thirdPlural": "bezda"
+				},
+				"past": {
+					"firstSingular": "bezdėjau",
+					"secondSingular": "bezdėjai",
+					"thirdSingular": "bezdėjo",
+					"firstPlural": "bezdėjome, bezdėjom",
+					"secondPlural": "bezdėjote, bezdėjot",
+					"thirdPlural": "bezdėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "bezdėdavau",
+					"secondSingular": "bezdėdavai",
+					"thirdSingular": "bezdėdavo",
+					"firstPlural": "bezdėdavome, bezdėdavom",
+					"secondPlural": "bezdėdavote, bezdėdavot",
+					"thirdPlural": "bezdėdavo"
+				},
+				"future": {
+					"firstSingular": "bezdėsiu",
+					"secondSingular": "bezdėsi",
+					"thirdSingular": "bezdės",
+					"firstPlural": "bezdėsime, bezdėsim",
+					"secondPlural": "bezdėsite, bezdėsit",
+					"thirdPlural": "bezdės"
+				},
+				"conditional": {
+					"firstSingular": "bezdėčiau",
+					"secondSingular": "bezdėtum, bezdėtumei",
+					"thirdSingular": "bezdėtų",
+					"firstPlural": "bezdėtumėme, bezdėtumėm, bezdėtume",
+					"secondPlural": "bezdėtumėte, bezdėtumėt",
+					"thirdPlural": "bezdėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bezdėk, bezdėki",
+					"secondPlural": "bezdėkite, bezdėkit",
+					"firstPlural": "bezdėkime, bezdėkim"
 				}
 			}
 		}

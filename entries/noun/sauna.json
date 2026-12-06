@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "saunà",
 	"plain": "sauna",
+	"stressedForms": [
+		"saunà"
+	],
+	"plainForms": [
+		"sauna",
+		"saunos",
+		"saunų",
+		"saunai",
+		"saunoms",
+		"sauną",
+		"saunas",
+		"saunomis",
+		"saunoje",
+		"saunose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "saũnomis",
 					"locative": "saũnose",
 					"vocative": "saũnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sauna",
+					"genitive": "saunos",
+					"dative": "saunai",
+					"accusative": "sauną",
+					"instrumental": "sauna",
+					"locative": "saunoje",
+					"vocative": "sauna"
+				},
+				"plural": {
+					"nominative": "saunos",
+					"genitive": "saunų",
+					"dative": "saunoms",
+					"accusative": "saunas",
+					"instrumental": "saunomis",
+					"locative": "saunose",
+					"vocative": "saunos"
 				}
 			}
 		}

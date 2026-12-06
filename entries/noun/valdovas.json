@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "valdõvas",
 	"plain": "valdovas",
+	"stressedForms": [
+		"valdõvas"
+	],
+	"plainForms": [
+		"valdovas",
+		"valdovai",
+		"valdovo",
+		"valdovų",
+		"valdovui",
+		"valdovams",
+		"valdovą",
+		"valdovus",
+		"valdovu",
+		"valdovais",
+		"valdove",
+		"valdovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "valdõvais",
 					"locative": "valdõvuose",
 					"vocative": "valdõvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdovas",
+					"genitive": "valdovo",
+					"dative": "valdovui",
+					"accusative": "valdovą",
+					"instrumental": "valdovu",
+					"locative": "valdove",
+					"vocative": "valdove"
+				},
+				"plural": {
+					"nominative": "valdovai",
+					"genitive": "valdovų",
+					"dative": "valdovams",
+					"accusative": "valdovus",
+					"instrumental": "valdovais",
+					"locative": "valdovuose",
+					"vocative": "valdovai"
 				}
 			}
 		}

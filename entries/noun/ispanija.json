@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Ispãnija",
 	"plain": "Ispanija",
+	"stressedForms": [
+		"Ispãnija"
+	],
+	"plainForms": [
+		"Ispanija",
+		"Ispanijos",
+		"Ispanijų",
+		"Ispanijai",
+		"Ispanijoms",
+		"Ispaniją",
+		"Ispanijas",
+		"Ispanijomis",
+		"Ispanijoje",
+		"Ispanijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Ispãnijomis",
 					"locative": "Ispãnijose",
 					"vocative": "Ispãnijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Ispanija",
+					"genitive": "Ispanijos",
+					"dative": "Ispanijai",
+					"accusative": "Ispaniją",
+					"instrumental": "Ispanija",
+					"locative": "Ispanijoje",
+					"vocative": "Ispanija"
+				},
+				"plural": {
+					"nominative": "Ispanijos",
+					"genitive": "Ispanijų",
+					"dative": "Ispanijoms",
+					"accusative": "Ispanijas",
+					"instrumental": "Ispanijomis",
+					"locative": "Ispanijose",
+					"vocative": "Ispanijos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "veñgti",
 	"plain": "vengti",
+	"stressedForms": [
+		"veñgti"
+	],
+	"plainForms": [
+		"vengti",
+		"vengiu",
+		"vengiau",
+		"vengdavau",
+		"vengsiu",
+		"vengčiau",
+		"vengi",
+		"vengei",
+		"vengdavai",
+		"vengsi",
+		"vengtum",
+		"vengtumei",
+		"vengia",
+		"vengė",
+		"vengdavo",
+		"vengs",
+		"vengtų",
+		"vengiame",
+		"vengiam",
+		"vengėme",
+		"vengėm",
+		"vengdavome",
+		"vengdavom",
+		"vengsime",
+		"vengsim",
+		"vengtumėme",
+		"vengtumėm",
+		"vengtume",
+		"vengiate",
+		"vengiat",
+		"vengėte",
+		"vengėt",
+		"vengdavote",
+		"vengdavot",
+		"vengsite",
+		"vengsit",
+		"vengtumėte",
+		"vengtumėt",
+		"venk",
+		"venki",
+		"venkime",
+		"venkim",
+		"venkite",
+		"venkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "veñk, veñki",
 					"secondPlural": "veñkite, veñkit",
 					"firstPlural": "veñkime, veñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "vengiu",
+					"secondSingular": "vengi",
+					"thirdSingular": "vengia",
+					"firstPlural": "vengiame, vengiam",
+					"secondPlural": "vengiate, vengiat",
+					"thirdPlural": "vengia"
+				},
+				"past": {
+					"firstSingular": "vengiau",
+					"secondSingular": "vengei",
+					"thirdSingular": "vengė",
+					"firstPlural": "vengėme, vengėm",
+					"secondPlural": "vengėte, vengėt",
+					"thirdPlural": "vengė"
+				},
+				"pastFrequent": {
+					"firstSingular": "vengdavau",
+					"secondSingular": "vengdavai",
+					"thirdSingular": "vengdavo",
+					"firstPlural": "vengdavome, vengdavom",
+					"secondPlural": "vengdavote, vengdavot",
+					"thirdPlural": "vengdavo"
+				},
+				"future": {
+					"firstSingular": "vengsiu",
+					"secondSingular": "vengsi",
+					"thirdSingular": "vengs",
+					"firstPlural": "vengsime, vengsim",
+					"secondPlural": "vengsite, vengsit",
+					"thirdPlural": "vengs"
+				},
+				"conditional": {
+					"firstSingular": "vengčiau",
+					"secondSingular": "vengtum, vengtumei",
+					"thirdSingular": "vengtų",
+					"firstPlural": "vengtumėme, vengtumėm, vengtume",
+					"secondPlural": "vengtumėte, vengtumėt",
+					"thirdPlural": "vengtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "venk, venki",
+					"secondPlural": "venkite, venkit",
+					"firstPlural": "venkime, venkim"
 				}
 			}
 		}

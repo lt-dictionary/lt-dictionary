@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gir̃dyti",
 	"plain": "girdyti",
+	"stressedForms": [
+		"gir̃dyti"
+	],
+	"plainForms": [
+		"girdyti",
+		"girdau",
+		"girdžiau",
+		"girdydavau",
+		"girdysiu",
+		"girdyčiau",
+		"girdai",
+		"girdei",
+		"girdydavai",
+		"girdysi",
+		"girdytum",
+		"girdytumei",
+		"girdo",
+		"girdė",
+		"girdydavo",
+		"girdys",
+		"girdytų",
+		"girdome",
+		"girdom",
+		"girdėme",
+		"girdėm",
+		"girdydavome",
+		"girdydavom",
+		"girdysime",
+		"girdysim",
+		"girdytumėme",
+		"girdytumėm",
+		"girdytume",
+		"girdote",
+		"girdot",
+		"girdėte",
+		"girdėt",
+		"girdydavote",
+		"girdydavot",
+		"girdysite",
+		"girdysit",
+		"girdytumėte",
+		"girdytumėt",
+		"girdyk",
+		"girdyki",
+		"girdykime",
+		"girdykim",
+		"girdykite",
+		"girdykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gir̃dyk, gir̃dyki",
 					"secondPlural": "gir̃dykite, gir̃dykit",
 					"firstPlural": "gir̃dykime, gir̃dykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "girdau",
+					"secondSingular": "girdai",
+					"thirdSingular": "girdo",
+					"firstPlural": "girdome, girdom",
+					"secondPlural": "girdote, girdot",
+					"thirdPlural": "girdo"
+				},
+				"past": {
+					"firstSingular": "girdžiau",
+					"secondSingular": "girdei",
+					"thirdSingular": "girdė",
+					"firstPlural": "girdėme, girdėm",
+					"secondPlural": "girdėte, girdėt",
+					"thirdPlural": "girdė"
+				},
+				"pastFrequent": {
+					"firstSingular": "girdydavau",
+					"secondSingular": "girdydavai",
+					"thirdSingular": "girdydavo",
+					"firstPlural": "girdydavome, girdydavom",
+					"secondPlural": "girdydavote, girdydavot",
+					"thirdPlural": "girdydavo"
+				},
+				"future": {
+					"firstSingular": "girdysiu",
+					"secondSingular": "girdysi",
+					"thirdSingular": "girdys",
+					"firstPlural": "girdysime, girdysim",
+					"secondPlural": "girdysite, girdysit",
+					"thirdPlural": "girdys"
+				},
+				"conditional": {
+					"firstSingular": "girdyčiau",
+					"secondSingular": "girdytum, girdytumei",
+					"thirdSingular": "girdytų",
+					"firstPlural": "girdytumėme, girdytumėm, girdytume",
+					"secondPlural": "girdytumėte, girdytumėt",
+					"thirdPlural": "girdytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "girdyk, girdyki",
+					"secondPlural": "girdykite, girdykit",
+					"firstPlural": "girdykime, girdykim"
 				}
 			}
 		}

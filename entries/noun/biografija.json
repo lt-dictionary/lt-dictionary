@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "biogrãfija",
 	"plain": "biografija",
+	"stressedForms": [
+		"biogrãfija"
+	],
+	"plainForms": [
+		"biografija",
+		"biografijos",
+		"biografijų",
+		"biografijai",
+		"biografijoms",
+		"biografiją",
+		"biografijas",
+		"biografijomis",
+		"biografijoje",
+		"biografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "biogrãfijomis",
 					"locative": "biogrãfijose",
 					"vocative": "biogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "biografija",
+					"genitive": "biografijos",
+					"dative": "biografijai",
+					"accusative": "biografiją",
+					"instrumental": "biografija",
+					"locative": "biografijoje",
+					"vocative": "biografija"
+				},
+				"plural": {
+					"nominative": "biografijos",
+					"genitive": "biografijų",
+					"dative": "biografijoms",
+					"accusative": "biografijas",
+					"instrumental": "biografijomis",
+					"locative": "biografijose",
+					"vocative": "biografijos"
 				}
 			}
 		}

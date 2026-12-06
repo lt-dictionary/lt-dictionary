@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "zèbras",
 	"plain": "zebras",
+	"stressedForms": [
+		"zèbras"
+	],
+	"plainForms": [
+		"zebras",
+		"zebrai",
+		"zebro",
+		"zebrų",
+		"zebrui",
+		"zebrams",
+		"zebrą",
+		"zebrus",
+		"zebru",
+		"zebrais",
+		"zebre",
+		"zebruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "zèbrais",
 					"locative": "zèbruose",
 					"vocative": "zèbrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "zebras",
+					"genitive": "zebro",
+					"dative": "zebrui",
+					"accusative": "zebrą",
+					"instrumental": "zebru",
+					"locative": "zebre",
+					"vocative": "zebre"
+				},
+				"plural": {
+					"nominative": "zebrai",
+					"genitive": "zebrų",
+					"dative": "zebrams",
+					"accusative": "zebrus",
+					"instrumental": "zebrais",
+					"locative": "zebruose",
+					"vocative": "zebrai"
 				}
 			}
 		}

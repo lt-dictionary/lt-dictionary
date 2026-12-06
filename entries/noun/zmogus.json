@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "žmogùs",
 	"plain": "žmogus",
+	"stressedForms": [
+		"žmogùs"
+	],
+	"plainForms": [
+		"žmogus",
+		"žmogūs",
+		"žmogaus",
+		"žmogų",
+		"žmogui",
+		"žmogums",
+		"žmogumi",
+		"žmogumis",
+		"žmoguje",
+		"žmoguose",
+		"žmogau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +60,45 @@
 					"instrumental": "žmogumìs",
 					"locative": "žmoguosè",
 					"vocative": "žmõgūs"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žmogus",
+					"genitive": "žmogaus",
+					"dative": "žmogui",
+					"accusative": "žmogų",
+					"instrumental": "žmogumi",
+					"locative": "žmoguje",
+					"vocative": "žmogau"
+				},
+				"plural": {
+					"nominative": "žmogūs",
+					"genitive": "žmogų",
+					"dative": "žmogums",
+					"accusative": "žmogus",
+					"instrumental": "žmogumis",
+					"locative": "žmoguose",
+					"vocative": "žmogūs"
 				}
 			}
 		}

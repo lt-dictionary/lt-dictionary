@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pul̃kininkas",
 	"plain": "pulkininkas",
+	"stressedForms": [
+		"pul̃kininkas"
+	],
+	"plainForms": [
+		"pulkininkas",
+		"pulkininkai",
+		"pulkininko",
+		"pulkininkų",
+		"pulkininkui",
+		"pulkininkams",
+		"pulkininką",
+		"pulkininkus",
+		"pulkininku",
+		"pulkininkais",
+		"pulkininke",
+		"pulkininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pul̃kininkais",
 					"locative": "pul̃kininkuose",
 					"vocative": "pul̃kininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pulkininkas",
+					"genitive": "pulkininko",
+					"dative": "pulkininkui",
+					"accusative": "pulkininką",
+					"instrumental": "pulkininku",
+					"locative": "pulkininke",
+					"vocative": "pulkininke"
+				},
+				"plural": {
+					"nominative": "pulkininkai",
+					"genitive": "pulkininkų",
+					"dative": "pulkininkams",
+					"accusative": "pulkininkus",
+					"instrumental": "pulkininkais",
+					"locative": "pulkininkuose",
+					"vocative": "pulkininkai"
 				}
 			}
 		}

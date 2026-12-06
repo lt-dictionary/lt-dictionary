@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "dieviškùmas",
 	"plain": "dieviškumas",
+	"stressedForms": [
+		"dieviškùmas"
+	],
+	"plainForms": [
+		"dieviškumas",
+		"dieviškumai",
+		"dieviškumo",
+		"dieviškumų",
+		"dieviškumui",
+		"dieviškumams",
+		"dieviškumą",
+		"dieviškumus",
+		"dieviškumu",
+		"dieviškumais",
+		"dieviškume",
+		"dieviškumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "dieviškùmais",
 					"locative": "dieviškùmuose",
 					"vocative": "dieviškùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dieviškumas",
+					"genitive": "dieviškumo",
+					"dative": "dieviškumui",
+					"accusative": "dieviškumą",
+					"instrumental": "dieviškumu",
+					"locative": "dieviškume",
+					"vocative": "dieviškume"
+				},
+				"plural": {
+					"nominative": "dieviškumai",
+					"genitive": "dieviškumų",
+					"dative": "dieviškumams",
+					"accusative": "dieviškumus",
+					"instrumental": "dieviškumais",
+					"locative": "dieviškumuose",
+					"vocative": "dieviškumai"
 				}
 			}
 		}

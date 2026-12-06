@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gyvénti",
 	"plain": "gyventi",
+	"stressedForms": [
+		"gyvénti"
+	],
+	"plainForms": [
+		"gyventi",
+		"gyvenu",
+		"gyvenau",
+		"gyvendavau",
+		"gyvensiu",
+		"gyvenčiau",
+		"gyveni",
+		"gyvenai",
+		"gyvendavai",
+		"gyvensi",
+		"gyventum",
+		"gyventumei",
+		"gyvena",
+		"gyveno",
+		"gyvendavo",
+		"gyvens",
+		"gyventų",
+		"gyvename",
+		"gyvenam",
+		"gyvenome",
+		"gyvenom",
+		"gyvendavome",
+		"gyvendavom",
+		"gyvensime",
+		"gyvensim",
+		"gyventumėme",
+		"gyventumėm",
+		"gyventume",
+		"gyvenate",
+		"gyvenat",
+		"gyvenote",
+		"gyvenot",
+		"gyvendavote",
+		"gyvendavot",
+		"gyvensite",
+		"gyvensit",
+		"gyventumėte",
+		"gyventumėt",
+		"gyvenk",
+		"gyvenki",
+		"gyvenkime",
+		"gyvenkim",
+		"gyvenkite",
+		"gyvenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gyvénk, gyvénki",
 					"secondPlural": "gyvénkite, gyvénkit",
 					"firstPlural": "gyvénkime, gyvénkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gyvenu",
+					"secondSingular": "gyveni",
+					"thirdSingular": "gyvena",
+					"firstPlural": "gyvename, gyvenam",
+					"secondPlural": "gyvenate, gyvenat",
+					"thirdPlural": "gyvena"
+				},
+				"past": {
+					"firstSingular": "gyvenau",
+					"secondSingular": "gyvenai",
+					"thirdSingular": "gyveno",
+					"firstPlural": "gyvenome, gyvenom",
+					"secondPlural": "gyvenote, gyvenot",
+					"thirdPlural": "gyveno"
+				},
+				"pastFrequent": {
+					"firstSingular": "gyvendavau",
+					"secondSingular": "gyvendavai",
+					"thirdSingular": "gyvendavo",
+					"firstPlural": "gyvendavome, gyvendavom",
+					"secondPlural": "gyvendavote, gyvendavot",
+					"thirdPlural": "gyvendavo"
+				},
+				"future": {
+					"firstSingular": "gyvensiu",
+					"secondSingular": "gyvensi",
+					"thirdSingular": "gyvens",
+					"firstPlural": "gyvensime, gyvensim",
+					"secondPlural": "gyvensite, gyvensit",
+					"thirdPlural": "gyvens"
+				},
+				"conditional": {
+					"firstSingular": "gyvenčiau",
+					"secondSingular": "gyventum, gyventumei",
+					"thirdSingular": "gyventų",
+					"firstPlural": "gyventumėme, gyventumėm, gyventume",
+					"secondPlural": "gyventumėte, gyventumėt",
+					"thirdPlural": "gyventų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gyvenk, gyvenki",
+					"secondPlural": "gyvenkite, gyvenkit",
+					"firstPlural": "gyvenkime, gyvenkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "parlameñtas",
 	"plain": "parlamentas",
+	"stressedForms": [
+		"parlameñtas"
+	],
+	"plainForms": [
+		"parlamentas",
+		"parlamentai",
+		"parlamento",
+		"parlamentų",
+		"parlamentui",
+		"parlamentams",
+		"parlamentą",
+		"parlamentus",
+		"parlamentu",
+		"parlamentais",
+		"parlamente",
+		"parlamentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "parlameñtais",
 					"locative": "parlameñtuose",
 					"vocative": "parlameñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "parlamentas",
+					"genitive": "parlamento",
+					"dative": "parlamentui",
+					"accusative": "parlamentą",
+					"instrumental": "parlamentu",
+					"locative": "parlamente",
+					"vocative": "parlamente"
+				},
+				"plural": {
+					"nominative": "parlamentai",
+					"genitive": "parlamentų",
+					"dative": "parlamentams",
+					"accusative": "parlamentus",
+					"instrumental": "parlamentais",
+					"locative": "parlamentuose",
+					"vocative": "parlamentai"
 				}
 			}
 		}

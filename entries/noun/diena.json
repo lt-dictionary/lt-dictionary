@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dienà",
 	"plain": "diena",
+	"stressedForms": [
+		"dienà"
+	],
+	"plainForms": [
+		"diena",
+		"dienos",
+		"dienų",
+		"dienai",
+		"dienoms",
+		"dieną",
+		"dienas",
+		"dienomis",
+		"dienoje",
+		"dienose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dienomìs",
 					"locative": "dienosè",
 					"vocative": "diẽnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "diena",
+					"genitive": "dienos",
+					"dative": "dienai",
+					"accusative": "dieną",
+					"instrumental": "diena",
+					"locative": "dienoje",
+					"vocative": "diena"
+				},
+				"plural": {
+					"nominative": "dienos",
+					"genitive": "dienų",
+					"dative": "dienoms",
+					"accusative": "dienas",
+					"instrumental": "dienomis",
+					"locative": "dienose",
+					"vocative": "dienos"
 				}
 			}
 		}

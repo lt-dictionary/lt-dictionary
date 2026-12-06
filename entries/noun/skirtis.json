@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "skirtìs",
 	"plain": "skirtis",
+	"stressedForms": [
+		"skirtìs"
+	],
+	"plainForms": [
+		"skirtis",
+		"skirtys",
+		"skirties",
+		"skirčių",
+		"skirčiai",
+		"skirtims",
+		"skirtį",
+		"skirtimi",
+		"skirtimis",
+		"skirtyje",
+		"skirtyse",
+		"skirtie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "skirtimìs",
 					"locative": "skirtysè",
 					"vocative": "skir̃tys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "skirtis",
+					"genitive": "skirties",
+					"dative": "skirčiai",
+					"accusative": "skirtį",
+					"instrumental": "skirtimi",
+					"locative": "skirtyje",
+					"vocative": "skirtie"
+				},
+				"plural": {
+					"nominative": "skirtys",
+					"genitive": "skirčių",
+					"dative": "skirtims",
+					"accusative": "skirtis",
+					"instrumental": "skirtimis",
+					"locative": "skirtyse",
+					"vocative": "skirtys"
 				}
 			}
 		}

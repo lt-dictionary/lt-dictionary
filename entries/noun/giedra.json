@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "giedrà",
 	"plain": "giedra",
+	"stressedForms": [
+		"giedrà"
+	],
+	"plainForms": [
+		"giedra",
+		"giedros",
+		"giedrų",
+		"giedrai",
+		"giedroms",
+		"giedrą",
+		"giedras",
+		"giedromis",
+		"giedroje",
+		"giedrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "giedromìs",
 					"locative": "giedrosè",
 					"vocative": "giẽdros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "giedra",
+					"genitive": "giedros",
+					"dative": "giedrai",
+					"accusative": "giedrą",
+					"instrumental": "giedra",
+					"locative": "giedroje",
+					"vocative": "giedra"
+				},
+				"plural": {
+					"nominative": "giedros",
+					"genitive": "giedrų",
+					"dative": "giedroms",
+					"accusative": "giedras",
+					"instrumental": "giedromis",
+					"locative": "giedrose",
+					"vocative": "giedros"
 				}
 			}
 		}

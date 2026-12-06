@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kalakutúoti",
 	"plain": "kalakutuoti",
+	"stressedForms": [
+		"kalakutúoti"
+	],
+	"plainForms": [
+		"kalakutuoti",
+		"kalakutuoju",
+		"kalakutavau",
+		"kalakutuodavau",
+		"kalakutuosiu",
+		"kalakutuočiau",
+		"kalakutuoji",
+		"kalakutavai",
+		"kalakutuodavai",
+		"kalakutuosi",
+		"kalakutuotum",
+		"kalakutuotumei",
+		"kalakutuoja",
+		"kalakutavo",
+		"kalakutuodavo",
+		"kalakutuos",
+		"kalakutuotų",
+		"kalakutuojame",
+		"kalakutuojam",
+		"kalakutavome",
+		"kalakutavom",
+		"kalakutuodavome",
+		"kalakutuodavom",
+		"kalakutuosime",
+		"kalakutuosim",
+		"kalakutuotumėme",
+		"kalakutuotumėm",
+		"kalakutuotume",
+		"kalakutuojate",
+		"kalakutuojat",
+		"kalakutavote",
+		"kalakutavot",
+		"kalakutuodavote",
+		"kalakutuodavot",
+		"kalakutuosite",
+		"kalakutuosit",
+		"kalakutuotumėte",
+		"kalakutuotumėt",
+		"kalakutuok",
+		"kalakutuoki",
+		"kalakutuokime",
+		"kalakutuokim",
+		"kalakutuokite",
+		"kalakutuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kalakutúok, kalakutúoki",
 					"secondPlural": "kalakutúokite, kalakutúokit",
 					"firstPlural": "kalakutúokime, kalakutúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kalakutuoju",
+					"secondSingular": "kalakutuoji",
+					"thirdSingular": "kalakutuoja",
+					"firstPlural": "kalakutuojame, kalakutuojam",
+					"secondPlural": "kalakutuojate, kalakutuojat",
+					"thirdPlural": "kalakutuoja"
+				},
+				"past": {
+					"firstSingular": "kalakutavau",
+					"secondSingular": "kalakutavai",
+					"thirdSingular": "kalakutavo",
+					"firstPlural": "kalakutavome, kalakutavom",
+					"secondPlural": "kalakutavote, kalakutavot",
+					"thirdPlural": "kalakutavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kalakutuodavau",
+					"secondSingular": "kalakutuodavai",
+					"thirdSingular": "kalakutuodavo",
+					"firstPlural": "kalakutuodavome, kalakutuodavom",
+					"secondPlural": "kalakutuodavote, kalakutuodavot",
+					"thirdPlural": "kalakutuodavo"
+				},
+				"future": {
+					"firstSingular": "kalakutuosiu",
+					"secondSingular": "kalakutuosi",
+					"thirdSingular": "kalakutuos",
+					"firstPlural": "kalakutuosime, kalakutuosim",
+					"secondPlural": "kalakutuosite, kalakutuosit",
+					"thirdPlural": "kalakutuos"
+				},
+				"conditional": {
+					"firstSingular": "kalakutuočiau",
+					"secondSingular": "kalakutuotum, kalakutuotumei",
+					"thirdSingular": "kalakutuotų",
+					"firstPlural": "kalakutuotumėme, kalakutuotumėm, kalakutuotume",
+					"secondPlural": "kalakutuotumėte, kalakutuotumėt",
+					"thirdPlural": "kalakutuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kalakutuok, kalakutuoki",
+					"secondPlural": "kalakutuokite, kalakutuokit",
+					"firstPlural": "kalakutuokime, kalakutuokim"
 				}
 			}
 		}

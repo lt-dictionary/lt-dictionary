@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "rūkýti",
 	"plain": "rūkyti",
+	"stressedForms": [
+		"rūkýti"
+	],
+	"plainForms": [
+		"rūkyti",
+		"rūkau",
+		"rūkiau",
+		"rūkydavau",
+		"rūkysiu",
+		"rūkyčiau",
+		"rūkai",
+		"rūkei",
+		"rūkydavai",
+		"rūkysi",
+		"rūkytum",
+		"rūkytumei",
+		"rūko",
+		"rūkė",
+		"rūkydavo",
+		"rūkys",
+		"rūkytų",
+		"rūkome",
+		"rūkom",
+		"rūkėme",
+		"rūkėm",
+		"rūkydavome",
+		"rūkydavom",
+		"rūkysime",
+		"rūkysim",
+		"rūkytumėme",
+		"rūkytumėm",
+		"rūkytume",
+		"rūkote",
+		"rūkot",
+		"rūkėte",
+		"rūkėt",
+		"rūkydavote",
+		"rūkydavot",
+		"rūkysite",
+		"rūkysit",
+		"rūkytumėte",
+		"rūkytumėt",
+		"rūkyk",
+		"rūkyki",
+		"rūkykime",
+		"rūkykim",
+		"rūkykite",
+		"rūkykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "rūkýk, rūkýki",
 					"secondPlural": "rūkýkite, rūkýkit",
 					"firstPlural": "rūkýkime, rūkýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "rūkau",
+					"secondSingular": "rūkai",
+					"thirdSingular": "rūko",
+					"firstPlural": "rūkome, rūkom",
+					"secondPlural": "rūkote, rūkot",
+					"thirdPlural": "rūko"
+				},
+				"past": {
+					"firstSingular": "rūkiau",
+					"secondSingular": "rūkei",
+					"thirdSingular": "rūkė",
+					"firstPlural": "rūkėme, rūkėm",
+					"secondPlural": "rūkėte, rūkėt",
+					"thirdPlural": "rūkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "rūkydavau",
+					"secondSingular": "rūkydavai",
+					"thirdSingular": "rūkydavo",
+					"firstPlural": "rūkydavome, rūkydavom",
+					"secondPlural": "rūkydavote, rūkydavot",
+					"thirdPlural": "rūkydavo"
+				},
+				"future": {
+					"firstSingular": "rūkysiu",
+					"secondSingular": "rūkysi",
+					"thirdSingular": "rūkys",
+					"firstPlural": "rūkysime, rūkysim",
+					"secondPlural": "rūkysite, rūkysit",
+					"thirdPlural": "rūkys"
+				},
+				"conditional": {
+					"firstSingular": "rūkyčiau",
+					"secondSingular": "rūkytum, rūkytumei",
+					"thirdSingular": "rūkytų",
+					"firstPlural": "rūkytumėme, rūkytumėm, rūkytume",
+					"secondPlural": "rūkytumėte, rūkytumėt",
+					"thirdPlural": "rūkytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "rūkyk, rūkyki",
+					"secondPlural": "rūkykite, rūkykit",
+					"firstPlural": "rūkykime, rūkykim"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "žemynìnis",
 	"plain": "žemyninis",
+	"stressedForms": [
+		"žemynìnis"
+	],
+	"plainForms": [
+		"žemyninis",
+		"žemyniniai",
+		"žemyninė",
+		"žemyninės",
+		"žemyninio",
+		"žemyninių",
+		"žemyniniam",
+		"žemyniniams",
+		"žemyninei",
+		"žemyninėms",
+		"žemyninį",
+		"žemyninius",
+		"žemyninę",
+		"žemynines",
+		"žemyniniu",
+		"žemyniniais",
+		"žemynine",
+		"žemyninėmis",
+		"žemyniniame",
+		"žemyniniuose",
+		"žemyninėje",
+		"žemyninėse",
+		"žemyninysis",
+		"žemyninieji",
+		"žemyninioji",
+		"žemyniniosios",
+		"žemyniniojo",
+		"žemyniniųjų",
+		"žemyniniajam",
+		"žemyniniesiems",
+		"žemyniniajai",
+		"žemyniniosioms",
+		"žemyninįjį",
+		"žemyniniuosius",
+		"žemyniniąją",
+		"žemyniniąsias",
+		"žemyniniuoju",
+		"žemyniniaisiais",
+		"žemyniniąja",
+		"žemyniniosiomis",
+		"žemyniniajame",
+		"žemyniniuosiuose",
+		"žemyniniojoje",
+		"žemyniniosiose",
+		"žemyninesnis",
+		"žemyninesni",
+		"žemyninesnė",
+		"žemyninesnės",
+		"žemyninesnio",
+		"žemyninesnių",
+		"žemyninesniam",
+		"žemyninesniems",
+		"žemyninesnei",
+		"žemyninesnėms",
+		"žemyninesnį",
+		"žemyninesnius",
+		"žemyninesnę",
+		"žemyninesnes",
+		"žemyninesniu",
+		"žemyninesniais",
+		"žemyninesne",
+		"žemyninesnėmis",
+		"žemyninesniame",
+		"žemyninesniuose",
+		"žemyninesnėje",
+		"žemyninesnėse",
+		"žemyniniausias",
+		"žemyniniausi",
+		"žemyniniausia",
+		"žemyniniausios",
+		"žemyniniausio",
+		"žemyniniausių",
+		"žemyniniausiam",
+		"žemyniniausiems",
+		"žemyniniausiai",
+		"žemyniniausioms",
+		"žemyniniausią",
+		"žemyniniausius",
+		"žemyniniausiu",
+		"žemyniniausiais",
+		"žemyniniausiomis",
+		"žemyniniausiame",
+		"žemyniniausiuose",
+		"žemyniniausioje",
+		"žemyniniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "žemyniniáusiomis",
 					"locative": "žemyniniáusiose",
 					"vocative": "žemyniniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemyninis",
+					"genitive": "žemyninio",
+					"dative": "žemyniniam",
+					"accusative": "žemyninį",
+					"instrumental": "žemyniniu",
+					"locative": "žemyniniame",
+					"vocative": "žemyninis"
+				},
+				"masculine.plural": {
+					"nominative": "žemyniniai",
+					"genitive": "žemyninių",
+					"dative": "žemyniniams",
+					"accusative": "žemyninius",
+					"instrumental": "žemyniniais",
+					"locative": "žemyniniuose",
+					"vocative": "žemyniniai"
+				},
+				"feminine.singular": {
+					"nominative": "žemyninė",
+					"genitive": "žemyninės",
+					"dative": "žemyninei",
+					"accusative": "žemyninę",
+					"instrumental": "žemynine",
+					"locative": "žemyninėje",
+					"vocative": "žemyninė"
+				},
+				"feminine.plural": {
+					"nominative": "žemyninės",
+					"genitive": "žemyninių",
+					"dative": "žemyninėms",
+					"accusative": "žemynines",
+					"instrumental": "žemyninėmis",
+					"locative": "žemyninėse",
+					"vocative": "žemyninės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemyninysis",
+					"genitive": "žemyniniojo",
+					"dative": "žemyniniajam",
+					"accusative": "žemyninįjį",
+					"instrumental": "žemyniniuoju",
+					"locative": "žemyniniajame",
+					"vocative": "žemyninysis"
+				},
+				"masculine.plural": {
+					"nominative": "žemyninieji",
+					"genitive": "žemyniniųjų",
+					"dative": "žemyniniesiems",
+					"accusative": "žemyniniuosius",
+					"instrumental": "žemyniniaisiais",
+					"locative": "žemyniniuosiuose",
+					"vocative": "žemyninieji"
+				},
+				"feminine.singular": {
+					"nominative": "žemyninioji",
+					"genitive": "žemyniniosios",
+					"dative": "žemyniniajai",
+					"accusative": "žemyniniąją",
+					"instrumental": "žemyniniąja",
+					"locative": "žemyniniojoje",
+					"vocative": "žemyninioji"
+				},
+				"feminine.plural": {
+					"nominative": "žemyniniosios",
+					"genitive": "žemyniniųjų",
+					"dative": "žemyniniosioms",
+					"accusative": "žemyniniąsias",
+					"instrumental": "žemyniniosiomis",
+					"locative": "žemyniniosiose",
+					"vocative": "žemyniniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žemyninesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemyninesnis",
+					"genitive": "žemyninesnio",
+					"dative": "žemyninesniam",
+					"accusative": "žemyninesnį",
+					"instrumental": "žemyninesniu",
+					"locative": "žemyninesniame",
+					"vocative": "žemyninesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žemyninesni",
+					"genitive": "žemyninesnių",
+					"dative": "žemyninesniems",
+					"accusative": "žemyninesnius",
+					"instrumental": "žemyninesniais",
+					"locative": "žemyninesniuose",
+					"vocative": "žemyninesni"
+				},
+				"feminine.singular": {
+					"nominative": "žemyninesnė",
+					"genitive": "žemyninesnės",
+					"dative": "žemyninesnei",
+					"accusative": "žemyninesnę",
+					"instrumental": "žemyninesne",
+					"locative": "žemyninesnėje",
+					"vocative": "žemyninesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žemyninesnės",
+					"genitive": "žemyninesnių",
+					"dative": "žemyninesnėms",
+					"accusative": "žemyninesnes",
+					"instrumental": "žemyninesnėmis",
+					"locative": "žemyninesnėse",
+					"vocative": "žemyninesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žemyniniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žemyniniausias",
+					"genitive": "žemyniniausio",
+					"dative": "žemyniniausiam",
+					"accusative": "žemyniniausią",
+					"instrumental": "žemyniniausiu",
+					"locative": "žemyniniausiame",
+					"vocative": "žemyniniausias"
+				},
+				"masculine.plural": {
+					"nominative": "žemyniniausi",
+					"genitive": "žemyniniausių",
+					"dative": "žemyniniausiems",
+					"accusative": "žemyniniausius",
+					"instrumental": "žemyniniausiais",
+					"locative": "žemyniniausiuose",
+					"vocative": "žemyniniausi"
+				},
+				"feminine.singular": {
+					"nominative": "žemyniniausia",
+					"genitive": "žemyniniausios",
+					"dative": "žemyniniausiai",
+					"accusative": "žemyniniausią",
+					"instrumental": "žemyniniausia",
+					"locative": "žemyniniausioje",
+					"vocative": "žemyniniausia"
+				},
+				"feminine.plural": {
+					"nominative": "žemyniniausios",
+					"genitive": "žemyniniausių",
+					"dative": "žemyniniausioms",
+					"accusative": "žemyniniausias",
+					"instrumental": "žemyniniausiomis",
+					"locative": "žemyniniausiose",
+					"vocative": "žemyniniausios"
 				}
 			}
 		}

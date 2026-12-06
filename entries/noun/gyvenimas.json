@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gyvẽnimas",
 	"plain": "gyvenimas",
+	"stressedForms": [
+		"gyvẽnimas"
+	],
+	"plainForms": [
+		"gyvenimas",
+		"gyvenimai",
+		"gyvenimo",
+		"gyvenimų",
+		"gyvenimui",
+		"gyvenimams",
+		"gyvenimą",
+		"gyvenimus",
+		"gyvenimu",
+		"gyvenimais",
+		"gyvenime",
+		"gyvenimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gyvẽnimais",
 					"locative": "gyvẽnimuose",
 					"vocative": "gyvẽnimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gyvenimas",
+					"genitive": "gyvenimo",
+					"dative": "gyvenimui",
+					"accusative": "gyvenimą",
+					"instrumental": "gyvenimu",
+					"locative": "gyvenime",
+					"vocative": "gyvenime"
+				},
+				"plural": {
+					"nominative": "gyvenimai",
+					"genitive": "gyvenimų",
+					"dative": "gyvenimams",
+					"accusative": "gyvenimus",
+					"instrumental": "gyvenimais",
+					"locative": "gyvenimuose",
+					"vocative": "gyvenimai"
 				}
 			}
 		}

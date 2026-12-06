@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "lõpas",
 	"plain": "lopas",
+	"stressedForms": [
+		"lõpas"
+	],
+	"plainForms": [
+		"lopas",
+		"lopai",
+		"lopo",
+		"lopų",
+		"lopui",
+		"lopams",
+		"lopą",
+		"lopus",
+		"lopu",
+		"lopais",
+		"lope",
+		"lopuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "lõpais",
 					"locative": "lõpuose",
 					"vocative": "lõpai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "lopas",
+					"genitive": "lopo",
+					"dative": "lopui",
+					"accusative": "lopą",
+					"instrumental": "lopu",
+					"locative": "lope",
+					"vocative": "lope"
+				},
+				"plural": {
+					"nominative": "lopai",
+					"genitive": "lopų",
+					"dative": "lopams",
+					"accusative": "lopus",
+					"instrumental": "lopais",
+					"locative": "lopuose",
+					"vocative": "lopai"
 				}
 			}
 		}

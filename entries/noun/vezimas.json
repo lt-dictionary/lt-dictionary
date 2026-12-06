@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "vežìmas",
 	"plain": "vežimas",
+	"stressedForms": [
+		"vežìmas"
+	],
+	"plainForms": [
+		"vežimas",
+		"vežimai",
+		"vežimo",
+		"vežimų",
+		"vežimui",
+		"vežimams",
+		"vežimą",
+		"vežimus",
+		"vežimu",
+		"vežimais",
+		"vežime",
+		"vežimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "vežìmais",
 					"locative": "vežìmuose",
 					"vocative": "vežìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vežimas",
+					"genitive": "vežimo",
+					"dative": "vežimui",
+					"accusative": "vežimą",
+					"instrumental": "vežimu",
+					"locative": "vežime",
+					"vocative": "vežime"
+				},
+				"plural": {
+					"nominative": "vežimai",
+					"genitive": "vežimų",
+					"dative": "vežimams",
+					"accusative": "vežimus",
+					"instrumental": "vežimais",
+					"locative": "vežimuose",
+					"vocative": "vežimai"
 				}
 			}
 		}

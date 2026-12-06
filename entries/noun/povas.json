@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "põvas",
 	"plain": "povas",
+	"stressedForms": [
+		"põvas"
+	],
+	"plainForms": [
+		"povas",
+		"povai",
+		"povo",
+		"povų",
+		"povui",
+		"povams",
+		"povą",
+		"povus",
+		"povu",
+		"povais",
+		"pove",
+		"povuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "põvais",
 					"locative": "põvuose",
 					"vocative": "põvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "povas",
+					"genitive": "povo",
+					"dative": "povui",
+					"accusative": "povą",
+					"instrumental": "povu",
+					"locative": "pove",
+					"vocative": "pove"
+				},
+				"plural": {
+					"nominative": "povai",
+					"genitive": "povų",
+					"dative": "povams",
+					"accusative": "povus",
+					"instrumental": "povais",
+					"locative": "povuose",
+					"vocative": "povai"
 				}
 			}
 		}

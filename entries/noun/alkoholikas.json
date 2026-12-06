@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "alkohòlikas",
 	"plain": "alkoholikas",
+	"stressedForms": [
+		"alkohòlikas"
+	],
+	"plainForms": [
+		"alkoholikas",
+		"alkoholikai",
+		"alkoholiko",
+		"alkoholikų",
+		"alkoholikui",
+		"alkoholikams",
+		"alkoholiką",
+		"alkoholikus",
+		"alkoholiku",
+		"alkoholikais",
+		"alkoholike",
+		"alkoholikuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "alkohòlikais",
 					"locative": "alkohòlikuose",
 					"vocative": "alkohòlikai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "alkoholikas",
+					"genitive": "alkoholiko",
+					"dative": "alkoholikui",
+					"accusative": "alkoholiką",
+					"instrumental": "alkoholiku",
+					"locative": "alkoholike",
+					"vocative": "alkoholike"
+				},
+				"plural": {
+					"nominative": "alkoholikai",
+					"genitive": "alkoholikų",
+					"dative": "alkoholikams",
+					"accusative": "alkoholikus",
+					"instrumental": "alkoholikais",
+					"locative": "alkoholikuose",
+					"vocative": "alkoholikai"
 				}
 			}
 		}

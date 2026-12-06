@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šviẽsti",
 	"plain": "šviesti",
+	"stressedForms": [
+		"šviẽsti"
+	],
+	"plainForms": [
+		"šviesti",
+		"šviečiu",
+		"šviečiau",
+		"šviesdavau",
+		"šviesiu",
+		"šviesčiau",
+		"švieti",
+		"švietei",
+		"šviesdavai",
+		"šviesi",
+		"šviestum",
+		"šviestumei",
+		"šviečia",
+		"švietė",
+		"šviesdavo",
+		"švies",
+		"šviestų",
+		"šviečiame",
+		"šviečiam",
+		"švietėme",
+		"švietėm",
+		"šviesdavome",
+		"šviesdavom",
+		"šviesime",
+		"šviesim",
+		"šviestumėme",
+		"šviestumėm",
+		"šviestume",
+		"šviečiate",
+		"šviečiat",
+		"švietėte",
+		"švietėt",
+		"šviesdavote",
+		"šviesdavot",
+		"šviesite",
+		"šviesit",
+		"šviestumėte",
+		"šviestumėt",
+		"šviesk",
+		"švieski",
+		"švieskime",
+		"švieskim",
+		"švieskite",
+		"švieskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šviẽsk, šviẽski",
 					"secondPlural": "šviẽskite, šviẽskit",
 					"firstPlural": "šviẽskime, šviẽskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šviečiu",
+					"secondSingular": "švieti",
+					"thirdSingular": "šviečia",
+					"firstPlural": "šviečiame, šviečiam",
+					"secondPlural": "šviečiate, šviečiat",
+					"thirdPlural": "šviečia"
+				},
+				"past": {
+					"firstSingular": "šviečiau",
+					"secondSingular": "švietei",
+					"thirdSingular": "švietė",
+					"firstPlural": "švietėme, švietėm",
+					"secondPlural": "švietėte, švietėt",
+					"thirdPlural": "švietė"
+				},
+				"pastFrequent": {
+					"firstSingular": "šviesdavau",
+					"secondSingular": "šviesdavai",
+					"thirdSingular": "šviesdavo",
+					"firstPlural": "šviesdavome, šviesdavom",
+					"secondPlural": "šviesdavote, šviesdavot",
+					"thirdPlural": "šviesdavo"
+				},
+				"future": {
+					"firstSingular": "šviesiu",
+					"secondSingular": "šviesi",
+					"thirdSingular": "švies",
+					"firstPlural": "šviesime, šviesim",
+					"secondPlural": "šviesite, šviesit",
+					"thirdPlural": "švies"
+				},
+				"conditional": {
+					"firstSingular": "šviesčiau",
+					"secondSingular": "šviestum, šviestumei",
+					"thirdSingular": "šviestų",
+					"firstPlural": "šviestumėme, šviestumėm, šviestume",
+					"secondPlural": "šviestumėte, šviestumėt",
+					"thirdPlural": "šviestų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šviesk, švieski",
+					"secondPlural": "švieskite, švieskit",
+					"firstPlural": "švieskime, švieskim"
 				}
 			}
 		}

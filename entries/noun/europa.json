@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Euròpa",
 	"plain": "Europa",
+	"stressedForms": [
+		"Euròpa"
+	],
+	"plainForms": [
+		"Europa",
+		"Europos",
+		"Europų",
+		"Europai",
+		"Europoms",
+		"Europą",
+		"Europas",
+		"Europomis",
+		"Europoje",
+		"Europose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Euròpomis",
 					"locative": "Euròpose",
 					"vocative": "Euròpos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Europa",
+					"genitive": "Europos",
+					"dative": "Europai",
+					"accusative": "Europą",
+					"instrumental": "Europa",
+					"locative": "Europoje",
+					"vocative": "Europa"
+				},
+				"plural": {
+					"nominative": "Europos",
+					"genitive": "Europų",
+					"dative": "Europoms",
+					"accusative": "Europas",
+					"instrumental": "Europomis",
+					"locative": "Europose",
+					"vocative": "Europos"
 				}
 			}
 		}

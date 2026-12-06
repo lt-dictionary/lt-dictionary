@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsimiñti",
 	"plain": "atsiminti",
+	"stressedForms": [
+		"atsimiñti"
+	],
+	"plainForms": [
+		"atsiminti",
+		"atsimenu",
+		"atsiminiau",
+		"atsimindavau",
+		"atsiminsiu",
+		"atsiminčiau",
+		"atsimeni",
+		"atsiminei",
+		"atsimindavai",
+		"atsiminsi",
+		"atsimintum",
+		"atsimintumei",
+		"atsimena",
+		"atsiminė",
+		"atsimindavo",
+		"atsimins",
+		"atsimintų",
+		"atsimename",
+		"atsimenam",
+		"atsiminėme",
+		"atsiminėm",
+		"atsimindavome",
+		"atsimindavom",
+		"atsiminsime",
+		"atsiminsim",
+		"atsimintumėme",
+		"atsimintumėm",
+		"atsimintume",
+		"atsimenate",
+		"atsimenat",
+		"atsiminėte",
+		"atsiminėt",
+		"atsimindavote",
+		"atsimindavot",
+		"atsiminsite",
+		"atsiminsit",
+		"atsimintumėte",
+		"atsimintumėt",
+		"atsimink",
+		"atsiminki",
+		"atsiminkime",
+		"atsiminkim",
+		"atsiminkite",
+		"atsiminkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsimiñk, atsimiñki",
 					"secondPlural": "atsimiñkite, atsimiñkit",
 					"firstPlural": "atsimiñkime, atsimiñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsimenu",
+					"secondSingular": "atsimeni",
+					"thirdSingular": "atsimena",
+					"firstPlural": "atsimename, atsimenam",
+					"secondPlural": "atsimenate, atsimenat",
+					"thirdPlural": "atsimena"
+				},
+				"past": {
+					"firstSingular": "atsiminiau",
+					"secondSingular": "atsiminei",
+					"thirdSingular": "atsiminė",
+					"firstPlural": "atsiminėme, atsiminėm",
+					"secondPlural": "atsiminėte, atsiminėt",
+					"thirdPlural": "atsiminė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsimindavau",
+					"secondSingular": "atsimindavai",
+					"thirdSingular": "atsimindavo",
+					"firstPlural": "atsimindavome, atsimindavom",
+					"secondPlural": "atsimindavote, atsimindavot",
+					"thirdPlural": "atsimindavo"
+				},
+				"future": {
+					"firstSingular": "atsiminsiu",
+					"secondSingular": "atsiminsi",
+					"thirdSingular": "atsimins",
+					"firstPlural": "atsiminsime, atsiminsim",
+					"secondPlural": "atsiminsite, atsiminsit",
+					"thirdPlural": "atsimins"
+				},
+				"conditional": {
+					"firstSingular": "atsiminčiau",
+					"secondSingular": "atsimintum, atsimintumei",
+					"thirdSingular": "atsimintų",
+					"firstPlural": "atsimintumėme, atsimintumėm, atsimintume",
+					"secondPlural": "atsimintumėte, atsimintumėt",
+					"thirdPlural": "atsimintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsimink, atsiminki",
+					"secondPlural": "atsiminkite, atsiminkit",
+					"firstPlural": "atsiminkime, atsiminkim"
 				}
 			}
 		}

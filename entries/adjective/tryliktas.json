@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "trýliktas",
 	"plain": "tryliktas",
+	"stressedForms": [
+		"trýliktas"
+	],
+	"plainForms": [
+		"tryliktas",
+		"trylikti",
+		"trylikta",
+		"tryliktos",
+		"trylikto",
+		"tryliktų",
+		"tryliktam",
+		"tryliktiems",
+		"tryliktai",
+		"tryliktoms",
+		"tryliktą",
+		"tryliktus",
+		"tryliktu",
+		"tryliktais",
+		"tryliktomis",
+		"tryliktame",
+		"tryliktuose",
+		"tryliktoje",
+		"tryliktose",
+		"tryliktasis",
+		"tryliktieji",
+		"tryliktoji",
+		"tryliktosios",
+		"tryliktojo",
+		"tryliktųjų",
+		"tryliktajam",
+		"tryliktiesiems",
+		"tryliktajai",
+		"tryliktosioms",
+		"tryliktąjį",
+		"tryliktuosius",
+		"tryliktąją",
+		"tryliktąsias",
+		"tryliktuoju",
+		"tryliktaisiais",
+		"tryliktąja",
+		"tryliktosiomis",
+		"tryliktajame",
+		"tryliktuosiuose",
+		"tryliktojoje",
+		"tryliktosiose",
+		"tryliktesnis",
+		"tryliktesni",
+		"tryliktesnė",
+		"tryliktesnės",
+		"tryliktesnio",
+		"tryliktesnių",
+		"tryliktesniam",
+		"tryliktesniems",
+		"tryliktesnei",
+		"tryliktesnėms",
+		"tryliktesnį",
+		"tryliktesnius",
+		"tryliktesnę",
+		"tryliktesnes",
+		"tryliktesniu",
+		"tryliktesniais",
+		"tryliktesne",
+		"tryliktesnėmis",
+		"tryliktesniame",
+		"tryliktesniuose",
+		"tryliktesnėje",
+		"tryliktesnėse",
+		"trylikčiausias",
+		"trylikčiausi",
+		"trylikčiausia",
+		"trylikčiausios",
+		"trylikčiausio",
+		"trylikčiausių",
+		"trylikčiausiam",
+		"trylikčiausiems",
+		"trylikčiausiai",
+		"trylikčiausioms",
+		"trylikčiausią",
+		"trylikčiausius",
+		"trylikčiausiu",
+		"trylikčiausiais",
+		"trylikčiausiomis",
+		"trylikčiausiame",
+		"trylikčiausiuose",
+		"trylikčiausioje",
+		"trylikčiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "trylikčiáusiomis",
 					"locative": "trylikčiáusiose",
 					"vocative": "trylikčiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tryliktas",
+					"genitive": "trylikto",
+					"dative": "tryliktam",
+					"accusative": "tryliktą",
+					"instrumental": "tryliktu",
+					"locative": "tryliktame",
+					"vocative": "tryliktas"
+				},
+				"masculine.plural": {
+					"nominative": "trylikti",
+					"genitive": "tryliktų",
+					"dative": "tryliktiems",
+					"accusative": "tryliktus",
+					"instrumental": "tryliktais",
+					"locative": "tryliktuose",
+					"vocative": "trylikti"
+				},
+				"feminine.singular": {
+					"nominative": "trylikta",
+					"genitive": "tryliktos",
+					"dative": "tryliktai",
+					"accusative": "tryliktą",
+					"instrumental": "trylikta",
+					"locative": "tryliktoje",
+					"vocative": "trylikta"
+				},
+				"feminine.plural": {
+					"nominative": "tryliktos",
+					"genitive": "tryliktų",
+					"dative": "tryliktoms",
+					"accusative": "tryliktas",
+					"instrumental": "tryliktomis",
+					"locative": "tryliktose",
+					"vocative": "tryliktos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tryliktasis",
+					"genitive": "tryliktojo",
+					"dative": "tryliktajam",
+					"accusative": "tryliktąjį",
+					"instrumental": "tryliktuoju",
+					"locative": "tryliktajame",
+					"vocative": "tryliktasis"
+				},
+				"masculine.plural": {
+					"nominative": "tryliktieji",
+					"genitive": "tryliktųjų",
+					"dative": "tryliktiesiems",
+					"accusative": "tryliktuosius",
+					"instrumental": "tryliktaisiais",
+					"locative": "tryliktuosiuose",
+					"vocative": "tryliktieji"
+				},
+				"feminine.singular": {
+					"nominative": "tryliktoji",
+					"genitive": "tryliktosios",
+					"dative": "tryliktajai",
+					"accusative": "tryliktąją",
+					"instrumental": "tryliktąja",
+					"locative": "tryliktojoje",
+					"vocative": "tryliktoji"
+				},
+				"feminine.plural": {
+					"nominative": "tryliktosios",
+					"genitive": "tryliktųjų",
+					"dative": "tryliktosioms",
+					"accusative": "tryliktąsias",
+					"instrumental": "tryliktosiomis",
+					"locative": "tryliktosiose",
+					"vocative": "tryliktosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "tryliktesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "tryliktesnis",
+					"genitive": "tryliktesnio",
+					"dative": "tryliktesniam",
+					"accusative": "tryliktesnį",
+					"instrumental": "tryliktesniu",
+					"locative": "tryliktesniame",
+					"vocative": "tryliktesnis"
+				},
+				"masculine.plural": {
+					"nominative": "tryliktesni",
+					"genitive": "tryliktesnių",
+					"dative": "tryliktesniems",
+					"accusative": "tryliktesnius",
+					"instrumental": "tryliktesniais",
+					"locative": "tryliktesniuose",
+					"vocative": "tryliktesni"
+				},
+				"feminine.singular": {
+					"nominative": "tryliktesnė",
+					"genitive": "tryliktesnės",
+					"dative": "tryliktesnei",
+					"accusative": "tryliktesnę",
+					"instrumental": "tryliktesne",
+					"locative": "tryliktesnėje",
+					"vocative": "tryliktesnė"
+				},
+				"feminine.plural": {
+					"nominative": "tryliktesnės",
+					"genitive": "tryliktesnių",
+					"dative": "tryliktesnėms",
+					"accusative": "tryliktesnes",
+					"instrumental": "tryliktesnėmis",
+					"locative": "tryliktesnėse",
+					"vocative": "tryliktesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "trylikčiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "trylikčiausias",
+					"genitive": "trylikčiausio",
+					"dative": "trylikčiausiam",
+					"accusative": "trylikčiausią",
+					"instrumental": "trylikčiausiu",
+					"locative": "trylikčiausiame",
+					"vocative": "trylikčiausias"
+				},
+				"masculine.plural": {
+					"nominative": "trylikčiausi",
+					"genitive": "trylikčiausių",
+					"dative": "trylikčiausiems",
+					"accusative": "trylikčiausius",
+					"instrumental": "trylikčiausiais",
+					"locative": "trylikčiausiuose",
+					"vocative": "trylikčiausi"
+				},
+				"feminine.singular": {
+					"nominative": "trylikčiausia",
+					"genitive": "trylikčiausios",
+					"dative": "trylikčiausiai",
+					"accusative": "trylikčiausią",
+					"instrumental": "trylikčiausia",
+					"locative": "trylikčiausioje",
+					"vocative": "trylikčiausia"
+				},
+				"feminine.plural": {
+					"nominative": "trylikčiausios",
+					"genitive": "trylikčiausių",
+					"dative": "trylikčiausioms",
+					"accusative": "trylikčiausias",
+					"instrumental": "trylikčiausiomis",
+					"locative": "trylikčiausiose",
+					"vocative": "trylikčiausios"
 				}
 			}
 		}

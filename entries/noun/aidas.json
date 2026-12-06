@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aĩdas",
 	"plain": "aidas",
+	"stressedForms": [
+		"aĩdas"
+	],
+	"plainForms": [
+		"aidas",
+		"aidai",
+		"aido",
+		"aidų",
+		"aidui",
+		"aidams",
+		"aidą",
+		"aidus",
+		"aidu",
+		"aidais",
+		"aide",
+		"aiduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aidaĩs",
 					"locative": "aiduosè",
 					"vocative": "aidaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aidas",
+					"genitive": "aido",
+					"dative": "aidui",
+					"accusative": "aidą",
+					"instrumental": "aidu",
+					"locative": "aide",
+					"vocative": "aide"
+				},
+				"plural": {
+					"nominative": "aidai",
+					"genitive": "aidų",
+					"dative": "aidams",
+					"accusative": "aidus",
+					"instrumental": "aidais",
+					"locative": "aiduose",
+					"vocative": "aidai"
 				}
 			}
 		}

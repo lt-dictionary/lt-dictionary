@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ger̃bti",
 	"plain": "gerbti",
+	"stressedForms": [
+		"ger̃bti"
+	],
+	"plainForms": [
+		"gerbti",
+		"gerbiu",
+		"gerbiau",
+		"gerbdavau",
+		"gerbsiu",
+		"gerbčiau",
+		"gerbi",
+		"gerbei",
+		"gerbdavai",
+		"gerbsi",
+		"gerbtum",
+		"gerbtumei",
+		"gerbia",
+		"gerbė",
+		"gerbdavo",
+		"gerbs",
+		"gerbtų",
+		"gerbiame",
+		"gerbiam",
+		"gerbėme",
+		"gerbėm",
+		"gerbdavome",
+		"gerbdavom",
+		"gerbsime",
+		"gerbsim",
+		"gerbtumėme",
+		"gerbtumėm",
+		"gerbtume",
+		"gerbiate",
+		"gerbiat",
+		"gerbėte",
+		"gerbėt",
+		"gerbdavote",
+		"gerbdavot",
+		"gerbsite",
+		"gerbsit",
+		"gerbtumėte",
+		"gerbtumėt",
+		"gerbk",
+		"gerbki",
+		"gerbkime",
+		"gerbkim",
+		"gerbkite",
+		"gerbkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ger̃bk, ger̃bki",
 					"secondPlural": "ger̃bkite, ger̃bkit",
 					"firstPlural": "ger̃bkime, ger̃bkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gerbiu",
+					"secondSingular": "gerbi",
+					"thirdSingular": "gerbia",
+					"firstPlural": "gerbiame, gerbiam",
+					"secondPlural": "gerbiate, gerbiat",
+					"thirdPlural": "gerbia"
+				},
+				"past": {
+					"firstSingular": "gerbiau",
+					"secondSingular": "gerbei",
+					"thirdSingular": "gerbė",
+					"firstPlural": "gerbėme, gerbėm",
+					"secondPlural": "gerbėte, gerbėt",
+					"thirdPlural": "gerbė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gerbdavau",
+					"secondSingular": "gerbdavai",
+					"thirdSingular": "gerbdavo",
+					"firstPlural": "gerbdavome, gerbdavom",
+					"secondPlural": "gerbdavote, gerbdavot",
+					"thirdPlural": "gerbdavo"
+				},
+				"future": {
+					"firstSingular": "gerbsiu",
+					"secondSingular": "gerbsi",
+					"thirdSingular": "gerbs",
+					"firstPlural": "gerbsime, gerbsim",
+					"secondPlural": "gerbsite, gerbsit",
+					"thirdPlural": "gerbs"
+				},
+				"conditional": {
+					"firstSingular": "gerbčiau",
+					"secondSingular": "gerbtum, gerbtumei",
+					"thirdSingular": "gerbtų",
+					"firstPlural": "gerbtumėme, gerbtumėm, gerbtume",
+					"secondPlural": "gerbtumėte, gerbtumėt",
+					"thirdPlural": "gerbtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gerbk, gerbki",
+					"secondPlural": "gerbkite, gerbkit",
+					"firstPlural": "gerbkime, gerbkim"
 				}
 			}
 		}

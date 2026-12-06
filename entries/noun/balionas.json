@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "baliònas",
 	"plain": "balionas",
+	"stressedForms": [
+		"baliònas"
+	],
+	"plainForms": [
+		"balionas",
+		"balionai",
+		"baliono",
+		"balionų",
+		"balionui",
+		"balionams",
+		"balioną",
+		"balionus",
+		"balionu",
+		"balionais",
+		"balione",
+		"balionuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "baliònais",
 					"locative": "baliònuose",
 					"vocative": "baliònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "balionas",
+					"genitive": "baliono",
+					"dative": "balionui",
+					"accusative": "balioną",
+					"instrumental": "balionu",
+					"locative": "balione",
+					"vocative": "balione"
+				},
+				"plural": {
+					"nominative": "balionai",
+					"genitive": "balionų",
+					"dative": "balionams",
+					"accusative": "balionus",
+					"instrumental": "balionais",
+					"locative": "balionuose",
+					"vocative": "balionai"
 				}
 			}
 		}

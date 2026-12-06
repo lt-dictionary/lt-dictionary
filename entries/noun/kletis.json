@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "klė́tis",
 	"plain": "klėtis",
+	"stressedForms": [
+		"klė́tis"
+	],
+	"plainForms": [
+		"klėtis",
+		"klėtys",
+		"klėties",
+		"klėčių",
+		"klėčiai",
+		"klėtims",
+		"klėtį",
+		"klėtimi",
+		"klėtimis",
+		"klėtyje",
+		"klėtyse",
+		"klėtie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "klė́timis",
 					"locative": "klė́tyse",
 					"vocative": "klė́tys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klėtis",
+					"genitive": "klėties",
+					"dative": "klėčiai",
+					"accusative": "klėtį",
+					"instrumental": "klėtimi",
+					"locative": "klėtyje",
+					"vocative": "klėtie"
+				},
+				"plural": {
+					"nominative": "klėtys",
+					"genitive": "klėčių",
+					"dative": "klėtims",
+					"accusative": "klėtis",
+					"instrumental": "klėtimis",
+					"locative": "klėtyse",
+					"vocative": "klėtys"
 				}
 			}
 		}

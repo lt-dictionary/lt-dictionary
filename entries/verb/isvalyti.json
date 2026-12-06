@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išvalýti",
 	"plain": "išvalyti",
+	"stressedForms": [
+		"išvalýti"
+	],
+	"plainForms": [
+		"išvalyti",
+		"išvalau",
+		"išvaliau",
+		"išvalydavau",
+		"išvalysiu",
+		"išvalyčiau",
+		"išvalai",
+		"išvalei",
+		"išvalydavai",
+		"išvalysi",
+		"išvalytum",
+		"išvalytumei",
+		"išvalo",
+		"išvalė",
+		"išvalydavo",
+		"išvalys",
+		"išvalytų",
+		"išvalome",
+		"išvalom",
+		"išvalėme",
+		"išvalėm",
+		"išvalydavome",
+		"išvalydavom",
+		"išvalysime",
+		"išvalysim",
+		"išvalytumėme",
+		"išvalytumėm",
+		"išvalytume",
+		"išvalote",
+		"išvalot",
+		"išvalėte",
+		"išvalėt",
+		"išvalydavote",
+		"išvalydavot",
+		"išvalysite",
+		"išvalysit",
+		"išvalytumėte",
+		"išvalytumėt",
+		"išvalyk",
+		"išvalyki",
+		"išvalykime",
+		"išvalykim",
+		"išvalykite",
+		"išvalykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išvalýk, išvalýki",
 					"secondPlural": "išvalýkite, išvalýkit",
 					"firstPlural": "išvalýkime, išvalýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išvalau",
+					"secondSingular": "išvalai",
+					"thirdSingular": "išvalo",
+					"firstPlural": "išvalome, išvalom",
+					"secondPlural": "išvalote, išvalot",
+					"thirdPlural": "išvalo"
+				},
+				"past": {
+					"firstSingular": "išvaliau",
+					"secondSingular": "išvalei",
+					"thirdSingular": "išvalė",
+					"firstPlural": "išvalėme, išvalėm",
+					"secondPlural": "išvalėte, išvalėt",
+					"thirdPlural": "išvalė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išvalydavau",
+					"secondSingular": "išvalydavai",
+					"thirdSingular": "išvalydavo",
+					"firstPlural": "išvalydavome, išvalydavom",
+					"secondPlural": "išvalydavote, išvalydavot",
+					"thirdPlural": "išvalydavo"
+				},
+				"future": {
+					"firstSingular": "išvalysiu",
+					"secondSingular": "išvalysi",
+					"thirdSingular": "išvalys",
+					"firstPlural": "išvalysime, išvalysim",
+					"secondPlural": "išvalysite, išvalysit",
+					"thirdPlural": "išvalys"
+				},
+				"conditional": {
+					"firstSingular": "išvalyčiau",
+					"secondSingular": "išvalytum, išvalytumei",
+					"thirdSingular": "išvalytų",
+					"firstPlural": "išvalytumėme, išvalytumėm, išvalytume",
+					"secondPlural": "išvalytumėte, išvalytumėt",
+					"thirdPlural": "išvalytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išvalyk, išvalyki",
+					"secondPlural": "išvalykite, išvalykit",
+					"firstPlural": "išvalykime, išvalykim"
 				}
 			}
 		}

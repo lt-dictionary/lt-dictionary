@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "pėdà",
 	"plain": "pėda",
+	"stressedForms": [
+		"pėdà"
+	],
+	"plainForms": [
+		"pėda",
+		"pėdos",
+		"pėdų",
+		"pėdai",
+		"pėdoms",
+		"pėdą",
+		"pėdas",
+		"pėdomis",
+		"pėdoje",
+		"pėdose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "pėdomìs",
 					"locative": "pėdosè",
 					"vocative": "pė́dos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pėda",
+					"genitive": "pėdos",
+					"dative": "pėdai",
+					"accusative": "pėdą",
+					"instrumental": "pėda",
+					"locative": "pėdoje",
+					"vocative": "pėda"
+				},
+				"plural": {
+					"nominative": "pėdos",
+					"genitive": "pėdų",
+					"dative": "pėdoms",
+					"accusative": "pėdas",
+					"instrumental": "pėdomis",
+					"locative": "pėdose",
+					"vocative": "pėdos"
 				}
 			}
 		}

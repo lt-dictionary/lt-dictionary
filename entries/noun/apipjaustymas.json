@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "apipjáustymas",
 	"plain": "apipjaustymas",
+	"stressedForms": [
+		"apipjáustymas"
+	],
+	"plainForms": [
+		"apipjaustymas",
+		"apipjaustymai",
+		"apipjaustymo",
+		"apipjaustymų",
+		"apipjaustymui",
+		"apipjaustymams",
+		"apipjaustymą",
+		"apipjaustymus",
+		"apipjaustymu",
+		"apipjaustymais",
+		"apipjaustyme",
+		"apipjaustymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "apipjáustymais",
 					"locative": "apipjáustymuose",
 					"vocative": "apipjáustymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "apipjaustymas",
+					"genitive": "apipjaustymo",
+					"dative": "apipjaustymui",
+					"accusative": "apipjaustymą",
+					"instrumental": "apipjaustymu",
+					"locative": "apipjaustyme",
+					"vocative": "apipjaustyme"
+				},
+				"plural": {
+					"nominative": "apipjaustymai",
+					"genitive": "apipjaustymų",
+					"dative": "apipjaustymams",
+					"accusative": "apipjaustymus",
+					"instrumental": "apipjaustymais",
+					"locative": "apipjaustymuose",
+					"vocative": "apipjaustymai"
 				}
 			}
 		}

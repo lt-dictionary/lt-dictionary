@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atver̃ti",
 	"plain": "atverti",
+	"stressedForms": [
+		"atver̃ti"
+	],
+	"plainForms": [
+		"atverti",
+		"atveriu",
+		"atvėriau",
+		"atverdavau",
+		"atversiu",
+		"atverčiau",
+		"atveri",
+		"atvėrei",
+		"atverdavai",
+		"atversi",
+		"atvertum",
+		"atvertumei",
+		"atveria",
+		"atvėrė",
+		"atverdavo",
+		"atvers",
+		"atvertų",
+		"atveriame",
+		"atveriam",
+		"atvėrėme",
+		"atvėrėm",
+		"atverdavome",
+		"atverdavom",
+		"atversime",
+		"atversim",
+		"atvertumėme",
+		"atvertumėm",
+		"atvertume",
+		"atveriate",
+		"atveriat",
+		"atvėrėte",
+		"atvėrėt",
+		"atverdavote",
+		"atverdavot",
+		"atversite",
+		"atversit",
+		"atvertumėte",
+		"atvertumėt",
+		"atverk",
+		"atverki",
+		"atverkime",
+		"atverkim",
+		"atverkite",
+		"atverkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atver̃k, atver̃ki",
 					"secondPlural": "atver̃kite, atver̃kit",
 					"firstPlural": "atver̃kime, atver̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atveriu",
+					"secondSingular": "atveri",
+					"thirdSingular": "atveria",
+					"firstPlural": "atveriame, atveriam",
+					"secondPlural": "atveriate, atveriat",
+					"thirdPlural": "atveria"
+				},
+				"past": {
+					"firstSingular": "atvėriau",
+					"secondSingular": "atvėrei",
+					"thirdSingular": "atvėrė",
+					"firstPlural": "atvėrėme, atvėrėm",
+					"secondPlural": "atvėrėte, atvėrėt",
+					"thirdPlural": "atvėrė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atverdavau",
+					"secondSingular": "atverdavai",
+					"thirdSingular": "atverdavo",
+					"firstPlural": "atverdavome, atverdavom",
+					"secondPlural": "atverdavote, atverdavot",
+					"thirdPlural": "atverdavo"
+				},
+				"future": {
+					"firstSingular": "atversiu",
+					"secondSingular": "atversi",
+					"thirdSingular": "atvers",
+					"firstPlural": "atversime, atversim",
+					"secondPlural": "atversite, atversit",
+					"thirdPlural": "atvers"
+				},
+				"conditional": {
+					"firstSingular": "atverčiau",
+					"secondSingular": "atvertum, atvertumei",
+					"thirdSingular": "atvertų",
+					"firstPlural": "atvertumėme, atvertumėm, atvertume",
+					"secondPlural": "atvertumėte, atvertumėt",
+					"thirdPlural": "atvertų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atverk, atverki",
+					"secondPlural": "atverkite, atverkit",
+					"firstPlural": "atverkime, atverkim"
 				}
 			}
 		}

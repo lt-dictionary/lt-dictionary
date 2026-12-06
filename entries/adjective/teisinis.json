@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "teĩsinis",
 	"plain": "teisinis",
+	"stressedForms": [
+		"teĩsinis"
+	],
+	"plainForms": [
+		"teisinis",
+		"teisiniai",
+		"teisinė",
+		"teisinės",
+		"teisinio",
+		"teisinių",
+		"teisiniam",
+		"teisiniams",
+		"teisinei",
+		"teisinėms",
+		"teisinį",
+		"teisinius",
+		"teisinę",
+		"teisines",
+		"teisiniu",
+		"teisiniais",
+		"teisine",
+		"teisinėmis",
+		"teisiniame",
+		"teisiniuose",
+		"teisinėje",
+		"teisinėse",
+		"teisinysis",
+		"teisinieji",
+		"teisinioji",
+		"teisiniosios",
+		"teisiniojo",
+		"teisiniųjų",
+		"teisiniajam",
+		"teisiniesiems",
+		"teisiniajai",
+		"teisiniosioms",
+		"teisinįjį",
+		"teisiniuosius",
+		"teisiniąją",
+		"teisiniąsias",
+		"teisiniuoju",
+		"teisiniaisiais",
+		"teisiniąja",
+		"teisiniosiomis",
+		"teisiniajame",
+		"teisiniuosiuose",
+		"teisiniojoje",
+		"teisiniosiose",
+		"teisinesnis",
+		"teisinesni",
+		"teisinesnė",
+		"teisinesnės",
+		"teisinesnio",
+		"teisinesnių",
+		"teisinesniam",
+		"teisinesniems",
+		"teisinesnei",
+		"teisinesnėms",
+		"teisinesnį",
+		"teisinesnius",
+		"teisinesnę",
+		"teisinesnes",
+		"teisinesniu",
+		"teisinesniais",
+		"teisinesne",
+		"teisinesnėmis",
+		"teisinesniame",
+		"teisinesniuose",
+		"teisinesnėje",
+		"teisinesnėse",
+		"teisiniausias",
+		"teisiniausi",
+		"teisiniausia",
+		"teisiniausios",
+		"teisiniausio",
+		"teisiniausių",
+		"teisiniausiam",
+		"teisiniausiems",
+		"teisiniausiai",
+		"teisiniausioms",
+		"teisiniausią",
+		"teisiniausius",
+		"teisiniausiu",
+		"teisiniausiais",
+		"teisiniausiomis",
+		"teisiniausiame",
+		"teisiniausiuose",
+		"teisiniausioje",
+		"teisiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "teisiniáusiomis",
 					"locative": "teisiniáusiose",
 					"vocative": "teisiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teisinis",
+					"genitive": "teisinio",
+					"dative": "teisiniam",
+					"accusative": "teisinį",
+					"instrumental": "teisiniu",
+					"locative": "teisiniame",
+					"vocative": "teisinis"
+				},
+				"masculine.plural": {
+					"nominative": "teisiniai",
+					"genitive": "teisinių",
+					"dative": "teisiniams",
+					"accusative": "teisinius",
+					"instrumental": "teisiniais",
+					"locative": "teisiniuose",
+					"vocative": "teisiniai"
+				},
+				"feminine.singular": {
+					"nominative": "teisinė",
+					"genitive": "teisinės",
+					"dative": "teisinei",
+					"accusative": "teisinę",
+					"instrumental": "teisine",
+					"locative": "teisinėje",
+					"vocative": "teisinė"
+				},
+				"feminine.plural": {
+					"nominative": "teisinės",
+					"genitive": "teisinių",
+					"dative": "teisinėms",
+					"accusative": "teisines",
+					"instrumental": "teisinėmis",
+					"locative": "teisinėse",
+					"vocative": "teisinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teisinysis",
+					"genitive": "teisiniojo",
+					"dative": "teisiniajam",
+					"accusative": "teisinįjį",
+					"instrumental": "teisiniuoju",
+					"locative": "teisiniajame",
+					"vocative": "teisinysis"
+				},
+				"masculine.plural": {
+					"nominative": "teisinieji",
+					"genitive": "teisiniųjų",
+					"dative": "teisiniesiems",
+					"accusative": "teisiniuosius",
+					"instrumental": "teisiniaisiais",
+					"locative": "teisiniuosiuose",
+					"vocative": "teisinieji"
+				},
+				"feminine.singular": {
+					"nominative": "teisinioji",
+					"genitive": "teisiniosios",
+					"dative": "teisiniajai",
+					"accusative": "teisiniąją",
+					"instrumental": "teisiniąja",
+					"locative": "teisiniojoje",
+					"vocative": "teisinioji"
+				},
+				"feminine.plural": {
+					"nominative": "teisiniosios",
+					"genitive": "teisiniųjų",
+					"dative": "teisiniosioms",
+					"accusative": "teisiniąsias",
+					"instrumental": "teisiniosiomis",
+					"locative": "teisiniosiose",
+					"vocative": "teisiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "teisinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teisinesnis",
+					"genitive": "teisinesnio",
+					"dative": "teisinesniam",
+					"accusative": "teisinesnį",
+					"instrumental": "teisinesniu",
+					"locative": "teisinesniame",
+					"vocative": "teisinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "teisinesni",
+					"genitive": "teisinesnių",
+					"dative": "teisinesniems",
+					"accusative": "teisinesnius",
+					"instrumental": "teisinesniais",
+					"locative": "teisinesniuose",
+					"vocative": "teisinesni"
+				},
+				"feminine.singular": {
+					"nominative": "teisinesnė",
+					"genitive": "teisinesnės",
+					"dative": "teisinesnei",
+					"accusative": "teisinesnę",
+					"instrumental": "teisinesne",
+					"locative": "teisinesnėje",
+					"vocative": "teisinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "teisinesnės",
+					"genitive": "teisinesnių",
+					"dative": "teisinesnėms",
+					"accusative": "teisinesnes",
+					"instrumental": "teisinesnėmis",
+					"locative": "teisinesnėse",
+					"vocative": "teisinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "teisiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "teisiniausias",
+					"genitive": "teisiniausio",
+					"dative": "teisiniausiam",
+					"accusative": "teisiniausią",
+					"instrumental": "teisiniausiu",
+					"locative": "teisiniausiame",
+					"vocative": "teisiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "teisiniausi",
+					"genitive": "teisiniausių",
+					"dative": "teisiniausiems",
+					"accusative": "teisiniausius",
+					"instrumental": "teisiniausiais",
+					"locative": "teisiniausiuose",
+					"vocative": "teisiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "teisiniausia",
+					"genitive": "teisiniausios",
+					"dative": "teisiniausiai",
+					"accusative": "teisiniausią",
+					"instrumental": "teisiniausia",
+					"locative": "teisiniausioje",
+					"vocative": "teisiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "teisiniausios",
+					"genitive": "teisiniausių",
+					"dative": "teisiniausioms",
+					"accusative": "teisiniausias",
+					"instrumental": "teisiniausiomis",
+					"locative": "teisiniausiose",
+					"vocative": "teisiniausios"
 				}
 			}
 		}

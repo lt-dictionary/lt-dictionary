@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kalbotyrà",
 	"plain": "kalbotyra",
+	"stressedForms": [
+		"kalbotyrà"
+	],
+	"plainForms": [
+		"kalbotyra",
+		"kalbotyros",
+		"kalbotyrų",
+		"kalbotyrai",
+		"kalbotyroms",
+		"kalbotyrą",
+		"kalbotyras",
+		"kalbotyromis",
+		"kalbotyroje",
+		"kalbotyrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kalbotỹromis",
 					"locative": "kalbotỹrose",
 					"vocative": "kalbotỹros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalbotyra",
+					"genitive": "kalbotyros",
+					"dative": "kalbotyrai",
+					"accusative": "kalbotyrą",
+					"instrumental": "kalbotyra",
+					"locative": "kalbotyroje",
+					"vocative": "kalbotyra"
+				},
+				"plural": {
+					"nominative": "kalbotyros",
+					"genitive": "kalbotyrų",
+					"dative": "kalbotyroms",
+					"accusative": "kalbotyras",
+					"instrumental": "kalbotyromis",
+					"locative": "kalbotyrose",
+					"vocative": "kalbotyros"
 				}
 			}
 		}

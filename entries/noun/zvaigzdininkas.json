@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žvaĩgždininkas",
 	"plain": "žvaigždininkas",
+	"stressedForms": [
+		"žvaĩgždininkas"
+	],
+	"plainForms": [
+		"žvaigždininkas",
+		"žvaigždininkai",
+		"žvaigždininko",
+		"žvaigždininkų",
+		"žvaigždininkui",
+		"žvaigždininkams",
+		"žvaigždininką",
+		"žvaigždininkus",
+		"žvaigždininku",
+		"žvaigždininkais",
+		"žvaigždininke",
+		"žvaigždininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žvaĩgždininkais",
 					"locative": "žvaĩgždininkuose",
 					"vocative": "žvaĩgždininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žvaigždininkas",
+					"genitive": "žvaigždininko",
+					"dative": "žvaigždininkui",
+					"accusative": "žvaigždininką",
+					"instrumental": "žvaigždininku",
+					"locative": "žvaigždininke",
+					"vocative": "žvaigždininke"
+				},
+				"plural": {
+					"nominative": "žvaigždininkai",
+					"genitive": "žvaigždininkų",
+					"dative": "žvaigždininkams",
+					"accusative": "žvaigždininkus",
+					"instrumental": "žvaigždininkais",
+					"locative": "žvaigždininkuose",
+					"vocative": "žvaigždininkai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "spórtininkas",
 	"plain": "sportininkas",
+	"stressedForms": [
+		"spórtininkas"
+	],
+	"plainForms": [
+		"sportininkas",
+		"sportininkai",
+		"sportininko",
+		"sportininkų",
+		"sportininkui",
+		"sportininkams",
+		"sportininką",
+		"sportininkus",
+		"sportininku",
+		"sportininkais",
+		"sportininke",
+		"sportininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "spórtininkais",
 					"locative": "spórtininkuose",
 					"vocative": "spórtininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sportininkas",
+					"genitive": "sportininko",
+					"dative": "sportininkui",
+					"accusative": "sportininką",
+					"instrumental": "sportininku",
+					"locative": "sportininke",
+					"vocative": "sportininke"
+				},
+				"plural": {
+					"nominative": "sportininkai",
+					"genitive": "sportininkų",
+					"dative": "sportininkams",
+					"accusative": "sportininkus",
+					"instrumental": "sportininkais",
+					"locative": "sportininkuose",
+					"vocative": "sportininkai"
 				}
 			}
 		}

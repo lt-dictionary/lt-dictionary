@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "skriẽti",
 	"plain": "skrieti",
+	"stressedForms": [
+		"skriẽti"
+	],
+	"plainForms": [
+		"skrieti",
+		"skrieju",
+		"skriejau",
+		"skriedavau",
+		"skriesiu",
+		"skriečiau",
+		"skrieji",
+		"skriejai",
+		"skriedavai",
+		"skriesi",
+		"skrietum",
+		"skrietumei",
+		"skrieja",
+		"skriejo",
+		"skriedavo",
+		"skries",
+		"skrietų",
+		"skriejame",
+		"skriejam",
+		"skriejome",
+		"skriejom",
+		"skriedavome",
+		"skriedavom",
+		"skriesime",
+		"skriesim",
+		"skrietumėme",
+		"skrietumėm",
+		"skrietume",
+		"skriejate",
+		"skriejat",
+		"skriejote",
+		"skriejot",
+		"skriedavote",
+		"skriedavot",
+		"skriesite",
+		"skriesit",
+		"skrietumėte",
+		"skrietumėt",
+		"skriek",
+		"skrieki",
+		"skriekime",
+		"skriekim",
+		"skriekite",
+		"skriekit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "skriẽk, skriẽki",
 					"secondPlural": "skriẽkite, skriẽkit",
 					"firstPlural": "skriẽkime, skriẽkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "skrieju",
+					"secondSingular": "skrieji",
+					"thirdSingular": "skrieja",
+					"firstPlural": "skriejame, skriejam",
+					"secondPlural": "skriejate, skriejat",
+					"thirdPlural": "skrieja"
+				},
+				"past": {
+					"firstSingular": "skriejau",
+					"secondSingular": "skriejai",
+					"thirdSingular": "skriejo",
+					"firstPlural": "skriejome, skriejom",
+					"secondPlural": "skriejote, skriejot",
+					"thirdPlural": "skriejo"
+				},
+				"pastFrequent": {
+					"firstSingular": "skriedavau",
+					"secondSingular": "skriedavai",
+					"thirdSingular": "skriedavo",
+					"firstPlural": "skriedavome, skriedavom",
+					"secondPlural": "skriedavote, skriedavot",
+					"thirdPlural": "skriedavo"
+				},
+				"future": {
+					"firstSingular": "skriesiu",
+					"secondSingular": "skriesi",
+					"thirdSingular": "skries",
+					"firstPlural": "skriesime, skriesim",
+					"secondPlural": "skriesite, skriesit",
+					"thirdPlural": "skries"
+				},
+				"conditional": {
+					"firstSingular": "skriečiau",
+					"secondSingular": "skrietum, skrietumei",
+					"thirdSingular": "skrietų",
+					"firstPlural": "skrietumėme, skrietumėm, skrietume",
+					"secondPlural": "skrietumėte, skrietumėt",
+					"thirdPlural": "skrietų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "skriek, skrieki",
+					"secondPlural": "skriekite, skriekit",
+					"firstPlural": "skriekime, skriekim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "seĩfas",
 	"plain": "seifas",
+	"stressedForms": [
+		"seĩfas"
+	],
+	"plainForms": [
+		"seifas",
+		"seifai",
+		"seifo",
+		"seifų",
+		"seifui",
+		"seifams",
+		"seifą",
+		"seifus",
+		"seifu",
+		"seifais",
+		"seife",
+		"seifuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "seĩfais",
 					"locative": "seĩfuose",
 					"vocative": "seĩfai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "seifas",
+					"genitive": "seifo",
+					"dative": "seifui",
+					"accusative": "seifą",
+					"instrumental": "seifu",
+					"locative": "seife",
+					"vocative": "seife"
+				},
+				"plural": {
+					"nominative": "seifai",
+					"genitive": "seifų",
+					"dative": "seifams",
+					"accusative": "seifus",
+					"instrumental": "seifais",
+					"locative": "seifuose",
+					"vocative": "seifai"
 				}
 			}
 		}

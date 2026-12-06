@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "áusčioti",
 	"plain": "ausčioti",
+	"stressedForms": [
+		"áusčioti"
+	],
+	"plainForms": [
+		"ausčioti",
+		"ausčioju",
+		"ausčiojau",
+		"ausčiodavau",
+		"ausčiosiu",
+		"ausčiočiau",
+		"ausčioji",
+		"ausčiojai",
+		"ausčiodavai",
+		"ausčiosi",
+		"ausčiotum",
+		"ausčiotumei",
+		"ausčioja",
+		"ausčiojo",
+		"ausčiodavo",
+		"ausčios",
+		"ausčiotų",
+		"ausčiojame",
+		"ausčiojam",
+		"ausčiojome",
+		"ausčiojom",
+		"ausčiodavome",
+		"ausčiodavom",
+		"ausčiosime",
+		"ausčiosim",
+		"ausčiotumėme",
+		"ausčiotumėm",
+		"ausčiotume",
+		"ausčiojate",
+		"ausčiojat",
+		"ausčiojote",
+		"ausčiojot",
+		"ausčiodavote",
+		"ausčiodavot",
+		"ausčiosite",
+		"ausčiosit",
+		"ausčiotumėte",
+		"ausčiotumėt",
+		"ausčiok",
+		"ausčioki",
+		"ausčiokime",
+		"ausčiokim",
+		"ausčiokite",
+		"ausčiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "áusčiok, áusčioki",
 					"secondPlural": "áusčiokite, áusčiokit",
 					"firstPlural": "áusčiokime, áusčiokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ausčioju",
+					"secondSingular": "ausčioji",
+					"thirdSingular": "ausčioja",
+					"firstPlural": "ausčiojame, ausčiojam",
+					"secondPlural": "ausčiojate, ausčiojat",
+					"thirdPlural": "ausčioja"
+				},
+				"past": {
+					"firstSingular": "ausčiojau",
+					"secondSingular": "ausčiojai",
+					"thirdSingular": "ausčiojo",
+					"firstPlural": "ausčiojome, ausčiojom",
+					"secondPlural": "ausčiojote, ausčiojot",
+					"thirdPlural": "ausčiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ausčiodavau",
+					"secondSingular": "ausčiodavai",
+					"thirdSingular": "ausčiodavo",
+					"firstPlural": "ausčiodavome, ausčiodavom",
+					"secondPlural": "ausčiodavote, ausčiodavot",
+					"thirdPlural": "ausčiodavo"
+				},
+				"future": {
+					"firstSingular": "ausčiosiu",
+					"secondSingular": "ausčiosi",
+					"thirdSingular": "ausčios",
+					"firstPlural": "ausčiosime, ausčiosim",
+					"secondPlural": "ausčiosite, ausčiosit",
+					"thirdPlural": "ausčios"
+				},
+				"conditional": {
+					"firstSingular": "ausčiočiau",
+					"secondSingular": "ausčiotum, ausčiotumei",
+					"thirdSingular": "ausčiotų",
+					"firstPlural": "ausčiotumėme, ausčiotumėm, ausčiotume",
+					"secondPlural": "ausčiotumėte, ausčiotumėt",
+					"thirdPlural": "ausčiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ausčiok, ausčioki",
+					"secondPlural": "ausčiokite, ausčiokit",
+					"firstPlural": "ausčiokime, ausčiokim"
 				}
 			}
 		}

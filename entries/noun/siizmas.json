@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šiìzmas",
 	"plain": "šiizmas",
+	"stressedForms": [
+		"šiìzmas"
+	],
+	"plainForms": [
+		"šiizmas",
+		"šiizmai",
+		"šiizmo",
+		"šiizmų",
+		"šiizmui",
+		"šiizmams",
+		"šiizmą",
+		"šiizmus",
+		"šiizmu",
+		"šiizmais",
+		"šiizme",
+		"šiizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šiìzmais",
 					"locative": "šiìzmuose",
 					"vocative": "šiìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šiizmas",
+					"genitive": "šiizmo",
+					"dative": "šiizmui",
+					"accusative": "šiizmą",
+					"instrumental": "šiizmu",
+					"locative": "šiizme",
+					"vocative": "šiizme"
+				},
+				"plural": {
+					"nominative": "šiizmai",
+					"genitive": "šiizmų",
+					"dative": "šiizmams",
+					"accusative": "šiizmus",
+					"instrumental": "šiizmais",
+					"locative": "šiizmuose",
+					"vocative": "šiizmai"
 				}
 			}
 		}

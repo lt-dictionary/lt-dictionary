@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "prekiáuti",
 	"plain": "prekiauti",
+	"stressedForms": [
+		"prekiáuti"
+	],
+	"plainForms": [
+		"prekiauti",
+		"prekiauju",
+		"prekiavau",
+		"prekiaudavau",
+		"prekiausiu",
+		"prekiaučiau",
+		"prekiauji",
+		"prekiavai",
+		"prekiaudavai",
+		"prekiausi",
+		"prekiautum",
+		"prekiautumei",
+		"prekiauja",
+		"prekiavo",
+		"prekiaudavo",
+		"prekiaus",
+		"prekiautų",
+		"prekiaujame",
+		"prekiaujam",
+		"prekiavome",
+		"prekiavom",
+		"prekiaudavome",
+		"prekiaudavom",
+		"prekiausime",
+		"prekiausim",
+		"prekiautumėme",
+		"prekiautumėm",
+		"prekiautume",
+		"prekiaujate",
+		"prekiaujat",
+		"prekiavote",
+		"prekiavot",
+		"prekiaudavote",
+		"prekiaudavot",
+		"prekiausite",
+		"prekiausit",
+		"prekiautumėte",
+		"prekiautumėt",
+		"prekiauk",
+		"prekiauki",
+		"prekiaukime",
+		"prekiaukim",
+		"prekiaukite",
+		"prekiaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "prekiáuk, prekiáuki",
 					"secondPlural": "prekiáukite, prekiáukit",
 					"firstPlural": "prekiáukime, prekiáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "prekiauju",
+					"secondSingular": "prekiauji",
+					"thirdSingular": "prekiauja",
+					"firstPlural": "prekiaujame, prekiaujam",
+					"secondPlural": "prekiaujate, prekiaujat",
+					"thirdPlural": "prekiauja"
+				},
+				"past": {
+					"firstSingular": "prekiavau",
+					"secondSingular": "prekiavai",
+					"thirdSingular": "prekiavo",
+					"firstPlural": "prekiavome, prekiavom",
+					"secondPlural": "prekiavote, prekiavot",
+					"thirdPlural": "prekiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "prekiaudavau",
+					"secondSingular": "prekiaudavai",
+					"thirdSingular": "prekiaudavo",
+					"firstPlural": "prekiaudavome, prekiaudavom",
+					"secondPlural": "prekiaudavote, prekiaudavot",
+					"thirdPlural": "prekiaudavo"
+				},
+				"future": {
+					"firstSingular": "prekiausiu",
+					"secondSingular": "prekiausi",
+					"thirdSingular": "prekiaus",
+					"firstPlural": "prekiausime, prekiausim",
+					"secondPlural": "prekiausite, prekiausit",
+					"thirdPlural": "prekiaus"
+				},
+				"conditional": {
+					"firstSingular": "prekiaučiau",
+					"secondSingular": "prekiautum, prekiautumei",
+					"thirdSingular": "prekiautų",
+					"firstPlural": "prekiautumėme, prekiautumėm, prekiautume",
+					"secondPlural": "prekiautumėte, prekiautumėt",
+					"thirdPlural": "prekiautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "prekiauk, prekiauki",
+					"secondPlural": "prekiaukite, prekiaukit",
+					"firstPlural": "prekiaukime, prekiaukim"
 				}
 			}
 		}

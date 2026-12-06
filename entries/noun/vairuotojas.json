@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "vairúotojas",
 	"plain": "vairuotojas",
+	"stressedForms": [
+		"vairúotojas"
+	],
+	"plainForms": [
+		"vairuotojas",
+		"vairuotojai",
+		"vairuotojo",
+		"vairuotojų",
+		"vairuotojui",
+		"vairuotojams",
+		"vairuotoją",
+		"vairuotojus",
+		"vairuotoju",
+		"vairuotojais",
+		"vairuotojuje",
+		"vairuotojuose",
+		"vairuotojau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "vairúotojais",
 					"locative": "vairúotojuose",
 					"vocative": "vairúotojai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vairuotojas",
+					"genitive": "vairuotojo",
+					"dative": "vairuotojui",
+					"accusative": "vairuotoją",
+					"instrumental": "vairuotoju",
+					"locative": "vairuotojuje",
+					"vocative": "vairuotojau"
+				},
+				"plural": {
+					"nominative": "vairuotojai",
+					"genitive": "vairuotojų",
+					"dative": "vairuotojams",
+					"accusative": "vairuotojus",
+					"instrumental": "vairuotojais",
+					"locative": "vairuotojuose",
+					"vocative": "vairuotojai"
 				}
 			}
 		}

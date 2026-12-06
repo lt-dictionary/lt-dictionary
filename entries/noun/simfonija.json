@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "simfònija",
 	"plain": "simfonija",
+	"stressedForms": [
+		"simfònija"
+	],
+	"plainForms": [
+		"simfonija",
+		"simfonijos",
+		"simfonijų",
+		"simfonijai",
+		"simfonijoms",
+		"simfoniją",
+		"simfonijas",
+		"simfonijomis",
+		"simfonijoje",
+		"simfonijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "simfònijomis",
 					"locative": "simfònijose",
 					"vocative": "simfònijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "simfonija",
+					"genitive": "simfonijos",
+					"dative": "simfonijai",
+					"accusative": "simfoniją",
+					"instrumental": "simfonija",
+					"locative": "simfonijoje",
+					"vocative": "simfonija"
+				},
+				"plural": {
+					"nominative": "simfonijos",
+					"genitive": "simfonijų",
+					"dative": "simfonijoms",
+					"accusative": "simfonijas",
+					"instrumental": "simfonijomis",
+					"locative": "simfonijose",
+					"vocative": "simfonijos"
 				}
 			}
 		}

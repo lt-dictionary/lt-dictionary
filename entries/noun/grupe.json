@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "grùpė",
 	"plain": "grupė",
+	"stressedForms": [
+		"grùpė"
+	],
+	"plainForms": [
+		"grupė",
+		"grupės",
+		"grupių",
+		"grupei",
+		"grupėms",
+		"grupę",
+		"grupes",
+		"grupe",
+		"grupėmis",
+		"grupėje",
+		"grupėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "grùpėmis",
 					"locative": "grùpėse",
 					"vocative": "grùpės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "grupė",
+					"genitive": "grupės",
+					"dative": "grupei",
+					"accusative": "grupę",
+					"instrumental": "grupe",
+					"locative": "grupėje",
+					"vocative": "grupe"
+				},
+				"plural": {
+					"nominative": "grupės",
+					"genitive": "grupių",
+					"dative": "grupėms",
+					"accusative": "grupes",
+					"instrumental": "grupėmis",
+					"locative": "grupėse",
+					"vocative": "grupės"
 				}
 			}
 		}

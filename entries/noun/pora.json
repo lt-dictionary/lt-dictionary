@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "porà",
 	"plain": "pora",
+	"stressedForms": [
+		"porà"
+	],
+	"plainForms": [
+		"pora",
+		"poros",
+		"porų",
+		"porai",
+		"poroms",
+		"porą",
+		"poras",
+		"poromis",
+		"poroje",
+		"porose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "poromìs",
 					"locative": "porosè",
 					"vocative": "põros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pora",
+					"genitive": "poros",
+					"dative": "porai",
+					"accusative": "porą",
+					"instrumental": "pora",
+					"locative": "poroje",
+					"vocative": "pora"
+				},
+				"plural": {
+					"nominative": "poros",
+					"genitive": "porų",
+					"dative": "poroms",
+					"accusative": "poras",
+					"instrumental": "poromis",
+					"locative": "porose",
+					"vocative": "poros"
 				}
 			}
 		}

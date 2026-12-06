@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "padė́ti",
 	"plain": "padėti",
+	"stressedForms": [
+		"padė́ti"
+	],
+	"plainForms": [
+		"padėti",
+		"padedu",
+		"padėjau",
+		"padėdavau",
+		"padėsiu",
+		"padėčiau",
+		"padedi",
+		"padėjai",
+		"padėdavai",
+		"padėsi",
+		"padėtum",
+		"padėtumei",
+		"padeda",
+		"padėjo",
+		"padėdavo",
+		"padės",
+		"padėtų",
+		"padedame",
+		"padedam",
+		"padėjome",
+		"padėjom",
+		"padėdavome",
+		"padėdavom",
+		"padėsime",
+		"padėsim",
+		"padėtumėme",
+		"padėtumėm",
+		"padėtume",
+		"padedate",
+		"padedat",
+		"padėjote",
+		"padėjot",
+		"padėdavote",
+		"padėdavot",
+		"padėsite",
+		"padėsit",
+		"padėtumėte",
+		"padėtumėt",
+		"padėk",
+		"padėki",
+		"padėkime",
+		"padėkim",
+		"padėkite",
+		"padėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "padė́k, padė́ki",
 					"secondPlural": "padė́kite, padė́kit",
 					"firstPlural": "padė́kime, padė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "padedu",
+					"secondSingular": "padedi",
+					"thirdSingular": "padeda",
+					"firstPlural": "padedame, padedam",
+					"secondPlural": "padedate, padedat",
+					"thirdPlural": "padeda"
+				},
+				"past": {
+					"firstSingular": "padėjau",
+					"secondSingular": "padėjai",
+					"thirdSingular": "padėjo",
+					"firstPlural": "padėjome, padėjom",
+					"secondPlural": "padėjote, padėjot",
+					"thirdPlural": "padėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "padėdavau",
+					"secondSingular": "padėdavai",
+					"thirdSingular": "padėdavo",
+					"firstPlural": "padėdavome, padėdavom",
+					"secondPlural": "padėdavote, padėdavot",
+					"thirdPlural": "padėdavo"
+				},
+				"future": {
+					"firstSingular": "padėsiu",
+					"secondSingular": "padėsi",
+					"thirdSingular": "padės",
+					"firstPlural": "padėsime, padėsim",
+					"secondPlural": "padėsite, padėsit",
+					"thirdPlural": "padės"
+				},
+				"conditional": {
+					"firstSingular": "padėčiau",
+					"secondSingular": "padėtum, padėtumei",
+					"thirdSingular": "padėtų",
+					"firstPlural": "padėtumėme, padėtumėm, padėtume",
+					"secondPlural": "padėtumėte, padėtumėt",
+					"thirdPlural": "padėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "padėk, padėki",
+					"secondPlural": "padėkite, padėkit",
+					"firstPlural": "padėkime, padėkim"
 				}
 			}
 		}

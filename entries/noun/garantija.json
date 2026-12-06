@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "garántija",
 	"plain": "garantija",
+	"stressedForms": [
+		"garántija"
+	],
+	"plainForms": [
+		"garantija",
+		"garantijos",
+		"garantijų",
+		"garantijai",
+		"garantijoms",
+		"garantiją",
+		"garantijas",
+		"garantijomis",
+		"garantijoje",
+		"garantijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "garántijomis",
 					"locative": "garántijose",
 					"vocative": "garántijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "garantija",
+					"genitive": "garantijos",
+					"dative": "garantijai",
+					"accusative": "garantiją",
+					"instrumental": "garantija",
+					"locative": "garantijoje",
+					"vocative": "garantija"
+				},
+				"plural": {
+					"nominative": "garantijos",
+					"genitive": "garantijų",
+					"dative": "garantijoms",
+					"accusative": "garantijas",
+					"instrumental": "garantijomis",
+					"locative": "garantijose",
+					"vocative": "garantijos"
 				}
 			}
 		}

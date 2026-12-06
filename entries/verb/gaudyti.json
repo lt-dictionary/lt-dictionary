@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gáudyti",
 	"plain": "gaudyti",
+	"stressedForms": [
+		"gáudyti"
+	],
+	"plainForms": [
+		"gaudyti",
+		"gaudau",
+		"gaudžiau",
+		"gaudydavau",
+		"gaudysiu",
+		"gaudyčiau",
+		"gaudai",
+		"gaudei",
+		"gaudydavai",
+		"gaudysi",
+		"gaudytum",
+		"gaudytumei",
+		"gaudo",
+		"gaudė",
+		"gaudydavo",
+		"gaudys",
+		"gaudytų",
+		"gaudome",
+		"gaudom",
+		"gaudėme",
+		"gaudėm",
+		"gaudydavome",
+		"gaudydavom",
+		"gaudysime",
+		"gaudysim",
+		"gaudytumėme",
+		"gaudytumėm",
+		"gaudytume",
+		"gaudote",
+		"gaudot",
+		"gaudėte",
+		"gaudėt",
+		"gaudydavote",
+		"gaudydavot",
+		"gaudysite",
+		"gaudysit",
+		"gaudytumėte",
+		"gaudytumėt",
+		"gaudyk",
+		"gaudyki",
+		"gaudykime",
+		"gaudykim",
+		"gaudykite",
+		"gaudykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gáudyk, gáudyki",
 					"secondPlural": "gáudykite, gáudykit",
 					"firstPlural": "gáudykime, gáudykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gaudau",
+					"secondSingular": "gaudai",
+					"thirdSingular": "gaudo",
+					"firstPlural": "gaudome, gaudom",
+					"secondPlural": "gaudote, gaudot",
+					"thirdPlural": "gaudo"
+				},
+				"past": {
+					"firstSingular": "gaudžiau",
+					"secondSingular": "gaudei",
+					"thirdSingular": "gaudė",
+					"firstPlural": "gaudėme, gaudėm",
+					"secondPlural": "gaudėte, gaudėt",
+					"thirdPlural": "gaudė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gaudydavau",
+					"secondSingular": "gaudydavai",
+					"thirdSingular": "gaudydavo",
+					"firstPlural": "gaudydavome, gaudydavom",
+					"secondPlural": "gaudydavote, gaudydavot",
+					"thirdPlural": "gaudydavo"
+				},
+				"future": {
+					"firstSingular": "gaudysiu",
+					"secondSingular": "gaudysi",
+					"thirdSingular": "gaudys",
+					"firstPlural": "gaudysime, gaudysim",
+					"secondPlural": "gaudysite, gaudysit",
+					"thirdPlural": "gaudys"
+				},
+				"conditional": {
+					"firstSingular": "gaudyčiau",
+					"secondSingular": "gaudytum, gaudytumei",
+					"thirdSingular": "gaudytų",
+					"firstPlural": "gaudytumėme, gaudytumėm, gaudytume",
+					"secondPlural": "gaudytumėte, gaudytumėt",
+					"thirdPlural": "gaudytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gaudyk, gaudyki",
+					"secondPlural": "gaudykite, gaudykit",
+					"firstPlural": "gaudykime, gaudykim"
 				}
 			}
 		}

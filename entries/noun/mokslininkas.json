@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mókslininkas",
 	"plain": "mokslininkas",
+	"stressedForms": [
+		"mókslininkas"
+	],
+	"plainForms": [
+		"mokslininkas",
+		"mokslininkai",
+		"mokslininko",
+		"mokslininkų",
+		"mokslininkui",
+		"mokslininkams",
+		"mokslininką",
+		"mokslininkus",
+		"mokslininku",
+		"mokslininkais",
+		"mokslininke",
+		"mokslininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mókslininkais",
 					"locative": "mókslininkuose",
 					"vocative": "mókslininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mokslininkas",
+					"genitive": "mokslininko",
+					"dative": "mokslininkui",
+					"accusative": "mokslininką",
+					"instrumental": "mokslininku",
+					"locative": "mokslininke",
+					"vocative": "mokslininke"
+				},
+				"plural": {
+					"nominative": "mokslininkai",
+					"genitive": "mokslininkų",
+					"dative": "mokslininkams",
+					"accusative": "mokslininkus",
+					"instrumental": "mokslininkais",
+					"locative": "mokslininkuose",
+					"vocative": "mokslininkai"
 				}
 			}
 		}

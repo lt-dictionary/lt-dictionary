@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "tur̃tinis",
 	"plain": "turtinis",
+	"stressedForms": [
+		"tur̃tinis"
+	],
+	"plainForms": [
+		"turtinis",
+		"turtiniai",
+		"turtinė",
+		"turtinės",
+		"turtinio",
+		"turtinių",
+		"turtiniam",
+		"turtiniams",
+		"turtinei",
+		"turtinėms",
+		"turtinį",
+		"turtinius",
+		"turtinę",
+		"turtines",
+		"turtiniu",
+		"turtiniais",
+		"turtine",
+		"turtinėmis",
+		"turtiniame",
+		"turtiniuose",
+		"turtinėje",
+		"turtinėse",
+		"turtinysis",
+		"turtinieji",
+		"turtinioji",
+		"turtiniosios",
+		"turtiniojo",
+		"turtiniųjų",
+		"turtiniajam",
+		"turtiniesiems",
+		"turtiniajai",
+		"turtiniosioms",
+		"turtinįjį",
+		"turtiniuosius",
+		"turtiniąją",
+		"turtiniąsias",
+		"turtiniuoju",
+		"turtiniaisiais",
+		"turtiniąja",
+		"turtiniosiomis",
+		"turtiniajame",
+		"turtiniuosiuose",
+		"turtiniojoje",
+		"turtiniosiose",
+		"turtinesnis",
+		"turtinesni",
+		"turtinesnė",
+		"turtinesnės",
+		"turtinesnio",
+		"turtinesnių",
+		"turtinesniam",
+		"turtinesniems",
+		"turtinesnei",
+		"turtinesnėms",
+		"turtinesnį",
+		"turtinesnius",
+		"turtinesnę",
+		"turtinesnes",
+		"turtinesniu",
+		"turtinesniais",
+		"turtinesne",
+		"turtinesnėmis",
+		"turtinesniame",
+		"turtinesniuose",
+		"turtinesnėje",
+		"turtinesnėse",
+		"turtiniausias",
+		"turtiniausi",
+		"turtiniausia",
+		"turtiniausios",
+		"turtiniausio",
+		"turtiniausių",
+		"turtiniausiam",
+		"turtiniausiems",
+		"turtiniausiai",
+		"turtiniausioms",
+		"turtiniausią",
+		"turtiniausius",
+		"turtiniausiu",
+		"turtiniausiais",
+		"turtiniausiomis",
+		"turtiniausiame",
+		"turtiniausiuose",
+		"turtiniausioje",
+		"turtiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "turtiniáusiomis",
 					"locative": "turtiniáusiose",
 					"vocative": "turtiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "turtinis",
+					"genitive": "turtinio",
+					"dative": "turtiniam",
+					"accusative": "turtinį",
+					"instrumental": "turtiniu",
+					"locative": "turtiniame",
+					"vocative": "turtinis"
+				},
+				"masculine.plural": {
+					"nominative": "turtiniai",
+					"genitive": "turtinių",
+					"dative": "turtiniams",
+					"accusative": "turtinius",
+					"instrumental": "turtiniais",
+					"locative": "turtiniuose",
+					"vocative": "turtiniai"
+				},
+				"feminine.singular": {
+					"nominative": "turtinė",
+					"genitive": "turtinės",
+					"dative": "turtinei",
+					"accusative": "turtinę",
+					"instrumental": "turtine",
+					"locative": "turtinėje",
+					"vocative": "turtinė"
+				},
+				"feminine.plural": {
+					"nominative": "turtinės",
+					"genitive": "turtinių",
+					"dative": "turtinėms",
+					"accusative": "turtines",
+					"instrumental": "turtinėmis",
+					"locative": "turtinėse",
+					"vocative": "turtinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "turtinysis",
+					"genitive": "turtiniojo",
+					"dative": "turtiniajam",
+					"accusative": "turtinįjį",
+					"instrumental": "turtiniuoju",
+					"locative": "turtiniajame",
+					"vocative": "turtinysis"
+				},
+				"masculine.plural": {
+					"nominative": "turtinieji",
+					"genitive": "turtiniųjų",
+					"dative": "turtiniesiems",
+					"accusative": "turtiniuosius",
+					"instrumental": "turtiniaisiais",
+					"locative": "turtiniuosiuose",
+					"vocative": "turtinieji"
+				},
+				"feminine.singular": {
+					"nominative": "turtinioji",
+					"genitive": "turtiniosios",
+					"dative": "turtiniajai",
+					"accusative": "turtiniąją",
+					"instrumental": "turtiniąja",
+					"locative": "turtiniojoje",
+					"vocative": "turtinioji"
+				},
+				"feminine.plural": {
+					"nominative": "turtiniosios",
+					"genitive": "turtiniųjų",
+					"dative": "turtiniosioms",
+					"accusative": "turtiniąsias",
+					"instrumental": "turtiniosiomis",
+					"locative": "turtiniosiose",
+					"vocative": "turtiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "turtinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "turtinesnis",
+					"genitive": "turtinesnio",
+					"dative": "turtinesniam",
+					"accusative": "turtinesnį",
+					"instrumental": "turtinesniu",
+					"locative": "turtinesniame",
+					"vocative": "turtinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "turtinesni",
+					"genitive": "turtinesnių",
+					"dative": "turtinesniems",
+					"accusative": "turtinesnius",
+					"instrumental": "turtinesniais",
+					"locative": "turtinesniuose",
+					"vocative": "turtinesni"
+				},
+				"feminine.singular": {
+					"nominative": "turtinesnė",
+					"genitive": "turtinesnės",
+					"dative": "turtinesnei",
+					"accusative": "turtinesnę",
+					"instrumental": "turtinesne",
+					"locative": "turtinesnėje",
+					"vocative": "turtinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "turtinesnės",
+					"genitive": "turtinesnių",
+					"dative": "turtinesnėms",
+					"accusative": "turtinesnes",
+					"instrumental": "turtinesnėmis",
+					"locative": "turtinesnėse",
+					"vocative": "turtinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "turtiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "turtiniausias",
+					"genitive": "turtiniausio",
+					"dative": "turtiniausiam",
+					"accusative": "turtiniausią",
+					"instrumental": "turtiniausiu",
+					"locative": "turtiniausiame",
+					"vocative": "turtiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "turtiniausi",
+					"genitive": "turtiniausių",
+					"dative": "turtiniausiems",
+					"accusative": "turtiniausius",
+					"instrumental": "turtiniausiais",
+					"locative": "turtiniausiuose",
+					"vocative": "turtiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "turtiniausia",
+					"genitive": "turtiniausios",
+					"dative": "turtiniausiai",
+					"accusative": "turtiniausią",
+					"instrumental": "turtiniausia",
+					"locative": "turtiniausioje",
+					"vocative": "turtiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "turtiniausios",
+					"genitive": "turtiniausių",
+					"dative": "turtiniausioms",
+					"accusative": "turtiniausias",
+					"instrumental": "turtiniausiomis",
+					"locative": "turtiniausiose",
+					"vocative": "turtiniausios"
 				}
 			}
 		}

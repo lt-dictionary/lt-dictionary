@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "suskaitýti",
 	"plain": "suskaityti",
+	"stressedForms": [
+		"suskaitýti"
+	],
+	"plainForms": [
+		"suskaityti",
+		"suskaitau",
+		"suskaičiau",
+		"suskaitydavau",
+		"suskaitysiu",
+		"suskaityčiau",
+		"suskaitai",
+		"suskaitei",
+		"suskaitydavai",
+		"suskaitysi",
+		"suskaitytum",
+		"suskaitytumei",
+		"suskaito",
+		"suskaitė",
+		"suskaitydavo",
+		"suskaitys",
+		"suskaitytų",
+		"suskaitome",
+		"suskaitom",
+		"suskaitėme",
+		"suskaitėm",
+		"suskaitydavome",
+		"suskaitydavom",
+		"suskaitysime",
+		"suskaitysim",
+		"suskaitytumėme",
+		"suskaitytumėm",
+		"suskaitytume",
+		"suskaitote",
+		"suskaitot",
+		"suskaitėte",
+		"suskaitėt",
+		"suskaitydavote",
+		"suskaitydavot",
+		"suskaitysite",
+		"suskaitysit",
+		"suskaitytumėte",
+		"suskaitytumėt",
+		"suskaityk",
+		"suskaityki",
+		"suskaitykime",
+		"suskaitykim",
+		"suskaitykite",
+		"suskaitykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "suskaitýk, suskaitýki",
 					"secondPlural": "suskaitýkite, suskaitýkit",
 					"firstPlural": "suskaitýkime, suskaitýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "suskaitau",
+					"secondSingular": "suskaitai",
+					"thirdSingular": "suskaito",
+					"firstPlural": "suskaitome, suskaitom",
+					"secondPlural": "suskaitote, suskaitot",
+					"thirdPlural": "suskaito"
+				},
+				"past": {
+					"firstSingular": "suskaičiau",
+					"secondSingular": "suskaitei",
+					"thirdSingular": "suskaitė",
+					"firstPlural": "suskaitėme, suskaitėm",
+					"secondPlural": "suskaitėte, suskaitėt",
+					"thirdPlural": "suskaitė"
+				},
+				"pastFrequent": {
+					"firstSingular": "suskaitydavau",
+					"secondSingular": "suskaitydavai",
+					"thirdSingular": "suskaitydavo",
+					"firstPlural": "suskaitydavome, suskaitydavom",
+					"secondPlural": "suskaitydavote, suskaitydavot",
+					"thirdPlural": "suskaitydavo"
+				},
+				"future": {
+					"firstSingular": "suskaitysiu",
+					"secondSingular": "suskaitysi",
+					"thirdSingular": "suskaitys",
+					"firstPlural": "suskaitysime, suskaitysim",
+					"secondPlural": "suskaitysite, suskaitysit",
+					"thirdPlural": "suskaitys"
+				},
+				"conditional": {
+					"firstSingular": "suskaityčiau",
+					"secondSingular": "suskaitytum, suskaitytumei",
+					"thirdSingular": "suskaitytų",
+					"firstPlural": "suskaitytumėme, suskaitytumėm, suskaitytume",
+					"secondPlural": "suskaitytumėte, suskaitytumėt",
+					"thirdPlural": "suskaitytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "suskaityk, suskaityki",
+					"secondPlural": "suskaitykite, suskaitykit",
+					"firstPlural": "suskaitykime, suskaitykim"
 				}
 			}
 		}

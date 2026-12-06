@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "sielà",
 	"plain": "siela",
+	"stressedForms": [
+		"sielà"
+	],
+	"plainForms": [
+		"siela",
+		"sielos",
+		"sielų",
+		"sielai",
+		"sieloms",
+		"sielą",
+		"sielas",
+		"sielomis",
+		"sieloje",
+		"sielose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "sielomìs",
 					"locative": "sielosè",
 					"vocative": "siẽlos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "siela",
+					"genitive": "sielos",
+					"dative": "sielai",
+					"accusative": "sielą",
+					"instrumental": "siela",
+					"locative": "sieloje",
+					"vocative": "siela"
+				},
+				"plural": {
+					"nominative": "sielos",
+					"genitive": "sielų",
+					"dative": "sieloms",
+					"accusative": "sielas",
+					"instrumental": "sielomis",
+					"locative": "sielose",
+					"vocative": "sielos"
 				}
 			}
 		}

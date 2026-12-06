@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "banknòtas",
 	"plain": "banknotas",
+	"stressedForms": [
+		"banknòtas"
+	],
+	"plainForms": [
+		"banknotas",
+		"banknotai",
+		"banknoto",
+		"banknotų",
+		"banknotui",
+		"banknotams",
+		"banknotą",
+		"banknotus",
+		"banknotu",
+		"banknotais",
+		"banknote",
+		"banknotuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "banknòtais",
 					"locative": "banknòtuose",
 					"vocative": "banknòtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "banknotas",
+					"genitive": "banknoto",
+					"dative": "banknotui",
+					"accusative": "banknotą",
+					"instrumental": "banknotu",
+					"locative": "banknote",
+					"vocative": "banknote"
+				},
+				"plural": {
+					"nominative": "banknotai",
+					"genitive": "banknotų",
+					"dative": "banknotams",
+					"accusative": "banknotus",
+					"instrumental": "banknotais",
+					"locative": "banknotuose",
+					"vocative": "banknotai"
 				}
 			}
 		}

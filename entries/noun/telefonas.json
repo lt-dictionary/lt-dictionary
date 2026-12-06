@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "telefònas",
 	"plain": "telefonas",
+	"stressedForms": [
+		"telefònas"
+	],
+	"plainForms": [
+		"telefonas",
+		"telefonai",
+		"telefono",
+		"telefonų",
+		"telefonui",
+		"telefonams",
+		"telefoną",
+		"telefonus",
+		"telefonu",
+		"telefonais",
+		"telefone",
+		"telefonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "telefònais",
 					"locative": "telefònuose",
 					"vocative": "telefònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "telefonas",
+					"genitive": "telefono",
+					"dative": "telefonui",
+					"accusative": "telefoną",
+					"instrumental": "telefonu",
+					"locative": "telefone",
+					"vocative": "telefone"
+				},
+				"plural": {
+					"nominative": "telefonai",
+					"genitive": "telefonų",
+					"dative": "telefonams",
+					"accusative": "telefonus",
+					"instrumental": "telefonais",
+					"locative": "telefonuose",
+					"vocative": "telefonai"
 				}
 			}
 		}

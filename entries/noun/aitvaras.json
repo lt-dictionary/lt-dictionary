@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aĩtvaras",
 	"plain": "aitvaras",
+	"stressedForms": [
+		"aĩtvaras"
+	],
+	"plainForms": [
+		"aitvaras",
+		"aitvarai",
+		"aitvaro",
+		"aitvarų",
+		"aitvarui",
+		"aitvarams",
+		"aitvarą",
+		"aitvarus",
+		"aitvaru",
+		"aitvarais",
+		"aitvare",
+		"aitvaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aitvaraĩs",
 					"locative": "aitvaruosè",
 					"vocative": "aitvaraĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aitvaras",
+					"genitive": "aitvaro",
+					"dative": "aitvarui",
+					"accusative": "aitvarą",
+					"instrumental": "aitvaru",
+					"locative": "aitvare",
+					"vocative": "aitvare"
+				},
+				"plural": {
+					"nominative": "aitvarai",
+					"genitive": "aitvarų",
+					"dative": "aitvarams",
+					"accusative": "aitvarus",
+					"instrumental": "aitvarais",
+					"locative": "aitvaruose",
+					"vocative": "aitvarai"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "výskupystė",
 	"plain": "vyskupystė",
+	"stressedForms": [
+		"výskupystė"
+	],
+	"plainForms": [
+		"vyskupystė",
+		"vyskupystės",
+		"vyskupysčių",
+		"vyskupystei",
+		"vyskupystėms",
+		"vyskupystę",
+		"vyskupystes",
+		"vyskupyste",
+		"vyskupystėmis",
+		"vyskupystėje",
+		"vyskupystėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "výskupystėmis",
 					"locative": "výskupystėse",
 					"vocative": "výskupystės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vyskupystė",
+					"genitive": "vyskupystės",
+					"dative": "vyskupystei",
+					"accusative": "vyskupystę",
+					"instrumental": "vyskupyste",
+					"locative": "vyskupystėje",
+					"vocative": "vyskupyste"
+				},
+				"plural": {
+					"nominative": "vyskupystės",
+					"genitive": "vyskupysčių",
+					"dative": "vyskupystėms",
+					"accusative": "vyskupystes",
+					"instrumental": "vyskupystėmis",
+					"locative": "vyskupystėse",
+					"vocative": "vyskupystės"
 				}
 			}
 		}

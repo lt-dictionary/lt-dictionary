@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Norvègija",
 	"plain": "Norvegija",
+	"stressedForms": [
+		"Norvègija"
+	],
+	"plainForms": [
+		"Norvegija",
+		"Norvegijos",
+		"Norvegijų",
+		"Norvegijai",
+		"Norvegijoms",
+		"Norvegiją",
+		"Norvegijas",
+		"Norvegijomis",
+		"Norvegijoje",
+		"Norvegijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Norvègijomis",
 					"locative": "Norvègijose",
 					"vocative": "Norvègijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Norvegija",
+					"genitive": "Norvegijos",
+					"dative": "Norvegijai",
+					"accusative": "Norvegiją",
+					"instrumental": "Norvegija",
+					"locative": "Norvegijoje",
+					"vocative": "Norvegija"
+				},
+				"plural": {
+					"nominative": "Norvegijos",
+					"genitive": "Norvegijų",
+					"dative": "Norvegijoms",
+					"accusative": "Norvegijas",
+					"instrumental": "Norvegijomis",
+					"locative": "Norvegijose",
+					"vocative": "Norvegijos"
 				}
 			}
 		}

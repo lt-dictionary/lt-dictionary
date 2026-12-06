@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gar̃binti",
 	"plain": "garbinti",
+	"stressedForms": [
+		"gar̃binti"
+	],
+	"plainForms": [
+		"garbinti",
+		"garbinu",
+		"garbinau",
+		"garbindavau",
+		"garbinsiu",
+		"garbinčiau",
+		"garbini",
+		"garbinai",
+		"garbindavai",
+		"garbinsi",
+		"garbintum",
+		"garbintumei",
+		"garbina",
+		"garbino",
+		"garbindavo",
+		"garbins",
+		"garbintų",
+		"garbiname",
+		"garbinam",
+		"garbinome",
+		"garbinom",
+		"garbindavome",
+		"garbindavom",
+		"garbinsime",
+		"garbinsim",
+		"garbintumėme",
+		"garbintumėm",
+		"garbintume",
+		"garbinate",
+		"garbinat",
+		"garbinote",
+		"garbinot",
+		"garbindavote",
+		"garbindavot",
+		"garbinsite",
+		"garbinsit",
+		"garbintumėte",
+		"garbintumėt",
+		"garbink",
+		"garbinki",
+		"garbinkime",
+		"garbinkim",
+		"garbinkite",
+		"garbinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gar̃bink, gar̃binki",
 					"secondPlural": "gar̃binkite, gar̃binkit",
 					"firstPlural": "gar̃binkime, gar̃binkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "garbinu",
+					"secondSingular": "garbini",
+					"thirdSingular": "garbina",
+					"firstPlural": "garbiname, garbinam",
+					"secondPlural": "garbinate, garbinat",
+					"thirdPlural": "garbina"
+				},
+				"past": {
+					"firstSingular": "garbinau",
+					"secondSingular": "garbinai",
+					"thirdSingular": "garbino",
+					"firstPlural": "garbinome, garbinom",
+					"secondPlural": "garbinote, garbinot",
+					"thirdPlural": "garbino"
+				},
+				"pastFrequent": {
+					"firstSingular": "garbindavau",
+					"secondSingular": "garbindavai",
+					"thirdSingular": "garbindavo",
+					"firstPlural": "garbindavome, garbindavom",
+					"secondPlural": "garbindavote, garbindavot",
+					"thirdPlural": "garbindavo"
+				},
+				"future": {
+					"firstSingular": "garbinsiu",
+					"secondSingular": "garbinsi",
+					"thirdSingular": "garbins",
+					"firstPlural": "garbinsime, garbinsim",
+					"secondPlural": "garbinsite, garbinsit",
+					"thirdPlural": "garbins"
+				},
+				"conditional": {
+					"firstSingular": "garbinčiau",
+					"secondSingular": "garbintum, garbintumei",
+					"thirdSingular": "garbintų",
+					"firstPlural": "garbintumėme, garbintumėm, garbintume",
+					"secondPlural": "garbintumėte, garbintumėt",
+					"thirdPlural": "garbintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "garbink, garbinki",
+					"secondPlural": "garbinkite, garbinkit",
+					"firstPlural": "garbinkime, garbinkim"
 				}
 			}
 		}

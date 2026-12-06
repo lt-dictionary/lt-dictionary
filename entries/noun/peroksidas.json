@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "peroksìdas",
 	"plain": "peroksidas",
+	"stressedForms": [
+		"peroksìdas"
+	],
+	"plainForms": [
+		"peroksidas",
+		"peroksidai",
+		"peroksido",
+		"peroksidų",
+		"peroksidui",
+		"peroksidams",
+		"peroksidą",
+		"peroksidus",
+		"peroksidu",
+		"peroksidais",
+		"perokside",
+		"peroksiduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "peroksìdais",
 					"locative": "peroksìduose",
 					"vocative": "peroksìdai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "peroksidas",
+					"genitive": "peroksido",
+					"dative": "peroksidui",
+					"accusative": "peroksidą",
+					"instrumental": "peroksidu",
+					"locative": "perokside",
+					"vocative": "perokside"
+				},
+				"plural": {
+					"nominative": "peroksidai",
+					"genitive": "peroksidų",
+					"dative": "peroksidams",
+					"accusative": "peroksidus",
+					"instrumental": "peroksidais",
+					"locative": "peroksiduose",
+					"vocative": "peroksidai"
 				}
 			}
 		}

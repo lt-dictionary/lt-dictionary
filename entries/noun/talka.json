@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "talkà",
 	"plain": "talka",
+	"stressedForms": [
+		"talkà"
+	],
+	"plainForms": [
+		"talka",
+		"talkos",
+		"talkų",
+		"talkai",
+		"talkoms",
+		"talką",
+		"talkas",
+		"talkomis",
+		"talkoje",
+		"talkose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "talkomìs",
 					"locative": "talkosè",
 					"vocative": "tal̃kos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "talka",
+					"genitive": "talkos",
+					"dative": "talkai",
+					"accusative": "talką",
+					"instrumental": "talka",
+					"locative": "talkoje",
+					"vocative": "talka"
+				},
+				"plural": {
+					"nominative": "talkos",
+					"genitive": "talkų",
+					"dative": "talkoms",
+					"accusative": "talkas",
+					"instrumental": "talkomis",
+					"locative": "talkose",
+					"vocative": "talkos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "bakteriològija",
 	"plain": "bakteriologija",
+	"stressedForms": [
+		"bakteriològija"
+	],
+	"plainForms": [
+		"bakteriologija",
+		"bakteriologijos",
+		"bakteriologijų",
+		"bakteriologijai",
+		"bakteriologijoms",
+		"bakteriologiją",
+		"bakteriologijas",
+		"bakteriologijomis",
+		"bakteriologijoje",
+		"bakteriologijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "bakteriològijomis",
 					"locative": "bakteriològijose",
 					"vocative": "bakteriològijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bakteriologija",
+					"genitive": "bakteriologijos",
+					"dative": "bakteriologijai",
+					"accusative": "bakteriologiją",
+					"instrumental": "bakteriologija",
+					"locative": "bakteriologijoje",
+					"vocative": "bakteriologija"
+				},
+				"plural": {
+					"nominative": "bakteriologijos",
+					"genitive": "bakteriologijų",
+					"dative": "bakteriologijoms",
+					"accusative": "bakteriologijas",
+					"instrumental": "bakteriologijomis",
+					"locative": "bakteriologijose",
+					"vocative": "bakteriologijos"
 				}
 			}
 		}

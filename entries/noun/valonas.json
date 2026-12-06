@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "valònas",
 	"plain": "valonas",
+	"stressedForms": [
+		"valònas"
+	],
+	"plainForms": [
+		"valonas",
+		"valonai",
+		"valono",
+		"valonų",
+		"valonui",
+		"valonams",
+		"valoną",
+		"valonus",
+		"valonu",
+		"valonais",
+		"valone",
+		"valonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "valònais",
 					"locative": "valònuose",
 					"vocative": "valònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valonas",
+					"genitive": "valono",
+					"dative": "valonui",
+					"accusative": "valoną",
+					"instrumental": "valonu",
+					"locative": "valone",
+					"vocative": "valone"
+				},
+				"plural": {
+					"nominative": "valonai",
+					"genitive": "valonų",
+					"dative": "valonams",
+					"accusative": "valonus",
+					"instrumental": "valonais",
+					"locative": "valonuose",
+					"vocative": "valonai"
 				}
 			}
 		}

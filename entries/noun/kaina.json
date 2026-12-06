@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "káina",
 	"plain": "kaina",
+	"stressedForms": [
+		"káina"
+	],
+	"plainForms": [
+		"kaina",
+		"kainos",
+		"kainų",
+		"kainai",
+		"kainoms",
+		"kainą",
+		"kainas",
+		"kainomis",
+		"kainoje",
+		"kainose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "káinomis",
 					"locative": "káinose",
 					"vocative": "káinos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kaina",
+					"genitive": "kainos",
+					"dative": "kainai",
+					"accusative": "kainą",
+					"instrumental": "kaina",
+					"locative": "kainoje",
+					"vocative": "kaina"
+				},
+				"plural": {
+					"nominative": "kainos",
+					"genitive": "kainų",
+					"dative": "kainoms",
+					"accusative": "kainas",
+					"instrumental": "kainomis",
+					"locative": "kainose",
+					"vocative": "kainos"
 				}
 			}
 		}

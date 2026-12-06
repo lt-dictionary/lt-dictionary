@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "perdalìjimas",
 	"plain": "perdalijimas",
+	"stressedForms": [
+		"perdalìjimas"
+	],
+	"plainForms": [
+		"perdalijimas",
+		"perdalijimai",
+		"perdalijimo",
+		"perdalijimų",
+		"perdalijimui",
+		"perdalijimams",
+		"perdalijimą",
+		"perdalijimus",
+		"perdalijimu",
+		"perdalijimais",
+		"perdalijime",
+		"perdalijimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "perdalìjimais",
 					"locative": "perdalìjimuose",
 					"vocative": "perdalìjimai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "perdalijimas",
+					"genitive": "perdalijimo",
+					"dative": "perdalijimui",
+					"accusative": "perdalijimą",
+					"instrumental": "perdalijimu",
+					"locative": "perdalijime",
+					"vocative": "perdalijime"
+				},
+				"plural": {
+					"nominative": "perdalijimai",
+					"genitive": "perdalijimų",
+					"dative": "perdalijimams",
+					"accusative": "perdalijimus",
+					"instrumental": "perdalijimais",
+					"locative": "perdalijimuose",
+					"vocative": "perdalijimai"
 				}
 			}
 		}

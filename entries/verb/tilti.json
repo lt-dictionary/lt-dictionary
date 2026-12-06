@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "tìlti",
 	"plain": "tilti",
+	"stressedForms": [
+		"tìlti"
+	],
+	"plainForms": [
+		"tilti",
+		"tylu",
+		"tilau",
+		"tildavau",
+		"tilsiu",
+		"tilčiau",
+		"tyli",
+		"tilai",
+		"tildavai",
+		"tilsi",
+		"tiltum",
+		"tiltumei",
+		"tyla",
+		"tilo",
+		"tildavo",
+		"tils",
+		"tiltų",
+		"tylame",
+		"tylam",
+		"tilome",
+		"tilom",
+		"tildavome",
+		"tildavom",
+		"tilsime",
+		"tilsim",
+		"tiltumėme",
+		"tiltumėm",
+		"tiltume",
+		"tylate",
+		"tylat",
+		"tilote",
+		"tilot",
+		"tildavote",
+		"tildavot",
+		"tilsite",
+		"tilsit",
+		"tiltumėte",
+		"tiltumėt",
+		"tilk",
+		"tilki",
+		"tilkime",
+		"tilkim",
+		"tilkite",
+		"tilkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "tìlk, tìlki",
 					"secondPlural": "tìlkite, tìlkit",
 					"firstPlural": "tìlkime, tìlkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tylu",
+					"secondSingular": "tyli",
+					"thirdSingular": "tyla",
+					"firstPlural": "tylame, tylam",
+					"secondPlural": "tylate, tylat",
+					"thirdPlural": "tyla"
+				},
+				"past": {
+					"firstSingular": "tilau",
+					"secondSingular": "tilai",
+					"thirdSingular": "tilo",
+					"firstPlural": "tilome, tilom",
+					"secondPlural": "tilote, tilot",
+					"thirdPlural": "tilo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tildavau",
+					"secondSingular": "tildavai",
+					"thirdSingular": "tildavo",
+					"firstPlural": "tildavome, tildavom",
+					"secondPlural": "tildavote, tildavot",
+					"thirdPlural": "tildavo"
+				},
+				"future": {
+					"firstSingular": "tilsiu",
+					"secondSingular": "tilsi",
+					"thirdSingular": "tils",
+					"firstPlural": "tilsime, tilsim",
+					"secondPlural": "tilsite, tilsit",
+					"thirdPlural": "tils"
+				},
+				"conditional": {
+					"firstSingular": "tilčiau",
+					"secondSingular": "tiltum, tiltumei",
+					"thirdSingular": "tiltų",
+					"firstPlural": "tiltumėme, tiltumėm, tiltume",
+					"secondPlural": "tiltumėte, tiltumėt",
+					"thirdPlural": "tiltų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tilk, tilki",
+					"secondPlural": "tilkite, tilkit",
+					"firstPlural": "tilkime, tilkim"
 				}
 			}
 		}

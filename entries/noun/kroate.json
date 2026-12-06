@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kroãtė",
 	"plain": "kroatė",
+	"stressedForms": [
+		"kroãtė"
+	],
+	"plainForms": [
+		"kroatė",
+		"kroatės",
+		"kroačių",
+		"kroatei",
+		"kroatėms",
+		"kroatę",
+		"kroates",
+		"kroate",
+		"kroatėmis",
+		"kroatėje",
+		"kroatėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kroãtėmis",
 					"locative": "kroãtėse",
 					"vocative": "kroãtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kroatė",
+					"genitive": "kroatės",
+					"dative": "kroatei",
+					"accusative": "kroatę",
+					"instrumental": "kroate",
+					"locative": "kroatėje",
+					"vocative": "kroate"
+				},
+				"plural": {
+					"nominative": "kroatės",
+					"genitive": "kroačių",
+					"dative": "kroatėms",
+					"accusative": "kroates",
+					"instrumental": "kroatėmis",
+					"locative": "kroatėse",
+					"vocative": "kroatės"
 				}
 			}
 		}

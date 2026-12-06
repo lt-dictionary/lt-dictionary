@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šampū̃nas",
 	"plain": "šampūnas",
+	"stressedForms": [
+		"šampū̃nas"
+	],
+	"plainForms": [
+		"šampūnas",
+		"šampūnai",
+		"šampūno",
+		"šampūnų",
+		"šampūnui",
+		"šampūnams",
+		"šampūną",
+		"šampūnus",
+		"šampūnu",
+		"šampūnais",
+		"šampūne",
+		"šampūnuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šampū̃nais",
 					"locative": "šampū̃nuose",
 					"vocative": "šampū̃nai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šampūnas",
+					"genitive": "šampūno",
+					"dative": "šampūnui",
+					"accusative": "šampūną",
+					"instrumental": "šampūnu",
+					"locative": "šampūne",
+					"vocative": "šampūne"
+				},
+				"plural": {
+					"nominative": "šampūnai",
+					"genitive": "šampūnų",
+					"dative": "šampūnams",
+					"accusative": "šampūnus",
+					"instrumental": "šampūnais",
+					"locative": "šampūnuose",
+					"vocative": "šampūnai"
 				}
 			}
 		}

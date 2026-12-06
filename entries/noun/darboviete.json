@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "darbóvietė",
 	"plain": "darbovietė",
+	"stressedForms": [
+		"darbóvietė"
+	],
+	"plainForms": [
+		"darbovietė",
+		"darbovietės",
+		"darboviečių",
+		"darbovietei",
+		"darbovietėms",
+		"darbovietę",
+		"darbovietes",
+		"darboviete",
+		"darbovietėmis",
+		"darbovietėje",
+		"darbovietėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "darbóvietėmis",
 					"locative": "darbóvietėse",
 					"vocative": "darbóvietės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "darbovietė",
+					"genitive": "darbovietės",
+					"dative": "darbovietei",
+					"accusative": "darbovietę",
+					"instrumental": "darboviete",
+					"locative": "darbovietėje",
+					"vocative": "darboviete"
+				},
+				"plural": {
+					"nominative": "darbovietės",
+					"genitive": "darboviečių",
+					"dative": "darbovietėms",
+					"accusative": "darbovietes",
+					"instrumental": "darbovietėmis",
+					"locative": "darbovietėse",
+					"vocative": "darbovietės"
 				}
 			}
 		}

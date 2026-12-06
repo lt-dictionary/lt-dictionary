@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "patiẽkalas",
 	"plain": "patiekalas",
+	"stressedForms": [
+		"patiẽkalas"
+	],
+	"plainForms": [
+		"patiekalas",
+		"patiekalai",
+		"patiekalo",
+		"patiekalų",
+		"patiekalui",
+		"patiekalams",
+		"patiekalą",
+		"patiekalus",
+		"patiekalu",
+		"patiekalais",
+		"patiekale",
+		"patiekaluose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "patiekalaĩs",
 					"locative": "patiekaluosè",
 					"vocative": "patiekalaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "patiekalas",
+					"genitive": "patiekalo",
+					"dative": "patiekalui",
+					"accusative": "patiekalą",
+					"instrumental": "patiekalu",
+					"locative": "patiekale",
+					"vocative": "patiekale"
+				},
+				"plural": {
+					"nominative": "patiekalai",
+					"genitive": "patiekalų",
+					"dative": "patiekalams",
+					"accusative": "patiekalus",
+					"instrumental": "patiekalais",
+					"locative": "patiekaluose",
+					"vocative": "patiekalai"
 				}
 			}
 		}

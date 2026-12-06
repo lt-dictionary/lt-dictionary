@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "ejakuliúoti",
 	"plain": "ejakuliuoti",
+	"stressedForms": [
+		"ejakuliúoti"
+	],
+	"plainForms": [
+		"ejakuliuoti",
+		"ejakuliuoju",
+		"ejakuliavau",
+		"ejakuliuodavau",
+		"ejakuliuosiu",
+		"ejakuliuočiau",
+		"ejakuliuoji",
+		"ejakuliavai",
+		"ejakuliuodavai",
+		"ejakuliuosi",
+		"ejakuliuotum",
+		"ejakuliuotumei",
+		"ejakuliuoja",
+		"ejakuliavo",
+		"ejakuliuodavo",
+		"ejakuliuos",
+		"ejakuliuotų",
+		"ejakuliuojame",
+		"ejakuliuojam",
+		"ejakuliavome",
+		"ejakuliavom",
+		"ejakuliuodavome",
+		"ejakuliuodavom",
+		"ejakuliuosime",
+		"ejakuliuosim",
+		"ejakuliuotumėme",
+		"ejakuliuotumėm",
+		"ejakuliuotume",
+		"ejakuliuojate",
+		"ejakuliuojat",
+		"ejakuliavote",
+		"ejakuliavot",
+		"ejakuliuodavote",
+		"ejakuliuodavot",
+		"ejakuliuosite",
+		"ejakuliuosit",
+		"ejakuliuotumėte",
+		"ejakuliuotumėt",
+		"ejakuliuok",
+		"ejakuliuoki",
+		"ejakuliuokime",
+		"ejakuliuokim",
+		"ejakuliuokite",
+		"ejakuliuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "ejakuliúok, ejakuliúoki",
 					"secondPlural": "ejakuliúokite, ejakuliúokit",
 					"firstPlural": "ejakuliúokime, ejakuliúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "ejakuliuoju",
+					"secondSingular": "ejakuliuoji",
+					"thirdSingular": "ejakuliuoja",
+					"firstPlural": "ejakuliuojame, ejakuliuojam",
+					"secondPlural": "ejakuliuojate, ejakuliuojat",
+					"thirdPlural": "ejakuliuoja"
+				},
+				"past": {
+					"firstSingular": "ejakuliavau",
+					"secondSingular": "ejakuliavai",
+					"thirdSingular": "ejakuliavo",
+					"firstPlural": "ejakuliavome, ejakuliavom",
+					"secondPlural": "ejakuliavote, ejakuliavot",
+					"thirdPlural": "ejakuliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "ejakuliuodavau",
+					"secondSingular": "ejakuliuodavai",
+					"thirdSingular": "ejakuliuodavo",
+					"firstPlural": "ejakuliuodavome, ejakuliuodavom",
+					"secondPlural": "ejakuliuodavote, ejakuliuodavot",
+					"thirdPlural": "ejakuliuodavo"
+				},
+				"future": {
+					"firstSingular": "ejakuliuosiu",
+					"secondSingular": "ejakuliuosi",
+					"thirdSingular": "ejakuliuos",
+					"firstPlural": "ejakuliuosime, ejakuliuosim",
+					"secondPlural": "ejakuliuosite, ejakuliuosit",
+					"thirdPlural": "ejakuliuos"
+				},
+				"conditional": {
+					"firstSingular": "ejakuliuočiau",
+					"secondSingular": "ejakuliuotum, ejakuliuotumei",
+					"thirdSingular": "ejakuliuotų",
+					"firstPlural": "ejakuliuotumėme, ejakuliuotumėm, ejakuliuotume",
+					"secondPlural": "ejakuliuotumėte, ejakuliuotumėt",
+					"thirdPlural": "ejakuliuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ejakuliuok, ejakuliuoki",
+					"secondPlural": "ejakuliuokite, ejakuliuokit",
+					"firstPlural": "ejakuliuokime, ejakuliuokim"
 				}
 			}
 		}

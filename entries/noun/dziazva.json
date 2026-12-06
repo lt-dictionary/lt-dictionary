@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "džiãzva",
 	"plain": "džiazva",
+	"stressedForms": [
+		"džiãzva"
+	],
+	"plainForms": [
+		"džiazva",
+		"džiazvos",
+		"džiazvų",
+		"džiazvai",
+		"džiazvoms",
+		"džiazvą",
+		"džiazvas",
+		"džiazvomis",
+		"džiazvoje",
+		"džiazvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "džiãzvomis",
 					"locative": "džiãzvose",
 					"vocative": "džiãzvos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "džiazva",
+					"genitive": "džiazvos",
+					"dative": "džiazvai",
+					"accusative": "džiazvą",
+					"instrumental": "džiazva",
+					"locative": "džiazvoje",
+					"vocative": "džiazva"
+				},
+				"plural": {
+					"nominative": "džiazvos",
+					"genitive": "džiazvų",
+					"dative": "džiazvoms",
+					"accusative": "džiazvas",
+					"instrumental": "džiazvomis",
+					"locative": "džiazvose",
+					"vocative": "džiazvos"
 				}
 			}
 		}

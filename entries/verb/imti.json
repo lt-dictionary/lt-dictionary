@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "im̃ti",
 	"plain": "imti",
+	"stressedForms": [
+		"im̃ti"
+	],
+	"plainForms": [
+		"imti",
+		"imu",
+		"ėmiau",
+		"imdavau",
+		"imsiu",
+		"imčiau",
+		"imi",
+		"ėmei",
+		"imdavai",
+		"imsi",
+		"imtum",
+		"imtumei",
+		"ima",
+		"ėmė",
+		"imdavo",
+		"ims",
+		"imtų",
+		"imame",
+		"imam",
+		"ėmėme",
+		"ėmėm",
+		"imdavome",
+		"imdavom",
+		"imsime",
+		"imsim",
+		"imtumėme",
+		"imtumėm",
+		"imtume",
+		"imate",
+		"imat",
+		"ėmėte",
+		"ėmėt",
+		"imdavote",
+		"imdavot",
+		"imsite",
+		"imsit",
+		"imtumėte",
+		"imtumėt",
+		"imk",
+		"imki",
+		"imkime",
+		"imkim",
+		"imkite",
+		"imkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "im̃k, im̃ki",
 					"secondPlural": "im̃kite, im̃kit",
 					"firstPlural": "im̃kime, im̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "imu",
+					"secondSingular": "imi",
+					"thirdSingular": "ima",
+					"firstPlural": "imame, imam",
+					"secondPlural": "imate, imat",
+					"thirdPlural": "ima"
+				},
+				"past": {
+					"firstSingular": "ėmiau",
+					"secondSingular": "ėmei",
+					"thirdSingular": "ėmė",
+					"firstPlural": "ėmėme, ėmėm",
+					"secondPlural": "ėmėte, ėmėt",
+					"thirdPlural": "ėmė"
+				},
+				"pastFrequent": {
+					"firstSingular": "imdavau",
+					"secondSingular": "imdavai",
+					"thirdSingular": "imdavo",
+					"firstPlural": "imdavome, imdavom",
+					"secondPlural": "imdavote, imdavot",
+					"thirdPlural": "imdavo"
+				},
+				"future": {
+					"firstSingular": "imsiu",
+					"secondSingular": "imsi",
+					"thirdSingular": "ims",
+					"firstPlural": "imsime, imsim",
+					"secondPlural": "imsite, imsit",
+					"thirdPlural": "ims"
+				},
+				"conditional": {
+					"firstSingular": "imčiau",
+					"secondSingular": "imtum, imtumei",
+					"thirdSingular": "imtų",
+					"firstPlural": "imtumėme, imtumėm, imtume",
+					"secondPlural": "imtumėte, imtumėt",
+					"thirdPlural": "imtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "imk, imki",
+					"secondPlural": "imkite, imkit",
+					"firstPlural": "imkime, imkim"
 				}
 			}
 		}

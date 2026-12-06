@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aprãšymas",
 	"plain": "aprašymas",
+	"stressedForms": [
+		"aprãšymas"
+	],
+	"plainForms": [
+		"aprašymas",
+		"aprašymai",
+		"aprašymo",
+		"aprašymų",
+		"aprašymui",
+		"aprašymams",
+		"aprašymą",
+		"aprašymus",
+		"aprašymu",
+		"aprašymais",
+		"aprašyme",
+		"aprašymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aprãšymais",
 					"locative": "aprãšymuose",
 					"vocative": "aprãšymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aprašymas",
+					"genitive": "aprašymo",
+					"dative": "aprašymui",
+					"accusative": "aprašymą",
+					"instrumental": "aprašymu",
+					"locative": "aprašyme",
+					"vocative": "aprašyme"
+				},
+				"plural": {
+					"nominative": "aprašymai",
+					"genitive": "aprašymų",
+					"dative": "aprašymams",
+					"accusative": "aprašymus",
+					"instrumental": "aprašymais",
+					"locative": "aprašymuose",
+					"vocative": "aprašymai"
 				}
 			}
 		}

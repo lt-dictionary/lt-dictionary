@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "bìlietas",
 	"plain": "bilietas",
+	"stressedForms": [
+		"bìlietas"
+	],
+	"plainForms": [
+		"bilietas",
+		"bilietai",
+		"bilieto",
+		"bilietų",
+		"bilietui",
+		"bilietams",
+		"bilietą",
+		"bilietus",
+		"bilietu",
+		"bilietais",
+		"biliete",
+		"bilietuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "bìlietais",
 					"locative": "bìlietuose",
 					"vocative": "bìlietai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "bilietas",
+					"genitive": "bilieto",
+					"dative": "bilietui",
+					"accusative": "bilietą",
+					"instrumental": "bilietu",
+					"locative": "biliete",
+					"vocative": "biliete"
+				},
+				"plural": {
+					"nominative": "bilietai",
+					"genitive": "bilietų",
+					"dative": "bilietams",
+					"accusative": "bilietus",
+					"instrumental": "bilietais",
+					"locative": "bilietuose",
+					"vocative": "bilietai"
 				}
 			}
 		}

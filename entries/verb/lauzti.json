@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "láužti",
 	"plain": "laužti",
+	"stressedForms": [
+		"láužti"
+	],
+	"plainForms": [
+		"laužti",
+		"laužiu",
+		"laužiau",
+		"lauždavau",
+		"laušiu",
+		"laužčiau",
+		"lauži",
+		"laužei",
+		"lauždavai",
+		"lauši",
+		"laužtum",
+		"laužtumei",
+		"laužia",
+		"laužė",
+		"lauždavo",
+		"lauš",
+		"laužtų",
+		"laužiame",
+		"laužiam",
+		"laužėme",
+		"laužėm",
+		"lauždavome",
+		"lauždavom",
+		"laušime",
+		"laušim",
+		"laužtumėme",
+		"laužtumėm",
+		"laužtume",
+		"laužiate",
+		"laužiat",
+		"laužėte",
+		"laužėt",
+		"lauždavote",
+		"lauždavot",
+		"laušite",
+		"laušit",
+		"laužtumėte",
+		"laužtumėt",
+		"laužk",
+		"laužki",
+		"laužkime",
+		"laužkim",
+		"laužkite",
+		"laužkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "láužk, láužki",
 					"secondPlural": "láužkite, láužkit",
 					"firstPlural": "láužkime, láužkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "laužiu",
+					"secondSingular": "lauži",
+					"thirdSingular": "laužia",
+					"firstPlural": "laužiame, laužiam",
+					"secondPlural": "laužiate, laužiat",
+					"thirdPlural": "laužia"
+				},
+				"past": {
+					"firstSingular": "laužiau",
+					"secondSingular": "laužei",
+					"thirdSingular": "laužė",
+					"firstPlural": "laužėme, laužėm",
+					"secondPlural": "laužėte, laužėt",
+					"thirdPlural": "laužė"
+				},
+				"pastFrequent": {
+					"firstSingular": "lauždavau",
+					"secondSingular": "lauždavai",
+					"thirdSingular": "lauždavo",
+					"firstPlural": "lauždavome, lauždavom",
+					"secondPlural": "lauždavote, lauždavot",
+					"thirdPlural": "lauždavo"
+				},
+				"future": {
+					"firstSingular": "laušiu",
+					"secondSingular": "lauši",
+					"thirdSingular": "lauš",
+					"firstPlural": "laušime, laušim",
+					"secondPlural": "laušite, laušit",
+					"thirdPlural": "lauš"
+				},
+				"conditional": {
+					"firstSingular": "laužčiau",
+					"secondSingular": "laužtum, laužtumei",
+					"thirdSingular": "laužtų",
+					"firstPlural": "laužtumėme, laužtumėm, laužtume",
+					"secondPlural": "laužtumėte, laužtumėt",
+					"thirdPlural": "laužtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "laužk, laužki",
+					"secondPlural": "laužkite, laužkit",
+					"firstPlural": "laužkime, laužkim"
 				}
 			}
 		}

@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "liemẽnė",
 	"plain": "liemenė",
+	"stressedForms": [
+		"liemẽnė"
+	],
+	"plainForms": [
+		"liemenė",
+		"liemenės",
+		"liemenių",
+		"liemenei",
+		"liemenėms",
+		"liemenę",
+		"liemenes",
+		"liemene",
+		"liemenėmis",
+		"liemenėje",
+		"liemenėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "liemẽnėmis",
 					"locative": "liemẽnėse",
 					"vocative": "liemẽnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "liemenė",
+					"genitive": "liemenės",
+					"dative": "liemenei",
+					"accusative": "liemenę",
+					"instrumental": "liemene",
+					"locative": "liemenėje",
+					"vocative": "liemene"
+				},
+				"plural": {
+					"nominative": "liemenės",
+					"genitive": "liemenių",
+					"dative": "liemenėms",
+					"accusative": "liemenes",
+					"instrumental": "liemenėmis",
+					"locative": "liemenėse",
+					"vocative": "liemenės"
 				}
 			}
 		}

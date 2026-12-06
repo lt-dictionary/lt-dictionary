@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "leukocìtas",
 	"plain": "leukocitas",
+	"stressedForms": [
+		"leukocìtas"
+	],
+	"plainForms": [
+		"leukocitas",
+		"leukocitai",
+		"leukocito",
+		"leukocitų",
+		"leukocitui",
+		"leukocitams",
+		"leukocitą",
+		"leukocitus",
+		"leukocitu",
+		"leukocitais",
+		"leukocite",
+		"leukocituose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "leukocìtais",
 					"locative": "leukocìtuose",
 					"vocative": "leukocìtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "leukocitas",
+					"genitive": "leukocito",
+					"dative": "leukocitui",
+					"accusative": "leukocitą",
+					"instrumental": "leukocitu",
+					"locative": "leukocite",
+					"vocative": "leukocite"
+				},
+				"plural": {
+					"nominative": "leukocitai",
+					"genitive": "leukocitų",
+					"dative": "leukocitams",
+					"accusative": "leukocitus",
+					"instrumental": "leukocitais",
+					"locative": "leukocituose",
+					"vocative": "leukocitai"
 				}
 			}
 		}

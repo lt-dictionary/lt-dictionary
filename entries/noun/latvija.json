@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Lãtvija",
 	"plain": "Latvija",
+	"stressedForms": [
+		"Lãtvija"
+	],
+	"plainForms": [
+		"Latvija",
+		"Latvijos",
+		"Latvijų",
+		"Latvijai",
+		"Latvijoms",
+		"Latviją",
+		"Latvijas",
+		"Latvijomis",
+		"Latvijoje",
+		"Latvijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Lãtvijomis",
 					"locative": "Lãtvijose",
 					"vocative": "Lãtvijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Latvija",
+					"genitive": "Latvijos",
+					"dative": "Latvijai",
+					"accusative": "Latviją",
+					"instrumental": "Latvija",
+					"locative": "Latvijoje",
+					"vocative": "Latvija"
+				},
+				"plural": {
+					"nominative": "Latvijos",
+					"genitive": "Latvijų",
+					"dative": "Latvijoms",
+					"accusative": "Latvijas",
+					"instrumental": "Latvijomis",
+					"locative": "Latvijose",
+					"vocative": "Latvijos"
 				}
 			}
 		}

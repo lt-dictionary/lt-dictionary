@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atsiprašýti",
 	"plain": "atsiprašyti",
+	"stressedForms": [
+		"atsiprašýti"
+	],
+	"plainForms": [
+		"atsiprašyti",
+		"atsiprašau",
+		"atsiprašiau",
+		"atsiprašydavau",
+		"atsiprašysiu",
+		"atsiprašyčiau",
+		"atsiprašai",
+		"atsiprašei",
+		"atsiprašydavai",
+		"atsiprašysi",
+		"atsiprašytum",
+		"atsiprašytumei",
+		"atsiprašo",
+		"atsiprašė",
+		"atsiprašydavo",
+		"atsiprašys",
+		"atsiprašytų",
+		"atsiprašome",
+		"atsiprašom",
+		"atsiprašėme",
+		"atsiprašėm",
+		"atsiprašydavome",
+		"atsiprašydavom",
+		"atsiprašysime",
+		"atsiprašysim",
+		"atsiprašytumėme",
+		"atsiprašytumėm",
+		"atsiprašytume",
+		"atsiprašote",
+		"atsiprašot",
+		"atsiprašėte",
+		"atsiprašėt",
+		"atsiprašydavote",
+		"atsiprašydavot",
+		"atsiprašysite",
+		"atsiprašysit",
+		"atsiprašytumėte",
+		"atsiprašytumėt",
+		"atsiprašyk",
+		"atsiprašyki",
+		"atsiprašykime",
+		"atsiprašykim",
+		"atsiprašykite",
+		"atsiprašykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atsiprašýk, atsiprašýki",
 					"secondPlural": "atsiprašýkite, atsiprašýkit",
 					"firstPlural": "atsiprašýkime, atsiprašýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atsiprašau",
+					"secondSingular": "atsiprašai",
+					"thirdSingular": "atsiprašo",
+					"firstPlural": "atsiprašome, atsiprašom",
+					"secondPlural": "atsiprašote, atsiprašot",
+					"thirdPlural": "atsiprašo"
+				},
+				"past": {
+					"firstSingular": "atsiprašiau",
+					"secondSingular": "atsiprašei",
+					"thirdSingular": "atsiprašė",
+					"firstPlural": "atsiprašėme, atsiprašėm",
+					"secondPlural": "atsiprašėte, atsiprašėt",
+					"thirdPlural": "atsiprašė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atsiprašydavau",
+					"secondSingular": "atsiprašydavai",
+					"thirdSingular": "atsiprašydavo",
+					"firstPlural": "atsiprašydavome, atsiprašydavom",
+					"secondPlural": "atsiprašydavote, atsiprašydavot",
+					"thirdPlural": "atsiprašydavo"
+				},
+				"future": {
+					"firstSingular": "atsiprašysiu",
+					"secondSingular": "atsiprašysi",
+					"thirdSingular": "atsiprašys",
+					"firstPlural": "atsiprašysime, atsiprašysim",
+					"secondPlural": "atsiprašysite, atsiprašysit",
+					"thirdPlural": "atsiprašys"
+				},
+				"conditional": {
+					"firstSingular": "atsiprašyčiau",
+					"secondSingular": "atsiprašytum, atsiprašytumei",
+					"thirdSingular": "atsiprašytų",
+					"firstPlural": "atsiprašytumėme, atsiprašytumėm, atsiprašytume",
+					"secondPlural": "atsiprašytumėte, atsiprašytumėt",
+					"thirdPlural": "atsiprašytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atsiprašyk, atsiprašyki",
+					"secondPlural": "atsiprašykite, atsiprašykit",
+					"firstPlural": "atsiprašykime, atsiprašykim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sė́sti",
 	"plain": "sėsti",
+	"stressedForms": [
+		"sė́sti"
+	],
+	"plainForms": [
+		"sėsti",
+		"sėdu",
+		"sėdau",
+		"sėsdavau",
+		"sėsiu",
+		"sėsčiau",
+		"sėdi",
+		"sėdai",
+		"sėsdavai",
+		"sėsi",
+		"sėstum",
+		"sėstumei",
+		"sėda",
+		"sėdo",
+		"sėsdavo",
+		"sės",
+		"sėstų",
+		"sėdame",
+		"sėdam",
+		"sėdome",
+		"sėdom",
+		"sėsdavome",
+		"sėsdavom",
+		"sėsime",
+		"sėsim",
+		"sėstumėme",
+		"sėstumėm",
+		"sėstume",
+		"sėdate",
+		"sėdat",
+		"sėdote",
+		"sėdot",
+		"sėsdavote",
+		"sėsdavot",
+		"sėsite",
+		"sėsit",
+		"sėstumėte",
+		"sėstumėt",
+		"sėsk",
+		"sėski",
+		"sėskime",
+		"sėskim",
+		"sėskite",
+		"sėskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sė́sk, sė́ski",
 					"secondPlural": "sė́skite, sė́skit",
 					"firstPlural": "sė́skime, sė́skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sėdu",
+					"secondSingular": "sėdi",
+					"thirdSingular": "sėda",
+					"firstPlural": "sėdame, sėdam",
+					"secondPlural": "sėdate, sėdat",
+					"thirdPlural": "sėda"
+				},
+				"past": {
+					"firstSingular": "sėdau",
+					"secondSingular": "sėdai",
+					"thirdSingular": "sėdo",
+					"firstPlural": "sėdome, sėdom",
+					"secondPlural": "sėdote, sėdot",
+					"thirdPlural": "sėdo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sėsdavau",
+					"secondSingular": "sėsdavai",
+					"thirdSingular": "sėsdavo",
+					"firstPlural": "sėsdavome, sėsdavom",
+					"secondPlural": "sėsdavote, sėsdavot",
+					"thirdPlural": "sėsdavo"
+				},
+				"future": {
+					"firstSingular": "sėsiu",
+					"secondSingular": "sėsi",
+					"thirdSingular": "sės",
+					"firstPlural": "sėsime, sėsim",
+					"secondPlural": "sėsite, sėsit",
+					"thirdPlural": "sės"
+				},
+				"conditional": {
+					"firstSingular": "sėsčiau",
+					"secondSingular": "sėstum, sėstumei",
+					"thirdSingular": "sėstų",
+					"firstPlural": "sėstumėme, sėstumėm, sėstume",
+					"secondPlural": "sėstumėte, sėstumėt",
+					"thirdPlural": "sėstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sėsk, sėski",
+					"secondPlural": "sėskite, sėskit",
+					"firstPlural": "sėskime, sėskim"
 				}
 			}
 		}

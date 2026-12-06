@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ãplankas",
 	"plain": "aplankas",
+	"stressedForms": [
+		"ãplankas"
+	],
+	"plainForms": [
+		"aplankas",
+		"aplankai",
+		"aplanko",
+		"aplankų",
+		"aplankui",
+		"aplankams",
+		"aplanką",
+		"aplankus",
+		"aplanku",
+		"aplankais",
+		"aplanke",
+		"aplankuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aplankaĩs",
 					"locative": "aplankuosè",
 					"vocative": "aplankaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aplankas",
+					"genitive": "aplanko",
+					"dative": "aplankui",
+					"accusative": "aplanką",
+					"instrumental": "aplanku",
+					"locative": "aplanke",
+					"vocative": "aplanke"
+				},
+				"plural": {
+					"nominative": "aplankai",
+					"genitive": "aplankų",
+					"dative": "aplankams",
+					"accusative": "aplankus",
+					"instrumental": "aplankais",
+					"locative": "aplankuose",
+					"vocative": "aplankai"
 				}
 			}
 		}

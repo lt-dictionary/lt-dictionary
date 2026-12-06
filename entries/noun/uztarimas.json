@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "užtarìmas",
 	"plain": "užtarimas",
+	"stressedForms": [
+		"užtarìmas"
+	],
+	"plainForms": [
+		"užtarimas",
+		"užtarimai",
+		"užtarimo",
+		"užtarimų",
+		"užtarimui",
+		"užtarimams",
+		"užtarimą",
+		"užtarimus",
+		"užtarimu",
+		"užtarimais",
+		"užtarime",
+		"užtarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "užtarìmais",
 					"locative": "užtarìmuose",
 					"vocative": "užtarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "užtarimas",
+					"genitive": "užtarimo",
+					"dative": "užtarimui",
+					"accusative": "užtarimą",
+					"instrumental": "užtarimu",
+					"locative": "užtarime",
+					"vocative": "užtarime"
+				},
+				"plural": {
+					"nominative": "užtarimai",
+					"genitive": "užtarimų",
+					"dative": "užtarimams",
+					"accusative": "užtarimus",
+					"instrumental": "užtarimais",
+					"locative": "užtarimuose",
+					"vocative": "užtarimai"
 				}
 			}
 		}

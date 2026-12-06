@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pašãlinti",
 	"plain": "pašalinti",
+	"stressedForms": [
+		"pašãlinti"
+	],
+	"plainForms": [
+		"pašalinti",
+		"pašalinu",
+		"pašalinau",
+		"pašalindavau",
+		"pašalinsiu",
+		"pašalinčiau",
+		"pašalini",
+		"pašalinai",
+		"pašalindavai",
+		"pašalinsi",
+		"pašalintum",
+		"pašalintumei",
+		"pašalina",
+		"pašalino",
+		"pašalindavo",
+		"pašalins",
+		"pašalintų",
+		"pašaliname",
+		"pašalinam",
+		"pašalinome",
+		"pašalinom",
+		"pašalindavome",
+		"pašalindavom",
+		"pašalinsime",
+		"pašalinsim",
+		"pašalintumėme",
+		"pašalintumėm",
+		"pašalintume",
+		"pašalinate",
+		"pašalinat",
+		"pašalinote",
+		"pašalinot",
+		"pašalindavote",
+		"pašalindavot",
+		"pašalinsite",
+		"pašalinsit",
+		"pašalintumėte",
+		"pašalintumėt",
+		"pašalink",
+		"pašalinki",
+		"pašalinkime",
+		"pašalinkim",
+		"pašalinkite",
+		"pašalinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pašãlink, pašãlinki",
 					"secondPlural": "pašãlinkite, pašãlinkit",
 					"firstPlural": "pašãlinkime, pašãlinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pašalinu",
+					"secondSingular": "pašalini",
+					"thirdSingular": "pašalina",
+					"firstPlural": "pašaliname, pašalinam",
+					"secondPlural": "pašalinate, pašalinat",
+					"thirdPlural": "pašalina"
+				},
+				"past": {
+					"firstSingular": "pašalinau",
+					"secondSingular": "pašalinai",
+					"thirdSingular": "pašalino",
+					"firstPlural": "pašalinome, pašalinom",
+					"secondPlural": "pašalinote, pašalinot",
+					"thirdPlural": "pašalino"
+				},
+				"pastFrequent": {
+					"firstSingular": "pašalindavau",
+					"secondSingular": "pašalindavai",
+					"thirdSingular": "pašalindavo",
+					"firstPlural": "pašalindavome, pašalindavom",
+					"secondPlural": "pašalindavote, pašalindavot",
+					"thirdPlural": "pašalindavo"
+				},
+				"future": {
+					"firstSingular": "pašalinsiu",
+					"secondSingular": "pašalinsi",
+					"thirdSingular": "pašalins",
+					"firstPlural": "pašalinsime, pašalinsim",
+					"secondPlural": "pašalinsite, pašalinsit",
+					"thirdPlural": "pašalins"
+				},
+				"conditional": {
+					"firstSingular": "pašalinčiau",
+					"secondSingular": "pašalintum, pašalintumei",
+					"thirdSingular": "pašalintų",
+					"firstPlural": "pašalintumėme, pašalintumėm, pašalintume",
+					"secondPlural": "pašalintumėte, pašalintumėt",
+					"thirdPlural": "pašalintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pašalink, pašalinki",
+					"secondPlural": "pašalinkite, pašalinkit",
+					"firstPlural": "pašalinkime, pašalinkim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "laĩkraštis",
 	"plain": "laikraštis",
+	"stressedForms": [
+		"laĩkraštis"
+	],
+	"plainForms": [
+		"laikraštis",
+		"laikraščiai",
+		"laikraščio",
+		"laikraščių",
+		"laikraščiui",
+		"laikraščiams",
+		"laikraštį",
+		"laikraščius",
+		"laikraščiu",
+		"laikraščiais",
+		"laikraštyje",
+		"laikraščiuose",
+		"laikrašti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "laĩkraščiais",
 					"locative": "laĩkraščiuose",
 					"vocative": "laĩkraščiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laikraštis",
+					"genitive": "laikraščio",
+					"dative": "laikraščiui",
+					"accusative": "laikraštį",
+					"instrumental": "laikraščiu",
+					"locative": "laikraštyje",
+					"vocative": "laikrašti"
+				},
+				"plural": {
+					"nominative": "laikraščiai",
+					"genitive": "laikraščių",
+					"dative": "laikraščiams",
+					"accusative": "laikraščius",
+					"instrumental": "laikraščiais",
+					"locative": "laikraščiuose",
+					"vocative": "laikraščiai"
 				}
 			}
 		}

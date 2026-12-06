@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sutarìmas",
 	"plain": "sutarimas",
+	"stressedForms": [
+		"sutarìmas"
+	],
+	"plainForms": [
+		"sutarimas",
+		"sutarimai",
+		"sutarimo",
+		"sutarimų",
+		"sutarimui",
+		"sutarimams",
+		"sutarimą",
+		"sutarimus",
+		"sutarimu",
+		"sutarimais",
+		"sutarime",
+		"sutarimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sutarìmais",
 					"locative": "sutarìmuose",
 					"vocative": "sutarìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sutarimas",
+					"genitive": "sutarimo",
+					"dative": "sutarimui",
+					"accusative": "sutarimą",
+					"instrumental": "sutarimu",
+					"locative": "sutarime",
+					"vocative": "sutarime"
+				},
+				"plural": {
+					"nominative": "sutarimai",
+					"genitive": "sutarimų",
+					"dative": "sutarimams",
+					"accusative": "sutarimus",
+					"instrumental": "sutarimais",
+					"locative": "sutarimuose",
+					"vocative": "sutarimai"
 				}
 			}
 		}

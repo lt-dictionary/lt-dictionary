@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "dokumentãcija",
 	"plain": "dokumentacija",
+	"stressedForms": [
+		"dokumentãcija"
+	],
+	"plainForms": [
+		"dokumentacija",
+		"dokumentacijos",
+		"dokumentacijų",
+		"dokumentacijai",
+		"dokumentacijoms",
+		"dokumentaciją",
+		"dokumentacijas",
+		"dokumentacijomis",
+		"dokumentacijoje",
+		"dokumentacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "dokumentãcijomis",
 					"locative": "dokumentãcijose",
 					"vocative": "dokumentãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "dokumentacija",
+					"genitive": "dokumentacijos",
+					"dative": "dokumentacijai",
+					"accusative": "dokumentaciją",
+					"instrumental": "dokumentacija",
+					"locative": "dokumentacijoje",
+					"vocative": "dokumentacija"
+				},
+				"plural": {
+					"nominative": "dokumentacijos",
+					"genitive": "dokumentacijų",
+					"dative": "dokumentacijoms",
+					"accusative": "dokumentacijas",
+					"instrumental": "dokumentacijomis",
+					"locative": "dokumentacijose",
+					"vocative": "dokumentacijos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "plū́kti",
 	"plain": "plūkti",
+	"stressedForms": [
+		"plū́kti"
+	],
+	"plainForms": [
+		"plūkti",
+		"plūkiu",
+		"plūkiau",
+		"plūkdavau",
+		"plūksiu",
+		"plūkčiau",
+		"plūki",
+		"plūkei",
+		"plūkdavai",
+		"plūksi",
+		"plūktum",
+		"plūktumei",
+		"plūkia",
+		"plūkė",
+		"plūkdavo",
+		"plūks",
+		"plūktų",
+		"plūkiame",
+		"plūkiam",
+		"plūkėme",
+		"plūkėm",
+		"plūkdavome",
+		"plūkdavom",
+		"plūksime",
+		"plūksim",
+		"plūktumėme",
+		"plūktumėm",
+		"plūktume",
+		"plūkiate",
+		"plūkiat",
+		"plūkėte",
+		"plūkėt",
+		"plūkdavote",
+		"plūkdavot",
+		"plūksite",
+		"plūksit",
+		"plūktumėte",
+		"plūktumėt",
+		"plūk",
+		"plūkime",
+		"plūkim",
+		"plūkite",
+		"plūkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "plū́k, plū́ki",
 					"secondPlural": "plū́kite, plū́kit",
 					"firstPlural": "plū́kime, plū́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "plūkiu",
+					"secondSingular": "plūki",
+					"thirdSingular": "plūkia",
+					"firstPlural": "plūkiame, plūkiam",
+					"secondPlural": "plūkiate, plūkiat",
+					"thirdPlural": "plūkia"
+				},
+				"past": {
+					"firstSingular": "plūkiau",
+					"secondSingular": "plūkei",
+					"thirdSingular": "plūkė",
+					"firstPlural": "plūkėme, plūkėm",
+					"secondPlural": "plūkėte, plūkėt",
+					"thirdPlural": "plūkė"
+				},
+				"pastFrequent": {
+					"firstSingular": "plūkdavau",
+					"secondSingular": "plūkdavai",
+					"thirdSingular": "plūkdavo",
+					"firstPlural": "plūkdavome, plūkdavom",
+					"secondPlural": "plūkdavote, plūkdavot",
+					"thirdPlural": "plūkdavo"
+				},
+				"future": {
+					"firstSingular": "plūksiu",
+					"secondSingular": "plūksi",
+					"thirdSingular": "plūks",
+					"firstPlural": "plūksime, plūksim",
+					"secondPlural": "plūksite, plūksit",
+					"thirdPlural": "plūks"
+				},
+				"conditional": {
+					"firstSingular": "plūkčiau",
+					"secondSingular": "plūktum, plūktumei",
+					"thirdSingular": "plūktų",
+					"firstPlural": "plūktumėme, plūktumėm, plūktume",
+					"secondPlural": "plūktumėte, plūktumėt",
+					"thirdPlural": "plūktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "plūk, plūki",
+					"secondPlural": "plūkite, plūkit",
+					"firstPlural": "plūkime, plūkim"
 				}
 			}
 		}

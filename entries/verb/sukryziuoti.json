@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "sukryžiúoti",
 	"plain": "sukryžiuoti",
+	"stressedForms": [
+		"sukryžiúoti"
+	],
+	"plainForms": [
+		"sukryžiuoti",
+		"sukryžiuoju",
+		"sukryžiavau",
+		"sukryžiuodavau",
+		"sukryžiuosiu",
+		"sukryžiuočiau",
+		"sukryžiuoji",
+		"sukryžiavai",
+		"sukryžiuodavai",
+		"sukryžiuosi",
+		"sukryžiuotum",
+		"sukryžiuotumei",
+		"sukryžiuoja",
+		"sukryžiavo",
+		"sukryžiuodavo",
+		"sukryžiuos",
+		"sukryžiuotų",
+		"sukryžiuojame",
+		"sukryžiuojam",
+		"sukryžiavome",
+		"sukryžiavom",
+		"sukryžiuodavome",
+		"sukryžiuodavom",
+		"sukryžiuosime",
+		"sukryžiuosim",
+		"sukryžiuotumėme",
+		"sukryžiuotumėm",
+		"sukryžiuotume",
+		"sukryžiuojate",
+		"sukryžiuojat",
+		"sukryžiavote",
+		"sukryžiavot",
+		"sukryžiuodavote",
+		"sukryžiuodavot",
+		"sukryžiuosite",
+		"sukryžiuosit",
+		"sukryžiuotumėte",
+		"sukryžiuotumėt",
+		"sukryžiuok",
+		"sukryžiuoki",
+		"sukryžiuokime",
+		"sukryžiuokim",
+		"sukryžiuokite",
+		"sukryžiuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "sukryžiúok, sukryžiúoki",
 					"secondPlural": "sukryžiúokite, sukryžiúokit",
 					"firstPlural": "sukryžiúokime, sukryžiúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sukryžiuoju",
+					"secondSingular": "sukryžiuoji",
+					"thirdSingular": "sukryžiuoja",
+					"firstPlural": "sukryžiuojame, sukryžiuojam",
+					"secondPlural": "sukryžiuojate, sukryžiuojat",
+					"thirdPlural": "sukryžiuoja"
+				},
+				"past": {
+					"firstSingular": "sukryžiavau",
+					"secondSingular": "sukryžiavai",
+					"thirdSingular": "sukryžiavo",
+					"firstPlural": "sukryžiavome, sukryžiavom",
+					"secondPlural": "sukryžiavote, sukryžiavot",
+					"thirdPlural": "sukryžiavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "sukryžiuodavau",
+					"secondSingular": "sukryžiuodavai",
+					"thirdSingular": "sukryžiuodavo",
+					"firstPlural": "sukryžiuodavome, sukryžiuodavom",
+					"secondPlural": "sukryžiuodavote, sukryžiuodavot",
+					"thirdPlural": "sukryžiuodavo"
+				},
+				"future": {
+					"firstSingular": "sukryžiuosiu",
+					"secondSingular": "sukryžiuosi",
+					"thirdSingular": "sukryžiuos",
+					"firstPlural": "sukryžiuosime, sukryžiuosim",
+					"secondPlural": "sukryžiuosite, sukryžiuosit",
+					"thirdPlural": "sukryžiuos"
+				},
+				"conditional": {
+					"firstSingular": "sukryžiuočiau",
+					"secondSingular": "sukryžiuotum, sukryžiuotumei",
+					"thirdSingular": "sukryžiuotų",
+					"firstPlural": "sukryžiuotumėme, sukryžiuotumėm, sukryžiuotume",
+					"secondPlural": "sukryžiuotumėte, sukryžiuotumėt",
+					"thirdPlural": "sukryžiuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sukryžiuok, sukryžiuoki",
+					"secondPlural": "sukryžiuokite, sukryžiuokit",
+					"firstPlural": "sukryžiuokime, sukryžiuokim"
 				}
 			}
 		}

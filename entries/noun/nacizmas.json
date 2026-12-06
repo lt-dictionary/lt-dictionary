@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nacìzmas",
 	"plain": "nacizmas",
+	"stressedForms": [
+		"nacìzmas"
+	],
+	"plainForms": [
+		"nacizmas",
+		"nacizmai",
+		"nacizmo",
+		"nacizmų",
+		"nacizmui",
+		"nacizmams",
+		"nacizmą",
+		"nacizmus",
+		"nacizmu",
+		"nacizmais",
+		"nacizme",
+		"nacizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nacìzmais",
 					"locative": "nacìzmuose",
 					"vocative": "nacìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nacizmas",
+					"genitive": "nacizmo",
+					"dative": "nacizmui",
+					"accusative": "nacizmą",
+					"instrumental": "nacizmu",
+					"locative": "nacizme",
+					"vocative": "nacizme"
+				},
+				"plural": {
+					"nominative": "nacizmai",
+					"genitive": "nacizmų",
+					"dative": "nacizmams",
+					"accusative": "nacizmus",
+					"instrumental": "nacizmais",
+					"locative": "nacizmuose",
+					"vocative": "nacizmai"
 				}
 			}
 		}

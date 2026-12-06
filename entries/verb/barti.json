@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bárti",
 	"plain": "barti",
+	"stressedForms": [
+		"bárti"
+	],
+	"plainForms": [
+		"barti",
+		"baru",
+		"bariau",
+		"bardavau",
+		"barsiu",
+		"barčiau",
+		"bari",
+		"barei",
+		"bardavai",
+		"barsi",
+		"bartum",
+		"bartumei",
+		"bara",
+		"barė",
+		"bardavo",
+		"bars",
+		"bartų",
+		"barame",
+		"baram",
+		"barėme",
+		"barėm",
+		"bardavome",
+		"bardavom",
+		"barsime",
+		"barsim",
+		"bartumėme",
+		"bartumėm",
+		"bartume",
+		"barate",
+		"barat",
+		"barėte",
+		"barėt",
+		"bardavote",
+		"bardavot",
+		"barsite",
+		"barsit",
+		"bartumėte",
+		"bartumėt",
+		"bark",
+		"barki",
+		"barkime",
+		"barkim",
+		"barkite",
+		"barkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bárk, bárki",
 					"secondPlural": "bárkite, bárkit",
 					"firstPlural": "bárkime, bárkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "baru",
+					"secondSingular": "bari",
+					"thirdSingular": "bara",
+					"firstPlural": "barame, baram",
+					"secondPlural": "barate, barat",
+					"thirdPlural": "bara"
+				},
+				"past": {
+					"firstSingular": "bariau",
+					"secondSingular": "barei",
+					"thirdSingular": "barė",
+					"firstPlural": "barėme, barėm",
+					"secondPlural": "barėte, barėt",
+					"thirdPlural": "barė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bardavau",
+					"secondSingular": "bardavai",
+					"thirdSingular": "bardavo",
+					"firstPlural": "bardavome, bardavom",
+					"secondPlural": "bardavote, bardavot",
+					"thirdPlural": "bardavo"
+				},
+				"future": {
+					"firstSingular": "barsiu",
+					"secondSingular": "barsi",
+					"thirdSingular": "bars",
+					"firstPlural": "barsime, barsim",
+					"secondPlural": "barsite, barsit",
+					"thirdPlural": "bars"
+				},
+				"conditional": {
+					"firstSingular": "barčiau",
+					"secondSingular": "bartum, bartumei",
+					"thirdSingular": "bartų",
+					"firstPlural": "bartumėme, bartumėm, bartume",
+					"secondPlural": "bartumėte, bartumėt",
+					"thirdPlural": "bartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bark, barki",
+					"secondPlural": "barkite, barkit",
+					"firstPlural": "barkime, barkim"
 				}
 			}
 		}

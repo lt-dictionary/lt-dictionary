@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "betònas",
 	"plain": "betonas",
+	"stressedForms": [
+		"betònas"
+	],
+	"plainForms": [
+		"betonas",
+		"betonai",
+		"betono",
+		"betonų",
+		"betonui",
+		"betonams",
+		"betoną",
+		"betonus",
+		"betonu",
+		"betonais",
+		"betone",
+		"betonuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "betònais",
 					"locative": "betònuose",
 					"vocative": "betònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "betonas",
+					"genitive": "betono",
+					"dative": "betonui",
+					"accusative": "betoną",
+					"instrumental": "betonu",
+					"locative": "betone",
+					"vocative": "betone"
+				},
+				"plural": {
+					"nominative": "betonai",
+					"genitive": "betonų",
+					"dative": "betonams",
+					"accusative": "betonus",
+					"instrumental": "betonais",
+					"locative": "betonuose",
+					"vocative": "betonai"
 				}
 			}
 		}

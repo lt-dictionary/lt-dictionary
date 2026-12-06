@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kontribùcija",
 	"plain": "kontribucija",
+	"stressedForms": [
+		"kontribùcija"
+	],
+	"plainForms": [
+		"kontribucija",
+		"kontribucijos",
+		"kontribucijų",
+		"kontribucijai",
+		"kontribucijoms",
+		"kontribuciją",
+		"kontribucijas",
+		"kontribucijomis",
+		"kontribucijoje",
+		"kontribucijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kontribùcijomis",
 					"locative": "kontribùcijose",
 					"vocative": "kontribùcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kontribucija",
+					"genitive": "kontribucijos",
+					"dative": "kontribucijai",
+					"accusative": "kontribuciją",
+					"instrumental": "kontribucija",
+					"locative": "kontribucijoje",
+					"vocative": "kontribucija"
+				},
+				"plural": {
+					"nominative": "kontribucijos",
+					"genitive": "kontribucijų",
+					"dative": "kontribucijoms",
+					"accusative": "kontribucijas",
+					"instrumental": "kontribucijomis",
+					"locative": "kontribucijose",
+					"vocative": "kontribucijos"
 				}
 			}
 		}

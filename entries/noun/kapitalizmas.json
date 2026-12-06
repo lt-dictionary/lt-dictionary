@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kapitalìzmas",
 	"plain": "kapitalizmas",
+	"stressedForms": [
+		"kapitalìzmas"
+	],
+	"plainForms": [
+		"kapitalizmas",
+		"kapitalizmai",
+		"kapitalizmo",
+		"kapitalizmų",
+		"kapitalizmui",
+		"kapitalizmams",
+		"kapitalizmą",
+		"kapitalizmus",
+		"kapitalizmu",
+		"kapitalizmais",
+		"kapitalizme",
+		"kapitalizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kapitalìzmais",
 					"locative": "kapitalìzmuose",
 					"vocative": "kapitalìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kapitalizmas",
+					"genitive": "kapitalizmo",
+					"dative": "kapitalizmui",
+					"accusative": "kapitalizmą",
+					"instrumental": "kapitalizmu",
+					"locative": "kapitalizme",
+					"vocative": "kapitalizme"
+				},
+				"plural": {
+					"nominative": "kapitalizmai",
+					"genitive": "kapitalizmų",
+					"dative": "kapitalizmams",
+					"accusative": "kapitalizmus",
+					"instrumental": "kapitalizmais",
+					"locative": "kapitalizmuose",
+					"vocative": "kapitalizmai"
 				}
 			}
 		}

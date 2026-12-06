@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "rytíetis",
 	"plain": "rytietis",
+	"stressedForms": [
+		"rytíetis"
+	],
+	"plainForms": [
+		"rytietis",
+		"rytiečiai",
+		"rytiečio",
+		"rytiečių",
+		"rytiečiui",
+		"rytiečiams",
+		"rytietį",
+		"rytiečius",
+		"rytiečiu",
+		"rytiečiais",
+		"rytietyje",
+		"rytiečiuose",
+		"rytieti"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "rytíečiais",
 					"locative": "rytíečiuose",
 					"vocative": "rytíečiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rytietis",
+					"genitive": "rytiečio",
+					"dative": "rytiečiui",
+					"accusative": "rytietį",
+					"instrumental": "rytiečiu",
+					"locative": "rytietyje",
+					"vocative": "rytieti"
+				},
+				"plural": {
+					"nominative": "rytiečiai",
+					"genitive": "rytiečių",
+					"dative": "rytiečiams",
+					"accusative": "rytiečius",
+					"instrumental": "rytiečiais",
+					"locative": "rytiečiuose",
+					"vocative": "rytiečiai"
 				}
 			}
 		}

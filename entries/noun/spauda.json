@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "spaudà",
 	"plain": "spauda",
+	"stressedForms": [
+		"spaudà"
+	],
+	"plainForms": [
+		"spauda",
+		"spaudos",
+		"spaudų",
+		"spaudai",
+		"spaudoms",
+		"spaudą",
+		"spaudas",
+		"spaudomis",
+		"spaudoje",
+		"spaudose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "spaudomìs",
 					"locative": "spaudosè",
 					"vocative": "spaũdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "spauda",
+					"genitive": "spaudos",
+					"dative": "spaudai",
+					"accusative": "spaudą",
+					"instrumental": "spauda",
+					"locative": "spaudoje",
+					"vocative": "spauda"
+				},
+				"plural": {
+					"nominative": "spaudos",
+					"genitive": "spaudų",
+					"dative": "spaudoms",
+					"accusative": "spaudas",
+					"instrumental": "spaudomis",
+					"locative": "spaudose",
+					"vocative": "spaudos"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "drýbsoti",
 	"plain": "drybsoti",
+	"stressedForms": [
+		"drýbsoti"
+	],
+	"plainForms": [
+		"drybsoti",
+		"drybsau",
+		"drybsojau",
+		"drybsodavau",
+		"drybsosiu",
+		"drybsočiau",
+		"drybsai",
+		"drybsojai",
+		"drybsodavai",
+		"drybsosi",
+		"drybsotum",
+		"drybsotumei",
+		"drybso",
+		"drybsojo",
+		"drybsodavo",
+		"drybsos",
+		"drybsotų",
+		"drybsome",
+		"drybsom",
+		"drybsojome",
+		"drybsojom",
+		"drybsodavome",
+		"drybsodavom",
+		"drybsosime",
+		"drybsosim",
+		"drybsotumėme",
+		"drybsotumėm",
+		"drybsotume",
+		"drybsote",
+		"drybsot",
+		"drybsojote",
+		"drybsojot",
+		"drybsodavote",
+		"drybsodavot",
+		"drybsosite",
+		"drybsosit",
+		"drybsotumėte",
+		"drybsotumėt",
+		"drybsok",
+		"drybsoki",
+		"drybsokime",
+		"drybsokim",
+		"drybsokite",
+		"drybsokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "drýbsok, drýbsoki",
 					"secondPlural": "drýbsokite, drýbsokit",
 					"firstPlural": "drýbsokime, drýbsokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "drybsau",
+					"secondSingular": "drybsai",
+					"thirdSingular": "drybso",
+					"firstPlural": "drybsome, drybsom",
+					"secondPlural": "drybsote, drybsot",
+					"thirdPlural": "drybso"
+				},
+				"past": {
+					"firstSingular": "drybsojau",
+					"secondSingular": "drybsojai",
+					"thirdSingular": "drybsojo",
+					"firstPlural": "drybsojome, drybsojom",
+					"secondPlural": "drybsojote, drybsojot",
+					"thirdPlural": "drybsojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "drybsodavau",
+					"secondSingular": "drybsodavai",
+					"thirdSingular": "drybsodavo",
+					"firstPlural": "drybsodavome, drybsodavom",
+					"secondPlural": "drybsodavote, drybsodavot",
+					"thirdPlural": "drybsodavo"
+				},
+				"future": {
+					"firstSingular": "drybsosiu",
+					"secondSingular": "drybsosi",
+					"thirdSingular": "drybsos",
+					"firstPlural": "drybsosime, drybsosim",
+					"secondPlural": "drybsosite, drybsosit",
+					"thirdPlural": "drybsos"
+				},
+				"conditional": {
+					"firstSingular": "drybsočiau",
+					"secondSingular": "drybsotum, drybsotumei",
+					"thirdSingular": "drybsotų",
+					"firstPlural": "drybsotumėme, drybsotumėm, drybsotume",
+					"secondPlural": "drybsotumėte, drybsotumėt",
+					"thirdPlural": "drybsotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "drybsok, drybsoki",
+					"secondPlural": "drybsokite, drybsokit",
+					"firstPlural": "drybsokime, drybsokim"
 				}
 			}
 		}

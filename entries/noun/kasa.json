@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kasà",
 	"plain": "kasa",
+	"stressedForms": [
+		"kasà"
+	],
+	"plainForms": [
+		"kasa",
+		"kasos",
+		"kasų",
+		"kasai",
+		"kasoms",
+		"kasą",
+		"kasas",
+		"kasomis",
+		"kasoje",
+		"kasose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kasomìs",
 					"locative": "kasosè",
 					"vocative": "kãsos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kasa",
+					"genitive": "kasos",
+					"dative": "kasai",
+					"accusative": "kasą",
+					"instrumental": "kasa",
+					"locative": "kasoje",
+					"vocative": "kasa"
+				},
+				"plural": {
+					"nominative": "kasos",
+					"genitive": "kasų",
+					"dative": "kasoms",
+					"accusative": "kasas",
+					"instrumental": "kasomis",
+					"locative": "kasose",
+					"vocative": "kasos"
 				}
 			}
 		}

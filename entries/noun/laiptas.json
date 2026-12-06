@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "laĩptas",
 	"plain": "laiptas",
+	"stressedForms": [
+		"laĩptas"
+	],
+	"plainForms": [
+		"laiptas",
+		"laiptai",
+		"laipto",
+		"laiptų",
+		"laiptui",
+		"laiptams",
+		"laiptą",
+		"laiptus",
+		"laiptu",
+		"laiptais",
+		"laipte",
+		"laiptuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "laiptaĩs",
 					"locative": "laiptuosè",
 					"vocative": "laiptaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "laiptas",
+					"genitive": "laipto",
+					"dative": "laiptui",
+					"accusative": "laiptą",
+					"instrumental": "laiptu",
+					"locative": "laipte",
+					"vocative": "laipte"
+				},
+				"plural": {
+					"nominative": "laiptai",
+					"genitive": "laiptų",
+					"dative": "laiptams",
+					"accusative": "laiptus",
+					"instrumental": "laiptais",
+					"locative": "laiptuose",
+					"vocative": "laiptai"
 				}
 			}
 		}

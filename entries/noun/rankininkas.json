@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "rañkininkas",
 	"plain": "rankininkas",
+	"stressedForms": [
+		"rañkininkas"
+	],
+	"plainForms": [
+		"rankininkas",
+		"rankininkai",
+		"rankininko",
+		"rankininkų",
+		"rankininkui",
+		"rankininkams",
+		"rankininką",
+		"rankininkus",
+		"rankininku",
+		"rankininkais",
+		"rankininke",
+		"rankininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "rañkininkais",
 					"locative": "rañkininkuose",
 					"vocative": "rañkininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rankininkas",
+					"genitive": "rankininko",
+					"dative": "rankininkui",
+					"accusative": "rankininką",
+					"instrumental": "rankininku",
+					"locative": "rankininke",
+					"vocative": "rankininke"
+				},
+				"plural": {
+					"nominative": "rankininkai",
+					"genitive": "rankininkų",
+					"dative": "rankininkams",
+					"accusative": "rankininkus",
+					"instrumental": "rankininkais",
+					"locative": "rankininkuose",
+					"vocative": "rankininkai"
 				}
 			}
 		}

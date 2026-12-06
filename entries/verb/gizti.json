@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "gìžti",
 	"plain": "gižti",
+	"stressedForms": [
+		"gìžti"
+	],
+	"plainForms": [
+		"gižti",
+		"gižtu",
+		"gižau",
+		"giždavau",
+		"gišiu",
+		"gižčiau",
+		"gižai",
+		"giždavai",
+		"giši",
+		"gižtum",
+		"gižtumei",
+		"gižta",
+		"gižo",
+		"giždavo",
+		"giš",
+		"gižtų",
+		"gižtame",
+		"gižtam",
+		"gižome",
+		"gižom",
+		"giždavome",
+		"giždavom",
+		"gišime",
+		"gišim",
+		"gižtumėme",
+		"gižtumėm",
+		"gižtume",
+		"gižtate",
+		"gižtat",
+		"gižote",
+		"gižot",
+		"giždavote",
+		"giždavot",
+		"gišite",
+		"gišit",
+		"gižtumėte",
+		"gižtumėt",
+		"gižk",
+		"gižki",
+		"gižkime",
+		"gižkim",
+		"gižkite",
+		"gižkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "gìžk, gìžki",
 					"secondPlural": "gìžkite, gìžkit",
 					"firstPlural": "gìžkime, gìžkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gižtu",
+					"secondSingular": "gižti",
+					"thirdSingular": "gižta",
+					"firstPlural": "gižtame, gižtam",
+					"secondPlural": "gižtate, gižtat",
+					"thirdPlural": "gižta"
+				},
+				"past": {
+					"firstSingular": "gižau",
+					"secondSingular": "gižai",
+					"thirdSingular": "gižo",
+					"firstPlural": "gižome, gižom",
+					"secondPlural": "gižote, gižot",
+					"thirdPlural": "gižo"
+				},
+				"pastFrequent": {
+					"firstSingular": "giždavau",
+					"secondSingular": "giždavai",
+					"thirdSingular": "giždavo",
+					"firstPlural": "giždavome, giždavom",
+					"secondPlural": "giždavote, giždavot",
+					"thirdPlural": "giždavo"
+				},
+				"future": {
+					"firstSingular": "gišiu",
+					"secondSingular": "giši",
+					"thirdSingular": "giš",
+					"firstPlural": "gišime, gišim",
+					"secondPlural": "gišite, gišit",
+					"thirdPlural": "giš"
+				},
+				"conditional": {
+					"firstSingular": "gižčiau",
+					"secondSingular": "gižtum, gižtumei",
+					"thirdSingular": "gižtų",
+					"firstPlural": "gižtumėme, gižtumėm, gižtume",
+					"secondPlural": "gižtumėte, gižtumėt",
+					"thirdPlural": "gižtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gižk, gižki",
+					"secondPlural": "gižkite, gižkit",
+					"firstPlural": "gižkime, gižkim"
 				}
 			}
 		}

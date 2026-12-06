@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išver̃sti",
 	"plain": "išversti",
+	"stressedForms": [
+		"išver̃sti"
+	],
+	"plainForms": [
+		"išversti",
+		"išverčiu",
+		"išverčiau",
+		"išversdavau",
+		"išversiu",
+		"išversčiau",
+		"išverti",
+		"išvertei",
+		"išversdavai",
+		"išversi",
+		"išverstum",
+		"išverstumei",
+		"išverčia",
+		"išvertė",
+		"išversdavo",
+		"išvers",
+		"išverstų",
+		"išverčiame",
+		"išverčiam",
+		"išvertėme",
+		"išvertėm",
+		"išversdavome",
+		"išversdavom",
+		"išversime",
+		"išversim",
+		"išverstumėme",
+		"išverstumėm",
+		"išverstume",
+		"išverčiate",
+		"išverčiat",
+		"išvertėte",
+		"išvertėt",
+		"išversdavote",
+		"išversdavot",
+		"išversite",
+		"išversit",
+		"išverstumėte",
+		"išverstumėt",
+		"išversk",
+		"išverski",
+		"išverskime",
+		"išverskim",
+		"išverskite",
+		"išverskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išver̃sk, išver̃ski",
 					"secondPlural": "išver̃skite, išver̃skit",
 					"firstPlural": "išver̃skime, išver̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išverčiu",
+					"secondSingular": "išverti",
+					"thirdSingular": "išverčia",
+					"firstPlural": "išverčiame, išverčiam",
+					"secondPlural": "išverčiate, išverčiat",
+					"thirdPlural": "išverčia"
+				},
+				"past": {
+					"firstSingular": "išverčiau",
+					"secondSingular": "išvertei",
+					"thirdSingular": "išvertė",
+					"firstPlural": "išvertėme, išvertėm",
+					"secondPlural": "išvertėte, išvertėt",
+					"thirdPlural": "išvertė"
+				},
+				"pastFrequent": {
+					"firstSingular": "išversdavau",
+					"secondSingular": "išversdavai",
+					"thirdSingular": "išversdavo",
+					"firstPlural": "išversdavome, išversdavom",
+					"secondPlural": "išversdavote, išversdavot",
+					"thirdPlural": "išversdavo"
+				},
+				"future": {
+					"firstSingular": "išversiu",
+					"secondSingular": "išversi",
+					"thirdSingular": "išvers",
+					"firstPlural": "išversime, išversim",
+					"secondPlural": "išversite, išversit",
+					"thirdPlural": "išvers"
+				},
+				"conditional": {
+					"firstSingular": "išversčiau",
+					"secondSingular": "išverstum, išverstumei",
+					"thirdSingular": "išverstų",
+					"firstPlural": "išverstumėme, išverstumėm, išverstume",
+					"secondPlural": "išverstumėte, išverstumėt",
+					"thirdPlural": "išverstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išversk, išverski",
+					"secondPlural": "išverskite, išverskit",
+					"firstPlural": "išverskime, išverskim"
 				}
 			}
 		}

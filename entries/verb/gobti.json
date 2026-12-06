@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "gõbti",
 	"plain": "gobti",
+	"stressedForms": [
+		"gõbti"
+	],
+	"plainForms": [
+		"gobti",
+		"gobiu",
+		"gobiau",
+		"gobdavau",
+		"gobsiu",
+		"gobčiau",
+		"gobi",
+		"gobei",
+		"gobdavai",
+		"gobsi",
+		"gobtum",
+		"gobtumei",
+		"gobia",
+		"gobė",
+		"gobdavo",
+		"gobs",
+		"gobtų",
+		"gobiame",
+		"gobiam",
+		"gobėme",
+		"gobėm",
+		"gobdavome",
+		"gobdavom",
+		"gobsime",
+		"gobsim",
+		"gobtumėme",
+		"gobtumėm",
+		"gobtume",
+		"gobiate",
+		"gobiat",
+		"gobėte",
+		"gobėt",
+		"gobdavote",
+		"gobdavot",
+		"gobsite",
+		"gobsit",
+		"gobtumėte",
+		"gobtumėt",
+		"gobk",
+		"gobki",
+		"gobkime",
+		"gobkim",
+		"gobkite",
+		"gobkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "gõbk, gõbki",
 					"secondPlural": "gõbkite, gõbkit",
 					"firstPlural": "gõbkime, gõbkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "gobiu",
+					"secondSingular": "gobi",
+					"thirdSingular": "gobia",
+					"firstPlural": "gobiame, gobiam",
+					"secondPlural": "gobiate, gobiat",
+					"thirdPlural": "gobia"
+				},
+				"past": {
+					"firstSingular": "gobiau",
+					"secondSingular": "gobei",
+					"thirdSingular": "gobė",
+					"firstPlural": "gobėme, gobėm",
+					"secondPlural": "gobėte, gobėt",
+					"thirdPlural": "gobė"
+				},
+				"pastFrequent": {
+					"firstSingular": "gobdavau",
+					"secondSingular": "gobdavai",
+					"thirdSingular": "gobdavo",
+					"firstPlural": "gobdavome, gobdavom",
+					"secondPlural": "gobdavote, gobdavot",
+					"thirdPlural": "gobdavo"
+				},
+				"future": {
+					"firstSingular": "gobsiu",
+					"secondSingular": "gobsi",
+					"thirdSingular": "gobs",
+					"firstPlural": "gobsime, gobsim",
+					"secondPlural": "gobsite, gobsit",
+					"thirdPlural": "gobs"
+				},
+				"conditional": {
+					"firstSingular": "gobčiau",
+					"secondSingular": "gobtum, gobtumei",
+					"thirdSingular": "gobtų",
+					"firstPlural": "gobtumėme, gobtumėm, gobtume",
+					"secondPlural": "gobtumėte, gobtumėt",
+					"thirdPlural": "gobtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "gobk, gobki",
+					"secondPlural": "gobkite, gobkit",
+					"firstPlural": "gobkime, gobkim"
 				}
 			}
 		}

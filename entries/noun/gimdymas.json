@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gim̃dymas",
 	"plain": "gimdymas",
+	"stressedForms": [
+		"gim̃dymas"
+	],
+	"plainForms": [
+		"gimdymas",
+		"gimdymai",
+		"gimdymo",
+		"gimdymų",
+		"gimdymui",
+		"gimdymams",
+		"gimdymą",
+		"gimdymus",
+		"gimdymu",
+		"gimdymais",
+		"gimdyme",
+		"gimdymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gim̃dymais",
 					"locative": "gim̃dymuose",
 					"vocative": "gim̃dymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gimdymas",
+					"genitive": "gimdymo",
+					"dative": "gimdymui",
+					"accusative": "gimdymą",
+					"instrumental": "gimdymu",
+					"locative": "gimdyme",
+					"vocative": "gimdyme"
+				},
+				"plural": {
+					"nominative": "gimdymai",
+					"genitive": "gimdymų",
+					"dative": "gimdymams",
+					"accusative": "gimdymus",
+					"instrumental": "gimdymais",
+					"locative": "gimdymuose",
+					"vocative": "gimdymai"
 				}
 			}
 		}

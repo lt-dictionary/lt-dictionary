@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "vir̃sti",
 	"plain": "virsti",
+	"stressedForms": [
+		"vir̃sti"
+	],
+	"plainForms": [
+		"virsti",
+		"virstu",
+		"virtau",
+		"virsdavau",
+		"virsiu",
+		"virsčiau",
+		"virtai",
+		"virsdavai",
+		"virsi",
+		"virstum",
+		"virstumei",
+		"virsta",
+		"virto",
+		"virsdavo",
+		"virs",
+		"virstų",
+		"virstame",
+		"virstam",
+		"virtome",
+		"virtom",
+		"virsdavome",
+		"virsdavom",
+		"virsime",
+		"virsim",
+		"virstumėme",
+		"virstumėm",
+		"virstume",
+		"virstate",
+		"virstat",
+		"virtote",
+		"virtot",
+		"virsdavote",
+		"virsdavot",
+		"virsite",
+		"virsit",
+		"virstumėte",
+		"virstumėt",
+		"virsk",
+		"virski",
+		"virskime",
+		"virskim",
+		"virskite",
+		"virskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "vir̃sk, vir̃ski",
 					"secondPlural": "vir̃skite, vir̃skit",
 					"firstPlural": "vir̃skime, vir̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "virstu",
+					"secondSingular": "virsti",
+					"thirdSingular": "virsta",
+					"firstPlural": "virstame, virstam",
+					"secondPlural": "virstate, virstat",
+					"thirdPlural": "virsta"
+				},
+				"past": {
+					"firstSingular": "virtau",
+					"secondSingular": "virtai",
+					"thirdSingular": "virto",
+					"firstPlural": "virtome, virtom",
+					"secondPlural": "virtote, virtot",
+					"thirdPlural": "virto"
+				},
+				"pastFrequent": {
+					"firstSingular": "virsdavau",
+					"secondSingular": "virsdavai",
+					"thirdSingular": "virsdavo",
+					"firstPlural": "virsdavome, virsdavom",
+					"secondPlural": "virsdavote, virsdavot",
+					"thirdPlural": "virsdavo"
+				},
+				"future": {
+					"firstSingular": "virsiu",
+					"secondSingular": "virsi",
+					"thirdSingular": "virs",
+					"firstPlural": "virsime, virsim",
+					"secondPlural": "virsite, virsit",
+					"thirdPlural": "virs"
+				},
+				"conditional": {
+					"firstSingular": "virsčiau",
+					"secondSingular": "virstum, virstumei",
+					"thirdSingular": "virstų",
+					"firstPlural": "virstumėme, virstumėm, virstume",
+					"secondPlural": "virstumėte, virstumėt",
+					"thirdPlural": "virstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "virsk, virski",
+					"secondPlural": "virskite, virskit",
+					"firstPlural": "virskime, virskim"
 				}
 			}
 		}

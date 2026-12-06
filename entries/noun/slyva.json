@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "slyvà",
 	"plain": "slyva",
+	"stressedForms": [
+		"slyvà"
+	],
+	"plainForms": [
+		"slyva",
+		"slyvos",
+		"slyvų",
+		"slyvai",
+		"slyvoms",
+		"slyvą",
+		"slyvas",
+		"slyvomis",
+		"slyvoje",
+		"slyvose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "slỹvomis",
 					"locative": "slỹvose",
 					"vocative": "slỹvos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "slyva",
+					"genitive": "slyvos",
+					"dative": "slyvai",
+					"accusative": "slyvą",
+					"instrumental": "slyva",
+					"locative": "slyvoje",
+					"vocative": "slyva"
+				},
+				"plural": {
+					"nominative": "slyvos",
+					"genitive": "slyvų",
+					"dative": "slyvoms",
+					"accusative": "slyvas",
+					"instrumental": "slyvomis",
+					"locative": "slyvose",
+					"vocative": "slyvos"
 				}
 			}
 		}

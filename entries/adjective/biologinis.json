@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "biològinis",
 	"plain": "biologinis",
+	"stressedForms": [
+		"biològinis"
+	],
+	"plainForms": [
+		"biologinis",
+		"biologiniai",
+		"biologinė",
+		"biologinės",
+		"biologinio",
+		"biologinių",
+		"biologiniam",
+		"biologiniams",
+		"biologinei",
+		"biologinėms",
+		"biologinį",
+		"biologinius",
+		"biologinę",
+		"biologines",
+		"biologiniu",
+		"biologiniais",
+		"biologine",
+		"biologinėmis",
+		"biologiniame",
+		"biologiniuose",
+		"biologinėje",
+		"biologinėse",
+		"biologinysis",
+		"biologinieji",
+		"biologinioji",
+		"biologiniosios",
+		"biologiniojo",
+		"biologiniųjų",
+		"biologiniajam",
+		"biologiniesiems",
+		"biologiniajai",
+		"biologiniosioms",
+		"biologinįjį",
+		"biologiniuosius",
+		"biologiniąją",
+		"biologiniąsias",
+		"biologiniuoju",
+		"biologiniaisiais",
+		"biologiniąja",
+		"biologiniosiomis",
+		"biologiniajame",
+		"biologiniuosiuose",
+		"biologiniojoje",
+		"biologiniosiose",
+		"biologinesnis",
+		"biologinesni",
+		"biologinesnė",
+		"biologinesnės",
+		"biologinesnio",
+		"biologinesnių",
+		"biologinesniam",
+		"biologinesniems",
+		"biologinesnei",
+		"biologinesnėms",
+		"biologinesnį",
+		"biologinesnius",
+		"biologinesnę",
+		"biologinesnes",
+		"biologinesniu",
+		"biologinesniais",
+		"biologinesne",
+		"biologinesnėmis",
+		"biologinesniame",
+		"biologinesniuose",
+		"biologinesnėje",
+		"biologinesnėse",
+		"biologiniausias",
+		"biologiniausi",
+		"biologiniausia",
+		"biologiniausios",
+		"biologiniausio",
+		"biologiniausių",
+		"biologiniausiam",
+		"biologiniausiems",
+		"biologiniausiai",
+		"biologiniausioms",
+		"biologiniausią",
+		"biologiniausius",
+		"biologiniausiu",
+		"biologiniausiais",
+		"biologiniausiomis",
+		"biologiniausiame",
+		"biologiniausiuose",
+		"biologiniausioje",
+		"biologiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "biologiniáusiomis",
 					"locative": "biologiniáusiose",
 					"vocative": "biologiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "biologinis",
+					"genitive": "biologinio",
+					"dative": "biologiniam",
+					"accusative": "biologinį",
+					"instrumental": "biologiniu",
+					"locative": "biologiniame",
+					"vocative": "biologinis"
+				},
+				"masculine.plural": {
+					"nominative": "biologiniai",
+					"genitive": "biologinių",
+					"dative": "biologiniams",
+					"accusative": "biologinius",
+					"instrumental": "biologiniais",
+					"locative": "biologiniuose",
+					"vocative": "biologiniai"
+				},
+				"feminine.singular": {
+					"nominative": "biologinė",
+					"genitive": "biologinės",
+					"dative": "biologinei",
+					"accusative": "biologinę",
+					"instrumental": "biologine",
+					"locative": "biologinėje",
+					"vocative": "biologinė"
+				},
+				"feminine.plural": {
+					"nominative": "biologinės",
+					"genitive": "biologinių",
+					"dative": "biologinėms",
+					"accusative": "biologines",
+					"instrumental": "biologinėmis",
+					"locative": "biologinėse",
+					"vocative": "biologinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "biologinysis",
+					"genitive": "biologiniojo",
+					"dative": "biologiniajam",
+					"accusative": "biologinįjį",
+					"instrumental": "biologiniuoju",
+					"locative": "biologiniajame",
+					"vocative": "biologinysis"
+				},
+				"masculine.plural": {
+					"nominative": "biologinieji",
+					"genitive": "biologiniųjų",
+					"dative": "biologiniesiems",
+					"accusative": "biologiniuosius",
+					"instrumental": "biologiniaisiais",
+					"locative": "biologiniuosiuose",
+					"vocative": "biologinieji"
+				},
+				"feminine.singular": {
+					"nominative": "biologinioji",
+					"genitive": "biologiniosios",
+					"dative": "biologiniajai",
+					"accusative": "biologiniąją",
+					"instrumental": "biologiniąja",
+					"locative": "biologiniojoje",
+					"vocative": "biologinioji"
+				},
+				"feminine.plural": {
+					"nominative": "biologiniosios",
+					"genitive": "biologiniųjų",
+					"dative": "biologiniosioms",
+					"accusative": "biologiniąsias",
+					"instrumental": "biologiniosiomis",
+					"locative": "biologiniosiose",
+					"vocative": "biologiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "biologinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "biologinesnis",
+					"genitive": "biologinesnio",
+					"dative": "biologinesniam",
+					"accusative": "biologinesnį",
+					"instrumental": "biologinesniu",
+					"locative": "biologinesniame",
+					"vocative": "biologinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "biologinesni",
+					"genitive": "biologinesnių",
+					"dative": "biologinesniems",
+					"accusative": "biologinesnius",
+					"instrumental": "biologinesniais",
+					"locative": "biologinesniuose",
+					"vocative": "biologinesni"
+				},
+				"feminine.singular": {
+					"nominative": "biologinesnė",
+					"genitive": "biologinesnės",
+					"dative": "biologinesnei",
+					"accusative": "biologinesnę",
+					"instrumental": "biologinesne",
+					"locative": "biologinesnėje",
+					"vocative": "biologinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "biologinesnės",
+					"genitive": "biologinesnių",
+					"dative": "biologinesnėms",
+					"accusative": "biologinesnes",
+					"instrumental": "biologinesnėmis",
+					"locative": "biologinesnėse",
+					"vocative": "biologinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "biologiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "biologiniausias",
+					"genitive": "biologiniausio",
+					"dative": "biologiniausiam",
+					"accusative": "biologiniausią",
+					"instrumental": "biologiniausiu",
+					"locative": "biologiniausiame",
+					"vocative": "biologiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "biologiniausi",
+					"genitive": "biologiniausių",
+					"dative": "biologiniausiems",
+					"accusative": "biologiniausius",
+					"instrumental": "biologiniausiais",
+					"locative": "biologiniausiuose",
+					"vocative": "biologiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "biologiniausia",
+					"genitive": "biologiniausios",
+					"dative": "biologiniausiai",
+					"accusative": "biologiniausią",
+					"instrumental": "biologiniausia",
+					"locative": "biologiniausioje",
+					"vocative": "biologiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "biologiniausios",
+					"genitive": "biologiniausių",
+					"dative": "biologiniausioms",
+					"accusative": "biologiniausias",
+					"instrumental": "biologiniausiomis",
+					"locative": "biologiniausiose",
+					"vocative": "biologiniausios"
 				}
 			}
 		}

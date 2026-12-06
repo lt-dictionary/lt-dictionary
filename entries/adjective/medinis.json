@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "medìnis",
 	"plain": "medinis",
+	"stressedForms": [
+		"medìnis"
+	],
+	"plainForms": [
+		"medinis",
+		"mediniai",
+		"medinė",
+		"medinės",
+		"medinio",
+		"medinių",
+		"mediniam",
+		"mediniams",
+		"medinei",
+		"medinėms",
+		"medinį",
+		"medinius",
+		"medinę",
+		"medines",
+		"mediniu",
+		"mediniais",
+		"medine",
+		"medinėmis",
+		"mediniame",
+		"mediniuose",
+		"medinėje",
+		"medinėse",
+		"medinysis",
+		"medinieji",
+		"medinioji",
+		"mediniosios",
+		"mediniojo",
+		"mediniųjų",
+		"mediniajam",
+		"mediniesiems",
+		"mediniajai",
+		"mediniosioms",
+		"medinįjį",
+		"mediniuosius",
+		"mediniąją",
+		"mediniąsias",
+		"mediniuoju",
+		"mediniaisiais",
+		"mediniąja",
+		"mediniosiomis",
+		"mediniajame",
+		"mediniuosiuose",
+		"mediniojoje",
+		"mediniosiose",
+		"medinesnis",
+		"medinesni",
+		"medinesnė",
+		"medinesnės",
+		"medinesnio",
+		"medinesnių",
+		"medinesniam",
+		"medinesniems",
+		"medinesnei",
+		"medinesnėms",
+		"medinesnį",
+		"medinesnius",
+		"medinesnę",
+		"medinesnes",
+		"medinesniu",
+		"medinesniais",
+		"medinesne",
+		"medinesnėmis",
+		"medinesniame",
+		"medinesniuose",
+		"medinesnėje",
+		"medinesnėse",
+		"mediniausias",
+		"mediniausi",
+		"mediniausia",
+		"mediniausios",
+		"mediniausio",
+		"mediniausių",
+		"mediniausiam",
+		"mediniausiems",
+		"mediniausiai",
+		"mediniausioms",
+		"mediniausią",
+		"mediniausius",
+		"mediniausiu",
+		"mediniausiais",
+		"mediniausiomis",
+		"mediniausiame",
+		"mediniausiuose",
+		"mediniausioje",
+		"mediniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "mediniáusiomis",
 					"locative": "mediniáusiose",
 					"vocative": "mediniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "medinis",
+					"genitive": "medinio",
+					"dative": "mediniam",
+					"accusative": "medinį",
+					"instrumental": "mediniu",
+					"locative": "mediniame",
+					"vocative": "medinis"
+				},
+				"masculine.plural": {
+					"nominative": "mediniai",
+					"genitive": "medinių",
+					"dative": "mediniams",
+					"accusative": "medinius",
+					"instrumental": "mediniais",
+					"locative": "mediniuose",
+					"vocative": "mediniai"
+				},
+				"feminine.singular": {
+					"nominative": "medinė",
+					"genitive": "medinės",
+					"dative": "medinei",
+					"accusative": "medinę",
+					"instrumental": "medine",
+					"locative": "medinėje",
+					"vocative": "medinė"
+				},
+				"feminine.plural": {
+					"nominative": "medinės",
+					"genitive": "medinių",
+					"dative": "medinėms",
+					"accusative": "medines",
+					"instrumental": "medinėmis",
+					"locative": "medinėse",
+					"vocative": "medinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "medinysis",
+					"genitive": "mediniojo",
+					"dative": "mediniajam",
+					"accusative": "medinįjį",
+					"instrumental": "mediniuoju",
+					"locative": "mediniajame",
+					"vocative": "medinysis"
+				},
+				"masculine.plural": {
+					"nominative": "medinieji",
+					"genitive": "mediniųjų",
+					"dative": "mediniesiems",
+					"accusative": "mediniuosius",
+					"instrumental": "mediniaisiais",
+					"locative": "mediniuosiuose",
+					"vocative": "medinieji"
+				},
+				"feminine.singular": {
+					"nominative": "medinioji",
+					"genitive": "mediniosios",
+					"dative": "mediniajai",
+					"accusative": "mediniąją",
+					"instrumental": "mediniąja",
+					"locative": "mediniojoje",
+					"vocative": "medinioji"
+				},
+				"feminine.plural": {
+					"nominative": "mediniosios",
+					"genitive": "mediniųjų",
+					"dative": "mediniosioms",
+					"accusative": "mediniąsias",
+					"instrumental": "mediniosiomis",
+					"locative": "mediniosiose",
+					"vocative": "mediniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "medinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "medinesnis",
+					"genitive": "medinesnio",
+					"dative": "medinesniam",
+					"accusative": "medinesnį",
+					"instrumental": "medinesniu",
+					"locative": "medinesniame",
+					"vocative": "medinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "medinesni",
+					"genitive": "medinesnių",
+					"dative": "medinesniems",
+					"accusative": "medinesnius",
+					"instrumental": "medinesniais",
+					"locative": "medinesniuose",
+					"vocative": "medinesni"
+				},
+				"feminine.singular": {
+					"nominative": "medinesnė",
+					"genitive": "medinesnės",
+					"dative": "medinesnei",
+					"accusative": "medinesnę",
+					"instrumental": "medinesne",
+					"locative": "medinesnėje",
+					"vocative": "medinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "medinesnės",
+					"genitive": "medinesnių",
+					"dative": "medinesnėms",
+					"accusative": "medinesnes",
+					"instrumental": "medinesnėmis",
+					"locative": "medinesnėse",
+					"vocative": "medinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "mediniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "mediniausias",
+					"genitive": "mediniausio",
+					"dative": "mediniausiam",
+					"accusative": "mediniausią",
+					"instrumental": "mediniausiu",
+					"locative": "mediniausiame",
+					"vocative": "mediniausias"
+				},
+				"masculine.plural": {
+					"nominative": "mediniausi",
+					"genitive": "mediniausių",
+					"dative": "mediniausiems",
+					"accusative": "mediniausius",
+					"instrumental": "mediniausiais",
+					"locative": "mediniausiuose",
+					"vocative": "mediniausi"
+				},
+				"feminine.singular": {
+					"nominative": "mediniausia",
+					"genitive": "mediniausios",
+					"dative": "mediniausiai",
+					"accusative": "mediniausią",
+					"instrumental": "mediniausia",
+					"locative": "mediniausioje",
+					"vocative": "mediniausia"
+				},
+				"feminine.plural": {
+					"nominative": "mediniausios",
+					"genitive": "mediniausių",
+					"dative": "mediniausioms",
+					"accusative": "mediniausias",
+					"instrumental": "mediniausiomis",
+					"locative": "mediniausiose",
+					"vocative": "mediniausios"
 				}
 			}
 		}

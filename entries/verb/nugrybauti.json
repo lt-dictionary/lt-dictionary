@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nugrybáuti",
 	"plain": "nugrybauti",
+	"stressedForms": [
+		"nugrybáuti"
+	],
+	"plainForms": [
+		"nugrybauti",
+		"nugrybauju",
+		"nugrybavau",
+		"nugrybaudavau",
+		"nugrybausiu",
+		"nugrybaučiau",
+		"nugrybauji",
+		"nugrybavai",
+		"nugrybaudavai",
+		"nugrybausi",
+		"nugrybautum",
+		"nugrybautumei",
+		"nugrybauja",
+		"nugrybavo",
+		"nugrybaudavo",
+		"nugrybaus",
+		"nugrybautų",
+		"nugrybaujame",
+		"nugrybaujam",
+		"nugrybavome",
+		"nugrybavom",
+		"nugrybaudavome",
+		"nugrybaudavom",
+		"nugrybausime",
+		"nugrybausim",
+		"nugrybautumėme",
+		"nugrybautumėm",
+		"nugrybautume",
+		"nugrybaujate",
+		"nugrybaujat",
+		"nugrybavote",
+		"nugrybavot",
+		"nugrybaudavote",
+		"nugrybaudavot",
+		"nugrybausite",
+		"nugrybausit",
+		"nugrybautumėte",
+		"nugrybautumėt",
+		"nugrybauk",
+		"nugrybauki",
+		"nugrybaukime",
+		"nugrybaukim",
+		"nugrybaukite",
+		"nugrybaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nugrybáuk, nugrybáuki",
 					"secondPlural": "nugrybáukite, nugrybáukit",
 					"firstPlural": "nugrybáukime, nugrybáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nugrybauju",
+					"secondSingular": "nugrybauji",
+					"thirdSingular": "nugrybauja",
+					"firstPlural": "nugrybaujame, nugrybaujam",
+					"secondPlural": "nugrybaujate, nugrybaujat",
+					"thirdPlural": "nugrybauja"
+				},
+				"past": {
+					"firstSingular": "nugrybavau",
+					"secondSingular": "nugrybavai",
+					"thirdSingular": "nugrybavo",
+					"firstPlural": "nugrybavome, nugrybavom",
+					"secondPlural": "nugrybavote, nugrybavot",
+					"thirdPlural": "nugrybavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "nugrybaudavau",
+					"secondSingular": "nugrybaudavai",
+					"thirdSingular": "nugrybaudavo",
+					"firstPlural": "nugrybaudavome, nugrybaudavom",
+					"secondPlural": "nugrybaudavote, nugrybaudavot",
+					"thirdPlural": "nugrybaudavo"
+				},
+				"future": {
+					"firstSingular": "nugrybausiu",
+					"secondSingular": "nugrybausi",
+					"thirdSingular": "nugrybaus",
+					"firstPlural": "nugrybausime, nugrybausim",
+					"secondPlural": "nugrybausite, nugrybausit",
+					"thirdPlural": "nugrybaus"
+				},
+				"conditional": {
+					"firstSingular": "nugrybaučiau",
+					"secondSingular": "nugrybautum, nugrybautumei",
+					"thirdSingular": "nugrybautų",
+					"firstPlural": "nugrybautumėme, nugrybautumėm, nugrybautume",
+					"secondPlural": "nugrybautumėte, nugrybautumėt",
+					"thirdPlural": "nugrybautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nugrybauk, nugrybauki",
+					"secondPlural": "nugrybaukite, nugrybaukit",
+					"firstPlural": "nugrybaukime, nugrybaukim"
 				}
 			}
 		}

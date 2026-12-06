@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "šmėžúoti",
 	"plain": "šmėžuoti",
+	"stressedForms": [
+		"šmėžúoti"
+	],
+	"plainForms": [
+		"šmėžuoti",
+		"šmėžuoju",
+		"šmėžavau",
+		"šmėžuodavau",
+		"šmėžuosiu",
+		"šmėžuočiau",
+		"šmėžuoji",
+		"šmėžavai",
+		"šmėžuodavai",
+		"šmėžuosi",
+		"šmėžuotum",
+		"šmėžuotumei",
+		"šmėžuoja",
+		"šmėžavo",
+		"šmėžuodavo",
+		"šmėžuos",
+		"šmėžuotų",
+		"šmėžuojame",
+		"šmėžuojam",
+		"šmėžavome",
+		"šmėžavom",
+		"šmėžuodavome",
+		"šmėžuodavom",
+		"šmėžuosime",
+		"šmėžuosim",
+		"šmėžuotumėme",
+		"šmėžuotumėm",
+		"šmėžuotume",
+		"šmėžuojate",
+		"šmėžuojat",
+		"šmėžavote",
+		"šmėžavot",
+		"šmėžuodavote",
+		"šmėžuodavot",
+		"šmėžuosite",
+		"šmėžuosit",
+		"šmėžuotumėte",
+		"šmėžuotumėt",
+		"šmėžuok",
+		"šmėžuoki",
+		"šmėžuokime",
+		"šmėžuokim",
+		"šmėžuokite",
+		"šmėžuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "šmėžúok, šmėžúoki",
 					"secondPlural": "šmėžúokite, šmėžúokit",
 					"firstPlural": "šmėžúokime, šmėžúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "šmėžuoju",
+					"secondSingular": "šmėžuoji",
+					"thirdSingular": "šmėžuoja",
+					"firstPlural": "šmėžuojame, šmėžuojam",
+					"secondPlural": "šmėžuojate, šmėžuojat",
+					"thirdPlural": "šmėžuoja"
+				},
+				"past": {
+					"firstSingular": "šmėžavau",
+					"secondSingular": "šmėžavai",
+					"thirdSingular": "šmėžavo",
+					"firstPlural": "šmėžavome, šmėžavom",
+					"secondPlural": "šmėžavote, šmėžavot",
+					"thirdPlural": "šmėžavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "šmėžuodavau",
+					"secondSingular": "šmėžuodavai",
+					"thirdSingular": "šmėžuodavo",
+					"firstPlural": "šmėžuodavome, šmėžuodavom",
+					"secondPlural": "šmėžuodavote, šmėžuodavot",
+					"thirdPlural": "šmėžuodavo"
+				},
+				"future": {
+					"firstSingular": "šmėžuosiu",
+					"secondSingular": "šmėžuosi",
+					"thirdSingular": "šmėžuos",
+					"firstPlural": "šmėžuosime, šmėžuosim",
+					"secondPlural": "šmėžuosite, šmėžuosit",
+					"thirdPlural": "šmėžuos"
+				},
+				"conditional": {
+					"firstSingular": "šmėžuočiau",
+					"secondSingular": "šmėžuotum, šmėžuotumei",
+					"thirdSingular": "šmėžuotų",
+					"firstPlural": "šmėžuotumėme, šmėžuotumėm, šmėžuotume",
+					"secondPlural": "šmėžuotumėte, šmėžuotumėt",
+					"thirdPlural": "šmėžuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "šmėžuok, šmėžuoki",
+					"secondPlural": "šmėžuokite, šmėžuokit",
+					"firstPlural": "šmėžuokime, šmėžuokim"
 				}
 			}
 		}

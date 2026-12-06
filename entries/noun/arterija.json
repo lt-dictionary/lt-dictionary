@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "artèrija",
 	"plain": "arterija",
+	"stressedForms": [
+		"artèrija"
+	],
+	"plainForms": [
+		"arterija",
+		"arterijos",
+		"arterijų",
+		"arterijai",
+		"arterijoms",
+		"arteriją",
+		"arterijas",
+		"arterijomis",
+		"arterijoje",
+		"arterijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "artèrijomis",
 					"locative": "artèrijose",
 					"vocative": "artèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "arterija",
+					"genitive": "arterijos",
+					"dative": "arterijai",
+					"accusative": "arteriją",
+					"instrumental": "arterija",
+					"locative": "arterijoje",
+					"vocative": "arterija"
+				},
+				"plural": {
+					"nominative": "arterijos",
+					"genitive": "arterijų",
+					"dative": "arterijoms",
+					"accusative": "arterijas",
+					"instrumental": "arterijomis",
+					"locative": "arterijose",
+					"vocative": "arterijos"
 				}
 			}
 		}

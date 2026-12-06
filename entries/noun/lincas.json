@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "liñčas",
 	"plain": "linčas",
+	"stressedForms": [
+		"liñčas"
+	],
+	"plainForms": [
+		"linčas",
+		"linčai",
+		"linčo",
+		"linčų",
+		"linčui",
+		"linčams",
+		"linčą",
+		"linčus",
+		"linču",
+		"linčais",
+		"linče",
+		"linčuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "liñčais",
 					"locative": "liñčuose",
 					"vocative": "liñčai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "linčas",
+					"genitive": "linčo",
+					"dative": "linčui",
+					"accusative": "linčą",
+					"instrumental": "linču",
+					"locative": "linče",
+					"vocative": "linče"
+				},
+				"plural": {
+					"nominative": "linčai",
+					"genitive": "linčų",
+					"dative": "linčams",
+					"accusative": "linčus",
+					"instrumental": "linčais",
+					"locative": "linčuose",
+					"vocative": "linčai"
 				}
 			}
 		}

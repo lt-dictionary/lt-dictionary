@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "įkeliáuti",
 	"plain": "įkeliauti",
+	"stressedForms": [
+		"įkeliáuti"
+	],
+	"plainForms": [
+		"įkeliauti",
+		"įkeliauju",
+		"įkeliavau",
+		"įkeliaudavau",
+		"įkeliausiu",
+		"įkeliaučiau",
+		"įkeliauji",
+		"įkeliavai",
+		"įkeliaudavai",
+		"įkeliausi",
+		"įkeliautum",
+		"įkeliautumei",
+		"įkeliauja",
+		"įkeliavo",
+		"įkeliaudavo",
+		"įkeliaus",
+		"įkeliautų",
+		"įkeliaujame",
+		"įkeliaujam",
+		"įkeliavome",
+		"įkeliavom",
+		"įkeliaudavome",
+		"įkeliaudavom",
+		"įkeliausime",
+		"įkeliausim",
+		"įkeliautumėme",
+		"įkeliautumėm",
+		"įkeliautume",
+		"įkeliaujate",
+		"įkeliaujat",
+		"įkeliavote",
+		"įkeliavot",
+		"įkeliaudavote",
+		"įkeliaudavot",
+		"įkeliausite",
+		"įkeliausit",
+		"įkeliautumėte",
+		"įkeliautumėt",
+		"įkeliauk",
+		"įkeliauki",
+		"įkeliaukime",
+		"įkeliaukim",
+		"įkeliaukite",
+		"įkeliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "įkeliáuk, įkeliáuki",
 					"secondPlural": "įkeliáukite, įkeliáukit",
 					"firstPlural": "įkeliáukime, įkeliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įkeliauju",
+					"secondSingular": "įkeliauji",
+					"thirdSingular": "įkeliauja",
+					"firstPlural": "įkeliaujame, įkeliaujam",
+					"secondPlural": "įkeliaujate, įkeliaujat",
+					"thirdPlural": "įkeliauja"
+				},
+				"past": {
+					"firstSingular": "įkeliavau",
+					"secondSingular": "įkeliavai",
+					"thirdSingular": "įkeliavo",
+					"firstPlural": "įkeliavome, įkeliavom",
+					"secondPlural": "įkeliavote, įkeliavot",
+					"thirdPlural": "įkeliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "įkeliaudavau",
+					"secondSingular": "įkeliaudavai",
+					"thirdSingular": "įkeliaudavo",
+					"firstPlural": "įkeliaudavome, įkeliaudavom",
+					"secondPlural": "įkeliaudavote, įkeliaudavot",
+					"thirdPlural": "įkeliaudavo"
+				},
+				"future": {
+					"firstSingular": "įkeliausiu",
+					"secondSingular": "įkeliausi",
+					"thirdSingular": "įkeliaus",
+					"firstPlural": "įkeliausime, įkeliausim",
+					"secondPlural": "įkeliausite, įkeliausit",
+					"thirdPlural": "įkeliaus"
+				},
+				"conditional": {
+					"firstSingular": "įkeliaučiau",
+					"secondSingular": "įkeliautum, įkeliautumei",
+					"thirdSingular": "įkeliautų",
+					"firstPlural": "įkeliautumėme, įkeliautumėm, įkeliautume",
+					"secondPlural": "įkeliautumėte, įkeliautumėt",
+					"thirdPlural": "įkeliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įkeliauk, įkeliauki",
+					"secondPlural": "įkeliaukite, įkeliaukit",
+					"firstPlural": "įkeliaukime, įkeliaukim"
 				}
 			}
 		}

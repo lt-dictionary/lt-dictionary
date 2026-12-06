@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "patar̃ti",
 	"plain": "patarti",
+	"stressedForms": [
+		"patar̃ti"
+	],
+	"plainForms": [
+		"patarti",
+		"patariu",
+		"patariau",
+		"patardavau",
+		"patarsiu",
+		"patarčiau",
+		"patari",
+		"patarei",
+		"patardavai",
+		"patarsi",
+		"patartum",
+		"patartumei",
+		"pataria",
+		"patarė",
+		"patardavo",
+		"patars",
+		"patartų",
+		"patariame",
+		"patariam",
+		"patarėme",
+		"patarėm",
+		"patardavome",
+		"patardavom",
+		"patarsime",
+		"patarsim",
+		"patartumėme",
+		"patartumėm",
+		"patartume",
+		"patariate",
+		"patariat",
+		"patarėte",
+		"patarėt",
+		"patardavote",
+		"patardavot",
+		"patarsite",
+		"patarsit",
+		"patartumėte",
+		"patartumėt",
+		"patark",
+		"patarki",
+		"patarkime",
+		"patarkim",
+		"patarkite",
+		"patarkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "patar̃k, patar̃ki",
 					"secondPlural": "patar̃kite, patar̃kit",
 					"firstPlural": "patar̃kime, patar̃kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "patariu",
+					"secondSingular": "patari",
+					"thirdSingular": "pataria",
+					"firstPlural": "patariame, patariam",
+					"secondPlural": "patariate, patariat",
+					"thirdPlural": "pataria"
+				},
+				"past": {
+					"firstSingular": "patariau",
+					"secondSingular": "patarei",
+					"thirdSingular": "patarė",
+					"firstPlural": "patarėme, patarėm",
+					"secondPlural": "patarėte, patarėt",
+					"thirdPlural": "patarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "patardavau",
+					"secondSingular": "patardavai",
+					"thirdSingular": "patardavo",
+					"firstPlural": "patardavome, patardavom",
+					"secondPlural": "patardavote, patardavot",
+					"thirdPlural": "patardavo"
+				},
+				"future": {
+					"firstSingular": "patarsiu",
+					"secondSingular": "patarsi",
+					"thirdSingular": "patars",
+					"firstPlural": "patarsime, patarsim",
+					"secondPlural": "patarsite, patarsit",
+					"thirdPlural": "patars"
+				},
+				"conditional": {
+					"firstSingular": "patarčiau",
+					"secondSingular": "patartum, patartumei",
+					"thirdSingular": "patartų",
+					"firstPlural": "patartumėme, patartumėm, patartume",
+					"secondPlural": "patartumėte, patartumėt",
+					"thirdPlural": "patartų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "patark, patarki",
+					"secondPlural": "patarkite, patarkit",
+					"firstPlural": "patarkime, patarkim"
 				}
 			}
 		}

@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "rañkinis",
 	"plain": "rankinis",
+	"stressedForms": [
+		"rañkinis"
+	],
+	"plainForms": [
+		"rankinis",
+		"rankiniai",
+		"rankinė",
+		"rankinės",
+		"rankinio",
+		"rankinių",
+		"rankiniam",
+		"rankiniams",
+		"rankinei",
+		"rankinėms",
+		"rankinį",
+		"rankinius",
+		"rankinę",
+		"rankines",
+		"rankiniu",
+		"rankiniais",
+		"rankine",
+		"rankinėmis",
+		"rankiniame",
+		"rankiniuose",
+		"rankinėje",
+		"rankinėse",
+		"rankinysis",
+		"rankinieji",
+		"rankinioji",
+		"rankiniosios",
+		"rankiniojo",
+		"rankiniųjų",
+		"rankiniajam",
+		"rankiniesiems",
+		"rankiniajai",
+		"rankiniosioms",
+		"rankinįjį",
+		"rankiniuosius",
+		"rankiniąją",
+		"rankiniąsias",
+		"rankiniuoju",
+		"rankiniaisiais",
+		"rankiniąja",
+		"rankiniosiomis",
+		"rankiniajame",
+		"rankiniuosiuose",
+		"rankiniojoje",
+		"rankiniosiose",
+		"rankinesnis",
+		"rankinesni",
+		"rankinesnė",
+		"rankinesnės",
+		"rankinesnio",
+		"rankinesnių",
+		"rankinesniam",
+		"rankinesniems",
+		"rankinesnei",
+		"rankinesnėms",
+		"rankinesnį",
+		"rankinesnius",
+		"rankinesnę",
+		"rankinesnes",
+		"rankinesniu",
+		"rankinesniais",
+		"rankinesne",
+		"rankinesnėmis",
+		"rankinesniame",
+		"rankinesniuose",
+		"rankinesnėje",
+		"rankinesnėse",
+		"rankiniausias",
+		"rankiniausi",
+		"rankiniausia",
+		"rankiniausios",
+		"rankiniausio",
+		"rankiniausių",
+		"rankiniausiam",
+		"rankiniausiems",
+		"rankiniausiai",
+		"rankiniausioms",
+		"rankiniausią",
+		"rankiniausius",
+		"rankiniausiu",
+		"rankiniausiais",
+		"rankiniausiomis",
+		"rankiniausiame",
+		"rankiniausiuose",
+		"rankiniausioje",
+		"rankiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "rankiniáusiomis",
 					"locative": "rankiniáusiose",
 					"vocative": "rankiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rankinis",
+					"genitive": "rankinio",
+					"dative": "rankiniam",
+					"accusative": "rankinį",
+					"instrumental": "rankiniu",
+					"locative": "rankiniame",
+					"vocative": "rankinis"
+				},
+				"masculine.plural": {
+					"nominative": "rankiniai",
+					"genitive": "rankinių",
+					"dative": "rankiniams",
+					"accusative": "rankinius",
+					"instrumental": "rankiniais",
+					"locative": "rankiniuose",
+					"vocative": "rankiniai"
+				},
+				"feminine.singular": {
+					"nominative": "rankinė",
+					"genitive": "rankinės",
+					"dative": "rankinei",
+					"accusative": "rankinę",
+					"instrumental": "rankine",
+					"locative": "rankinėje",
+					"vocative": "rankinė"
+				},
+				"feminine.plural": {
+					"nominative": "rankinės",
+					"genitive": "rankinių",
+					"dative": "rankinėms",
+					"accusative": "rankines",
+					"instrumental": "rankinėmis",
+					"locative": "rankinėse",
+					"vocative": "rankinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rankinysis",
+					"genitive": "rankiniojo",
+					"dative": "rankiniajam",
+					"accusative": "rankinįjį",
+					"instrumental": "rankiniuoju",
+					"locative": "rankiniajame",
+					"vocative": "rankinysis"
+				},
+				"masculine.plural": {
+					"nominative": "rankinieji",
+					"genitive": "rankiniųjų",
+					"dative": "rankiniesiems",
+					"accusative": "rankiniuosius",
+					"instrumental": "rankiniaisiais",
+					"locative": "rankiniuosiuose",
+					"vocative": "rankinieji"
+				},
+				"feminine.singular": {
+					"nominative": "rankinioji",
+					"genitive": "rankiniosios",
+					"dative": "rankiniajai",
+					"accusative": "rankiniąją",
+					"instrumental": "rankiniąja",
+					"locative": "rankiniojoje",
+					"vocative": "rankinioji"
+				},
+				"feminine.plural": {
+					"nominative": "rankiniosios",
+					"genitive": "rankiniųjų",
+					"dative": "rankiniosioms",
+					"accusative": "rankiniąsias",
+					"instrumental": "rankiniosiomis",
+					"locative": "rankiniosiose",
+					"vocative": "rankiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "rankinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rankinesnis",
+					"genitive": "rankinesnio",
+					"dative": "rankinesniam",
+					"accusative": "rankinesnį",
+					"instrumental": "rankinesniu",
+					"locative": "rankinesniame",
+					"vocative": "rankinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "rankinesni",
+					"genitive": "rankinesnių",
+					"dative": "rankinesniems",
+					"accusative": "rankinesnius",
+					"instrumental": "rankinesniais",
+					"locative": "rankinesniuose",
+					"vocative": "rankinesni"
+				},
+				"feminine.singular": {
+					"nominative": "rankinesnė",
+					"genitive": "rankinesnės",
+					"dative": "rankinesnei",
+					"accusative": "rankinesnę",
+					"instrumental": "rankinesne",
+					"locative": "rankinesnėje",
+					"vocative": "rankinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "rankinesnės",
+					"genitive": "rankinesnių",
+					"dative": "rankinesnėms",
+					"accusative": "rankinesnes",
+					"instrumental": "rankinesnėmis",
+					"locative": "rankinesnėse",
+					"vocative": "rankinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "rankiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "rankiniausias",
+					"genitive": "rankiniausio",
+					"dative": "rankiniausiam",
+					"accusative": "rankiniausią",
+					"instrumental": "rankiniausiu",
+					"locative": "rankiniausiame",
+					"vocative": "rankiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "rankiniausi",
+					"genitive": "rankiniausių",
+					"dative": "rankiniausiems",
+					"accusative": "rankiniausius",
+					"instrumental": "rankiniausiais",
+					"locative": "rankiniausiuose",
+					"vocative": "rankiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "rankiniausia",
+					"genitive": "rankiniausios",
+					"dative": "rankiniausiai",
+					"accusative": "rankiniausią",
+					"instrumental": "rankiniausia",
+					"locative": "rankiniausioje",
+					"vocative": "rankiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "rankiniausios",
+					"genitive": "rankiniausių",
+					"dative": "rankiniausioms",
+					"accusative": "rankiniausias",
+					"instrumental": "rankiniausiomis",
+					"locative": "rankiniausiose",
+					"vocative": "rankiniausios"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atidarýti",
 	"plain": "atidaryti",
+	"stressedForms": [
+		"atidarýti"
+	],
+	"plainForms": [
+		"atidaryti",
+		"atidarau",
+		"atidariau",
+		"atidarydavau",
+		"atidarysiu",
+		"atidaryčiau",
+		"atidarai",
+		"atidarei",
+		"atidarydavai",
+		"atidarysi",
+		"atidarytum",
+		"atidarytumei",
+		"atidaro",
+		"atidarė",
+		"atidarydavo",
+		"atidarys",
+		"atidarytų",
+		"atidarome",
+		"atidarom",
+		"atidarėme",
+		"atidarėm",
+		"atidarydavome",
+		"atidarydavom",
+		"atidarysime",
+		"atidarysim",
+		"atidarytumėme",
+		"atidarytumėm",
+		"atidarytume",
+		"atidarote",
+		"atidarot",
+		"atidarėte",
+		"atidarėt",
+		"atidarydavote",
+		"atidarydavot",
+		"atidarysite",
+		"atidarysit",
+		"atidarytumėte",
+		"atidarytumėt",
+		"atidaryk",
+		"atidaryki",
+		"atidarykime",
+		"atidarykim",
+		"atidarykite",
+		"atidarykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atidarýk, atidarýki",
 					"secondPlural": "atidarýkite, atidarýkit",
 					"firstPlural": "atidarýkime, atidarýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atidarau",
+					"secondSingular": "atidarai",
+					"thirdSingular": "atidaro",
+					"firstPlural": "atidarome, atidarom",
+					"secondPlural": "atidarote, atidarot",
+					"thirdPlural": "atidaro"
+				},
+				"past": {
+					"firstSingular": "atidariau",
+					"secondSingular": "atidarei",
+					"thirdSingular": "atidarė",
+					"firstPlural": "atidarėme, atidarėm",
+					"secondPlural": "atidarėte, atidarėt",
+					"thirdPlural": "atidarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "atidarydavau",
+					"secondSingular": "atidarydavai",
+					"thirdSingular": "atidarydavo",
+					"firstPlural": "atidarydavome, atidarydavom",
+					"secondPlural": "atidarydavote, atidarydavot",
+					"thirdPlural": "atidarydavo"
+				},
+				"future": {
+					"firstSingular": "atidarysiu",
+					"secondSingular": "atidarysi",
+					"thirdSingular": "atidarys",
+					"firstPlural": "atidarysime, atidarysim",
+					"secondPlural": "atidarysite, atidarysit",
+					"thirdPlural": "atidarys"
+				},
+				"conditional": {
+					"firstSingular": "atidaryčiau",
+					"secondSingular": "atidarytum, atidarytumei",
+					"thirdSingular": "atidarytų",
+					"firstPlural": "atidarytumėme, atidarytumėm, atidarytume",
+					"secondPlural": "atidarytumėte, atidarytumėt",
+					"thirdPlural": "atidarytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atidaryk, atidaryki",
+					"secondPlural": "atidarykite, atidarykit",
+					"firstPlural": "atidarykime, atidarykim"
 				}
 			}
 		}

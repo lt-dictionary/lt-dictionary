@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "protestañtas",
 	"plain": "protestantas",
+	"stressedForms": [
+		"protestañtas"
+	],
+	"plainForms": [
+		"protestantas",
+		"protestantai",
+		"protestanto",
+		"protestantų",
+		"protestantui",
+		"protestantams",
+		"protestantą",
+		"protestantus",
+		"protestantu",
+		"protestantais",
+		"protestante",
+		"protestantuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "protestañtais",
 					"locative": "protestañtuose",
 					"vocative": "protestañtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "protestantas",
+					"genitive": "protestanto",
+					"dative": "protestantui",
+					"accusative": "protestantą",
+					"instrumental": "protestantu",
+					"locative": "protestante",
+					"vocative": "protestante"
+				},
+				"plural": {
+					"nominative": "protestantai",
+					"genitive": "protestantų",
+					"dative": "protestantams",
+					"accusative": "protestantus",
+					"instrumental": "protestantais",
+					"locative": "protestantuose",
+					"vocative": "protestantai"
 				}
 			}
 		}

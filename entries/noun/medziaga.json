@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "medžiagà",
 	"plain": "medžiaga",
+	"stressedForms": [
+		"medžiagà"
+	],
+	"plainForms": [
+		"medžiaga",
+		"medžiagos",
+		"medžiagų",
+		"medžiagai",
+		"medžiagoms",
+		"medžiagą",
+		"medžiagas",
+		"medžiagomis",
+		"medžiagoje",
+		"medžiagose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "medžiagomìs",
 					"locative": "medžiagosè",
 					"vocative": "mẽdžiagos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "medžiaga",
+					"genitive": "medžiagos",
+					"dative": "medžiagai",
+					"accusative": "medžiagą",
+					"instrumental": "medžiaga",
+					"locative": "medžiagoje",
+					"vocative": "medžiaga"
+				},
+				"plural": {
+					"nominative": "medžiagos",
+					"genitive": "medžiagų",
+					"dative": "medžiagoms",
+					"accusative": "medžiagas",
+					"instrumental": "medžiagomis",
+					"locative": "medžiagose",
+					"vocative": "medžiagos"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "įgalė́ti",
 	"plain": "įgalėti",
+	"stressedForms": [
+		"įgalė́ti"
+	],
+	"plainForms": [
+		"įgalėti",
+		"įgaliu",
+		"įgalėjau",
+		"įgalėdavau",
+		"įgalėsiu",
+		"įgalėčiau",
+		"įgali",
+		"įgalėjai",
+		"įgalėdavai",
+		"įgalėsi",
+		"įgalėtum",
+		"įgalėtumei",
+		"įgalėjo",
+		"įgalėdavo",
+		"įgalės",
+		"įgalėtų",
+		"įgalime",
+		"įgalim",
+		"įgalėjome",
+		"įgalėjom",
+		"įgalėdavome",
+		"įgalėdavom",
+		"įgalėsime",
+		"įgalėsim",
+		"įgalėtumėme",
+		"įgalėtumėm",
+		"įgalėtume",
+		"įgalite",
+		"įgalit",
+		"įgalėjote",
+		"įgalėjot",
+		"įgalėdavote",
+		"įgalėdavot",
+		"įgalėsite",
+		"įgalėsit",
+		"įgalėtumėte",
+		"įgalėtumėt",
+		"įgalėk",
+		"įgalėki",
+		"įgalėkime",
+		"įgalėkim",
+		"įgalėkite",
+		"įgalėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "įgalė́k, įgalė́ki",
 					"secondPlural": "įgalė́kite, įgalė́kit",
 					"firstPlural": "įgalė́kime, įgalė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "įgaliu",
+					"secondSingular": "įgali",
+					"thirdSingular": "įgali",
+					"firstPlural": "įgalime, įgalim",
+					"secondPlural": "įgalite, įgalit",
+					"thirdPlural": "įgali"
+				},
+				"past": {
+					"firstSingular": "įgalėjau",
+					"secondSingular": "įgalėjai",
+					"thirdSingular": "įgalėjo",
+					"firstPlural": "įgalėjome, įgalėjom",
+					"secondPlural": "įgalėjote, įgalėjot",
+					"thirdPlural": "įgalėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "įgalėdavau",
+					"secondSingular": "įgalėdavai",
+					"thirdSingular": "įgalėdavo",
+					"firstPlural": "įgalėdavome, įgalėdavom",
+					"secondPlural": "įgalėdavote, įgalėdavot",
+					"thirdPlural": "įgalėdavo"
+				},
+				"future": {
+					"firstSingular": "įgalėsiu",
+					"secondSingular": "įgalėsi",
+					"thirdSingular": "įgalės",
+					"firstPlural": "įgalėsime, įgalėsim",
+					"secondPlural": "įgalėsite, įgalėsit",
+					"thirdPlural": "įgalės"
+				},
+				"conditional": {
+					"firstSingular": "įgalėčiau",
+					"secondSingular": "įgalėtum, įgalėtumei",
+					"thirdSingular": "įgalėtų",
+					"firstPlural": "įgalėtumėme, įgalėtumėm, įgalėtume",
+					"secondPlural": "įgalėtumėte, įgalėtumėt",
+					"thirdPlural": "įgalėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "įgalėk, įgalėki",
+					"secondPlural": "įgalėkite, įgalėkit",
+					"firstPlural": "įgalėkime, įgalėkim"
 				}
 			}
 		}

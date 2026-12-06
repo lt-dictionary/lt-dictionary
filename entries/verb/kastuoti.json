@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "kaštúoti",
 	"plain": "kaštuoti",
+	"stressedForms": [
+		"kaštúoti"
+	],
+	"plainForms": [
+		"kaštuoti",
+		"kaštuoju",
+		"kaštavau",
+		"kaštuodavau",
+		"kaštuosiu",
+		"kaštuočiau",
+		"kaštuoji",
+		"kaštavai",
+		"kaštuodavai",
+		"kaštuosi",
+		"kaštuotum",
+		"kaštuotumei",
+		"kaštuoja",
+		"kaštavo",
+		"kaštuodavo",
+		"kaštuos",
+		"kaštuotų",
+		"kaštuojame",
+		"kaštuojam",
+		"kaštavome",
+		"kaštavom",
+		"kaštuodavome",
+		"kaštuodavom",
+		"kaštuosime",
+		"kaštuosim",
+		"kaštuotumėme",
+		"kaštuotumėm",
+		"kaštuotume",
+		"kaštuojate",
+		"kaštuojat",
+		"kaštavote",
+		"kaštavot",
+		"kaštuodavote",
+		"kaštuodavot",
+		"kaštuosite",
+		"kaštuosit",
+		"kaštuotumėte",
+		"kaštuotumėt",
+		"kaštuok",
+		"kaštuoki",
+		"kaštuokime",
+		"kaštuokim",
+		"kaštuokite",
+		"kaštuokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "kaštúok, kaštúoki",
 					"secondPlural": "kaštúokite, kaštúokit",
 					"firstPlural": "kaštúokime, kaštúokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaštuoju",
+					"secondSingular": "kaštuoji",
+					"thirdSingular": "kaštuoja",
+					"firstPlural": "kaštuojame, kaštuojam",
+					"secondPlural": "kaštuojate, kaštuojat",
+					"thirdPlural": "kaštuoja"
+				},
+				"past": {
+					"firstSingular": "kaštavau",
+					"secondSingular": "kaštavai",
+					"thirdSingular": "kaštavo",
+					"firstPlural": "kaštavome, kaštavom",
+					"secondPlural": "kaštavote, kaštavot",
+					"thirdPlural": "kaštavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaštuodavau",
+					"secondSingular": "kaštuodavai",
+					"thirdSingular": "kaštuodavo",
+					"firstPlural": "kaštuodavome, kaštuodavom",
+					"secondPlural": "kaštuodavote, kaštuodavot",
+					"thirdPlural": "kaštuodavo"
+				},
+				"future": {
+					"firstSingular": "kaštuosiu",
+					"secondSingular": "kaštuosi",
+					"thirdSingular": "kaštuos",
+					"firstPlural": "kaštuosime, kaštuosim",
+					"secondPlural": "kaštuosite, kaštuosit",
+					"thirdPlural": "kaštuos"
+				},
+				"conditional": {
+					"firstSingular": "kaštuočiau",
+					"secondSingular": "kaštuotum, kaštuotumei",
+					"thirdSingular": "kaštuotų",
+					"firstPlural": "kaštuotumėme, kaštuotumėm, kaštuotume",
+					"secondPlural": "kaštuotumėte, kaštuotumėt",
+					"thirdPlural": "kaštuotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kaštuok, kaštuoki",
+					"secondPlural": "kaštuokite, kaštuokit",
+					"firstPlural": "kaštuokime, kaštuokim"
 				}
 			}
 		}

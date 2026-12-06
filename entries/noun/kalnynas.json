@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kalnýnas",
 	"plain": "kalnynas",
+	"stressedForms": [
+		"kalnýnas"
+	],
+	"plainForms": [
+		"kalnynas",
+		"kalnynai",
+		"kalnyno",
+		"kalnynų",
+		"kalnynui",
+		"kalnynams",
+		"kalnyną",
+		"kalnynus",
+		"kalnynu",
+		"kalnynais",
+		"kalnyne",
+		"kalnynuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kalnýnais",
 					"locative": "kalnýnuose",
 					"vocative": "kalnýnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kalnynas",
+					"genitive": "kalnyno",
+					"dative": "kalnynui",
+					"accusative": "kalnyną",
+					"instrumental": "kalnynu",
+					"locative": "kalnyne",
+					"vocative": "kalnyne"
+				},
+				"plural": {
+					"nominative": "kalnynai",
+					"genitive": "kalnynų",
+					"dative": "kalnynams",
+					"accusative": "kalnynus",
+					"instrumental": "kalnynais",
+					"locative": "kalnynuose",
+					"vocative": "kalnynai"
 				}
 			}
 		}

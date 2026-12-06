@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "uždarýti",
 	"plain": "uždaryti",
+	"stressedForms": [
+		"uždarýti"
+	],
+	"plainForms": [
+		"uždaryti",
+		"uždarau",
+		"uždariau",
+		"uždarydavau",
+		"uždarysiu",
+		"uždaryčiau",
+		"uždarai",
+		"uždarei",
+		"uždarydavai",
+		"uždarysi",
+		"uždarytum",
+		"uždarytumei",
+		"uždaro",
+		"uždarė",
+		"uždarydavo",
+		"uždarys",
+		"uždarytų",
+		"uždarome",
+		"uždarom",
+		"uždarėme",
+		"uždarėm",
+		"uždarydavome",
+		"uždarydavom",
+		"uždarysime",
+		"uždarysim",
+		"uždarytumėme",
+		"uždarytumėm",
+		"uždarytume",
+		"uždarote",
+		"uždarot",
+		"uždarėte",
+		"uždarėt",
+		"uždarydavote",
+		"uždarydavot",
+		"uždarysite",
+		"uždarysit",
+		"uždarytumėte",
+		"uždarytumėt",
+		"uždaryk",
+		"uždaryki",
+		"uždarykime",
+		"uždarykim",
+		"uždarykite",
+		"uždarykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "uždarýk, uždarýki",
 					"secondPlural": "uždarýkite, uždarýkit",
 					"firstPlural": "uždarýkime, uždarýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "uždarau",
+					"secondSingular": "uždarai",
+					"thirdSingular": "uždaro",
+					"firstPlural": "uždarome, uždarom",
+					"secondPlural": "uždarote, uždarot",
+					"thirdPlural": "uždaro"
+				},
+				"past": {
+					"firstSingular": "uždariau",
+					"secondSingular": "uždarei",
+					"thirdSingular": "uždarė",
+					"firstPlural": "uždarėme, uždarėm",
+					"secondPlural": "uždarėte, uždarėt",
+					"thirdPlural": "uždarė"
+				},
+				"pastFrequent": {
+					"firstSingular": "uždarydavau",
+					"secondSingular": "uždarydavai",
+					"thirdSingular": "uždarydavo",
+					"firstPlural": "uždarydavome, uždarydavom",
+					"secondPlural": "uždarydavote, uždarydavot",
+					"thirdPlural": "uždarydavo"
+				},
+				"future": {
+					"firstSingular": "uždarysiu",
+					"secondSingular": "uždarysi",
+					"thirdSingular": "uždarys",
+					"firstPlural": "uždarysime, uždarysim",
+					"secondPlural": "uždarysite, uždarysit",
+					"thirdPlural": "uždarys"
+				},
+				"conditional": {
+					"firstSingular": "uždaryčiau",
+					"secondSingular": "uždarytum, uždarytumei",
+					"thirdSingular": "uždarytų",
+					"firstPlural": "uždarytumėme, uždarytumėm, uždarytume",
+					"secondPlural": "uždarytumėte, uždarytumėt",
+					"thirdPlural": "uždarytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "uždaryk, uždaryki",
+					"secondPlural": "uždarykite, uždarykit",
+					"firstPlural": "uždarykime, uždarykim"
 				}
 			}
 		}

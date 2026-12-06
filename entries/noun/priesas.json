@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "príešas",
 	"plain": "priešas",
+	"stressedForms": [
+		"príešas"
+	],
+	"plainForms": [
+		"priešas",
+		"priešai",
+		"priešo",
+		"priešų",
+		"priešui",
+		"priešams",
+		"priešą",
+		"priešus",
+		"priešu",
+		"priešais",
+		"prieše",
+		"priešuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "priešaĩs",
 					"locative": "priešuosè",
 					"vocative": "priešaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "priešas",
+					"genitive": "priešo",
+					"dative": "priešui",
+					"accusative": "priešą",
+					"instrumental": "priešu",
+					"locative": "prieše",
+					"vocative": "prieše"
+				},
+				"plural": {
+					"nominative": "priešai",
+					"genitive": "priešų",
+					"dative": "priešams",
+					"accusative": "priešus",
+					"instrumental": "priešais",
+					"locative": "priešuose",
+					"vocative": "priešai"
 				}
 			}
 		}

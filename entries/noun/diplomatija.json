@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "diplomãtija",
 	"plain": "diplomatija",
+	"stressedForms": [
+		"diplomãtija"
+	],
+	"plainForms": [
+		"diplomatija",
+		"diplomatijos",
+		"diplomatijų",
+		"diplomatijai",
+		"diplomatijoms",
+		"diplomatiją",
+		"diplomatijas",
+		"diplomatijomis",
+		"diplomatijoje",
+		"diplomatijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "diplomãtijomis",
 					"locative": "diplomãtijose",
 					"vocative": "diplomãtijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "diplomatija",
+					"genitive": "diplomatijos",
+					"dative": "diplomatijai",
+					"accusative": "diplomatiją",
+					"instrumental": "diplomatija",
+					"locative": "diplomatijoje",
+					"vocative": "diplomatija"
+				},
+				"plural": {
+					"nominative": "diplomatijos",
+					"genitive": "diplomatijų",
+					"dative": "diplomatijoms",
+					"accusative": "diplomatijas",
+					"instrumental": "diplomatijomis",
+					"locative": "diplomatijose",
+					"vocative": "diplomatijos"
 				}
 			}
 		}

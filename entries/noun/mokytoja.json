@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mókytoja",
 	"plain": "mokytoja",
+	"stressedForms": [
+		"mókytoja"
+	],
+	"plainForms": [
+		"mokytoja",
+		"mokytojos",
+		"mokytojų",
+		"mokytojai",
+		"mokytojoms",
+		"mokytoją",
+		"mokytojas",
+		"mokytojomis",
+		"mokytojoje",
+		"mokytojose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mókytojomis",
 					"locative": "mókytojose",
 					"vocative": "mókytojos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mokytoja",
+					"genitive": "mokytojos",
+					"dative": "mokytojai",
+					"accusative": "mokytoją",
+					"instrumental": "mokytoja",
+					"locative": "mokytojoje",
+					"vocative": "mokytoja"
+				},
+				"plural": {
+					"nominative": "mokytojos",
+					"genitive": "mokytojų",
+					"dative": "mokytojoms",
+					"accusative": "mokytojas",
+					"instrumental": "mokytojomis",
+					"locative": "mokytojose",
+					"vocative": "mokytojos"
 				}
 			}
 		}

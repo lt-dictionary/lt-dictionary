@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "paštomãtas",
 	"plain": "paštomatas",
+	"stressedForms": [
+		"paštomãtas"
+	],
+	"plainForms": [
+		"paštomatas",
+		"paštomatai",
+		"paštomato",
+		"paštomatų",
+		"paštomatui",
+		"paštomatams",
+		"paštomatą",
+		"paštomatus",
+		"paštomatu",
+		"paštomatais",
+		"paštomate",
+		"paštomatuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "paštomãtais",
 					"locative": "paštomãtuose",
 					"vocative": "paštomãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paštomatas",
+					"genitive": "paštomato",
+					"dative": "paštomatui",
+					"accusative": "paštomatą",
+					"instrumental": "paštomatu",
+					"locative": "paštomate",
+					"vocative": "paštomate"
+				},
+				"plural": {
+					"nominative": "paštomatai",
+					"genitive": "paštomatų",
+					"dative": "paštomatams",
+					"accusative": "paštomatus",
+					"instrumental": "paštomatais",
+					"locative": "paštomatuose",
+					"vocative": "paštomatai"
 				}
 			}
 		}

@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "trõkšti",
 	"plain": "trokšti",
+	"stressedForms": [
+		"trõkšti"
+	],
+	"plainForms": [
+		"trokšti",
+		"trokštu",
+		"troškau",
+		"trokšdavau",
+		"trokšiu",
+		"trokščiau",
+		"troškai",
+		"trokšdavai",
+		"trokši",
+		"trokštum",
+		"trokštumei",
+		"trokšta",
+		"troško",
+		"trokšdavo",
+		"trokš",
+		"trokštų",
+		"trokštame",
+		"trokštam",
+		"troškome",
+		"troškom",
+		"trokšdavome",
+		"trokšdavom",
+		"trokšime",
+		"trokšim",
+		"trokštumėme",
+		"trokštumėm",
+		"trokštume",
+		"trokštate",
+		"trokštat",
+		"troškote",
+		"troškot",
+		"trokšdavote",
+		"trokšdavot",
+		"trokšite",
+		"trokšit",
+		"trokštumėte",
+		"trokštumėt",
+		"trokšk",
+		"trokški",
+		"trokškime",
+		"trokškim",
+		"trokškite",
+		"trokškit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "trõkšk, trõkški",
 					"secondPlural": "trõkškite, trõkškit",
 					"firstPlural": "trõkškime, trõkškim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trokštu",
+					"secondSingular": "trokšti",
+					"thirdSingular": "trokšta",
+					"firstPlural": "trokštame, trokštam",
+					"secondPlural": "trokštate, trokštat",
+					"thirdPlural": "trokšta"
+				},
+				"past": {
+					"firstSingular": "troškau",
+					"secondSingular": "troškai",
+					"thirdSingular": "troško",
+					"firstPlural": "troškome, troškom",
+					"secondPlural": "troškote, troškot",
+					"thirdPlural": "troško"
+				},
+				"pastFrequent": {
+					"firstSingular": "trokšdavau",
+					"secondSingular": "trokšdavai",
+					"thirdSingular": "trokšdavo",
+					"firstPlural": "trokšdavome, trokšdavom",
+					"secondPlural": "trokšdavote, trokšdavot",
+					"thirdPlural": "trokšdavo"
+				},
+				"future": {
+					"firstSingular": "trokšiu",
+					"secondSingular": "trokši",
+					"thirdSingular": "trokš",
+					"firstPlural": "trokšime, trokšim",
+					"secondPlural": "trokšite, trokšit",
+					"thirdPlural": "trokš"
+				},
+				"conditional": {
+					"firstSingular": "trokščiau",
+					"secondSingular": "trokštum, trokštumei",
+					"thirdSingular": "trokštų",
+					"firstPlural": "trokštumėme, trokštumėm, trokštume",
+					"secondPlural": "trokštumėte, trokštumėt",
+					"thirdPlural": "trokštų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "trokšk, trokški",
+					"secondPlural": "trokškite, trokškit",
+					"firstPlural": "trokškime, trokškim"
 				}
 			}
 		}

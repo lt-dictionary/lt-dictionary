@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "val̃dymas",
 	"plain": "valdymas",
+	"stressedForms": [
+		"val̃dymas"
+	],
+	"plainForms": [
+		"valdymas",
+		"valdymai",
+		"valdymo",
+		"valdymų",
+		"valdymui",
+		"valdymams",
+		"valdymą",
+		"valdymus",
+		"valdymu",
+		"valdymais",
+		"valdyme",
+		"valdymuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "val̃dymais",
 					"locative": "val̃dymuose",
 					"vocative": "val̃dymai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdymas",
+					"genitive": "valdymo",
+					"dative": "valdymui",
+					"accusative": "valdymą",
+					"instrumental": "valdymu",
+					"locative": "valdyme",
+					"vocative": "valdyme"
+				},
+				"plural": {
+					"nominative": "valdymai",
+					"genitive": "valdymų",
+					"dative": "valdymams",
+					"accusative": "valdymus",
+					"instrumental": "valdymais",
+					"locative": "valdymuose",
+					"vocative": "valdymai"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "drabùžis",
 	"plain": "drabužis",
+	"stressedForms": [
+		"drabùžis"
+	],
+	"plainForms": [
+		"drabužis",
+		"drabužiai",
+		"drabužio",
+		"drabužių",
+		"drabužiui",
+		"drabužiams",
+		"drabužį",
+		"drabužius",
+		"drabužiu",
+		"drabužiais",
+		"drabužyje",
+		"drabužiuose",
+		"drabuži"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "drabùžiais",
 					"locative": "drabùžiuose",
 					"vocative": "drabùžiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "drabužis",
+					"genitive": "drabužio",
+					"dative": "drabužiui",
+					"accusative": "drabužį",
+					"instrumental": "drabužiu",
+					"locative": "drabužyje",
+					"vocative": "drabuži"
+				},
+				"plural": {
+					"nominative": "drabužiai",
+					"genitive": "drabužių",
+					"dative": "drabužiams",
+					"accusative": "drabužius",
+					"instrumental": "drabužiais",
+					"locative": "drabužiuose",
+					"vocative": "drabužiai"
 				}
 			}
 		}

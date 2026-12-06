@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sárgas",
 	"plain": "sargas",
+	"stressedForms": [
+		"sárgas"
+	],
+	"plainForms": [
+		"sargas",
+		"sargai",
+		"sargo",
+		"sargų",
+		"sargui",
+		"sargams",
+		"sargą",
+		"sargus",
+		"sargu",
+		"sargais",
+		"sarge",
+		"sarguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sárgais",
 					"locative": "sárguose",
 					"vocative": "sárgai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sargas",
+					"genitive": "sargo",
+					"dative": "sargui",
+					"accusative": "sargą",
+					"instrumental": "sargu",
+					"locative": "sarge",
+					"vocative": "sarge"
+				},
+				"plural": {
+					"nominative": "sargai",
+					"genitive": "sargų",
+					"dative": "sargams",
+					"accusative": "sargus",
+					"instrumental": "sargais",
+					"locative": "sarguose",
+					"vocative": "sargai"
 				}
 			}
 		}

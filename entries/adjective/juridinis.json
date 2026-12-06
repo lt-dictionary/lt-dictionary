@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "jurìdinis",
 	"plain": "juridinis",
+	"stressedForms": [
+		"jurìdinis"
+	],
+	"plainForms": [
+		"juridinis",
+		"juridiniai",
+		"juridinė",
+		"juridinės",
+		"juridinio",
+		"juridinių",
+		"juridiniam",
+		"juridiniams",
+		"juridinei",
+		"juridinėms",
+		"juridinį",
+		"juridinius",
+		"juridinę",
+		"juridines",
+		"juridiniu",
+		"juridiniais",
+		"juridine",
+		"juridinėmis",
+		"juridiniame",
+		"juridiniuose",
+		"juridinėje",
+		"juridinėse",
+		"juridinysis",
+		"juridinieji",
+		"juridinioji",
+		"juridiniosios",
+		"juridiniojo",
+		"juridiniųjų",
+		"juridiniajam",
+		"juridiniesiems",
+		"juridiniajai",
+		"juridiniosioms",
+		"juridinįjį",
+		"juridiniuosius",
+		"juridiniąją",
+		"juridiniąsias",
+		"juridiniuoju",
+		"juridiniaisiais",
+		"juridiniąja",
+		"juridiniosiomis",
+		"juridiniajame",
+		"juridiniuosiuose",
+		"juridiniojoje",
+		"juridiniosiose",
+		"juridinesnis",
+		"juridinesni",
+		"juridinesnė",
+		"juridinesnės",
+		"juridinesnio",
+		"juridinesnių",
+		"juridinesniam",
+		"juridinesniems",
+		"juridinesnei",
+		"juridinesnėms",
+		"juridinesnį",
+		"juridinesnius",
+		"juridinesnę",
+		"juridinesnes",
+		"juridinesniu",
+		"juridinesniais",
+		"juridinesne",
+		"juridinesnėmis",
+		"juridinesniame",
+		"juridinesniuose",
+		"juridinesnėje",
+		"juridinesnėse",
+		"juridiniausias",
+		"juridiniausi",
+		"juridiniausia",
+		"juridiniausios",
+		"juridiniausio",
+		"juridiniausių",
+		"juridiniausiam",
+		"juridiniausiems",
+		"juridiniausiai",
+		"juridiniausioms",
+		"juridiniausią",
+		"juridiniausius",
+		"juridiniausiu",
+		"juridiniausiais",
+		"juridiniausiomis",
+		"juridiniausiame",
+		"juridiniausiuose",
+		"juridiniausioje",
+		"juridiniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "juridiniáusiomis",
 					"locative": "juridiniáusiose",
 					"vocative": "juridiniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "juridinis",
+					"genitive": "juridinio",
+					"dative": "juridiniam",
+					"accusative": "juridinį",
+					"instrumental": "juridiniu",
+					"locative": "juridiniame",
+					"vocative": "juridinis"
+				},
+				"masculine.plural": {
+					"nominative": "juridiniai",
+					"genitive": "juridinių",
+					"dative": "juridiniams",
+					"accusative": "juridinius",
+					"instrumental": "juridiniais",
+					"locative": "juridiniuose",
+					"vocative": "juridiniai"
+				},
+				"feminine.singular": {
+					"nominative": "juridinė",
+					"genitive": "juridinės",
+					"dative": "juridinei",
+					"accusative": "juridinę",
+					"instrumental": "juridine",
+					"locative": "juridinėje",
+					"vocative": "juridinė"
+				},
+				"feminine.plural": {
+					"nominative": "juridinės",
+					"genitive": "juridinių",
+					"dative": "juridinėms",
+					"accusative": "juridines",
+					"instrumental": "juridinėmis",
+					"locative": "juridinėse",
+					"vocative": "juridinės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "juridinysis",
+					"genitive": "juridiniojo",
+					"dative": "juridiniajam",
+					"accusative": "juridinįjį",
+					"instrumental": "juridiniuoju",
+					"locative": "juridiniajame",
+					"vocative": "juridinysis"
+				},
+				"masculine.plural": {
+					"nominative": "juridinieji",
+					"genitive": "juridiniųjų",
+					"dative": "juridiniesiems",
+					"accusative": "juridiniuosius",
+					"instrumental": "juridiniaisiais",
+					"locative": "juridiniuosiuose",
+					"vocative": "juridinieji"
+				},
+				"feminine.singular": {
+					"nominative": "juridinioji",
+					"genitive": "juridiniosios",
+					"dative": "juridiniajai",
+					"accusative": "juridiniąją",
+					"instrumental": "juridiniąja",
+					"locative": "juridiniojoje",
+					"vocative": "juridinioji"
+				},
+				"feminine.plural": {
+					"nominative": "juridiniosios",
+					"genitive": "juridiniųjų",
+					"dative": "juridiniosioms",
+					"accusative": "juridiniąsias",
+					"instrumental": "juridiniosiomis",
+					"locative": "juridiniosiose",
+					"vocative": "juridiniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "juridinesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "juridinesnis",
+					"genitive": "juridinesnio",
+					"dative": "juridinesniam",
+					"accusative": "juridinesnį",
+					"instrumental": "juridinesniu",
+					"locative": "juridinesniame",
+					"vocative": "juridinesnis"
+				},
+				"masculine.plural": {
+					"nominative": "juridinesni",
+					"genitive": "juridinesnių",
+					"dative": "juridinesniems",
+					"accusative": "juridinesnius",
+					"instrumental": "juridinesniais",
+					"locative": "juridinesniuose",
+					"vocative": "juridinesni"
+				},
+				"feminine.singular": {
+					"nominative": "juridinesnė",
+					"genitive": "juridinesnės",
+					"dative": "juridinesnei",
+					"accusative": "juridinesnę",
+					"instrumental": "juridinesne",
+					"locative": "juridinesnėje",
+					"vocative": "juridinesnė"
+				},
+				"feminine.plural": {
+					"nominative": "juridinesnės",
+					"genitive": "juridinesnių",
+					"dative": "juridinesnėms",
+					"accusative": "juridinesnes",
+					"instrumental": "juridinesnėmis",
+					"locative": "juridinesnėse",
+					"vocative": "juridinesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "juridiniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "juridiniausias",
+					"genitive": "juridiniausio",
+					"dative": "juridiniausiam",
+					"accusative": "juridiniausią",
+					"instrumental": "juridiniausiu",
+					"locative": "juridiniausiame",
+					"vocative": "juridiniausias"
+				},
+				"masculine.plural": {
+					"nominative": "juridiniausi",
+					"genitive": "juridiniausių",
+					"dative": "juridiniausiems",
+					"accusative": "juridiniausius",
+					"instrumental": "juridiniausiais",
+					"locative": "juridiniausiuose",
+					"vocative": "juridiniausi"
+				},
+				"feminine.singular": {
+					"nominative": "juridiniausia",
+					"genitive": "juridiniausios",
+					"dative": "juridiniausiai",
+					"accusative": "juridiniausią",
+					"instrumental": "juridiniausia",
+					"locative": "juridiniausioje",
+					"vocative": "juridiniausia"
+				},
+				"feminine.plural": {
+					"nominative": "juridiniausios",
+					"genitive": "juridiniausių",
+					"dative": "juridiniausioms",
+					"accusative": "juridiniausias",
+					"instrumental": "juridiniausiomis",
+					"locative": "juridiniausiose",
+					"vocative": "juridiniausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pirãtas",
 	"plain": "piratas",
+	"stressedForms": [
+		"pirãtas"
+	],
+	"plainForms": [
+		"piratas",
+		"piratai",
+		"pirato",
+		"piratų",
+		"piratui",
+		"piratams",
+		"piratą",
+		"piratus",
+		"piratu",
+		"piratais",
+		"pirate",
+		"piratuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pirãtais",
 					"locative": "pirãtuose",
 					"vocative": "pirãtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "piratas",
+					"genitive": "pirato",
+					"dative": "piratui",
+					"accusative": "piratą",
+					"instrumental": "piratu",
+					"locative": "pirate",
+					"vocative": "pirate"
+				},
+				"plural": {
+					"nominative": "piratai",
+					"genitive": "piratų",
+					"dative": "piratams",
+					"accusative": "piratus",
+					"instrumental": "piratais",
+					"locative": "piratuose",
+					"vocative": "piratai"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "klẽvas",
 	"plain": "klevas",
+	"stressedForms": [
+		"klẽvas"
+	],
+	"plainForms": [
+		"klevas",
+		"klevai",
+		"klevo",
+		"klevų",
+		"klevui",
+		"klevams",
+		"klevą",
+		"klevus",
+		"klevu",
+		"klevais",
+		"kleve",
+		"klevuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "klevaĩs",
 					"locative": "klevuosè",
 					"vocative": "klevaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "klevas",
+					"genitive": "klevo",
+					"dative": "klevui",
+					"accusative": "klevą",
+					"instrumental": "klevu",
+					"locative": "kleve",
+					"vocative": "kleve"
+				},
+				"plural": {
+					"nominative": "klevai",
+					"genitive": "klevų",
+					"dative": "klevams",
+					"accusative": "klevus",
+					"instrumental": "klevais",
+					"locative": "klevuose",
+					"vocative": "klevai"
 				}
 			}
 		}

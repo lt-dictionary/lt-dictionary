@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "vebleñti",
 	"plain": "veblenti",
+	"stressedForms": [
+		"vebleñti"
+	],
+	"plainForms": [
+		"veblenti",
+		"veblentu",
+		"veblentau",
+		"veblendavau",
+		"veblensiu",
+		"veblenčiau",
+		"veblentai",
+		"veblendavai",
+		"veblensi",
+		"veblentum",
+		"veblentumei",
+		"veblenta",
+		"veblento",
+		"veblendavo",
+		"veblens",
+		"veblentų",
+		"veblentame",
+		"veblentam",
+		"veblentome",
+		"veblentom",
+		"veblendavome",
+		"veblendavom",
+		"veblensime",
+		"veblensim",
+		"veblentumėme",
+		"veblentumėm",
+		"veblentume",
+		"veblentate",
+		"veblentat",
+		"veblentote",
+		"veblentot",
+		"veblendavote",
+		"veblendavot",
+		"veblensite",
+		"veblensit",
+		"veblentumėte",
+		"veblentumėt",
+		"veblenk",
+		"veblenki",
+		"veblenkime",
+		"veblenkim",
+		"veblenkite",
+		"veblenkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "vebleñk, vebleñki",
 					"secondPlural": "vebleñkite, vebleñkit",
 					"firstPlural": "vebleñkime, vebleñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "veblentu",
+					"secondSingular": "veblenti",
+					"thirdSingular": "veblenta",
+					"firstPlural": "veblentame, veblentam",
+					"secondPlural": "veblentate, veblentat",
+					"thirdPlural": "veblenta"
+				},
+				"past": {
+					"firstSingular": "veblentau",
+					"secondSingular": "veblentai",
+					"thirdSingular": "veblento",
+					"firstPlural": "veblentome, veblentom",
+					"secondPlural": "veblentote, veblentot",
+					"thirdPlural": "veblento"
+				},
+				"pastFrequent": {
+					"firstSingular": "veblendavau",
+					"secondSingular": "veblendavai",
+					"thirdSingular": "veblendavo",
+					"firstPlural": "veblendavome, veblendavom",
+					"secondPlural": "veblendavote, veblendavot",
+					"thirdPlural": "veblendavo"
+				},
+				"future": {
+					"firstSingular": "veblensiu",
+					"secondSingular": "veblensi",
+					"thirdSingular": "veblens",
+					"firstPlural": "veblensime, veblensim",
+					"secondPlural": "veblensite, veblensit",
+					"thirdPlural": "veblens"
+				},
+				"conditional": {
+					"firstSingular": "veblenčiau",
+					"secondSingular": "veblentum, veblentumei",
+					"thirdSingular": "veblentų",
+					"firstPlural": "veblentumėme, veblentumėm, veblentume",
+					"secondPlural": "veblentumėte, veblentumėt",
+					"thirdPlural": "veblentų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "veblenk, veblenki",
+					"secondPlural": "veblenkite, veblenkit",
+					"firstPlural": "veblenkime, veblenkim"
 				}
 			}
 		}

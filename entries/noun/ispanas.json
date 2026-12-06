@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ispãnas",
 	"plain": "ispanas",
+	"stressedForms": [
+		"ispãnas"
+	],
+	"plainForms": [
+		"ispanas",
+		"ispanai",
+		"ispano",
+		"ispanų",
+		"ispanui",
+		"ispanams",
+		"ispaną",
+		"ispanus",
+		"ispanu",
+		"ispanais",
+		"ispane",
+		"ispanuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ispãnais",
 					"locative": "ispãnuose",
 					"vocative": "ispãnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ispanas",
+					"genitive": "ispano",
+					"dative": "ispanui",
+					"accusative": "ispaną",
+					"instrumental": "ispanu",
+					"locative": "ispane",
+					"vocative": "ispane"
+				},
+				"plural": {
+					"nominative": "ispanai",
+					"genitive": "ispanų",
+					"dative": "ispanams",
+					"accusative": "ispanus",
+					"instrumental": "ispanais",
+					"locative": "ispanuose",
+					"vocative": "ispanai"
 				}
 			}
 		}

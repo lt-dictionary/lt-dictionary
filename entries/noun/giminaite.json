@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "giminaĩtė",
 	"plain": "giminaitė",
+	"stressedForms": [
+		"giminaĩtė"
+	],
+	"plainForms": [
+		"giminaitė",
+		"giminaitės",
+		"giminaičių",
+		"giminaitei",
+		"giminaitėms",
+		"giminaitę",
+		"giminaites",
+		"giminaite",
+		"giminaitėmis",
+		"giminaitėje",
+		"giminaitėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "giminaĩtėmis",
 					"locative": "giminaĩtėse",
 					"vocative": "giminaĩtės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "giminaitė",
+					"genitive": "giminaitės",
+					"dative": "giminaitei",
+					"accusative": "giminaitę",
+					"instrumental": "giminaite",
+					"locative": "giminaitėje",
+					"vocative": "giminaite"
+				},
+				"plural": {
+					"nominative": "giminaitės",
+					"genitive": "giminaičių",
+					"dative": "giminaitėms",
+					"accusative": "giminaites",
+					"instrumental": "giminaitėmis",
+					"locative": "giminaitėse",
+					"vocative": "giminaitės"
 				}
 			}
 		}

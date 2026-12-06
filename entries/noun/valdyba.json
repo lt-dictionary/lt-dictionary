@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "valdýba",
 	"plain": "valdyba",
+	"stressedForms": [
+		"valdýba"
+	],
+	"plainForms": [
+		"valdyba",
+		"valdybos",
+		"valdybų",
+		"valdybai",
+		"valdyboms",
+		"valdybą",
+		"valdybas",
+		"valdybomis",
+		"valdyboje",
+		"valdybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "valdýbomis",
 					"locative": "valdýbose",
 					"vocative": "valdýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valdyba",
+					"genitive": "valdybos",
+					"dative": "valdybai",
+					"accusative": "valdybą",
+					"instrumental": "valdyba",
+					"locative": "valdyboje",
+					"vocative": "valdyba"
+				},
+				"plural": {
+					"nominative": "valdybos",
+					"genitive": "valdybų",
+					"dative": "valdyboms",
+					"accusative": "valdybas",
+					"instrumental": "valdybomis",
+					"locative": "valdybose",
+					"vocative": "valdybos"
 				}
 			}
 		}

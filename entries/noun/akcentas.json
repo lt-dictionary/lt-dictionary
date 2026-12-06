@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "akceñtas",
 	"plain": "akcentas",
+	"stressedForms": [
+		"akceñtas"
+	],
+	"plainForms": [
+		"akcentas",
+		"akcentai",
+		"akcento",
+		"akcentų",
+		"akcentui",
+		"akcentams",
+		"akcentą",
+		"akcentus",
+		"akcentu",
+		"akcentais",
+		"akcente",
+		"akcentuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "akceñtais",
 					"locative": "akceñtuose",
 					"vocative": "akceñtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akcentas",
+					"genitive": "akcento",
+					"dative": "akcentui",
+					"accusative": "akcentą",
+					"instrumental": "akcentu",
+					"locative": "akcente",
+					"vocative": "akcente"
+				},
+				"plural": {
+					"nominative": "akcentai",
+					"genitive": "akcentų",
+					"dative": "akcentams",
+					"accusative": "akcentus",
+					"instrumental": "akcentais",
+					"locative": "akcentuose",
+					"vocative": "akcentai"
 				}
 			}
 		}

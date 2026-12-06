@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "Málta",
 	"plain": "Malta",
+	"stressedForms": [
+		"Málta"
+	],
+	"plainForms": [
+		"Malta",
+		"Maltos",
+		"Maltų",
+		"Maltai",
+		"Maltoms",
+		"Maltą",
+		"Maltas",
+		"Maltomis",
+		"Maltoje",
+		"Maltose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "Máltomis",
 					"locative": "Máltose",
 					"vocative": "Máltos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Malta",
+					"genitive": "Maltos",
+					"dative": "Maltai",
+					"accusative": "Maltą",
+					"instrumental": "Malta",
+					"locative": "Maltoje",
+					"vocative": "Malta"
+				},
+				"plural": {
+					"nominative": "Maltos",
+					"genitive": "Maltų",
+					"dative": "Maltoms",
+					"accusative": "Maltas",
+					"instrumental": "Maltomis",
+					"locative": "Maltose",
+					"vocative": "Maltos"
 				}
 			}
 		}

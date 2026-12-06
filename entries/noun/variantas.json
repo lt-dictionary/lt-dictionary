@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "variántas",
 	"plain": "variantas",
+	"stressedForms": [
+		"variántas"
+	],
+	"plainForms": [
+		"variantas",
+		"variantai",
+		"varianto",
+		"variantų",
+		"variantui",
+		"variantams",
+		"variantą",
+		"variantus",
+		"variantu",
+		"variantais",
+		"variante",
+		"variantuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "variántais",
 					"locative": "variántuose",
 					"vocative": "variántai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "variantas",
+					"genitive": "varianto",
+					"dative": "variantui",
+					"accusative": "variantą",
+					"instrumental": "variantu",
+					"locative": "variante",
+					"vocative": "variante"
+				},
+				"plural": {
+					"nominative": "variantai",
+					"genitive": "variantų",
+					"dative": "variantams",
+					"accusative": "variantus",
+					"instrumental": "variantais",
+					"locative": "variantuose",
+					"vocative": "variantai"
 				}
 			}
 		}

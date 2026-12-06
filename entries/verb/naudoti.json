@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "naudóti",
 	"plain": "naudoti",
+	"stressedForms": [
+		"naudóti"
+	],
+	"plainForms": [
+		"naudoti",
+		"naudoju",
+		"naudojau",
+		"naudodavau",
+		"naudosiu",
+		"naudočiau",
+		"naudoji",
+		"naudojai",
+		"naudodavai",
+		"naudosi",
+		"naudotum",
+		"naudotumei",
+		"naudoja",
+		"naudojo",
+		"naudodavo",
+		"naudos",
+		"naudotų",
+		"naudojame",
+		"naudojam",
+		"naudojome",
+		"naudojom",
+		"naudodavome",
+		"naudodavom",
+		"naudosime",
+		"naudosim",
+		"naudotumėme",
+		"naudotumėm",
+		"naudotume",
+		"naudojate",
+		"naudojat",
+		"naudojote",
+		"naudojot",
+		"naudodavote",
+		"naudodavot",
+		"naudosite",
+		"naudosit",
+		"naudotumėte",
+		"naudotumėt",
+		"naudok",
+		"naudoki",
+		"naudokime",
+		"naudokim",
+		"naudokite",
+		"naudokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "naudók, naudóki",
 					"secondPlural": "naudókite, naudókit",
 					"firstPlural": "naudókime, naudókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "naudoju",
+					"secondSingular": "naudoji",
+					"thirdSingular": "naudoja",
+					"firstPlural": "naudojame, naudojam",
+					"secondPlural": "naudojate, naudojat",
+					"thirdPlural": "naudoja"
+				},
+				"past": {
+					"firstSingular": "naudojau",
+					"secondSingular": "naudojai",
+					"thirdSingular": "naudojo",
+					"firstPlural": "naudojome, naudojom",
+					"secondPlural": "naudojote, naudojot",
+					"thirdPlural": "naudojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "naudodavau",
+					"secondSingular": "naudodavai",
+					"thirdSingular": "naudodavo",
+					"firstPlural": "naudodavome, naudodavom",
+					"secondPlural": "naudodavote, naudodavot",
+					"thirdPlural": "naudodavo"
+				},
+				"future": {
+					"firstSingular": "naudosiu",
+					"secondSingular": "naudosi",
+					"thirdSingular": "naudos",
+					"firstPlural": "naudosime, naudosim",
+					"secondPlural": "naudosite, naudosit",
+					"thirdPlural": "naudos"
+				},
+				"conditional": {
+					"firstSingular": "naudočiau",
+					"secondSingular": "naudotum, naudotumei",
+					"thirdSingular": "naudotų",
+					"firstPlural": "naudotumėme, naudotumėm, naudotume",
+					"secondPlural": "naudotumėte, naudotumėt",
+					"thirdPlural": "naudotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "naudok, naudoki",
+					"secondPlural": "naudokite, naudokit",
+					"firstPlural": "naudokime, naudokim"
 				}
 			}
 		}

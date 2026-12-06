@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "budė́ti",
 	"plain": "budėti",
+	"stressedForms": [
+		"budė́ti"
+	],
+	"plainForms": [
+		"budėti",
+		"budžiu",
+		"budėjau",
+		"budėdavau",
+		"budėsiu",
+		"budėčiau",
+		"budi",
+		"budėjai",
+		"budėdavai",
+		"budėsi",
+		"budėtum",
+		"budėtumei",
+		"budėjo",
+		"budėdavo",
+		"budės",
+		"budėtų",
+		"budime",
+		"budim",
+		"budėjome",
+		"budėjom",
+		"budėdavome",
+		"budėdavom",
+		"budėsime",
+		"budėsim",
+		"budėtumėme",
+		"budėtumėm",
+		"budėtume",
+		"budite",
+		"budit",
+		"budėjote",
+		"budėjot",
+		"budėdavote",
+		"budėdavot",
+		"budėsite",
+		"budėsit",
+		"budėtumėte",
+		"budėtumėt",
+		"budėk",
+		"budėki",
+		"budėkime",
+		"budėkim",
+		"budėkite",
+		"budėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "budė́k, budė́ki",
 					"secondPlural": "budė́kite, budė́kit",
 					"firstPlural": "budė́kime, budė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "budžiu",
+					"secondSingular": "budi",
+					"thirdSingular": "budi",
+					"firstPlural": "budime, budim",
+					"secondPlural": "budite, budit",
+					"thirdPlural": "budi"
+				},
+				"past": {
+					"firstSingular": "budėjau",
+					"secondSingular": "budėjai",
+					"thirdSingular": "budėjo",
+					"firstPlural": "budėjome, budėjom",
+					"secondPlural": "budėjote, budėjot",
+					"thirdPlural": "budėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "budėdavau",
+					"secondSingular": "budėdavai",
+					"thirdSingular": "budėdavo",
+					"firstPlural": "budėdavome, budėdavom",
+					"secondPlural": "budėdavote, budėdavot",
+					"thirdPlural": "budėdavo"
+				},
+				"future": {
+					"firstSingular": "budėsiu",
+					"secondSingular": "budėsi",
+					"thirdSingular": "budės",
+					"firstPlural": "budėsime, budėsim",
+					"secondPlural": "budėsite, budėsit",
+					"thirdPlural": "budės"
+				},
+				"conditional": {
+					"firstSingular": "budėčiau",
+					"secondSingular": "budėtum, budėtumei",
+					"thirdSingular": "budėtų",
+					"firstPlural": "budėtumėme, budėtumėm, budėtume",
+					"secondPlural": "budėtumėte, budėtumėt",
+					"thirdPlural": "budėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "budėk, budėki",
+					"secondPlural": "budėkite, budėkit",
+					"firstPlural": "budėkime, budėkim"
 				}
 			}
 		}

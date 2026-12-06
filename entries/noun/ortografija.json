@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ortogrãfija",
 	"plain": "ortografija",
+	"stressedForms": [
+		"ortogrãfija"
+	],
+	"plainForms": [
+		"ortografija",
+		"ortografijos",
+		"ortografijų",
+		"ortografijai",
+		"ortografijoms",
+		"ortografiją",
+		"ortografijas",
+		"ortografijomis",
+		"ortografijoje",
+		"ortografijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ortogrãfijomis",
 					"locative": "ortogrãfijose",
 					"vocative": "ortogrãfijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ortografija",
+					"genitive": "ortografijos",
+					"dative": "ortografijai",
+					"accusative": "ortografiją",
+					"instrumental": "ortografija",
+					"locative": "ortografijoje",
+					"vocative": "ortografija"
+				},
+				"plural": {
+					"nominative": "ortografijos",
+					"genitive": "ortografijų",
+					"dative": "ortografijoms",
+					"accusative": "ortografijas",
+					"instrumental": "ortografijomis",
+					"locative": "ortografijose",
+					"vocative": "ortografijos"
 				}
 			}
 		}

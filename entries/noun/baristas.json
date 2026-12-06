@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "barìstas",
 	"plain": "baristas",
+	"stressedForms": [
+		"barìstas"
+	],
+	"plainForms": [
+		"baristas",
+		"baristai",
+		"baristo",
+		"baristų",
+		"baristui",
+		"baristams",
+		"baristą",
+		"baristus",
+		"baristu",
+		"baristais",
+		"bariste",
+		"baristuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "barìstais",
 					"locative": "barìstuose",
 					"vocative": "barìstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baristas",
+					"genitive": "baristo",
+					"dative": "baristui",
+					"accusative": "baristą",
+					"instrumental": "baristu",
+					"locative": "bariste",
+					"vocative": "bariste"
+				},
+				"plural": {
+					"nominative": "baristai",
+					"genitive": "baristų",
+					"dative": "baristams",
+					"accusative": "baristus",
+					"instrumental": "baristais",
+					"locative": "baristuose",
+					"vocative": "baristai"
 				}
 			}
 		}

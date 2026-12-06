@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "tėvỹnė",
 	"plain": "tėvynė",
+	"stressedForms": [
+		"tėvỹnė"
+	],
+	"plainForms": [
+		"tėvynė",
+		"tėvynės",
+		"tėvynių",
+		"tėvynei",
+		"tėvynėms",
+		"tėvynę",
+		"tėvynes",
+		"tėvyne",
+		"tėvynėmis",
+		"tėvynėje",
+		"tėvynėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "tėvỹnėmis",
 					"locative": "tėvỹnėse",
 					"vocative": "tėvỹnės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tėvynė",
+					"genitive": "tėvynės",
+					"dative": "tėvynei",
+					"accusative": "tėvynę",
+					"instrumental": "tėvyne",
+					"locative": "tėvynėje",
+					"vocative": "tėvyne"
+				},
+				"plural": {
+					"nominative": "tėvynės",
+					"genitive": "tėvynių",
+					"dative": "tėvynėms",
+					"accusative": "tėvynes",
+					"instrumental": "tėvynėmis",
+					"locative": "tėvynėse",
+					"vocative": "tėvynės"
 				}
 			}
 		}

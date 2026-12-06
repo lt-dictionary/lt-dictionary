@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "regiònas",
 	"plain": "regionas",
+	"stressedForms": [
+		"regiònas"
+	],
+	"plainForms": [
+		"regionas",
+		"regionai",
+		"regiono",
+		"regionų",
+		"regionui",
+		"regionams",
+		"regioną",
+		"regionus",
+		"regionu",
+		"regionais",
+		"regione",
+		"regionuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "regiònais",
 					"locative": "regiònuose",
 					"vocative": "regiònai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "regionas",
+					"genitive": "regiono",
+					"dative": "regionui",
+					"accusative": "regioną",
+					"instrumental": "regionu",
+					"locative": "regione",
+					"vocative": "regione"
+				},
+				"plural": {
+					"nominative": "regionai",
+					"genitive": "regionų",
+					"dative": "regionams",
+					"accusative": "regionus",
+					"instrumental": "regionais",
+					"locative": "regionuose",
+					"vocative": "regionai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "trùkti",
 	"plain": "trukti",
+	"stressedForms": [
+		"trùkti"
+	],
+	"plainForms": [
+		"trukti",
+		"trunku",
+		"trukau",
+		"trukdavau",
+		"truksiu",
+		"trukčiau",
+		"trunki",
+		"trukai",
+		"trukdavai",
+		"truksi",
+		"truktum",
+		"truktumei",
+		"trunka",
+		"truko",
+		"trukdavo",
+		"truks",
+		"truktų",
+		"trunkame",
+		"trunkam",
+		"trukome",
+		"trukom",
+		"trukdavome",
+		"trukdavom",
+		"truksime",
+		"truksim",
+		"truktumėme",
+		"truktumėm",
+		"truktume",
+		"trunkate",
+		"trunkat",
+		"trukote",
+		"trukot",
+		"trukdavote",
+		"trukdavot",
+		"truksite",
+		"truksit",
+		"truktumėte",
+		"truktumėt",
+		"truk",
+		"truki",
+		"trukime",
+		"trukim",
+		"trukite",
+		"trukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "trùk, trùki",
 					"secondPlural": "trùkite, trùkit",
 					"firstPlural": "trùkime, trùkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "trunku",
+					"secondSingular": "trunki",
+					"thirdSingular": "trunka",
+					"firstPlural": "trunkame, trunkam",
+					"secondPlural": "trunkate, trunkat",
+					"thirdPlural": "trunka"
+				},
+				"past": {
+					"firstSingular": "trukau",
+					"secondSingular": "trukai",
+					"thirdSingular": "truko",
+					"firstPlural": "trukome, trukom",
+					"secondPlural": "trukote, trukot",
+					"thirdPlural": "truko"
+				},
+				"pastFrequent": {
+					"firstSingular": "trukdavau",
+					"secondSingular": "trukdavai",
+					"thirdSingular": "trukdavo",
+					"firstPlural": "trukdavome, trukdavom",
+					"secondPlural": "trukdavote, trukdavot",
+					"thirdPlural": "trukdavo"
+				},
+				"future": {
+					"firstSingular": "truksiu",
+					"secondSingular": "truksi",
+					"thirdSingular": "truks",
+					"firstPlural": "truksime, truksim",
+					"secondPlural": "truksite, truksit",
+					"thirdPlural": "truks"
+				},
+				"conditional": {
+					"firstSingular": "trukčiau",
+					"secondSingular": "truktum, truktumei",
+					"thirdSingular": "truktų",
+					"firstPlural": "truktumėme, truktumėm, truktume",
+					"secondPlural": "truktumėte, truktumėt",
+					"thirdPlural": "truktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "truk, truki",
+					"secondPlural": "trukite, trukit",
+					"firstPlural": "trukime, trukim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kolektỹvas",
 	"plain": "kolektyvas",
+	"stressedForms": [
+		"kolektỹvas"
+	],
+	"plainForms": [
+		"kolektyvas",
+		"kolektyvai",
+		"kolektyvo",
+		"kolektyvų",
+		"kolektyvui",
+		"kolektyvams",
+		"kolektyvą",
+		"kolektyvus",
+		"kolektyvu",
+		"kolektyvais",
+		"kolektyve",
+		"kolektyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kolektỹvais",
 					"locative": "kolektỹvuose",
 					"vocative": "kolektỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kolektyvas",
+					"genitive": "kolektyvo",
+					"dative": "kolektyvui",
+					"accusative": "kolektyvą",
+					"instrumental": "kolektyvu",
+					"locative": "kolektyve",
+					"vocative": "kolektyve"
+				},
+				"plural": {
+					"nominative": "kolektyvai",
+					"genitive": "kolektyvų",
+					"dative": "kolektyvams",
+					"accusative": "kolektyvus",
+					"instrumental": "kolektyvais",
+					"locative": "kolektyvuose",
+					"vocative": "kolektyvai"
 				}
 			}
 		}

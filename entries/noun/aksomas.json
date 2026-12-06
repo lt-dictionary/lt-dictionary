@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "aksòmas",
 	"plain": "aksomas",
+	"stressedForms": [
+		"aksòmas"
+	],
+	"plainForms": [
+		"aksomas",
+		"aksomai",
+		"aksomo",
+		"aksomų",
+		"aksomui",
+		"aksomams",
+		"aksomą",
+		"aksomus",
+		"aksomu",
+		"aksomais",
+		"aksome",
+		"aksomuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "aksòmais",
 					"locative": "aksòmuose",
 					"vocative": "aksòmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "aksomas",
+					"genitive": "aksomo",
+					"dative": "aksomui",
+					"accusative": "aksomą",
+					"instrumental": "aksomu",
+					"locative": "aksome",
+					"vocative": "aksome"
+				},
+				"plural": {
+					"nominative": "aksomai",
+					"genitive": "aksomų",
+					"dative": "aksomams",
+					"accusative": "aksomus",
+					"instrumental": "aksomais",
+					"locative": "aksomuose",
+					"vocative": "aksomai"
 				}
 			}
 		}

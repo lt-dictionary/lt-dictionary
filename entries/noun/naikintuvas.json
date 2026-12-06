@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "naikintùvas",
 	"plain": "naikintuvas",
+	"stressedForms": [
+		"naikintùvas"
+	],
+	"plainForms": [
+		"naikintuvas",
+		"naikintuvai",
+		"naikintuvo",
+		"naikintuvų",
+		"naikintuvui",
+		"naikintuvams",
+		"naikintuvą",
+		"naikintuvus",
+		"naikintuvu",
+		"naikintuvais",
+		"naikintuve",
+		"naikintuvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "naikintùvais",
 					"locative": "naikintùvuose",
 					"vocative": "naikintùvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "naikintuvas",
+					"genitive": "naikintuvo",
+					"dative": "naikintuvui",
+					"accusative": "naikintuvą",
+					"instrumental": "naikintuvu",
+					"locative": "naikintuve",
+					"vocative": "naikintuve"
+				},
+				"plural": {
+					"nominative": "naikintuvai",
+					"genitive": "naikintuvų",
+					"dative": "naikintuvams",
+					"accusative": "naikintuvus",
+					"instrumental": "naikintuvais",
+					"locative": "naikintuvuose",
+					"vocative": "naikintuvai"
 				}
 			}
 		}

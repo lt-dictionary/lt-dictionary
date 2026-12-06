@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lengviñti",
 	"plain": "lengvinti",
+	"stressedForms": [
+		"lengviñti"
+	],
+	"plainForms": [
+		"lengvinti",
+		"lengvinu",
+		"lengvinau",
+		"lengvindavau",
+		"lengvinsiu",
+		"lengvinčiau",
+		"lengvini",
+		"lengvinai",
+		"lengvindavai",
+		"lengvinsi",
+		"lengvintum",
+		"lengvintumei",
+		"lengvina",
+		"lengvino",
+		"lengvindavo",
+		"lengvins",
+		"lengvintų",
+		"lengviname",
+		"lengvinam",
+		"lengvinome",
+		"lengvinom",
+		"lengvindavome",
+		"lengvindavom",
+		"lengvinsime",
+		"lengvinsim",
+		"lengvintumėme",
+		"lengvintumėm",
+		"lengvintume",
+		"lengvinate",
+		"lengvinat",
+		"lengvinote",
+		"lengvinot",
+		"lengvindavote",
+		"lengvindavot",
+		"lengvinsite",
+		"lengvinsit",
+		"lengvintumėte",
+		"lengvintumėt",
+		"lengvink",
+		"lengvinki",
+		"lengvinkime",
+		"lengvinkim",
+		"lengvinkite",
+		"lengvinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lengviñk, lengviñki",
 					"secondPlural": "lengviñkite, lengviñkit",
 					"firstPlural": "lengviñkime, lengviñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lengvinu",
+					"secondSingular": "lengvini",
+					"thirdSingular": "lengvina",
+					"firstPlural": "lengviname, lengvinam",
+					"secondPlural": "lengvinate, lengvinat",
+					"thirdPlural": "lengvina"
+				},
+				"past": {
+					"firstSingular": "lengvinau",
+					"secondSingular": "lengvinai",
+					"thirdSingular": "lengvino",
+					"firstPlural": "lengvinome, lengvinom",
+					"secondPlural": "lengvinote, lengvinot",
+					"thirdPlural": "lengvino"
+				},
+				"pastFrequent": {
+					"firstSingular": "lengvindavau",
+					"secondSingular": "lengvindavai",
+					"thirdSingular": "lengvindavo",
+					"firstPlural": "lengvindavome, lengvindavom",
+					"secondPlural": "lengvindavote, lengvindavot",
+					"thirdPlural": "lengvindavo"
+				},
+				"future": {
+					"firstSingular": "lengvinsiu",
+					"secondSingular": "lengvinsi",
+					"thirdSingular": "lengvins",
+					"firstPlural": "lengvinsime, lengvinsim",
+					"secondPlural": "lengvinsite, lengvinsit",
+					"thirdPlural": "lengvins"
+				},
+				"conditional": {
+					"firstSingular": "lengvinčiau",
+					"secondSingular": "lengvintum, lengvintumei",
+					"thirdSingular": "lengvintų",
+					"firstPlural": "lengvintumėme, lengvintumėm, lengvintume",
+					"secondPlural": "lengvintumėte, lengvintumėt",
+					"thirdPlural": "lengvintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lengvink, lengvinki",
+					"secondPlural": "lengvinkite, lengvinkit",
+					"firstPlural": "lengvinkime, lengvinkim"
 				}
 			}
 		}

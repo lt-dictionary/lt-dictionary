@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "bliáuti",
 	"plain": "bliauti",
+	"stressedForms": [
+		"bliáuti"
+	],
+	"plainForms": [
+		"bliauti",
+		"bliaunu",
+		"blioviau",
+		"bliaudavau",
+		"bliausiu",
+		"bliaučiau",
+		"bliauni",
+		"bliovei",
+		"bliaudavai",
+		"bliausi",
+		"bliautum",
+		"bliautumei",
+		"bliauna",
+		"bliovė",
+		"bliaudavo",
+		"bliaus",
+		"bliautų",
+		"bliauname",
+		"bliaunam",
+		"bliovėme",
+		"bliovėm",
+		"bliaudavome",
+		"bliaudavom",
+		"bliausime",
+		"bliausim",
+		"bliautumėme",
+		"bliautumėm",
+		"bliautume",
+		"bliaunate",
+		"bliaunat",
+		"bliovėte",
+		"bliovėt",
+		"bliaudavote",
+		"bliaudavot",
+		"bliausite",
+		"bliausit",
+		"bliautumėte",
+		"bliautumėt",
+		"bliauk",
+		"bliauki",
+		"bliaukime",
+		"bliaukim",
+		"bliaukite",
+		"bliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "bliáuk, bliáuki",
 					"secondPlural": "bliáukite, bliáukit",
 					"firstPlural": "bliáukime, bliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "bliaunu",
+					"secondSingular": "bliauni",
+					"thirdSingular": "bliauna",
+					"firstPlural": "bliauname, bliaunam",
+					"secondPlural": "bliaunate, bliaunat",
+					"thirdPlural": "bliauna"
+				},
+				"past": {
+					"firstSingular": "blioviau",
+					"secondSingular": "bliovei",
+					"thirdSingular": "bliovė",
+					"firstPlural": "bliovėme, bliovėm",
+					"secondPlural": "bliovėte, bliovėt",
+					"thirdPlural": "bliovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "bliaudavau",
+					"secondSingular": "bliaudavai",
+					"thirdSingular": "bliaudavo",
+					"firstPlural": "bliaudavome, bliaudavom",
+					"secondPlural": "bliaudavote, bliaudavot",
+					"thirdPlural": "bliaudavo"
+				},
+				"future": {
+					"firstSingular": "bliausiu",
+					"secondSingular": "bliausi",
+					"thirdSingular": "bliaus",
+					"firstPlural": "bliausime, bliausim",
+					"secondPlural": "bliausite, bliausit",
+					"thirdPlural": "bliaus"
+				},
+				"conditional": {
+					"firstSingular": "bliaučiau",
+					"secondSingular": "bliautum, bliautumei",
+					"thirdSingular": "bliautų",
+					"firstPlural": "bliautumėme, bliautumėm, bliautume",
+					"secondPlural": "bliautumėte, bliautumėt",
+					"thirdPlural": "bliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "bliauk, bliauki",
+					"secondPlural": "bliaukite, bliaukit",
+					"firstPlural": "bliaukime, bliaukim"
 				}
 			}
 		}

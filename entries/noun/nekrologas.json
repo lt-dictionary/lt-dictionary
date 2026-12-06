@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nekrològas",
 	"plain": "nekrologas",
+	"stressedForms": [
+		"nekrològas"
+	],
+	"plainForms": [
+		"nekrologas",
+		"nekrologai",
+		"nekrologo",
+		"nekrologų",
+		"nekrologui",
+		"nekrologams",
+		"nekrologą",
+		"nekrologus",
+		"nekrologu",
+		"nekrologais",
+		"nekrologe",
+		"nekrologuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nekrològais",
 					"locative": "nekrològuose",
 					"vocative": "nekrològai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nekrologas",
+					"genitive": "nekrologo",
+					"dative": "nekrologui",
+					"accusative": "nekrologą",
+					"instrumental": "nekrologu",
+					"locative": "nekrologe",
+					"vocative": "nekrologe"
+				},
+				"plural": {
+					"nominative": "nekrologai",
+					"genitive": "nekrologų",
+					"dative": "nekrologams",
+					"accusative": "nekrologus",
+					"instrumental": "nekrologais",
+					"locative": "nekrologuose",
+					"vocative": "nekrologai"
 				}
 			}
 		}

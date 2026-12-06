@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "škòtiškas",
 	"plain": "škotiškas",
+	"stressedForms": [
+		"škòtiškas"
+	],
+	"plainForms": [
+		"škotiškas",
+		"škotiški",
+		"škotiška",
+		"škotiškos",
+		"škotiško",
+		"škotiškų",
+		"škotiškam",
+		"škotiškiems",
+		"škotiškai",
+		"škotiškoms",
+		"škotišką",
+		"škotiškus",
+		"škotišku",
+		"škotiškais",
+		"škotiškomis",
+		"škotiškame",
+		"škotiškuose",
+		"škotiškoje",
+		"škotiškose",
+		"škotiškasis",
+		"škotiškieji",
+		"škotiškoji",
+		"škotiškosios",
+		"škotiškojo",
+		"škotiškųjų",
+		"škotiškajam",
+		"škotiškiesiems",
+		"škotiškajai",
+		"škotiškosioms",
+		"škotiškąjį",
+		"škotiškuosius",
+		"škotiškąją",
+		"škotiškąsias",
+		"škotiškuoju",
+		"škotiškaisiais",
+		"škotiškąja",
+		"škotiškosiomis",
+		"škotiškajame",
+		"škotiškuosiuose",
+		"škotiškojoje",
+		"škotiškosiose",
+		"škotiškesnis",
+		"škotiškesni",
+		"škotiškesnė",
+		"škotiškesnės",
+		"škotiškesnio",
+		"škotiškesnių",
+		"škotiškesniam",
+		"škotiškesniems",
+		"škotiškesnei",
+		"škotiškesnėms",
+		"škotiškesnį",
+		"škotiškesnius",
+		"škotiškesnę",
+		"škotiškesnes",
+		"škotiškesniu",
+		"škotiškesniais",
+		"škotiškesne",
+		"škotiškesnėmis",
+		"škotiškesniame",
+		"škotiškesniuose",
+		"škotiškesnėje",
+		"škotiškesnėse",
+		"škotiškiausias",
+		"škotiškiausi",
+		"škotiškiausia",
+		"škotiškiausios",
+		"škotiškiausio",
+		"škotiškiausių",
+		"škotiškiausiam",
+		"škotiškiausiems",
+		"škotiškiausiai",
+		"škotiškiausioms",
+		"škotiškiausią",
+		"škotiškiausius",
+		"škotiškiausiu",
+		"škotiškiausiais",
+		"škotiškiausiomis",
+		"škotiškiausiame",
+		"škotiškiausiuose",
+		"škotiškiausioje",
+		"škotiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "škotiškiáusiomis",
 					"locative": "škotiškiáusiose",
 					"vocative": "škotiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "škotiškas",
+					"genitive": "škotiško",
+					"dative": "škotiškam",
+					"accusative": "škotišką",
+					"instrumental": "škotišku",
+					"locative": "škotiškame",
+					"vocative": "škotiškas"
+				},
+				"masculine.plural": {
+					"nominative": "škotiški",
+					"genitive": "škotiškų",
+					"dative": "škotiškiems",
+					"accusative": "škotiškus",
+					"instrumental": "škotiškais",
+					"locative": "škotiškuose",
+					"vocative": "škotiški"
+				},
+				"feminine.singular": {
+					"nominative": "škotiška",
+					"genitive": "škotiškos",
+					"dative": "škotiškai",
+					"accusative": "škotišką",
+					"instrumental": "škotiška",
+					"locative": "škotiškoje",
+					"vocative": "škotiška"
+				},
+				"feminine.plural": {
+					"nominative": "škotiškos",
+					"genitive": "škotiškų",
+					"dative": "škotiškoms",
+					"accusative": "škotiškas",
+					"instrumental": "škotiškomis",
+					"locative": "škotiškose",
+					"vocative": "škotiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "škotiškasis",
+					"genitive": "škotiškojo",
+					"dative": "škotiškajam",
+					"accusative": "škotiškąjį",
+					"instrumental": "škotiškuoju",
+					"locative": "škotiškajame",
+					"vocative": "škotiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "škotiškieji",
+					"genitive": "škotiškųjų",
+					"dative": "škotiškiesiems",
+					"accusative": "škotiškuosius",
+					"instrumental": "škotiškaisiais",
+					"locative": "škotiškuosiuose",
+					"vocative": "škotiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "škotiškoji",
+					"genitive": "škotiškosios",
+					"dative": "škotiškajai",
+					"accusative": "škotiškąją",
+					"instrumental": "škotiškąja",
+					"locative": "škotiškojoje",
+					"vocative": "škotiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "škotiškosios",
+					"genitive": "škotiškųjų",
+					"dative": "škotiškosioms",
+					"accusative": "škotiškąsias",
+					"instrumental": "škotiškosiomis",
+					"locative": "škotiškosiose",
+					"vocative": "škotiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "škotiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "škotiškesnis",
+					"genitive": "škotiškesnio",
+					"dative": "škotiškesniam",
+					"accusative": "škotiškesnį",
+					"instrumental": "škotiškesniu",
+					"locative": "škotiškesniame",
+					"vocative": "škotiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "škotiškesni",
+					"genitive": "škotiškesnių",
+					"dative": "škotiškesniems",
+					"accusative": "škotiškesnius",
+					"instrumental": "škotiškesniais",
+					"locative": "škotiškesniuose",
+					"vocative": "škotiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "škotiškesnė",
+					"genitive": "škotiškesnės",
+					"dative": "škotiškesnei",
+					"accusative": "škotiškesnę",
+					"instrumental": "škotiškesne",
+					"locative": "škotiškesnėje",
+					"vocative": "škotiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "škotiškesnės",
+					"genitive": "škotiškesnių",
+					"dative": "škotiškesnėms",
+					"accusative": "škotiškesnes",
+					"instrumental": "škotiškesnėmis",
+					"locative": "škotiškesnėse",
+					"vocative": "škotiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "škotiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "škotiškiausias",
+					"genitive": "škotiškiausio",
+					"dative": "škotiškiausiam",
+					"accusative": "škotiškiausią",
+					"instrumental": "škotiškiausiu",
+					"locative": "škotiškiausiame",
+					"vocative": "škotiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "škotiškiausi",
+					"genitive": "škotiškiausių",
+					"dative": "škotiškiausiems",
+					"accusative": "škotiškiausius",
+					"instrumental": "škotiškiausiais",
+					"locative": "škotiškiausiuose",
+					"vocative": "škotiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "škotiškiausia",
+					"genitive": "škotiškiausios",
+					"dative": "škotiškiausiai",
+					"accusative": "škotiškiausią",
+					"instrumental": "škotiškiausia",
+					"locative": "škotiškiausioje",
+					"vocative": "škotiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "škotiškiausios",
+					"genitive": "škotiškiausių",
+					"dative": "škotiškiausioms",
+					"accusative": "škotiškiausias",
+					"instrumental": "škotiškiausiomis",
+					"locative": "škotiškiausiose",
+					"vocative": "škotiškiausios"
 				}
 			}
 		}

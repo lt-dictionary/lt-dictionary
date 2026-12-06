@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "šveicãras",
 	"plain": "šveicaras",
+	"stressedForms": [
+		"šveicãras"
+	],
+	"plainForms": [
+		"šveicaras",
+		"šveicarai",
+		"šveicaro",
+		"šveicarų",
+		"šveicarui",
+		"šveicarams",
+		"šveicarą",
+		"šveicarus",
+		"šveicaru",
+		"šveicarais",
+		"šveicare",
+		"šveicaruose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "šveicãrais",
 					"locative": "šveicãruose",
 					"vocative": "šveicãrai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "šveicaras",
+					"genitive": "šveicaro",
+					"dative": "šveicarui",
+					"accusative": "šveicarą",
+					"instrumental": "šveicaru",
+					"locative": "šveicare",
+					"vocative": "šveicare"
+				},
+				"plural": {
+					"nominative": "šveicarai",
+					"genitive": "šveicarų",
+					"dative": "šveicarams",
+					"accusative": "šveicarus",
+					"instrumental": "šveicarais",
+					"locative": "šveicaruose",
+					"vocative": "šveicarai"
 				}
 			}
 		}

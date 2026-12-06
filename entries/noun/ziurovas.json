@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žiūrõvas",
 	"plain": "žiūrovas",
+	"stressedForms": [
+		"žiūrõvas"
+	],
+	"plainForms": [
+		"žiūrovas",
+		"žiūrovai",
+		"žiūrovo",
+		"žiūrovų",
+		"žiūrovui",
+		"žiūrovams",
+		"žiūrovą",
+		"žiūrovus",
+		"žiūrovu",
+		"žiūrovais",
+		"žiūrove",
+		"žiūrovuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žiūrõvais",
 					"locative": "žiūrõvuose",
 					"vocative": "žiūrõvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žiūrovas",
+					"genitive": "žiūrovo",
+					"dative": "žiūrovui",
+					"accusative": "žiūrovą",
+					"instrumental": "žiūrovu",
+					"locative": "žiūrove",
+					"vocative": "žiūrove"
+				},
+				"plural": {
+					"nominative": "žiūrovai",
+					"genitive": "žiūrovų",
+					"dative": "žiūrovams",
+					"accusative": "žiūrovus",
+					"instrumental": "žiūrovais",
+					"locative": "žiūrovuose",
+					"vocative": "žiūrovai"
 				}
 			}
 		}

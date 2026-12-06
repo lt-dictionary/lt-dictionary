@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "landžióti",
 	"plain": "landžioti",
+	"stressedForms": [
+		"landžióti"
+	],
+	"plainForms": [
+		"landžioti",
+		"landžioju",
+		"landžiojau",
+		"landžiodavau",
+		"landžiosiu",
+		"landžiočiau",
+		"landžioji",
+		"landžiojai",
+		"landžiodavai",
+		"landžiosi",
+		"landžiotum",
+		"landžiotumei",
+		"landžioja",
+		"landžiojo",
+		"landžiodavo",
+		"landžios",
+		"landžiotų",
+		"landžiojame",
+		"landžiojam",
+		"landžiojome",
+		"landžiojom",
+		"landžiodavome",
+		"landžiodavom",
+		"landžiosime",
+		"landžiosim",
+		"landžiotumėme",
+		"landžiotumėm",
+		"landžiotume",
+		"landžiojate",
+		"landžiojat",
+		"landžiojote",
+		"landžiojot",
+		"landžiodavote",
+		"landžiodavot",
+		"landžiosite",
+		"landžiosit",
+		"landžiotumėte",
+		"landžiotumėt",
+		"landžiok",
+		"landžioki",
+		"landžiokime",
+		"landžiokim",
+		"landžiokite",
+		"landžiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "landžiók, landžióki",
 					"secondPlural": "landžiókite, landžiókit",
 					"firstPlural": "landžiókime, landžiókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "landžioju",
+					"secondSingular": "landžioji",
+					"thirdSingular": "landžioja",
+					"firstPlural": "landžiojame, landžiojam",
+					"secondPlural": "landžiojate, landžiojat",
+					"thirdPlural": "landžioja"
+				},
+				"past": {
+					"firstSingular": "landžiojau",
+					"secondSingular": "landžiojai",
+					"thirdSingular": "landžiojo",
+					"firstPlural": "landžiojome, landžiojom",
+					"secondPlural": "landžiojote, landžiojot",
+					"thirdPlural": "landžiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "landžiodavau",
+					"secondSingular": "landžiodavai",
+					"thirdSingular": "landžiodavo",
+					"firstPlural": "landžiodavome, landžiodavom",
+					"secondPlural": "landžiodavote, landžiodavot",
+					"thirdPlural": "landžiodavo"
+				},
+				"future": {
+					"firstSingular": "landžiosiu",
+					"secondSingular": "landžiosi",
+					"thirdSingular": "landžios",
+					"firstPlural": "landžiosime, landžiosim",
+					"secondPlural": "landžiosite, landžiosit",
+					"thirdPlural": "landžios"
+				},
+				"conditional": {
+					"firstSingular": "landžiočiau",
+					"secondSingular": "landžiotum, landžiotumei",
+					"thirdSingular": "landžiotų",
+					"firstPlural": "landžiotumėme, landžiotumėm, landžiotume",
+					"secondPlural": "landžiotumėte, landžiotumėt",
+					"thirdPlural": "landžiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "landžiok, landžioki",
+					"secondPlural": "landžiokite, landžiokit",
+					"firstPlural": "landžiokime, landžiokim"
 				}
 			}
 		}

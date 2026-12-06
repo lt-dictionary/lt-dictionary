@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "vertýbė",
 	"plain": "vertybė",
+	"stressedForms": [
+		"vertýbė"
+	],
+	"plainForms": [
+		"vertybė",
+		"vertybės",
+		"vertybių",
+		"vertybei",
+		"vertybėms",
+		"vertybę",
+		"vertybes",
+		"vertybe",
+		"vertybėmis",
+		"vertybėje",
+		"vertybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "vertýbėmis",
 					"locative": "vertýbėse",
 					"vocative": "vertýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "vertybė",
+					"genitive": "vertybės",
+					"dative": "vertybei",
+					"accusative": "vertybę",
+					"instrumental": "vertybe",
+					"locative": "vertybėje",
+					"vocative": "vertybe"
+				},
+				"plural": {
+					"nominative": "vertybės",
+					"genitive": "vertybių",
+					"dative": "vertybėms",
+					"accusative": "vertybes",
+					"instrumental": "vertybėmis",
+					"locative": "vertybėse",
+					"vocative": "vertybės"
 				}
 			}
 		}

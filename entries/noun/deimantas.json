@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "deimañtas",
 	"plain": "deimantas",
+	"stressedForms": [
+		"deimañtas"
+	],
+	"plainForms": [
+		"deimantas",
+		"deimantai",
+		"deimanto",
+		"deimantų",
+		"deimantui",
+		"deimantams",
+		"deimantą",
+		"deimantus",
+		"deimantu",
+		"deimantais",
+		"deimante",
+		"deimantuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "deimañtais",
 					"locative": "deimañtuose",
 					"vocative": "deimañtai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "deimantas",
+					"genitive": "deimanto",
+					"dative": "deimantui",
+					"accusative": "deimantą",
+					"instrumental": "deimantu",
+					"locative": "deimante",
+					"vocative": "deimante"
+				},
+				"plural": {
+					"nominative": "deimantai",
+					"genitive": "deimantų",
+					"dative": "deimantams",
+					"accusative": "deimantus",
+					"instrumental": "deimantais",
+					"locative": "deimantuose",
+					"vocative": "deimantai"
 				}
 			}
 		}

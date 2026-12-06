@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "akuzatỹvas",
 	"plain": "akuzatyvas",
+	"stressedForms": [
+		"akuzatỹvas"
+	],
+	"plainForms": [
+		"akuzatyvas",
+		"akuzatyvai",
+		"akuzatyvo",
+		"akuzatyvų",
+		"akuzatyvui",
+		"akuzatyvams",
+		"akuzatyvą",
+		"akuzatyvus",
+		"akuzatyvu",
+		"akuzatyvais",
+		"akuzatyve",
+		"akuzatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "akuzatỹvais",
 					"locative": "akuzatỹvuose",
 					"vocative": "akuzatỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akuzatyvas",
+					"genitive": "akuzatyvo",
+					"dative": "akuzatyvui",
+					"accusative": "akuzatyvą",
+					"instrumental": "akuzatyvu",
+					"locative": "akuzatyve",
+					"vocative": "akuzatyve"
+				},
+				"plural": {
+					"nominative": "akuzatyvai",
+					"genitive": "akuzatyvų",
+					"dative": "akuzatyvams",
+					"accusative": "akuzatyvus",
+					"instrumental": "akuzatyvais",
+					"locative": "akuzatyvuose",
+					"vocative": "akuzatyvai"
 				}
 			}
 		}

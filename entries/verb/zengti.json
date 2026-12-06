@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žeñgti",
 	"plain": "žengti",
+	"stressedForms": [
+		"žeñgti"
+	],
+	"plainForms": [
+		"žengti",
+		"žengiu",
+		"žengiau",
+		"žengdavau",
+		"žengsiu",
+		"žengčiau",
+		"žengi",
+		"žengei",
+		"žengdavai",
+		"žengsi",
+		"žengtum",
+		"žengtumei",
+		"žengia",
+		"žengė",
+		"žengdavo",
+		"žengs",
+		"žengtų",
+		"žengiame",
+		"žengiam",
+		"žengėme",
+		"žengėm",
+		"žengdavome",
+		"žengdavom",
+		"žengsime",
+		"žengsim",
+		"žengtumėme",
+		"žengtumėm",
+		"žengtume",
+		"žengiate",
+		"žengiat",
+		"žengėte",
+		"žengėt",
+		"žengdavote",
+		"žengdavot",
+		"žengsite",
+		"žengsit",
+		"žengtumėte",
+		"žengtumėt",
+		"ženk",
+		"ženki",
+		"ženkime",
+		"ženkim",
+		"ženkite",
+		"ženkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žeñk, žeñki",
 					"secondPlural": "žeñkite, žeñkit",
 					"firstPlural": "žeñkime, žeñkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žengiu",
+					"secondSingular": "žengi",
+					"thirdSingular": "žengia",
+					"firstPlural": "žengiame, žengiam",
+					"secondPlural": "žengiate, žengiat",
+					"thirdPlural": "žengia"
+				},
+				"past": {
+					"firstSingular": "žengiau",
+					"secondSingular": "žengei",
+					"thirdSingular": "žengė",
+					"firstPlural": "žengėme, žengėm",
+					"secondPlural": "žengėte, žengėt",
+					"thirdPlural": "žengė"
+				},
+				"pastFrequent": {
+					"firstSingular": "žengdavau",
+					"secondSingular": "žengdavai",
+					"thirdSingular": "žengdavo",
+					"firstPlural": "žengdavome, žengdavom",
+					"secondPlural": "žengdavote, žengdavot",
+					"thirdPlural": "žengdavo"
+				},
+				"future": {
+					"firstSingular": "žengsiu",
+					"secondSingular": "žengsi",
+					"thirdSingular": "žengs",
+					"firstPlural": "žengsime, žengsim",
+					"secondPlural": "žengsite, žengsit",
+					"thirdPlural": "žengs"
+				},
+				"conditional": {
+					"firstSingular": "žengčiau",
+					"secondSingular": "žengtum, žengtumei",
+					"thirdSingular": "žengtų",
+					"firstPlural": "žengtumėme, žengtumėm, žengtume",
+					"secondPlural": "žengtumėte, žengtumėt",
+					"thirdPlural": "žengtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "ženk, ženki",
+					"secondPlural": "ženkite, ženkit",
+					"firstPlural": "ženkime, ženkim"
 				}
 			}
 		}

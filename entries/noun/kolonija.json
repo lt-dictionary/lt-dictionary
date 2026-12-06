@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kolònija",
 	"plain": "kolonija",
+	"stressedForms": [
+		"kolònija"
+	],
+	"plainForms": [
+		"kolonija",
+		"kolonijos",
+		"kolonijų",
+		"kolonijai",
+		"kolonijoms",
+		"koloniją",
+		"kolonijas",
+		"kolonijomis",
+		"kolonijoje",
+		"kolonijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kolònijomis",
 					"locative": "kolònijose",
 					"vocative": "kolònijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kolonija",
+					"genitive": "kolonijos",
+					"dative": "kolonijai",
+					"accusative": "koloniją",
+					"instrumental": "kolonija",
+					"locative": "kolonijoje",
+					"vocative": "kolonija"
+				},
+				"plural": {
+					"nominative": "kolonijos",
+					"genitive": "kolonijų",
+					"dative": "kolonijoms",
+					"accusative": "kolonijas",
+					"instrumental": "kolonijomis",
+					"locative": "kolonijose",
+					"vocative": "kolonijos"
 				}
 			}
 		}

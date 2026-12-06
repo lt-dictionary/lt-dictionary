@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mašinà",
 	"plain": "mašina",
+	"stressedForms": [
+		"mašinà"
+	],
+	"plainForms": [
+		"mašina",
+		"mašinos",
+		"mašinų",
+		"mašinai",
+		"mašinoms",
+		"mašiną",
+		"mašinas",
+		"mašinomis",
+		"mašinoje",
+		"mašinose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mašìnomis",
 					"locative": "mašìnose",
 					"vocative": "mašìnos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mašina",
+					"genitive": "mašinos",
+					"dative": "mašinai",
+					"accusative": "mašiną",
+					"instrumental": "mašina",
+					"locative": "mašinoje",
+					"vocative": "mašina"
+				},
+				"plural": {
+					"nominative": "mašinos",
+					"genitive": "mašinų",
+					"dative": "mašinoms",
+					"accusative": "mašinas",
+					"instrumental": "mašinomis",
+					"locative": "mašinose",
+					"vocative": "mašinos"
 				}
 			}
 		}

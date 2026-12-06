@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aplìpti",
 	"plain": "aplipti",
+	"stressedForms": [
+		"aplìpti"
+	],
+	"plainForms": [
+		"aplipti",
+		"aplimpu",
+		"aplipau",
+		"aplipdavau",
+		"aplipsiu",
+		"aplipčiau",
+		"aplimpi",
+		"aplipai",
+		"aplipdavai",
+		"aplipsi",
+		"apliptum",
+		"apliptumei",
+		"aplimpa",
+		"aplipo",
+		"aplipdavo",
+		"aplips",
+		"apliptų",
+		"aplimpame",
+		"aplimpam",
+		"aplipome",
+		"aplipom",
+		"aplipdavome",
+		"aplipdavom",
+		"aplipsime",
+		"aplipsim",
+		"apliptumėme",
+		"apliptumėm",
+		"apliptume",
+		"aplimpate",
+		"aplimpat",
+		"aplipote",
+		"aplipot",
+		"aplipdavote",
+		"aplipdavot",
+		"aplipsite",
+		"aplipsit",
+		"apliptumėte",
+		"apliptumėt",
+		"aplipk",
+		"aplipki",
+		"aplipkime",
+		"aplipkim",
+		"aplipkite",
+		"aplipkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aplìpk, aplìpki",
 					"secondPlural": "aplìpkite, aplìpkit",
 					"firstPlural": "aplìpkime, aplìpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aplimpu",
+					"secondSingular": "aplimpi",
+					"thirdSingular": "aplimpa",
+					"firstPlural": "aplimpame, aplimpam",
+					"secondPlural": "aplimpate, aplimpat",
+					"thirdPlural": "aplimpa"
+				},
+				"past": {
+					"firstSingular": "aplipau",
+					"secondSingular": "aplipai",
+					"thirdSingular": "aplipo",
+					"firstPlural": "aplipome, aplipom",
+					"secondPlural": "aplipote, aplipot",
+					"thirdPlural": "aplipo"
+				},
+				"pastFrequent": {
+					"firstSingular": "aplipdavau",
+					"secondSingular": "aplipdavai",
+					"thirdSingular": "aplipdavo",
+					"firstPlural": "aplipdavome, aplipdavom",
+					"secondPlural": "aplipdavote, aplipdavot",
+					"thirdPlural": "aplipdavo"
+				},
+				"future": {
+					"firstSingular": "aplipsiu",
+					"secondSingular": "aplipsi",
+					"thirdSingular": "aplips",
+					"firstPlural": "aplipsime, aplipsim",
+					"secondPlural": "aplipsite, aplipsit",
+					"thirdPlural": "aplips"
+				},
+				"conditional": {
+					"firstSingular": "aplipčiau",
+					"secondSingular": "apliptum, apliptumei",
+					"thirdSingular": "apliptų",
+					"firstPlural": "apliptumėme, apliptumėm, apliptume",
+					"secondPlural": "apliptumėte, apliptumėt",
+					"thirdPlural": "apliptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aplipk, aplipki",
+					"secondPlural": "aplipkite, aplipkit",
+					"firstPlural": "aplipkime, aplipkim"
 				}
 			}
 		}

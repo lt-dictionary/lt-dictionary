@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nekę̃sti",
 	"plain": "nekęsti",
+	"stressedForms": [
+		"nekę̃sti"
+	],
+	"plainForms": [
+		"nekęsti",
+		"nekenčiu",
+		"nekenčiau",
+		"nekęsdavau",
+		"nekęsiu",
+		"nekęsčiau",
+		"nekenti",
+		"nekentei",
+		"nekęsdavai",
+		"nekęsi",
+		"nekęstum",
+		"nekęstumei",
+		"nekenčia",
+		"nekentė",
+		"nekęsdavo",
+		"nekęs",
+		"nekęstų",
+		"nekenčiame",
+		"nekenčiam",
+		"nekentėme",
+		"nekentėm",
+		"nekęsdavome",
+		"nekęsdavom",
+		"nekęsime",
+		"nekęsim",
+		"nekęstumėme",
+		"nekęstumėm",
+		"nekęstume",
+		"nekenčiate",
+		"nekenčiat",
+		"nekentėte",
+		"nekentėt",
+		"nekęsdavote",
+		"nekęsdavot",
+		"nekęsite",
+		"nekęsit",
+		"nekęstumėte",
+		"nekęstumėt",
+		"nekęsk",
+		"nekęski",
+		"nekęskime",
+		"nekęskim",
+		"nekęskite",
+		"nekęskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nekę̃sk, nekę̃ski",
 					"secondPlural": "nekę̃skite, nekę̃skit",
 					"firstPlural": "nekę̃skime, nekę̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "nekenčiu",
+					"secondSingular": "nekenti",
+					"thirdSingular": "nekenčia",
+					"firstPlural": "nekenčiame, nekenčiam",
+					"secondPlural": "nekenčiate, nekenčiat",
+					"thirdPlural": "nekenčia"
+				},
+				"past": {
+					"firstSingular": "nekenčiau",
+					"secondSingular": "nekentei",
+					"thirdSingular": "nekentė",
+					"firstPlural": "nekentėme, nekentėm",
+					"secondPlural": "nekentėte, nekentėt",
+					"thirdPlural": "nekentė"
+				},
+				"pastFrequent": {
+					"firstSingular": "nekęsdavau",
+					"secondSingular": "nekęsdavai",
+					"thirdSingular": "nekęsdavo",
+					"firstPlural": "nekęsdavome, nekęsdavom",
+					"secondPlural": "nekęsdavote, nekęsdavot",
+					"thirdPlural": "nekęsdavo"
+				},
+				"future": {
+					"firstSingular": "nekęsiu",
+					"secondSingular": "nekęsi",
+					"thirdSingular": "nekęs",
+					"firstPlural": "nekęsime, nekęsim",
+					"secondPlural": "nekęsite, nekęsit",
+					"thirdPlural": "nekęs"
+				},
+				"conditional": {
+					"firstSingular": "nekęsčiau",
+					"secondSingular": "nekęstum, nekęstumei",
+					"thirdSingular": "nekęstų",
+					"firstPlural": "nekęstumėme, nekęstumėm, nekęstume",
+					"secondPlural": "nekęstumėte, nekęstumėt",
+					"thirdPlural": "nekęstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "nekęsk, nekęski",
+					"secondPlural": "nekęskite, nekęskit",
+					"firstPlural": "nekęskime, nekęskim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žvirbliáuti",
 	"plain": "žvirbliauti",
+	"stressedForms": [
+		"žvirbliáuti"
+	],
+	"plainForms": [
+		"žvirbliauti",
+		"žvirbliauju",
+		"žvirbliavau",
+		"žvirbliaudavau",
+		"žvirbliausiu",
+		"žvirbliaučiau",
+		"žvirbliauji",
+		"žvirbliavai",
+		"žvirbliaudavai",
+		"žvirbliausi",
+		"žvirbliautum",
+		"žvirbliautumei",
+		"žvirbliauja",
+		"žvirbliavo",
+		"žvirbliaudavo",
+		"žvirbliaus",
+		"žvirbliautų",
+		"žvirbliaujame",
+		"žvirbliaujam",
+		"žvirbliavome",
+		"žvirbliavom",
+		"žvirbliaudavome",
+		"žvirbliaudavom",
+		"žvirbliausime",
+		"žvirbliausim",
+		"žvirbliautumėme",
+		"žvirbliautumėm",
+		"žvirbliautume",
+		"žvirbliaujate",
+		"žvirbliaujat",
+		"žvirbliavote",
+		"žvirbliavot",
+		"žvirbliaudavote",
+		"žvirbliaudavot",
+		"žvirbliausite",
+		"žvirbliausit",
+		"žvirbliautumėte",
+		"žvirbliautumėt",
+		"žvirbliauk",
+		"žvirbliauki",
+		"žvirbliaukime",
+		"žvirbliaukim",
+		"žvirbliaukite",
+		"žvirbliaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žvirbliáuk, žvirbliáuki",
 					"secondPlural": "žvirbliáukite, žvirbliáukit",
 					"firstPlural": "žvirbliáukime, žvirbliáukim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žvirbliauju",
+					"secondSingular": "žvirbliauji",
+					"thirdSingular": "žvirbliauja",
+					"firstPlural": "žvirbliaujame, žvirbliaujam",
+					"secondPlural": "žvirbliaujate, žvirbliaujat",
+					"thirdPlural": "žvirbliauja"
+				},
+				"past": {
+					"firstSingular": "žvirbliavau",
+					"secondSingular": "žvirbliavai",
+					"thirdSingular": "žvirbliavo",
+					"firstPlural": "žvirbliavome, žvirbliavom",
+					"secondPlural": "žvirbliavote, žvirbliavot",
+					"thirdPlural": "žvirbliavo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žvirbliaudavau",
+					"secondSingular": "žvirbliaudavai",
+					"thirdSingular": "žvirbliaudavo",
+					"firstPlural": "žvirbliaudavome, žvirbliaudavom",
+					"secondPlural": "žvirbliaudavote, žvirbliaudavot",
+					"thirdPlural": "žvirbliaudavo"
+				},
+				"future": {
+					"firstSingular": "žvirbliausiu",
+					"secondSingular": "žvirbliausi",
+					"thirdSingular": "žvirbliaus",
+					"firstPlural": "žvirbliausime, žvirbliausim",
+					"secondPlural": "žvirbliausite, žvirbliausit",
+					"thirdPlural": "žvirbliaus"
+				},
+				"conditional": {
+					"firstSingular": "žvirbliaučiau",
+					"secondSingular": "žvirbliautum, žvirbliautumei",
+					"thirdSingular": "žvirbliautų",
+					"firstPlural": "žvirbliautumėme, žvirbliautumėm, žvirbliautume",
+					"secondPlural": "žvirbliautumėte, žvirbliautumėt",
+					"thirdPlural": "žvirbliautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žvirbliauk, žvirbliauki",
+					"secondPlural": "žvirbliaukite, žvirbliaukit",
+					"firstPlural": "žvirbliaukime, žvirbliaukim"
 				}
 			}
 		}

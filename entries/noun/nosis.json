@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nósis",
 	"plain": "nosis",
+	"stressedForms": [
+		"nósis"
+	],
+	"plainForms": [
+		"nosis",
+		"nosys",
+		"nosies",
+		"nosių",
+		"nosiai",
+		"nosims",
+		"nosį",
+		"nosimi",
+		"nosimis",
+		"nosyje",
+		"nosyse",
+		"nosie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "nósimis",
 					"locative": "nósyse",
 					"vocative": "nósys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nosis",
+					"genitive": "nosies",
+					"dative": "nosiai",
+					"accusative": "nosį",
+					"instrumental": "nosimi",
+					"locative": "nosyje",
+					"vocative": "nosie"
+				},
+				"plural": {
+					"nominative": "nosys",
+					"genitive": "nosių",
+					"dative": "nosims",
+					"accusative": "nosis",
+					"instrumental": "nosimis",
+					"locative": "nosyse",
+					"vocative": "nosys"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mẽnas",
 	"plain": "menas",
+	"stressedForms": [
+		"mẽnas"
+	],
+	"plainForms": [
+		"menas",
+		"menai",
+		"meno",
+		"menų",
+		"menui",
+		"menams",
+		"meną",
+		"menus",
+		"menu",
+		"menais",
+		"mene",
+		"menuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "menaĩs",
 					"locative": "menuosè",
 					"vocative": "menaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "menas",
+					"genitive": "meno",
+					"dative": "menui",
+					"accusative": "meną",
+					"instrumental": "menu",
+					"locative": "mene",
+					"vocative": "mene"
+				},
+				"plural": {
+					"nominative": "menai",
+					"genitive": "menų",
+					"dative": "menams",
+					"accusative": "menus",
+					"instrumental": "menais",
+					"locative": "menuose",
+					"vocative": "menai"
 				}
 			}
 		}

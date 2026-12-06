@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "mãčas",
 	"plain": "mačas",
+	"stressedForms": [
+		"mãčas"
+	],
+	"plainForms": [
+		"mačas",
+		"mačai",
+		"mačo",
+		"mačų",
+		"mačui",
+		"mačams",
+		"mačą",
+		"mačus",
+		"maču",
+		"mačais",
+		"mače",
+		"mačuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "mãčais",
 					"locative": "mãčuose",
 					"vocative": "mãčai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "mačas",
+					"genitive": "mačo",
+					"dative": "mačui",
+					"accusative": "mačą",
+					"instrumental": "maču",
+					"locative": "mače",
+					"vocative": "mače"
+				},
+				"plural": {
+					"nominative": "mačai",
+					"genitive": "mačų",
+					"dative": "mačams",
+					"accusative": "mačus",
+					"instrumental": "mačais",
+					"locative": "mačuose",
+					"vocative": "mačai"
 				}
 			}
 		}

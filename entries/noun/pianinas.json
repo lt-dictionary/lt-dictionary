@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pianìnas",
 	"plain": "pianinas",
+	"stressedForms": [
+		"pianìnas"
+	],
+	"plainForms": [
+		"pianinas",
+		"pianinai",
+		"pianino",
+		"pianinų",
+		"pianinui",
+		"pianinams",
+		"pianiną",
+		"pianinus",
+		"pianinu",
+		"pianinais",
+		"pianine",
+		"pianinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pianìnais",
 					"locative": "pianìnuose",
 					"vocative": "pianìnai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pianinas",
+					"genitive": "pianino",
+					"dative": "pianinui",
+					"accusative": "pianiną",
+					"instrumental": "pianinu",
+					"locative": "pianine",
+					"vocative": "pianine"
+				},
+				"plural": {
+					"nominative": "pianinai",
+					"genitive": "pianinų",
+					"dative": "pianinams",
+					"accusative": "pianinus",
+					"instrumental": "pianinais",
+					"locative": "pianinuose",
+					"vocative": "pianinai"
 				}
 			}
 		}

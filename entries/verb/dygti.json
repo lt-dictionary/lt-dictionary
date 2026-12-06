@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "dýgti",
 	"plain": "dygti",
+	"stressedForms": [
+		"dýgti"
+	],
+	"plainForms": [
+		"dygti",
+		"dygstu",
+		"dygau",
+		"dygdavau",
+		"dygsiu",
+		"dygčiau",
+		"dygsti",
+		"dygai",
+		"dygdavai",
+		"dygsi",
+		"dygtum",
+		"dygtumei",
+		"dygsta",
+		"dygo",
+		"dygdavo",
+		"dygs",
+		"dygtų",
+		"dygstame",
+		"dygstam",
+		"dygome",
+		"dygom",
+		"dygdavome",
+		"dygdavom",
+		"dygsime",
+		"dygsim",
+		"dygtumėme",
+		"dygtumėm",
+		"dygtume",
+		"dygstate",
+		"dygstat",
+		"dygote",
+		"dygot",
+		"dygdavote",
+		"dygdavot",
+		"dygsite",
+		"dygsit",
+		"dygtumėte",
+		"dygtumėt",
+		"dyk",
+		"dyki",
+		"dykime",
+		"dykim",
+		"dykite",
+		"dykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "dýk, dýki",
 					"secondPlural": "dýkite, dýkit",
 					"firstPlural": "dýkime, dýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "dygstu",
+					"secondSingular": "dygsti",
+					"thirdSingular": "dygsta",
+					"firstPlural": "dygstame, dygstam",
+					"secondPlural": "dygstate, dygstat",
+					"thirdPlural": "dygsta"
+				},
+				"past": {
+					"firstSingular": "dygau",
+					"secondSingular": "dygai",
+					"thirdSingular": "dygo",
+					"firstPlural": "dygome, dygom",
+					"secondPlural": "dygote, dygot",
+					"thirdPlural": "dygo"
+				},
+				"pastFrequent": {
+					"firstSingular": "dygdavau",
+					"secondSingular": "dygdavai",
+					"thirdSingular": "dygdavo",
+					"firstPlural": "dygdavome, dygdavom",
+					"secondPlural": "dygdavote, dygdavot",
+					"thirdPlural": "dygdavo"
+				},
+				"future": {
+					"firstSingular": "dygsiu",
+					"secondSingular": "dygsi",
+					"thirdSingular": "dygs",
+					"firstPlural": "dygsime, dygsim",
+					"secondPlural": "dygsite, dygsit",
+					"thirdPlural": "dygs"
+				},
+				"conditional": {
+					"firstSingular": "dygčiau",
+					"secondSingular": "dygtum, dygtumei",
+					"thirdSingular": "dygtų",
+					"firstPlural": "dygtumėme, dygtumėm, dygtume",
+					"secondPlural": "dygtumėte, dygtumėt",
+					"thirdPlural": "dygtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "dyk, dyki",
+					"secondPlural": "dykite, dykit",
+					"firstPlural": "dykime, dykim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "galabýti",
 	"plain": "galabyti",
+	"stressedForms": [
+		"galabýti"
+	],
+	"plainForms": [
+		"galabyti",
+		"galabiju",
+		"galabijau",
+		"galabydavau",
+		"galabysiu",
+		"galabyčiau",
+		"galabiji",
+		"galabijai",
+		"galabydavai",
+		"galabysi",
+		"galabytum",
+		"galabytumei",
+		"galabija",
+		"galabijo",
+		"galabydavo",
+		"galabys",
+		"galabytų",
+		"galabijame",
+		"galabijam",
+		"galabijome",
+		"galabijom",
+		"galabydavome",
+		"galabydavom",
+		"galabysime",
+		"galabysim",
+		"galabytumėme",
+		"galabytumėm",
+		"galabytume",
+		"galabijate",
+		"galabijat",
+		"galabijote",
+		"galabijot",
+		"galabydavote",
+		"galabydavot",
+		"galabysite",
+		"galabysit",
+		"galabytumėte",
+		"galabytumėt",
+		"galabyk",
+		"galabyki",
+		"galabykime",
+		"galabykim",
+		"galabykite",
+		"galabykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "galabýk, galabýki",
 					"secondPlural": "galabýkite, galabýkit",
 					"firstPlural": "galabýkime, galabýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "galabiju",
+					"secondSingular": "galabiji",
+					"thirdSingular": "galabija",
+					"firstPlural": "galabijame, galabijam",
+					"secondPlural": "galabijate, galabijat",
+					"thirdPlural": "galabija"
+				},
+				"past": {
+					"firstSingular": "galabijau",
+					"secondSingular": "galabijai",
+					"thirdSingular": "galabijo",
+					"firstPlural": "galabijome, galabijom",
+					"secondPlural": "galabijote, galabijot",
+					"thirdPlural": "galabijo"
+				},
+				"pastFrequent": {
+					"firstSingular": "galabydavau",
+					"secondSingular": "galabydavai",
+					"thirdSingular": "galabydavo",
+					"firstPlural": "galabydavome, galabydavom",
+					"secondPlural": "galabydavote, galabydavot",
+					"thirdPlural": "galabydavo"
+				},
+				"future": {
+					"firstSingular": "galabysiu",
+					"secondSingular": "galabysi",
+					"thirdSingular": "galabys",
+					"firstPlural": "galabysime, galabysim",
+					"secondPlural": "galabysite, galabysit",
+					"thirdPlural": "galabys"
+				},
+				"conditional": {
+					"firstSingular": "galabyčiau",
+					"secondSingular": "galabytum, galabytumei",
+					"thirdSingular": "galabytų",
+					"firstPlural": "galabytumėme, galabytumėm, galabytume",
+					"secondPlural": "galabytumėte, galabytumėt",
+					"thirdPlural": "galabytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "galabyk, galabyki",
+					"secondPlural": "galabykite, galabykit",
+					"firstPlural": "galabykime, galabykim"
 				}
 			}
 		}

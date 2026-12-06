@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "plokštumà",
 	"plain": "plokštuma",
+	"stressedForms": [
+		"plokštumà"
+	],
+	"plainForms": [
+		"plokštuma",
+		"plokštumos",
+		"plokštumų",
+		"plokštumai",
+		"plokštumoms",
+		"plokštumą",
+		"plokštumas",
+		"plokštumomis",
+		"plokštumoje",
+		"plokštumose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "plokštumomìs",
 					"locative": "plokštumosè",
 					"vocative": "plõkštumos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plokštuma",
+					"genitive": "plokštumos",
+					"dative": "plokštumai",
+					"accusative": "plokštumą",
+					"instrumental": "plokštuma",
+					"locative": "plokštumoje",
+					"vocative": "plokštuma"
+				},
+				"plural": {
+					"nominative": "plokštumos",
+					"genitive": "plokštumų",
+					"dative": "plokštumoms",
+					"accusative": "plokštumas",
+					"instrumental": "plokštumomis",
+					"locative": "plokštumose",
+					"vocative": "plokštumos"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "rašýba",
 	"plain": "rašyba",
+	"stressedForms": [
+		"rašýba"
+	],
+	"plainForms": [
+		"rašyba",
+		"rašybos",
+		"rašybų",
+		"rašybai",
+		"rašyboms",
+		"rašybą",
+		"rašybas",
+		"rašybomis",
+		"rašyboje",
+		"rašybose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "rašýbomis",
 					"locative": "rašýbose",
 					"vocative": "rašýbos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "rašyba",
+					"genitive": "rašybos",
+					"dative": "rašybai",
+					"accusative": "rašybą",
+					"instrumental": "rašyba",
+					"locative": "rašyboje",
+					"vocative": "rašyba"
+				},
+				"plural": {
+					"nominative": "rašybos",
+					"genitive": "rašybų",
+					"dative": "rašyboms",
+					"accusative": "rašybas",
+					"instrumental": "rašybomis",
+					"locative": "rašybose",
+					"vocative": "rašybos"
 				}
 			}
 		}

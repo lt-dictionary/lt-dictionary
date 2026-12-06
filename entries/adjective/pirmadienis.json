@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "pirmãdienis",
 	"plain": "pirmadienis",
+	"stressedForms": [
+		"pirmãdienis"
+	],
+	"plainForms": [
+		"pirmadienis",
+		"pirmadieniai",
+		"pirmadienė",
+		"pirmadienės",
+		"pirmadienio",
+		"pirmadienių",
+		"pirmadieniam",
+		"pirmadieniams",
+		"pirmadienei",
+		"pirmadienėms",
+		"pirmadienį",
+		"pirmadienius",
+		"pirmadienę",
+		"pirmadienes",
+		"pirmadieniu",
+		"pirmadieniais",
+		"pirmadiene",
+		"pirmadienėmis",
+		"pirmadieniame",
+		"pirmadieniuose",
+		"pirmadienėje",
+		"pirmadienėse",
+		"pirmadienysis",
+		"pirmadienieji",
+		"pirmadienioji",
+		"pirmadieniosios",
+		"pirmadieniojo",
+		"pirmadieniųjų",
+		"pirmadieniajam",
+		"pirmadieniesiems",
+		"pirmadieniajai",
+		"pirmadieniosioms",
+		"pirmadienįjį",
+		"pirmadieniuosius",
+		"pirmadieniąją",
+		"pirmadieniąsias",
+		"pirmadieniuoju",
+		"pirmadieniaisiais",
+		"pirmadieniąja",
+		"pirmadieniosiomis",
+		"pirmadieniajame",
+		"pirmadieniuosiuose",
+		"pirmadieniojoje",
+		"pirmadieniosiose",
+		"pirmadienesnis",
+		"pirmadienesni",
+		"pirmadienesnė",
+		"pirmadienesnės",
+		"pirmadienesnio",
+		"pirmadienesnių",
+		"pirmadienesniam",
+		"pirmadienesniems",
+		"pirmadienesnei",
+		"pirmadienesnėms",
+		"pirmadienesnį",
+		"pirmadienesnius",
+		"pirmadienesnę",
+		"pirmadienesnes",
+		"pirmadienesniu",
+		"pirmadienesniais",
+		"pirmadienesne",
+		"pirmadienesnėmis",
+		"pirmadienesniame",
+		"pirmadienesniuose",
+		"pirmadienesnėje",
+		"pirmadienesnėse",
+		"pirmadieniausias",
+		"pirmadieniausi",
+		"pirmadieniausia",
+		"pirmadieniausios",
+		"pirmadieniausio",
+		"pirmadieniausių",
+		"pirmadieniausiam",
+		"pirmadieniausiems",
+		"pirmadieniausiai",
+		"pirmadieniausioms",
+		"pirmadieniausią",
+		"pirmadieniausius",
+		"pirmadieniausiu",
+		"pirmadieniausiais",
+		"pirmadieniausiomis",
+		"pirmadieniausiame",
+		"pirmadieniausiuose",
+		"pirmadieniausioje",
+		"pirmadieniausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "pirmadieniáusiomis",
 					"locative": "pirmadieniáusiose",
 					"vocative": "pirmadieniáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirmadienis",
+					"genitive": "pirmadienio",
+					"dative": "pirmadieniam",
+					"accusative": "pirmadienį",
+					"instrumental": "pirmadieniu",
+					"locative": "pirmadieniame",
+					"vocative": "pirmadienis"
+				},
+				"masculine.plural": {
+					"nominative": "pirmadieniai",
+					"genitive": "pirmadienių",
+					"dative": "pirmadieniams",
+					"accusative": "pirmadienius",
+					"instrumental": "pirmadieniais",
+					"locative": "pirmadieniuose",
+					"vocative": "pirmadieniai"
+				},
+				"feminine.singular": {
+					"nominative": "pirmadienė",
+					"genitive": "pirmadienės",
+					"dative": "pirmadienei",
+					"accusative": "pirmadienę",
+					"instrumental": "pirmadiene",
+					"locative": "pirmadienėje",
+					"vocative": "pirmadienė"
+				},
+				"feminine.plural": {
+					"nominative": "pirmadienės",
+					"genitive": "pirmadienių",
+					"dative": "pirmadienėms",
+					"accusative": "pirmadienes",
+					"instrumental": "pirmadienėmis",
+					"locative": "pirmadienėse",
+					"vocative": "pirmadienės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirmadienysis",
+					"genitive": "pirmadieniojo",
+					"dative": "pirmadieniajam",
+					"accusative": "pirmadienįjį",
+					"instrumental": "pirmadieniuoju",
+					"locative": "pirmadieniajame",
+					"vocative": "pirmadienysis"
+				},
+				"masculine.plural": {
+					"nominative": "pirmadienieji",
+					"genitive": "pirmadieniųjų",
+					"dative": "pirmadieniesiems",
+					"accusative": "pirmadieniuosius",
+					"instrumental": "pirmadieniaisiais",
+					"locative": "pirmadieniuosiuose",
+					"vocative": "pirmadienieji"
+				},
+				"feminine.singular": {
+					"nominative": "pirmadienioji",
+					"genitive": "pirmadieniosios",
+					"dative": "pirmadieniajai",
+					"accusative": "pirmadieniąją",
+					"instrumental": "pirmadieniąja",
+					"locative": "pirmadieniojoje",
+					"vocative": "pirmadienioji"
+				},
+				"feminine.plural": {
+					"nominative": "pirmadieniosios",
+					"genitive": "pirmadieniųjų",
+					"dative": "pirmadieniosioms",
+					"accusative": "pirmadieniąsias",
+					"instrumental": "pirmadieniosiomis",
+					"locative": "pirmadieniosiose",
+					"vocative": "pirmadieniosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pirmadienesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirmadienesnis",
+					"genitive": "pirmadienesnio",
+					"dative": "pirmadienesniam",
+					"accusative": "pirmadienesnį",
+					"instrumental": "pirmadienesniu",
+					"locative": "pirmadienesniame",
+					"vocative": "pirmadienesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pirmadienesni",
+					"genitive": "pirmadienesnių",
+					"dative": "pirmadienesniems",
+					"accusative": "pirmadienesnius",
+					"instrumental": "pirmadienesniais",
+					"locative": "pirmadienesniuose",
+					"vocative": "pirmadienesni"
+				},
+				"feminine.singular": {
+					"nominative": "pirmadienesnė",
+					"genitive": "pirmadienesnės",
+					"dative": "pirmadienesnei",
+					"accusative": "pirmadienesnę",
+					"instrumental": "pirmadienesne",
+					"locative": "pirmadienesnėje",
+					"vocative": "pirmadienesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pirmadienesnės",
+					"genitive": "pirmadienesnių",
+					"dative": "pirmadienesnėms",
+					"accusative": "pirmadienesnes",
+					"instrumental": "pirmadienesnėmis",
+					"locative": "pirmadienesnėse",
+					"vocative": "pirmadienesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pirmadieniausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pirmadieniausias",
+					"genitive": "pirmadieniausio",
+					"dative": "pirmadieniausiam",
+					"accusative": "pirmadieniausią",
+					"instrumental": "pirmadieniausiu",
+					"locative": "pirmadieniausiame",
+					"vocative": "pirmadieniausias"
+				},
+				"masculine.plural": {
+					"nominative": "pirmadieniausi",
+					"genitive": "pirmadieniausių",
+					"dative": "pirmadieniausiems",
+					"accusative": "pirmadieniausius",
+					"instrumental": "pirmadieniausiais",
+					"locative": "pirmadieniausiuose",
+					"vocative": "pirmadieniausi"
+				},
+				"feminine.singular": {
+					"nominative": "pirmadieniausia",
+					"genitive": "pirmadieniausios",
+					"dative": "pirmadieniausiai",
+					"accusative": "pirmadieniausią",
+					"instrumental": "pirmadieniausia",
+					"locative": "pirmadieniausioje",
+					"vocative": "pirmadieniausia"
+				},
+				"feminine.plural": {
+					"nominative": "pirmadieniausios",
+					"genitive": "pirmadieniausių",
+					"dative": "pirmadieniausioms",
+					"accusative": "pirmadieniausias",
+					"instrumental": "pirmadieniausiomis",
+					"locative": "pirmadieniausiose",
+					"vocative": "pirmadieniausios"
 				}
 			}
 		}

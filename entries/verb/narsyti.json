@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "nar̃šyti",
 	"plain": "naršyti",
+	"stressedForms": [
+		"nar̃šyti"
+	],
+	"plainForms": [
+		"naršyti",
+		"naršau",
+		"naršiau",
+		"naršydavau",
+		"naršysiu",
+		"naršyčiau",
+		"naršai",
+		"naršei",
+		"naršydavai",
+		"naršysi",
+		"naršytum",
+		"naršytumei",
+		"naršo",
+		"naršė",
+		"naršydavo",
+		"naršys",
+		"naršytų",
+		"naršome",
+		"naršom",
+		"naršėme",
+		"naršėm",
+		"naršydavome",
+		"naršydavom",
+		"naršysime",
+		"naršysim",
+		"naršytumėme",
+		"naršytumėm",
+		"naršytume",
+		"naršote",
+		"naršot",
+		"naršėte",
+		"naršėt",
+		"naršydavote",
+		"naršydavot",
+		"naršysite",
+		"naršysit",
+		"naršytumėte",
+		"naršytumėt",
+		"naršyk",
+		"naršyki",
+		"naršykime",
+		"naršykim",
+		"naršykite",
+		"naršykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "nar̃šyk, nar̃šyki",
 					"secondPlural": "nar̃šykite, nar̃šykit",
 					"firstPlural": "nar̃šykime, nar̃šykim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "naršau",
+					"secondSingular": "naršai",
+					"thirdSingular": "naršo",
+					"firstPlural": "naršome, naršom",
+					"secondPlural": "naršote, naršot",
+					"thirdPlural": "naršo"
+				},
+				"past": {
+					"firstSingular": "naršiau",
+					"secondSingular": "naršei",
+					"thirdSingular": "naršė",
+					"firstPlural": "naršėme, naršėm",
+					"secondPlural": "naršėte, naršėt",
+					"thirdPlural": "naršė"
+				},
+				"pastFrequent": {
+					"firstSingular": "naršydavau",
+					"secondSingular": "naršydavai",
+					"thirdSingular": "naršydavo",
+					"firstPlural": "naršydavome, naršydavom",
+					"secondPlural": "naršydavote, naršydavot",
+					"thirdPlural": "naršydavo"
+				},
+				"future": {
+					"firstSingular": "naršysiu",
+					"secondSingular": "naršysi",
+					"thirdSingular": "naršys",
+					"firstPlural": "naršysime, naršysim",
+					"secondPlural": "naršysite, naršysit",
+					"thirdPlural": "naršys"
+				},
+				"conditional": {
+					"firstSingular": "naršyčiau",
+					"secondSingular": "naršytum, naršytumei",
+					"thirdSingular": "naršytų",
+					"firstPlural": "naršytumėme, naršytumėm, naršytume",
+					"secondPlural": "naršytumėte, naršytumėt",
+					"thirdPlural": "naršytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "naršyk, naršyki",
+					"secondPlural": "naršykite, naršykit",
+					"firstPlural": "naršykime, naršykim"
 				}
 			}
 		}

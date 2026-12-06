@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "veĩksmas",
 	"plain": "veiksmas",
+	"stressedForms": [
+		"veĩksmas"
+	],
+	"plainForms": [
+		"veiksmas",
+		"veiksmai",
+		"veiksmo",
+		"veiksmų",
+		"veiksmui",
+		"veiksmams",
+		"veiksmą",
+		"veiksmus",
+		"veiksmu",
+		"veiksmais",
+		"veiksme",
+		"veiksmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "veiksmaĩs",
 					"locative": "veiksmuosè",
 					"vocative": "veiksmaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "veiksmas",
+					"genitive": "veiksmo",
+					"dative": "veiksmui",
+					"accusative": "veiksmą",
+					"instrumental": "veiksmu",
+					"locative": "veiksme",
+					"vocative": "veiksme"
+				},
+				"plural": {
+					"nominative": "veiksmai",
+					"genitive": "veiksmų",
+					"dative": "veiksmams",
+					"accusative": "veiksmus",
+					"instrumental": "veiksmais",
+					"locative": "veiksmuose",
+					"vocative": "veiksmai"
 				}
 			}
 		}

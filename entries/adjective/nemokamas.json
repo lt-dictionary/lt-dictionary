@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "nemókamas",
 	"plain": "nemokamas",
+	"stressedForms": [
+		"nemókamas"
+	],
+	"plainForms": [
+		"nemokamas",
+		"nemokami",
+		"nemokama",
+		"nemokamos",
+		"nemokamo",
+		"nemokamų",
+		"nemokamam",
+		"nemokamiems",
+		"nemokamai",
+		"nemokamoms",
+		"nemokamą",
+		"nemokamus",
+		"nemokamu",
+		"nemokamais",
+		"nemokamomis",
+		"nemokamame",
+		"nemokamuose",
+		"nemokamoje",
+		"nemokamose",
+		"nemokamasis",
+		"nemokamieji",
+		"nemokamoji",
+		"nemokamosios",
+		"nemokamojo",
+		"nemokamųjų",
+		"nemokamajam",
+		"nemokamiesiems",
+		"nemokamajai",
+		"nemokamosioms",
+		"nemokamąjį",
+		"nemokamuosius",
+		"nemokamąją",
+		"nemokamąsias",
+		"nemokamuoju",
+		"nemokamaisiais",
+		"nemokamąja",
+		"nemokamosiomis",
+		"nemokamajame",
+		"nemokamuosiuose",
+		"nemokamojoje",
+		"nemokamosiose",
+		"nemokamesnis",
+		"nemokamesni",
+		"nemokamesnė",
+		"nemokamesnės",
+		"nemokamesnio",
+		"nemokamesnių",
+		"nemokamesniam",
+		"nemokamesniems",
+		"nemokamesnei",
+		"nemokamesnėms",
+		"nemokamesnį",
+		"nemokamesnius",
+		"nemokamesnę",
+		"nemokamesnes",
+		"nemokamesniu",
+		"nemokamesniais",
+		"nemokamesne",
+		"nemokamesnėmis",
+		"nemokamesniame",
+		"nemokamesniuose",
+		"nemokamesnėje",
+		"nemokamesnėse",
+		"nemokamiausias",
+		"nemokamiausi",
+		"nemokamiausia",
+		"nemokamiausios",
+		"nemokamiausio",
+		"nemokamiausių",
+		"nemokamiausiam",
+		"nemokamiausiems",
+		"nemokamiausiai",
+		"nemokamiausioms",
+		"nemokamiausią",
+		"nemokamiausius",
+		"nemokamiausiu",
+		"nemokamiausiais",
+		"nemokamiausiomis",
+		"nemokamiausiame",
+		"nemokamiausiuose",
+		"nemokamiausioje",
+		"nemokamiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "nemokamiáusiomis",
 					"locative": "nemokamiáusiose",
 					"vocative": "nemokamiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nemokamas",
+					"genitive": "nemokamo",
+					"dative": "nemokamam",
+					"accusative": "nemokamą",
+					"instrumental": "nemokamu",
+					"locative": "nemokamame",
+					"vocative": "nemokamas"
+				},
+				"masculine.plural": {
+					"nominative": "nemokami",
+					"genitive": "nemokamų",
+					"dative": "nemokamiems",
+					"accusative": "nemokamus",
+					"instrumental": "nemokamais",
+					"locative": "nemokamuose",
+					"vocative": "nemokami"
+				},
+				"feminine.singular": {
+					"nominative": "nemokama",
+					"genitive": "nemokamos",
+					"dative": "nemokamai",
+					"accusative": "nemokamą",
+					"instrumental": "nemokama",
+					"locative": "nemokamoje",
+					"vocative": "nemokama"
+				},
+				"feminine.plural": {
+					"nominative": "nemokamos",
+					"genitive": "nemokamų",
+					"dative": "nemokamoms",
+					"accusative": "nemokamas",
+					"instrumental": "nemokamomis",
+					"locative": "nemokamose",
+					"vocative": "nemokamos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nemokamasis",
+					"genitive": "nemokamojo",
+					"dative": "nemokamajam",
+					"accusative": "nemokamąjį",
+					"instrumental": "nemokamuoju",
+					"locative": "nemokamajame",
+					"vocative": "nemokamasis"
+				},
+				"masculine.plural": {
+					"nominative": "nemokamieji",
+					"genitive": "nemokamųjų",
+					"dative": "nemokamiesiems",
+					"accusative": "nemokamuosius",
+					"instrumental": "nemokamaisiais",
+					"locative": "nemokamuosiuose",
+					"vocative": "nemokamieji"
+				},
+				"feminine.singular": {
+					"nominative": "nemokamoji",
+					"genitive": "nemokamosios",
+					"dative": "nemokamajai",
+					"accusative": "nemokamąją",
+					"instrumental": "nemokamąja",
+					"locative": "nemokamojoje",
+					"vocative": "nemokamoji"
+				},
+				"feminine.plural": {
+					"nominative": "nemokamosios",
+					"genitive": "nemokamųjų",
+					"dative": "nemokamosioms",
+					"accusative": "nemokamąsias",
+					"instrumental": "nemokamosiomis",
+					"locative": "nemokamosiose",
+					"vocative": "nemokamosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "nemokamesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nemokamesnis",
+					"genitive": "nemokamesnio",
+					"dative": "nemokamesniam",
+					"accusative": "nemokamesnį",
+					"instrumental": "nemokamesniu",
+					"locative": "nemokamesniame",
+					"vocative": "nemokamesnis"
+				},
+				"masculine.plural": {
+					"nominative": "nemokamesni",
+					"genitive": "nemokamesnių",
+					"dative": "nemokamesniems",
+					"accusative": "nemokamesnius",
+					"instrumental": "nemokamesniais",
+					"locative": "nemokamesniuose",
+					"vocative": "nemokamesni"
+				},
+				"feminine.singular": {
+					"nominative": "nemokamesnė",
+					"genitive": "nemokamesnės",
+					"dative": "nemokamesnei",
+					"accusative": "nemokamesnę",
+					"instrumental": "nemokamesne",
+					"locative": "nemokamesnėje",
+					"vocative": "nemokamesnė"
+				},
+				"feminine.plural": {
+					"nominative": "nemokamesnės",
+					"genitive": "nemokamesnių",
+					"dative": "nemokamesnėms",
+					"accusative": "nemokamesnes",
+					"instrumental": "nemokamesnėmis",
+					"locative": "nemokamesnėse",
+					"vocative": "nemokamesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "nemokamiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "nemokamiausias",
+					"genitive": "nemokamiausio",
+					"dative": "nemokamiausiam",
+					"accusative": "nemokamiausią",
+					"instrumental": "nemokamiausiu",
+					"locative": "nemokamiausiame",
+					"vocative": "nemokamiausias"
+				},
+				"masculine.plural": {
+					"nominative": "nemokamiausi",
+					"genitive": "nemokamiausių",
+					"dative": "nemokamiausiems",
+					"accusative": "nemokamiausius",
+					"instrumental": "nemokamiausiais",
+					"locative": "nemokamiausiuose",
+					"vocative": "nemokamiausi"
+				},
+				"feminine.singular": {
+					"nominative": "nemokamiausia",
+					"genitive": "nemokamiausios",
+					"dative": "nemokamiausiai",
+					"accusative": "nemokamiausią",
+					"instrumental": "nemokamiausia",
+					"locative": "nemokamiausioje",
+					"vocative": "nemokamiausia"
+				},
+				"feminine.plural": {
+					"nominative": "nemokamiausios",
+					"genitive": "nemokamiausių",
+					"dative": "nemokamiausioms",
+					"accusative": "nemokamiausias",
+					"instrumental": "nemokamiausiomis",
+					"locative": "nemokamiausiose",
+					"vocative": "nemokamiausios"
 				}
 			}
 		}

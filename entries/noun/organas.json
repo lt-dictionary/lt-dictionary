@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "órganas",
 	"plain": "organas",
+	"stressedForms": [
+		"órganas"
+	],
+	"plainForms": [
+		"organas",
+		"organai",
+		"organo",
+		"organų",
+		"organui",
+		"organams",
+		"organą",
+		"organus",
+		"organu",
+		"organais",
+		"organe",
+		"organuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "órganais",
 					"locative": "órganuose",
 					"vocative": "órganai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "organas",
+					"genitive": "organo",
+					"dative": "organui",
+					"accusative": "organą",
+					"instrumental": "organu",
+					"locative": "organe",
+					"vocative": "organe"
+				},
+				"plural": {
+					"nominative": "organai",
+					"genitive": "organų",
+					"dative": "organams",
+					"accusative": "organus",
+					"instrumental": "organais",
+					"locative": "organuose",
+					"vocative": "organai"
 				}
 			}
 		}

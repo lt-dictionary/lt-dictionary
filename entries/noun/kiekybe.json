@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "kiekýbė",
 	"plain": "kiekybė",
+	"stressedForms": [
+		"kiekýbė"
+	],
+	"plainForms": [
+		"kiekybė",
+		"kiekybės",
+		"kiekybių",
+		"kiekybei",
+		"kiekybėms",
+		"kiekybę",
+		"kiekybes",
+		"kiekybe",
+		"kiekybėmis",
+		"kiekybėje",
+		"kiekybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "kiekýbėmis",
 					"locative": "kiekýbėse",
 					"vocative": "kiekýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kiekybė",
+					"genitive": "kiekybės",
+					"dative": "kiekybei",
+					"accusative": "kiekybę",
+					"instrumental": "kiekybe",
+					"locative": "kiekybėje",
+					"vocative": "kiekybe"
+				},
+				"plural": {
+					"nominative": "kiekybės",
+					"genitive": "kiekybių",
+					"dative": "kiekybėms",
+					"accusative": "kiekybes",
+					"instrumental": "kiekybėmis",
+					"locative": "kiekybėse",
+					"vocative": "kiekybės"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "draũgas",
 	"plain": "draugas",
+	"stressedForms": [
+		"draũgas"
+	],
+	"plainForms": [
+		"draugas",
+		"draugai",
+		"draugo",
+		"draugų",
+		"draugui",
+		"draugams",
+		"draugą",
+		"draugus",
+		"draugu",
+		"draugais",
+		"drauge",
+		"drauguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "draugaĩs",
 					"locative": "drauguosè",
 					"vocative": "draugaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "draugas",
+					"genitive": "draugo",
+					"dative": "draugui",
+					"accusative": "draugą",
+					"instrumental": "draugu",
+					"locative": "drauge",
+					"vocative": "drauge"
+				},
+				"plural": {
+					"nominative": "draugai",
+					"genitive": "draugų",
+					"dative": "draugams",
+					"accusative": "draugus",
+					"instrumental": "draugais",
+					"locative": "drauguose",
+					"vocative": "draugai"
 				}
 			}
 		}

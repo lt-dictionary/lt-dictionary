@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "referendùmas",
 	"plain": "referendumas",
+	"stressedForms": [
+		"referendùmas"
+	],
+	"plainForms": [
+		"referendumas",
+		"referendumai",
+		"referendumo",
+		"referendumų",
+		"referendumui",
+		"referendumams",
+		"referendumą",
+		"referendumus",
+		"referendumu",
+		"referendumais",
+		"referendume",
+		"referendumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "referendùmais",
 					"locative": "referendùmuose",
 					"vocative": "referendùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "referendumas",
+					"genitive": "referendumo",
+					"dative": "referendumui",
+					"accusative": "referendumą",
+					"instrumental": "referendumu",
+					"locative": "referendume",
+					"vocative": "referendume"
+				},
+				"plural": {
+					"nominative": "referendumai",
+					"genitive": "referendumų",
+					"dative": "referendumams",
+					"accusative": "referendumus",
+					"instrumental": "referendumais",
+					"locative": "referendumuose",
+					"vocative": "referendumai"
 				}
 			}
 		}

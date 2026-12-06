@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išláipinti",
 	"plain": "išlaipinti",
+	"stressedForms": [
+		"išláipinti"
+	],
+	"plainForms": [
+		"išlaipinti",
+		"išlaipinu",
+		"išlaipinau",
+		"išlaipindavau",
+		"išlaipinsiu",
+		"išlaipinčiau",
+		"išlaipini",
+		"išlaipinai",
+		"išlaipindavai",
+		"išlaipinsi",
+		"išlaipintum",
+		"išlaipintumei",
+		"išlaipina",
+		"išlaipino",
+		"išlaipindavo",
+		"išlaipins",
+		"išlaipintų",
+		"išlaipiname",
+		"išlaipinam",
+		"išlaipinome",
+		"išlaipinom",
+		"išlaipindavome",
+		"išlaipindavom",
+		"išlaipinsime",
+		"išlaipinsim",
+		"išlaipintumėme",
+		"išlaipintumėm",
+		"išlaipintume",
+		"išlaipinate",
+		"išlaipinat",
+		"išlaipinote",
+		"išlaipinot",
+		"išlaipindavote",
+		"išlaipindavot",
+		"išlaipinsite",
+		"išlaipinsit",
+		"išlaipintumėte",
+		"išlaipintumėt",
+		"išlaipink",
+		"išlaipinki",
+		"išlaipinkime",
+		"išlaipinkim",
+		"išlaipinkite",
+		"išlaipinkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išláipink, išláipinki",
 					"secondPlural": "išláipinkite, išláipinkit",
 					"firstPlural": "išláipinkime, išláipinkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išlaipinu",
+					"secondSingular": "išlaipini",
+					"thirdSingular": "išlaipina",
+					"firstPlural": "išlaipiname, išlaipinam",
+					"secondPlural": "išlaipinate, išlaipinat",
+					"thirdPlural": "išlaipina"
+				},
+				"past": {
+					"firstSingular": "išlaipinau",
+					"secondSingular": "išlaipinai",
+					"thirdSingular": "išlaipino",
+					"firstPlural": "išlaipinome, išlaipinom",
+					"secondPlural": "išlaipinote, išlaipinot",
+					"thirdPlural": "išlaipino"
+				},
+				"pastFrequent": {
+					"firstSingular": "išlaipindavau",
+					"secondSingular": "išlaipindavai",
+					"thirdSingular": "išlaipindavo",
+					"firstPlural": "išlaipindavome, išlaipindavom",
+					"secondPlural": "išlaipindavote, išlaipindavot",
+					"thirdPlural": "išlaipindavo"
+				},
+				"future": {
+					"firstSingular": "išlaipinsiu",
+					"secondSingular": "išlaipinsi",
+					"thirdSingular": "išlaipins",
+					"firstPlural": "išlaipinsime, išlaipinsim",
+					"secondPlural": "išlaipinsite, išlaipinsit",
+					"thirdPlural": "išlaipins"
+				},
+				"conditional": {
+					"firstSingular": "išlaipinčiau",
+					"secondSingular": "išlaipintum, išlaipintumei",
+					"thirdSingular": "išlaipintų",
+					"firstPlural": "išlaipintumėme, išlaipintumėm, išlaipintume",
+					"secondPlural": "išlaipintumėte, išlaipintumėt",
+					"thirdPlural": "išlaipintų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išlaipink, išlaipinki",
+					"secondPlural": "išlaipinkite, išlaipinkit",
+					"firstPlural": "išlaipinkime, išlaipinkim"
 				}
 			}
 		}

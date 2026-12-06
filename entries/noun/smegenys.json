@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "smegenỹs",
 	"plain": "smegenys",
+	"stressedForms": [
+		"smegenỹs"
+	],
+	"plainForms": [
+		"smegenys",
+		"smegeniai",
+		"smegenio",
+		"smegenių",
+		"smegeniui",
+		"smegeniams",
+		"smegenį",
+		"smegenius",
+		"smegeniu",
+		"smegeniais",
+		"smegenyje",
+		"smegeniuose",
+		"smegeny"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +62,45 @@
 					"instrumental": "smegeniaĩs",
 					"locative": "smegeniuosè",
 					"vocative": "smegeniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "smegenys",
+					"genitive": "smegenio",
+					"dative": "smegeniui",
+					"accusative": "smegenį",
+					"instrumental": "smegeniu",
+					"locative": "smegenyje",
+					"vocative": "smegeny"
+				},
+				"plural": {
+					"nominative": "smegeniai",
+					"genitive": "smegenių",
+					"dative": "smegeniams",
+					"accusative": "smegenius",
+					"instrumental": "smegeniais",
+					"locative": "smegeniuose",
+					"vocative": "smegeniai"
 				}
 			}
 		}

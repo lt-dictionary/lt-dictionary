@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "gavė́jas",
 	"plain": "gavėjas",
+	"stressedForms": [
+		"gavė́jas"
+	],
+	"plainForms": [
+		"gavėjas",
+		"gavėjai",
+		"gavėjo",
+		"gavėjų",
+		"gavėjui",
+		"gavėjams",
+		"gavėją",
+		"gavėjus",
+		"gavėju",
+		"gavėjais",
+		"gavėjuje",
+		"gavėjuose",
+		"gavėjau"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "gavė́jais",
 					"locative": "gavė́juose",
 					"vocative": "gavė́jai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gavėjas",
+					"genitive": "gavėjo",
+					"dative": "gavėjui",
+					"accusative": "gavėją",
+					"instrumental": "gavėju",
+					"locative": "gavėjuje",
+					"vocative": "gavėjau"
+				},
+				"plural": {
+					"nominative": "gavėjai",
+					"genitive": "gavėjų",
+					"dative": "gavėjams",
+					"accusative": "gavėjus",
+					"instrumental": "gavėjais",
+					"locative": "gavėjuose",
+					"vocative": "gavėjai"
 				}
 			}
 		}

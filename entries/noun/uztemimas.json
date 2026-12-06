@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "užtemìmas",
 	"plain": "užtemimas",
+	"stressedForms": [
+		"užtemìmas"
+	],
+	"plainForms": [
+		"užtemimas",
+		"užtemimai",
+		"užtemimo",
+		"užtemimų",
+		"užtemimui",
+		"užtemimams",
+		"užtemimą",
+		"užtemimus",
+		"užtemimu",
+		"užtemimais",
+		"užtemime",
+		"užtemimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "užtemìmais",
 					"locative": "užtemìmuose",
 					"vocative": "užtemìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "užtemimas",
+					"genitive": "užtemimo",
+					"dative": "užtemimui",
+					"accusative": "užtemimą",
+					"instrumental": "užtemimu",
+					"locative": "užtemime",
+					"vocative": "užtemime"
+				},
+				"plural": {
+					"nominative": "užtemimai",
+					"genitive": "užtemimų",
+					"dative": "užtemimams",
+					"accusative": "užtemimus",
+					"instrumental": "užtemimais",
+					"locative": "užtemimuose",
+					"vocative": "užtemimai"
 				}
 			}
 		}

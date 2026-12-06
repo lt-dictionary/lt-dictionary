@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žiniãsklaida",
 	"plain": "žiniasklaida",
+	"stressedForms": [
+		"žiniãsklaida"
+	],
+	"plainForms": [
+		"žiniasklaida",
+		"žiniasklaidos",
+		"žiniasklaidų",
+		"žiniasklaidai",
+		"žiniasklaidoms",
+		"žiniasklaidą",
+		"žiniasklaidas",
+		"žiniasklaidomis",
+		"žiniasklaidoje",
+		"žiniasklaidose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žiniãsklaidomis",
 					"locative": "žiniãsklaidose",
 					"vocative": "žiniãsklaidos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žiniasklaida",
+					"genitive": "žiniasklaidos",
+					"dative": "žiniasklaidai",
+					"accusative": "žiniasklaidą",
+					"instrumental": "žiniasklaida",
+					"locative": "žiniasklaidoje",
+					"vocative": "žiniasklaida"
+				},
+				"plural": {
+					"nominative": "žiniasklaidos",
+					"genitive": "žiniasklaidų",
+					"dative": "žiniasklaidoms",
+					"accusative": "žiniasklaidas",
+					"instrumental": "žiniasklaidomis",
+					"locative": "žiniasklaidose",
+					"vocative": "žiniasklaidos"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "svẽtimas",
 	"plain": "svetimas",
+	"stressedForms": [
+		"svẽtimas"
+	],
+	"plainForms": [
+		"svetimas",
+		"svetimi",
+		"svetima",
+		"svetimos",
+		"svetimo",
+		"svetimų",
+		"svetimam",
+		"svetimiems",
+		"svetimai",
+		"svetimoms",
+		"svetimą",
+		"svetimus",
+		"svetimu",
+		"svetimais",
+		"svetimomis",
+		"svetimame",
+		"svetimuose",
+		"svetimoje",
+		"svetimose",
+		"svetimasis",
+		"svetimieji",
+		"svetimoji",
+		"svetimosios",
+		"svetimojo",
+		"svetimųjų",
+		"svetimajam",
+		"svetimiesiems",
+		"svetimajai",
+		"svetimosioms",
+		"svetimąjį",
+		"svetimuosius",
+		"svetimąją",
+		"svetimąsias",
+		"svetimuoju",
+		"svetimaisiais",
+		"svetimąja",
+		"svetimosiomis",
+		"svetimajame",
+		"svetimuosiuose",
+		"svetimojoje",
+		"svetimosiose",
+		"svetimesnis",
+		"svetimesni",
+		"svetimesnė",
+		"svetimesnės",
+		"svetimesnio",
+		"svetimesnių",
+		"svetimesniam",
+		"svetimesniems",
+		"svetimesnei",
+		"svetimesnėms",
+		"svetimesnį",
+		"svetimesnius",
+		"svetimesnę",
+		"svetimesnes",
+		"svetimesniu",
+		"svetimesniais",
+		"svetimesne",
+		"svetimesnėmis",
+		"svetimesniame",
+		"svetimesniuose",
+		"svetimesnėje",
+		"svetimesnėse",
+		"svetimiausias",
+		"svetimiausi",
+		"svetimiausia",
+		"svetimiausios",
+		"svetimiausio",
+		"svetimiausių",
+		"svetimiausiam",
+		"svetimiausiems",
+		"svetimiausiai",
+		"svetimiausioms",
+		"svetimiausią",
+		"svetimiausius",
+		"svetimiausiu",
+		"svetimiausiais",
+		"svetimiausiomis",
+		"svetimiausiame",
+		"svetimiausiuose",
+		"svetimiausioje",
+		"svetimiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "svetimiáusiomis",
 					"locative": "svetimiáusiose",
 					"vocative": "svetimiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "svetimas",
+					"genitive": "svetimo",
+					"dative": "svetimam",
+					"accusative": "svetimą",
+					"instrumental": "svetimu",
+					"locative": "svetimame",
+					"vocative": "svetimas"
+				},
+				"masculine.plural": {
+					"nominative": "svetimi",
+					"genitive": "svetimų",
+					"dative": "svetimiems",
+					"accusative": "svetimus",
+					"instrumental": "svetimais",
+					"locative": "svetimuose",
+					"vocative": "svetimi"
+				},
+				"feminine.singular": {
+					"nominative": "svetima",
+					"genitive": "svetimos",
+					"dative": "svetimai",
+					"accusative": "svetimą",
+					"instrumental": "svetima",
+					"locative": "svetimoje",
+					"vocative": "svetima"
+				},
+				"feminine.plural": {
+					"nominative": "svetimos",
+					"genitive": "svetimų",
+					"dative": "svetimoms",
+					"accusative": "svetimas",
+					"instrumental": "svetimomis",
+					"locative": "svetimose",
+					"vocative": "svetimos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "svetimasis",
+					"genitive": "svetimojo",
+					"dative": "svetimajam",
+					"accusative": "svetimąjį",
+					"instrumental": "svetimuoju",
+					"locative": "svetimajame",
+					"vocative": "svetimasis"
+				},
+				"masculine.plural": {
+					"nominative": "svetimieji",
+					"genitive": "svetimųjų",
+					"dative": "svetimiesiems",
+					"accusative": "svetimuosius",
+					"instrumental": "svetimaisiais",
+					"locative": "svetimuosiuose",
+					"vocative": "svetimieji"
+				},
+				"feminine.singular": {
+					"nominative": "svetimoji",
+					"genitive": "svetimosios",
+					"dative": "svetimajai",
+					"accusative": "svetimąją",
+					"instrumental": "svetimąja",
+					"locative": "svetimojoje",
+					"vocative": "svetimoji"
+				},
+				"feminine.plural": {
+					"nominative": "svetimosios",
+					"genitive": "svetimųjų",
+					"dative": "svetimosioms",
+					"accusative": "svetimąsias",
+					"instrumental": "svetimosiomis",
+					"locative": "svetimosiose",
+					"vocative": "svetimosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "svetimesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "svetimesnis",
+					"genitive": "svetimesnio",
+					"dative": "svetimesniam",
+					"accusative": "svetimesnį",
+					"instrumental": "svetimesniu",
+					"locative": "svetimesniame",
+					"vocative": "svetimesnis"
+				},
+				"masculine.plural": {
+					"nominative": "svetimesni",
+					"genitive": "svetimesnių",
+					"dative": "svetimesniems",
+					"accusative": "svetimesnius",
+					"instrumental": "svetimesniais",
+					"locative": "svetimesniuose",
+					"vocative": "svetimesni"
+				},
+				"feminine.singular": {
+					"nominative": "svetimesnė",
+					"genitive": "svetimesnės",
+					"dative": "svetimesnei",
+					"accusative": "svetimesnę",
+					"instrumental": "svetimesne",
+					"locative": "svetimesnėje",
+					"vocative": "svetimesnė"
+				},
+				"feminine.plural": {
+					"nominative": "svetimesnės",
+					"genitive": "svetimesnių",
+					"dative": "svetimesnėms",
+					"accusative": "svetimesnes",
+					"instrumental": "svetimesnėmis",
+					"locative": "svetimesnėse",
+					"vocative": "svetimesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "svetimiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "svetimiausias",
+					"genitive": "svetimiausio",
+					"dative": "svetimiausiam",
+					"accusative": "svetimiausią",
+					"instrumental": "svetimiausiu",
+					"locative": "svetimiausiame",
+					"vocative": "svetimiausias"
+				},
+				"masculine.plural": {
+					"nominative": "svetimiausi",
+					"genitive": "svetimiausių",
+					"dative": "svetimiausiems",
+					"accusative": "svetimiausius",
+					"instrumental": "svetimiausiais",
+					"locative": "svetimiausiuose",
+					"vocative": "svetimiausi"
+				},
+				"feminine.singular": {
+					"nominative": "svetimiausia",
+					"genitive": "svetimiausios",
+					"dative": "svetimiausiai",
+					"accusative": "svetimiausią",
+					"instrumental": "svetimiausia",
+					"locative": "svetimiausioje",
+					"vocative": "svetimiausia"
+				},
+				"feminine.plural": {
+					"nominative": "svetimiausios",
+					"genitive": "svetimiausių",
+					"dative": "svetimiausioms",
+					"accusative": "svetimiausias",
+					"instrumental": "svetimiausiomis",
+					"locative": "svetimiausiose",
+					"vocative": "svetimiausios"
 				}
 			}
 		}

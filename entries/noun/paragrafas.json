@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "paragrãfas",
 	"plain": "paragrafas",
+	"stressedForms": [
+		"paragrãfas"
+	],
+	"plainForms": [
+		"paragrafas",
+		"paragrafai",
+		"paragrafo",
+		"paragrafų",
+		"paragrafui",
+		"paragrafams",
+		"paragrafą",
+		"paragrafus",
+		"paragrafu",
+		"paragrafais",
+		"paragrafe",
+		"paragrafuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "paragrãfais",
 					"locative": "paragrãfuose",
 					"vocative": "paragrãfai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "paragrafas",
+					"genitive": "paragrafo",
+					"dative": "paragrafui",
+					"accusative": "paragrafą",
+					"instrumental": "paragrafu",
+					"locative": "paragrafe",
+					"vocative": "paragrafe"
+				},
+				"plural": {
+					"nominative": "paragrafai",
+					"genitive": "paragrafų",
+					"dative": "paragrafams",
+					"accusative": "paragrafus",
+					"instrumental": "paragrafais",
+					"locative": "paragrafuose",
+					"vocative": "paragrafai"
 				}
 			}
 		}

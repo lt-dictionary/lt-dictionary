@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "ministèrija",
 	"plain": "ministerija",
+	"stressedForms": [
+		"ministèrija"
+	],
+	"plainForms": [
+		"ministerija",
+		"ministerijos",
+		"ministerijų",
+		"ministerijai",
+		"ministerijoms",
+		"ministeriją",
+		"ministerijas",
+		"ministerijomis",
+		"ministerijoje",
+		"ministerijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "ministèrijomis",
 					"locative": "ministèrijose",
 					"vocative": "ministèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ministerija",
+					"genitive": "ministerijos",
+					"dative": "ministerijai",
+					"accusative": "ministeriją",
+					"instrumental": "ministerija",
+					"locative": "ministerijoje",
+					"vocative": "ministerija"
+				},
+				"plural": {
+					"nominative": "ministerijos",
+					"genitive": "ministerijų",
+					"dative": "ministerijoms",
+					"accusative": "ministerijas",
+					"instrumental": "ministerijomis",
+					"locative": "ministerijose",
+					"vocative": "ministerijos"
 				}
 			}
 		}

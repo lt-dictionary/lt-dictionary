@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "degustãcija",
 	"plain": "degustacija",
+	"stressedForms": [
+		"degustãcija"
+	],
+	"plainForms": [
+		"degustacija",
+		"degustacijos",
+		"degustacijų",
+		"degustacijai",
+		"degustacijoms",
+		"degustaciją",
+		"degustacijas",
+		"degustacijomis",
+		"degustacijoje",
+		"degustacijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "degustãcijomis",
 					"locative": "degustãcijose",
 					"vocative": "degustãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "degustacija",
+					"genitive": "degustacijos",
+					"dative": "degustacijai",
+					"accusative": "degustaciją",
+					"instrumental": "degustacija",
+					"locative": "degustacijoje",
+					"vocative": "degustacija"
+				},
+				"plural": {
+					"nominative": "degustacijos",
+					"genitive": "degustacijų",
+					"dative": "degustacijoms",
+					"accusative": "degustacijas",
+					"instrumental": "degustacijomis",
+					"locative": "degustacijose",
+					"vocative": "degustacijos"
 				}
 			}
 		}

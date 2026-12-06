@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "krañksėti",
 	"plain": "kranksėti",
+	"stressedForms": [
+		"krañksėti"
+	],
+	"plainForms": [
+		"kranksėti",
+		"kranksiu",
+		"kranksėjau",
+		"kranksėdavau",
+		"kranksėsiu",
+		"kranksėčiau",
+		"kranksi",
+		"kranksėjai",
+		"kranksėdavai",
+		"kranksėsi",
+		"kranksėtum",
+		"kranksėtumei",
+		"kranksėjo",
+		"kranksėdavo",
+		"kranksės",
+		"kranksėtų",
+		"kranksime",
+		"kranksim",
+		"kranksėjome",
+		"kranksėjom",
+		"kranksėdavome",
+		"kranksėdavom",
+		"kranksėsime",
+		"kranksėsim",
+		"kranksėtumėme",
+		"kranksėtumėm",
+		"kranksėtume",
+		"kranksite",
+		"kranksit",
+		"kranksėjote",
+		"kranksėjot",
+		"kranksėdavote",
+		"kranksėdavot",
+		"kranksėsite",
+		"kranksėsit",
+		"kranksėtumėte",
+		"kranksėtumėt",
+		"kranksėk",
+		"kranksėki",
+		"kranksėkime",
+		"kranksėkim",
+		"kranksėkite",
+		"kranksėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "krañksėk, krañksėki",
 					"secondPlural": "krañksėkite, krañksėkit",
 					"firstPlural": "krañksėkime, krañksėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kranksiu",
+					"secondSingular": "kranksi",
+					"thirdSingular": "kranksi",
+					"firstPlural": "kranksime, kranksim",
+					"secondPlural": "kranksite, kranksit",
+					"thirdPlural": "kranksi"
+				},
+				"past": {
+					"firstSingular": "kranksėjau",
+					"secondSingular": "kranksėjai",
+					"thirdSingular": "kranksėjo",
+					"firstPlural": "kranksėjome, kranksėjom",
+					"secondPlural": "kranksėjote, kranksėjot",
+					"thirdPlural": "kranksėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kranksėdavau",
+					"secondSingular": "kranksėdavai",
+					"thirdSingular": "kranksėdavo",
+					"firstPlural": "kranksėdavome, kranksėdavom",
+					"secondPlural": "kranksėdavote, kranksėdavot",
+					"thirdPlural": "kranksėdavo"
+				},
+				"future": {
+					"firstSingular": "kranksėsiu",
+					"secondSingular": "kranksėsi",
+					"thirdSingular": "kranksės",
+					"firstPlural": "kranksėsime, kranksėsim",
+					"secondPlural": "kranksėsite, kranksėsit",
+					"thirdPlural": "kranksės"
+				},
+				"conditional": {
+					"firstSingular": "kranksėčiau",
+					"secondSingular": "kranksėtum, kranksėtumei",
+					"thirdSingular": "kranksėtų",
+					"firstPlural": "kranksėtumėme, kranksėtumėm, kranksėtume",
+					"secondPlural": "kranksėtumėte, kranksėtumėt",
+					"thirdPlural": "kranksėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kranksėk, kranksėki",
+					"secondPlural": "kranksėkite, kranksėkit",
+					"firstPlural": "kranksėkime, kranksėkim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "luõbas",
 	"plain": "luobas",
+	"stressedForms": [
+		"luõbas"
+	],
+	"plainForms": [
+		"luobas",
+		"luobai",
+		"luobo",
+		"luobų",
+		"luobui",
+		"luobams",
+		"luobą",
+		"luobus",
+		"luobu",
+		"luobais",
+		"luobe",
+		"luobuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "luobaĩs",
 					"locative": "luobuosè",
 					"vocative": "luobaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "luobas",
+					"genitive": "luobo",
+					"dative": "luobui",
+					"accusative": "luobą",
+					"instrumental": "luobu",
+					"locative": "luobe",
+					"vocative": "luobe"
+				},
+				"plural": {
+					"nominative": "luobai",
+					"genitive": "luobų",
+					"dative": "luobams",
+					"accusative": "luobus",
+					"instrumental": "luobais",
+					"locative": "luobuose",
+					"vocative": "luobai"
 				}
 			}
 		}

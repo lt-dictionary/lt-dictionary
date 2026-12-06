@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "komunìzmas",
 	"plain": "komunizmas",
+	"stressedForms": [
+		"komunìzmas"
+	],
+	"plainForms": [
+		"komunizmas",
+		"komunizmai",
+		"komunizmo",
+		"komunizmų",
+		"komunizmui",
+		"komunizmams",
+		"komunizmą",
+		"komunizmus",
+		"komunizmu",
+		"komunizmais",
+		"komunizme",
+		"komunizmuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "komunìzmais",
 					"locative": "komunìzmuose",
 					"vocative": "komunìzmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "komunizmas",
+					"genitive": "komunizmo",
+					"dative": "komunizmui",
+					"accusative": "komunizmą",
+					"instrumental": "komunizmu",
+					"locative": "komunizme",
+					"vocative": "komunizme"
+				},
+				"plural": {
+					"nominative": "komunizmai",
+					"genitive": "komunizmų",
+					"dative": "komunizmams",
+					"accusative": "komunizmus",
+					"instrumental": "komunizmais",
+					"locative": "komunizmuose",
+					"vocative": "komunizmai"
 				}
 			}
 		}

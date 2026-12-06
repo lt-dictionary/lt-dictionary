@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "žìnomas",
 	"plain": "žinomas",
+	"stressedForms": [
+		"žìnomas"
+	],
+	"plainForms": [
+		"žinomas",
+		"žinomi",
+		"žinoma",
+		"žinomos",
+		"žinomo",
+		"žinomų",
+		"žinomam",
+		"žinomiems",
+		"žinomai",
+		"žinomoms",
+		"žinomą",
+		"žinomus",
+		"žinomu",
+		"žinomais",
+		"žinomomis",
+		"žinomame",
+		"žinomuose",
+		"žinomoje",
+		"žinomose",
+		"žinomasis",
+		"žinomieji",
+		"žinomoji",
+		"žinomosios",
+		"žinomojo",
+		"žinomųjų",
+		"žinomajam",
+		"žinomiesiems",
+		"žinomajai",
+		"žinomosioms",
+		"žinomąjį",
+		"žinomuosius",
+		"žinomąją",
+		"žinomąsias",
+		"žinomuoju",
+		"žinomaisiais",
+		"žinomąja",
+		"žinomosiomis",
+		"žinomajame",
+		"žinomuosiuose",
+		"žinomojoje",
+		"žinomosiose",
+		"žinomesnis",
+		"žinomesni",
+		"žinomesnė",
+		"žinomesnės",
+		"žinomesnio",
+		"žinomesnių",
+		"žinomesniam",
+		"žinomesniems",
+		"žinomesnei",
+		"žinomesnėms",
+		"žinomesnį",
+		"žinomesnius",
+		"žinomesnę",
+		"žinomesnes",
+		"žinomesniu",
+		"žinomesniais",
+		"žinomesne",
+		"žinomesnėmis",
+		"žinomesniame",
+		"žinomesniuose",
+		"žinomesnėje",
+		"žinomesnėse",
+		"žinomiausias",
+		"žinomiausi",
+		"žinomiausia",
+		"žinomiausios",
+		"žinomiausio",
+		"žinomiausių",
+		"žinomiausiam",
+		"žinomiausiems",
+		"žinomiausiai",
+		"žinomiausioms",
+		"žinomiausią",
+		"žinomiausius",
+		"žinomiausiu",
+		"žinomiausiais",
+		"žinomiausiomis",
+		"žinomiausiame",
+		"žinomiausiuose",
+		"žinomiausioje",
+		"žinomiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "žinomiáusiomis",
 					"locative": "žinomiáusiose",
 					"vocative": "žinomiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žinomas",
+					"genitive": "žinomo",
+					"dative": "žinomam",
+					"accusative": "žinomą",
+					"instrumental": "žinomu",
+					"locative": "žinomame",
+					"vocative": "žinomas"
+				},
+				"masculine.plural": {
+					"nominative": "žinomi",
+					"genitive": "žinomų",
+					"dative": "žinomiems",
+					"accusative": "žinomus",
+					"instrumental": "žinomais",
+					"locative": "žinomuose",
+					"vocative": "žinomi"
+				},
+				"feminine.singular": {
+					"nominative": "žinoma",
+					"genitive": "žinomos",
+					"dative": "žinomai",
+					"accusative": "žinomą",
+					"instrumental": "žinoma",
+					"locative": "žinomoje",
+					"vocative": "žinoma"
+				},
+				"feminine.plural": {
+					"nominative": "žinomos",
+					"genitive": "žinomų",
+					"dative": "žinomoms",
+					"accusative": "žinomas",
+					"instrumental": "žinomomis",
+					"locative": "žinomose",
+					"vocative": "žinomos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žinomasis",
+					"genitive": "žinomojo",
+					"dative": "žinomajam",
+					"accusative": "žinomąjį",
+					"instrumental": "žinomuoju",
+					"locative": "žinomajame",
+					"vocative": "žinomasis"
+				},
+				"masculine.plural": {
+					"nominative": "žinomieji",
+					"genitive": "žinomųjų",
+					"dative": "žinomiesiems",
+					"accusative": "žinomuosius",
+					"instrumental": "žinomaisiais",
+					"locative": "žinomuosiuose",
+					"vocative": "žinomieji"
+				},
+				"feminine.singular": {
+					"nominative": "žinomoji",
+					"genitive": "žinomosios",
+					"dative": "žinomajai",
+					"accusative": "žinomąją",
+					"instrumental": "žinomąja",
+					"locative": "žinomojoje",
+					"vocative": "žinomoji"
+				},
+				"feminine.plural": {
+					"nominative": "žinomosios",
+					"genitive": "žinomųjų",
+					"dative": "žinomosioms",
+					"accusative": "žinomąsias",
+					"instrumental": "žinomosiomis",
+					"locative": "žinomosiose",
+					"vocative": "žinomosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "žinomesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žinomesnis",
+					"genitive": "žinomesnio",
+					"dative": "žinomesniam",
+					"accusative": "žinomesnį",
+					"instrumental": "žinomesniu",
+					"locative": "žinomesniame",
+					"vocative": "žinomesnis"
+				},
+				"masculine.plural": {
+					"nominative": "žinomesni",
+					"genitive": "žinomesnių",
+					"dative": "žinomesniems",
+					"accusative": "žinomesnius",
+					"instrumental": "žinomesniais",
+					"locative": "žinomesniuose",
+					"vocative": "žinomesni"
+				},
+				"feminine.singular": {
+					"nominative": "žinomesnė",
+					"genitive": "žinomesnės",
+					"dative": "žinomesnei",
+					"accusative": "žinomesnę",
+					"instrumental": "žinomesne",
+					"locative": "žinomesnėje",
+					"vocative": "žinomesnė"
+				},
+				"feminine.plural": {
+					"nominative": "žinomesnės",
+					"genitive": "žinomesnių",
+					"dative": "žinomesnėms",
+					"accusative": "žinomesnes",
+					"instrumental": "žinomesnėmis",
+					"locative": "žinomesnėse",
+					"vocative": "žinomesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "žinomiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "žinomiausias",
+					"genitive": "žinomiausio",
+					"dative": "žinomiausiam",
+					"accusative": "žinomiausią",
+					"instrumental": "žinomiausiu",
+					"locative": "žinomiausiame",
+					"vocative": "žinomiausias"
+				},
+				"masculine.plural": {
+					"nominative": "žinomiausi",
+					"genitive": "žinomiausių",
+					"dative": "žinomiausiems",
+					"accusative": "žinomiausius",
+					"instrumental": "žinomiausiais",
+					"locative": "žinomiausiuose",
+					"vocative": "žinomiausi"
+				},
+				"feminine.singular": {
+					"nominative": "žinomiausia",
+					"genitive": "žinomiausios",
+					"dative": "žinomiausiai",
+					"accusative": "žinomiausią",
+					"instrumental": "žinomiausia",
+					"locative": "žinomiausioje",
+					"vocative": "žinomiausia"
+				},
+				"feminine.plural": {
+					"nominative": "žinomiausios",
+					"genitive": "žinomiausių",
+					"dative": "žinomiausioms",
+					"accusative": "žinomiausias",
+					"instrumental": "žinomiausiomis",
+					"locative": "žinomiausiose",
+					"vocative": "žinomiausios"
 				}
 			}
 		}

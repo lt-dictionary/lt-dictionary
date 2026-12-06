@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "algà",
 	"plain": "alga",
+	"stressedForms": [
+		"algà"
+	],
+	"plainForms": [
+		"alga",
+		"algos",
+		"algų",
+		"algai",
+		"algoms",
+		"algą",
+		"algas",
+		"algomis",
+		"algoje",
+		"algose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "algomìs",
 					"locative": "algosè",
 					"vocative": "al̃gos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "alga",
+					"genitive": "algos",
+					"dative": "algai",
+					"accusative": "algą",
+					"instrumental": "alga",
+					"locative": "algoje",
+					"vocative": "alga"
+				},
+				"plural": {
+					"nominative": "algos",
+					"genitive": "algų",
+					"dative": "algoms",
+					"accusative": "algas",
+					"instrumental": "algomis",
+					"locative": "algose",
+					"vocative": "algos"
 				}
 			}
 		}

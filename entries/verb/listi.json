@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "lį̃sti",
 	"plain": "lįsti",
+	"stressedForms": [
+		"lį̃sti"
+	],
+	"plainForms": [
+		"lįsti",
+		"lendu",
+		"lindau",
+		"lįsdavau",
+		"lįsiu",
+		"lįsčiau",
+		"lendi",
+		"lindai",
+		"lįsdavai",
+		"lįsi",
+		"lįstum",
+		"lįstumei",
+		"lenda",
+		"lindo",
+		"lįsdavo",
+		"lįs",
+		"lįstų",
+		"lendame",
+		"lendam",
+		"lindome",
+		"lindom",
+		"lįsdavome",
+		"lįsdavom",
+		"lįsime",
+		"lįsim",
+		"lįstumėme",
+		"lįstumėm",
+		"lįstume",
+		"lendate",
+		"lendat",
+		"lindote",
+		"lindot",
+		"lįsdavote",
+		"lįsdavot",
+		"lįsite",
+		"lįsit",
+		"lįstumėte",
+		"lįstumėt",
+		"lįsk",
+		"lįski",
+		"lįskime",
+		"lįskim",
+		"lįskite",
+		"lįskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "lį̃sk, lį̃ski",
 					"secondPlural": "lį̃skite, lį̃skit",
 					"firstPlural": "lį̃skime, lį̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "lendu",
+					"secondSingular": "lendi",
+					"thirdSingular": "lenda",
+					"firstPlural": "lendame, lendam",
+					"secondPlural": "lendate, lendat",
+					"thirdPlural": "lenda"
+				},
+				"past": {
+					"firstSingular": "lindau",
+					"secondSingular": "lindai",
+					"thirdSingular": "lindo",
+					"firstPlural": "lindome, lindom",
+					"secondPlural": "lindote, lindot",
+					"thirdPlural": "lindo"
+				},
+				"pastFrequent": {
+					"firstSingular": "lįsdavau",
+					"secondSingular": "lįsdavai",
+					"thirdSingular": "lįsdavo",
+					"firstPlural": "lįsdavome, lįsdavom",
+					"secondPlural": "lįsdavote, lįsdavot",
+					"thirdPlural": "lįsdavo"
+				},
+				"future": {
+					"firstSingular": "lįsiu",
+					"secondSingular": "lįsi",
+					"thirdSingular": "lįs",
+					"firstPlural": "lįsime, lįsim",
+					"secondPlural": "lįsite, lįsit",
+					"thirdPlural": "lįs"
+				},
+				"conditional": {
+					"firstSingular": "lįsčiau",
+					"secondSingular": "lįstum, lįstumei",
+					"thirdSingular": "lįstų",
+					"firstPlural": "lįstumėme, lįstumėm, lįstume",
+					"secondPlural": "lįstumėte, lįstumėt",
+					"thirdPlural": "lįstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "lįsk, lįski",
+					"secondPlural": "lįskite, lįskit",
+					"firstPlural": "lįskime, lįskim"
 				}
 			}
 		}

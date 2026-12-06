@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "aptìkti",
 	"plain": "aptikti",
+	"stressedForms": [
+		"aptìkti"
+	],
+	"plainForms": [
+		"aptikti",
+		"aptinku",
+		"aptikau",
+		"aptikdavau",
+		"aptiksiu",
+		"aptikčiau",
+		"aptinki",
+		"aptikai",
+		"aptikdavai",
+		"aptiksi",
+		"aptiktum",
+		"aptiktumei",
+		"aptinka",
+		"aptiko",
+		"aptikdavo",
+		"aptiks",
+		"aptiktų",
+		"aptinkame",
+		"aptinkam",
+		"aptikome",
+		"aptikom",
+		"aptikdavome",
+		"aptikdavom",
+		"aptiksime",
+		"aptiksim",
+		"aptiktumėme",
+		"aptiktumėm",
+		"aptiktume",
+		"aptinkate",
+		"aptinkat",
+		"aptikote",
+		"aptikot",
+		"aptikdavote",
+		"aptikdavot",
+		"aptiksite",
+		"aptiksit",
+		"aptiktumėte",
+		"aptiktumėt",
+		"aptik",
+		"aptiki",
+		"aptikime",
+		"aptikim",
+		"aptikite",
+		"aptikit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "aptìk, aptìki",
 					"secondPlural": "aptìkite, aptìkit",
 					"firstPlural": "aptìkime, aptìkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "aptinku",
+					"secondSingular": "aptinki",
+					"thirdSingular": "aptinka",
+					"firstPlural": "aptinkame, aptinkam",
+					"secondPlural": "aptinkate, aptinkat",
+					"thirdPlural": "aptinka"
+				},
+				"past": {
+					"firstSingular": "aptikau",
+					"secondSingular": "aptikai",
+					"thirdSingular": "aptiko",
+					"firstPlural": "aptikome, aptikom",
+					"secondPlural": "aptikote, aptikot",
+					"thirdPlural": "aptiko"
+				},
+				"pastFrequent": {
+					"firstSingular": "aptikdavau",
+					"secondSingular": "aptikdavai",
+					"thirdSingular": "aptikdavo",
+					"firstPlural": "aptikdavome, aptikdavom",
+					"secondPlural": "aptikdavote, aptikdavot",
+					"thirdPlural": "aptikdavo"
+				},
+				"future": {
+					"firstSingular": "aptiksiu",
+					"secondSingular": "aptiksi",
+					"thirdSingular": "aptiks",
+					"firstPlural": "aptiksime, aptiksim",
+					"secondPlural": "aptiksite, aptiksit",
+					"thirdPlural": "aptiks"
+				},
+				"conditional": {
+					"firstSingular": "aptikčiau",
+					"secondSingular": "aptiktum, aptiktumei",
+					"thirdSingular": "aptiktų",
+					"firstPlural": "aptiktumėme, aptiktumėm, aptiktume",
+					"secondPlural": "aptiktumėte, aptiktumėt",
+					"thirdPlural": "aptiktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "aptik, aptiki",
+					"secondPlural": "aptikite, aptikit",
+					"firstPlural": "aptikime, aptikim"
 				}
 			}
 		}

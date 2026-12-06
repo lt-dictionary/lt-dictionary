@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "užjaũsti",
 	"plain": "užjausti",
+	"stressedForms": [
+		"užjaũsti"
+	],
+	"plainForms": [
+		"užjausti",
+		"užjaučiu",
+		"užjaučiau",
+		"užjausdavau",
+		"užjausiu",
+		"užjausčiau",
+		"užjauti",
+		"užjautei",
+		"užjausdavai",
+		"užjausi",
+		"užjaustum",
+		"užjaustumei",
+		"užjaučia",
+		"užjautė",
+		"užjausdavo",
+		"užjaus",
+		"užjaustų",
+		"užjaučiame",
+		"užjaučiam",
+		"užjautėme",
+		"užjautėm",
+		"užjausdavome",
+		"užjausdavom",
+		"užjausime",
+		"užjausim",
+		"užjaustumėme",
+		"užjaustumėm",
+		"užjaustume",
+		"užjaučiate",
+		"užjaučiat",
+		"užjautėte",
+		"užjautėt",
+		"užjausdavote",
+		"užjausdavot",
+		"užjausite",
+		"užjausit",
+		"užjaustumėte",
+		"užjaustumėt",
+		"užjausk",
+		"užjauski",
+		"užjauskime",
+		"užjauskim",
+		"užjauskite",
+		"užjauskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "užjaũsk, užjaũski",
 					"secondPlural": "užjaũskite, užjaũskit",
 					"firstPlural": "užjaũskime, užjaũskim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "užjaučiu",
+					"secondSingular": "užjauti",
+					"thirdSingular": "užjaučia",
+					"firstPlural": "užjaučiame, užjaučiam",
+					"secondPlural": "užjaučiate, užjaučiat",
+					"thirdPlural": "užjaučia"
+				},
+				"past": {
+					"firstSingular": "užjaučiau",
+					"secondSingular": "užjautei",
+					"thirdSingular": "užjautė",
+					"firstPlural": "užjautėme, užjautėm",
+					"secondPlural": "užjautėte, užjautėt",
+					"thirdPlural": "užjautė"
+				},
+				"pastFrequent": {
+					"firstSingular": "užjausdavau",
+					"secondSingular": "užjausdavai",
+					"thirdSingular": "užjausdavo",
+					"firstPlural": "užjausdavome, užjausdavom",
+					"secondPlural": "užjausdavote, užjausdavot",
+					"thirdPlural": "užjausdavo"
+				},
+				"future": {
+					"firstSingular": "užjausiu",
+					"secondSingular": "užjausi",
+					"thirdSingular": "užjaus",
+					"firstPlural": "užjausime, užjausim",
+					"secondPlural": "užjausite, užjausit",
+					"thirdPlural": "užjaus"
+				},
+				"conditional": {
+					"firstSingular": "užjausčiau",
+					"secondSingular": "užjaustum, užjaustumei",
+					"thirdSingular": "užjaustų",
+					"firstPlural": "užjaustumėme, užjaustumėm, užjaustume",
+					"secondPlural": "užjaustumėte, užjaustumėt",
+					"thirdPlural": "užjaustų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "užjausk, užjauski",
+					"secondPlural": "užjauskite, užjauskit",
+					"firstPlural": "užjauskime, užjauskim"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "gètas",
 	"plain": "getas",
+	"stressedForms": [
+		"gètas"
+	],
+	"plainForms": [
+		"getas",
+		"getai",
+		"geto",
+		"getų",
+		"getui",
+		"getams",
+		"getą",
+		"getus",
+		"getu",
+		"getais",
+		"gete",
+		"getuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "gètais",
 					"locative": "gètuose",
 					"vocative": "gètai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "getas",
+					"genitive": "geto",
+					"dative": "getui",
+					"accusative": "getą",
+					"instrumental": "getu",
+					"locative": "gete",
+					"vocative": "gete"
+				},
+				"plural": {
+					"nominative": "getai",
+					"genitive": "getų",
+					"dative": "getams",
+					"accusative": "getus",
+					"instrumental": "getais",
+					"locative": "getuose",
+					"vocative": "getai"
 				}
 			}
 		}

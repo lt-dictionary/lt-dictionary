@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kósėti",
 	"plain": "kosėti",
+	"stressedForms": [
+		"kósėti"
+	],
+	"plainForms": [
+		"kosėti",
+		"kosiu",
+		"kosėjau",
+		"kosėdavau",
+		"kosėsiu",
+		"kosėčiau",
+		"kosi",
+		"kosėjai",
+		"kosėdavai",
+		"kosėsi",
+		"kosėtum",
+		"kosėtumei",
+		"kosėjo",
+		"kosėdavo",
+		"kosės",
+		"kosėtų",
+		"kosime",
+		"kosim",
+		"kosėjome",
+		"kosėjom",
+		"kosėdavome",
+		"kosėdavom",
+		"kosėsime",
+		"kosėsim",
+		"kosėtumėme",
+		"kosėtumėm",
+		"kosėtume",
+		"kosite",
+		"kosit",
+		"kosėjote",
+		"kosėjot",
+		"kosėdavote",
+		"kosėdavot",
+		"kosėsite",
+		"kosėsit",
+		"kosėtumėte",
+		"kosėtumėt",
+		"kosėk",
+		"kosėki",
+		"kosėkime",
+		"kosėkim",
+		"kosėkite",
+		"kosėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kósėk, kósėki",
 					"secondPlural": "kósėkite, kósėkit",
 					"firstPlural": "kósėkime, kósėkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kosiu",
+					"secondSingular": "kosi",
+					"thirdSingular": "kosi",
+					"firstPlural": "kosime, kosim",
+					"secondPlural": "kosite, kosit",
+					"thirdPlural": "kosi"
+				},
+				"past": {
+					"firstSingular": "kosėjau",
+					"secondSingular": "kosėjai",
+					"thirdSingular": "kosėjo",
+					"firstPlural": "kosėjome, kosėjom",
+					"secondPlural": "kosėjote, kosėjot",
+					"thirdPlural": "kosėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "kosėdavau",
+					"secondSingular": "kosėdavai",
+					"thirdSingular": "kosėdavo",
+					"firstPlural": "kosėdavome, kosėdavom",
+					"secondPlural": "kosėdavote, kosėdavot",
+					"thirdPlural": "kosėdavo"
+				},
+				"future": {
+					"firstSingular": "kosėsiu",
+					"secondSingular": "kosėsi",
+					"thirdSingular": "kosės",
+					"firstPlural": "kosėsime, kosėsim",
+					"secondPlural": "kosėsite, kosėsit",
+					"thirdPlural": "kosės"
+				},
+				"conditional": {
+					"firstSingular": "kosėčiau",
+					"secondSingular": "kosėtum, kosėtumei",
+					"thirdSingular": "kosėtų",
+					"firstPlural": "kosėtumėme, kosėtumėm, kosėtume",
+					"secondPlural": "kosėtumėte, kosėtumėt",
+					"thirdPlural": "kosėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kosėk, kosėki",
+					"secondPlural": "kosėkite, kosėkit",
+					"firstPlural": "kosėkime, kosėkim"
 				}
 			}
 		}

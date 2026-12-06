@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "raudóti",
 	"plain": "raudoti",
+	"stressedForms": [
+		"raudóti"
+	],
+	"plainForms": [
+		"raudoti",
+		"raudu",
+		"raudojau",
+		"raudodavau",
+		"raudosiu",
+		"raudočiau",
+		"raudi",
+		"raudojai",
+		"raudodavai",
+		"raudosi",
+		"raudotum",
+		"raudotumei",
+		"rauda",
+		"raudojo",
+		"raudodavo",
+		"raudos",
+		"raudotų",
+		"raudame",
+		"raudam",
+		"raudojome",
+		"raudojom",
+		"raudodavome",
+		"raudodavom",
+		"raudosime",
+		"raudosim",
+		"raudotumėme",
+		"raudotumėm",
+		"raudotume",
+		"raudate",
+		"raudat",
+		"raudojote",
+		"raudojot",
+		"raudodavote",
+		"raudodavot",
+		"raudosite",
+		"raudosit",
+		"raudotumėte",
+		"raudotumėt",
+		"raudok",
+		"raudoki",
+		"raudokime",
+		"raudokim",
+		"raudokite",
+		"raudokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "raudók, raudóki",
 					"secondPlural": "raudókite, raudókit",
 					"firstPlural": "raudókime, raudókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "raudu",
+					"secondSingular": "raudi",
+					"thirdSingular": "rauda",
+					"firstPlural": "raudame, raudam",
+					"secondPlural": "raudate, raudat",
+					"thirdPlural": "rauda"
+				},
+				"past": {
+					"firstSingular": "raudojau",
+					"secondSingular": "raudojai",
+					"thirdSingular": "raudojo",
+					"firstPlural": "raudojome, raudojom",
+					"secondPlural": "raudojote, raudojot",
+					"thirdPlural": "raudojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "raudodavau",
+					"secondSingular": "raudodavai",
+					"thirdSingular": "raudodavo",
+					"firstPlural": "raudodavome, raudodavom",
+					"secondPlural": "raudodavote, raudodavot",
+					"thirdPlural": "raudodavo"
+				},
+				"future": {
+					"firstSingular": "raudosiu",
+					"secondSingular": "raudosi",
+					"thirdSingular": "raudos",
+					"firstPlural": "raudosime, raudosim",
+					"secondPlural": "raudosite, raudosit",
+					"thirdPlural": "raudos"
+				},
+				"conditional": {
+					"firstSingular": "raudočiau",
+					"secondSingular": "raudotum, raudotumei",
+					"thirdSingular": "raudotų",
+					"firstPlural": "raudotumėme, raudotumėm, raudotume",
+					"secondPlural": "raudotumėte, raudotumėt",
+					"thirdPlural": "raudotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "raudok, raudoki",
+					"secondPlural": "raudokite, raudokit",
+					"firstPlural": "raudokime, raudokim"
 				}
 			}
 		}

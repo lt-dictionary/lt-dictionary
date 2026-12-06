@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "atsakomýbė",
 	"plain": "atsakomybė",
+	"stressedForms": [
+		"atsakomýbė"
+	],
+	"plainForms": [
+		"atsakomybė",
+		"atsakomybės",
+		"atsakomybių",
+		"atsakomybei",
+		"atsakomybėms",
+		"atsakomybę",
+		"atsakomybes",
+		"atsakomybe",
+		"atsakomybėmis",
+		"atsakomybėje",
+		"atsakomybėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "atsakomýbėmis",
 					"locative": "atsakomýbėse",
 					"vocative": "atsakomýbės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "atsakomybė",
+					"genitive": "atsakomybės",
+					"dative": "atsakomybei",
+					"accusative": "atsakomybę",
+					"instrumental": "atsakomybe",
+					"locative": "atsakomybėje",
+					"vocative": "atsakomybe"
+				},
+				"plural": {
+					"nominative": "atsakomybės",
+					"genitive": "atsakomybių",
+					"dative": "atsakomybėms",
+					"accusative": "atsakomybes",
+					"instrumental": "atsakomybėmis",
+					"locative": "atsakomybėse",
+					"vocative": "atsakomybės"
 				}
 			}
 		}

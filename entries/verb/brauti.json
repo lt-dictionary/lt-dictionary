@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "braũti",
 	"plain": "brauti",
+	"stressedForms": [
+		"braũti"
+	],
+	"plainForms": [
+		"brauti",
+		"braunu",
+		"broviau",
+		"braudavau",
+		"brausiu",
+		"braučiau",
+		"brauni",
+		"brovei",
+		"braudavai",
+		"brausi",
+		"brautum",
+		"brautumei",
+		"brauna",
+		"brovė",
+		"braudavo",
+		"braus",
+		"brautų",
+		"brauname",
+		"braunam",
+		"brovėme",
+		"brovėm",
+		"braudavome",
+		"braudavom",
+		"brausime",
+		"brausim",
+		"brautumėme",
+		"brautumėm",
+		"brautume",
+		"braunate",
+		"braunat",
+		"brovėte",
+		"brovėt",
+		"braudavote",
+		"braudavot",
+		"brausite",
+		"brausit",
+		"brautumėte",
+		"brautumėt",
+		"brauk",
+		"brauki",
+		"braukime",
+		"braukim",
+		"braukite",
+		"braukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "braũk, braũki",
 					"secondPlural": "braũkite, braũkit",
 					"firstPlural": "braũkime, braũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "braunu",
+					"secondSingular": "brauni",
+					"thirdSingular": "brauna",
+					"firstPlural": "brauname, braunam",
+					"secondPlural": "braunate, braunat",
+					"thirdPlural": "brauna"
+				},
+				"past": {
+					"firstSingular": "broviau",
+					"secondSingular": "brovei",
+					"thirdSingular": "brovė",
+					"firstPlural": "brovėme, brovėm",
+					"secondPlural": "brovėte, brovėt",
+					"thirdPlural": "brovė"
+				},
+				"pastFrequent": {
+					"firstSingular": "braudavau",
+					"secondSingular": "braudavai",
+					"thirdSingular": "braudavo",
+					"firstPlural": "braudavome, braudavom",
+					"secondPlural": "braudavote, braudavot",
+					"thirdPlural": "braudavo"
+				},
+				"future": {
+					"firstSingular": "brausiu",
+					"secondSingular": "brausi",
+					"thirdSingular": "braus",
+					"firstPlural": "brausime, brausim",
+					"secondPlural": "brausite, brausit",
+					"thirdPlural": "braus"
+				},
+				"conditional": {
+					"firstSingular": "braučiau",
+					"secondSingular": "brautum, brautumei",
+					"thirdSingular": "brautų",
+					"firstPlural": "brautumėme, brautumėm, brautume",
+					"secondPlural": "brautumėte, brautumėt",
+					"thirdPlural": "brautų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "brauk, brauki",
+					"secondPlural": "braukite, braukit",
+					"firstPlural": "braukime, braukim"
 				}
 			}
 		}

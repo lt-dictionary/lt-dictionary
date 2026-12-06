@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "pretèkstas",
 	"plain": "pretekstas",
+	"stressedForms": [
+		"pretèkstas"
+	],
+	"plainForms": [
+		"pretekstas",
+		"pretekstai",
+		"preteksto",
+		"pretekstų",
+		"pretekstui",
+		"pretekstams",
+		"pretekstą",
+		"pretekstus",
+		"pretekstu",
+		"pretekstais",
+		"pretekste",
+		"pretekstuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "pretèkstais",
 					"locative": "pretèkstuose",
 					"vocative": "pretèkstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pretekstas",
+					"genitive": "preteksto",
+					"dative": "pretekstui",
+					"accusative": "pretekstą",
+					"instrumental": "pretekstu",
+					"locative": "pretekste",
+					"vocative": "pretekste"
+				},
+				"plural": {
+					"nominative": "pretekstai",
+					"genitive": "pretekstų",
+					"dative": "pretekstams",
+					"accusative": "pretekstus",
+					"instrumental": "pretekstais",
+					"locative": "pretekstuose",
+					"vocative": "pretekstai"
 				}
 			}
 		}

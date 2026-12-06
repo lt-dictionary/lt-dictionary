@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mótina",
 	"plain": "motina",
+	"stressedForms": [
+		"mótina"
+	],
+	"plainForms": [
+		"motina",
+		"motinos",
+		"motinų",
+		"motinai",
+		"motinoms",
+		"motiną",
+		"motinas",
+		"motinomis",
+		"motinoje",
+		"motinose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mótinomis",
 					"locative": "mótinose",
 					"vocative": "mótinos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "motina",
+					"genitive": "motinos",
+					"dative": "motinai",
+					"accusative": "motiną",
+					"instrumental": "motina",
+					"locative": "motinoje",
+					"vocative": "motina"
+				},
+				"plural": {
+					"nominative": "motinos",
+					"genitive": "motinų",
+					"dative": "motinoms",
+					"accusative": "motinas",
+					"instrumental": "motinomis",
+					"locative": "motinose",
+					"vocative": "motinos"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "príeveiksmis",
 	"plain": "prieveiksmis",
+	"stressedForms": [
+		"príeveiksmis"
+	],
+	"plainForms": [
+		"prieveiksmis",
+		"prieveiksmiai",
+		"prieveiksmio",
+		"prieveiksmių",
+		"prieveiksmiui",
+		"prieveiksmiams",
+		"prieveiksmį",
+		"prieveiksmius",
+		"prieveiksmiu",
+		"prieveiksmiais",
+		"prieveiksmyje",
+		"prieveiksmiuose",
+		"prieveiksmi"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "príeveiksmiais",
 					"locative": "príeveiksmiuose",
 					"vocative": "príeveiksmiai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prieveiksmis",
+					"genitive": "prieveiksmio",
+					"dative": "prieveiksmiui",
+					"accusative": "prieveiksmį",
+					"instrumental": "prieveiksmiu",
+					"locative": "prieveiksmyje",
+					"vocative": "prieveiksmi"
+				},
+				"plural": {
+					"nominative": "prieveiksmiai",
+					"genitive": "prieveiksmių",
+					"dative": "prieveiksmiams",
+					"accusative": "prieveiksmius",
+					"instrumental": "prieveiksmiais",
+					"locative": "prieveiksmiuose",
+					"vocative": "prieveiksmiai"
 				}
 			}
 		}

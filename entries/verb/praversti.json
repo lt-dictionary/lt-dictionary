@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "praver̃sti",
 	"plain": "praversti",
+	"stressedForms": [
+		"praver̃sti"
+	],
+	"plainForms": [
+		"praversti",
+		"praverčiu",
+		"praverčiau",
+		"praversdavau",
+		"praversiu",
+		"praversčiau",
+		"praverti",
+		"pravertei",
+		"praversdavai",
+		"praversi",
+		"praverstum",
+		"praverstumei",
+		"praverčia",
+		"pravertė",
+		"praversdavo",
+		"pravers",
+		"praverstų",
+		"praverčiame",
+		"praverčiam",
+		"pravertėme",
+		"pravertėm",
+		"praversdavome",
+		"praversdavom",
+		"praversime",
+		"praversim",
+		"praverstumėme",
+		"praverstumėm",
+		"praverstume",
+		"praverčiate",
+		"praverčiat",
+		"pravertėte",
+		"pravertėt",
+		"praversdavote",
+		"praversdavot",
+		"praversite",
+		"praversit",
+		"praverstumėte",
+		"praverstumėt",
+		"praversk",
+		"praverski",
+		"praverskime",
+		"praverskim",
+		"praverskite",
+		"praverskit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "praver̃sk, praver̃ski",
 					"secondPlural": "praver̃skite, praver̃skit",
 					"firstPlural": "praver̃skime, praver̃skim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "praverčiu",
+					"secondSingular": "praverti",
+					"thirdSingular": "praverčia",
+					"firstPlural": "praverčiame, praverčiam",
+					"secondPlural": "praverčiate, praverčiat",
+					"thirdPlural": "praverčia"
+				},
+				"past": {
+					"firstSingular": "praverčiau",
+					"secondSingular": "pravertei",
+					"thirdSingular": "pravertė",
+					"firstPlural": "pravertėme, pravertėm",
+					"secondPlural": "pravertėte, pravertėt",
+					"thirdPlural": "pravertė"
+				},
+				"pastFrequent": {
+					"firstSingular": "praversdavau",
+					"secondSingular": "praversdavai",
+					"thirdSingular": "praversdavo",
+					"firstPlural": "praversdavome, praversdavom",
+					"secondPlural": "praversdavote, praversdavot",
+					"thirdPlural": "praversdavo"
+				},
+				"future": {
+					"firstSingular": "praversiu",
+					"secondSingular": "praversi",
+					"thirdSingular": "pravers",
+					"firstPlural": "praversime, praversim",
+					"secondPlural": "praversite, praversit",
+					"thirdPlural": "pravers"
+				},
+				"conditional": {
+					"firstSingular": "praversčiau",
+					"secondSingular": "praverstum, praverstumei",
+					"thirdSingular": "praverstų",
+					"firstPlural": "praverstumėme, praverstumėm, praverstume",
+					"secondPlural": "praverstumėte, praverstumėt",
+					"thirdPlural": "praverstų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "praversk, praverski",
+					"secondPlural": "praverskite, praverskit",
+					"firstPlural": "praverskime, praverskim"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "klóti",
 	"plain": "kloti",
+	"stressedForms": [
+		"klóti"
+	],
+	"plainForms": [
+		"kloti",
+		"kloju",
+		"klojau",
+		"klodavau",
+		"klosiu",
+		"kločiau",
+		"kloji",
+		"klojai",
+		"klodavai",
+		"klosi",
+		"klotum",
+		"klotumei",
+		"kloja",
+		"klojo",
+		"klodavo",
+		"klos",
+		"klotų",
+		"klojame",
+		"klojam",
+		"klojome",
+		"klojom",
+		"klodavome",
+		"klodavom",
+		"klosime",
+		"klosim",
+		"klotumėme",
+		"klotumėm",
+		"klotume",
+		"klojate",
+		"klojat",
+		"klojote",
+		"klojot",
+		"klodavote",
+		"klodavot",
+		"klosite",
+		"klosit",
+		"klotumėte",
+		"klotumėt",
+		"klok",
+		"kloki",
+		"klokime",
+		"klokim",
+		"klokite",
+		"klokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "klók, klóki",
 					"secondPlural": "klókite, klókit",
 					"firstPlural": "klókime, klókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kloju",
+					"secondSingular": "kloji",
+					"thirdSingular": "kloja",
+					"firstPlural": "klojame, klojam",
+					"secondPlural": "klojate, klojat",
+					"thirdPlural": "kloja"
+				},
+				"past": {
+					"firstSingular": "klojau",
+					"secondSingular": "klojai",
+					"thirdSingular": "klojo",
+					"firstPlural": "klojome, klojom",
+					"secondPlural": "klojote, klojot",
+					"thirdPlural": "klojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "klodavau",
+					"secondSingular": "klodavai",
+					"thirdSingular": "klodavo",
+					"firstPlural": "klodavome, klodavom",
+					"secondPlural": "klodavote, klodavot",
+					"thirdPlural": "klodavo"
+				},
+				"future": {
+					"firstSingular": "klosiu",
+					"secondSingular": "klosi",
+					"thirdSingular": "klos",
+					"firstPlural": "klosime, klosim",
+					"secondPlural": "klosite, klosit",
+					"thirdPlural": "klos"
+				},
+				"conditional": {
+					"firstSingular": "kločiau",
+					"secondSingular": "klotum, klotumei",
+					"thirdSingular": "klotų",
+					"firstPlural": "klotumėme, klotumėm, klotume",
+					"secondPlural": "klotumėte, klotumėt",
+					"thirdPlural": "klotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "klok, kloki",
+					"secondPlural": "klokite, klokit",
+					"firstPlural": "klokime, klokim"
 				}
 			}
 		}

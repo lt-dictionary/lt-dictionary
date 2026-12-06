@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "valandà",
 	"plain": "valanda",
+	"stressedForms": [
+		"valandà"
+	],
+	"plainForms": [
+		"valanda",
+		"valandos",
+		"valandų",
+		"valandai",
+		"valandoms",
+		"valandą",
+		"valandas",
+		"valandomis",
+		"valandoje",
+		"valandose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "valandomìs",
 					"locative": "valandosè",
 					"vocative": "vãlandos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "valanda",
+					"genitive": "valandos",
+					"dative": "valandai",
+					"accusative": "valandą",
+					"instrumental": "valanda",
+					"locative": "valandoje",
+					"vocative": "valanda"
+				},
+				"plural": {
+					"nominative": "valandos",
+					"genitive": "valandų",
+					"dative": "valandoms",
+					"accusative": "valandas",
+					"instrumental": "valandomis",
+					"locative": "valandose",
+					"vocative": "valandos"
 				}
 			}
 		}

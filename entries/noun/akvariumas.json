@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "akvãriumas",
 	"plain": "akvariumas",
+	"stressedForms": [
+		"akvãriumas"
+	],
+	"plainForms": [
+		"akvariumas",
+		"akvariumai",
+		"akvariumo",
+		"akvariumų",
+		"akvariumui",
+		"akvariumams",
+		"akvariumą",
+		"akvariumus",
+		"akvariumu",
+		"akvariumais",
+		"akvariume",
+		"akvariumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "akvãriumais",
 					"locative": "akvãriumuose",
 					"vocative": "akvãriumai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "akvariumas",
+					"genitive": "akvariumo",
+					"dative": "akvariumui",
+					"accusative": "akvariumą",
+					"instrumental": "akvariumu",
+					"locative": "akvariume",
+					"vocative": "akvariume"
+				},
+				"plural": {
+					"nominative": "akvariumai",
+					"genitive": "akvariumų",
+					"dative": "akvariumams",
+					"accusative": "akvariumus",
+					"instrumental": "akvariumais",
+					"locative": "akvariumuose",
+					"vocative": "akvariumai"
 				}
 			}
 		}

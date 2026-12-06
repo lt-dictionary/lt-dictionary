@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "nominatỹvas",
 	"plain": "nominatyvas",
+	"stressedForms": [
+		"nominatỹvas"
+	],
+	"plainForms": [
+		"nominatyvas",
+		"nominatyvai",
+		"nominatyvo",
+		"nominatyvų",
+		"nominatyvui",
+		"nominatyvams",
+		"nominatyvą",
+		"nominatyvus",
+		"nominatyvu",
+		"nominatyvais",
+		"nominatyve",
+		"nominatyvuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "nominatỹvais",
 					"locative": "nominatỹvuose",
 					"vocative": "nominatỹvai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "nominatyvas",
+					"genitive": "nominatyvo",
+					"dative": "nominatyvui",
+					"accusative": "nominatyvą",
+					"instrumental": "nominatyvu",
+					"locative": "nominatyve",
+					"vocative": "nominatyve"
+				},
+				"plural": {
+					"nominative": "nominatyvai",
+					"genitive": "nominatyvų",
+					"dative": "nominatyvams",
+					"accusative": "nominatyvus",
+					"instrumental": "nominatyvais",
+					"locative": "nominatyvuose",
+					"vocative": "nominatyvai"
 				}
 			}
 		}

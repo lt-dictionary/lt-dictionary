@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "ver̃slininkas",
 	"plain": "verslininkas",
+	"stressedForms": [
+		"ver̃slininkas"
+	],
+	"plainForms": [
+		"verslininkas",
+		"verslininkai",
+		"verslininko",
+		"verslininkų",
+		"verslininkui",
+		"verslininkams",
+		"verslininką",
+		"verslininkus",
+		"verslininku",
+		"verslininkais",
+		"verslininke",
+		"verslininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "ver̃slininkais",
 					"locative": "ver̃slininkuose",
 					"vocative": "ver̃slininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "verslininkas",
+					"genitive": "verslininko",
+					"dative": "verslininkui",
+					"accusative": "verslininką",
+					"instrumental": "verslininku",
+					"locative": "verslininke",
+					"vocative": "verslininke"
+				},
+				"plural": {
+					"nominative": "verslininkai",
+					"genitive": "verslininkų",
+					"dative": "verslininkams",
+					"accusative": "verslininkus",
+					"instrumental": "verslininkais",
+					"locative": "verslininkuose",
+					"vocative": "verslininkai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "batèrija",
 	"plain": "baterija",
+	"stressedForms": [
+		"batèrija"
+	],
+	"plainForms": [
+		"baterija",
+		"baterijos",
+		"baterijų",
+		"baterijai",
+		"baterijoms",
+		"bateriją",
+		"baterijas",
+		"baterijomis",
+		"baterijoje",
+		"baterijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "batèrijomis",
 					"locative": "batèrijose",
 					"vocative": "batèrijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "baterija",
+					"genitive": "baterijos",
+					"dative": "baterijai",
+					"accusative": "bateriją",
+					"instrumental": "baterija",
+					"locative": "baterijoje",
+					"vocative": "baterija"
+				},
+				"plural": {
+					"nominative": "baterijos",
+					"genitive": "baterijų",
+					"dative": "baterijoms",
+					"accusative": "baterijas",
+					"instrumental": "baterijomis",
+					"locative": "baterijose",
+					"vocative": "baterijos"
 				}
 			}
 		}

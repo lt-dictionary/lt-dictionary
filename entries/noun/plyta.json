@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "plytà",
 	"plain": "plyta",
+	"stressedForms": [
+		"plytà"
+	],
+	"plainForms": [
+		"plyta",
+		"plytos",
+		"plytų",
+		"plytai",
+		"plytoms",
+		"plytą",
+		"plytas",
+		"plytomis",
+		"plytoje",
+		"plytose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "plỹtomis",
 					"locative": "plỹtose",
 					"vocative": "plỹtos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "plyta",
+					"genitive": "plytos",
+					"dative": "plytai",
+					"accusative": "plytą",
+					"instrumental": "plyta",
+					"locative": "plytoje",
+					"vocative": "plyta"
+				},
+				"plural": {
+					"nominative": "plytos",
+					"genitive": "plytų",
+					"dative": "plytoms",
+					"accusative": "plytas",
+					"instrumental": "plytomis",
+					"locative": "plytose",
+					"vocative": "plytos"
 				}
 			}
 		}

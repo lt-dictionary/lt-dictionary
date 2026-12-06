@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "patirtìs",
 	"plain": "patirtis",
+	"stressedForms": [
+		"patirtìs"
+	],
+	"plainForms": [
+		"patirtis",
+		"patirtys",
+		"patirties",
+		"patirčių",
+		"patirčiai",
+		"patirtims",
+		"patirtį",
+		"patirtimi",
+		"patirtimis",
+		"patirtyje",
+		"patirtyse",
+		"patirtie"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +61,45 @@
 					"instrumental": "patirtimìs",
 					"locative": "patirtysè",
 					"vocative": "pãtirtys"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "patirtis",
+					"genitive": "patirties",
+					"dative": "patirčiai",
+					"accusative": "patirtį",
+					"instrumental": "patirtimi",
+					"locative": "patirtyje",
+					"vocative": "patirtie"
+				},
+				"plural": {
+					"nominative": "patirtys",
+					"genitive": "patirčių",
+					"dative": "patirtims",
+					"accusative": "patirtis",
+					"instrumental": "patirtimis",
+					"locative": "patirtyse",
+					"vocative": "patirtys"
 				}
 			}
 		}

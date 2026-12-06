@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žadė́ti",
 	"plain": "žadėti",
+	"stressedForms": [
+		"žadė́ti"
+	],
+	"plainForms": [
+		"žadėti",
+		"žadu",
+		"žadėjau",
+		"žadėdavau",
+		"žadėsiu",
+		"žadėčiau",
+		"žadi",
+		"žadėjai",
+		"žadėdavai",
+		"žadėsi",
+		"žadėtum",
+		"žadėtumei",
+		"žada",
+		"žadėjo",
+		"žadėdavo",
+		"žadės",
+		"žadėtų",
+		"žadame",
+		"žadam",
+		"žadėjome",
+		"žadėjom",
+		"žadėdavome",
+		"žadėdavom",
+		"žadėsime",
+		"žadėsim",
+		"žadėtumėme",
+		"žadėtumėm",
+		"žadėtume",
+		"žadate",
+		"žadat",
+		"žadėjote",
+		"žadėjot",
+		"žadėdavote",
+		"žadėdavot",
+		"žadėsite",
+		"žadėsit",
+		"žadėtumėte",
+		"žadėtumėt",
+		"žadėk",
+		"žadėki",
+		"žadėkime",
+		"žadėkim",
+		"žadėkite",
+		"žadėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žadė́k, žadė́ki",
 					"secondPlural": "žadė́kite, žadė́kit",
 					"firstPlural": "žadė́kime, žadė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žadu",
+					"secondSingular": "žadi",
+					"thirdSingular": "žada",
+					"firstPlural": "žadame, žadam",
+					"secondPlural": "žadate, žadat",
+					"thirdPlural": "žada"
+				},
+				"past": {
+					"firstSingular": "žadėjau",
+					"secondSingular": "žadėjai",
+					"thirdSingular": "žadėjo",
+					"firstPlural": "žadėjome, žadėjom",
+					"secondPlural": "žadėjote, žadėjot",
+					"thirdPlural": "žadėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žadėdavau",
+					"secondSingular": "žadėdavai",
+					"thirdSingular": "žadėdavo",
+					"firstPlural": "žadėdavome, žadėdavom",
+					"secondPlural": "žadėdavote, žadėdavot",
+					"thirdPlural": "žadėdavo"
+				},
+				"future": {
+					"firstSingular": "žadėsiu",
+					"secondSingular": "žadėsi",
+					"thirdSingular": "žadės",
+					"firstPlural": "žadėsime, žadėsim",
+					"secondPlural": "žadėsite, žadėsit",
+					"thirdPlural": "žadės"
+				},
+				"conditional": {
+					"firstSingular": "žadėčiau",
+					"secondSingular": "žadėtum, žadėtumei",
+					"thirdSingular": "žadėtų",
+					"firstPlural": "žadėtumėme, žadėtumėm, žadėtume",
+					"secondPlural": "žadėtumėte, žadėtumėt",
+					"thirdPlural": "žadėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žadėk, žadėki",
+					"secondPlural": "žadėkite, žadėkit",
+					"firstPlural": "žadėkime, žadėkim"
 				}
 			}
 		}

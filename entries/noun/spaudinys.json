@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "spaudinỹs",
 	"plain": "spaudinys",
+	"stressedForms": [
+		"spaudinỹs"
+	],
+	"plainForms": [
+		"spaudinys",
+		"spaudiniai",
+		"spaudinio",
+		"spaudinių",
+		"spaudiniui",
+		"spaudiniams",
+		"spaudinį",
+		"spaudinius",
+		"spaudiniu",
+		"spaudiniais",
+		"spaudinyje",
+		"spaudiniuose",
+		"spaudiny"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "spaudiniaĩs",
 					"locative": "spaudiniuosè",
 					"vocative": "spaudiniaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "spaudinys",
+					"genitive": "spaudinio",
+					"dative": "spaudiniui",
+					"accusative": "spaudinį",
+					"instrumental": "spaudiniu",
+					"locative": "spaudinyje",
+					"vocative": "spaudiny"
+				},
+				"plural": {
+					"nominative": "spaudiniai",
+					"genitive": "spaudinių",
+					"dative": "spaudiniams",
+					"accusative": "spaudinius",
+					"instrumental": "spaudiniais",
+					"locative": "spaudiniuose",
+					"vocative": "spaudiniai"
 				}
 			}
 		}

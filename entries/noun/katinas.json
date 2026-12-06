@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kãtinas",
 	"plain": "katinas",
+	"stressedForms": [
+		"kãtinas"
+	],
+	"plainForms": [
+		"katinas",
+		"katinai",
+		"katino",
+		"katinų",
+		"katinui",
+		"katinams",
+		"katiną",
+		"katinus",
+		"katinu",
+		"katinais",
+		"katine",
+		"katinuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "katinaĩs",
 					"locative": "katinuosè",
 					"vocative": "katinaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "katinas",
+					"genitive": "katino",
+					"dative": "katinui",
+					"accusative": "katiną",
+					"instrumental": "katinu",
+					"locative": "katine",
+					"vocative": "katine"
+				},
+				"plural": {
+					"nominative": "katinai",
+					"genitive": "katinų",
+					"dative": "katinams",
+					"accusative": "katinus",
+					"instrumental": "katinais",
+					"locative": "katinuose",
+					"vocative": "katinai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "išvỹkti",
 	"plain": "išvykti",
+	"stressedForms": [
+		"išvỹkti"
+	],
+	"plainForms": [
+		"išvykti",
+		"išvykstu",
+		"išvykau",
+		"išvykdavau",
+		"išvyksiu",
+		"išvykčiau",
+		"išvyksti",
+		"išvykai",
+		"išvykdavai",
+		"išvyksi",
+		"išvyktum",
+		"išvyktumei",
+		"išvyksta",
+		"išvyko",
+		"išvykdavo",
+		"išvyks",
+		"išvyktų",
+		"išvykstame",
+		"išvykstam",
+		"išvykome",
+		"išvykom",
+		"išvykdavome",
+		"išvykdavom",
+		"išvyksime",
+		"išvyksim",
+		"išvyktumėme",
+		"išvyktumėm",
+		"išvyktume",
+		"išvykstate",
+		"išvykstat",
+		"išvykote",
+		"išvykot",
+		"išvykdavote",
+		"išvykdavot",
+		"išvyksite",
+		"išvyksit",
+		"išvyktumėte",
+		"išvyktumėt",
+		"išvyk",
+		"išvyki",
+		"išvykime",
+		"išvykim",
+		"išvykite",
+		"išvykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "išvỹk, išvỹki",
 					"secondPlural": "išvỹkite, išvỹkit",
 					"firstPlural": "išvỹkime, išvỹkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "išvykstu",
+					"secondSingular": "išvyksti",
+					"thirdSingular": "išvyksta",
+					"firstPlural": "išvykstame, išvykstam",
+					"secondPlural": "išvykstate, išvykstat",
+					"thirdPlural": "išvyksta"
+				},
+				"past": {
+					"firstSingular": "išvykau",
+					"secondSingular": "išvykai",
+					"thirdSingular": "išvyko",
+					"firstPlural": "išvykome, išvykom",
+					"secondPlural": "išvykote, išvykot",
+					"thirdPlural": "išvyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "išvykdavau",
+					"secondSingular": "išvykdavai",
+					"thirdSingular": "išvykdavo",
+					"firstPlural": "išvykdavome, išvykdavom",
+					"secondPlural": "išvykdavote, išvykdavot",
+					"thirdPlural": "išvykdavo"
+				},
+				"future": {
+					"firstSingular": "išvyksiu",
+					"secondSingular": "išvyksi",
+					"thirdSingular": "išvyks",
+					"firstPlural": "išvyksime, išvyksim",
+					"secondPlural": "išvyksite, išvyksit",
+					"thirdPlural": "išvyks"
+				},
+				"conditional": {
+					"firstSingular": "išvykčiau",
+					"secondSingular": "išvyktum, išvyktumei",
+					"thirdSingular": "išvyktų",
+					"firstPlural": "išvyktumėme, išvyktumėm, išvyktume",
+					"secondPlural": "išvyktumėte, išvyktumėt",
+					"thirdPlural": "išvyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "išvyk, išvyki",
+					"secondPlural": "išvykite, išvykit",
+					"firstPlural": "išvykime, išvykim"
 				}
 			}
 		}

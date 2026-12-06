@@ -4,6 +4,96 @@
 	"pos": "adjective",
 	"baseForm": "dìdis",
 	"plain": "didis",
+	"stressedForms": [
+		"dìdis"
+	],
+	"plainForms": [
+		"didis",
+		"didi",
+		"didė",
+		"didės",
+		"didžio",
+		"didžių",
+		"didžiam",
+		"didiems",
+		"didei",
+		"didėms",
+		"didį",
+		"didžius",
+		"didę",
+		"dides",
+		"didžiu",
+		"didžiais",
+		"dide",
+		"didėmis",
+		"didžiame",
+		"didžiuose",
+		"didėje",
+		"didėse",
+		"didysis",
+		"didieji",
+		"didžioji",
+		"didžiosios",
+		"didžiojo",
+		"didžiųjų",
+		"didžiajam",
+		"didiesiems",
+		"didžiajai",
+		"didžiosioms",
+		"didįjį",
+		"didžiuosius",
+		"didžiąją",
+		"didžiąsias",
+		"didžiuoju",
+		"didžiaisiais",
+		"didžiąja",
+		"didžiosiomis",
+		"didžiajame",
+		"didžiuosiuose",
+		"didžiojoje",
+		"didžiosiose",
+		"didesnis",
+		"didesni",
+		"didesnė",
+		"didesnės",
+		"didesnio",
+		"didesnių",
+		"didesniam",
+		"didesniems",
+		"didesnei",
+		"didesnėms",
+		"didesnį",
+		"didesnius",
+		"didesnę",
+		"didesnes",
+		"didesniu",
+		"didesniais",
+		"didesne",
+		"didesnėmis",
+		"didesniame",
+		"didesniuose",
+		"didesnėje",
+		"didesnėse",
+		"didžiausias",
+		"didžiausi",
+		"didžiausia",
+		"didžiausios",
+		"didžiausio",
+		"didžiausių",
+		"didžiausiam",
+		"didžiausiems",
+		"didžiausiai",
+		"didžiausioms",
+		"didžiausią",
+		"didžiausius",
+		"didžiausiu",
+		"didžiausiais",
+		"didžiausiomis",
+		"didžiausiame",
+		"didžiausiuose",
+		"didžiausioje",
+		"didžiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +321,236 @@
 					"instrumental": "didžiáusiomis",
 					"locative": "didžiáusiose",
 					"vocative": "didžiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "didis",
+					"genitive": "didžio",
+					"dative": "didžiam",
+					"accusative": "didį",
+					"instrumental": "didžiu",
+					"locative": "didžiame",
+					"vocative": "didis"
+				},
+				"masculine.plural": {
+					"nominative": "didi",
+					"genitive": "didžių",
+					"dative": "didiems",
+					"accusative": "didžius",
+					"instrumental": "didžiais",
+					"locative": "didžiuose",
+					"vocative": "didi"
+				},
+				"feminine.singular": {
+					"nominative": "didė",
+					"genitive": "didės",
+					"dative": "didei",
+					"accusative": "didę",
+					"instrumental": "dide",
+					"locative": "didėje",
+					"vocative": "didė"
+				},
+				"feminine.plural": {
+					"nominative": "didės",
+					"genitive": "didžių",
+					"dative": "didėms",
+					"accusative": "dides",
+					"instrumental": "didėmis",
+					"locative": "didėse",
+					"vocative": "didės"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "didysis",
+					"genitive": "didžiojo",
+					"dative": "didžiajam",
+					"accusative": "didįjį",
+					"instrumental": "didžiuoju",
+					"locative": "didžiajame",
+					"vocative": "didysis"
+				},
+				"masculine.plural": {
+					"nominative": "didieji",
+					"genitive": "didžiųjų",
+					"dative": "didiesiems",
+					"accusative": "didžiuosius",
+					"instrumental": "didžiaisiais",
+					"locative": "didžiuosiuose",
+					"vocative": "didieji"
+				},
+				"feminine.singular": {
+					"nominative": "didžioji",
+					"genitive": "didžiosios",
+					"dative": "didžiajai",
+					"accusative": "didžiąją",
+					"instrumental": "didžiąja",
+					"locative": "didžiojoje",
+					"vocative": "didžioji"
+				},
+				"feminine.plural": {
+					"nominative": "didžiosios",
+					"genitive": "didžiųjų",
+					"dative": "didžiosioms",
+					"accusative": "didžiąsias",
+					"instrumental": "didžiosiomis",
+					"locative": "didžiosiose",
+					"vocative": "didžiosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "didesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "didesnis",
+					"genitive": "didesnio",
+					"dative": "didesniam",
+					"accusative": "didesnį",
+					"instrumental": "didesniu",
+					"locative": "didesniame",
+					"vocative": "didesnis"
+				},
+				"masculine.plural": {
+					"nominative": "didesni",
+					"genitive": "didesnių",
+					"dative": "didesniems",
+					"accusative": "didesnius",
+					"instrumental": "didesniais",
+					"locative": "didesniuose",
+					"vocative": "didesni"
+				},
+				"feminine.singular": {
+					"nominative": "didesnė",
+					"genitive": "didesnės",
+					"dative": "didesnei",
+					"accusative": "didesnę",
+					"instrumental": "didesne",
+					"locative": "didesnėje",
+					"vocative": "didesnė"
+				},
+				"feminine.plural": {
+					"nominative": "didesnės",
+					"genitive": "didesnių",
+					"dative": "didesnėms",
+					"accusative": "didesnes",
+					"instrumental": "didesnėmis",
+					"locative": "didesnėse",
+					"vocative": "didesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "didžiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "didžiausias",
+					"genitive": "didžiausio",
+					"dative": "didžiausiam",
+					"accusative": "didžiausią",
+					"instrumental": "didžiausiu",
+					"locative": "didžiausiame",
+					"vocative": "didžiausias"
+				},
+				"masculine.plural": {
+					"nominative": "didžiausi",
+					"genitive": "didžiausių",
+					"dative": "didžiausiems",
+					"accusative": "didžiausius",
+					"instrumental": "didžiausiais",
+					"locative": "didžiausiuose",
+					"vocative": "didžiausi"
+				},
+				"feminine.singular": {
+					"nominative": "didžiausia",
+					"genitive": "didžiausios",
+					"dative": "didžiausiai",
+					"accusative": "didžiausią",
+					"instrumental": "didžiausia",
+					"locative": "didžiausioje",
+					"vocative": "didžiausia"
+				},
+				"feminine.plural": {
+					"nominative": "didžiausios",
+					"genitive": "didžiausių",
+					"dative": "didžiausioms",
+					"accusative": "didžiausias",
+					"instrumental": "didžiausiomis",
+					"locative": "didžiausiose",
+					"vocative": "didžiausios"
 				}
 			}
 		}

@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žándas",
 	"plain": "žandas",
+	"stressedForms": [
+		"žándas"
+	],
+	"plainForms": [
+		"žandas",
+		"žandai",
+		"žando",
+		"žandų",
+		"žandui",
+		"žandams",
+		"žandą",
+		"žandus",
+		"žandu",
+		"žandais",
+		"žande",
+		"žanduose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žandaĩs",
 					"locative": "žanduosè",
 					"vocative": "žandaĩ"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žandas",
+					"genitive": "žando",
+					"dative": "žandui",
+					"accusative": "žandą",
+					"instrumental": "žandu",
+					"locative": "žande",
+					"vocative": "žande"
+				},
+				"plural": {
+					"nominative": "žandai",
+					"genitive": "žandų",
+					"dative": "žandams",
+					"accusative": "žandus",
+					"instrumental": "žandais",
+					"locative": "žanduose",
+					"vocative": "žandai"
 				}
 			}
 		}

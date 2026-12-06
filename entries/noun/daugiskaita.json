@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "daugìskaita",
 	"plain": "daugiskaita",
+	"stressedForms": [
+		"daugìskaita"
+	],
+	"plainForms": [
+		"daugiskaita",
+		"daugiskaitos",
+		"daugiskaitų",
+		"daugiskaitai",
+		"daugiskaitoms",
+		"daugiskaitą",
+		"daugiskaitas",
+		"daugiskaitomis",
+		"daugiskaitoje",
+		"daugiskaitose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "daugìskaitomis",
 					"locative": "daugìskaitose",
 					"vocative": "daugìskaitos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "daugiskaita",
+					"genitive": "daugiskaitos",
+					"dative": "daugiskaitai",
+					"accusative": "daugiskaitą",
+					"instrumental": "daugiskaita",
+					"locative": "daugiskaitoje",
+					"vocative": "daugiskaita"
+				},
+				"plural": {
+					"nominative": "daugiskaitos",
+					"genitive": "daugiskaitų",
+					"dative": "daugiskaitoms",
+					"accusative": "daugiskaitas",
+					"instrumental": "daugiskaitomis",
+					"locative": "daugiskaitose",
+					"vocative": "daugiskaitos"
 				}
 			}
 		}

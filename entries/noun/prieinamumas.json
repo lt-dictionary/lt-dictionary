@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "prieinamùmas",
 	"plain": "prieinamumas",
+	"stressedForms": [
+		"prieinamùmas"
+	],
+	"plainForms": [
+		"prieinamumas",
+		"prieinamumai",
+		"prieinamumo",
+		"prieinamumų",
+		"prieinamumui",
+		"prieinamumams",
+		"prieinamumą",
+		"prieinamumus",
+		"prieinamumu",
+		"prieinamumais",
+		"prieinamume",
+		"prieinamumuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "prieinamùmais",
 					"locative": "prieinamùmuose",
 					"vocative": "prieinamùmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "prieinamumas",
+					"genitive": "prieinamumo",
+					"dative": "prieinamumui",
+					"accusative": "prieinamumą",
+					"instrumental": "prieinamumu",
+					"locative": "prieinamume",
+					"vocative": "prieinamume"
+				},
+				"plural": {
+					"nominative": "prieinamumai",
+					"genitive": "prieinamumų",
+					"dative": "prieinamumams",
+					"accusative": "prieinamumus",
+					"instrumental": "prieinamumais",
+					"locative": "prieinamumuose",
+					"vocative": "prieinamumai"
 				}
 			}
 		}

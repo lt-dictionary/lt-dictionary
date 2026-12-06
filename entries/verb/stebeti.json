@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "stebė́ti",
 	"plain": "stebėti",
+	"stressedForms": [
+		"stebė́ti"
+	],
+	"plainForms": [
+		"stebėti",
+		"stebiu",
+		"stebėjau",
+		"stebėdavau",
+		"stebėsiu",
+		"stebėčiau",
+		"stebi",
+		"stebėjai",
+		"stebėdavai",
+		"stebėsi",
+		"stebėtum",
+		"stebėtumei",
+		"stebėjo",
+		"stebėdavo",
+		"stebės",
+		"stebėtų",
+		"stebime",
+		"stebim",
+		"stebėjome",
+		"stebėjom",
+		"stebėdavome",
+		"stebėdavom",
+		"stebėsime",
+		"stebėsim",
+		"stebėtumėme",
+		"stebėtumėm",
+		"stebėtume",
+		"stebite",
+		"stebit",
+		"stebėjote",
+		"stebėjot",
+		"stebėdavote",
+		"stebėdavot",
+		"stebėsite",
+		"stebėsit",
+		"stebėtumėte",
+		"stebėtumėt",
+		"stebėk",
+		"stebėki",
+		"stebėkime",
+		"stebėkim",
+		"stebėkite",
+		"stebėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "stebė́k, stebė́ki",
 					"secondPlural": "stebė́kite, stebė́kit",
 					"firstPlural": "stebė́kime, stebė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stebiu",
+					"secondSingular": "stebi",
+					"thirdSingular": "stebi",
+					"firstPlural": "stebime, stebim",
+					"secondPlural": "stebite, stebit",
+					"thirdPlural": "stebi"
+				},
+				"past": {
+					"firstSingular": "stebėjau",
+					"secondSingular": "stebėjai",
+					"thirdSingular": "stebėjo",
+					"firstPlural": "stebėjome, stebėjom",
+					"secondPlural": "stebėjote, stebėjot",
+					"thirdPlural": "stebėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "stebėdavau",
+					"secondSingular": "stebėdavai",
+					"thirdSingular": "stebėdavo",
+					"firstPlural": "stebėdavome, stebėdavom",
+					"secondPlural": "stebėdavote, stebėdavot",
+					"thirdPlural": "stebėdavo"
+				},
+				"future": {
+					"firstSingular": "stebėsiu",
+					"secondSingular": "stebėsi",
+					"thirdSingular": "stebės",
+					"firstPlural": "stebėsime, stebėsim",
+					"secondPlural": "stebėsite, stebėsit",
+					"thirdPlural": "stebės"
+				},
+				"conditional": {
+					"firstSingular": "stebėčiau",
+					"secondSingular": "stebėtum, stebėtumei",
+					"thirdSingular": "stebėtų",
+					"firstPlural": "stebėtumėme, stebėtumėm, stebėtume",
+					"secondPlural": "stebėtumėte, stebėtumėt",
+					"thirdPlural": "stebėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stebėk, stebėki",
+					"secondPlural": "stebėkite, stebėkit",
+					"firstPlural": "stebėkime, stebėkim"
 				}
 			}
 		}

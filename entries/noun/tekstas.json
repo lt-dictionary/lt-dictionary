@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "tèkstas",
 	"plain": "tekstas",
+	"stressedForms": [
+		"tèkstas"
+	],
+	"plainForms": [
+		"tekstas",
+		"tekstai",
+		"teksto",
+		"tekstų",
+		"tekstui",
+		"tekstams",
+		"tekstą",
+		"tekstus",
+		"tekstu",
+		"tekstais",
+		"tekste",
+		"tekstuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "tèkstais",
 					"locative": "tèkstuose",
 					"vocative": "tèkstai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "tekstas",
+					"genitive": "teksto",
+					"dative": "tekstui",
+					"accusative": "tekstą",
+					"instrumental": "tekstu",
+					"locative": "tekste",
+					"vocative": "tekste"
+				},
+				"plural": {
+					"nominative": "tekstai",
+					"genitive": "tekstų",
+					"dative": "tekstams",
+					"accusative": "tekstus",
+					"instrumental": "tekstais",
+					"locative": "tekstuose",
+					"vocative": "tekstai"
 				}
 			}
 		}

@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "žaizdà",
 	"plain": "žaizda",
+	"stressedForms": [
+		"žaizdà"
+	],
+	"plainForms": [
+		"žaizda",
+		"žaizdos",
+		"žaizdų",
+		"žaizdai",
+		"žaizdoms",
+		"žaizdą",
+		"žaizdas",
+		"žaizdomis",
+		"žaizdoje",
+		"žaizdose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "žaizdomìs",
 					"locative": "žaizdosè",
 					"vocative": "žaĩzdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žaizda",
+					"genitive": "žaizdos",
+					"dative": "žaizdai",
+					"accusative": "žaizdą",
+					"instrumental": "žaizda",
+					"locative": "žaizdoje",
+					"vocative": "žaizda"
+				},
+				"plural": {
+					"nominative": "žaizdos",
+					"genitive": "žaizdų",
+					"dative": "žaizdoms",
+					"accusative": "žaizdas",
+					"instrumental": "žaizdomis",
+					"locative": "žaizdose",
+					"vocative": "žaizdos"
 				}
 			}
 		}

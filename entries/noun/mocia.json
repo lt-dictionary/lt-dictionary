@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "mõčia",
 	"plain": "močia",
+	"stressedForms": [
+		"mõčia"
+	],
+	"plainForms": [
+		"močia",
+		"močios",
+		"močių",
+		"močiai",
+		"močioms",
+		"močią",
+		"močias",
+		"močiomis",
+		"močioje",
+		"močiose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "mõčiomis",
 					"locative": "mõčiose",
 					"vocative": "mõčios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "močia",
+					"genitive": "močios",
+					"dative": "močiai",
+					"accusative": "močią",
+					"instrumental": "močia",
+					"locative": "močioje",
+					"vocative": "močia"
+				},
+				"plural": {
+					"nominative": "močios",
+					"genitive": "močių",
+					"dative": "močioms",
+					"accusative": "močias",
+					"instrumental": "močiomis",
+					"locative": "močiose",
+					"vocative": "močios"
 				}
 			}
 		}

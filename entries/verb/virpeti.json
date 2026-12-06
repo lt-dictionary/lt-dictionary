@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "virpė́ti",
 	"plain": "virpėti",
+	"stressedForms": [
+		"virpė́ti"
+	],
+	"plainForms": [
+		"virpėti",
+		"virpu",
+		"virpėjau",
+		"virpėdavau",
+		"virpėsiu",
+		"virpėčiau",
+		"virpi",
+		"virpėjai",
+		"virpėdavai",
+		"virpėsi",
+		"virpėtum",
+		"virpėtumei",
+		"virpa",
+		"virpėjo",
+		"virpėdavo",
+		"virpės",
+		"virpėtų",
+		"virpame",
+		"virpam",
+		"virpėjome",
+		"virpėjom",
+		"virpėdavome",
+		"virpėdavom",
+		"virpėsime",
+		"virpėsim",
+		"virpėtumėme",
+		"virpėtumėm",
+		"virpėtume",
+		"virpate",
+		"virpat",
+		"virpėjote",
+		"virpėjot",
+		"virpėdavote",
+		"virpėdavot",
+		"virpėsite",
+		"virpėsit",
+		"virpėtumėte",
+		"virpėtumėt",
+		"virpėk",
+		"virpėki",
+		"virpėkime",
+		"virpėkim",
+		"virpėkite",
+		"virpėkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "virpė́k, virpė́ki",
 					"secondPlural": "virpė́kite, virpė́kit",
 					"firstPlural": "virpė́kime, virpė́kim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "virpu",
+					"secondSingular": "virpi",
+					"thirdSingular": "virpa",
+					"firstPlural": "virpame, virpam",
+					"secondPlural": "virpate, virpat",
+					"thirdPlural": "virpa"
+				},
+				"past": {
+					"firstSingular": "virpėjau",
+					"secondSingular": "virpėjai",
+					"thirdSingular": "virpėjo",
+					"firstPlural": "virpėjome, virpėjom",
+					"secondPlural": "virpėjote, virpėjot",
+					"thirdPlural": "virpėjo"
+				},
+				"pastFrequent": {
+					"firstSingular": "virpėdavau",
+					"secondSingular": "virpėdavai",
+					"thirdSingular": "virpėdavo",
+					"firstPlural": "virpėdavome, virpėdavom",
+					"secondPlural": "virpėdavote, virpėdavot",
+					"thirdPlural": "virpėdavo"
+				},
+				"future": {
+					"firstSingular": "virpėsiu",
+					"secondSingular": "virpėsi",
+					"thirdSingular": "virpės",
+					"firstPlural": "virpėsime, virpėsim",
+					"secondPlural": "virpėsite, virpėsit",
+					"thirdPlural": "virpės"
+				},
+				"conditional": {
+					"firstSingular": "virpėčiau",
+					"secondSingular": "virpėtum, virpėtumei",
+					"thirdSingular": "virpėtų",
+					"firstPlural": "virpėtumėme, virpėtumėm, virpėtume",
+					"secondPlural": "virpėtumėte, virpėtumėt",
+					"thirdPlural": "virpėtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "virpėk, virpėki",
+					"secondPlural": "virpėkite, virpėkit",
+					"firstPlural": "virpėkime, virpėkim"
 				}
 			}
 		}

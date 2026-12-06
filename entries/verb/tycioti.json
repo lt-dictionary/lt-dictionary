@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "týčioti",
 	"plain": "tyčioti",
+	"stressedForms": [
+		"týčioti"
+	],
+	"plainForms": [
+		"tyčioti",
+		"tyčioju",
+		"tyčiojau",
+		"tyčiodavau",
+		"tyčiosiu",
+		"tyčiočiau",
+		"tyčioji",
+		"tyčiojai",
+		"tyčiodavai",
+		"tyčiosi",
+		"tyčiotum",
+		"tyčiotumei",
+		"tyčioja",
+		"tyčiojo",
+		"tyčiodavo",
+		"tyčios",
+		"tyčiotų",
+		"tyčiojame",
+		"tyčiojam",
+		"tyčiojome",
+		"tyčiojom",
+		"tyčiodavome",
+		"tyčiodavom",
+		"tyčiosime",
+		"tyčiosim",
+		"tyčiotumėme",
+		"tyčiotumėm",
+		"tyčiotume",
+		"tyčiojate",
+		"tyčiojat",
+		"tyčiojote",
+		"tyčiojot",
+		"tyčiodavote",
+		"tyčiodavot",
+		"tyčiosite",
+		"tyčiosit",
+		"tyčiotumėte",
+		"tyčiotumėt",
+		"tyčiok",
+		"tyčioki",
+		"tyčiokime",
+		"tyčiokim",
+		"tyčiokite",
+		"tyčiokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "týčiok, týčioki",
 					"secondPlural": "týčiokite, týčiokit",
 					"firstPlural": "týčiokime, týčiokim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "tyčioju",
+					"secondSingular": "tyčioji",
+					"thirdSingular": "tyčioja",
+					"firstPlural": "tyčiojame, tyčiojam",
+					"secondPlural": "tyčiojate, tyčiojat",
+					"thirdPlural": "tyčioja"
+				},
+				"past": {
+					"firstSingular": "tyčiojau",
+					"secondSingular": "tyčiojai",
+					"thirdSingular": "tyčiojo",
+					"firstPlural": "tyčiojome, tyčiojom",
+					"secondPlural": "tyčiojote, tyčiojot",
+					"thirdPlural": "tyčiojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "tyčiodavau",
+					"secondSingular": "tyčiodavai",
+					"thirdSingular": "tyčiodavo",
+					"firstPlural": "tyčiodavome, tyčiodavom",
+					"secondPlural": "tyčiodavote, tyčiodavot",
+					"thirdPlural": "tyčiodavo"
+				},
+				"future": {
+					"firstSingular": "tyčiosiu",
+					"secondSingular": "tyčiosi",
+					"thirdSingular": "tyčios",
+					"firstPlural": "tyčiosime, tyčiosim",
+					"secondPlural": "tyčiosite, tyčiosit",
+					"thirdPlural": "tyčios"
+				},
+				"conditional": {
+					"firstSingular": "tyčiočiau",
+					"secondSingular": "tyčiotum, tyčiotumei",
+					"thirdSingular": "tyčiotų",
+					"firstPlural": "tyčiotumėme, tyčiotumėm, tyčiotume",
+					"secondPlural": "tyčiotumėte, tyčiotumėt",
+					"thirdPlural": "tyčiotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "tyčiok, tyčioki",
+					"secondPlural": "tyčiokite, tyčiokit",
+					"firstPlural": "tyčiokime, tyčiokim"
 				}
 			}
 		}

@@ -4,6 +4,24 @@
 	"pos": "noun",
 	"baseForm": "lẽdkalnis",
 	"plain": "ledkalnis",
+	"stressedForms": [
+		"lẽdkalnis"
+	],
+	"plainForms": [
+		"ledkalnis",
+		"ledkalniai",
+		"ledkalnio",
+		"ledkalnių",
+		"ledkalniui",
+		"ledkalniams",
+		"ledkalnį",
+		"ledkalnius",
+		"ledkalniu",
+		"ledkalniais",
+		"ledkalnyje",
+		"ledkalniuose",
+		"ledkalni"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +62,45 @@
 					"instrumental": "lẽdkalniais",
 					"locative": "lẽdkalniuose",
 					"vocative": "lẽdkalniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "ledkalnis",
+					"genitive": "ledkalnio",
+					"dative": "ledkalniui",
+					"accusative": "ledkalnį",
+					"instrumental": "ledkalniu",
+					"locative": "ledkalnyje",
+					"vocative": "ledkalni"
+				},
+				"plural": {
+					"nominative": "ledkalniai",
+					"genitive": "ledkalnių",
+					"dative": "ledkalniams",
+					"accusative": "ledkalnius",
+					"instrumental": "ledkalniais",
+					"locative": "ledkalniuose",
+					"vocative": "ledkalniai"
 				}
 			}
 		}

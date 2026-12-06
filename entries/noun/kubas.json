@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "kùbas",
 	"plain": "kubas",
+	"stressedForms": [
+		"kùbas"
+	],
+	"plainForms": [
+		"kubas",
+		"kubai",
+		"kubo",
+		"kubų",
+		"kubui",
+		"kubams",
+		"kubą",
+		"kubus",
+		"kubu",
+		"kubais",
+		"kube",
+		"kubuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "kùbais",
 					"locative": "kùbuose",
 					"vocative": "kùbai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kubas",
+					"genitive": "kubo",
+					"dative": "kubui",
+					"accusative": "kubą",
+					"instrumental": "kubu",
+					"locative": "kube",
+					"vocative": "kube"
+				},
+				"plural": {
+					"nominative": "kubai",
+					"genitive": "kubų",
+					"dative": "kubams",
+					"accusative": "kubus",
+					"instrumental": "kubais",
+					"locative": "kubuose",
+					"vocative": "kubai"
 				}
 			}
 		}

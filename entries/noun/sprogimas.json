@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "sprogìmas",
 	"plain": "sprogimas",
+	"stressedForms": [
+		"sprogìmas"
+	],
+	"plainForms": [
+		"sprogimas",
+		"sprogimai",
+		"sprogimo",
+		"sprogimų",
+		"sprogimui",
+		"sprogimams",
+		"sprogimą",
+		"sprogimus",
+		"sprogimu",
+		"sprogimais",
+		"sprogime",
+		"sprogimuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "sprogìmais",
 					"locative": "sprogìmuose",
 					"vocative": "sprogìmai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "sprogimas",
+					"genitive": "sprogimo",
+					"dative": "sprogimui",
+					"accusative": "sprogimą",
+					"instrumental": "sprogimu",
+					"locative": "sprogime",
+					"vocative": "sprogime"
+				},
+				"plural": {
+					"nominative": "sprogimai",
+					"genitive": "sprogimų",
+					"dative": "sprogimams",
+					"accusative": "sprogimus",
+					"instrumental": "sprogimais",
+					"locative": "sprogimuose",
+					"vocative": "sprogimai"
 				}
 			}
 		}

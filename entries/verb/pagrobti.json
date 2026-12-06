@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "pagróbti",
 	"plain": "pagrobti",
+	"stressedForms": [
+		"pagróbti"
+	],
+	"plainForms": [
+		"pagrobti",
+		"pagrobiu",
+		"pagrobiau",
+		"pagrobdavau",
+		"pagrobsiu",
+		"pagrobčiau",
+		"pagrobi",
+		"pagrobei",
+		"pagrobdavai",
+		"pagrobsi",
+		"pagrobtum",
+		"pagrobtumei",
+		"pagrobia",
+		"pagrobė",
+		"pagrobdavo",
+		"pagrobs",
+		"pagrobtų",
+		"pagrobiame",
+		"pagrobiam",
+		"pagrobėme",
+		"pagrobėm",
+		"pagrobdavome",
+		"pagrobdavom",
+		"pagrobsime",
+		"pagrobsim",
+		"pagrobtumėme",
+		"pagrobtumėm",
+		"pagrobtume",
+		"pagrobiate",
+		"pagrobiat",
+		"pagrobėte",
+		"pagrobėt",
+		"pagrobdavote",
+		"pagrobdavot",
+		"pagrobsite",
+		"pagrobsit",
+		"pagrobtumėte",
+		"pagrobtumėt",
+		"pagrobk",
+		"pagrobki",
+		"pagrobkime",
+		"pagrobkim",
+		"pagrobkite",
+		"pagrobkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "pagróbk, pagróbki",
 					"secondPlural": "pagróbkite, pagróbkit",
 					"firstPlural": "pagróbkime, pagróbkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pagrobiu",
+					"secondSingular": "pagrobi",
+					"thirdSingular": "pagrobia",
+					"firstPlural": "pagrobiame, pagrobiam",
+					"secondPlural": "pagrobiate, pagrobiat",
+					"thirdPlural": "pagrobia"
+				},
+				"past": {
+					"firstSingular": "pagrobiau",
+					"secondSingular": "pagrobei",
+					"thirdSingular": "pagrobė",
+					"firstPlural": "pagrobėme, pagrobėm",
+					"secondPlural": "pagrobėte, pagrobėt",
+					"thirdPlural": "pagrobė"
+				},
+				"pastFrequent": {
+					"firstSingular": "pagrobdavau",
+					"secondSingular": "pagrobdavai",
+					"thirdSingular": "pagrobdavo",
+					"firstPlural": "pagrobdavome, pagrobdavom",
+					"secondPlural": "pagrobdavote, pagrobdavot",
+					"thirdPlural": "pagrobdavo"
+				},
+				"future": {
+					"firstSingular": "pagrobsiu",
+					"secondSingular": "pagrobsi",
+					"thirdSingular": "pagrobs",
+					"firstPlural": "pagrobsime, pagrobsim",
+					"secondPlural": "pagrobsite, pagrobsit",
+					"thirdPlural": "pagrobs"
+				},
+				"conditional": {
+					"firstSingular": "pagrobčiau",
+					"secondSingular": "pagrobtum, pagrobtumei",
+					"thirdSingular": "pagrobtų",
+					"firstPlural": "pagrobtumėme, pagrobtumėm, pagrobtume",
+					"secondPlural": "pagrobtumėte, pagrobtumėt",
+					"thirdPlural": "pagrobtų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pagrobk, pagrobki",
+					"secondPlural": "pagrobkite, pagrobkit",
+					"firstPlural": "pagrobkime, pagrobkim"
 				}
 			}
 		}

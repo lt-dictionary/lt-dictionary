@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "konjãkas",
 	"plain": "konjakas",
+	"stressedForms": [
+		"konjãkas"
+	],
+	"plainForms": [
+		"konjakas",
+		"konjakai",
+		"konjako",
+		"konjakų",
+		"konjakui",
+		"konjakams",
+		"konjaką",
+		"konjakus",
+		"konjaku",
+		"konjakais",
+		"konjake",
+		"konjakuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "konjãkais",
 					"locative": "konjãkuose",
 					"vocative": "konjãkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "konjakas",
+					"genitive": "konjako",
+					"dative": "konjakui",
+					"accusative": "konjaką",
+					"instrumental": "konjaku",
+					"locative": "konjake",
+					"vocative": "konjake"
+				},
+				"plural": {
+					"nominative": "konjakai",
+					"genitive": "konjakų",
+					"dative": "konjakams",
+					"accusative": "konjakus",
+					"instrumental": "konjakais",
+					"locative": "konjakuose",
+					"vocative": "konjakai"
 				}
 			}
 		}

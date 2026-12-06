@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "stóti",
 	"plain": "stoti",
+	"stressedForms": [
+		"stóti"
+	],
+	"plainForms": [
+		"stoti",
+		"stoju",
+		"stojau",
+		"stodavau",
+		"stosiu",
+		"stočiau",
+		"stoji",
+		"stojai",
+		"stodavai",
+		"stosi",
+		"stotum",
+		"stotumei",
+		"stoja",
+		"stojo",
+		"stodavo",
+		"stos",
+		"stotų",
+		"stojame",
+		"stojam",
+		"stojome",
+		"stojom",
+		"stodavome",
+		"stodavom",
+		"stosime",
+		"stosim",
+		"stotumėme",
+		"stotumėm",
+		"stotume",
+		"stojate",
+		"stojat",
+		"stojote",
+		"stojot",
+		"stodavote",
+		"stodavot",
+		"stosite",
+		"stosit",
+		"stotumėte",
+		"stotumėt",
+		"stok",
+		"stoki",
+		"stokime",
+		"stokim",
+		"stokite",
+		"stokit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "stók, stóki",
 					"secondPlural": "stókite, stókit",
 					"firstPlural": "stókime, stókim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "stoju",
+					"secondSingular": "stoji",
+					"thirdSingular": "stoja",
+					"firstPlural": "stojame, stojam",
+					"secondPlural": "stojate, stojat",
+					"thirdPlural": "stoja"
+				},
+				"past": {
+					"firstSingular": "stojau",
+					"secondSingular": "stojai",
+					"thirdSingular": "stojo",
+					"firstPlural": "stojome, stojom",
+					"secondPlural": "stojote, stojot",
+					"thirdPlural": "stojo"
+				},
+				"pastFrequent": {
+					"firstSingular": "stodavau",
+					"secondSingular": "stodavai",
+					"thirdSingular": "stodavo",
+					"firstPlural": "stodavome, stodavom",
+					"secondPlural": "stodavote, stodavot",
+					"thirdPlural": "stodavo"
+				},
+				"future": {
+					"firstSingular": "stosiu",
+					"secondSingular": "stosi",
+					"thirdSingular": "stos",
+					"firstPlural": "stosime, stosim",
+					"secondPlural": "stosite, stosit",
+					"thirdPlural": "stos"
+				},
+				"conditional": {
+					"firstSingular": "stočiau",
+					"secondSingular": "stotum, stotumei",
+					"thirdSingular": "stotų",
+					"firstPlural": "stotumėme, stotumėm, stotume",
+					"secondPlural": "stotumėte, stotumėt",
+					"thirdPlural": "stotų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "stok, stoki",
+					"secondPlural": "stokite, stokit",
+					"firstPlural": "stokime, stokim"
 				}
 			}
 		}

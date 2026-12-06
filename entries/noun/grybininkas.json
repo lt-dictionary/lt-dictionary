@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "grỹbininkas",
 	"plain": "grybininkas",
+	"stressedForms": [
+		"grỹbininkas"
+	],
+	"plainForms": [
+		"grybininkas",
+		"grybininkai",
+		"grybininko",
+		"grybininkų",
+		"grybininkui",
+		"grybininkams",
+		"grybininką",
+		"grybininkus",
+		"grybininku",
+		"grybininkais",
+		"grybininke",
+		"grybininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "grỹbininkais",
 					"locative": "grỹbininkuose",
 					"vocative": "grỹbininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "grybininkas",
+					"genitive": "grybininko",
+					"dative": "grybininkui",
+					"accusative": "grybininką",
+					"instrumental": "grybininku",
+					"locative": "grybininke",
+					"vocative": "grybininke"
+				},
+				"plural": {
+					"nominative": "grybininkai",
+					"genitive": "grybininkų",
+					"dative": "grybininkams",
+					"accusative": "grybininkus",
+					"instrumental": "grybininkais",
+					"locative": "grybininkuose",
+					"vocative": "grybininkai"
 				}
 			}
 		}

@@ -4,6 +4,93 @@
 	"pos": "adjective",
 	"baseForm": "pãsakiškas",
 	"plain": "pasakiškas",
+	"stressedForms": [
+		"pãsakiškas"
+	],
+	"plainForms": [
+		"pasakiškas",
+		"pasakiški",
+		"pasakiška",
+		"pasakiškos",
+		"pasakiško",
+		"pasakiškų",
+		"pasakiškam",
+		"pasakiškiems",
+		"pasakiškai",
+		"pasakiškoms",
+		"pasakišką",
+		"pasakiškus",
+		"pasakišku",
+		"pasakiškais",
+		"pasakiškomis",
+		"pasakiškame",
+		"pasakiškuose",
+		"pasakiškoje",
+		"pasakiškose",
+		"pasakiškasis",
+		"pasakiškieji",
+		"pasakiškoji",
+		"pasakiškosios",
+		"pasakiškojo",
+		"pasakiškųjų",
+		"pasakiškajam",
+		"pasakiškiesiems",
+		"pasakiškajai",
+		"pasakiškosioms",
+		"pasakiškąjį",
+		"pasakiškuosius",
+		"pasakiškąją",
+		"pasakiškąsias",
+		"pasakiškuoju",
+		"pasakiškaisiais",
+		"pasakiškąja",
+		"pasakiškosiomis",
+		"pasakiškajame",
+		"pasakiškuosiuose",
+		"pasakiškojoje",
+		"pasakiškosiose",
+		"pasakiškesnis",
+		"pasakiškesni",
+		"pasakiškesnė",
+		"pasakiškesnės",
+		"pasakiškesnio",
+		"pasakiškesnių",
+		"pasakiškesniam",
+		"pasakiškesniems",
+		"pasakiškesnei",
+		"pasakiškesnėms",
+		"pasakiškesnį",
+		"pasakiškesnius",
+		"pasakiškesnę",
+		"pasakiškesnes",
+		"pasakiškesniu",
+		"pasakiškesniais",
+		"pasakiškesne",
+		"pasakiškesnėmis",
+		"pasakiškesniame",
+		"pasakiškesniuose",
+		"pasakiškesnėje",
+		"pasakiškesnėse",
+		"pasakiškiausias",
+		"pasakiškiausi",
+		"pasakiškiausia",
+		"pasakiškiausios",
+		"pasakiškiausio",
+		"pasakiškiausių",
+		"pasakiškiausiam",
+		"pasakiškiausiems",
+		"pasakiškiausiai",
+		"pasakiškiausioms",
+		"pasakiškiausią",
+		"pasakiškiausius",
+		"pasakiškiausiu",
+		"pasakiškiausiais",
+		"pasakiškiausiomis",
+		"pasakiškiausiame",
+		"pasakiškiausiuose",
+		"pasakiškiausioje",
+		"pasakiškiausiose"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -231,6 +318,236 @@
 					"instrumental": "pasakiškiáusiomis",
 					"locative": "pasakiškiáusiose",
 					"vocative": "pasakiškiáusios"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pasakiškas",
+					"genitive": "pasakiško",
+					"dative": "pasakiškam",
+					"accusative": "pasakišką",
+					"instrumental": "pasakišku",
+					"locative": "pasakiškame",
+					"vocative": "pasakiškas"
+				},
+				"masculine.plural": {
+					"nominative": "pasakiški",
+					"genitive": "pasakiškų",
+					"dative": "pasakiškiems",
+					"accusative": "pasakiškus",
+					"instrumental": "pasakiškais",
+					"locative": "pasakiškuose",
+					"vocative": "pasakiški"
+				},
+				"feminine.singular": {
+					"nominative": "pasakiška",
+					"genitive": "pasakiškos",
+					"dative": "pasakiškai",
+					"accusative": "pasakišką",
+					"instrumental": "pasakiška",
+					"locative": "pasakiškoje",
+					"vocative": "pasakiška"
+				},
+				"feminine.plural": {
+					"nominative": "pasakiškos",
+					"genitive": "pasakiškų",
+					"dative": "pasakiškoms",
+					"accusative": "pasakiškas",
+					"instrumental": "pasakiškomis",
+					"locative": "pasakiškose",
+					"vocative": "pasakiškos"
+				}
+			}
+		},
+		{
+			"title": "pronominal",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pasakiškasis",
+					"genitive": "pasakiškojo",
+					"dative": "pasakiškajam",
+					"accusative": "pasakiškąjį",
+					"instrumental": "pasakiškuoju",
+					"locative": "pasakiškajame",
+					"vocative": "pasakiškasis"
+				},
+				"masculine.plural": {
+					"nominative": "pasakiškieji",
+					"genitive": "pasakiškųjų",
+					"dative": "pasakiškiesiems",
+					"accusative": "pasakiškuosius",
+					"instrumental": "pasakiškaisiais",
+					"locative": "pasakiškuosiuose",
+					"vocative": "pasakiškieji"
+				},
+				"feminine.singular": {
+					"nominative": "pasakiškoji",
+					"genitive": "pasakiškosios",
+					"dative": "pasakiškajai",
+					"accusative": "pasakiškąją",
+					"instrumental": "pasakiškąja",
+					"locative": "pasakiškojoje",
+					"vocative": "pasakiškoji"
+				},
+				"feminine.plural": {
+					"nominative": "pasakiškosios",
+					"genitive": "pasakiškųjų",
+					"dative": "pasakiškosioms",
+					"accusative": "pasakiškąsias",
+					"instrumental": "pasakiškosiomis",
+					"locative": "pasakiškosiose",
+					"vocative": "pasakiškosios"
+				}
+			}
+		},
+		{
+			"title": "comparative",
+			"titleText": "pasakiškesnis",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pasakiškesnis",
+					"genitive": "pasakiškesnio",
+					"dative": "pasakiškesniam",
+					"accusative": "pasakiškesnį",
+					"instrumental": "pasakiškesniu",
+					"locative": "pasakiškesniame",
+					"vocative": "pasakiškesnis"
+				},
+				"masculine.plural": {
+					"nominative": "pasakiškesni",
+					"genitive": "pasakiškesnių",
+					"dative": "pasakiškesniems",
+					"accusative": "pasakiškesnius",
+					"instrumental": "pasakiškesniais",
+					"locative": "pasakiškesniuose",
+					"vocative": "pasakiškesni"
+				},
+				"feminine.singular": {
+					"nominative": "pasakiškesnė",
+					"genitive": "pasakiškesnės",
+					"dative": "pasakiškesnei",
+					"accusative": "pasakiškesnę",
+					"instrumental": "pasakiškesne",
+					"locative": "pasakiškesnėje",
+					"vocative": "pasakiškesnė"
+				},
+				"feminine.plural": {
+					"nominative": "pasakiškesnės",
+					"genitive": "pasakiškesnių",
+					"dative": "pasakiškesnėms",
+					"accusative": "pasakiškesnes",
+					"instrumental": "pasakiškesnėmis",
+					"locative": "pasakiškesnėse",
+					"vocative": "pasakiškesnės"
+				}
+			}
+		},
+		{
+			"title": "superlative",
+			"titleText": "pasakiškiausias",
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "pasakiškiausias",
+					"genitive": "pasakiškiausio",
+					"dative": "pasakiškiausiam",
+					"accusative": "pasakiškiausią",
+					"instrumental": "pasakiškiausiu",
+					"locative": "pasakiškiausiame",
+					"vocative": "pasakiškiausias"
+				},
+				"masculine.plural": {
+					"nominative": "pasakiškiausi",
+					"genitive": "pasakiškiausių",
+					"dative": "pasakiškiausiems",
+					"accusative": "pasakiškiausius",
+					"instrumental": "pasakiškiausiais",
+					"locative": "pasakiškiausiuose",
+					"vocative": "pasakiškiausi"
+				},
+				"feminine.singular": {
+					"nominative": "pasakiškiausia",
+					"genitive": "pasakiškiausios",
+					"dative": "pasakiškiausiai",
+					"accusative": "pasakiškiausią",
+					"instrumental": "pasakiškiausia",
+					"locative": "pasakiškiausioje",
+					"vocative": "pasakiškiausia"
+				},
+				"feminine.plural": {
+					"nominative": "pasakiškiausios",
+					"genitive": "pasakiškiausių",
+					"dative": "pasakiškiausioms",
+					"accusative": "pasakiškiausias",
+					"instrumental": "pasakiškiausiomis",
+					"locative": "pasakiškiausiose",
+					"vocative": "pasakiškiausios"
 				}
 			}
 		}

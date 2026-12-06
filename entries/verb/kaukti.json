@@ -4,6 +4,54 @@
 	"pos": "verb",
 	"baseForm": "kaũkti",
 	"plain": "kaukti",
+	"stressedForms": [
+		"kaũkti"
+	],
+	"plainForms": [
+		"kaukti",
+		"kaukiu",
+		"kaukiau",
+		"kaukdavau",
+		"kauksiu",
+		"kaukčiau",
+		"kauki",
+		"kaukei",
+		"kaukdavai",
+		"kauksi",
+		"kauktum",
+		"kauktumei",
+		"kaukia",
+		"kaukė",
+		"kaukdavo",
+		"kauks",
+		"kauktų",
+		"kaukiame",
+		"kaukiam",
+		"kaukėme",
+		"kaukėm",
+		"kaukdavome",
+		"kaukdavom",
+		"kauksime",
+		"kauksim",
+		"kauktumėme",
+		"kauktumėm",
+		"kauktume",
+		"kaukiate",
+		"kaukiat",
+		"kaukėte",
+		"kaukėt",
+		"kaukdavote",
+		"kaukdavot",
+		"kauksite",
+		"kauksit",
+		"kauktumėte",
+		"kauktumėt",
+		"kauk",
+		"kaukime",
+		"kaukim",
+		"kaukite",
+		"kaukit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +131,88 @@
 					"secondSingular": "kaũk, kaũki",
 					"secondPlural": "kaũkite, kaũkit",
 					"firstPlural": "kaũkime, kaũkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "kaukiu",
+					"secondSingular": "kauki",
+					"thirdSingular": "kaukia",
+					"firstPlural": "kaukiame, kaukiam",
+					"secondPlural": "kaukiate, kaukiat",
+					"thirdPlural": "kaukia"
+				},
+				"past": {
+					"firstSingular": "kaukiau",
+					"secondSingular": "kaukei",
+					"thirdSingular": "kaukė",
+					"firstPlural": "kaukėme, kaukėm",
+					"secondPlural": "kaukėte, kaukėt",
+					"thirdPlural": "kaukė"
+				},
+				"pastFrequent": {
+					"firstSingular": "kaukdavau",
+					"secondSingular": "kaukdavai",
+					"thirdSingular": "kaukdavo",
+					"firstPlural": "kaukdavome, kaukdavom",
+					"secondPlural": "kaukdavote, kaukdavot",
+					"thirdPlural": "kaukdavo"
+				},
+				"future": {
+					"firstSingular": "kauksiu",
+					"secondSingular": "kauksi",
+					"thirdSingular": "kauks",
+					"firstPlural": "kauksime, kauksim",
+					"secondPlural": "kauksite, kauksit",
+					"thirdPlural": "kauks"
+				},
+				"conditional": {
+					"firstSingular": "kaukčiau",
+					"secondSingular": "kauktum, kauktumei",
+					"thirdSingular": "kauktų",
+					"firstPlural": "kauktumėme, kauktumėm, kauktume",
+					"secondPlural": "kauktumėte, kauktumėt",
+					"thirdPlural": "kauktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "kauk, kauki",
+					"secondPlural": "kaukite, kaukit",
+					"firstPlural": "kaukime, kaukim"
 				}
 			}
 		}

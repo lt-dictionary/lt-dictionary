@@ -4,6 +4,22 @@
 	"pos": "noun",
 	"baseForm": "pérgalė",
 	"plain": "pergalė",
+	"stressedForms": [
+		"pérgalė"
+	],
+	"plainForms": [
+		"pergalė",
+		"pergalės",
+		"pergalių",
+		"pergalei",
+		"pergalėms",
+		"pergalę",
+		"pergales",
+		"pergale",
+		"pergalėmis",
+		"pergalėje",
+		"pergalėse"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +60,45 @@
 					"instrumental": "pérgalėmis",
 					"locative": "pérgalėse",
 					"vocative": "pérgalės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "pergalė",
+					"genitive": "pergalės",
+					"dative": "pergalei",
+					"accusative": "pergalę",
+					"instrumental": "pergale",
+					"locative": "pergalėje",
+					"vocative": "pergale"
+				},
+				"plural": {
+					"nominative": "pergalės",
+					"genitive": "pergalių",
+					"dative": "pergalėms",
+					"accusative": "pergales",
+					"instrumental": "pergalėmis",
+					"locative": "pergalėse",
+					"vocative": "pergalės"
 				}
 			}
 		}

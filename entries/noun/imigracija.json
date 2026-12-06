@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "imigrãcija",
 	"plain": "imigracija",
+	"stressedForms": [
+		"imigrãcija"
+	],
+	"plainForms": [
+		"imigracija",
+		"imigracijos",
+		"imigracijų",
+		"imigracijai",
+		"imigracijoms",
+		"imigraciją",
+		"imigracijas",
+		"imigracijomis",
+		"imigracijoje",
+		"imigracijose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "imigrãcijomis",
 					"locative": "imigrãcijose",
 					"vocative": "imigrãcijos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "imigracija",
+					"genitive": "imigracijos",
+					"dative": "imigracijai",
+					"accusative": "imigraciją",
+					"instrumental": "imigracija",
+					"locative": "imigracijoje",
+					"vocative": "imigracija"
+				},
+				"plural": {
+					"nominative": "imigracijos",
+					"genitive": "imigracijų",
+					"dative": "imigracijoms",
+					"accusative": "imigracijas",
+					"instrumental": "imigracijomis",
+					"locative": "imigracijose",
+					"vocative": "imigracijos"
 				}
 			}
 		}

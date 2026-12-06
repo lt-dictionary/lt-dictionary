@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "žir̃gas",
 	"plain": "žirgas",
+	"stressedForms": [
+		"žir̃gas"
+	],
+	"plainForms": [
+		"žirgas",
+		"žirgai",
+		"žirgo",
+		"žirgų",
+		"žirgui",
+		"žirgams",
+		"žirgą",
+		"žirgus",
+		"žirgu",
+		"žirgais",
+		"žirge",
+		"žirguose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "žir̃gais",
 					"locative": "žir̃guose",
 					"vocative": "žir̃gai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "žirgas",
+					"genitive": "žirgo",
+					"dative": "žirgui",
+					"accusative": "žirgą",
+					"instrumental": "žirgu",
+					"locative": "žirge",
+					"vocative": "žirge"
+				},
+				"plural": {
+					"nominative": "žirgai",
+					"genitive": "žirgų",
+					"dative": "žirgams",
+					"accusative": "žirgus",
+					"instrumental": "žirgais",
+					"locative": "žirguose",
+					"vocative": "žirgai"
 				}
 			}
 		}

@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "žùlti",
 	"plain": "žulti",
+	"stressedForms": [
+		"žùlti"
+	],
+	"plainForms": [
+		"žulti",
+		"žūlu",
+		"žulau",
+		"žuldavau",
+		"žulsiu",
+		"žulčiau",
+		"žūli",
+		"žulai",
+		"žuldavai",
+		"žulsi",
+		"žultum",
+		"žultumei",
+		"žūla",
+		"žulo",
+		"žuldavo",
+		"žuls",
+		"žultų",
+		"žūlame",
+		"žūlam",
+		"žulome",
+		"žulom",
+		"žuldavome",
+		"žuldavom",
+		"žulsime",
+		"žulsim",
+		"žultumėme",
+		"žultumėm",
+		"žultume",
+		"žūlate",
+		"žūlat",
+		"žulote",
+		"žulot",
+		"žuldavote",
+		"žuldavot",
+		"žulsite",
+		"žulsit",
+		"žultumėte",
+		"žultumėt",
+		"žulk",
+		"žulki",
+		"žulkime",
+		"žulkim",
+		"žulkite",
+		"žulkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "žùlk, žùlki",
 					"secondPlural": "žùlkite, žùlkit",
 					"firstPlural": "žùlkime, žùlkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "žūlu",
+					"secondSingular": "žūli",
+					"thirdSingular": "žūla",
+					"firstPlural": "žūlame, žūlam",
+					"secondPlural": "žūlate, žūlat",
+					"thirdPlural": "žūla"
+				},
+				"past": {
+					"firstSingular": "žulau",
+					"secondSingular": "žulai",
+					"thirdSingular": "žulo",
+					"firstPlural": "žulome, žulom",
+					"secondPlural": "žulote, žulot",
+					"thirdPlural": "žulo"
+				},
+				"pastFrequent": {
+					"firstSingular": "žuldavau",
+					"secondSingular": "žuldavai",
+					"thirdSingular": "žuldavo",
+					"firstPlural": "žuldavome, žuldavom",
+					"secondPlural": "žuldavote, žuldavot",
+					"thirdPlural": "žuldavo"
+				},
+				"future": {
+					"firstSingular": "žulsiu",
+					"secondSingular": "žulsi",
+					"thirdSingular": "žuls",
+					"firstPlural": "žulsime, žulsim",
+					"secondPlural": "žulsite, žulsit",
+					"thirdPlural": "žuls"
+				},
+				"conditional": {
+					"firstSingular": "žulčiau",
+					"secondSingular": "žultum, žultumei",
+					"thirdSingular": "žultų",
+					"firstPlural": "žultumėme, žultumėm, žultume",
+					"secondPlural": "žultumėte, žultumėt",
+					"thirdPlural": "žultų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "žulk, žulki",
+					"secondPlural": "žulkite, žulkit",
+					"firstPlural": "žulkime, žulkim"
 				}
 			}
 		}

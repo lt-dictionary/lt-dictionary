@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "manýti",
 	"plain": "manyti",
+	"stressedForms": [
+		"manýti"
+	],
+	"plainForms": [
+		"manyti",
+		"manau",
+		"maniau",
+		"manydavau",
+		"manysiu",
+		"manyčiau",
+		"manai",
+		"manei",
+		"manydavai",
+		"manysi",
+		"manytum",
+		"manytumei",
+		"mano",
+		"manė",
+		"manydavo",
+		"manys",
+		"manytų",
+		"manome",
+		"manom",
+		"manėme",
+		"manėm",
+		"manydavome",
+		"manydavom",
+		"manysime",
+		"manysim",
+		"manytumėme",
+		"manytumėm",
+		"manytume",
+		"manote",
+		"manot",
+		"manėte",
+		"manėt",
+		"manydavote",
+		"manydavot",
+		"manysite",
+		"manysit",
+		"manytumėte",
+		"manytumėt",
+		"manyk",
+		"manyki",
+		"manykime",
+		"manykim",
+		"manykite",
+		"manykit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "manýk, manýki",
 					"secondPlural": "manýkite, manýkit",
 					"firstPlural": "manýkime, manýkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "manau",
+					"secondSingular": "manai",
+					"thirdSingular": "mano",
+					"firstPlural": "manome, manom",
+					"secondPlural": "manote, manot",
+					"thirdPlural": "mano"
+				},
+				"past": {
+					"firstSingular": "maniau",
+					"secondSingular": "manei",
+					"thirdSingular": "manė",
+					"firstPlural": "manėme, manėm",
+					"secondPlural": "manėte, manėt",
+					"thirdPlural": "manė"
+				},
+				"pastFrequent": {
+					"firstSingular": "manydavau",
+					"secondSingular": "manydavai",
+					"thirdSingular": "manydavo",
+					"firstPlural": "manydavome, manydavom",
+					"secondPlural": "manydavote, manydavot",
+					"thirdPlural": "manydavo"
+				},
+				"future": {
+					"firstSingular": "manysiu",
+					"secondSingular": "manysi",
+					"thirdSingular": "manys",
+					"firstPlural": "manysime, manysim",
+					"secondPlural": "manysite, manysit",
+					"thirdPlural": "manys"
+				},
+				"conditional": {
+					"firstSingular": "manyčiau",
+					"secondSingular": "manytum, manytumei",
+					"thirdSingular": "manytų",
+					"firstPlural": "manytumėme, manytumėm, manytume",
+					"secondPlural": "manytumėte, manytumėt",
+					"thirdPlural": "manytų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "manyk, manyki",
+					"secondPlural": "manykite, manykit",
+					"firstPlural": "manykime, manykim"
 				}
 			}
 		}

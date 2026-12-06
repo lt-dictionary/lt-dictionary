@@ -4,6 +4,55 @@
 	"pos": "verb",
 	"baseForm": "atlìpti",
 	"plain": "atlipti",
+	"stressedForms": [
+		"atlìpti"
+	],
+	"plainForms": [
+		"atlipti",
+		"atlimpu",
+		"atlipau",
+		"atlipdavau",
+		"atlipsiu",
+		"atlipčiau",
+		"atlimpi",
+		"atlipai",
+		"atlipdavai",
+		"atlipsi",
+		"atliptum",
+		"atliptumei",
+		"atlimpa",
+		"atlipo",
+		"atlipdavo",
+		"atlips",
+		"atliptų",
+		"atlimpame",
+		"atlimpam",
+		"atlipome",
+		"atlipom",
+		"atlipdavome",
+		"atlipdavom",
+		"atlipsime",
+		"atlipsim",
+		"atliptumėme",
+		"atliptumėm",
+		"atliptume",
+		"atlimpate",
+		"atlimpat",
+		"atlipote",
+		"atlipot",
+		"atlipdavote",
+		"atlipdavot",
+		"atlipsite",
+		"atlipsit",
+		"atliptumėte",
+		"atliptumėt",
+		"atlipk",
+		"atlipki",
+		"atlipkime",
+		"atlipkim",
+		"atlipkite",
+		"atlipkit"
+	],
 	"facts": [],
 	"tables": [
 		{
@@ -83,6 +132,88 @@
 					"secondSingular": "atlìpk, atlìpki",
 					"secondPlural": "atlìpkite, atlìpkit",
 					"firstPlural": "atlìpkime, atlìpkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "atlimpu",
+					"secondSingular": "atlimpi",
+					"thirdSingular": "atlimpa",
+					"firstPlural": "atlimpame, atlimpam",
+					"secondPlural": "atlimpate, atlimpat",
+					"thirdPlural": "atlimpa"
+				},
+				"past": {
+					"firstSingular": "atlipau",
+					"secondSingular": "atlipai",
+					"thirdSingular": "atlipo",
+					"firstPlural": "atlipome, atlipom",
+					"secondPlural": "atlipote, atlipot",
+					"thirdPlural": "atlipo"
+				},
+				"pastFrequent": {
+					"firstSingular": "atlipdavau",
+					"secondSingular": "atlipdavai",
+					"thirdSingular": "atlipdavo",
+					"firstPlural": "atlipdavome, atlipdavom",
+					"secondPlural": "atlipdavote, atlipdavot",
+					"thirdPlural": "atlipdavo"
+				},
+				"future": {
+					"firstSingular": "atlipsiu",
+					"secondSingular": "atlipsi",
+					"thirdSingular": "atlips",
+					"firstPlural": "atlipsime, atlipsim",
+					"secondPlural": "atlipsite, atlipsit",
+					"thirdPlural": "atlips"
+				},
+				"conditional": {
+					"firstSingular": "atlipčiau",
+					"secondSingular": "atliptum, atliptumei",
+					"thirdSingular": "atliptų",
+					"firstPlural": "atliptumėme, atliptumėm, atliptume",
+					"secondPlural": "atliptumėte, atliptumėt",
+					"thirdPlural": "atliptų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "atlipk, atlipki",
+					"secondPlural": "atlipkite, atlipkit",
+					"firstPlural": "atlipkime, atlipkim"
 				}
 			}
 		}

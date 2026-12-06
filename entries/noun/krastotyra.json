@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "kraštotyrà",
 	"plain": "kraštotyra",
+	"stressedForms": [
+		"kraštotyrà"
+	],
+	"plainForms": [
+		"kraštotyra",
+		"kraštotyros",
+		"kraštotyrų",
+		"kraštotyrai",
+		"kraštotyroms",
+		"kraštotyrą",
+		"kraštotyras",
+		"kraštotyromis",
+		"kraštotyroje",
+		"kraštotyrose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "kraštotỹromis",
 					"locative": "kraštotỹrose",
 					"vocative": "kraštotỹros"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "kraštotyra",
+					"genitive": "kraštotyros",
+					"dative": "kraštotyrai",
+					"accusative": "kraštotyrą",
+					"instrumental": "kraštotyra",
+					"locative": "kraštotyroje",
+					"vocative": "kraštotyra"
+				},
+				"plural": {
+					"nominative": "kraštotyros",
+					"genitive": "kraštotyrų",
+					"dative": "kraštotyroms",
+					"accusative": "kraštotyras",
+					"instrumental": "kraštotyromis",
+					"locative": "kraštotyrose",
+					"vocative": "kraštotyros"
 				}
 			}
 		}

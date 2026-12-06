@@ -4,6 +4,21 @@
 	"pos": "noun",
 	"baseForm": "gaujà",
 	"plain": "gauja",
+	"stressedForms": [
+		"gaujà"
+	],
+	"plainForms": [
+		"gauja",
+		"gaujos",
+		"gaujų",
+		"gaujai",
+		"gaujoms",
+		"gaują",
+		"gaujas",
+		"gaujomis",
+		"gaujoje",
+		"gaujose"
+	],
 	"facts": [
 		{
 			"key": "feminine"
@@ -44,6 +59,45 @@
 					"instrumental": "gaujomìs",
 					"locative": "gaujosè",
 					"vocative": "gaũjos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "gauja",
+					"genitive": "gaujos",
+					"dative": "gaujai",
+					"accusative": "gaują",
+					"instrumental": "gauja",
+					"locative": "gaujoje",
+					"vocative": "gauja"
+				},
+				"plural": {
+					"nominative": "gaujos",
+					"genitive": "gaujų",
+					"dative": "gaujoms",
+					"accusative": "gaujas",
+					"instrumental": "gaujomis",
+					"locative": "gaujose",
+					"vocative": "gaujos"
 				}
 			}
 		}

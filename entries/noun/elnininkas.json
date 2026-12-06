@@ -4,6 +4,23 @@
 	"pos": "noun",
 	"baseForm": "élnininkas",
 	"plain": "elnininkas",
+	"stressedForms": [
+		"élnininkas"
+	],
+	"plainForms": [
+		"elnininkas",
+		"elnininkai",
+		"elnininko",
+		"elnininkų",
+		"elnininkui",
+		"elnininkams",
+		"elnininką",
+		"elnininkus",
+		"elnininku",
+		"elnininkais",
+		"elnininke",
+		"elnininkuose"
+	],
 	"facts": [
 		{
 			"key": "masculine"
@@ -44,6 +61,45 @@
 					"instrumental": "élnininkais",
 					"locative": "élnininkuose",
 					"vocative": "élnininkai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "elnininkas",
+					"genitive": "elnininko",
+					"dative": "elnininkui",
+					"accusative": "elnininką",
+					"instrumental": "elnininku",
+					"locative": "elnininke",
+					"vocative": "elnininke"
+				},
+				"plural": {
+					"nominative": "elnininkai",
+					"genitive": "elnininkų",
+					"dative": "elnininkams",
+					"accusative": "elnininkus",
+					"instrumental": "elnininkais",
+					"locative": "elnininkuose",
+					"vocative": "elnininkai"
 				}
 			}
 		}
