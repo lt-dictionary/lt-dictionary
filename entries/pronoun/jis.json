@@ -1,0 +1,168 @@
+{
+	"key": "pronoun/jis",
+	"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+	"pos": "pronoun",
+	"baseForm": "jìs",
+	"plain": "jis",
+	"stressedForms": [
+		"jìs"
+	],
+	"plainForms": [
+		"jis",
+		"jie",
+		"ji",
+		"jos",
+		"jo",
+		"jų",
+		"jam",
+		"jiems",
+		"jai",
+		"joms",
+		"jį",
+		"juos",
+		"ją",
+		"jas",
+		"juo",
+		"jais",
+		"ja",
+		"jomis",
+		"jame",
+		"juose",
+		"joje",
+		"jose"
+	],
+	"facts": [
+		{
+			"key": "personal"
+		}
+	],
+	"tables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "jìs",
+					"genitive": "jõ",
+					"dative": "jám",
+					"accusative": "jį̃",
+					"instrumental": "juõ",
+					"locative": "jamè"
+				},
+				"masculine.plural": {
+					"nominative": "jiẽ",
+					"genitive": "jų̃",
+					"dative": "jíems",
+					"accusative": "juõs",
+					"instrumental": "jaĩs",
+					"locative": "juosè"
+				},
+				"feminine.singular": {
+					"nominative": "jì",
+					"genitive": "jõs",
+					"dative": "jái",
+					"accusative": "ją̃",
+					"instrumental": "jà",
+					"locative": "jojè"
+				},
+				"feminine.plural": {
+					"nominative": "jõs",
+					"genitive": "jų̃",
+					"dative": "jóms",
+					"accusative": "jàs",
+					"instrumental": "jomìs",
+					"locative": "josè"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative"
+			],
+			"columns": [
+				"masculine.singular",
+				"masculine.plural",
+				"feminine.singular",
+				"feminine.plural"
+			],
+			"cells": {
+				"masculine.singular": {
+					"nominative": "jis",
+					"genitive": "jo",
+					"dative": "jam",
+					"accusative": "jį",
+					"instrumental": "juo",
+					"locative": "jame"
+				},
+				"masculine.plural": {
+					"nominative": "jie",
+					"genitive": "jų",
+					"dative": "jiems",
+					"accusative": "juos",
+					"instrumental": "jais",
+					"locative": "juose"
+				},
+				"feminine.singular": {
+					"nominative": "ji",
+					"genitive": "jos",
+					"dative": "jai",
+					"accusative": "ją",
+					"instrumental": "ja",
+					"locative": "joje"
+				},
+				"feminine.plural": {
+					"nominative": "jos",
+					"genitive": "jų",
+					"dative": "joms",
+					"accusative": "jas",
+					"instrumental": "jomis",
+					"locative": "jose"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": [
+		{
+			"id": "pronouns",
+			"scheme": "topic",
+			"position": 3
+		}
+	],
+	"translations": {
+		"en": [
+			"he",
+			"she",
+			"it"
+		],
+		"ru": [
+			"он",
+			"она",
+			"оно"
+		]
+	}
+}
