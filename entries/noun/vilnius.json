@@ -1,0 +1,149 @@
+{
+	"key": "noun/vilnius",
+	"id": "01a24cc2-b7b0-7207-91ab-83ae411fd153",
+	"pos": "noun",
+	"baseForm": "Vìlnius",
+	"plain": "Vilnius",
+	"stressedForms": [
+		"Vìlnius"
+	],
+	"plainForms": [
+		"Vilnius",
+		"Vilniai",
+		"Vilniaus",
+		"Vilnių",
+		"Vilniui",
+		"Vilniams",
+		"Vilniumi",
+		"Vilniais",
+		"Vilniuje",
+		"Vilniuose",
+		"Vilniau"
+	],
+	"facts": [
+		{
+			"key": "masculine"
+		}
+	],
+	"tables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Vìlnius",
+					"genitive": "Vìlniaus",
+					"dative": "Vìlniui",
+					"accusative": "Vìlnių",
+					"instrumental": "Vìlniumi",
+					"locative": "Vìlniuje",
+					"vocative": "Vìlniau"
+				},
+				"plural": {
+					"nominative": "Vìlniai",
+					"genitive": "Vìlnių",
+					"dative": "Vìlniams",
+					"accusative": "Vìlnius",
+					"instrumental": "Vìlniais",
+					"locative": "Vìlniuose",
+					"vocative": "Vìlniai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Vilnius",
+					"genitive": "Vilniaus",
+					"dative": "Vilniui",
+					"accusative": "Vilnių",
+					"instrumental": "Vilniumi",
+					"locative": "Vilniuje",
+					"vocative": "Vilniau"
+				},
+				"plural": {
+					"nominative": "Vilniai",
+					"genitive": "Vilnių",
+					"dative": "Vilniams",
+					"accusative": "Vilnius",
+					"instrumental": "Vilniais",
+					"locative": "Vilniuose",
+					"vocative": "Vilniai"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": [
+		{
+			"id": "cities",
+			"scheme": "topic",
+			"position": 1
+		}
+	],
+	"translations": {
+		"en": [
+			"Vilnius"
+		],
+		"ru": [
+			"Вильнюс"
+		]
+	},
+	"usedIn": [
+		{
+			"verb": {
+				"text": "eĩti",
+				"entry": "verb/eiti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Vìlnių"
+		},
+		{
+			"verb": {
+				"text": "važiúoti",
+				"entry": "verb/vaziuoti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Vìlnių"
+		}
+	]
+}

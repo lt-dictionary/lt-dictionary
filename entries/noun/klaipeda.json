@@ -1,0 +1,148 @@
+{
+	"key": "noun/klaipeda",
+	"id": "01a24cc2-b7b6-752b-834f-50d799ec2889",
+	"pos": "noun",
+	"baseForm": "Klaĩpėda",
+	"plain": "Klaipėda",
+	"stressedForms": [
+		"Klaĩpėda"
+	],
+	"plainForms": [
+		"Klaipėda",
+		"Klaipėdos",
+		"Klaipėdų",
+		"Klaipėdai",
+		"Klaipėdoms",
+		"Klaipėdą",
+		"Klaipėdas",
+		"Klaipėdomis",
+		"Klaipėdoje",
+		"Klaipėdose"
+	],
+	"facts": [
+		{
+			"key": "feminine"
+		}
+	],
+	"tables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Klaĩpėda",
+					"genitive": "Klaĩpėdos",
+					"dative": "Klaĩpėdai",
+					"accusative": "Klaĩpėdą",
+					"instrumental": "Klaĩpėda",
+					"locative": "Klaĩpėdoje",
+					"vocative": "Klaĩpėda"
+				},
+				"plural": {
+					"nominative": "Klaĩpėdos",
+					"genitive": "Klaĩpėdų",
+					"dative": "Klaĩpėdoms",
+					"accusative": "Klaĩpėdas",
+					"instrumental": "Klaĩpėdomis",
+					"locative": "Klaĩpėdose",
+					"vocative": "Klaĩpėdos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Klaipėda",
+					"genitive": "Klaipėdos",
+					"dative": "Klaipėdai",
+					"accusative": "Klaipėdą",
+					"instrumental": "Klaipėda",
+					"locative": "Klaipėdoje",
+					"vocative": "Klaipėda"
+				},
+				"plural": {
+					"nominative": "Klaipėdos",
+					"genitive": "Klaipėdų",
+					"dative": "Klaipėdoms",
+					"accusative": "Klaipėdas",
+					"instrumental": "Klaipėdomis",
+					"locative": "Klaipėdose",
+					"vocative": "Klaipėdos"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": [
+		{
+			"id": "cities",
+			"scheme": "topic",
+			"position": 3
+		}
+	],
+	"translations": {
+		"en": [
+			"Klaipėda"
+		],
+		"ru": [
+			"Клайпеда"
+		]
+	},
+	"usedIn": [
+		{
+			"verb": {
+				"text": "eĩti",
+				"entry": "verb/eiti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Klaĩpėdą"
+		},
+		{
+			"verb": {
+				"text": "važiúoti",
+				"entry": "verb/vaziuoti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Klaĩpėdą"
+		}
+	]
+}

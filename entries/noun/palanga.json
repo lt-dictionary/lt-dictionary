@@ -1,0 +1,148 @@
+{
+	"key": "noun/palanga",
+	"id": "01a24cc2-b7b8-7144-a021-1ab19e7fde68",
+	"pos": "noun",
+	"baseForm": "Palangà",
+	"plain": "Palanga",
+	"stressedForms": [
+		"Palangà"
+	],
+	"plainForms": [
+		"Palanga",
+		"Palangos",
+		"Palangų",
+		"Palangai",
+		"Palangoms",
+		"Palangą",
+		"Palangas",
+		"Palangomis",
+		"Palangoje",
+		"Palangose"
+	],
+	"facts": [
+		{
+			"key": "feminine"
+		}
+	],
+	"tables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Palangà",
+					"genitive": "Palañgos",
+					"dative": "Palañgai",
+					"accusative": "Palañgą",
+					"instrumental": "Palangà",
+					"locative": "Palañgoje",
+					"vocative": "Palañga"
+				},
+				"plural": {
+					"nominative": "Palañgos",
+					"genitive": "Palañgų",
+					"dative": "Palañgoms",
+					"accusative": "Palangàs",
+					"instrumental": "Palañgomis",
+					"locative": "Palañgose",
+					"vocative": "Palañgos"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Palanga",
+					"genitive": "Palangos",
+					"dative": "Palangai",
+					"accusative": "Palangą",
+					"instrumental": "Palanga",
+					"locative": "Palangoje",
+					"vocative": "Palanga"
+				},
+				"plural": {
+					"nominative": "Palangos",
+					"genitive": "Palangų",
+					"dative": "Palangoms",
+					"accusative": "Palangas",
+					"instrumental": "Palangomis",
+					"locative": "Palangose",
+					"vocative": "Palangos"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": [
+		{
+			"id": "cities",
+			"scheme": "topic",
+			"position": 4
+		}
+	],
+	"translations": {
+		"en": [
+			"Palanga"
+		],
+		"ru": [
+			"Паланга"
+		]
+	},
+	"usedIn": [
+		{
+			"verb": {
+				"text": "eĩti",
+				"entry": "verb/eiti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Palañgą"
+		},
+		{
+			"verb": {
+				"text": "važiúoti",
+				"entry": "verb/vaziuoti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Palañgą"
+		}
+	]
+}

@@ -220,5 +220,81 @@
 	],
 	"participles": [],
 	"idioms": [],
-	"categories": []
+	"categories": [],
+	"frame": [
+		{
+			"role": "MEANS",
+			"case": "instrumental",
+			"number": "singular",
+			"fillers": [
+				{
+					"text": "automobiliù",
+					"entry": "noun/automobilis"
+				},
+				{
+					"text": "tráukiniu",
+					"entry": "noun/traukinys"
+				},
+				{
+					"text": "autobusù",
+					"entry": "noun/autobusas"
+				}
+			]
+		},
+		{
+			"role": "ROUTE",
+			"case": "instrumental",
+			"number": "singular",
+			"fillers": [
+				{
+					"text": "keliù",
+					"entry": "noun/kelias"
+				},
+				{
+					"text": "gatvè",
+					"entry": "noun/gatve"
+				}
+			]
+		},
+		{
+			"role": "ROUTE",
+			"case": "accusative",
+			"number": "singular",
+			"preposition": {
+				"text": "per"
+			},
+			"fillers": [
+				{
+					"text": "mìšką",
+					"entry": "noun/miskas"
+				}
+			]
+		},
+		{
+			"role": "DIR3",
+			"case": "accusative",
+			"number": "singular",
+			"preposition": {
+				"text": "į"
+			},
+			"fillers": [
+				{
+					"text": "Vìlnių",
+					"entry": "noun/vilnius"
+				},
+				{
+					"text": "Káuną",
+					"entry": "noun/kaunas"
+				},
+				{
+					"text": "Klaĩpėdą",
+					"entry": "noun/klaipeda"
+				},
+				{
+					"text": "Palañgą",
+					"entry": "noun/palanga"
+				}
+			]
+		}
+	]
 }

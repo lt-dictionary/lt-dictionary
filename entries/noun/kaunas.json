@@ -1,0 +1,150 @@
+{
+	"key": "noun/kaunas",
+	"id": "01a24cc2-b7b5-756c-8ac1-2326dd5cfe85",
+	"pos": "noun",
+	"baseForm": "Káunas",
+	"plain": "Kaunas",
+	"stressedForms": [
+		"Káunas"
+	],
+	"plainForms": [
+		"Kaunas",
+		"Kaunai",
+		"Kauno",
+		"Kaunų",
+		"Kaunui",
+		"Kaunams",
+		"Kauną",
+		"Kaunus",
+		"Kaunu",
+		"Kaunais",
+		"Kaune",
+		"Kaunuose"
+	],
+	"facts": [
+		{
+			"key": "masculine"
+		}
+	],
+	"tables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Káunas",
+					"genitive": "Káuno",
+					"dative": "Káunui",
+					"accusative": "Káuną",
+					"instrumental": "Káunu",
+					"locative": "Káune",
+					"vocative": "Káune"
+				},
+				"plural": {
+					"nominative": "Káunai",
+					"genitive": "Káunų",
+					"dative": "Káunams",
+					"accusative": "Káunus",
+					"instrumental": "Káunais",
+					"locative": "Káunuose",
+					"vocative": "Káunai"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "declension",
+			"titleText": null,
+			"rows": [
+				"nominative",
+				"genitive",
+				"dative",
+				"accusative",
+				"instrumental",
+				"locative",
+				"vocative"
+			],
+			"columns": [
+				"singular",
+				"plural"
+			],
+			"cells": {
+				"singular": {
+					"nominative": "Kaunas",
+					"genitive": "Kauno",
+					"dative": "Kaunui",
+					"accusative": "Kauną",
+					"instrumental": "Kaunu",
+					"locative": "Kaune",
+					"vocative": "Kaune"
+				},
+				"plural": {
+					"nominative": "Kaunai",
+					"genitive": "Kaunų",
+					"dative": "Kaunams",
+					"accusative": "Kaunus",
+					"instrumental": "Kaunais",
+					"locative": "Kaunuose",
+					"vocative": "Kaunai"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"categories": [
+		{
+			"id": "cities",
+			"scheme": "topic",
+			"position": 2
+		}
+	],
+	"translations": {
+		"en": [
+			"Kaunas"
+		],
+		"ru": [
+			"Каунас"
+		]
+	},
+	"usedIn": [
+		{
+			"verb": {
+				"text": "eĩti",
+				"entry": "verb/eiti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Káuną"
+		},
+		{
+			"verb": {
+				"text": "važiúoti",
+				"entry": "verb/vaziuoti"
+			},
+			"role": "DIR3",
+			"case": "accusative",
+			"preposition": {
+				"text": "į"
+			},
+			"text": "Káuną"
+		}
+	]
+}

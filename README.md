@@ -33,6 +33,8 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | `tables` | Paradigm tables. `cells` maps a column to a row to a form. A cell with several forms separates them by a comma, the main form first. |
 | `plainTables` | The same tables with every form without stress marks, letter case kept. |
 | `participles`, `idioms` | For a verb: the participles derived from it and the idioms it heads, with their keys. |
+| `frame` | For a verb with a frame: its slots in sentence order. Each slot gives its role (`PAT` object, `MEANS` means, `ROUTE` way or place passed, `DIR3` direction to), its case and number, the preposition of a slot after one, and the form each filler word takes there, with the filler's key when it has an entry. |
+| `usedIn` | The verb slots this entry fills: the verb with its key, the slot's role and case, the preposition, and this entry's form there. |
 | `translations` | Translations by language code (`en`, `ru`), each a list of texts. An entry without translations has no such field. |
 | `categories` | The categories of [lt-categories](https://github.com/lt-dictionary/lt-categories) the entry is a member of, with its position in each. |
 

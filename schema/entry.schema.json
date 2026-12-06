@@ -66,6 +66,38 @@
 				"additionalProperties": false
 			}
 		},
+		"frame": {
+			"type": "array",
+			"description": "For a verb with a frame: its slots in sentence order, each with its role, case and number, the preposition of a slot after one, and the form each filler takes there. A filler or preposition has an entry key when its entry is published.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"role": { "$ref": "#/$defs/role" },
+					"case": { "$ref": "#/$defs/governedCase" },
+					"number": { "enum": ["singular", "plural"] },
+					"preposition": { "$ref": "#/$defs/linked" },
+					"fillers": { "type": "array", "items": { "$ref": "#/$defs/linked" }, "minItems": 1 }
+				},
+				"required": ["role", "case", "number", "fillers"],
+				"additionalProperties": false
+			}
+		},
+		"usedIn": {
+			"type": "array",
+			"description": "The slots of verb frames this entry fills, ordered by the verb: the verb, the slot's role and case, the preposition of a slot after one, and this entry's form there.",
+			"items": {
+				"type": "object",
+				"properties": {
+					"verb": { "$ref": "#/$defs/linked" },
+					"role": { "$ref": "#/$defs/role" },
+					"case": { "$ref": "#/$defs/governedCase" },
+					"preposition": { "$ref": "#/$defs/linked" },
+					"text": { "type": "string", "minLength": 1 }
+				},
+				"required": ["verb", "role", "case", "text"],
+				"additionalProperties": false
+			}
+		},
 		"categories": {
 			"type": "array",
 			"description": "The categories of lt-categories the entry is a member of, by scheme id and then by the category's position.",
@@ -143,6 +175,14 @@
 		"additionalProperties": false
 		},
 		"entryKey": { "type": "string", "pattern": "^[a-z]+/[a-z0-9-]+$" },
+		"linked": {
+			"type": "object",
+			"properties": { "text": { "type": "string", "minLength": 1 }, "entry": { "$ref": "#/$defs/entryKey" } },
+			"required": ["text"],
+			"additionalProperties": false
+		},
+		"role": { "enum": ["PAT", "MEANS", "ROUTE", "DIR3"] },
+		"governedCase": { "enum": ["genitive", "dative", "accusative", "instrumental", "locative"] },
 		"translationLists": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
 		"translationTexts": { "type": "object", "additionalProperties": { "type": "string" } },
 		"example": {

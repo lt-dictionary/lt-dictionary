@@ -220,5 +220,62 @@
 	],
 	"participles": [],
 	"idioms": [],
-	"categories": []
+	"categories": [],
+	"frame": [
+		{
+			"role": "ROUTE",
+			"case": "instrumental",
+			"number": "singular",
+			"fillers": [
+				{
+					"text": "gatvè",
+					"entry": "noun/gatve"
+				},
+				{
+					"text": "keliù",
+					"entry": "noun/kelias"
+				}
+			]
+		},
+		{
+			"role": "ROUTE",
+			"case": "accusative",
+			"number": "singular",
+			"preposition": {
+				"text": "per"
+			},
+			"fillers": [
+				{
+					"text": "mìšką",
+					"entry": "noun/miskas"
+				}
+			]
+		},
+		{
+			"role": "DIR3",
+			"case": "accusative",
+			"number": "singular",
+			"preposition": {
+				"text": "į"
+			},
+			"fillers": [
+				{
+					"text": "Vìlnių",
+					"entry": "noun/vilnius"
+				},
+				{
+					"text": "Káuną",
+					"entry": "noun/kaunas"
+				},
+				{
+					"text": "Klaĩpėdą",
+					"entry": "noun/klaipeda"
+				},
+				{
+					"text": "Palañgą",
+					"entry": "noun/palanga"
+				}
+			]
+		}
+	]
 }
