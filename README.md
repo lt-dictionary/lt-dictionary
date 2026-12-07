@@ -56,6 +56,8 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 - `compose(parts, forms, choices, seed)` composes a sentence such as `Jìs vãkar važiãvo šiuõ automobiliù plačiù keliù į Palañgą.` as a list of tokens: subject, optional time word, verb, then the chosen slots, each noun with its determiner and adjective agreeing with it. What the choices leave open is drawn from the seed, so the same seed gives the same sentence everywhere.
 - `exercise(parts, forms, choices, seed, type)` makes an exercise of the sentence: `fill-verb` blanks the verb and gives its infinitive as a hint, `fill-group` blanks one noun group and gives it in the nominative. `check(exercise, answer)` accepts an answer typed without stress marks, but not one without Lithuanian letters.
 
+- `parseSessionId(id)` and `sessionExercise(session, verb, k)` give exercise `k` of a practice session named by an id such as `v1.1.3-7-10.xhul4y`: the same id gives the same exercises everywhere.
+
 `forms` is read from a sentence file: `cells(id)` returns `lemmas[id].cells`, and `lemma(id)` returns `lemmas[id]`.
 
 ## Licence
