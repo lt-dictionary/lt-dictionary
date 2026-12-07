@@ -15,7 +15,10 @@ The files are generated. Do not edit them here: changes are overwritten by the n
 
 ```
 entries/<part of speech>/<slug>.json
+sentences/verb/<slug>.json
+sentence/*.ts
 schema/entry.schema.json
+schema/sentences.schema.json
 ```
 
 Every entry file validates against [`schema/entry.schema.json`](schema/entry.schema.json). Its main fields:
@@ -37,6 +40,23 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | `usedIn` | The verb slots this entry fills: the verb with its key, the slot's role and case, the preposition, and this entry's form there. |
 | `translations` | Translations by language code (`en`, `ru`), each a list of texts. An entry without translations has no such field. |
 | `categories` | The categories of [lt-categories](https://github.com/lt-dictionary/lt-categories) the entry is a member of, with its position in each. |
+
+## Sentences
+
+`sentences/verb/<slug>.json` holds, for each verb with a frame, what the sentence engine under `sentence/` composes that verb's sentences from. It validates against [`schema/sentences.schema.json`](schema/sentences.schema.json).
+
+| Field | Meaning |
+|---|---|
+| `verb` | The verb's entry key. |
+| `parts` | The frame (its slots, each filler a word's id or a category), the determiners and adjectives each noun of the frame takes, the time words by the tense they give the verb (`dabar` present, `vakar` past, `rytoj` future), the subject pronouns with their person and number, and the ids of each category's members in order. |
+| `lemmas` | By id, every word the parts name: its base form without stress marks, a noun's gender, and its cells, each with every stressed form, the main form first. Of the verb, the infinitive and the present, past and future. Time words and prepositions are included, though they have no entry file. |
+
+`sentence/` is the source of the sentence engine, in TypeScript without dependencies:
+
+- `compose(parts, forms, choices, seed)` composes a sentence such as `Jìs vãkar važiãvo šiuõ automobiliù plačiù keliù į Palañgą.` as a list of tokens: subject, optional time word, verb, then the chosen slots, each noun with its determiner and adjective agreeing with it. What the choices leave open is drawn from the seed, so the same seed gives the same sentence everywhere.
+- `exercise(parts, forms, choices, seed, type)` makes an exercise of the sentence: `fill-verb` blanks the verb and gives its infinitive as a hint, `fill-group` blanks one noun group and gives it in the nominative. `check(exercise, answer)` accepts an answer typed without stress marks, but not one without Lithuanian letters.
+
+`forms` is read from a sentence file: `cells(id)` returns `lemmas[id].cells`, and `lemma(id)` returns `lemmas[id]`.
 
 ## Licence
 

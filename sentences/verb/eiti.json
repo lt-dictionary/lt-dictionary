@@ -1,0 +1,1369 @@
+{
+	"verb": "verb/eiti",
+	"parts": {
+		"frame": {
+			"verb": {
+				"id": "019a7586-fad5-71ee-af3e-9b1a440ecf82",
+				"label": "eiti"
+			},
+			"slots": [
+				{
+					"role": "ROUTE",
+					"case": "instrumental",
+					"fillers": [
+						{
+							"id": "019a7579-f8aa-7679-a475-76ddd05ac778",
+							"label": "gatvė"
+						},
+						{
+							"id": "019a7578-3cc9-7418-82bd-049466048f27",
+							"label": "kelias"
+						}
+					]
+				},
+				{
+					"role": "ROUTE",
+					"preposition": {
+						"id": "01a24cc2-b7ae-762a-a5d7-f12e1cb35ff5",
+						"label": "per"
+					},
+					"case": "accusative",
+					"fillers": [
+						{
+							"id": "01a1db16-77b5-75f9-b315-3da2c8774e70",
+							"label": "miškas"
+						}
+					]
+				},
+				{
+					"role": "DIR3",
+					"preposition": {
+						"id": "01a24cc2-b7ac-76db-8086-1581c4a85f99",
+						"label": "į"
+					},
+					"case": "accusative",
+					"fillers": [
+						{
+							"category": "cities"
+						}
+					]
+				}
+			]
+		},
+		"modifiers": {
+			"019a7578-3cc9-7418-82bd-049466048f27": [
+				{
+					"kind": "determiner",
+					"id": "01a24c77-b67b-7246-95ab-6addf4cfdba0",
+					"label": "šis"
+				},
+				{
+					"kind": "adjective",
+					"id": "019a7985-d71c-7931-b445-93f16e16cbc4",
+					"label": "platus"
+				}
+			]
+		},
+		"markers": {
+			"present": [
+				{
+					"id": "01a24d57-6012-7018-85c6-664e8278ea03",
+					"label": "dabar"
+				}
+			],
+			"past": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-69ed2b06d4aa",
+					"label": "vakar"
+				},
+				{
+					"id": "01a24d57-6014-76f9-891f-cbd46ed35033",
+					"label": "pernai"
+				}
+			],
+			"future": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-70fec1da302b",
+					"label": "rytoj"
+				}
+			]
+		},
+		"subjects": [
+			{
+				"id": "01a24c77-b677-7580-8677-283c5cee703c",
+				"label": "aš",
+				"cell": "declension.singular.nominative",
+				"person": "first",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-bcf48ec05c97",
+				"label": "tu",
+				"cell": "declension.singular.nominative",
+				"person": "second",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.feminine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-c2e90ff25b1f",
+				"label": "mes",
+				"cell": "declension.plural.nominative",
+				"person": "first",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-62b2be578c11",
+				"label": "jūs",
+				"cell": "declension.plural.nominative",
+				"person": "second",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.plural.nominative",
+				"person": "third",
+				"number": "plural"
+			}
+		],
+		"members": {
+			"cities": [
+				"01a24cc2-b7b0-7207-91ab-83ae411fd153",
+				"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85",
+				"01a24cc2-b7b6-752b-834f-50d799ec2889",
+				"01a24cc2-b7b8-7144-a021-1ab19e7fde68"
+			]
+		}
+	},
+	"lemmas": {
+		"019a7578-3cc9-7418-82bd-049466048f27": {
+			"plain": "kelias",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"keliùs"
+				],
+				"declension.plural.dative": [
+					"keliáms"
+				],
+				"declension.plural.genitive": [
+					"kelių̃"
+				],
+				"declension.plural.instrumental": [
+					"keliaĩs"
+				],
+				"declension.plural.locative": [
+					"keliuosè"
+				],
+				"declension.plural.nominative": [
+					"keliaĩ"
+				],
+				"declension.plural.vocative": [
+					"keliaĩ"
+				],
+				"declension.singular.accusative": [
+					"kẽlią"
+				],
+				"declension.singular.dative": [
+					"kẽliui"
+				],
+				"declension.singular.genitive": [
+					"kẽlio"
+				],
+				"declension.singular.instrumental": [
+					"keliù"
+				],
+				"declension.singular.locative": [
+					"kelyjè"
+				],
+				"declension.singular.nominative": [
+					"kẽlias"
+				],
+				"declension.singular.vocative": [
+					"kelỹ"
+				]
+			}
+		},
+		"019a7579-f8aa-7679-a475-76ddd05ac778": {
+			"plain": "gatvė",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"gatvès"
+				],
+				"declension.plural.dative": [
+					"gãtvėms"
+				],
+				"declension.plural.genitive": [
+					"gãtvių"
+				],
+				"declension.plural.instrumental": [
+					"gãtvėmis"
+				],
+				"declension.plural.locative": [
+					"gãtvėse"
+				],
+				"declension.plural.nominative": [
+					"gãtvės"
+				],
+				"declension.plural.vocative": [
+					"gãtvės"
+				],
+				"declension.singular.accusative": [
+					"gãtvę"
+				],
+				"declension.singular.dative": [
+					"gãtvei"
+				],
+				"declension.singular.genitive": [
+					"gãtvės"
+				],
+				"declension.singular.instrumental": [
+					"gatvè"
+				],
+				"declension.singular.locative": [
+					"gãtvėje"
+				],
+				"declension.singular.nominative": [
+					"gãtvė"
+				],
+				"declension.singular.vocative": [
+					"gãtve"
+				]
+			}
+		},
+		"019a7586-fad5-71ee-af3e-9b1a440ecf82": {
+			"plain": "eiti",
+			"cells": {
+				"conjugation.future.firstPlural": [
+					"eĩsime",
+					"eĩsim"
+				],
+				"conjugation.future.firstSingular": [
+					"eĩsiu"
+				],
+				"conjugation.future.secondPlural": [
+					"eĩsite",
+					"eĩsit"
+				],
+				"conjugation.future.secondSingular": [
+					"eĩsi"
+				],
+				"conjugation.future.thirdPlural": [
+					"eĩs"
+				],
+				"conjugation.future.thirdSingular": [
+					"eĩs"
+				],
+				"conjugation.infinitive": [
+					"eĩti"
+				],
+				"conjugation.past.firstPlural": [
+					"ė̃jome",
+					"ė̃jom"
+				],
+				"conjugation.past.firstSingular": [
+					"ėjaũ"
+				],
+				"conjugation.past.secondPlural": [
+					"ė̃jote",
+					"ė̃jot"
+				],
+				"conjugation.past.secondSingular": [
+					"ėjaĩ"
+				],
+				"conjugation.past.thirdPlural": [
+					"ė̃jo"
+				],
+				"conjugation.past.thirdSingular": [
+					"ė̃jo"
+				],
+				"conjugation.present.firstPlural": [
+					"eĩname",
+					"eĩnam"
+				],
+				"conjugation.present.firstSingular": [
+					"einù"
+				],
+				"conjugation.present.secondPlural": [
+					"eĩnate",
+					"eĩnat"
+				],
+				"conjugation.present.secondSingular": [
+					"einì"
+				],
+				"conjugation.present.thirdPlural": [
+					"eĩna"
+				],
+				"conjugation.present.thirdSingular": [
+					"eĩna"
+				]
+			}
+		},
+		"019a7985-d71c-7931-b445-93f16e16cbc4": {
+			"plain": "platus",
+			"cells": {
+				"comparative.declension.feminine.plural.accusative": [
+					"platesnès"
+				],
+				"comparative.declension.feminine.plural.dative": [
+					"platesnė̃ms"
+				],
+				"comparative.declension.feminine.plural.genitive": [
+					"platesnių̃"
+				],
+				"comparative.declension.feminine.plural.instrumental": [
+					"platesnėmìs"
+				],
+				"comparative.declension.feminine.plural.locative": [
+					"platesnėsè"
+				],
+				"comparative.declension.feminine.plural.nominative": [
+					"platèsnės"
+				],
+				"comparative.declension.feminine.plural.vocative": [
+					"platèsnės"
+				],
+				"comparative.declension.feminine.singular.accusative": [
+					"platèsnę"
+				],
+				"comparative.declension.feminine.singular.dative": [
+					"platèsnei"
+				],
+				"comparative.declension.feminine.singular.genitive": [
+					"platesnė̃s"
+				],
+				"comparative.declension.feminine.singular.instrumental": [
+					"platesnè"
+				],
+				"comparative.declension.feminine.singular.locative": [
+					"platèsnėje"
+				],
+				"comparative.declension.feminine.singular.nominative": [
+					"platèsnė"
+				],
+				"comparative.declension.feminine.singular.vocative": [
+					"platèsnė"
+				],
+				"comparative.declension.masculine.plural.accusative": [
+					"platesniùs"
+				],
+				"comparative.declension.masculine.plural.dative": [
+					"platesníems"
+				],
+				"comparative.declension.masculine.plural.genitive": [
+					"platesnių̃"
+				],
+				"comparative.declension.masculine.plural.instrumental": [
+					"platesniaĩs"
+				],
+				"comparative.declension.masculine.plural.locative": [
+					"platesniuosè"
+				],
+				"comparative.declension.masculine.plural.nominative": [
+					"platesnì"
+				],
+				"comparative.declension.masculine.plural.vocative": [
+					"platesnì"
+				],
+				"comparative.declension.masculine.singular.accusative": [
+					"platèsnį"
+				],
+				"comparative.declension.masculine.singular.dative": [
+					"platesniám"
+				],
+				"comparative.declension.masculine.singular.genitive": [
+					"platèsnio"
+				],
+				"comparative.declension.masculine.singular.instrumental": [
+					"platesniù"
+				],
+				"comparative.declension.masculine.singular.locative": [
+					"platesniamè"
+				],
+				"comparative.declension.masculine.singular.nominative": [
+					"platèsnis"
+				],
+				"comparative.declension.masculine.singular.vocative": [
+					"platèsnis"
+				],
+				"comparative.neuter": [
+					"plačiaũ"
+				],
+				"comparative.pronominalDeclension.feminine.plural.accusative": [
+					"platesnią́sias"
+				],
+				"comparative.pronominalDeclension.feminine.plural.dative": [
+					"platesniósioms"
+				],
+				"comparative.pronominalDeclension.feminine.plural.genitive": [
+					"platesnių̃jų"
+				],
+				"comparative.pronominalDeclension.feminine.plural.instrumental": [
+					"platesniõsiomis"
+				],
+				"comparative.pronominalDeclension.feminine.plural.locative": [
+					"platesniõsiose"
+				],
+				"comparative.pronominalDeclension.feminine.plural.nominative": [
+					"platèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.plural.vocative": [
+					"platèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.accusative": [
+					"platèsniąją"
+				],
+				"comparative.pronominalDeclension.feminine.singular.dative": [
+					"platèsniajai"
+				],
+				"comparative.pronominalDeclension.feminine.singular.genitive": [
+					"platesniõsios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.instrumental": [
+					"platesnią́ja"
+				],
+				"comparative.pronominalDeclension.feminine.singular.locative": [
+					"platesniõjoje"
+				],
+				"comparative.pronominalDeclension.feminine.singular.nominative": [
+					"platesnióji"
+				],
+				"comparative.pronominalDeclension.feminine.singular.vocative": [
+					"platesnióji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.accusative": [
+					"platesniúosius"
+				],
+				"comparative.pronominalDeclension.masculine.plural.dative": [
+					"platesníesiems"
+				],
+				"comparative.pronominalDeclension.masculine.plural.genitive": [
+					"platesnių̃jų"
+				],
+				"comparative.pronominalDeclension.masculine.plural.instrumental": [
+					"platesniaĩsiais"
+				],
+				"comparative.pronominalDeclension.masculine.plural.locative": [
+					"platesniuõsiuose"
+				],
+				"comparative.pronominalDeclension.masculine.plural.nominative": [
+					"platesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.vocative": [
+					"platesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.singular.accusative": [
+					"platèsnįjį"
+				],
+				"comparative.pronominalDeclension.masculine.singular.dative": [
+					"platesniájam"
+				],
+				"comparative.pronominalDeclension.masculine.singular.genitive": [
+					"platèsniojo"
+				],
+				"comparative.pronominalDeclension.masculine.singular.instrumental": [
+					"platesniúoju"
+				],
+				"comparative.pronominalDeclension.masculine.singular.locative": [
+					"platesniãjame"
+				],
+				"comparative.pronominalDeclension.masculine.singular.nominative": [
+					"platesnỹsis"
+				],
+				"comparative.pronominalDeclension.masculine.singular.vocative": [
+					"platesnỹsis"
+				],
+				"declension.feminine.plural.accusative": [
+					"plačiàs"
+				],
+				"declension.feminine.plural.dative": [
+					"plačióms"
+				],
+				"declension.feminine.plural.genitive": [
+					"plačių̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"plačiomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"plačiosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"plãčios"
+				],
+				"declension.feminine.plural.vocative": [
+					"plãčios"
+				],
+				"declension.feminine.singular.accusative": [
+					"plãčią"
+				],
+				"declension.feminine.singular.dative": [
+					"plãčiai"
+				],
+				"declension.feminine.singular.genitive": [
+					"plačiõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"plačià"
+				],
+				"declension.feminine.singular.locative": [
+					"plačiojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"platì"
+				],
+				"declension.feminine.singular.vocative": [
+					"platì"
+				],
+				"declension.masculine.plural.accusative": [
+					"plačiùs"
+				],
+				"declension.masculine.plural.dative": [
+					"platíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"plačių̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"plačiaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"plačiuosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"plãtūs"
+				],
+				"declension.masculine.plural.vocative": [
+					"plãtūs"
+				],
+				"declension.masculine.singular.accusative": [
+					"plãtų"
+				],
+				"declension.masculine.singular.dative": [
+					"plačiám"
+				],
+				"declension.masculine.singular.genitive": [
+					"plataũs"
+				],
+				"declension.masculine.singular.instrumental": [
+					"plačiù"
+				],
+				"declension.masculine.singular.locative": [
+					"plačiamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"platùs"
+				],
+				"declension.masculine.singular.vocative": [
+					"platùs"
+				],
+				"neuter": [
+					"platù"
+				],
+				"pronominalDeclension.feminine.plural.accusative": [
+					"plačią́sias"
+				],
+				"pronominalDeclension.feminine.plural.dative": [
+					"plačiósioms"
+				],
+				"pronominalDeclension.feminine.plural.genitive": [
+					"plačių̃jų"
+				],
+				"pronominalDeclension.feminine.plural.instrumental": [
+					"plačiõsiomis"
+				],
+				"pronominalDeclension.feminine.plural.locative": [
+					"plačiõsiose"
+				],
+				"pronominalDeclension.feminine.plural.nominative": [
+					"plãčiosios"
+				],
+				"pronominalDeclension.feminine.plural.vocative": [
+					"plãčiosios"
+				],
+				"pronominalDeclension.feminine.singular.accusative": [
+					"plãčiąją"
+				],
+				"pronominalDeclension.feminine.singular.dative": [
+					"plãčiajai"
+				],
+				"pronominalDeclension.feminine.singular.genitive": [
+					"plačiõsios"
+				],
+				"pronominalDeclension.feminine.singular.instrumental": [
+					"plačią́ja"
+				],
+				"pronominalDeclension.feminine.singular.locative": [
+					"plačiõjoje"
+				],
+				"pronominalDeclension.feminine.singular.nominative": [
+					"plačióji"
+				],
+				"pronominalDeclension.feminine.singular.vocative": [
+					"plačióji"
+				],
+				"pronominalDeclension.masculine.plural.accusative": [
+					"plačiúosius"
+				],
+				"pronominalDeclension.masculine.plural.dative": [
+					"platíesiems"
+				],
+				"pronominalDeclension.masculine.plural.genitive": [
+					"plačių̃jų"
+				],
+				"pronominalDeclension.masculine.plural.instrumental": [
+					"plačiaĩsiais"
+				],
+				"pronominalDeclension.masculine.plural.locative": [
+					"plačiuõsiuose"
+				],
+				"pronominalDeclension.masculine.plural.nominative": [
+					"platíeji"
+				],
+				"pronominalDeclension.masculine.plural.vocative": [
+					"platíeji"
+				],
+				"pronominalDeclension.masculine.singular.accusative": [
+					"plãtųjį"
+				],
+				"pronominalDeclension.masculine.singular.dative": [
+					"plačiájam"
+				],
+				"pronominalDeclension.masculine.singular.genitive": [
+					"plãčiojo"
+				],
+				"pronominalDeclension.masculine.singular.instrumental": [
+					"plačiúoju"
+				],
+				"pronominalDeclension.masculine.singular.locative": [
+					"plačiãjame"
+				],
+				"pronominalDeclension.masculine.singular.nominative": [
+					"platùsis"
+				],
+				"pronominalDeclension.masculine.singular.vocative": [
+					"platùsis"
+				],
+				"superlative.declension.feminine.plural.accusative": [
+					"plačiáusias"
+				],
+				"superlative.declension.feminine.plural.dative": [
+					"plačiáusioms"
+				],
+				"superlative.declension.feminine.plural.genitive": [
+					"plačiáusių"
+				],
+				"superlative.declension.feminine.plural.instrumental": [
+					"plačiáusiomis"
+				],
+				"superlative.declension.feminine.plural.locative": [
+					"plačiáusiose"
+				],
+				"superlative.declension.feminine.plural.nominative": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.plural.vocative": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.singular.accusative": [
+					"plačiáusią"
+				],
+				"superlative.declension.feminine.singular.dative": [
+					"plačiáusiai"
+				],
+				"superlative.declension.feminine.singular.genitive": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.singular.instrumental": [
+					"plačiáusia"
+				],
+				"superlative.declension.feminine.singular.locative": [
+					"plačiáusioje"
+				],
+				"superlative.declension.feminine.singular.nominative": [
+					"plačiáusia"
+				],
+				"superlative.declension.feminine.singular.vocative": [
+					"plačiáusia"
+				],
+				"superlative.declension.masculine.plural.accusative": [
+					"plačiáusius"
+				],
+				"superlative.declension.masculine.plural.dative": [
+					"plačiáusiems"
+				],
+				"superlative.declension.masculine.plural.genitive": [
+					"plačiáusių"
+				],
+				"superlative.declension.masculine.plural.instrumental": [
+					"plačiáusiais"
+				],
+				"superlative.declension.masculine.plural.locative": [
+					"plačiáusiuose"
+				],
+				"superlative.declension.masculine.plural.nominative": [
+					"plačiáusi"
+				],
+				"superlative.declension.masculine.plural.vocative": [
+					"plačiáusi"
+				],
+				"superlative.declension.masculine.singular.accusative": [
+					"plačiáusią"
+				],
+				"superlative.declension.masculine.singular.dative": [
+					"plačiáusiam"
+				],
+				"superlative.declension.masculine.singular.genitive": [
+					"plačiáusio"
+				],
+				"superlative.declension.masculine.singular.instrumental": [
+					"plačiáusiu"
+				],
+				"superlative.declension.masculine.singular.locative": [
+					"plačiáusiame"
+				],
+				"superlative.declension.masculine.singular.nominative": [
+					"plačiáusias"
+				],
+				"superlative.declension.masculine.singular.vocative": [
+					"plačiáusias"
+				],
+				"superlative.neuter": [
+					"plačiáusia"
+				],
+				"superlative.pronominalDeclension.feminine.plural.accusative": [
+					"plačiáusiąsias"
+				],
+				"superlative.pronominalDeclension.feminine.plural.dative": [
+					"plačiáusiosioms"
+				],
+				"superlative.pronominalDeclension.feminine.plural.genitive": [
+					"plačiáusiųjų"
+				],
+				"superlative.pronominalDeclension.feminine.plural.instrumental": [
+					"plačiáusiosiomis"
+				],
+				"superlative.pronominalDeclension.feminine.plural.locative": [
+					"plačiáusiosiose"
+				],
+				"superlative.pronominalDeclension.feminine.plural.nominative": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.plural.vocative": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.accusative": [
+					"plačiáusiąją"
+				],
+				"superlative.pronominalDeclension.feminine.singular.dative": [
+					"plačiáusiajai"
+				],
+				"superlative.pronominalDeclension.feminine.singular.genitive": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.instrumental": [
+					"plačiáusiąja"
+				],
+				"superlative.pronominalDeclension.feminine.singular.locative": [
+					"plačiáusiojoje"
+				],
+				"superlative.pronominalDeclension.feminine.singular.nominative": [
+					"plačiáusioji"
+				],
+				"superlative.pronominalDeclension.feminine.singular.vocative": [
+					"plačiáusioji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.accusative": [
+					"plačiáusiuosius"
+				],
+				"superlative.pronominalDeclension.masculine.plural.dative": [
+					"plačiáusiesiems"
+				],
+				"superlative.pronominalDeclension.masculine.plural.genitive": [
+					"plačiáusiųjų"
+				],
+				"superlative.pronominalDeclension.masculine.plural.instrumental": [
+					"plačiáusiaisiais"
+				],
+				"superlative.pronominalDeclension.masculine.plural.locative": [
+					"plačiáusiuosiuose"
+				],
+				"superlative.pronominalDeclension.masculine.plural.nominative": [
+					"plačiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.vocative": [
+					"plačiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.singular.accusative": [
+					"plačiáusiąjį"
+				],
+				"superlative.pronominalDeclension.masculine.singular.dative": [
+					"plačiáusiajam"
+				],
+				"superlative.pronominalDeclension.masculine.singular.genitive": [
+					"plačiáusiojo"
+				],
+				"superlative.pronominalDeclension.masculine.singular.instrumental": [
+					"plačiáusiuoju"
+				],
+				"superlative.pronominalDeclension.masculine.singular.locative": [
+					"plačiáusiajame"
+				],
+				"superlative.pronominalDeclension.masculine.singular.nominative": [
+					"plačiáusiasis"
+				],
+				"superlative.pronominalDeclension.masculine.singular.vocative": [
+					"plačiáusiasis"
+				]
+			}
+		},
+		"01a1db16-77b5-75f9-b315-3da2c8774e70": {
+			"plain": "miškas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"miškùs"
+				],
+				"declension.plural.dative": [
+					"miškáms"
+				],
+				"declension.plural.genitive": [
+					"miškų̃"
+				],
+				"declension.plural.instrumental": [
+					"miškaĩs"
+				],
+				"declension.plural.locative": [
+					"miškuosè"
+				],
+				"declension.plural.nominative": [
+					"miškaĩ"
+				],
+				"declension.plural.vocative": [
+					"miškaĩ"
+				],
+				"declension.singular.accusative": [
+					"mìšką"
+				],
+				"declension.singular.dative": [
+					"mìškui"
+				],
+				"declension.singular.genitive": [
+					"mìško"
+				],
+				"declension.singular.instrumental": [
+					"miškù"
+				],
+				"declension.singular.locative": [
+					"miškè"
+				],
+				"declension.singular.nominative": [
+					"mìškas"
+				],
+				"declension.singular.vocative": [
+					"mìške"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-69ed2b06d4aa": {
+			"plain": "vakar",
+			"cells": {
+				"baseForm": [
+					"vãkar"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-70fec1da302b": {
+			"plain": "rytoj",
+			"cells": {
+				"baseForm": [
+					"rytój"
+				]
+			}
+		},
+		"01a24c77-b677-7580-8677-283c5cee703c": {
+			"plain": "aš",
+			"cells": {
+				"declension.singular.accusative": [
+					"manè"
+				],
+				"declension.singular.dative": [
+					"mán"
+				],
+				"declension.singular.genitive": [
+					"manę̃s"
+				],
+				"declension.singular.instrumental": [
+					"manimì"
+				],
+				"declension.singular.locative": [
+					"manyjè"
+				],
+				"declension.singular.nominative": [
+					"aš"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-bcf48ec05c97": {
+			"plain": "tu",
+			"cells": {
+				"declension.singular.accusative": [
+					"tavè"
+				],
+				"declension.singular.dative": [
+					"táu"
+				],
+				"declension.singular.genitive": [
+					"tavę̃s"
+				],
+				"declension.singular.instrumental": [
+					"tavimì"
+				],
+				"declension.singular.locative": [
+					"tavyjè"
+				],
+				"declension.singular.nominative": [
+					"tù"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-c2e90ff25b1f": {
+			"plain": "mes",
+			"cells": {
+				"declension.plural.accusative": [
+					"mùs"
+				],
+				"declension.plural.dative": [
+					"mùms"
+				],
+				"declension.plural.genitive": [
+					"mū́sų"
+				],
+				"declension.plural.instrumental": [
+					"mumìs"
+				],
+				"declension.plural.locative": [
+					"mumysè"
+				],
+				"declension.plural.nominative": [
+					"mẽs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-62b2be578c11": {
+			"plain": "jūs",
+			"cells": {
+				"declension.plural.accusative": [
+					"jùs"
+				],
+				"declension.plural.dative": [
+					"jùms"
+				],
+				"declension.plural.genitive": [
+					"jū́sų"
+				],
+				"declension.plural.instrumental": [
+					"jumìs"
+				],
+				"declension.plural.locative": [
+					"jumysè"
+				],
+				"declension.plural.nominative": [
+					"jū̃s"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-67a5c9a6399c": {
+			"plain": "jis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"jàs"
+				],
+				"declension.feminine.plural.dative": [
+					"jóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"jomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"josè"
+				],
+				"declension.feminine.plural.nominative": [
+					"jõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"ją̃"
+				],
+				"declension.feminine.singular.dative": [
+					"jái"
+				],
+				"declension.feminine.singular.genitive": [
+					"jõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"jà"
+				],
+				"declension.feminine.singular.locative": [
+					"jojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"jì"
+				],
+				"declension.masculine.plural.accusative": [
+					"juõs"
+				],
+				"declension.masculine.plural.dative": [
+					"jíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"jaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"juosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"jiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"jį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"jám"
+				],
+				"declension.masculine.singular.genitive": [
+					"jõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"juõ"
+				],
+				"declension.masculine.singular.locative": [
+					"jamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"jìs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-6addf4cfdba0": {
+			"plain": "šis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"šiàs"
+				],
+				"declension.feminine.plural.dative": [
+					"šióms"
+				],
+				"declension.feminine.plural.genitive": [
+					"šių̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"šiomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"šiosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"šiõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"šią̃"
+				],
+				"declension.feminine.singular.dative": [
+					"šiái"
+				],
+				"declension.feminine.singular.genitive": [
+					"šiõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"šià"
+				],
+				"declension.feminine.singular.locative": [
+					"šiojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"šì"
+				],
+				"declension.masculine.plural.accusative": [
+					"šiuõs"
+				],
+				"declension.masculine.plural.dative": [
+					"šíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"šių̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"šiaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"šiuosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"šiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"šį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"šiám"
+				],
+				"declension.masculine.singular.genitive": [
+					"šiõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"šiuõ"
+				],
+				"declension.masculine.singular.locative": [
+					"šiamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"šìs"
+				]
+			}
+		},
+		"01a24cc2-b7ac-76db-8086-1581c4a85f99": {
+			"plain": "į",
+			"cells": {
+				"baseForm": [
+					"į"
+				]
+			}
+		},
+		"01a24cc2-b7ae-762a-a5d7-f12e1cb35ff5": {
+			"plain": "per",
+			"cells": {
+				"baseForm": [
+					"per"
+				]
+			}
+		},
+		"01a24cc2-b7b0-7207-91ab-83ae411fd153": {
+			"plain": "Vilnius",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Vìlnius"
+				],
+				"declension.plural.dative": [
+					"Vìlniams"
+				],
+				"declension.plural.genitive": [
+					"Vìlnių"
+				],
+				"declension.plural.instrumental": [
+					"Vìlniais"
+				],
+				"declension.plural.locative": [
+					"Vìlniuose"
+				],
+				"declension.plural.nominative": [
+					"Vìlniai"
+				],
+				"declension.plural.vocative": [
+					"Vìlniai"
+				],
+				"declension.singular.accusative": [
+					"Vìlnių"
+				],
+				"declension.singular.dative": [
+					"Vìlniui"
+				],
+				"declension.singular.genitive": [
+					"Vìlniaus"
+				],
+				"declension.singular.instrumental": [
+					"Vìlniumi"
+				],
+				"declension.singular.locative": [
+					"Vìlniuje"
+				],
+				"declension.singular.nominative": [
+					"Vìlnius"
+				],
+				"declension.singular.vocative": [
+					"Vìlniau"
+				]
+			}
+		},
+		"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85": {
+			"plain": "Kaunas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Káunus"
+				],
+				"declension.plural.dative": [
+					"Káunams"
+				],
+				"declension.plural.genitive": [
+					"Káunų"
+				],
+				"declension.plural.instrumental": [
+					"Káunais"
+				],
+				"declension.plural.locative": [
+					"Káunuose"
+				],
+				"declension.plural.nominative": [
+					"Káunai"
+				],
+				"declension.plural.vocative": [
+					"Káunai"
+				],
+				"declension.singular.accusative": [
+					"Káuną"
+				],
+				"declension.singular.dative": [
+					"Káunui"
+				],
+				"declension.singular.genitive": [
+					"Káuno"
+				],
+				"declension.singular.instrumental": [
+					"Káunu"
+				],
+				"declension.singular.locative": [
+					"Káune"
+				],
+				"declension.singular.nominative": [
+					"Káunas"
+				],
+				"declension.singular.vocative": [
+					"Káune"
+				]
+			}
+		},
+		"01a24cc2-b7b6-752b-834f-50d799ec2889": {
+			"plain": "Klaipėda",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Klaĩpėdas"
+				],
+				"declension.plural.dative": [
+					"Klaĩpėdoms"
+				],
+				"declension.plural.genitive": [
+					"Klaĩpėdų"
+				],
+				"declension.plural.instrumental": [
+					"Klaĩpėdomis"
+				],
+				"declension.plural.locative": [
+					"Klaĩpėdose"
+				],
+				"declension.plural.nominative": [
+					"Klaĩpėdos"
+				],
+				"declension.plural.vocative": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.accusative": [
+					"Klaĩpėdą"
+				],
+				"declension.singular.dative": [
+					"Klaĩpėdai"
+				],
+				"declension.singular.genitive": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.instrumental": [
+					"Klaĩpėda"
+				],
+				"declension.singular.locative": [
+					"Klaĩpėdoje"
+				],
+				"declension.singular.nominative": [
+					"Klaĩpėda"
+				],
+				"declension.singular.vocative": [
+					"Klaĩpėda"
+				]
+			}
+		},
+		"01a24cc2-b7b8-7144-a021-1ab19e7fde68": {
+			"plain": "Palanga",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Palangàs"
+				],
+				"declension.plural.dative": [
+					"Palañgoms"
+				],
+				"declension.plural.genitive": [
+					"Palañgų"
+				],
+				"declension.plural.instrumental": [
+					"Palañgomis"
+				],
+				"declension.plural.locative": [
+					"Palañgose"
+				],
+				"declension.plural.nominative": [
+					"Palañgos"
+				],
+				"declension.plural.vocative": [
+					"Palañgos"
+				],
+				"declension.singular.accusative": [
+					"Palañgą"
+				],
+				"declension.singular.dative": [
+					"Palañgai"
+				],
+				"declension.singular.genitive": [
+					"Palañgos"
+				],
+				"declension.singular.instrumental": [
+					"Palangà"
+				],
+				"declension.singular.locative": [
+					"Palañgoje"
+				],
+				"declension.singular.nominative": [
+					"Palangà"
+				],
+				"declension.singular.vocative": [
+					"Palañga"
+				]
+			}
+		},
+		"01a24d57-6012-7018-85c6-664e8278ea03": {
+			"plain": "dabar",
+			"cells": {
+				"baseForm": [
+					"dabar̃"
+				]
+			}
+		},
+		"01a24d57-6014-76f9-891f-cbd46ed35033": {
+			"plain": "pernai",
+			"cells": {
+				"baseForm": [
+					"pérnai"
+				]
+			}
+		}
+	}
+}

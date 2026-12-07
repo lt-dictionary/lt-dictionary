@@ -1,0 +1,126 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/sentences.schema.json",
+	"title": "The sentence parts of one verb and the forms of every word they reference, for the sentence engine under sentence/",
+	"type": "object",
+	"properties": {
+		"verb": { "type": "string", "pattern": "^verb/[a-z0-9-]+$", "description": "The verb's entry key, also the file's path under sentences/." },
+		"parts": {
+			"type": "object",
+			"description": "What the engine composes from: the verb's frame, the modifiers of the nouns it can use, the time markers, the subjects and the members of the categories it names, all as lemma ids.",
+			"properties": {
+				"frame": {
+					"type": "object",
+					"properties": {
+						"verb": { "$ref": "#/$defs/reference" },
+						"slots": { "type": "array", "items": { "$ref": "#/$defs/slot" } }
+					},
+					"required": ["verb", "slots"],
+					"additionalProperties": false
+				},
+				"modifiers": {
+					"type": "object",
+					"description": "By the lemma id of the head noun: the determiners and adjectives it takes.",
+					"additionalProperties": {
+						"type": "array",
+						"items": {
+							"type": "object",
+							"properties": {
+								"kind": { "enum": ["determiner", "adjective"] },
+								"id": { "type": "string", "minLength": 1 },
+								"label": { "type": "string", "minLength": 1 }
+							},
+							"required": ["kind", "id", "label"],
+							"additionalProperties": false
+						}
+					}
+				},
+				"markers": {
+					"type": "object",
+					"description": "Time words by the tense they give the verb.",
+					"properties": {
+						"present": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
+						"past": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
+						"future": { "type": "array", "items": { "$ref": "#/$defs/reference" } }
+					},
+					"required": ["present", "past", "future"],
+					"additionalProperties": false
+				},
+				"subjects": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": {
+							"id": { "type": "string", "minLength": 1 },
+							"label": { "type": "string", "minLength": 1 },
+							"cell": { "type": "string", "minLength": 1, "description": "The pronoun's cell that is the subject, such as declension.feminine.singular.nominative for ji." },
+							"person": { "enum": ["first", "second", "third"] },
+							"number": { "enum": ["singular", "plural"] }
+						},
+						"required": ["id", "label", "cell", "person", "number"],
+						"additionalProperties": false
+					}
+				},
+				"members": {
+					"type": "object",
+					"description": "By category id: the lemma ids of its members, in the category's order.",
+					"additionalProperties": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+				}
+			},
+			"required": ["frame", "modifiers", "markers", "subjects", "members"],
+			"additionalProperties": false
+		},
+		"lemmas": {
+			"type": "object",
+			"description": "By lemma id: the base form without stress marks, a noun's gender, and its cells. Of the verb only the infinitive and the present, past and future.",
+			"additionalProperties": {
+				"type": "object",
+				"properties": {
+					"plain": { "type": "string", "minLength": 1 },
+					"gender": { "enum": ["masculine", "feminine"] },
+					"cells": {
+						"type": "object",
+						"description": "By cell path: every stressed variant, the main variant first.",
+						"additionalProperties": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 }
+					}
+				},
+				"required": ["plain", "cells"],
+				"additionalProperties": false
+			}
+		}
+	},
+	"required": ["verb", "parts", "lemmas"],
+	"additionalProperties": false,
+	"$defs": {
+		"reference": {
+			"type": "object",
+			"description": "A lemma by its id; the label is its base form without stress marks.",
+			"properties": {
+				"id": { "type": "string", "minLength": 1 },
+				"label": { "type": "string", "minLength": 1 }
+			},
+			"required": ["id", "label"],
+			"additionalProperties": false
+		},
+		"slot": {
+			"type": "object",
+			"properties": {
+				"role": { "type": "string", "minLength": 1, "description": "The slot's role, as VALLEX names roles: PAT, MEANS, ROUTE, DIR3." },
+				"case": { "enum": ["genitive", "dative", "accusative", "instrumental", "locative"] },
+				"number": { "enum": ["singular", "plural"] },
+				"preposition": { "$ref": "#/$defs/reference" },
+				"fillers": {
+					"type": "array",
+					"items": {
+						"oneOf": [
+							{ "$ref": "#/$defs/reference" },
+							{ "type": "object", "properties": { "category": { "type": "string", "minLength": 1 } }, "required": ["category"], "additionalProperties": false }
+						]
+					}
+				}
+			},
+			"required": ["role", "case", "fillers"],
+			"additionalProperties": false
+		}
+	}
+}

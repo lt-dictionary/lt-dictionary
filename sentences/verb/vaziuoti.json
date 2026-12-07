@@ -1,0 +1,2584 @@
+{
+	"verb": "verb/vaziuoti",
+	"parts": {
+		"frame": {
+			"verb": {
+				"id": "019a758c-e6cd-7728-8a00-70a7116c9486",
+				"label": "važiuoti"
+			},
+			"slots": [
+				{
+					"role": "MEANS",
+					"case": "instrumental",
+					"fillers": [
+						{
+							"id": "01a1db16-77bd-725a-b853-7aa1bb16cd3d",
+							"label": "automobilis"
+						},
+						{
+							"id": "019a757f-2700-7ebb-979a-cbd601089510",
+							"label": "traukinys"
+						},
+						{
+							"id": "01a1db16-77bf-746d-a8bd-b17468828054",
+							"label": "autobusas"
+						}
+					]
+				},
+				{
+					"role": "ROUTE",
+					"case": "instrumental",
+					"fillers": [
+						{
+							"id": "019a7578-3cc9-7418-82bd-049466048f27",
+							"label": "kelias"
+						},
+						{
+							"id": "019a7579-f8aa-7679-a475-76ddd05ac778",
+							"label": "gatvė"
+						}
+					]
+				},
+				{
+					"role": "ROUTE",
+					"preposition": {
+						"id": "01a24cc2-b7ae-762a-a5d7-f12e1cb35ff5",
+						"label": "per"
+					},
+					"case": "accusative",
+					"fillers": [
+						{
+							"id": "01a1db16-77b5-75f9-b315-3da2c8774e70",
+							"label": "miškas"
+						}
+					]
+				},
+				{
+					"role": "DIR3",
+					"preposition": {
+						"id": "01a24cc2-b7ac-76db-8086-1581c4a85f99",
+						"label": "į"
+					},
+					"case": "accusative",
+					"fillers": [
+						{
+							"category": "cities"
+						}
+					]
+				}
+			]
+		},
+		"modifiers": {
+			"019a7578-3cc9-7418-82bd-049466048f27": [
+				{
+					"kind": "determiner",
+					"id": "01a24c77-b67b-7246-95ab-6addf4cfdba0",
+					"label": "šis"
+				},
+				{
+					"kind": "adjective",
+					"id": "019a7985-d71c-7931-b445-93f16e16cbc4",
+					"label": "platus"
+				}
+			],
+			"01a1db16-77bd-725a-b853-7aa1bb16cd3d": [
+				{
+					"kind": "determiner",
+					"id": "01a24c77-b67b-7246-95ab-6addf4cfdba0",
+					"label": "šis"
+				},
+				{
+					"kind": "adjective",
+					"id": "019a7985-d71b-7ba5-a87f-621f5ab08b79",
+					"label": "greitas"
+				},
+				{
+					"kind": "adjective",
+					"id": "019a7985-d71c-779a-9911-93f6d661484c",
+					"label": "naujas"
+				}
+			]
+		},
+		"markers": {
+			"present": [
+				{
+					"id": "01a24d57-6012-7018-85c6-664e8278ea03",
+					"label": "dabar"
+				}
+			],
+			"past": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-69ed2b06d4aa",
+					"label": "vakar"
+				},
+				{
+					"id": "01a24d57-6014-76f9-891f-cbd46ed35033",
+					"label": "pernai"
+				}
+			],
+			"future": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-70fec1da302b",
+					"label": "rytoj"
+				}
+			]
+		},
+		"subjects": [
+			{
+				"id": "01a24c77-b677-7580-8677-283c5cee703c",
+				"label": "aš",
+				"cell": "declension.singular.nominative",
+				"person": "first",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-bcf48ec05c97",
+				"label": "tu",
+				"cell": "declension.singular.nominative",
+				"person": "second",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.feminine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-c2e90ff25b1f",
+				"label": "mes",
+				"cell": "declension.plural.nominative",
+				"person": "first",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-62b2be578c11",
+				"label": "jūs",
+				"cell": "declension.plural.nominative",
+				"person": "second",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.plural.nominative",
+				"person": "third",
+				"number": "plural"
+			}
+		],
+		"members": {
+			"cities": [
+				"01a24cc2-b7b0-7207-91ab-83ae411fd153",
+				"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85",
+				"01a24cc2-b7b6-752b-834f-50d799ec2889",
+				"01a24cc2-b7b8-7144-a021-1ab19e7fde68"
+			]
+		}
+	},
+	"lemmas": {
+		"019a7578-3cc9-7418-82bd-049466048f27": {
+			"plain": "kelias",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"keliùs"
+				],
+				"declension.plural.dative": [
+					"keliáms"
+				],
+				"declension.plural.genitive": [
+					"kelių̃"
+				],
+				"declension.plural.instrumental": [
+					"keliaĩs"
+				],
+				"declension.plural.locative": [
+					"keliuosè"
+				],
+				"declension.plural.nominative": [
+					"keliaĩ"
+				],
+				"declension.plural.vocative": [
+					"keliaĩ"
+				],
+				"declension.singular.accusative": [
+					"kẽlią"
+				],
+				"declension.singular.dative": [
+					"kẽliui"
+				],
+				"declension.singular.genitive": [
+					"kẽlio"
+				],
+				"declension.singular.instrumental": [
+					"keliù"
+				],
+				"declension.singular.locative": [
+					"kelyjè"
+				],
+				"declension.singular.nominative": [
+					"kẽlias"
+				],
+				"declension.singular.vocative": [
+					"kelỹ"
+				]
+			}
+		},
+		"019a7579-f8aa-7679-a475-76ddd05ac778": {
+			"plain": "gatvė",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"gatvès"
+				],
+				"declension.plural.dative": [
+					"gãtvėms"
+				],
+				"declension.plural.genitive": [
+					"gãtvių"
+				],
+				"declension.plural.instrumental": [
+					"gãtvėmis"
+				],
+				"declension.plural.locative": [
+					"gãtvėse"
+				],
+				"declension.plural.nominative": [
+					"gãtvės"
+				],
+				"declension.plural.vocative": [
+					"gãtvės"
+				],
+				"declension.singular.accusative": [
+					"gãtvę"
+				],
+				"declension.singular.dative": [
+					"gãtvei"
+				],
+				"declension.singular.genitive": [
+					"gãtvės"
+				],
+				"declension.singular.instrumental": [
+					"gatvè"
+				],
+				"declension.singular.locative": [
+					"gãtvėje"
+				],
+				"declension.singular.nominative": [
+					"gãtvė"
+				],
+				"declension.singular.vocative": [
+					"gãtve"
+				]
+			}
+		},
+		"019a757f-2700-7ebb-979a-cbd601089510": {
+			"plain": "traukinys",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"tráukinius"
+				],
+				"declension.plural.dative": [
+					"traukiniáms"
+				],
+				"declension.plural.genitive": [
+					"traukinių̃"
+				],
+				"declension.plural.instrumental": [
+					"traukiniaĩs"
+				],
+				"declension.plural.locative": [
+					"traukiniuosè"
+				],
+				"declension.plural.nominative": [
+					"traukiniaĩ"
+				],
+				"declension.plural.vocative": [
+					"traukiniaĩ"
+				],
+				"declension.singular.accusative": [
+					"tráukinį"
+				],
+				"declension.singular.dative": [
+					"tráukiniui"
+				],
+				"declension.singular.genitive": [
+					"tráukinio"
+				],
+				"declension.singular.instrumental": [
+					"tráukiniu"
+				],
+				"declension.singular.locative": [
+					"traukinyjè"
+				],
+				"declension.singular.nominative": [
+					"traukinỹs"
+				],
+				"declension.singular.vocative": [
+					"traukinỹ"
+				]
+			}
+		},
+		"019a758c-e6cd-7728-8a00-70a7116c9486": {
+			"plain": "važiuoti",
+			"cells": {
+				"conjugation.future.firstPlural": [
+					"važiúosime",
+					"važiúosim"
+				],
+				"conjugation.future.firstSingular": [
+					"važiúosiu"
+				],
+				"conjugation.future.secondPlural": [
+					"važiúosite",
+					"važiúosit"
+				],
+				"conjugation.future.secondSingular": [
+					"važiúosi"
+				],
+				"conjugation.future.thirdPlural": [
+					"važiuõs"
+				],
+				"conjugation.future.thirdSingular": [
+					"važiuõs"
+				],
+				"conjugation.infinitive": [
+					"važiúoti"
+				],
+				"conjugation.past.firstPlural": [
+					"važiãvome",
+					"važiãvom"
+				],
+				"conjugation.past.firstSingular": [
+					"važiavaũ"
+				],
+				"conjugation.past.secondPlural": [
+					"važiãvote",
+					"važiãvot"
+				],
+				"conjugation.past.secondSingular": [
+					"važiavaĩ"
+				],
+				"conjugation.past.thirdPlural": [
+					"važiãvo"
+				],
+				"conjugation.past.thirdSingular": [
+					"važiãvo"
+				],
+				"conjugation.present.firstPlural": [
+					"važiúojame",
+					"važiúojam"
+				],
+				"conjugation.present.firstSingular": [
+					"važiúoju"
+				],
+				"conjugation.present.secondPlural": [
+					"važiúojate",
+					"važiúojat"
+				],
+				"conjugation.present.secondSingular": [
+					"važiúoji"
+				],
+				"conjugation.present.thirdPlural": [
+					"važiúoja"
+				],
+				"conjugation.present.thirdSingular": [
+					"važiúoja"
+				]
+			}
+		},
+		"019a7985-d71b-7ba5-a87f-621f5ab08b79": {
+			"plain": "greitas",
+			"cells": {
+				"comparative.declension.feminine.plural.accusative": [
+					"greitesnès"
+				],
+				"comparative.declension.feminine.plural.dative": [
+					"greitesnė̃ms"
+				],
+				"comparative.declension.feminine.plural.genitive": [
+					"greitesnių̃"
+				],
+				"comparative.declension.feminine.plural.instrumental": [
+					"greitesnėmìs"
+				],
+				"comparative.declension.feminine.plural.locative": [
+					"greitesnėsè"
+				],
+				"comparative.declension.feminine.plural.nominative": [
+					"greitèsnės"
+				],
+				"comparative.declension.feminine.plural.vocative": [
+					"greitèsnės"
+				],
+				"comparative.declension.feminine.singular.accusative": [
+					"greitèsnę"
+				],
+				"comparative.declension.feminine.singular.dative": [
+					"greitèsnei"
+				],
+				"comparative.declension.feminine.singular.genitive": [
+					"greitesnė̃s"
+				],
+				"comparative.declension.feminine.singular.instrumental": [
+					"greitesnè"
+				],
+				"comparative.declension.feminine.singular.locative": [
+					"greitèsnėje"
+				],
+				"comparative.declension.feminine.singular.nominative": [
+					"greitèsnė"
+				],
+				"comparative.declension.feminine.singular.vocative": [
+					"greitèsnė"
+				],
+				"comparative.declension.masculine.plural.accusative": [
+					"greitesniùs"
+				],
+				"comparative.declension.masculine.plural.dative": [
+					"greitesníems"
+				],
+				"comparative.declension.masculine.plural.genitive": [
+					"greitesnių̃"
+				],
+				"comparative.declension.masculine.plural.instrumental": [
+					"greitesniaĩs"
+				],
+				"comparative.declension.masculine.plural.locative": [
+					"greitesniuosè"
+				],
+				"comparative.declension.masculine.plural.nominative": [
+					"greitesnì"
+				],
+				"comparative.declension.masculine.plural.vocative": [
+					"greitesnì"
+				],
+				"comparative.declension.masculine.singular.accusative": [
+					"greitèsnį"
+				],
+				"comparative.declension.masculine.singular.dative": [
+					"greitesniám"
+				],
+				"comparative.declension.masculine.singular.genitive": [
+					"greitèsnio"
+				],
+				"comparative.declension.masculine.singular.instrumental": [
+					"greitesniù"
+				],
+				"comparative.declension.masculine.singular.locative": [
+					"greitesniamè"
+				],
+				"comparative.declension.masculine.singular.nominative": [
+					"greitèsnis"
+				],
+				"comparative.declension.masculine.singular.vocative": [
+					"greitèsnis"
+				],
+				"comparative.neuter": [
+					"greičiaũ"
+				],
+				"comparative.pronominalDeclension.feminine.plural.accusative": [
+					"greitesnią́sias"
+				],
+				"comparative.pronominalDeclension.feminine.plural.dative": [
+					"greitesniósioms"
+				],
+				"comparative.pronominalDeclension.feminine.plural.genitive": [
+					"greitesnių̃jų"
+				],
+				"comparative.pronominalDeclension.feminine.plural.instrumental": [
+					"greitesniõsiomis"
+				],
+				"comparative.pronominalDeclension.feminine.plural.locative": [
+					"greitesniõsiose"
+				],
+				"comparative.pronominalDeclension.feminine.plural.nominative": [
+					"greitèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.plural.vocative": [
+					"greitèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.accusative": [
+					"greitèsniąją"
+				],
+				"comparative.pronominalDeclension.feminine.singular.dative": [
+					"greitèsniajai"
+				],
+				"comparative.pronominalDeclension.feminine.singular.genitive": [
+					"greitesniõsios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.instrumental": [
+					"greitesnią́ja"
+				],
+				"comparative.pronominalDeclension.feminine.singular.locative": [
+					"greitesniõjoje"
+				],
+				"comparative.pronominalDeclension.feminine.singular.nominative": [
+					"greitesnióji"
+				],
+				"comparative.pronominalDeclension.feminine.singular.vocative": [
+					"greitesnióji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.accusative": [
+					"greitesniúosius"
+				],
+				"comparative.pronominalDeclension.masculine.plural.dative": [
+					"greitesníesiems"
+				],
+				"comparative.pronominalDeclension.masculine.plural.genitive": [
+					"greitesnių̃jų"
+				],
+				"comparative.pronominalDeclension.masculine.plural.instrumental": [
+					"greitesniaĩsiais"
+				],
+				"comparative.pronominalDeclension.masculine.plural.locative": [
+					"greitesniuõsiuose"
+				],
+				"comparative.pronominalDeclension.masculine.plural.nominative": [
+					"greitesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.vocative": [
+					"greitesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.singular.accusative": [
+					"greitèsnįjį"
+				],
+				"comparative.pronominalDeclension.masculine.singular.dative": [
+					"greitesniájam"
+				],
+				"comparative.pronominalDeclension.masculine.singular.genitive": [
+					"greitèsniojo"
+				],
+				"comparative.pronominalDeclension.masculine.singular.instrumental": [
+					"greitesniúoju"
+				],
+				"comparative.pronominalDeclension.masculine.singular.locative": [
+					"greitesniãjame"
+				],
+				"comparative.pronominalDeclension.masculine.singular.nominative": [
+					"greitesnỹsis"
+				],
+				"comparative.pronominalDeclension.masculine.singular.vocative": [
+					"greitesnỹsis"
+				],
+				"declension.feminine.plural.accusative": [
+					"greitàs"
+				],
+				"declension.feminine.plural.dative": [
+					"greitóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"greitų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"greitomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"greitosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"greĩtos"
+				],
+				"declension.feminine.plural.vocative": [
+					"greĩtos"
+				],
+				"declension.feminine.singular.accusative": [
+					"greĩtą"
+				],
+				"declension.feminine.singular.dative": [
+					"greĩtai"
+				],
+				"declension.feminine.singular.genitive": [
+					"greitõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"greità"
+				],
+				"declension.feminine.singular.locative": [
+					"greitojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"greità"
+				],
+				"declension.feminine.singular.vocative": [
+					"greità"
+				],
+				"declension.masculine.plural.accusative": [
+					"greitùs"
+				],
+				"declension.masculine.plural.dative": [
+					"greitíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"greitų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"greitaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"greituosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"greitì"
+				],
+				"declension.masculine.plural.vocative": [
+					"greitì"
+				],
+				"declension.masculine.singular.accusative": [
+					"greĩtą"
+				],
+				"declension.masculine.singular.dative": [
+					"greitám"
+				],
+				"declension.masculine.singular.genitive": [
+					"greĩto"
+				],
+				"declension.masculine.singular.instrumental": [
+					"greitù"
+				],
+				"declension.masculine.singular.locative": [
+					"greitamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"greĩtas"
+				],
+				"declension.masculine.singular.vocative": [
+					"greĩtas"
+				],
+				"neuter": [
+					"greĩta"
+				],
+				"pronominalDeclension.feminine.plural.accusative": [
+					"greitą́sias"
+				],
+				"pronominalDeclension.feminine.plural.dative": [
+					"greitósioms"
+				],
+				"pronominalDeclension.feminine.plural.genitive": [
+					"greitų̃jų"
+				],
+				"pronominalDeclension.feminine.plural.instrumental": [
+					"greitõsiomis"
+				],
+				"pronominalDeclension.feminine.plural.locative": [
+					"greitõsiose"
+				],
+				"pronominalDeclension.feminine.plural.nominative": [
+					"greĩtosios"
+				],
+				"pronominalDeclension.feminine.plural.vocative": [
+					"greĩtosios"
+				],
+				"pronominalDeclension.feminine.singular.accusative": [
+					"greĩtąją"
+				],
+				"pronominalDeclension.feminine.singular.dative": [
+					"greĩtajai"
+				],
+				"pronominalDeclension.feminine.singular.genitive": [
+					"greitõsios"
+				],
+				"pronominalDeclension.feminine.singular.instrumental": [
+					"greitą́ja"
+				],
+				"pronominalDeclension.feminine.singular.locative": [
+					"greitõjoje"
+				],
+				"pronominalDeclension.feminine.singular.nominative": [
+					"greitóji"
+				],
+				"pronominalDeclension.feminine.singular.vocative": [
+					"greitóji"
+				],
+				"pronominalDeclension.masculine.plural.accusative": [
+					"greitúosius"
+				],
+				"pronominalDeclension.masculine.plural.dative": [
+					"greitíesiems"
+				],
+				"pronominalDeclension.masculine.plural.genitive": [
+					"greitų̃jų"
+				],
+				"pronominalDeclension.masculine.plural.instrumental": [
+					"greitaĩsiais"
+				],
+				"pronominalDeclension.masculine.plural.locative": [
+					"greituõsiuose"
+				],
+				"pronominalDeclension.masculine.plural.nominative": [
+					"greitíeji"
+				],
+				"pronominalDeclension.masculine.plural.vocative": [
+					"greitíeji"
+				],
+				"pronominalDeclension.masculine.singular.accusative": [
+					"greĩtąjį"
+				],
+				"pronominalDeclension.masculine.singular.dative": [
+					"greitájam"
+				],
+				"pronominalDeclension.masculine.singular.genitive": [
+					"greĩtojo"
+				],
+				"pronominalDeclension.masculine.singular.instrumental": [
+					"greitúoju"
+				],
+				"pronominalDeclension.masculine.singular.locative": [
+					"greitãjame"
+				],
+				"pronominalDeclension.masculine.singular.nominative": [
+					"greitàsis"
+				],
+				"pronominalDeclension.masculine.singular.vocative": [
+					"greitàsis"
+				],
+				"superlative.declension.feminine.plural.accusative": [
+					"greičiáusias"
+				],
+				"superlative.declension.feminine.plural.dative": [
+					"greičiáusioms"
+				],
+				"superlative.declension.feminine.plural.genitive": [
+					"greičiáusių"
+				],
+				"superlative.declension.feminine.plural.instrumental": [
+					"greičiáusiomis"
+				],
+				"superlative.declension.feminine.plural.locative": [
+					"greičiáusiose"
+				],
+				"superlative.declension.feminine.plural.nominative": [
+					"greičiáusios"
+				],
+				"superlative.declension.feminine.plural.vocative": [
+					"greičiáusios"
+				],
+				"superlative.declension.feminine.singular.accusative": [
+					"greičiáusią"
+				],
+				"superlative.declension.feminine.singular.dative": [
+					"greičiáusiai"
+				],
+				"superlative.declension.feminine.singular.genitive": [
+					"greičiáusios"
+				],
+				"superlative.declension.feminine.singular.instrumental": [
+					"greičiáusia"
+				],
+				"superlative.declension.feminine.singular.locative": [
+					"greičiáusioje"
+				],
+				"superlative.declension.feminine.singular.nominative": [
+					"greičiáusia"
+				],
+				"superlative.declension.feminine.singular.vocative": [
+					"greičiáusia"
+				],
+				"superlative.declension.masculine.plural.accusative": [
+					"greičiáusius"
+				],
+				"superlative.declension.masculine.plural.dative": [
+					"greičiáusiems"
+				],
+				"superlative.declension.masculine.plural.genitive": [
+					"greičiáusių"
+				],
+				"superlative.declension.masculine.plural.instrumental": [
+					"greičiáusiais"
+				],
+				"superlative.declension.masculine.plural.locative": [
+					"greičiáusiuose"
+				],
+				"superlative.declension.masculine.plural.nominative": [
+					"greičiáusi"
+				],
+				"superlative.declension.masculine.plural.vocative": [
+					"greičiáusi"
+				],
+				"superlative.declension.masculine.singular.accusative": [
+					"greičiáusią"
+				],
+				"superlative.declension.masculine.singular.dative": [
+					"greičiáusiam"
+				],
+				"superlative.declension.masculine.singular.genitive": [
+					"greičiáusio"
+				],
+				"superlative.declension.masculine.singular.instrumental": [
+					"greičiáusiu"
+				],
+				"superlative.declension.masculine.singular.locative": [
+					"greičiáusiame"
+				],
+				"superlative.declension.masculine.singular.nominative": [
+					"greičiáusias"
+				],
+				"superlative.declension.masculine.singular.vocative": [
+					"greičiáusias"
+				],
+				"superlative.neuter": [
+					"greičiáusia"
+				],
+				"superlative.pronominalDeclension.feminine.plural.accusative": [
+					"greičiáusiąsias"
+				],
+				"superlative.pronominalDeclension.feminine.plural.dative": [
+					"greičiáusiosioms"
+				],
+				"superlative.pronominalDeclension.feminine.plural.genitive": [
+					"greičiáusiųjų"
+				],
+				"superlative.pronominalDeclension.feminine.plural.instrumental": [
+					"greičiáusiosiomis"
+				],
+				"superlative.pronominalDeclension.feminine.plural.locative": [
+					"greičiáusiosiose"
+				],
+				"superlative.pronominalDeclension.feminine.plural.nominative": [
+					"greičiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.plural.vocative": [
+					"greičiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.accusative": [
+					"greičiáusiąją"
+				],
+				"superlative.pronominalDeclension.feminine.singular.dative": [
+					"greičiáusiajai"
+				],
+				"superlative.pronominalDeclension.feminine.singular.genitive": [
+					"greičiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.instrumental": [
+					"greičiáusiąja"
+				],
+				"superlative.pronominalDeclension.feminine.singular.locative": [
+					"greičiáusiojoje"
+				],
+				"superlative.pronominalDeclension.feminine.singular.nominative": [
+					"greičiáusioji"
+				],
+				"superlative.pronominalDeclension.feminine.singular.vocative": [
+					"greičiáusioji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.accusative": [
+					"greičiáusiuosius"
+				],
+				"superlative.pronominalDeclension.masculine.plural.dative": [
+					"greičiáusiesiems"
+				],
+				"superlative.pronominalDeclension.masculine.plural.genitive": [
+					"greičiáusiųjų"
+				],
+				"superlative.pronominalDeclension.masculine.plural.instrumental": [
+					"greičiáusiaisiais"
+				],
+				"superlative.pronominalDeclension.masculine.plural.locative": [
+					"greičiáusiuosiuose"
+				],
+				"superlative.pronominalDeclension.masculine.plural.nominative": [
+					"greičiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.vocative": [
+					"greičiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.singular.accusative": [
+					"greičiáusiąjį"
+				],
+				"superlative.pronominalDeclension.masculine.singular.dative": [
+					"greičiáusiajam"
+				],
+				"superlative.pronominalDeclension.masculine.singular.genitive": [
+					"greičiáusiojo"
+				],
+				"superlative.pronominalDeclension.masculine.singular.instrumental": [
+					"greičiáusiuoju"
+				],
+				"superlative.pronominalDeclension.masculine.singular.locative": [
+					"greičiáusiajame"
+				],
+				"superlative.pronominalDeclension.masculine.singular.nominative": [
+					"greičiáusiasis"
+				],
+				"superlative.pronominalDeclension.masculine.singular.vocative": [
+					"greičiáusiasis"
+				]
+			}
+		},
+		"019a7985-d71c-779a-9911-93f6d661484c": {
+			"plain": "naujas",
+			"cells": {
+				"comparative.declension.feminine.plural.accusative": [
+					"naujesnès"
+				],
+				"comparative.declension.feminine.plural.dative": [
+					"naujesnė̃ms"
+				],
+				"comparative.declension.feminine.plural.genitive": [
+					"naujesnių̃"
+				],
+				"comparative.declension.feminine.plural.instrumental": [
+					"naujesnėmìs"
+				],
+				"comparative.declension.feminine.plural.locative": [
+					"naujesnėsè"
+				],
+				"comparative.declension.feminine.plural.nominative": [
+					"naujèsnės"
+				],
+				"comparative.declension.feminine.plural.vocative": [
+					"naujèsnės"
+				],
+				"comparative.declension.feminine.singular.accusative": [
+					"naujèsnę"
+				],
+				"comparative.declension.feminine.singular.dative": [
+					"naujèsnei"
+				],
+				"comparative.declension.feminine.singular.genitive": [
+					"naujesnė̃s"
+				],
+				"comparative.declension.feminine.singular.instrumental": [
+					"naujesnè"
+				],
+				"comparative.declension.feminine.singular.locative": [
+					"naujèsnėje"
+				],
+				"comparative.declension.feminine.singular.nominative": [
+					"naujèsnė"
+				],
+				"comparative.declension.feminine.singular.vocative": [
+					"naujèsnė"
+				],
+				"comparative.declension.masculine.plural.accusative": [
+					"naujesniùs"
+				],
+				"comparative.declension.masculine.plural.dative": [
+					"naujesníems"
+				],
+				"comparative.declension.masculine.plural.genitive": [
+					"naujesnių̃"
+				],
+				"comparative.declension.masculine.plural.instrumental": [
+					"naujesniaĩs"
+				],
+				"comparative.declension.masculine.plural.locative": [
+					"naujesniuosè"
+				],
+				"comparative.declension.masculine.plural.nominative": [
+					"naujesnì"
+				],
+				"comparative.declension.masculine.plural.vocative": [
+					"naujesnì"
+				],
+				"comparative.declension.masculine.singular.accusative": [
+					"naujèsnį"
+				],
+				"comparative.declension.masculine.singular.dative": [
+					"naujesniám"
+				],
+				"comparative.declension.masculine.singular.genitive": [
+					"naujèsnio"
+				],
+				"comparative.declension.masculine.singular.instrumental": [
+					"naujesniù"
+				],
+				"comparative.declension.masculine.singular.locative": [
+					"naujesniamè"
+				],
+				"comparative.declension.masculine.singular.nominative": [
+					"naujèsnis"
+				],
+				"comparative.declension.masculine.singular.vocative": [
+					"naujèsnis"
+				],
+				"comparative.neuter": [
+					"naujiaũ"
+				],
+				"comparative.pronominalDeclension.feminine.plural.accusative": [
+					"naujesnią́sias"
+				],
+				"comparative.pronominalDeclension.feminine.plural.dative": [
+					"naujesniósioms"
+				],
+				"comparative.pronominalDeclension.feminine.plural.genitive": [
+					"naujesnių̃jų"
+				],
+				"comparative.pronominalDeclension.feminine.plural.instrumental": [
+					"naujesniõsiomis"
+				],
+				"comparative.pronominalDeclension.feminine.plural.locative": [
+					"naujesniõsiose"
+				],
+				"comparative.pronominalDeclension.feminine.plural.nominative": [
+					"naujèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.plural.vocative": [
+					"naujèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.accusative": [
+					"naujèsniąją"
+				],
+				"comparative.pronominalDeclension.feminine.singular.dative": [
+					"naujèsniajai"
+				],
+				"comparative.pronominalDeclension.feminine.singular.genitive": [
+					"naujesniõsios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.instrumental": [
+					"naujesnią́ja"
+				],
+				"comparative.pronominalDeclension.feminine.singular.locative": [
+					"naujesniõjoje"
+				],
+				"comparative.pronominalDeclension.feminine.singular.nominative": [
+					"naujesnióji"
+				],
+				"comparative.pronominalDeclension.feminine.singular.vocative": [
+					"naujesnióji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.accusative": [
+					"naujesniúosius"
+				],
+				"comparative.pronominalDeclension.masculine.plural.dative": [
+					"naujesníesiems"
+				],
+				"comparative.pronominalDeclension.masculine.plural.genitive": [
+					"naujesnių̃jų"
+				],
+				"comparative.pronominalDeclension.masculine.plural.instrumental": [
+					"naujesniaĩsiais"
+				],
+				"comparative.pronominalDeclension.masculine.plural.locative": [
+					"naujesniuõsiuose"
+				],
+				"comparative.pronominalDeclension.masculine.plural.nominative": [
+					"naujesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.vocative": [
+					"naujesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.singular.accusative": [
+					"naujèsnįjį"
+				],
+				"comparative.pronominalDeclension.masculine.singular.dative": [
+					"naujesniájam"
+				],
+				"comparative.pronominalDeclension.masculine.singular.genitive": [
+					"naujèsniojo"
+				],
+				"comparative.pronominalDeclension.masculine.singular.instrumental": [
+					"naujesniúoju"
+				],
+				"comparative.pronominalDeclension.masculine.singular.locative": [
+					"naujesniãjame"
+				],
+				"comparative.pronominalDeclension.masculine.singular.nominative": [
+					"naujesnỹsis"
+				],
+				"comparative.pronominalDeclension.masculine.singular.vocative": [
+					"naujesnỹsis"
+				],
+				"declension.feminine.plural.accusative": [
+					"naujàs"
+				],
+				"declension.feminine.plural.dative": [
+					"naujóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"naujų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"naujomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"naujosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"naũjos"
+				],
+				"declension.feminine.plural.vocative": [
+					"naũjos"
+				],
+				"declension.feminine.singular.accusative": [
+					"naũją"
+				],
+				"declension.feminine.singular.dative": [
+					"naũjai"
+				],
+				"declension.feminine.singular.genitive": [
+					"naujõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"naujà"
+				],
+				"declension.feminine.singular.locative": [
+					"naujojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"naujà"
+				],
+				"declension.feminine.singular.vocative": [
+					"naujà"
+				],
+				"declension.masculine.plural.accusative": [
+					"naujùs"
+				],
+				"declension.masculine.plural.dative": [
+					"naujíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"naujų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"naujaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"naujuosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"naujì"
+				],
+				"declension.masculine.plural.vocative": [
+					"naujì"
+				],
+				"declension.masculine.singular.accusative": [
+					"naũją"
+				],
+				"declension.masculine.singular.dative": [
+					"naujám"
+				],
+				"declension.masculine.singular.genitive": [
+					"naũjo"
+				],
+				"declension.masculine.singular.instrumental": [
+					"naujù"
+				],
+				"declension.masculine.singular.locative": [
+					"naujamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"naũjas"
+				],
+				"declension.masculine.singular.vocative": [
+					"naũjas"
+				],
+				"neuter": [
+					"naũja"
+				],
+				"pronominalDeclension.feminine.plural.accusative": [
+					"naują́sias"
+				],
+				"pronominalDeclension.feminine.plural.dative": [
+					"naujósioms"
+				],
+				"pronominalDeclension.feminine.plural.genitive": [
+					"naujų̃jų"
+				],
+				"pronominalDeclension.feminine.plural.instrumental": [
+					"naujõsiomis"
+				],
+				"pronominalDeclension.feminine.plural.locative": [
+					"naujõsiose"
+				],
+				"pronominalDeclension.feminine.plural.nominative": [
+					"naũjosios"
+				],
+				"pronominalDeclension.feminine.plural.vocative": [
+					"naũjosios"
+				],
+				"pronominalDeclension.feminine.singular.accusative": [
+					"naũjąją"
+				],
+				"pronominalDeclension.feminine.singular.dative": [
+					"naũjajai"
+				],
+				"pronominalDeclension.feminine.singular.genitive": [
+					"naujõsios"
+				],
+				"pronominalDeclension.feminine.singular.instrumental": [
+					"naują́ja"
+				],
+				"pronominalDeclension.feminine.singular.locative": [
+					"naujõjoje"
+				],
+				"pronominalDeclension.feminine.singular.nominative": [
+					"naujóji"
+				],
+				"pronominalDeclension.feminine.singular.vocative": [
+					"naujóji"
+				],
+				"pronominalDeclension.masculine.plural.accusative": [
+					"naujúosius"
+				],
+				"pronominalDeclension.masculine.plural.dative": [
+					"naujíesiems"
+				],
+				"pronominalDeclension.masculine.plural.genitive": [
+					"naujų̃jų"
+				],
+				"pronominalDeclension.masculine.plural.instrumental": [
+					"naujaĩsiais"
+				],
+				"pronominalDeclension.masculine.plural.locative": [
+					"naujuõsiuose"
+				],
+				"pronominalDeclension.masculine.plural.nominative": [
+					"naujíeji"
+				],
+				"pronominalDeclension.masculine.plural.vocative": [
+					"naujíeji"
+				],
+				"pronominalDeclension.masculine.singular.accusative": [
+					"naũjąjį"
+				],
+				"pronominalDeclension.masculine.singular.dative": [
+					"naujájam"
+				],
+				"pronominalDeclension.masculine.singular.genitive": [
+					"naũjojo"
+				],
+				"pronominalDeclension.masculine.singular.instrumental": [
+					"naujúoju"
+				],
+				"pronominalDeclension.masculine.singular.locative": [
+					"naujãjame"
+				],
+				"pronominalDeclension.masculine.singular.nominative": [
+					"naujàsis"
+				],
+				"pronominalDeclension.masculine.singular.vocative": [
+					"naujàsis"
+				],
+				"superlative.declension.feminine.plural.accusative": [
+					"naujiáusias"
+				],
+				"superlative.declension.feminine.plural.dative": [
+					"naujiáusioms"
+				],
+				"superlative.declension.feminine.plural.genitive": [
+					"naujiáusių"
+				],
+				"superlative.declension.feminine.plural.instrumental": [
+					"naujiáusiomis"
+				],
+				"superlative.declension.feminine.plural.locative": [
+					"naujiáusiose"
+				],
+				"superlative.declension.feminine.plural.nominative": [
+					"naujiáusios"
+				],
+				"superlative.declension.feminine.plural.vocative": [
+					"naujiáusios"
+				],
+				"superlative.declension.feminine.singular.accusative": [
+					"naujiáusią"
+				],
+				"superlative.declension.feminine.singular.dative": [
+					"naujiáusiai"
+				],
+				"superlative.declension.feminine.singular.genitive": [
+					"naujiáusios"
+				],
+				"superlative.declension.feminine.singular.instrumental": [
+					"naujiáusia"
+				],
+				"superlative.declension.feminine.singular.locative": [
+					"naujiáusioje"
+				],
+				"superlative.declension.feminine.singular.nominative": [
+					"naujiáusia"
+				],
+				"superlative.declension.feminine.singular.vocative": [
+					"naujiáusia"
+				],
+				"superlative.declension.masculine.plural.accusative": [
+					"naujiáusius"
+				],
+				"superlative.declension.masculine.plural.dative": [
+					"naujiáusiems"
+				],
+				"superlative.declension.masculine.plural.genitive": [
+					"naujiáusių"
+				],
+				"superlative.declension.masculine.plural.instrumental": [
+					"naujiáusiais"
+				],
+				"superlative.declension.masculine.plural.locative": [
+					"naujiáusiuose"
+				],
+				"superlative.declension.masculine.plural.nominative": [
+					"naujiáusi"
+				],
+				"superlative.declension.masculine.plural.vocative": [
+					"naujiáusi"
+				],
+				"superlative.declension.masculine.singular.accusative": [
+					"naujiáusią"
+				],
+				"superlative.declension.masculine.singular.dative": [
+					"naujiáusiam"
+				],
+				"superlative.declension.masculine.singular.genitive": [
+					"naujiáusio"
+				],
+				"superlative.declension.masculine.singular.instrumental": [
+					"naujiáusiu"
+				],
+				"superlative.declension.masculine.singular.locative": [
+					"naujiáusiame"
+				],
+				"superlative.declension.masculine.singular.nominative": [
+					"naujiáusias"
+				],
+				"superlative.declension.masculine.singular.vocative": [
+					"naujiáusias"
+				],
+				"superlative.neuter": [
+					"naujiáusia"
+				],
+				"superlative.pronominalDeclension.feminine.plural.accusative": [
+					"naujiáusiąsias"
+				],
+				"superlative.pronominalDeclension.feminine.plural.dative": [
+					"naujiáusiosioms"
+				],
+				"superlative.pronominalDeclension.feminine.plural.genitive": [
+					"naujiáusiųjų"
+				],
+				"superlative.pronominalDeclension.feminine.plural.instrumental": [
+					"naujiáusiosiomis"
+				],
+				"superlative.pronominalDeclension.feminine.plural.locative": [
+					"naujiáusiosiose"
+				],
+				"superlative.pronominalDeclension.feminine.plural.nominative": [
+					"naujiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.plural.vocative": [
+					"naujiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.accusative": [
+					"naujiáusiąją"
+				],
+				"superlative.pronominalDeclension.feminine.singular.dative": [
+					"naujiáusiajai"
+				],
+				"superlative.pronominalDeclension.feminine.singular.genitive": [
+					"naujiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.instrumental": [
+					"naujiáusiąja"
+				],
+				"superlative.pronominalDeclension.feminine.singular.locative": [
+					"naujiáusiojoje"
+				],
+				"superlative.pronominalDeclension.feminine.singular.nominative": [
+					"naujiáusioji"
+				],
+				"superlative.pronominalDeclension.feminine.singular.vocative": [
+					"naujiáusioji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.accusative": [
+					"naujiáusiuosius"
+				],
+				"superlative.pronominalDeclension.masculine.plural.dative": [
+					"naujiáusiesiems"
+				],
+				"superlative.pronominalDeclension.masculine.plural.genitive": [
+					"naujiáusiųjų"
+				],
+				"superlative.pronominalDeclension.masculine.plural.instrumental": [
+					"naujiáusiaisiais"
+				],
+				"superlative.pronominalDeclension.masculine.plural.locative": [
+					"naujiáusiuosiuose"
+				],
+				"superlative.pronominalDeclension.masculine.plural.nominative": [
+					"naujiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.vocative": [
+					"naujiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.singular.accusative": [
+					"naujiáusiąjį"
+				],
+				"superlative.pronominalDeclension.masculine.singular.dative": [
+					"naujiáusiajam"
+				],
+				"superlative.pronominalDeclension.masculine.singular.genitive": [
+					"naujiáusiojo"
+				],
+				"superlative.pronominalDeclension.masculine.singular.instrumental": [
+					"naujiáusiuoju"
+				],
+				"superlative.pronominalDeclension.masculine.singular.locative": [
+					"naujiáusiajame"
+				],
+				"superlative.pronominalDeclension.masculine.singular.nominative": [
+					"naujiáusiasis"
+				],
+				"superlative.pronominalDeclension.masculine.singular.vocative": [
+					"naujiáusiasis"
+				]
+			}
+		},
+		"019a7985-d71c-7931-b445-93f16e16cbc4": {
+			"plain": "platus",
+			"cells": {
+				"comparative.declension.feminine.plural.accusative": [
+					"platesnès"
+				],
+				"comparative.declension.feminine.plural.dative": [
+					"platesnė̃ms"
+				],
+				"comparative.declension.feminine.plural.genitive": [
+					"platesnių̃"
+				],
+				"comparative.declension.feminine.plural.instrumental": [
+					"platesnėmìs"
+				],
+				"comparative.declension.feminine.plural.locative": [
+					"platesnėsè"
+				],
+				"comparative.declension.feminine.plural.nominative": [
+					"platèsnės"
+				],
+				"comparative.declension.feminine.plural.vocative": [
+					"platèsnės"
+				],
+				"comparative.declension.feminine.singular.accusative": [
+					"platèsnę"
+				],
+				"comparative.declension.feminine.singular.dative": [
+					"platèsnei"
+				],
+				"comparative.declension.feminine.singular.genitive": [
+					"platesnė̃s"
+				],
+				"comparative.declension.feminine.singular.instrumental": [
+					"platesnè"
+				],
+				"comparative.declension.feminine.singular.locative": [
+					"platèsnėje"
+				],
+				"comparative.declension.feminine.singular.nominative": [
+					"platèsnė"
+				],
+				"comparative.declension.feminine.singular.vocative": [
+					"platèsnė"
+				],
+				"comparative.declension.masculine.plural.accusative": [
+					"platesniùs"
+				],
+				"comparative.declension.masculine.plural.dative": [
+					"platesníems"
+				],
+				"comparative.declension.masculine.plural.genitive": [
+					"platesnių̃"
+				],
+				"comparative.declension.masculine.plural.instrumental": [
+					"platesniaĩs"
+				],
+				"comparative.declension.masculine.plural.locative": [
+					"platesniuosè"
+				],
+				"comparative.declension.masculine.plural.nominative": [
+					"platesnì"
+				],
+				"comparative.declension.masculine.plural.vocative": [
+					"platesnì"
+				],
+				"comparative.declension.masculine.singular.accusative": [
+					"platèsnį"
+				],
+				"comparative.declension.masculine.singular.dative": [
+					"platesniám"
+				],
+				"comparative.declension.masculine.singular.genitive": [
+					"platèsnio"
+				],
+				"comparative.declension.masculine.singular.instrumental": [
+					"platesniù"
+				],
+				"comparative.declension.masculine.singular.locative": [
+					"platesniamè"
+				],
+				"comparative.declension.masculine.singular.nominative": [
+					"platèsnis"
+				],
+				"comparative.declension.masculine.singular.vocative": [
+					"platèsnis"
+				],
+				"comparative.neuter": [
+					"plačiaũ"
+				],
+				"comparative.pronominalDeclension.feminine.plural.accusative": [
+					"platesnią́sias"
+				],
+				"comparative.pronominalDeclension.feminine.plural.dative": [
+					"platesniósioms"
+				],
+				"comparative.pronominalDeclension.feminine.plural.genitive": [
+					"platesnių̃jų"
+				],
+				"comparative.pronominalDeclension.feminine.plural.instrumental": [
+					"platesniõsiomis"
+				],
+				"comparative.pronominalDeclension.feminine.plural.locative": [
+					"platesniõsiose"
+				],
+				"comparative.pronominalDeclension.feminine.plural.nominative": [
+					"platèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.plural.vocative": [
+					"platèsniosios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.accusative": [
+					"platèsniąją"
+				],
+				"comparative.pronominalDeclension.feminine.singular.dative": [
+					"platèsniajai"
+				],
+				"comparative.pronominalDeclension.feminine.singular.genitive": [
+					"platesniõsios"
+				],
+				"comparative.pronominalDeclension.feminine.singular.instrumental": [
+					"platesnią́ja"
+				],
+				"comparative.pronominalDeclension.feminine.singular.locative": [
+					"platesniõjoje"
+				],
+				"comparative.pronominalDeclension.feminine.singular.nominative": [
+					"platesnióji"
+				],
+				"comparative.pronominalDeclension.feminine.singular.vocative": [
+					"platesnióji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.accusative": [
+					"platesniúosius"
+				],
+				"comparative.pronominalDeclension.masculine.plural.dative": [
+					"platesníesiems"
+				],
+				"comparative.pronominalDeclension.masculine.plural.genitive": [
+					"platesnių̃jų"
+				],
+				"comparative.pronominalDeclension.masculine.plural.instrumental": [
+					"platesniaĩsiais"
+				],
+				"comparative.pronominalDeclension.masculine.plural.locative": [
+					"platesniuõsiuose"
+				],
+				"comparative.pronominalDeclension.masculine.plural.nominative": [
+					"platesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.plural.vocative": [
+					"platesníeji"
+				],
+				"comparative.pronominalDeclension.masculine.singular.accusative": [
+					"platèsnįjį"
+				],
+				"comparative.pronominalDeclension.masculine.singular.dative": [
+					"platesniájam"
+				],
+				"comparative.pronominalDeclension.masculine.singular.genitive": [
+					"platèsniojo"
+				],
+				"comparative.pronominalDeclension.masculine.singular.instrumental": [
+					"platesniúoju"
+				],
+				"comparative.pronominalDeclension.masculine.singular.locative": [
+					"platesniãjame"
+				],
+				"comparative.pronominalDeclension.masculine.singular.nominative": [
+					"platesnỹsis"
+				],
+				"comparative.pronominalDeclension.masculine.singular.vocative": [
+					"platesnỹsis"
+				],
+				"declension.feminine.plural.accusative": [
+					"plačiàs"
+				],
+				"declension.feminine.plural.dative": [
+					"plačióms"
+				],
+				"declension.feminine.plural.genitive": [
+					"plačių̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"plačiomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"plačiosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"plãčios"
+				],
+				"declension.feminine.plural.vocative": [
+					"plãčios"
+				],
+				"declension.feminine.singular.accusative": [
+					"plãčią"
+				],
+				"declension.feminine.singular.dative": [
+					"plãčiai"
+				],
+				"declension.feminine.singular.genitive": [
+					"plačiõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"plačià"
+				],
+				"declension.feminine.singular.locative": [
+					"plačiojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"platì"
+				],
+				"declension.feminine.singular.vocative": [
+					"platì"
+				],
+				"declension.masculine.plural.accusative": [
+					"plačiùs"
+				],
+				"declension.masculine.plural.dative": [
+					"platíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"plačių̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"plačiaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"plačiuosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"plãtūs"
+				],
+				"declension.masculine.plural.vocative": [
+					"plãtūs"
+				],
+				"declension.masculine.singular.accusative": [
+					"plãtų"
+				],
+				"declension.masculine.singular.dative": [
+					"plačiám"
+				],
+				"declension.masculine.singular.genitive": [
+					"plataũs"
+				],
+				"declension.masculine.singular.instrumental": [
+					"plačiù"
+				],
+				"declension.masculine.singular.locative": [
+					"plačiamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"platùs"
+				],
+				"declension.masculine.singular.vocative": [
+					"platùs"
+				],
+				"neuter": [
+					"platù"
+				],
+				"pronominalDeclension.feminine.plural.accusative": [
+					"plačią́sias"
+				],
+				"pronominalDeclension.feminine.plural.dative": [
+					"plačiósioms"
+				],
+				"pronominalDeclension.feminine.plural.genitive": [
+					"plačių̃jų"
+				],
+				"pronominalDeclension.feminine.plural.instrumental": [
+					"plačiõsiomis"
+				],
+				"pronominalDeclension.feminine.plural.locative": [
+					"plačiõsiose"
+				],
+				"pronominalDeclension.feminine.plural.nominative": [
+					"plãčiosios"
+				],
+				"pronominalDeclension.feminine.plural.vocative": [
+					"plãčiosios"
+				],
+				"pronominalDeclension.feminine.singular.accusative": [
+					"plãčiąją"
+				],
+				"pronominalDeclension.feminine.singular.dative": [
+					"plãčiajai"
+				],
+				"pronominalDeclension.feminine.singular.genitive": [
+					"plačiõsios"
+				],
+				"pronominalDeclension.feminine.singular.instrumental": [
+					"plačią́ja"
+				],
+				"pronominalDeclension.feminine.singular.locative": [
+					"plačiõjoje"
+				],
+				"pronominalDeclension.feminine.singular.nominative": [
+					"plačióji"
+				],
+				"pronominalDeclension.feminine.singular.vocative": [
+					"plačióji"
+				],
+				"pronominalDeclension.masculine.plural.accusative": [
+					"plačiúosius"
+				],
+				"pronominalDeclension.masculine.plural.dative": [
+					"platíesiems"
+				],
+				"pronominalDeclension.masculine.plural.genitive": [
+					"plačių̃jų"
+				],
+				"pronominalDeclension.masculine.plural.instrumental": [
+					"plačiaĩsiais"
+				],
+				"pronominalDeclension.masculine.plural.locative": [
+					"plačiuõsiuose"
+				],
+				"pronominalDeclension.masculine.plural.nominative": [
+					"platíeji"
+				],
+				"pronominalDeclension.masculine.plural.vocative": [
+					"platíeji"
+				],
+				"pronominalDeclension.masculine.singular.accusative": [
+					"plãtųjį"
+				],
+				"pronominalDeclension.masculine.singular.dative": [
+					"plačiájam"
+				],
+				"pronominalDeclension.masculine.singular.genitive": [
+					"plãčiojo"
+				],
+				"pronominalDeclension.masculine.singular.instrumental": [
+					"plačiúoju"
+				],
+				"pronominalDeclension.masculine.singular.locative": [
+					"plačiãjame"
+				],
+				"pronominalDeclension.masculine.singular.nominative": [
+					"platùsis"
+				],
+				"pronominalDeclension.masculine.singular.vocative": [
+					"platùsis"
+				],
+				"superlative.declension.feminine.plural.accusative": [
+					"plačiáusias"
+				],
+				"superlative.declension.feminine.plural.dative": [
+					"plačiáusioms"
+				],
+				"superlative.declension.feminine.plural.genitive": [
+					"plačiáusių"
+				],
+				"superlative.declension.feminine.plural.instrumental": [
+					"plačiáusiomis"
+				],
+				"superlative.declension.feminine.plural.locative": [
+					"plačiáusiose"
+				],
+				"superlative.declension.feminine.plural.nominative": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.plural.vocative": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.singular.accusative": [
+					"plačiáusią"
+				],
+				"superlative.declension.feminine.singular.dative": [
+					"plačiáusiai"
+				],
+				"superlative.declension.feminine.singular.genitive": [
+					"plačiáusios"
+				],
+				"superlative.declension.feminine.singular.instrumental": [
+					"plačiáusia"
+				],
+				"superlative.declension.feminine.singular.locative": [
+					"plačiáusioje"
+				],
+				"superlative.declension.feminine.singular.nominative": [
+					"plačiáusia"
+				],
+				"superlative.declension.feminine.singular.vocative": [
+					"plačiáusia"
+				],
+				"superlative.declension.masculine.plural.accusative": [
+					"plačiáusius"
+				],
+				"superlative.declension.masculine.plural.dative": [
+					"plačiáusiems"
+				],
+				"superlative.declension.masculine.plural.genitive": [
+					"plačiáusių"
+				],
+				"superlative.declension.masculine.plural.instrumental": [
+					"plačiáusiais"
+				],
+				"superlative.declension.masculine.plural.locative": [
+					"plačiáusiuose"
+				],
+				"superlative.declension.masculine.plural.nominative": [
+					"plačiáusi"
+				],
+				"superlative.declension.masculine.plural.vocative": [
+					"plačiáusi"
+				],
+				"superlative.declension.masculine.singular.accusative": [
+					"plačiáusią"
+				],
+				"superlative.declension.masculine.singular.dative": [
+					"plačiáusiam"
+				],
+				"superlative.declension.masculine.singular.genitive": [
+					"plačiáusio"
+				],
+				"superlative.declension.masculine.singular.instrumental": [
+					"plačiáusiu"
+				],
+				"superlative.declension.masculine.singular.locative": [
+					"plačiáusiame"
+				],
+				"superlative.declension.masculine.singular.nominative": [
+					"plačiáusias"
+				],
+				"superlative.declension.masculine.singular.vocative": [
+					"plačiáusias"
+				],
+				"superlative.neuter": [
+					"plačiáusia"
+				],
+				"superlative.pronominalDeclension.feminine.plural.accusative": [
+					"plačiáusiąsias"
+				],
+				"superlative.pronominalDeclension.feminine.plural.dative": [
+					"plačiáusiosioms"
+				],
+				"superlative.pronominalDeclension.feminine.plural.genitive": [
+					"plačiáusiųjų"
+				],
+				"superlative.pronominalDeclension.feminine.plural.instrumental": [
+					"plačiáusiosiomis"
+				],
+				"superlative.pronominalDeclension.feminine.plural.locative": [
+					"plačiáusiosiose"
+				],
+				"superlative.pronominalDeclension.feminine.plural.nominative": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.plural.vocative": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.accusative": [
+					"plačiáusiąją"
+				],
+				"superlative.pronominalDeclension.feminine.singular.dative": [
+					"plačiáusiajai"
+				],
+				"superlative.pronominalDeclension.feminine.singular.genitive": [
+					"plačiáusiosios"
+				],
+				"superlative.pronominalDeclension.feminine.singular.instrumental": [
+					"plačiáusiąja"
+				],
+				"superlative.pronominalDeclension.feminine.singular.locative": [
+					"plačiáusiojoje"
+				],
+				"superlative.pronominalDeclension.feminine.singular.nominative": [
+					"plačiáusioji"
+				],
+				"superlative.pronominalDeclension.feminine.singular.vocative": [
+					"plačiáusioji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.accusative": [
+					"plačiáusiuosius"
+				],
+				"superlative.pronominalDeclension.masculine.plural.dative": [
+					"plačiáusiesiems"
+				],
+				"superlative.pronominalDeclension.masculine.plural.genitive": [
+					"plačiáusiųjų"
+				],
+				"superlative.pronominalDeclension.masculine.plural.instrumental": [
+					"plačiáusiaisiais"
+				],
+				"superlative.pronominalDeclension.masculine.plural.locative": [
+					"plačiáusiuosiuose"
+				],
+				"superlative.pronominalDeclension.masculine.plural.nominative": [
+					"plačiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.plural.vocative": [
+					"plačiáusieji"
+				],
+				"superlative.pronominalDeclension.masculine.singular.accusative": [
+					"plačiáusiąjį"
+				],
+				"superlative.pronominalDeclension.masculine.singular.dative": [
+					"plačiáusiajam"
+				],
+				"superlative.pronominalDeclension.masculine.singular.genitive": [
+					"plačiáusiojo"
+				],
+				"superlative.pronominalDeclension.masculine.singular.instrumental": [
+					"plačiáusiuoju"
+				],
+				"superlative.pronominalDeclension.masculine.singular.locative": [
+					"plačiáusiajame"
+				],
+				"superlative.pronominalDeclension.masculine.singular.nominative": [
+					"plačiáusiasis"
+				],
+				"superlative.pronominalDeclension.masculine.singular.vocative": [
+					"plačiáusiasis"
+				]
+			}
+		},
+		"01a1db16-77b5-75f9-b315-3da2c8774e70": {
+			"plain": "miškas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"miškùs"
+				],
+				"declension.plural.dative": [
+					"miškáms"
+				],
+				"declension.plural.genitive": [
+					"miškų̃"
+				],
+				"declension.plural.instrumental": [
+					"miškaĩs"
+				],
+				"declension.plural.locative": [
+					"miškuosè"
+				],
+				"declension.plural.nominative": [
+					"miškaĩ"
+				],
+				"declension.plural.vocative": [
+					"miškaĩ"
+				],
+				"declension.singular.accusative": [
+					"mìšką"
+				],
+				"declension.singular.dative": [
+					"mìškui"
+				],
+				"declension.singular.genitive": [
+					"mìško"
+				],
+				"declension.singular.instrumental": [
+					"miškù"
+				],
+				"declension.singular.locative": [
+					"miškè"
+				],
+				"declension.singular.nominative": [
+					"mìškas"
+				],
+				"declension.singular.vocative": [
+					"mìške"
+				]
+			}
+		},
+		"01a1db16-77bd-725a-b853-7aa1bb16cd3d": {
+			"plain": "automobilis",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"automobiliùs"
+				],
+				"declension.plural.dative": [
+					"automobìliams"
+				],
+				"declension.plural.genitive": [
+					"automobìlių"
+				],
+				"declension.plural.instrumental": [
+					"automobìliais"
+				],
+				"declension.plural.locative": [
+					"automobìliuose"
+				],
+				"declension.plural.nominative": [
+					"automobìliai"
+				],
+				"declension.plural.vocative": [
+					"automobìliai"
+				],
+				"declension.singular.accusative": [
+					"automobìlį"
+				],
+				"declension.singular.dative": [
+					"automobìliui"
+				],
+				"declension.singular.genitive": [
+					"automobìlio"
+				],
+				"declension.singular.instrumental": [
+					"automobiliù"
+				],
+				"declension.singular.locative": [
+					"automobìlyje"
+				],
+				"declension.singular.nominative": [
+					"automobìlis"
+				],
+				"declension.singular.vocative": [
+					"automobìli"
+				]
+			}
+		},
+		"01a1db16-77bf-746d-a8bd-b17468828054": {
+			"plain": "autobusas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"autobusùs"
+				],
+				"declension.plural.dative": [
+					"autobùsams"
+				],
+				"declension.plural.genitive": [
+					"autobùsų"
+				],
+				"declension.plural.instrumental": [
+					"autobùsais"
+				],
+				"declension.plural.locative": [
+					"autobùsuose"
+				],
+				"declension.plural.nominative": [
+					"autobùsai"
+				],
+				"declension.plural.vocative": [
+					"autobùsai"
+				],
+				"declension.singular.accusative": [
+					"autobùsą"
+				],
+				"declension.singular.dative": [
+					"autobùsui"
+				],
+				"declension.singular.genitive": [
+					"autobùso"
+				],
+				"declension.singular.instrumental": [
+					"autobusù"
+				],
+				"declension.singular.locative": [
+					"autobusè"
+				],
+				"declension.singular.nominative": [
+					"autobùsas"
+				],
+				"declension.singular.vocative": [
+					"autobùse"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-69ed2b06d4aa": {
+			"plain": "vakar",
+			"cells": {
+				"baseForm": [
+					"vãkar"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-70fec1da302b": {
+			"plain": "rytoj",
+			"cells": {
+				"baseForm": [
+					"rytój"
+				]
+			}
+		},
+		"01a24c77-b677-7580-8677-283c5cee703c": {
+			"plain": "aš",
+			"cells": {
+				"declension.singular.accusative": [
+					"manè"
+				],
+				"declension.singular.dative": [
+					"mán"
+				],
+				"declension.singular.genitive": [
+					"manę̃s"
+				],
+				"declension.singular.instrumental": [
+					"manimì"
+				],
+				"declension.singular.locative": [
+					"manyjè"
+				],
+				"declension.singular.nominative": [
+					"aš"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-bcf48ec05c97": {
+			"plain": "tu",
+			"cells": {
+				"declension.singular.accusative": [
+					"tavè"
+				],
+				"declension.singular.dative": [
+					"táu"
+				],
+				"declension.singular.genitive": [
+					"tavę̃s"
+				],
+				"declension.singular.instrumental": [
+					"tavimì"
+				],
+				"declension.singular.locative": [
+					"tavyjè"
+				],
+				"declension.singular.nominative": [
+					"tù"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-c2e90ff25b1f": {
+			"plain": "mes",
+			"cells": {
+				"declension.plural.accusative": [
+					"mùs"
+				],
+				"declension.plural.dative": [
+					"mùms"
+				],
+				"declension.plural.genitive": [
+					"mū́sų"
+				],
+				"declension.plural.instrumental": [
+					"mumìs"
+				],
+				"declension.plural.locative": [
+					"mumysè"
+				],
+				"declension.plural.nominative": [
+					"mẽs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-62b2be578c11": {
+			"plain": "jūs",
+			"cells": {
+				"declension.plural.accusative": [
+					"jùs"
+				],
+				"declension.plural.dative": [
+					"jùms"
+				],
+				"declension.plural.genitive": [
+					"jū́sų"
+				],
+				"declension.plural.instrumental": [
+					"jumìs"
+				],
+				"declension.plural.locative": [
+					"jumysè"
+				],
+				"declension.plural.nominative": [
+					"jū̃s"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-67a5c9a6399c": {
+			"plain": "jis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"jàs"
+				],
+				"declension.feminine.plural.dative": [
+					"jóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"jomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"josè"
+				],
+				"declension.feminine.plural.nominative": [
+					"jõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"ją̃"
+				],
+				"declension.feminine.singular.dative": [
+					"jái"
+				],
+				"declension.feminine.singular.genitive": [
+					"jõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"jà"
+				],
+				"declension.feminine.singular.locative": [
+					"jojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"jì"
+				],
+				"declension.masculine.plural.accusative": [
+					"juõs"
+				],
+				"declension.masculine.plural.dative": [
+					"jíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"jaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"juosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"jiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"jį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"jám"
+				],
+				"declension.masculine.singular.genitive": [
+					"jõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"juõ"
+				],
+				"declension.masculine.singular.locative": [
+					"jamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"jìs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-6addf4cfdba0": {
+			"plain": "šis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"šiàs"
+				],
+				"declension.feminine.plural.dative": [
+					"šióms"
+				],
+				"declension.feminine.plural.genitive": [
+					"šių̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"šiomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"šiosè"
+				],
+				"declension.feminine.plural.nominative": [
+					"šiõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"šią̃"
+				],
+				"declension.feminine.singular.dative": [
+					"šiái"
+				],
+				"declension.feminine.singular.genitive": [
+					"šiõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"šià"
+				],
+				"declension.feminine.singular.locative": [
+					"šiojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"šì"
+				],
+				"declension.masculine.plural.accusative": [
+					"šiuõs"
+				],
+				"declension.masculine.plural.dative": [
+					"šíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"šių̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"šiaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"šiuosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"šiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"šį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"šiám"
+				],
+				"declension.masculine.singular.genitive": [
+					"šiõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"šiuõ"
+				],
+				"declension.masculine.singular.locative": [
+					"šiamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"šìs"
+				]
+			}
+		},
+		"01a24cc2-b7ac-76db-8086-1581c4a85f99": {
+			"plain": "į",
+			"cells": {
+				"baseForm": [
+					"į"
+				]
+			}
+		},
+		"01a24cc2-b7ae-762a-a5d7-f12e1cb35ff5": {
+			"plain": "per",
+			"cells": {
+				"baseForm": [
+					"per"
+				]
+			}
+		},
+		"01a24cc2-b7b0-7207-91ab-83ae411fd153": {
+			"plain": "Vilnius",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Vìlnius"
+				],
+				"declension.plural.dative": [
+					"Vìlniams"
+				],
+				"declension.plural.genitive": [
+					"Vìlnių"
+				],
+				"declension.plural.instrumental": [
+					"Vìlniais"
+				],
+				"declension.plural.locative": [
+					"Vìlniuose"
+				],
+				"declension.plural.nominative": [
+					"Vìlniai"
+				],
+				"declension.plural.vocative": [
+					"Vìlniai"
+				],
+				"declension.singular.accusative": [
+					"Vìlnių"
+				],
+				"declension.singular.dative": [
+					"Vìlniui"
+				],
+				"declension.singular.genitive": [
+					"Vìlniaus"
+				],
+				"declension.singular.instrumental": [
+					"Vìlniumi"
+				],
+				"declension.singular.locative": [
+					"Vìlniuje"
+				],
+				"declension.singular.nominative": [
+					"Vìlnius"
+				],
+				"declension.singular.vocative": [
+					"Vìlniau"
+				]
+			}
+		},
+		"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85": {
+			"plain": "Kaunas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Káunus"
+				],
+				"declension.plural.dative": [
+					"Káunams"
+				],
+				"declension.plural.genitive": [
+					"Káunų"
+				],
+				"declension.plural.instrumental": [
+					"Káunais"
+				],
+				"declension.plural.locative": [
+					"Káunuose"
+				],
+				"declension.plural.nominative": [
+					"Káunai"
+				],
+				"declension.plural.vocative": [
+					"Káunai"
+				],
+				"declension.singular.accusative": [
+					"Káuną"
+				],
+				"declension.singular.dative": [
+					"Káunui"
+				],
+				"declension.singular.genitive": [
+					"Káuno"
+				],
+				"declension.singular.instrumental": [
+					"Káunu"
+				],
+				"declension.singular.locative": [
+					"Káune"
+				],
+				"declension.singular.nominative": [
+					"Káunas"
+				],
+				"declension.singular.vocative": [
+					"Káune"
+				]
+			}
+		},
+		"01a24cc2-b7b6-752b-834f-50d799ec2889": {
+			"plain": "Klaipėda",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Klaĩpėdas"
+				],
+				"declension.plural.dative": [
+					"Klaĩpėdoms"
+				],
+				"declension.plural.genitive": [
+					"Klaĩpėdų"
+				],
+				"declension.plural.instrumental": [
+					"Klaĩpėdomis"
+				],
+				"declension.plural.locative": [
+					"Klaĩpėdose"
+				],
+				"declension.plural.nominative": [
+					"Klaĩpėdos"
+				],
+				"declension.plural.vocative": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.accusative": [
+					"Klaĩpėdą"
+				],
+				"declension.singular.dative": [
+					"Klaĩpėdai"
+				],
+				"declension.singular.genitive": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.instrumental": [
+					"Klaĩpėda"
+				],
+				"declension.singular.locative": [
+					"Klaĩpėdoje"
+				],
+				"declension.singular.nominative": [
+					"Klaĩpėda"
+				],
+				"declension.singular.vocative": [
+					"Klaĩpėda"
+				]
+			}
+		},
+		"01a24cc2-b7b8-7144-a021-1ab19e7fde68": {
+			"plain": "Palanga",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Palangàs"
+				],
+				"declension.plural.dative": [
+					"Palañgoms"
+				],
+				"declension.plural.genitive": [
+					"Palañgų"
+				],
+				"declension.plural.instrumental": [
+					"Palañgomis"
+				],
+				"declension.plural.locative": [
+					"Palañgose"
+				],
+				"declension.plural.nominative": [
+					"Palañgos"
+				],
+				"declension.plural.vocative": [
+					"Palañgos"
+				],
+				"declension.singular.accusative": [
+					"Palañgą"
+				],
+				"declension.singular.dative": [
+					"Palañgai"
+				],
+				"declension.singular.genitive": [
+					"Palañgos"
+				],
+				"declension.singular.instrumental": [
+					"Palangà"
+				],
+				"declension.singular.locative": [
+					"Palañgoje"
+				],
+				"declension.singular.nominative": [
+					"Palangà"
+				],
+				"declension.singular.vocative": [
+					"Palañga"
+				]
+			}
+		},
+		"01a24d57-6012-7018-85c6-664e8278ea03": {
+			"plain": "dabar",
+			"cells": {
+				"baseForm": [
+					"dabar̃"
+				]
+			}
+		},
+		"01a24d57-6014-76f9-891f-cbd46ed35033": {
+			"plain": "pernai",
+			"cells": {
+				"baseForm": [
+					"pérnai"
+				]
+			}
+		}
+	}
+}
