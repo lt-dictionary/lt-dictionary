@@ -1,0 +1,92 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/cases.schema.json",
+	"title": "The seven cases: per case its endings in every noun declension and adjective type, an example word of each, its numerals and a description",
+	"type": "object",
+	"properties": {
+		"cases": {
+			"type": "array",
+			"description": "One entry per case, in the order nominative, genitive, dative, accusative, instrumental, locative, vocative.",
+			"items": { "$ref": "#/$defs/case" },
+			"minItems": 7,
+			"maxItems": 7
+		}
+	},
+	"required": ["cases"],
+	"additionalProperties": false,
+	"$defs": {
+		"case": {
+			"type": "object",
+			"properties": {
+				"case": { "enum": ["nominative", "genitive", "dative", "accusative", "instrumental", "locative", "vocative"] },
+				"description": { "type": "string", "minLength": 1, "description": "What the case is used for, in Lithuanian, written by an agent." },
+				"numerals": {
+					"type": "object",
+					"description": "The numerals one to nine in this case, with stress marks: the singular of víenas or vienà, and the plural range of two to nine joined by an en dash.",
+					"properties": { "masculine": { "$ref": "#/$defs/numerals" }, "feminine": { "$ref": "#/$defs/numerals" } },
+					"required": ["masculine", "feminine"],
+					"additionalProperties": false
+				},
+				"nouns": { "type": "array", "items": { "$ref": "#/$defs/declension" }, "minItems": 1 },
+				"adjectives": { "type": "array", "items": { "$ref": "#/$defs/adjectiveType" }, "minItems": 1 }
+			},
+			"required": ["case", "numerals", "nouns", "adjectives"],
+			"additionalProperties": false
+		},
+		"numerals": {
+			"type": "object",
+			"properties": { "singular": { "type": "string", "minLength": 1 }, "plural": { "type": "string", "minLength": 1 } },
+			"required": ["singular", "plural"],
+			"additionalProperties": false
+		},
+		"endings": {
+			"type": "array",
+			"description": "The endings without stress marks, in the order the rules list them.",
+			"items": { "type": "string", "minLength": 1 },
+			"minItems": 1
+		},
+		"example": {
+			"type": "object",
+			"properties": {
+				"baseForm": { "type": "string", "minLength": 1, "description": "The example word's base form with stress marks." },
+				"entry": { "type": "string", "pattern": "^(noun|adjective)/[a-z0-9-]+$", "description": "The example's entry key, when the release publishes the entry." }
+			},
+			"required": ["baseForm"],
+			"additionalProperties": false
+		},
+		"declension": {
+			"type": "object",
+			"properties": {
+				"key": { "type": "string", "minLength": 1 },
+				"gender": { "enum": ["masculine", "feminine"], "description": "The gender most nouns of the declension have." },
+				"nominative": { "type": "string", "minLength": 1, "description": "The nominative singular ending, without stress marks." },
+				"example": { "$ref": "#/$defs/example" },
+				"singular": { "$ref": "#/$defs/endings" },
+				"plural": { "$ref": "#/$defs/endings" }
+			},
+			"required": ["key", "gender", "nominative", "example", "singular", "plural"],
+			"additionalProperties": false
+		},
+		"adjectiveGender": {
+			"type": "object",
+			"properties": {
+				"nominative": { "type": "string", "minLength": 1 },
+				"singular": { "$ref": "#/$defs/endings" },
+				"plural": { "$ref": "#/$defs/endings" }
+			},
+			"required": ["nominative", "singular", "plural"],
+			"additionalProperties": false
+		},
+		"adjectiveType": {
+			"type": "object",
+			"properties": {
+				"key": { "type": "string", "minLength": 1 },
+				"example": { "$ref": "#/$defs/example" },
+				"masculine": { "$ref": "#/$defs/adjectiveGender" },
+				"feminine": { "$ref": "#/$defs/adjectiveGender" }
+			},
+			"required": ["key", "example", "masculine", "feminine"],
+			"additionalProperties": false
+		}
+	}
+}
