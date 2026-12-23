@@ -96,18 +96,79 @@ export function exercise(parts: Parts, forms: Forms, choices: Choices, seed: num
 	return 'problems' in result ? result : { exercise: result.exercise, sentence: composed.sentence };
 }
 
-const prepared = (text: string) => removeStress(text).toLowerCase().trim().replace(/\s+/g, ' ');
+const singleSpaced = (text: string) => text.trim().replace(/\s+/g, ' ');
+const prepared = (text: string) => singleSpaced(removeStress(text).toLowerCase());
 
-/** Whether an answer is right: stress marks, letter case and extra spaces do not count, other letters do. */
-export function check(ex: Exercise, input: string): boolean {
-	const given = prepared(input);
+/** Every right answer as one text: a variant of each blanked token, joined by spaces. */
+function joinedAnswers(ex: Exercise): string[] {
 	let joined = [''];
 	for (const variants of ex.answer) {
 		const next: string[] = [];
 		for (const start of joined) for (const form of variants) next.push(start ? `${start} ${form}` : form);
 		joined = next;
 	}
-	return joined.some((answer) => prepared(answer) === given);
+	return joined;
+}
+
+/** Whether an answer is right: stress marks, letter case and extra spaces do not count, other letters do. */
+export function check(ex: Exercise, input: string): boolean {
+	const given = prepared(input);
+	return joinedAnswers(ex).some((answer) => prepared(answer) === given);
+}
+
+/** A letter with its stress marks. `wrong` is an extra or changed letter in the typed answer, a missing or changed one in the right answer. */
+export type Letter = { text: string; mark: 'same' | 'wrong' };
+export type Comparison = { typed: Letter[]; right: Letter[] };
+
+// Split in NFD, because a letter such as ė̃ has no precomposed form. The marks are listed as a range,
+// because the site's scripts are ES2017, which has no \p{M}.
+const lettersOf = (text: string) => (text.normalize('NFD').match(/[^\u0300-\u036f][\u0300-\u036f]*/gu) ?? []).map((letter) => letter.normalize('NFC'));
+
+// Not `prepared`, which would trim a space between words away.
+const letterKey = (letter: string) => removeStress(letter).toLowerCase();
+
+/** `distances[i][j]` is the fewest differences between the first `i` typed and the first `j` right letters. */
+function distancesOf(typed: string[], right: string[]): number[][] {
+	const distances = [[0, ...right.map((_, j) => j + 1)]];
+	for (let i = 1; i <= typed.length; i++) {
+		const row = [i];
+		for (let j = 1; j <= right.length; j++)
+			row.push(Math.min(distances[i - 1][j - 1] + (typed[i - 1] === right[j - 1] ? 0 : 1), row[j - 1] + 1, distances[i - 1][j] + 1));
+		distances.push(row);
+	}
+	return distances;
+}
+
+/**
+ * The typed answer and the right answer nearest to it, letter by letter, where letters are the same
+ * as `check` takes them. Of equally near answers the first is taken.
+ */
+export function compare(ex: Exercise, input: string): Comparison {
+	const typed = lettersOf(singleSpaced(input));
+	const typedKeys = typed.map(letterKey);
+	let best: { right: string[]; keys: string[]; distances: number[][]; distance: number } | undefined;
+	for (const answer of joinedAnswers(ex)) {
+		const right = lettersOf(answer);
+		const keys = right.map(letterKey);
+		const distances = distancesOf(typedKeys, keys);
+		const distance = distances[typed.length][right.length];
+		if (!best || distance < best.distance) best = { right, keys, distances, distance };
+	}
+	const { right, keys, distances } = best ?? { right: [], keys: [], distances: distancesOf(typedKeys, []) };
+	const result: Comparison = { typed: typed.map((text) => ({ text, mark: 'wrong' })), right: right.map((text) => ({ text, mark: 'wrong' })) };
+	let i = typed.length;
+	let j = right.length;
+	while (i > 0 && j > 0) {
+		if (typedKeys[i - 1] === keys[j - 1]) {
+			result.typed[--i].mark = 'same';
+			result.right[--j].mark = 'same';
+		} else if (distances[i][j] === distances[i - 1][j - 1] + 1) {
+			i--;
+			j--;
+		} else if (distances[i][j] === distances[i][j - 1] + 1) j--;
+		else i--;
+	}
+	return result;
 }
 
 /** The exercise as text: the blank as `___`, followed by the hint in brackets when asked. */
