@@ -181,7 +181,7 @@
 			"required": ["text"],
 			"additionalProperties": false
 		},
-		"role": { "enum": ["PAT", "MEANS", "ROUTE", "DIR3"] },
+		"role": { "enum": ["PAT", "MEANS", "ROUTE", "DIR3", "LOC"] },
 		"governedCase": { "enum": ["genitive", "dative", "accusative", "instrumental", "locative"] },
 		"translationLists": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
 		"translationTexts": { "type": "object", "additionalProperties": { "type": "string" } },

@@ -1,0 +1,2408 @@
+{
+	"verb": "verb/gyventi",
+	"parts": {
+		"frame": {
+			"verb": {
+				"id": "019a7587-a633-78a4-96c9-bca498c02632",
+				"label": "gyventi"
+			},
+			"slots": [
+				{
+					"role": "LOC",
+					"case": "locative",
+					"fillers": [
+						{
+							"category": "cities"
+						},
+						{
+							"category": "countries"
+						}
+					]
+				}
+			]
+		},
+		"modifiers": {},
+		"markers": {
+			"present": [
+				{
+					"id": "01a24d57-6012-7018-85c6-664e8278ea03",
+					"label": "dabar"
+				}
+			],
+			"past": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-69ed2b06d4aa",
+					"label": "vakar"
+				},
+				{
+					"id": "01a24d57-6014-76f9-891f-cbd46ed35033",
+					"label": "pernai"
+				}
+			],
+			"future": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-70fec1da302b",
+					"label": "rytoj"
+				}
+			]
+		},
+		"subjects": [
+			{
+				"id": "01a24c77-b677-7580-8677-283c5cee703c",
+				"label": "aš",
+				"cell": "declension.singular.nominative",
+				"person": "first",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-bcf48ec05c97",
+				"label": "tu",
+				"cell": "declension.singular.nominative",
+				"person": "second",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.feminine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-c2e90ff25b1f",
+				"label": "mes",
+				"cell": "declension.plural.nominative",
+				"person": "first",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-62b2be578c11",
+				"label": "jūs",
+				"cell": "declension.plural.nominative",
+				"person": "second",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.plural.nominative",
+				"person": "third",
+				"number": "plural"
+			}
+		],
+		"members": {
+			"cities": [
+				"01a24cc2-b7b0-7207-91ab-83ae411fd153",
+				"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85",
+				"01a24cc2-b7b6-752b-834f-50d799ec2889",
+				"01a24cc2-b7b8-7144-a021-1ab19e7fde68"
+			],
+			"countries": [
+				"01a23299-cdaf-704c-a0ee-a9648dc24691",
+				"01a23299-cdaf-704c-a0ee-a290e8bfee7a",
+				"01a23299-cdaf-704c-a0ee-74c9c9d95b3d",
+				"01a23299-cdaf-704c-a0ee-a6d7ef36d6c3",
+				"01a23299-a02b-72b9-9c3f-ab57dbf3cb94",
+				"01a23299-cdb0-722d-8da2-e4111ee71bc1",
+				"01a23299-cdaf-704c-a0ee-522615101f8b",
+				"01a23299-cdaf-704c-a0ee-5ed2c771c2bf",
+				"01a23299-cdaf-704c-a0ee-65d321766d2c",
+				"01a23299-cdaf-704c-a0ee-6fe030562d05",
+				"01a23299-cdb0-722d-8da3-0637225ee624",
+				"01a23299-cdaf-704c-a0ee-72e4b11ac4e8",
+				"01a23299-cdaf-704c-a0ee-7c8df6cdebde",
+				"01a23299-cdaf-704c-a0ee-80395ef5452d",
+				"01a23299-cdaf-704c-a0ee-8668df61912f",
+				"01a23299-cdaf-704c-a0ee-9aa718118be2",
+				"01a23299-cdaf-704c-a0ee-9e82bd4bc30b",
+				"01a23299-cdaf-704c-a0ee-ae3dbe551eaf",
+				"01a23299-cdaf-704c-a0ee-b1301a733725",
+				"01a23299-cdaf-704c-a0ee-c3f37938372a",
+				"01a23299-cdaf-704c-a0ee-c4dbc57eb175",
+				"01a23299-cdb0-722d-8da2-de834b7df002",
+				"01a23299-cdb0-722d-8da2-e285d10d0a69",
+				"01a23299-cdb0-722d-8da2-ebcd90bc508d",
+				"01a23299-cdb0-722d-8da2-ecabfaf5014e",
+				"01a23299-cdb0-722d-8da2-f010e56a06fe",
+				"01a23299-cdb0-722d-8da3-0b1c8684a2d6",
+				"01a23299-cdb0-722d-8da2-feaa188a128b",
+				"01a23299-cdb0-722d-8da3-0375d6922864",
+				"01a23299-cdb0-722d-8da2-f7f5ec8a0d84",
+				"01a23299-a02c-757b-8f29-e5c4cf301e77",
+				"01a23299-cdaf-704c-a0ee-bf9fed29f3b4",
+				"01a23299-cdb0-722d-8da3-0cc467011550",
+				"01a23299-a02c-757b-8f29-e8bf3220e16f",
+				"01a23299-cdaf-704c-a0ee-9371e05a4879",
+				"01a23299-cdaf-704c-a0ee-95d275b9de53",
+				"01a23299-cdaf-704c-a0ee-897acdf6afe0",
+				"01a23299-a02b-72b9-9c3f-ac468aeb7467",
+				"01a23299-cdaf-704c-a0ee-68917d7a697e",
+				"01a23299-cdaf-704c-a0ee-5a5c88d7d611"
+			]
+		}
+	},
+	"lemmas": {
+		"019a7587-a633-78a4-96c9-bca498c02632": {
+			"plain": "gyventi",
+			"cells": {
+				"conjugation.future.firstPlural": [
+					"gyvénsime",
+					"gyvénsim"
+				],
+				"conjugation.future.firstSingular": [
+					"gyvénsiu"
+				],
+				"conjugation.future.secondPlural": [
+					"gyvénsite",
+					"gyvénsit"
+				],
+				"conjugation.future.secondSingular": [
+					"gyvénsi"
+				],
+				"conjugation.future.thirdPlural": [
+					"gyveñs"
+				],
+				"conjugation.future.thirdSingular": [
+					"gyveñs"
+				],
+				"conjugation.infinitive": [
+					"gyvénti"
+				],
+				"conjugation.past.firstPlural": [
+					"gyvẽnome",
+					"gyvẽnom"
+				],
+				"conjugation.past.firstSingular": [
+					"gyvenaũ"
+				],
+				"conjugation.past.secondPlural": [
+					"gyvẽnote",
+					"gyvẽnot"
+				],
+				"conjugation.past.secondSingular": [
+					"gyvenaĩ"
+				],
+				"conjugation.past.thirdPlural": [
+					"gyvẽno"
+				],
+				"conjugation.past.thirdSingular": [
+					"gyvẽno"
+				],
+				"conjugation.present.firstPlural": [
+					"gyvẽname",
+					"gyvẽnam"
+				],
+				"conjugation.present.firstSingular": [
+					"gyvenù"
+				],
+				"conjugation.present.secondPlural": [
+					"gyvẽnate",
+					"gyvẽnat"
+				],
+				"conjugation.present.secondSingular": [
+					"gyvenì"
+				],
+				"conjugation.present.thirdPlural": [
+					"gyvẽna"
+				],
+				"conjugation.present.thirdSingular": [
+					"gyvẽna"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-69ed2b06d4aa": {
+			"plain": "vakar",
+			"cells": {
+				"baseForm": [
+					"vãkar"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-70fec1da302b": {
+			"plain": "rytoj",
+			"cells": {
+				"baseForm": [
+					"rytój"
+				]
+			}
+		},
+		"01a23299-a02b-72b9-9c3f-ab57dbf3cb94": {
+			"plain": "Baltarusija",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.accusative": [
+					"Baltarùsiją"
+				],
+				"declension.singular.dative": [
+					"Baltarùsijai"
+				],
+				"declension.singular.genitive": [
+					"Baltarùsijos"
+				],
+				"declension.singular.instrumental": [
+					"Baltarùsija"
+				],
+				"declension.singular.locative": [
+					"Baltarùsijoje"
+				],
+				"declension.singular.nominative": [
+					"Baltarùsija"
+				],
+				"declension.singular.vocative": [
+					"Baltarùsija"
+				]
+			}
+		},
+		"01a23299-a02b-72b9-9c3f-ac468aeb7467": {
+			"plain": "Indija",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.accusative": [
+					"Ìndiją"
+				],
+				"declension.singular.dative": [
+					"Ìndijai"
+				],
+				"declension.singular.genitive": [
+					"Ìndijos"
+				],
+				"declension.singular.instrumental": [
+					"Ìndija"
+				],
+				"declension.singular.locative": [
+					"Ìndijoje"
+				],
+				"declension.singular.nominative": [
+					"Ìndija"
+				],
+				"declension.singular.vocative": [
+					"Ìndija"
+				]
+			}
+		},
+		"01a23299-a02c-757b-8f29-e5c4cf301e77": {
+			"plain": "Jungtinė Karalystė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.accusative": [
+					"Jungtìnę Karalỹstę"
+				],
+				"declension.singular.dative": [
+					"Jungtìnei Karalỹstei"
+				],
+				"declension.singular.genitive": [
+					"Jungtìnės Karalỹstės"
+				],
+				"declension.singular.instrumental": [
+					"Jungtinè Karalystè"
+				],
+				"declension.singular.locative": [
+					"Jungtìnėje Karalỹstėje"
+				],
+				"declension.singular.nominative": [
+					"Jungtìnė Karalỹstė"
+				],
+				"declension.singular.vocative": [
+					"Jungtìnė Karalỹste"
+				]
+			}
+		},
+		"01a23299-a02c-757b-8f29-e8bf3220e16f": {
+			"plain": "Jungtinės Amerikos Valstijos",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Jungtinès Amèrikos Valstijàs"
+				],
+				"declension.plural.dative": [
+					"Jungtìnėms Amèrikos Valstìjoms"
+				],
+				"declension.plural.genitive": [
+					"Jungtìnių Amèrikos Valstìjų"
+				],
+				"declension.plural.instrumental": [
+					"Jungtìnėmis Amèrikos Valstìjomis"
+				],
+				"declension.plural.locative": [
+					"Jungtìnėse Amèrikos Valstìjose"
+				],
+				"declension.plural.nominative": [
+					"Jungtìnės Amèrikos Valstìjos"
+				],
+				"declension.plural.vocative": [
+					"Jungtìnės Amèrikos Valstìjos"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-522615101f8b": {
+			"plain": "Airija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Áirijas"
+				],
+				"declension.plural.dative": [
+					"Áirijoms"
+				],
+				"declension.plural.genitive": [
+					"Áirijų"
+				],
+				"declension.plural.instrumental": [
+					"Áirijomis"
+				],
+				"declension.plural.locative": [
+					"Áirijose"
+				],
+				"declension.plural.nominative": [
+					"Áirijos"
+				],
+				"declension.plural.vocative": [
+					"Áirijos"
+				],
+				"declension.singular.accusative": [
+					"Áiriją"
+				],
+				"declension.singular.dative": [
+					"Áirijai"
+				],
+				"declension.singular.genitive": [
+					"Áirijos"
+				],
+				"declension.singular.instrumental": [
+					"Áirija"
+				],
+				"declension.singular.locative": [
+					"Áirijoje"
+				],
+				"declension.singular.nominative": [
+					"Áirija"
+				],
+				"declension.singular.vocative": [
+					"Áirija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-5a5c88d7d611": {
+			"plain": "Australija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Austrãlijas"
+				],
+				"declension.plural.dative": [
+					"Austrãlijoms"
+				],
+				"declension.plural.genitive": [
+					"Austrãlijų"
+				],
+				"declension.plural.instrumental": [
+					"Austrãlijomis"
+				],
+				"declension.plural.locative": [
+					"Austrãlijose"
+				],
+				"declension.plural.nominative": [
+					"Austrãlijos"
+				],
+				"declension.plural.vocative": [
+					"Austrãlijos"
+				],
+				"declension.singular.accusative": [
+					"Austrãliją"
+				],
+				"declension.singular.dative": [
+					"Austrãlijai"
+				],
+				"declension.singular.genitive": [
+					"Austrãlijos"
+				],
+				"declension.singular.instrumental": [
+					"Austrãlija"
+				],
+				"declension.singular.locative": [
+					"Austrãlijoje"
+				],
+				"declension.singular.nominative": [
+					"Austrãlija"
+				],
+				"declension.singular.vocative": [
+					"Austrãlija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-5ed2c771c2bf": {
+			"plain": "Austrija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Áustrijas"
+				],
+				"declension.plural.dative": [
+					"Áustrijoms"
+				],
+				"declension.plural.genitive": [
+					"Áustrijų"
+				],
+				"declension.plural.instrumental": [
+					"Áustrijomis"
+				],
+				"declension.plural.locative": [
+					"Áustrijose"
+				],
+				"declension.plural.nominative": [
+					"Áustrijos"
+				],
+				"declension.plural.vocative": [
+					"Áustrijos"
+				],
+				"declension.singular.accusative": [
+					"Áustriją"
+				],
+				"declension.singular.dative": [
+					"Áustrijai"
+				],
+				"declension.singular.genitive": [
+					"Áustrijos"
+				],
+				"declension.singular.instrumental": [
+					"Áustrija"
+				],
+				"declension.singular.locative": [
+					"Áustrijoje"
+				],
+				"declension.singular.nominative": [
+					"Áustrija"
+				],
+				"declension.singular.vocative": [
+					"Áustrija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-65d321766d2c": {
+			"plain": "Belgija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Bel̃gijas"
+				],
+				"declension.plural.dative": [
+					"Bel̃gijoms"
+				],
+				"declension.plural.genitive": [
+					"Bel̃gijų"
+				],
+				"declension.plural.instrumental": [
+					"Bel̃gijomis"
+				],
+				"declension.plural.locative": [
+					"Bel̃gijose"
+				],
+				"declension.plural.nominative": [
+					"Bel̃gijos"
+				],
+				"declension.plural.vocative": [
+					"Bel̃gijos"
+				],
+				"declension.singular.accusative": [
+					"Bel̃giją"
+				],
+				"declension.singular.dative": [
+					"Bel̃gijai"
+				],
+				"declension.singular.genitive": [
+					"Bel̃gijos"
+				],
+				"declension.singular.instrumental": [
+					"Bel̃gija"
+				],
+				"declension.singular.locative": [
+					"Bel̃gijoje"
+				],
+				"declension.singular.nominative": [
+					"Bel̃gija"
+				],
+				"declension.singular.vocative": [
+					"Bel̃gija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-68917d7a697e": {
+			"plain": "Brazilija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Brazìlijas"
+				],
+				"declension.plural.dative": [
+					"Brazìlijoms"
+				],
+				"declension.plural.genitive": [
+					"Brazìlijų"
+				],
+				"declension.plural.instrumental": [
+					"Brazìlijomis"
+				],
+				"declension.plural.locative": [
+					"Brazìlijose"
+				],
+				"declension.plural.nominative": [
+					"Brazìlijos"
+				],
+				"declension.plural.vocative": [
+					"Brazìlijos"
+				],
+				"declension.singular.accusative": [
+					"Brazìliją"
+				],
+				"declension.singular.dative": [
+					"Brazìlijai"
+				],
+				"declension.singular.genitive": [
+					"Brazìlijos"
+				],
+				"declension.singular.instrumental": [
+					"Brazìlija"
+				],
+				"declension.singular.locative": [
+					"Brazìlijoje"
+				],
+				"declension.singular.nominative": [
+					"Brazìlija"
+				],
+				"declension.singular.vocative": [
+					"Brazìlija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-6fe030562d05": {
+			"plain": "Bulgarija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Bulgãrijas"
+				],
+				"declension.plural.dative": [
+					"Bulgãrijoms"
+				],
+				"declension.plural.genitive": [
+					"Bulgãrijų"
+				],
+				"declension.plural.instrumental": [
+					"Bulgãrijomis"
+				],
+				"declension.plural.locative": [
+					"Bulgãrijose"
+				],
+				"declension.plural.nominative": [
+					"Bulgãrijos"
+				],
+				"declension.plural.vocative": [
+					"Bulgãrijos"
+				],
+				"declension.singular.accusative": [
+					"Bulgãriją"
+				],
+				"declension.singular.dative": [
+					"Bulgãrijai"
+				],
+				"declension.singular.genitive": [
+					"Bulgãrijos"
+				],
+				"declension.singular.instrumental": [
+					"Bulgãrija"
+				],
+				"declension.singular.locative": [
+					"Bulgãrijoje"
+				],
+				"declension.singular.nominative": [
+					"Bulgãrija"
+				],
+				"declension.singular.vocative": [
+					"Bulgãrija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-72e4b11ac4e8": {
+			"plain": "Danija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Dãnijas"
+				],
+				"declension.plural.dative": [
+					"Dãnijoms"
+				],
+				"declension.plural.genitive": [
+					"Dãnijų"
+				],
+				"declension.plural.instrumental": [
+					"Dãnijomis"
+				],
+				"declension.plural.locative": [
+					"Dãnijose"
+				],
+				"declension.plural.nominative": [
+					"Dãnijos"
+				],
+				"declension.plural.vocative": [
+					"Dãnijos"
+				],
+				"declension.singular.accusative": [
+					"Dãniją"
+				],
+				"declension.singular.dative": [
+					"Dãnijai"
+				],
+				"declension.singular.genitive": [
+					"Dãnijos"
+				],
+				"declension.singular.instrumental": [
+					"Dãnija"
+				],
+				"declension.singular.locative": [
+					"Dãnijoje"
+				],
+				"declension.singular.nominative": [
+					"Dãnija"
+				],
+				"declension.singular.vocative": [
+					"Dãnija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-74c9c9d95b3d": {
+			"plain": "Estija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Ẽstijas"
+				],
+				"declension.plural.dative": [
+					"Ẽstijoms"
+				],
+				"declension.plural.genitive": [
+					"Ẽstijų"
+				],
+				"declension.plural.instrumental": [
+					"Ẽstijomis"
+				],
+				"declension.plural.locative": [
+					"Ẽstijose"
+				],
+				"declension.plural.nominative": [
+					"Ẽstijos"
+				],
+				"declension.plural.vocative": [
+					"Ẽstijos"
+				],
+				"declension.singular.accusative": [
+					"Ẽstiją"
+				],
+				"declension.singular.dative": [
+					"Ẽstijai"
+				],
+				"declension.singular.genitive": [
+					"Ẽstijos"
+				],
+				"declension.singular.instrumental": [
+					"Ẽstija"
+				],
+				"declension.singular.locative": [
+					"Ẽstijoje"
+				],
+				"declension.singular.nominative": [
+					"Ẽstija"
+				],
+				"declension.singular.vocative": [
+					"Ẽstija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-7c8df6cdebde": {
+			"plain": "Graikija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Graĩkijas"
+				],
+				"declension.plural.dative": [
+					"Graĩkijoms"
+				],
+				"declension.plural.genitive": [
+					"Graĩkijų"
+				],
+				"declension.plural.instrumental": [
+					"Graĩkijomis"
+				],
+				"declension.plural.locative": [
+					"Graĩkijose"
+				],
+				"declension.plural.nominative": [
+					"Graĩkijos"
+				],
+				"declension.plural.vocative": [
+					"Graĩkijos"
+				],
+				"declension.singular.accusative": [
+					"Graĩkiją"
+				],
+				"declension.singular.dative": [
+					"Graĩkijai"
+				],
+				"declension.singular.genitive": [
+					"Graĩkijos"
+				],
+				"declension.singular.instrumental": [
+					"Graĩkija"
+				],
+				"declension.singular.locative": [
+					"Graĩkijoje"
+				],
+				"declension.singular.nominative": [
+					"Graĩkija"
+				],
+				"declension.singular.vocative": [
+					"Graĩkija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-80395ef5452d": {
+			"plain": "Ispanija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Ispãnijas"
+				],
+				"declension.plural.dative": [
+					"Ispãnijoms"
+				],
+				"declension.plural.genitive": [
+					"Ispãnijų"
+				],
+				"declension.plural.instrumental": [
+					"Ispãnijomis"
+				],
+				"declension.plural.locative": [
+					"Ispãnijose"
+				],
+				"declension.plural.nominative": [
+					"Ispãnijos"
+				],
+				"declension.plural.vocative": [
+					"Ispãnijos"
+				],
+				"declension.singular.accusative": [
+					"Ispãniją"
+				],
+				"declension.singular.dative": [
+					"Ispãnijai"
+				],
+				"declension.singular.genitive": [
+					"Ispãnijos"
+				],
+				"declension.singular.instrumental": [
+					"Ispãnija"
+				],
+				"declension.singular.locative": [
+					"Ispãnijoje"
+				],
+				"declension.singular.nominative": [
+					"Ispãnija"
+				],
+				"declension.singular.vocative": [
+					"Ispãnija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-8668df61912f": {
+			"plain": "Italija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Itãlijas"
+				],
+				"declension.plural.dative": [
+					"Itãlijoms"
+				],
+				"declension.plural.genitive": [
+					"Itãlijų"
+				],
+				"declension.plural.instrumental": [
+					"Itãlijomis"
+				],
+				"declension.plural.locative": [
+					"Itãlijose"
+				],
+				"declension.plural.nominative": [
+					"Itãlijos"
+				],
+				"declension.plural.vocative": [
+					"Itãlijos"
+				],
+				"declension.singular.accusative": [
+					"Itãliją"
+				],
+				"declension.singular.dative": [
+					"Itãlijai"
+				],
+				"declension.singular.genitive": [
+					"Itãlijos"
+				],
+				"declension.singular.instrumental": [
+					"Itãlija"
+				],
+				"declension.singular.locative": [
+					"Itãlijoje"
+				],
+				"declension.singular.nominative": [
+					"Itãlija"
+				],
+				"declension.singular.vocative": [
+					"Itãlija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-897acdf6afe0": {
+			"plain": "Japonija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Japònijas"
+				],
+				"declension.plural.dative": [
+					"Japònijoms"
+				],
+				"declension.plural.genitive": [
+					"Japònijų"
+				],
+				"declension.plural.instrumental": [
+					"Japònijomis"
+				],
+				"declension.plural.locative": [
+					"Japònijose"
+				],
+				"declension.plural.nominative": [
+					"Japònijos"
+				],
+				"declension.plural.vocative": [
+					"Japònijos"
+				],
+				"declension.singular.accusative": [
+					"Japòniją"
+				],
+				"declension.singular.dative": [
+					"Japònijai"
+				],
+				"declension.singular.genitive": [
+					"Japònijos"
+				],
+				"declension.singular.instrumental": [
+					"Japònija"
+				],
+				"declension.singular.locative": [
+					"Japònijoje"
+				],
+				"declension.singular.nominative": [
+					"Japònija"
+				],
+				"declension.singular.vocative": [
+					"Japònija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-9371e05a4879": {
+			"plain": "Kanada",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Kanadàs"
+				],
+				"declension.plural.dative": [
+					"Kanãdoms"
+				],
+				"declension.plural.genitive": [
+					"Kanãdų"
+				],
+				"declension.plural.instrumental": [
+					"Kanãdomis"
+				],
+				"declension.plural.locative": [
+					"Kanãdose"
+				],
+				"declension.plural.nominative": [
+					"Kanãdos"
+				],
+				"declension.plural.vocative": [
+					"Kanãdos"
+				],
+				"declension.singular.accusative": [
+					"Kanãdą"
+				],
+				"declension.singular.dative": [
+					"Kanãdai"
+				],
+				"declension.singular.genitive": [
+					"Kanãdos"
+				],
+				"declension.singular.instrumental": [
+					"Kanadà"
+				],
+				"declension.singular.locative": [
+					"Kanãdoje"
+				],
+				"declension.singular.nominative": [
+					"Kanadà"
+				],
+				"declension.singular.vocative": [
+					"Kanãda"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-95d275b9de53": {
+			"plain": "Kinija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Kìnijas"
+				],
+				"declension.plural.dative": [
+					"Kìnijoms"
+				],
+				"declension.plural.genitive": [
+					"Kìnijų"
+				],
+				"declension.plural.instrumental": [
+					"Kìnijomis"
+				],
+				"declension.plural.locative": [
+					"Kìnijose"
+				],
+				"declension.plural.nominative": [
+					"Kìnijos"
+				],
+				"declension.plural.vocative": [
+					"Kìnijos"
+				],
+				"declension.singular.accusative": [
+					"Kìniją"
+				],
+				"declension.singular.dative": [
+					"Kìnijai"
+				],
+				"declension.singular.genitive": [
+					"Kìnijos"
+				],
+				"declension.singular.instrumental": [
+					"Kìnija"
+				],
+				"declension.singular.locative": [
+					"Kìnijoje"
+				],
+				"declension.singular.nominative": [
+					"Kìnija"
+				],
+				"declension.singular.vocative": [
+					"Kìnija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-9aa718118be2": {
+			"plain": "Kipras",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Kìprus"
+				],
+				"declension.plural.dative": [
+					"Kìprams"
+				],
+				"declension.plural.genitive": [
+					"Kìprų"
+				],
+				"declension.plural.instrumental": [
+					"Kìprais"
+				],
+				"declension.plural.locative": [
+					"Kìpruose"
+				],
+				"declension.plural.nominative": [
+					"Kìprai"
+				],
+				"declension.plural.vocative": [
+					"Kìprai"
+				],
+				"declension.singular.accusative": [
+					"Kìprą"
+				],
+				"declension.singular.dative": [
+					"Kìprui"
+				],
+				"declension.singular.genitive": [
+					"Kìpro"
+				],
+				"declension.singular.instrumental": [
+					"Kìpru"
+				],
+				"declension.singular.locative": [
+					"Kìpre"
+				],
+				"declension.singular.nominative": [
+					"Kìpras"
+				],
+				"declension.singular.vocative": [
+					"Kìpre"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-9e82bd4bc30b": {
+			"plain": "Kroatija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Kroãtijas"
+				],
+				"declension.plural.dative": [
+					"Kroãtijoms"
+				],
+				"declension.plural.genitive": [
+					"Kroãtijų"
+				],
+				"declension.plural.instrumental": [
+					"Kroãtijomis"
+				],
+				"declension.plural.locative": [
+					"Kroãtijose"
+				],
+				"declension.plural.nominative": [
+					"Kroãtijos"
+				],
+				"declension.plural.vocative": [
+					"Kroãtijos"
+				],
+				"declension.singular.accusative": [
+					"Kroãtiją"
+				],
+				"declension.singular.dative": [
+					"Kroãtijai"
+				],
+				"declension.singular.genitive": [
+					"Kroãtijos"
+				],
+				"declension.singular.instrumental": [
+					"Kroãtija"
+				],
+				"declension.singular.locative": [
+					"Kroãtijoje"
+				],
+				"declension.singular.nominative": [
+					"Kroãtija"
+				],
+				"declension.singular.vocative": [
+					"Kroãtija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-a290e8bfee7a": {
+			"plain": "Latvija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Lãtvijas"
+				],
+				"declension.plural.dative": [
+					"Lãtvijoms"
+				],
+				"declension.plural.genitive": [
+					"Lãtvijų"
+				],
+				"declension.plural.instrumental": [
+					"Lãtvijomis"
+				],
+				"declension.plural.locative": [
+					"Lãtvijose"
+				],
+				"declension.plural.nominative": [
+					"Lãtvijos"
+				],
+				"declension.plural.vocative": [
+					"Lãtvijos"
+				],
+				"declension.singular.accusative": [
+					"Lãtviją"
+				],
+				"declension.singular.dative": [
+					"Lãtvijai"
+				],
+				"declension.singular.genitive": [
+					"Lãtvijos"
+				],
+				"declension.singular.instrumental": [
+					"Lãtvija"
+				],
+				"declension.singular.locative": [
+					"Lãtvijoje"
+				],
+				"declension.singular.nominative": [
+					"Lãtvija"
+				],
+				"declension.singular.vocative": [
+					"Lãtvija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-a6d7ef36d6c3": {
+			"plain": "Lenkija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Leñkijas"
+				],
+				"declension.plural.dative": [
+					"Leñkijoms"
+				],
+				"declension.plural.genitive": [
+					"Leñkijų"
+				],
+				"declension.plural.instrumental": [
+					"Leñkijomis"
+				],
+				"declension.plural.locative": [
+					"Leñkijose"
+				],
+				"declension.plural.nominative": [
+					"Leñkijos"
+				],
+				"declension.plural.vocative": [
+					"Leñkijos"
+				],
+				"declension.singular.accusative": [
+					"Leñkiją"
+				],
+				"declension.singular.dative": [
+					"Leñkijai"
+				],
+				"declension.singular.genitive": [
+					"Leñkijos"
+				],
+				"declension.singular.instrumental": [
+					"Leñkija"
+				],
+				"declension.singular.locative": [
+					"Leñkijoje"
+				],
+				"declension.singular.nominative": [
+					"Leñkija"
+				],
+				"declension.singular.vocative": [
+					"Leñkija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-a9648dc24691": {
+			"plain": "Lietuva",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.accusative": [
+					"Lietùvą"
+				],
+				"declension.singular.dative": [
+					"Lietùvai"
+				],
+				"declension.singular.genitive": [
+					"Lietuvõs"
+				],
+				"declension.singular.instrumental": [
+					"Lietuvà"
+				],
+				"declension.singular.locative": [
+					"Lietuvojè"
+				],
+				"declension.singular.nominative": [
+					"Lietuvà"
+				],
+				"declension.singular.vocative": [
+					"Lietùva"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-ae3dbe551eaf": {
+			"plain": "Liuksemburgas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Liùksemburgus"
+				],
+				"declension.plural.dative": [
+					"Liùksemburgams"
+				],
+				"declension.plural.genitive": [
+					"Liùksemburgų"
+				],
+				"declension.plural.instrumental": [
+					"Liùksemburgais"
+				],
+				"declension.plural.locative": [
+					"Liùksemburguose"
+				],
+				"declension.plural.nominative": [
+					"Liùksemburgai"
+				],
+				"declension.plural.vocative": [
+					"Liùksemburgai"
+				],
+				"declension.singular.accusative": [
+					"Liùksemburgą"
+				],
+				"declension.singular.dative": [
+					"Liùksemburgui"
+				],
+				"declension.singular.genitive": [
+					"Liùksemburgo"
+				],
+				"declension.singular.instrumental": [
+					"Liùksemburgu"
+				],
+				"declension.singular.locative": [
+					"Liùksemburge"
+				],
+				"declension.singular.nominative": [
+					"Liùksemburgas"
+				],
+				"declension.singular.vocative": [
+					"Liùksemburge"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-b1301a733725": {
+			"plain": "Malta",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Máltas"
+				],
+				"declension.plural.dative": [
+					"Máltoms"
+				],
+				"declension.plural.genitive": [
+					"Máltų"
+				],
+				"declension.plural.instrumental": [
+					"Máltomis"
+				],
+				"declension.plural.locative": [
+					"Máltose"
+				],
+				"declension.plural.nominative": [
+					"Máltos"
+				],
+				"declension.plural.vocative": [
+					"Máltos"
+				],
+				"declension.singular.accusative": [
+					"Máltą"
+				],
+				"declension.singular.dative": [
+					"Máltai"
+				],
+				"declension.singular.genitive": [
+					"Máltos"
+				],
+				"declension.singular.instrumental": [
+					"Málta"
+				],
+				"declension.singular.locative": [
+					"Máltoje"
+				],
+				"declension.singular.nominative": [
+					"Málta"
+				],
+				"declension.singular.vocative": [
+					"Málta"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-bf9fed29f3b4": {
+			"plain": "Norvegija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Norvègijas"
+				],
+				"declension.plural.dative": [
+					"Norvègijoms"
+				],
+				"declension.plural.genitive": [
+					"Norvègijų"
+				],
+				"declension.plural.instrumental": [
+					"Norvègijomis"
+				],
+				"declension.plural.locative": [
+					"Norvègijose"
+				],
+				"declension.plural.nominative": [
+					"Norvègijos"
+				],
+				"declension.plural.vocative": [
+					"Norvègijos"
+				],
+				"declension.singular.accusative": [
+					"Norvègiją"
+				],
+				"declension.singular.dative": [
+					"Norvègijai"
+				],
+				"declension.singular.genitive": [
+					"Norvègijos"
+				],
+				"declension.singular.instrumental": [
+					"Norvègija"
+				],
+				"declension.singular.locative": [
+					"Norvègijoje"
+				],
+				"declension.singular.nominative": [
+					"Norvègija"
+				],
+				"declension.singular.vocative": [
+					"Norvègija"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-c3f37938372a": {
+			"plain": "Nyderlandai",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Nyderlándus"
+				],
+				"declension.plural.dative": [
+					"Nyderlándams"
+				],
+				"declension.plural.genitive": [
+					"Nyderlándų"
+				],
+				"declension.plural.instrumental": [
+					"Nyderlándais"
+				],
+				"declension.plural.locative": [
+					"Nyderlánduose"
+				],
+				"declension.plural.nominative": [
+					"Nyderlándai"
+				],
+				"declension.plural.vocative": [
+					"Nyderlándai"
+				]
+			}
+		},
+		"01a23299-cdaf-704c-a0ee-c4dbc57eb175": {
+			"plain": "Portugalija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Portugãlijas"
+				],
+				"declension.plural.dative": [
+					"Portugãlijoms"
+				],
+				"declension.plural.genitive": [
+					"Portugãlijų"
+				],
+				"declension.plural.instrumental": [
+					"Portugãlijomis"
+				],
+				"declension.plural.locative": [
+					"Portugãlijose"
+				],
+				"declension.plural.nominative": [
+					"Portugãlijos"
+				],
+				"declension.plural.vocative": [
+					"Portugãlijos"
+				],
+				"declension.singular.accusative": [
+					"Portugãliją"
+				],
+				"declension.singular.dative": [
+					"Portugãlijai"
+				],
+				"declension.singular.genitive": [
+					"Portugãlijos"
+				],
+				"declension.singular.instrumental": [
+					"Portugãlija"
+				],
+				"declension.singular.locative": [
+					"Portugãlijoje"
+				],
+				"declension.singular.nominative": [
+					"Portugãlija"
+				],
+				"declension.singular.vocative": [
+					"Portugãlija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-de834b7df002": {
+			"plain": "Prancūzija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Prancū́zijas"
+				],
+				"declension.plural.dative": [
+					"Prancū́zijoms"
+				],
+				"declension.plural.genitive": [
+					"Prancū́zijų"
+				],
+				"declension.plural.instrumental": [
+					"Prancū́zijomis"
+				],
+				"declension.plural.locative": [
+					"Prancū́zijose"
+				],
+				"declension.plural.nominative": [
+					"Prancū́zijos"
+				],
+				"declension.plural.vocative": [
+					"Prancū́zijos"
+				],
+				"declension.singular.accusative": [
+					"Prancū́ziją"
+				],
+				"declension.singular.dative": [
+					"Prancū́zijai"
+				],
+				"declension.singular.genitive": [
+					"Prancū́zijos"
+				],
+				"declension.singular.instrumental": [
+					"Prancū́zija"
+				],
+				"declension.singular.locative": [
+					"Prancū́zijoje"
+				],
+				"declension.singular.nominative": [
+					"Prancū́zija"
+				],
+				"declension.singular.vocative": [
+					"Prancū́zija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-e285d10d0a69": {
+			"plain": "Rumunija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Rumùnijas"
+				],
+				"declension.plural.dative": [
+					"Rumùnijoms"
+				],
+				"declension.plural.genitive": [
+					"Rumùnijų"
+				],
+				"declension.plural.instrumental": [
+					"Rumùnijomis"
+				],
+				"declension.plural.locative": [
+					"Rumùnijose"
+				],
+				"declension.plural.nominative": [
+					"Rumùnijos"
+				],
+				"declension.plural.vocative": [
+					"Rumùnijos"
+				],
+				"declension.singular.accusative": [
+					"Rumùniją"
+				],
+				"declension.singular.dative": [
+					"Rumùnijai"
+				],
+				"declension.singular.genitive": [
+					"Rumùnijos"
+				],
+				"declension.singular.instrumental": [
+					"Rumùnija"
+				],
+				"declension.singular.locative": [
+					"Rumùnijoje"
+				],
+				"declension.singular.nominative": [
+					"Rumùnija"
+				],
+				"declension.singular.vocative": [
+					"Rumùnija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-e4111ee71bc1": {
+			"plain": "Rusija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Rùsijas"
+				],
+				"declension.plural.dative": [
+					"Rùsijoms"
+				],
+				"declension.plural.genitive": [
+					"Rùsijų"
+				],
+				"declension.plural.instrumental": [
+					"Rùsijomis"
+				],
+				"declension.plural.locative": [
+					"Rùsijose"
+				],
+				"declension.plural.nominative": [
+					"Rùsijos"
+				],
+				"declension.plural.vocative": [
+					"Rùsijos"
+				],
+				"declension.singular.accusative": [
+					"Rùsiją"
+				],
+				"declension.singular.dative": [
+					"Rùsijai"
+				],
+				"declension.singular.genitive": [
+					"Rùsijos"
+				],
+				"declension.singular.instrumental": [
+					"Rùsija"
+				],
+				"declension.singular.locative": [
+					"Rùsijoje"
+				],
+				"declension.singular.nominative": [
+					"Rùsija"
+				],
+				"declension.singular.vocative": [
+					"Rùsija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-ebcd90bc508d": {
+			"plain": "Slovakija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Slovãkijas"
+				],
+				"declension.plural.dative": [
+					"Slovãkijoms"
+				],
+				"declension.plural.genitive": [
+					"Slovãkijų"
+				],
+				"declension.plural.instrumental": [
+					"Slovãkijomis"
+				],
+				"declension.plural.locative": [
+					"Slovãkijose"
+				],
+				"declension.plural.nominative": [
+					"Slovãkijos"
+				],
+				"declension.plural.vocative": [
+					"Slovãkijos"
+				],
+				"declension.singular.accusative": [
+					"Slovãkiją"
+				],
+				"declension.singular.dative": [
+					"Slovãkijai"
+				],
+				"declension.singular.genitive": [
+					"Slovãkijos"
+				],
+				"declension.singular.instrumental": [
+					"Slovãkija"
+				],
+				"declension.singular.locative": [
+					"Slovãkijoje"
+				],
+				"declension.singular.nominative": [
+					"Slovãkija"
+				],
+				"declension.singular.vocative": [
+					"Slovãkija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-ecabfaf5014e": {
+			"plain": "Slovėnija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Slovė́nijas"
+				],
+				"declension.plural.dative": [
+					"Slovė́nijoms"
+				],
+				"declension.plural.genitive": [
+					"Slovė́nijų"
+				],
+				"declension.plural.instrumental": [
+					"Slovė́nijomis"
+				],
+				"declension.plural.locative": [
+					"Slovė́nijose"
+				],
+				"declension.plural.nominative": [
+					"Slovė́nijos"
+				],
+				"declension.plural.vocative": [
+					"Slovė́nijos"
+				],
+				"declension.singular.accusative": [
+					"Slovė́niją"
+				],
+				"declension.singular.dative": [
+					"Slovė́nijai"
+				],
+				"declension.singular.genitive": [
+					"Slovė́nijos"
+				],
+				"declension.singular.instrumental": [
+					"Slovė́nija"
+				],
+				"declension.singular.locative": [
+					"Slovė́nijoje"
+				],
+				"declension.singular.nominative": [
+					"Slovė́nija"
+				],
+				"declension.singular.vocative": [
+					"Slovė́nija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-f010e56a06fe": {
+			"plain": "Suomija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Suomìjas"
+				],
+				"declension.plural.dative": [
+					"Suomìjoms"
+				],
+				"declension.plural.genitive": [
+					"Suomìjų"
+				],
+				"declension.plural.instrumental": [
+					"Suomìjomis"
+				],
+				"declension.plural.locative": [
+					"Suomìjose"
+				],
+				"declension.plural.nominative": [
+					"Suomìjos"
+				],
+				"declension.plural.vocative": [
+					"Suomìjos"
+				],
+				"declension.singular.accusative": [
+					"Suomìją"
+				],
+				"declension.singular.dative": [
+					"Suomìjai"
+				],
+				"declension.singular.genitive": [
+					"Suomìjos"
+				],
+				"declension.singular.instrumental": [
+					"Suomìja"
+				],
+				"declension.singular.locative": [
+					"Suomìjoje"
+				],
+				"declension.singular.nominative": [
+					"Suomìja"
+				],
+				"declension.singular.vocative": [
+					"Suomìja"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-f7f5ec8a0d84": {
+			"plain": "Ukraina",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Ukrainàs"
+				],
+				"declension.plural.dative": [
+					"Ukraĩnoms"
+				],
+				"declension.plural.genitive": [
+					"Ukraĩnų"
+				],
+				"declension.plural.instrumental": [
+					"Ukraĩnomis"
+				],
+				"declension.plural.locative": [
+					"Ukraĩnose"
+				],
+				"declension.plural.nominative": [
+					"Ukraĩnos"
+				],
+				"declension.plural.vocative": [
+					"Ukraĩnos"
+				],
+				"declension.singular.accusative": [
+					"Ukraĩną"
+				],
+				"declension.singular.dative": [
+					"Ukraĩnai"
+				],
+				"declension.singular.genitive": [
+					"Ukraĩnos"
+				],
+				"declension.singular.instrumental": [
+					"Ukrainà"
+				],
+				"declension.singular.locative": [
+					"Ukraĩnoje"
+				],
+				"declension.singular.nominative": [
+					"Ukrainà"
+				],
+				"declension.singular.vocative": [
+					"Ukraĩna"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da2-feaa188a128b": {
+			"plain": "Vengrija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Veñgrijas"
+				],
+				"declension.plural.dative": [
+					"Veñgrijoms"
+				],
+				"declension.plural.genitive": [
+					"Veñgrijų"
+				],
+				"declension.plural.instrumental": [
+					"Veñgrijomis"
+				],
+				"declension.plural.locative": [
+					"Veñgrijose"
+				],
+				"declension.plural.nominative": [
+					"Veñgrijos"
+				],
+				"declension.plural.vocative": [
+					"Veñgrijos"
+				],
+				"declension.singular.accusative": [
+					"Veñgriją"
+				],
+				"declension.singular.dative": [
+					"Veñgrijai"
+				],
+				"declension.singular.genitive": [
+					"Veñgrijos"
+				],
+				"declension.singular.instrumental": [
+					"Veñgrija"
+				],
+				"declension.singular.locative": [
+					"Veñgrijoje"
+				],
+				"declension.singular.nominative": [
+					"Veñgrija"
+				],
+				"declension.singular.vocative": [
+					"Veñgrija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da3-0375d6922864": {
+			"plain": "Vokietija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Vokíetijas"
+				],
+				"declension.plural.dative": [
+					"Vokíetijoms"
+				],
+				"declension.plural.genitive": [
+					"Vokíetijų"
+				],
+				"declension.plural.instrumental": [
+					"Vokíetijomis"
+				],
+				"declension.plural.locative": [
+					"Vokíetijose"
+				],
+				"declension.plural.nominative": [
+					"Vokíetijos"
+				],
+				"declension.plural.vocative": [
+					"Vokíetijos"
+				],
+				"declension.singular.accusative": [
+					"Vokíetiją"
+				],
+				"declension.singular.dative": [
+					"Vokíetijai"
+				],
+				"declension.singular.genitive": [
+					"Vokíetijos"
+				],
+				"declension.singular.instrumental": [
+					"Vokíetija"
+				],
+				"declension.singular.locative": [
+					"Vokíetijoje"
+				],
+				"declension.singular.nominative": [
+					"Vokíetija"
+				],
+				"declension.singular.vocative": [
+					"Vokíetija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da3-0637225ee624": {
+			"plain": "Čekija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Čèkijas"
+				],
+				"declension.plural.dative": [
+					"Čèkijoms"
+				],
+				"declension.plural.genitive": [
+					"Čèkijų"
+				],
+				"declension.plural.instrumental": [
+					"Čèkijomis"
+				],
+				"declension.plural.locative": [
+					"Čèkijose"
+				],
+				"declension.plural.nominative": [
+					"Čèkijos"
+				],
+				"declension.plural.vocative": [
+					"Čèkijos"
+				],
+				"declension.singular.accusative": [
+					"Čèkiją"
+				],
+				"declension.singular.dative": [
+					"Čèkijai"
+				],
+				"declension.singular.genitive": [
+					"Čèkijos"
+				],
+				"declension.singular.instrumental": [
+					"Čèkija"
+				],
+				"declension.singular.locative": [
+					"Čèkijoje"
+				],
+				"declension.singular.nominative": [
+					"Čèkija"
+				],
+				"declension.singular.vocative": [
+					"Čèkija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da3-0b1c8684a2d6": {
+			"plain": "Švedija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Švèdijas"
+				],
+				"declension.plural.dative": [
+					"Švèdijoms"
+				],
+				"declension.plural.genitive": [
+					"Švèdijų"
+				],
+				"declension.plural.instrumental": [
+					"Švèdijomis"
+				],
+				"declension.plural.locative": [
+					"Švèdijose"
+				],
+				"declension.plural.nominative": [
+					"Švèdijos"
+				],
+				"declension.plural.vocative": [
+					"Švèdijos"
+				],
+				"declension.singular.accusative": [
+					"Švèdiją"
+				],
+				"declension.singular.dative": [
+					"Švèdijai"
+				],
+				"declension.singular.genitive": [
+					"Švèdijos"
+				],
+				"declension.singular.instrumental": [
+					"Švèdija"
+				],
+				"declension.singular.locative": [
+					"Švèdijoje"
+				],
+				"declension.singular.nominative": [
+					"Švèdija"
+				],
+				"declension.singular.vocative": [
+					"Švèdija"
+				]
+			}
+		},
+		"01a23299-cdb0-722d-8da3-0cc467011550": {
+			"plain": "Šveicarija",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Šveicãrijas"
+				],
+				"declension.plural.dative": [
+					"Šveicãrijoms"
+				],
+				"declension.plural.genitive": [
+					"Šveicãrijų"
+				],
+				"declension.plural.instrumental": [
+					"Šveicãrijomis"
+				],
+				"declension.plural.locative": [
+					"Šveicãrijose"
+				],
+				"declension.plural.nominative": [
+					"Šveicãrijos"
+				],
+				"declension.plural.vocative": [
+					"Šveicãrijos"
+				],
+				"declension.singular.accusative": [
+					"Šveicãriją"
+				],
+				"declension.singular.dative": [
+					"Šveicãrijai"
+				],
+				"declension.singular.genitive": [
+					"Šveicãrijos"
+				],
+				"declension.singular.instrumental": [
+					"Šveicãrija"
+				],
+				"declension.singular.locative": [
+					"Šveicãrijoje"
+				],
+				"declension.singular.nominative": [
+					"Šveicãrija"
+				],
+				"declension.singular.vocative": [
+					"Šveicãrija"
+				]
+			}
+		},
+		"01a24c77-b677-7580-8677-283c5cee703c": {
+			"plain": "aš",
+			"cells": {
+				"declension.singular.accusative": [
+					"manè"
+				],
+				"declension.singular.dative": [
+					"mán"
+				],
+				"declension.singular.genitive": [
+					"manę̃s"
+				],
+				"declension.singular.instrumental": [
+					"manimì"
+				],
+				"declension.singular.locative": [
+					"manyjè"
+				],
+				"declension.singular.nominative": [
+					"aš"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-bcf48ec05c97": {
+			"plain": "tu",
+			"cells": {
+				"declension.singular.accusative": [
+					"tavè"
+				],
+				"declension.singular.dative": [
+					"táu"
+				],
+				"declension.singular.genitive": [
+					"tavę̃s"
+				],
+				"declension.singular.instrumental": [
+					"tavimì"
+				],
+				"declension.singular.locative": [
+					"tavyjè"
+				],
+				"declension.singular.nominative": [
+					"tù"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-c2e90ff25b1f": {
+			"plain": "mes",
+			"cells": {
+				"declension.plural.accusative": [
+					"mùs"
+				],
+				"declension.plural.dative": [
+					"mùms"
+				],
+				"declension.plural.genitive": [
+					"mū́sų"
+				],
+				"declension.plural.instrumental": [
+					"mumìs"
+				],
+				"declension.plural.locative": [
+					"mumysè"
+				],
+				"declension.plural.nominative": [
+					"mẽs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-62b2be578c11": {
+			"plain": "jūs",
+			"cells": {
+				"declension.plural.accusative": [
+					"jùs"
+				],
+				"declension.plural.dative": [
+					"jùms"
+				],
+				"declension.plural.genitive": [
+					"jū́sų"
+				],
+				"declension.plural.instrumental": [
+					"jumìs"
+				],
+				"declension.plural.locative": [
+					"jumysè"
+				],
+				"declension.plural.nominative": [
+					"jū̃s"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-67a5c9a6399c": {
+			"plain": "jis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"jàs"
+				],
+				"declension.feminine.plural.dative": [
+					"jóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"jomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"josè"
+				],
+				"declension.feminine.plural.nominative": [
+					"jõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"ją̃"
+				],
+				"declension.feminine.singular.dative": [
+					"jái"
+				],
+				"declension.feminine.singular.genitive": [
+					"jõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"jà"
+				],
+				"declension.feminine.singular.locative": [
+					"jojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"jì"
+				],
+				"declension.masculine.plural.accusative": [
+					"juõs"
+				],
+				"declension.masculine.plural.dative": [
+					"jíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"jaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"juosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"jiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"jį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"jám"
+				],
+				"declension.masculine.singular.genitive": [
+					"jõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"juõ"
+				],
+				"declension.masculine.singular.locative": [
+					"jamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"jìs"
+				]
+			}
+		},
+		"01a24cc2-b7b0-7207-91ab-83ae411fd153": {
+			"plain": "Vilnius",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Vìlnius"
+				],
+				"declension.plural.dative": [
+					"Vìlniams"
+				],
+				"declension.plural.genitive": [
+					"Vìlnių"
+				],
+				"declension.plural.instrumental": [
+					"Vìlniais"
+				],
+				"declension.plural.locative": [
+					"Vìlniuose"
+				],
+				"declension.plural.nominative": [
+					"Vìlniai"
+				],
+				"declension.plural.vocative": [
+					"Vìlniai"
+				],
+				"declension.singular.accusative": [
+					"Vìlnių"
+				],
+				"declension.singular.dative": [
+					"Vìlniui"
+				],
+				"declension.singular.genitive": [
+					"Vìlniaus"
+				],
+				"declension.singular.instrumental": [
+					"Vìlniumi"
+				],
+				"declension.singular.locative": [
+					"Vìlniuje"
+				],
+				"declension.singular.nominative": [
+					"Vìlnius"
+				],
+				"declension.singular.vocative": [
+					"Vìlniau"
+				]
+			}
+		},
+		"01a24cc2-b7b5-756c-8ac1-2326dd5cfe85": {
+			"plain": "Kaunas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Káunus"
+				],
+				"declension.plural.dative": [
+					"Káunams"
+				],
+				"declension.plural.genitive": [
+					"Káunų"
+				],
+				"declension.plural.instrumental": [
+					"Káunais"
+				],
+				"declension.plural.locative": [
+					"Káunuose"
+				],
+				"declension.plural.nominative": [
+					"Káunai"
+				],
+				"declension.plural.vocative": [
+					"Káunai"
+				],
+				"declension.singular.accusative": [
+					"Káuną"
+				],
+				"declension.singular.dative": [
+					"Káunui"
+				],
+				"declension.singular.genitive": [
+					"Káuno"
+				],
+				"declension.singular.instrumental": [
+					"Káunu"
+				],
+				"declension.singular.locative": [
+					"Káune"
+				],
+				"declension.singular.nominative": [
+					"Káunas"
+				],
+				"declension.singular.vocative": [
+					"Káune"
+				]
+			}
+		},
+		"01a24cc2-b7b6-752b-834f-50d799ec2889": {
+			"plain": "Klaipėda",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Klaĩpėdas"
+				],
+				"declension.plural.dative": [
+					"Klaĩpėdoms"
+				],
+				"declension.plural.genitive": [
+					"Klaĩpėdų"
+				],
+				"declension.plural.instrumental": [
+					"Klaĩpėdomis"
+				],
+				"declension.plural.locative": [
+					"Klaĩpėdose"
+				],
+				"declension.plural.nominative": [
+					"Klaĩpėdos"
+				],
+				"declension.plural.vocative": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.accusative": [
+					"Klaĩpėdą"
+				],
+				"declension.singular.dative": [
+					"Klaĩpėdai"
+				],
+				"declension.singular.genitive": [
+					"Klaĩpėdos"
+				],
+				"declension.singular.instrumental": [
+					"Klaĩpėda"
+				],
+				"declension.singular.locative": [
+					"Klaĩpėdoje"
+				],
+				"declension.singular.nominative": [
+					"Klaĩpėda"
+				],
+				"declension.singular.vocative": [
+					"Klaĩpėda"
+				]
+			}
+		},
+		"01a24cc2-b7b8-7144-a021-1ab19e7fde68": {
+			"plain": "Palanga",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"Palangàs"
+				],
+				"declension.plural.dative": [
+					"Palañgoms"
+				],
+				"declension.plural.genitive": [
+					"Palañgų"
+				],
+				"declension.plural.instrumental": [
+					"Palañgomis"
+				],
+				"declension.plural.locative": [
+					"Palañgose"
+				],
+				"declension.plural.nominative": [
+					"Palañgos"
+				],
+				"declension.plural.vocative": [
+					"Palañgos"
+				],
+				"declension.singular.accusative": [
+					"Palañgą"
+				],
+				"declension.singular.dative": [
+					"Palañgai"
+				],
+				"declension.singular.genitive": [
+					"Palañgos"
+				],
+				"declension.singular.instrumental": [
+					"Palangà"
+				],
+				"declension.singular.locative": [
+					"Palañgoje"
+				],
+				"declension.singular.nominative": [
+					"Palangà"
+				],
+				"declension.singular.vocative": [
+					"Palañga"
+				]
+			}
+		},
+		"01a24d57-6012-7018-85c6-664e8278ea03": {
+			"plain": "dabar",
+			"cells": {
+				"baseForm": [
+					"dabar̃"
+				]
+			}
+		},
+		"01a24d57-6014-76f9-891f-cbd46ed35033": {
+			"plain": "pernai",
+			"cells": {
+				"baseForm": [
+					"pérnai"
+				]
+			}
+		}
+	}
+}

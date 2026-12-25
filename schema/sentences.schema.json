@@ -105,7 +105,7 @@
 		"slot": {
 			"type": "object",
 			"properties": {
-				"role": { "type": "string", "minLength": 1, "description": "The slot's role, as VALLEX names roles: PAT, MEANS, ROUTE, DIR3." },
+				"role": { "type": "string", "minLength": 1, "description": "The slot's role, as VALLEX names roles: PAT, MEANS, ROUTE, DIR3, LOC." },
 				"case": { "enum": ["genitive", "dative", "accusative", "instrumental", "locative"] },
 				"number": { "enum": ["singular", "plural"] },
 				"preposition": { "$ref": "#/$defs/reference" },

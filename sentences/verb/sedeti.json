@@ -1,0 +1,514 @@
+{
+	"verb": "verb/sedeti",
+	"parts": {
+		"frame": {
+			"verb": {
+				"id": "01a1db16-77a8-7554-8de7-8e7556528ba1",
+				"label": "sėdėti"
+			},
+			"slots": [
+				{
+					"role": "LOC",
+					"preposition": {
+						"id": "01a2aa2d-d80d-715b-9ec5-81a337ed510a",
+						"label": "ant"
+					},
+					"case": "genitive",
+					"fillers": [
+						{
+							"id": "019a7578-2f15-767f-af4d-821fb50c515f",
+							"label": "kėdė"
+						},
+						{
+							"id": "019a757e-7bf8-715a-bb28-0d228b3cb201",
+							"label": "stalas"
+						},
+						{
+							"id": "01a1db16-77c2-75ce-bb64-f48f22e611d7",
+							"label": "grindys"
+						}
+					]
+				}
+			]
+		},
+		"modifiers": {},
+		"markers": {
+			"present": [
+				{
+					"id": "01a24d57-6012-7018-85c6-664e8278ea03",
+					"label": "dabar"
+				}
+			],
+			"past": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-69ed2b06d4aa",
+					"label": "vakar"
+				},
+				{
+					"id": "01a24d57-6014-76f9-891f-cbd46ed35033",
+					"label": "pernai"
+				}
+			],
+			"future": [
+				{
+					"id": "01a22e9b-e95d-707c-aa5e-70fec1da302b",
+					"label": "rytoj"
+				}
+			]
+		},
+		"subjects": [
+			{
+				"id": "01a24c77-b677-7580-8677-283c5cee703c",
+				"label": "aš",
+				"cell": "declension.singular.nominative",
+				"person": "first",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-bcf48ec05c97",
+				"label": "tu",
+				"cell": "declension.singular.nominative",
+				"person": "second",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.feminine.singular.nominative",
+				"person": "third",
+				"number": "singular"
+			},
+			{
+				"id": "01a24c77-b67a-723d-9c06-c2e90ff25b1f",
+				"label": "mes",
+				"cell": "declension.plural.nominative",
+				"person": "first",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-62b2be578c11",
+				"label": "jūs",
+				"cell": "declension.plural.nominative",
+				"person": "second",
+				"number": "plural"
+			},
+			{
+				"id": "01a24c77-b67b-7246-95ab-67a5c9a6399c",
+				"label": "jis",
+				"cell": "declension.masculine.plural.nominative",
+				"person": "third",
+				"number": "plural"
+			}
+		],
+		"members": {}
+	},
+	"lemmas": {
+		"019a7578-2f15-767f-af4d-821fb50c515f": {
+			"plain": "kėdė",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"kė́des"
+				],
+				"declension.plural.dative": [
+					"kė́dėms"
+				],
+				"declension.plural.genitive": [
+					"kė́džių"
+				],
+				"declension.plural.instrumental": [
+					"kė́dėmis"
+				],
+				"declension.plural.locative": [
+					"kė́dėse"
+				],
+				"declension.plural.nominative": [
+					"kė́dės"
+				],
+				"declension.plural.vocative": [
+					"kė́dės"
+				],
+				"declension.singular.accusative": [
+					"kė́dę"
+				],
+				"declension.singular.dative": [
+					"kė́dei"
+				],
+				"declension.singular.genitive": [
+					"kė́dės"
+				],
+				"declension.singular.instrumental": [
+					"kė́de"
+				],
+				"declension.singular.locative": [
+					"kė́dėje"
+				],
+				"declension.singular.nominative": [
+					"kė́dė"
+				],
+				"declension.singular.vocative": [
+					"kė́de"
+				]
+			}
+		},
+		"019a757e-7bf8-715a-bb28-0d228b3cb201": {
+			"plain": "stalas",
+			"gender": "masculine",
+			"cells": {
+				"declension.plural.accusative": [
+					"stalùs"
+				],
+				"declension.plural.dative": [
+					"staláms"
+				],
+				"declension.plural.genitive": [
+					"stalų̃"
+				],
+				"declension.plural.instrumental": [
+					"stalaĩs"
+				],
+				"declension.plural.locative": [
+					"staluosè"
+				],
+				"declension.plural.nominative": [
+					"stalaĩ"
+				],
+				"declension.plural.vocative": [
+					"stalaĩ"
+				],
+				"declension.singular.accusative": [
+					"stãlą"
+				],
+				"declension.singular.dative": [
+					"stãlui"
+				],
+				"declension.singular.genitive": [
+					"stãlo"
+				],
+				"declension.singular.instrumental": [
+					"stalù"
+				],
+				"declension.singular.locative": [
+					"stalè"
+				],
+				"declension.singular.nominative": [
+					"stãlas"
+				],
+				"declension.singular.vocative": [
+					"stãle"
+				]
+			}
+		},
+		"01a1db16-77a8-7554-8de7-8e7556528ba1": {
+			"plain": "sėdėti",
+			"cells": {
+				"conjugation.future.firstPlural": [
+					"sėdė́sime",
+					"sėdė́sim"
+				],
+				"conjugation.future.firstSingular": [
+					"sėdė́siu"
+				],
+				"conjugation.future.secondPlural": [
+					"sėdė́site",
+					"sėdė́sit"
+				],
+				"conjugation.future.secondSingular": [
+					"sėdė́si"
+				],
+				"conjugation.future.thirdPlural": [
+					"sėdė̃s"
+				],
+				"conjugation.future.thirdSingular": [
+					"sėdė̃s"
+				],
+				"conjugation.infinitive": [
+					"sėdė́ti"
+				],
+				"conjugation.past.firstPlural": [
+					"sėdė́jome",
+					"sėdė́jom"
+				],
+				"conjugation.past.firstSingular": [
+					"sėdė́jau"
+				],
+				"conjugation.past.secondPlural": [
+					"sėdė́jote",
+					"sėdė́jot"
+				],
+				"conjugation.past.secondSingular": [
+					"sėdė́jai"
+				],
+				"conjugation.past.thirdPlural": [
+					"sėdė́jo"
+				],
+				"conjugation.past.thirdSingular": [
+					"sėdė́jo"
+				],
+				"conjugation.present.firstPlural": [
+					"sė́dime",
+					"sė́dim"
+				],
+				"conjugation.present.firstSingular": [
+					"sė́džiu"
+				],
+				"conjugation.present.secondPlural": [
+					"sė́dite",
+					"sė́dit"
+				],
+				"conjugation.present.secondSingular": [
+					"sė́di"
+				],
+				"conjugation.present.thirdPlural": [
+					"sė́di"
+				],
+				"conjugation.present.thirdSingular": [
+					"sė́di"
+				]
+			}
+		},
+		"01a1db16-77c2-75ce-bb64-f48f22e611d7": {
+			"plain": "grindys",
+			"gender": "feminine",
+			"cells": {
+				"declension.plural.accusative": [
+					"grindìs"
+				],
+				"declension.plural.dative": [
+					"griñdims"
+				],
+				"declension.plural.genitive": [
+					"griñdų"
+				],
+				"declension.plural.instrumental": [
+					"griñdimis"
+				],
+				"declension.plural.locative": [
+					"griñdyse"
+				],
+				"declension.plural.nominative": [
+					"griñdys"
+				],
+				"declension.plural.vocative": [
+					"griñdys"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-69ed2b06d4aa": {
+			"plain": "vakar",
+			"cells": {
+				"baseForm": [
+					"vãkar"
+				]
+			}
+		},
+		"01a22e9b-e95d-707c-aa5e-70fec1da302b": {
+			"plain": "rytoj",
+			"cells": {
+				"baseForm": [
+					"rytój"
+				]
+			}
+		},
+		"01a24c77-b677-7580-8677-283c5cee703c": {
+			"plain": "aš",
+			"cells": {
+				"declension.singular.accusative": [
+					"manè"
+				],
+				"declension.singular.dative": [
+					"mán"
+				],
+				"declension.singular.genitive": [
+					"manę̃s"
+				],
+				"declension.singular.instrumental": [
+					"manimì"
+				],
+				"declension.singular.locative": [
+					"manyjè"
+				],
+				"declension.singular.nominative": [
+					"aš"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-bcf48ec05c97": {
+			"plain": "tu",
+			"cells": {
+				"declension.singular.accusative": [
+					"tavè"
+				],
+				"declension.singular.dative": [
+					"táu"
+				],
+				"declension.singular.genitive": [
+					"tavę̃s"
+				],
+				"declension.singular.instrumental": [
+					"tavimì"
+				],
+				"declension.singular.locative": [
+					"tavyjè"
+				],
+				"declension.singular.nominative": [
+					"tù"
+				]
+			}
+		},
+		"01a24c77-b67a-723d-9c06-c2e90ff25b1f": {
+			"plain": "mes",
+			"cells": {
+				"declension.plural.accusative": [
+					"mùs"
+				],
+				"declension.plural.dative": [
+					"mùms"
+				],
+				"declension.plural.genitive": [
+					"mū́sų"
+				],
+				"declension.plural.instrumental": [
+					"mumìs"
+				],
+				"declension.plural.locative": [
+					"mumysè"
+				],
+				"declension.plural.nominative": [
+					"mẽs"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-62b2be578c11": {
+			"plain": "jūs",
+			"cells": {
+				"declension.plural.accusative": [
+					"jùs"
+				],
+				"declension.plural.dative": [
+					"jùms"
+				],
+				"declension.plural.genitive": [
+					"jū́sų"
+				],
+				"declension.plural.instrumental": [
+					"jumìs"
+				],
+				"declension.plural.locative": [
+					"jumysè"
+				],
+				"declension.plural.nominative": [
+					"jū̃s"
+				]
+			}
+		},
+		"01a24c77-b67b-7246-95ab-67a5c9a6399c": {
+			"plain": "jis",
+			"cells": {
+				"declension.feminine.plural.accusative": [
+					"jàs"
+				],
+				"declension.feminine.plural.dative": [
+					"jóms"
+				],
+				"declension.feminine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.feminine.plural.instrumental": [
+					"jomìs"
+				],
+				"declension.feminine.plural.locative": [
+					"josè"
+				],
+				"declension.feminine.plural.nominative": [
+					"jõs"
+				],
+				"declension.feminine.singular.accusative": [
+					"ją̃"
+				],
+				"declension.feminine.singular.dative": [
+					"jái"
+				],
+				"declension.feminine.singular.genitive": [
+					"jõs"
+				],
+				"declension.feminine.singular.instrumental": [
+					"jà"
+				],
+				"declension.feminine.singular.locative": [
+					"jojè"
+				],
+				"declension.feminine.singular.nominative": [
+					"jì"
+				],
+				"declension.masculine.plural.accusative": [
+					"juõs"
+				],
+				"declension.masculine.plural.dative": [
+					"jíems"
+				],
+				"declension.masculine.plural.genitive": [
+					"jų̃"
+				],
+				"declension.masculine.plural.instrumental": [
+					"jaĩs"
+				],
+				"declension.masculine.plural.locative": [
+					"juosè"
+				],
+				"declension.masculine.plural.nominative": [
+					"jiẽ"
+				],
+				"declension.masculine.singular.accusative": [
+					"jį̃"
+				],
+				"declension.masculine.singular.dative": [
+					"jám"
+				],
+				"declension.masculine.singular.genitive": [
+					"jõ"
+				],
+				"declension.masculine.singular.instrumental": [
+					"juõ"
+				],
+				"declension.masculine.singular.locative": [
+					"jamè"
+				],
+				"declension.masculine.singular.nominative": [
+					"jìs"
+				]
+			}
+		},
+		"01a24d57-6012-7018-85c6-664e8278ea03": {
+			"plain": "dabar",
+			"cells": {
+				"baseForm": [
+					"dabar̃"
+				]
+			}
+		},
+		"01a24d57-6014-76f9-891f-cbd46ed35033": {
+			"plain": "pernai",
+			"cells": {
+				"baseForm": [
+					"pérnai"
+				]
+			}
+		},
+		"01a2aa2d-d80d-715b-9ec5-81a337ed510a": {
+			"plain": "ant",
+			"cells": {
+				"baseForm": [
+					"añt"
+				]
+			}
+		}
+	}
+}

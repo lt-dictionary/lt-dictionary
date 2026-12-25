@@ -73,6 +73,11 @@ const ids = (list: string[]) => list.slice().sort();
 export const verbCell = (tense: Tense, person: Person, number: GrammaticalNumber) =>
 	`conjugation.${tense}.${person}${number.charAt(0).toUpperCase()}${number.slice(1)}`;
 
+function isPluralOnly(cells: Cells): boolean {
+	const paths = Object.keys(cells);
+	return paths.some((path) => path.indexOf('declension.plural.') === 0) && !paths.some((path) => path.indexOf('declension.singular.') === 0);
+}
+
 export function compose(parts: Parts, forms: Forms, choices: Choices, seed: number): Composed {
 	const next = generator(seed);
 	const problems: Problem[] = [];
@@ -146,13 +151,13 @@ export function compose(parts: Parts, forms: Forms, choices: Choices, seed: numb
 		const slot = frame.slots[index];
 		const group = position + 1;
 		const choice = slotChoices[index] || {};
-		const number = (slot.number || 'singular') as GrammaticalNumber;
 		const fillers = ids(slot.fillers.reduce<string[]>((all, filler) => all.concat('id' in filler ? [filler.id] : parts.members[filler.category] || []), []));
 		let head: string;
 		if (choice.filler !== undefined) {
 			head = choice.filler;
 			if (fillers.indexOf(head) < 0) return problems.push({ reason: 'filler outside the data', message: `${plainOf(head)} does not fill the slot ${slot.role} of ${frame.verb.label}` });
 		} else head = fillers[pick(next, fillers.length)];
+		const number = isPluralOnly(forms.cells(head)) ? 'plural' : ((slot.number || 'singular') as GrammaticalNumber);
 		const listed = (parts.modifiers[head] || []).slice().sort(byId);
 		const modifier = (kind: Modifier['kind'], asked: string | null | undefined): Modifier | undefined => {
 			const candidates = listed.filter((m) => m.kind === kind);
