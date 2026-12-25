@@ -78,4 +78,4 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 
 ## Licence
 
-The data is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You may copy, change and use it for any purpose without asking and without credit.
+The data is under the [MIT licence](LICENSE). You may copy, change and use it for any purpose without asking; a copy keeps the copyright line and the text of the licence.
