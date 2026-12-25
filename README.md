@@ -40,7 +40,7 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | `plainTables` | The same tables with every form without stress marks, letter case kept. |
 | `participles`, `idioms` | For a verb: the participles derived from it and the idioms it heads, with their keys. |
 | `frame` | For a verb with a frame: its slots in sentence order. Each slot gives its role (`PAT` object, `MEANS` means, `ROUTE` way or place passed, `DIR3` direction to, `LOC` place where), its case and number, the preposition of a slot after one, and the form each filler word takes there, with the filler's key when it has an entry. A noun used only in the plural is in the plural whatever the slot's number. |
-| `usedIn` | The verb slots this entry fills: the verb with its key, the slot's role and case, the preposition, and this entry's form there. |
+| `usedIn` | The verb slots this entry fills: the verb with its key, the slot's role and case, the preposition, and this entry's form there with its number. |
 | `translations` | Translations by language code (`en`, `ru`), each a list of texts. An entry without translations has no such field. |
 | `categories` | The categories of [lt-categories](https://github.com/lt-dictionary/lt-categories) the entry is a member of, with its position in each. |
 
@@ -70,6 +70,7 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | Field | Meaning |
 |---|---|
 | `case` | The case. |
+| `phrase` | A phrase that suits nearly any noun, with the gap `___` for the noun's form in this case: `be ___` for the genitive. It is written without stress marks. |
 | `description` | What the case is used for, in Lithuanian. |
 | `numerals` | The numerals one to nine in this case, by gender, with stress marks: `víeno` and `vienõs` for one, `dviejų̃–devynių̃` for two to nine. |
 | `nouns` | One column per noun declension: its key, the gender most of its nouns have, its nominative singular ending, an example word with its entry key when it has an entry, and its endings in this case in the singular and the plural, without stress marks. |

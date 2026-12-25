@@ -84,17 +84,18 @@
 		},
 		"usedIn": {
 			"type": "array",
-			"description": "The slots of verb frames this entry fills, ordered by the verb: the verb, the slot's role and case, the preposition of a slot after one, and this entry's form there.",
+			"description": "The slots of verb frames this entry fills, ordered by the verb: the verb, the slot's role and case, the preposition of a slot after one, and this entry's form there with its number.",
 			"items": {
 				"type": "object",
 				"properties": {
 					"verb": { "$ref": "#/$defs/linked" },
 					"role": { "$ref": "#/$defs/role" },
 					"case": { "$ref": "#/$defs/governedCase" },
+					"number": { "enum": ["singular", "plural"] },
 					"preposition": { "$ref": "#/$defs/linked" },
 					"text": { "type": "string", "minLength": 1 }
 				},
-				"required": ["verb", "role", "case", "text"],
+				"required": ["verb", "role", "case", "number", "text"],
 				"additionalProperties": false
 			}
 		},

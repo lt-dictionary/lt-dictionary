@@ -19,6 +19,7 @@
 			"type": "object",
 			"properties": {
 				"case": { "enum": ["nominative", "genitive", "dative", "accusative", "instrumental", "locative", "vocative"] },
+				"phrase": { "type": "string", "pattern": "^[^_]*___[^_]*$", "description": "A phrase that suits nearly any noun, with the gap ___ for the noun's form in this case: be ___ for the genitive. Written without stress marks." },
 				"description": { "type": "string", "minLength": 1, "description": "What the case is used for, in Lithuanian, written by an agent." },
 				"numerals": {
 					"type": "object",
@@ -30,7 +31,7 @@
 				"nouns": { "type": "array", "items": { "$ref": "#/$defs/declension" }, "minItems": 1 },
 				"adjectives": { "type": "array", "items": { "$ref": "#/$defs/adjectiveType" }, "minItems": 1 }
 			},
-			"required": ["case", "numerals", "nouns", "adjectives"],
+			"required": ["case", "phrase", "numerals", "nouns", "adjectives"],
 			"additionalProperties": false
 		},
 		"numerals": {
