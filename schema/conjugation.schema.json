@@ -1,0 +1,93 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/conjugation.schema.json",
+	"title": "The conjugation of verbs: the endings of every tense and mood by person, with the forms of example verbs, and the consonant changes the endings cause",
+	"type": "object",
+	"properties": {
+		"verbs": { "type": "array", "description": "The example verbs with their principal parts.", "items": { "$ref": "#/$defs/verb" }, "minItems": 1 },
+		"present": { "type": "array", "description": "The present tense, by the ending of the third person.", "items": { "$ref": "#/$defs/type" }, "minItems": 1 },
+		"past": { "type": "array", "description": "The past tense, by the ending of the third person.", "items": { "$ref": "#/$defs/type" }, "minItems": 1 },
+		"infinitive": {
+			"type": "object",
+			"description": "The tenses and moods made from the infinitive without -ti, which take the same endings for every verb.",
+			"properties": {
+				"example": {
+					"type": "object",
+					"properties": { "infinitive": { "$ref": "#/$defs/form" }, "entry": { "$ref": "#/$defs/entry" } },
+					"required": ["infinitive"],
+					"additionalProperties": false
+				},
+				"tenses": { "type": "array", "items": { "$ref": "#/$defs/tense" }, "minItems": 1 }
+			},
+			"required": ["example", "tenses"],
+			"additionalProperties": false
+		},
+		"changes": { "type": "array", "items": { "$ref": "#/$defs/change" }, "minItems": 1 }
+	},
+	"required": ["verbs", "present", "past", "infinitive", "changes"],
+	"additionalProperties": false,
+	"$defs": {
+		"form": { "type": "string", "minLength": 1, "description": "A verb form with stress marks." },
+		"entry": { "type": "string", "pattern": "^verb/[a-z0-9-]+$", "description": "The verb's entry key, when the release publishes the entry." },
+		"byPerson": {
+			"type": "object",
+			"description": "A list per person that has one, the main text first.",
+			"propertyNames": { "enum": ["firstSingular", "secondSingular", "thirdSingular", "firstPlural", "secondPlural", "thirdPlural"] },
+			"additionalProperties": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+			"minProperties": 1
+		},
+		"verb": {
+			"type": "object",
+			"properties": {
+				"infinitive": { "$ref": "#/$defs/form" },
+				"present": { "$ref": "#/$defs/form" },
+				"past": { "$ref": "#/$defs/form" },
+				"entry": { "$ref": "#/$defs/entry" }
+			},
+			"required": ["infinitive", "present", "past"],
+			"additionalProperties": false
+		},
+		"type": {
+			"type": "object",
+			"properties": {
+				"key": { "type": "string", "minLength": 1 },
+				"endings": { "$ref": "#/$defs/byPerson" },
+				"examples": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": { "infinitive": { "$ref": "#/$defs/form" }, "entry": { "$ref": "#/$defs/entry" }, "forms": { "$ref": "#/$defs/byPerson" } },
+						"required": ["infinitive", "forms"],
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"required": ["key", "endings", "examples"],
+			"additionalProperties": false
+		},
+		"tense": {
+			"type": "object",
+			"properties": {
+				"key": { "enum": ["pastFrequent", "future", "conditional", "imperative"] },
+				"endings": { "$ref": "#/$defs/byPerson" },
+				"forms": { "$ref": "#/$defs/byPerson" }
+			},
+			"required": ["key", "endings", "forms"],
+			"additionalProperties": false
+		},
+		"change": {
+			"type": "object",
+			"properties": {
+				"before": { "type": "string", "minLength": 1, "description": "The consonant that changes, or it and the first consonant of the ending: t, ž + s." },
+				"after": { "type": "string", "minLength": 1, "description": "What is written instead." },
+				"place": { "enum": ["softening", "future", "imperative"], "description": "Before -iu and -iau, in the future tense, or in the imperative." },
+				"from": { "$ref": "#/$defs/form" },
+				"to": { "$ref": "#/$defs/form" },
+				"entry": { "$ref": "#/$defs/entry" }
+			},
+			"required": ["before", "after", "place", "from", "to"],
+			"additionalProperties": false
+		}
+	}
+}
