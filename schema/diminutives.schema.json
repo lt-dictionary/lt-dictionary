@@ -1,0 +1,103 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/diminutives.schema.json",
+	"title": "Diminutives: the suffixes, the declension of each ending, and the diminutives in use",
+	"type": "object",
+	"properties": {
+		"suffixes": { "type": "array", "items": { "$ref": "#/$defs/suffixRow" }, "minItems": 1 },
+		"declensions": { "type": "array", "items": { "$ref": "#/$defs/declension" }, "minItems": 1 },
+		"nouns": { "type": "array", "description": "The nouns with a diminutive in use.", "items": { "$ref": "#/$defs/noun" }, "minItems": 1 }
+	},
+	"required": ["suffixes", "declensions", "nouns"],
+	"additionalProperties": false,
+	"$defs": {
+		"text": { "type": "string", "minLength": 1, "description": "A noun in the nominative singular with stress marks." },
+		"entry": { "type": "string", "pattern": "^noun/[a-z0-9-]+$", "description": "The noun's entry key, when the release publishes the entry." },
+		"ending": { "type": "string", "pattern": "^\\p{Ll}+$", "description": "A nominative singular ending without stress marks." },
+		"gender": { "enum": ["masculine", "feminine"] },
+		"suffix": { "enum": ["el", "ut", "iut", "yt", "uk", "iuk"] },
+		"young": { "const": true, "description": "The word names the young of the base's animal." },
+		"word": {
+			"type": "object",
+			"properties": { "text": { "$ref": "#/$defs/text" }, "entry": { "$ref": "#/$defs/entry" } },
+			"required": ["text"],
+			"additionalProperties": false
+		},
+		"suffixRow": {
+			"type": "object",
+			"properties": {
+				"suffix": { "$ref": "#/$defs/suffix" },
+				"endings": {
+					"type": "object",
+					"properties": { "masculine": { "$ref": "#/$defs/ending" }, "feminine": { "$ref": "#/$defs/ending" } },
+					"minProperties": 1,
+					"additionalProperties": false
+				},
+				"stem": { "enum": ["oneSyllable", "longer", "any"], "description": "The stems the suffix is added to with these endings." },
+				"softens": { "type": "boolean", "description": "Whether a stem-final t becomes č and d becomes dž." },
+				"accentClass": { "enum": ["1", "2"] },
+				"examples": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": {
+							"base": { "$ref": "#/$defs/word" },
+							"diminutive": {
+								"type": "object",
+								"properties": { "text": { "$ref": "#/$defs/text" }, "entry": { "$ref": "#/$defs/entry" }, "young": { "$ref": "#/$defs/young" } },
+								"required": ["text"],
+								"additionalProperties": false
+							}
+						},
+						"required": ["base", "diminutive"],
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"required": ["suffix", "endings", "stem", "softens", "accentClass", "examples"],
+			"additionalProperties": false
+		},
+		"declension": {
+			"type": "object",
+			"properties": {
+				"ending": { "$ref": "#/$defs/ending" },
+				"gender": { "$ref": "#/$defs/gender" },
+				"cells": {
+					"type": "object",
+					"description": "The stressed ending of every cell. In place of the nominative singular's it gives the cell's form.",
+					"propertyNames": { "pattern": "^declension\\.(singular|plural)\\.(nominative|genitive|dative|accusative|instrumental|locative|vocative)$" },
+					"additionalProperties": { "type": "string", "minLength": 1 },
+					"minProperties": 14
+				}
+			},
+			"required": ["ending", "gender", "cells"],
+			"additionalProperties": false
+		},
+		"noun": {
+			"type": "object",
+			"properties": {
+				"text": { "$ref": "#/$defs/text" },
+				"entry": { "$ref": "#/$defs/entry" },
+				"gender": { "$ref": "#/$defs/gender" },
+				"diminutives": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": {
+							"text": { "$ref": "#/$defs/text" },
+							"entry": { "$ref": "#/$defs/entry" },
+							"suffix": { "$ref": "#/$defs/suffix" },
+							"young": { "$ref": "#/$defs/young" }
+						},
+						"required": ["text", "suffix"],
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"required": ["text", "gender", "diminutives"],
+			"additionalProperties": false
+		}
+	}
+}

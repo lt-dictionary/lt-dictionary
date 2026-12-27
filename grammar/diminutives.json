@@ -1,0 +1,2135 @@
+{
+	"suffixes": [
+		{
+			"suffix": "el",
+			"endings": {
+				"masculine": "elis",
+				"feminine": "elė"
+			},
+			"stem": "oneSyllable",
+			"softens": false,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "nãmas",
+						"entry": "noun/namas"
+					},
+					"diminutive": {
+						"text": "namẽlis"
+					}
+				},
+				{
+					"base": {
+						"text": "rankà",
+						"entry": "noun/ranka"
+					},
+					"diminutive": {
+						"text": "rankẽlė"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "el",
+			"endings": {
+				"masculine": "ėlis",
+				"feminine": "ėlė"
+			},
+			"stem": "longer",
+			"softens": false,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "kãtinas",
+						"entry": "noun/katinas"
+					},
+					"diminutive": {
+						"text": "katinė̃lis"
+					}
+				},
+				{
+					"base": {
+						"text": "valandà",
+						"entry": "noun/valanda"
+					},
+					"diminutive": {
+						"text": "valandė̃lė"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "ut",
+			"endings": {
+				"masculine": "utis",
+				"feminine": "utė"
+			},
+			"stem": "any",
+			"softens": false,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "kìškis",
+						"entry": "noun/kiskis"
+					},
+					"diminutive": {
+						"text": "kiškùtis"
+					}
+				},
+				{
+					"base": {
+						"text": "eglė̃",
+						"entry": "noun/egle"
+					},
+					"diminutive": {
+						"text": "eglùtė",
+						"entry": "noun/eglute"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "iut",
+			"endings": {
+				"masculine": "iutis",
+				"feminine": "iutė"
+			},
+			"stem": "any",
+			"softens": true,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "mõčia",
+						"entry": "noun/mocia"
+					},
+					"diminutive": {
+						"text": "močiùtė",
+						"entry": "noun/mociute"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "yt",
+			"endings": {
+				"masculine": "ytis",
+				"feminine": "ytė"
+			},
+			"stem": "any",
+			"softens": false,
+			"accentClass": "1",
+			"examples": [
+				{
+					"base": {
+						"text": "brólis",
+						"entry": "noun/brolis"
+					},
+					"diminutive": {
+						"text": "brolýtis"
+					}
+				},
+				{
+					"base": {
+						"text": "akìs",
+						"entry": "noun/akis"
+					},
+					"diminutive": {
+						"text": "akýtė"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "uk",
+			"endings": {
+				"masculine": "ukas"
+			},
+			"stem": "any",
+			"softens": false,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "nãmas",
+						"entry": "noun/namas"
+					},
+					"diminutive": {
+						"text": "namùkas"
+					}
+				}
+			]
+		},
+		{
+			"suffix": "iuk",
+			"endings": {
+				"masculine": "iukas"
+			},
+			"stem": "any",
+			"softens": true,
+			"accentClass": "2",
+			"examples": [
+				{
+					"base": {
+						"text": "gaidỹs",
+						"entry": "noun/gaidys"
+					},
+					"diminutive": {
+						"text": "gaidžiùkas"
+					}
+				},
+				{
+					"base": {
+						"text": "katė̃",
+						"entry": "noun/kate"
+					},
+					"diminutive": {
+						"text": "kačiùkas",
+						"entry": "noun/kaciukas",
+						"young": true
+					}
+				}
+			]
+		}
+	],
+	"declensions": [
+		{
+			"ending": "elis",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "ẽlis",
+				"declension.plural.nominative": "ẽliai",
+				"declension.singular.genitive": "ẽlio",
+				"declension.plural.genitive": "ẽlių",
+				"declension.singular.dative": "ẽliui",
+				"declension.plural.dative": "ẽliams",
+				"declension.singular.accusative": "ẽlį",
+				"declension.plural.accusative": "eliùs",
+				"declension.singular.instrumental": "eliù",
+				"declension.plural.instrumental": "ẽliais",
+				"declension.singular.locative": "ẽlyje",
+				"declension.plural.locative": "ẽliuose",
+				"declension.singular.vocative": "ẽli",
+				"declension.plural.vocative": "ẽliai"
+			}
+		},
+		{
+			"ending": "ėlis",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "ė̃lis",
+				"declension.plural.nominative": "ė̃liai",
+				"declension.singular.genitive": "ė̃lio",
+				"declension.plural.genitive": "ė̃lių",
+				"declension.singular.dative": "ė̃liui",
+				"declension.plural.dative": "ė̃liams",
+				"declension.singular.accusative": "ė̃lį",
+				"declension.plural.accusative": "ėliùs",
+				"declension.singular.instrumental": "ėliù",
+				"declension.plural.instrumental": "ė̃liais",
+				"declension.singular.locative": "ė̃lyje",
+				"declension.plural.locative": "ė̃liuose",
+				"declension.singular.vocative": "ė̃li",
+				"declension.plural.vocative": "ė̃liai"
+			}
+		},
+		{
+			"ending": "elė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.nominative": "ẽlė",
+				"declension.plural.nominative": "ẽlės",
+				"declension.singular.genitive": "ẽlės",
+				"declension.plural.genitive": "ẽlių",
+				"declension.singular.dative": "ẽlei",
+				"declension.plural.dative": "ẽlėms",
+				"declension.singular.accusative": "ẽlę",
+				"declension.plural.accusative": "elès",
+				"declension.singular.instrumental": "elè",
+				"declension.plural.instrumental": "ẽlėmis",
+				"declension.singular.locative": "ẽlėje",
+				"declension.plural.locative": "ẽlėse",
+				"declension.singular.vocative": "ẽle",
+				"declension.plural.vocative": "ẽlės"
+			}
+		},
+		{
+			"ending": "ėlė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.nominative": "ė̃lė",
+				"declension.plural.nominative": "ė̃lės",
+				"declension.singular.genitive": "ė̃lės",
+				"declension.plural.genitive": "ė̃lių",
+				"declension.singular.dative": "ė̃lei",
+				"declension.plural.dative": "ė̃lėms",
+				"declension.singular.accusative": "ė̃lę",
+				"declension.plural.accusative": "ėlès",
+				"declension.singular.instrumental": "ėlè",
+				"declension.plural.instrumental": "ė̃lėmis",
+				"declension.singular.locative": "ė̃lėje",
+				"declension.plural.locative": "ė̃lėse",
+				"declension.singular.vocative": "ė̃le",
+				"declension.plural.vocative": "ė̃lės"
+			}
+		},
+		{
+			"ending": "utis",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "ùtis",
+				"declension.plural.nominative": "ùčiai",
+				"declension.singular.genitive": "ùčio",
+				"declension.plural.genitive": "ùčių",
+				"declension.singular.dative": "ùčiui",
+				"declension.plural.dative": "ùčiams",
+				"declension.singular.accusative": "ùtį",
+				"declension.plural.accusative": "učiùs",
+				"declension.singular.instrumental": "učiù",
+				"declension.plural.instrumental": "ùčiais",
+				"declension.singular.locative": "ùtyje",
+				"declension.plural.locative": "ùčiuose",
+				"declension.singular.vocative": "ùti",
+				"declension.plural.vocative": "ùčiai"
+			}
+		},
+		{
+			"ending": "utė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.nominative": "ùtė",
+				"declension.plural.nominative": "ùtės",
+				"declension.singular.genitive": "ùtės",
+				"declension.plural.genitive": "ùčių",
+				"declension.singular.dative": "ùtei",
+				"declension.plural.dative": "ùtėms",
+				"declension.singular.accusative": "ùtę",
+				"declension.plural.accusative": "utès",
+				"declension.singular.instrumental": "utè",
+				"declension.plural.instrumental": "ùtėmis",
+				"declension.singular.locative": "ùtėje",
+				"declension.plural.locative": "ùtėse",
+				"declension.singular.vocative": "ùte",
+				"declension.plural.vocative": "ùtės"
+			}
+		},
+		{
+			"ending": "iutis",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "iùtis",
+				"declension.plural.nominative": "iùčiai",
+				"declension.singular.genitive": "iùčio",
+				"declension.plural.genitive": "iùčių",
+				"declension.singular.dative": "iùčiui",
+				"declension.plural.dative": "iùčiams",
+				"declension.singular.accusative": "iùtį",
+				"declension.plural.accusative": "iučiùs",
+				"declension.singular.instrumental": "iučiù",
+				"declension.plural.instrumental": "iùčiais",
+				"declension.singular.locative": "iùtyje",
+				"declension.plural.locative": "iùčiuose",
+				"declension.singular.vocative": "iùti",
+				"declension.plural.vocative": "iùčiai"
+			}
+		},
+		{
+			"ending": "iutė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.nominative": "iùtė",
+				"declension.plural.nominative": "iùtės",
+				"declension.singular.genitive": "iùtės",
+				"declension.plural.genitive": "iùčių",
+				"declension.singular.dative": "iùtei",
+				"declension.plural.dative": "iùtėms",
+				"declension.singular.accusative": "iùtę",
+				"declension.plural.accusative": "iutès",
+				"declension.singular.instrumental": "iutè",
+				"declension.plural.instrumental": "iùtėmis",
+				"declension.singular.locative": "iùtėje",
+				"declension.plural.locative": "iùtėse",
+				"declension.singular.vocative": "iùte",
+				"declension.plural.vocative": "iùtės"
+			}
+		},
+		{
+			"ending": "ytis",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "ýtis",
+				"declension.plural.nominative": "ýčiai",
+				"declension.singular.genitive": "ýčio",
+				"declension.plural.genitive": "ýčių",
+				"declension.singular.dative": "ýčiui",
+				"declension.plural.dative": "ýčiams",
+				"declension.singular.accusative": "ýtį",
+				"declension.plural.accusative": "ýčius",
+				"declension.singular.instrumental": "ýčiu",
+				"declension.plural.instrumental": "ýčiais",
+				"declension.singular.locative": "ýtyje",
+				"declension.plural.locative": "ýčiuose",
+				"declension.singular.vocative": "ýti",
+				"declension.plural.vocative": "ýčiai"
+			}
+		},
+		{
+			"ending": "ytė",
+			"gender": "feminine",
+			"cells": {
+				"declension.singular.nominative": "ýtė",
+				"declension.plural.nominative": "ýtės",
+				"declension.singular.genitive": "ýtės",
+				"declension.plural.genitive": "ýčių",
+				"declension.singular.dative": "ýtei",
+				"declension.plural.dative": "ýtėms",
+				"declension.singular.accusative": "ýtę",
+				"declension.plural.accusative": "ýtes",
+				"declension.singular.instrumental": "ýte",
+				"declension.plural.instrumental": "ýtėmis",
+				"declension.singular.locative": "ýtėje",
+				"declension.plural.locative": "ýtėse",
+				"declension.singular.vocative": "ýte",
+				"declension.plural.vocative": "ýtės"
+			}
+		},
+		{
+			"ending": "ukas",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "ùkas",
+				"declension.plural.nominative": "ùkai",
+				"declension.singular.genitive": "ùko",
+				"declension.plural.genitive": "ùkų",
+				"declension.singular.dative": "ùkui",
+				"declension.plural.dative": "ùkams",
+				"declension.singular.accusative": "ùką",
+				"declension.plural.accusative": "ukùs",
+				"declension.singular.instrumental": "ukù",
+				"declension.plural.instrumental": "ùkais",
+				"declension.singular.locative": "ukè",
+				"declension.plural.locative": "ùkuose",
+				"declension.singular.vocative": "ùk",
+				"declension.plural.vocative": "ùkai"
+			}
+		},
+		{
+			"ending": "iukas",
+			"gender": "masculine",
+			"cells": {
+				"declension.singular.nominative": "iùkas",
+				"declension.plural.nominative": "iùkai",
+				"declension.singular.genitive": "iùko",
+				"declension.plural.genitive": "iùkų",
+				"declension.singular.dative": "iùkui",
+				"declension.plural.dative": "iùkams",
+				"declension.singular.accusative": "iùką",
+				"declension.plural.accusative": "iukùs",
+				"declension.singular.instrumental": "iukù",
+				"declension.plural.instrumental": "iùkais",
+				"declension.singular.locative": "iukè",
+				"declension.plural.locative": "iùkuose",
+				"declension.singular.vocative": "iùk",
+				"declension.plural.vocative": "iùkai"
+			}
+		}
+	],
+	"nouns": [
+		{
+			"text": "aikštė̃",
+			"entry": "noun/aikste",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "aikštẽlė",
+					"entry": "noun/aikstele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "akìs",
+			"entry": "noun/akis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "akẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "akùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "akýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "akmuõ",
+			"entry": "noun/akmuo",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "akmenė̃lis",
+					"suffix": "el"
+				},
+				{
+					"text": "akmenùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "ántis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "antẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "antýtė",
+					"suffix": "yt"
+				},
+				{
+					"text": "ančiùkas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "arbatà",
+			"entry": "noun/arbata",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "arbatė̃lė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "arklỹs",
+			"entry": "noun/arklys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "arkliùkas",
+					"entry": "noun/arkliukas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "ausìs",
+			"entry": "noun/ausis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "ausẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "ausýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "avìs",
+			"entry": "noun/avis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "avẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "avýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "barzdà",
+			"entry": "noun/barzda",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "barzdẽlė",
+					"entry": "noun/barzdele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "bãtas",
+			"entry": "noun/batas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "batẽlis",
+					"entry": "noun/batelis",
+					"suffix": "el"
+				},
+				{
+					"text": "batùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "bìtė",
+			"entry": "noun/bite",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "bitẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "bitùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "bitýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "bobà",
+			"entry": "noun/boba",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "bobùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "brólis",
+			"entry": "noun/brolis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "brolẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "brolýtis",
+					"suffix": "yt"
+				},
+				{
+					"text": "broliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "brūkšnỹs",
+			"entry": "noun/bruksnys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "brūkšnẽlis",
+					"entry": "noun/bruksnelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "bùtas",
+			"entry": "noun/butas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "butùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "dáiktas",
+			"entry": "noun/daiktas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "daiktẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dainà",
+			"entry": "noun/daina",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dainẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dalẽlė",
+			"entry": "noun/dalele",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dalelýtė",
+					"entry": "noun/dalelyte",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "dalìs",
+			"entry": "noun/dalis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dalẽlė",
+					"entry": "noun/dalele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dantìs",
+			"entry": "noun/dantis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "dantùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "debesìs",
+			"entry": "noun/debesis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "debesė̃lis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dėžė̃",
+			"entry": "noun/deze",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dėžùtė",
+					"entry": "noun/dezute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "dienà",
+			"entry": "noun/diena",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dienẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dramblỹs",
+			"entry": "noun/dramblys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "drambliùkas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "draũgas",
+			"entry": "noun/draugas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "draugẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "drugỹs",
+			"entry": "noun/drugys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "drugẽlis",
+					"entry": "noun/drugelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "dukrà",
+			"entry": "noun/dukra",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "dukrẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "dukrýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "dúona",
+			"entry": "noun/duona",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "duonẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "eglė̃",
+			"entry": "noun/egle",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "eglẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "eglùtė",
+					"entry": "noun/eglute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "eilė̃",
+			"entry": "noun/eile",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "eilùtė",
+					"entry": "noun/eilute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "ė́ras",
+			"entry": "noun/eras",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "ėriùkas",
+					"entry": "noun/eriukas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "ẽžeras",
+			"entry": "noun/ezeras",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "ežerė̃lis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "ežỹs",
+			"entry": "noun/ezys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "ežiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "gaidỹs",
+			"entry": "noun/gaidys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "gaidẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "gaidžiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "galvà",
+			"entry": "noun/galva",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "galvẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "galvùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "gėlė̃",
+			"entry": "noun/gele",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "gėlẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "gėlýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "grùpė",
+			"entry": "noun/grupe",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "grupẽlė",
+					"entry": "noun/grupele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "gul̃bė",
+			"entry": "noun/gulbe",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "gulbiùkas",
+					"entry": "noun/gulbiukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "kablỹs",
+			"entry": "noun/kablys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kablẽlis",
+					"entry": "noun/kablelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "káimas",
+			"entry": "noun/kaimas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kaimẽlis",
+					"entry": "noun/kaimelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "kamuolỹs",
+			"entry": "noun/kamuolys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kamuolė̃lis",
+					"suffix": "el"
+				},
+				{
+					"text": "kamuoliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "kãpšas",
+			"entry": "noun/kapsas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kapšẽlis",
+					"entry": "noun/kapselis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "kárvė",
+			"entry": "noun/karve",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "karvẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "karvùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "karvýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "katė̃",
+			"entry": "noun/kate",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "katẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "katýtė",
+					"suffix": "yt"
+				},
+				{
+					"text": "kačiùkas",
+					"entry": "noun/kaciukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "kãtinas",
+			"entry": "noun/katinas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "katinė̃lis",
+					"suffix": "el"
+				},
+				{
+					"text": "katinùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "kavà",
+			"entry": "noun/kava",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "kavùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "kavýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "kė́dė",
+			"entry": "noun/kede",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "kėdùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "kepùrė",
+			"entry": "noun/kepure",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "kepurė̃lė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "kiaũlė",
+			"entry": "noun/kiaule",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "kiaulýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "kíemas",
+			"entry": "noun/kiemas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kiemẽlis",
+					"entry": "noun/kiemelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "kìškis",
+			"entry": "noun/kiskis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "kiškùtis",
+					"suffix": "ut"
+				},
+				{
+					"text": "kiškiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "knygà",
+			"entry": "noun/knyga",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "knygẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "knygùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "kója",
+			"entry": "noun/koja",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "kojẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "kojùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "kojýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "krepšỹs",
+			"entry": "noun/krepsys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "krepšẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "krósnis",
+			"entry": "noun/krosnis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "krosnẽlė",
+					"entry": "noun/krosnele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "laĩškas",
+			"entry": "noun/laiskas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "laiškẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "laĩvas",
+			"entry": "noun/laivas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "laivẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "lángas",
+			"entry": "noun/langas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "langẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "lãpas",
+			"entry": "noun/lapas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "lapẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "lãpė",
+			"entry": "noun/lape",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "lapùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "lapýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "lėlė̃",
+			"entry": "noun/lele",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "lėlùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "lėlýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "lentà",
+			"entry": "noun/lenta",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "lentẽlė",
+					"entry": "noun/lentele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "liežùvis",
+			"entry": "noun/liezuvis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "liežuvė̃lis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "liū́tas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "liūtùkas",
+					"entry": "noun/liutukas",
+					"young": true,
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "lokỹs",
+			"entry": "noun/lokys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "lokiùkas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "lóva",
+			"entry": "noun/lova",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "lovẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "lovýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "maĩšas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "maišẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "mamà",
+			"entry": "noun/mama",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "mamùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "mamýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "mašinà",
+			"entry": "noun/masina",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "mašinė̃lė",
+					"suffix": "el"
+				},
+				{
+					"text": "mašinýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "mẽdis",
+			"entry": "noun/medis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "medẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "mergà",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "mergẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "mergýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "meškà",
+			"entry": "noun/meska",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "meškùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "meškiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "miẽstas",
+			"entry": "noun/miestas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "miestẽlis",
+					"entry": "noun/miestelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "minùtė",
+			"entry": "noun/minute",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "minutė̃lė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "mìškas",
+			"entry": "noun/miskas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "miškẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "mõčia",
+			"entry": "noun/mocia",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "močiùtė",
+					"entry": "noun/mociute",
+					"suffix": "iut"
+				}
+			]
+		},
+		{
+			"text": "mótina",
+			"entry": "noun/motina",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "motinė̃lė",
+					"suffix": "el"
+				},
+				{
+					"text": "motùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "naktìs",
+			"entry": "noun/naktis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "naktẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "nãmas",
+			"entry": "noun/namas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "namẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "namùtis",
+					"suffix": "ut"
+				},
+				{
+					"text": "namùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "nósis",
+			"entry": "noun/nosis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "nosẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "nosýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "obuolỹs",
+			"entry": "noun/obuolys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "obuolė̃lis",
+					"suffix": "el"
+				},
+				{
+					"text": "obuoliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "ožỹs",
+			"entry": "noun/ozys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "ožiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "paũkštis",
+			"entry": "noun/paukstis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "paukštẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "paukščiùkas",
+					"entry": "noun/pauksciukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "peĩlis",
+			"entry": "noun/peilis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "peiliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "pelė̃",
+			"entry": "noun/pele",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "pelýtė",
+					"suffix": "yt"
+				},
+				{
+					"text": "peliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "píeva",
+			"entry": "noun/pieva",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "pievẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "pir̃štas",
+			"entry": "noun/pirstas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "pirštẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "pirštùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "púodas",
+			"entry": "noun/puodas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "puodẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "puodùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "pupà",
+			"entry": "noun/pupa",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "pupẽlė",
+					"entry": "noun/pupele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "rankà",
+			"entry": "noun/ranka",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "rankẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "rankùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "rankýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "šáukštas",
+			"entry": "noun/saukstas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "šaukštẽlis",
+					"entry": "noun/saukstelis",
+					"suffix": "el"
+				},
+				{
+					"text": "šaukštùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "sáulė",
+			"entry": "noun/saule",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "saulẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "saulùtė",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "sẽnis",
+			"entry": "noun/senis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "senẽlis",
+					"entry": "noun/senelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "sesuõ",
+			"entry": "noun/sesuo",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "sesẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "sesùtė",
+					"suffix": "ut"
+				},
+				{
+					"text": "sesýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "širdìs",
+			"entry": "noun/sirdis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "širdẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "spenỹs",
+			"entry": "noun/spenys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "spenẽlis",
+					"entry": "noun/spenelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "spiñta",
+			"entry": "noun/spinta",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "spintẽlė",
+					"entry": "noun/spintele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "stãlas",
+			"entry": "noun/stalas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "staliùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "stotìs",
+			"entry": "noun/stotis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "stotẽlė",
+					"entry": "noun/stotele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "stum̃bras",
+			"entry": "noun/stumbras",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "stumbriùkas",
+					"entry": "noun/stumbriukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "sūnùs",
+			"entry": "noun/sunus",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "sūnẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "sū́ris",
+			"entry": "noun/suris",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "sūrẽlis",
+					"entry": "noun/surelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "tãkas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "takẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "tė́vas",
+			"entry": "noun/tevas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "tėvẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "triùšis",
+			"entry": "noun/triusis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "triušiùkas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "úoga",
+			"entry": "noun/uoga",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "uogẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "uogýtė",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "ùpė",
+			"entry": "noun/upe",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "upẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "vadòvas",
+			"entry": "noun/vadovas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vadovė̃lis",
+					"entry": "noun/vadovelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "vaĩkas",
+			"entry": "noun/vaikas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vaikẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "vaikùtis",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "vãkaras",
+			"entry": "noun/vakaras",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vakarė̃lis",
+					"entry": "noun/vakarelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "valandà",
+			"entry": "noun/valanda",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "valandė̃lė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "varlė̃",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "varlýtė",
+					"entry": "noun/varlyte",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "várpa",
+			"entry": "noun/varpa",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "varpùtė",
+					"entry": "noun/varpute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "véidas",
+			"entry": "noun/veidas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "veidẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "vė́jas",
+			"entry": "noun/vejas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vėjẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "vidurỹs",
+			"entry": "noun/vidurys",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "viduriùkas",
+					"entry": "noun/viduriukas",
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "vietà",
+			"entry": "noun/vieta",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "vietẽlė",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "vil̃kas",
+			"entry": "noun/vilkas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vilkiùkas",
+					"entry": "noun/vilkiukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "vištà",
+			"entry": "noun/vista",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "vištẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "vištýtė",
+					"suffix": "yt"
+				},
+				{
+					"text": "viščiùkas",
+					"entry": "noun/visciukas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		},
+		{
+			"text": "výras",
+			"entry": "noun/vyras",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "vyrùkas",
+					"suffix": "uk"
+				}
+			]
+		},
+		{
+			"text": "žinià",
+			"entry": "noun/zinia",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "žinùtė",
+					"entry": "noun/zinute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "žir̃gas",
+			"entry": "noun/zirgas",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "žirgẽlis",
+					"entry": "noun/zirgelis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "žõdis",
+			"entry": "noun/zodis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "žodẽlis",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "žolė̃",
+			"entry": "noun/zole",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "žolẽlė",
+					"entry": "noun/zolele",
+					"suffix": "el"
+				}
+			]
+		},
+		{
+			"text": "zuĩkis",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "zuikẽlis",
+					"suffix": "el"
+				},
+				{
+					"text": "zuikùtis",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "žuvìs",
+			"entry": "noun/zuvis",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "žuvýtė",
+					"entry": "noun/zuvyte",
+					"suffix": "yt"
+				}
+			]
+		},
+		{
+			"text": "žvaigždė̃",
+			"entry": "noun/zvaigzde",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "žvaigždẽlė",
+					"suffix": "el"
+				},
+				{
+					"text": "žvaigždùtė",
+					"entry": "noun/zvaigzdute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "žvãkė",
+			"entry": "noun/zvake",
+			"gender": "feminine",
+			"diminutives": [
+				{
+					"text": "žvakùtė",
+					"entry": "noun/zvakute",
+					"suffix": "ut"
+				}
+			]
+		},
+		{
+			"text": "žvėrìs",
+			"entry": "noun/zveris",
+			"gender": "masculine",
+			"diminutives": [
+				{
+					"text": "žvėriùkas",
+					"young": true,
+					"suffix": "iuk"
+				}
+			]
+		}
+	]
+}

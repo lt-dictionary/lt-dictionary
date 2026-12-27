@@ -1,0 +1,14 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://github.com/lt-dictionary/lt-dictionary/schema/formed-diminutives.schema.json",
+	"title": "The diminutives the rules form from the nouns of the dictionary, by entry key and suffix. Not every such word is in use",
+	"type": "object",
+	"propertyNames": { "pattern": "^noun/[a-z0-9-]+$" },
+	"additionalProperties": {
+		"type": "object",
+		"description": "The stressed nominative singular by suffix key.",
+		"propertyNames": { "enum": ["el", "ut", "iut", "yt", "uk", "iuk"] },
+		"additionalProperties": { "type": "string", "minLength": 1 },
+		"minProperties": 1
+	}
+}
