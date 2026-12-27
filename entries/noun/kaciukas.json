@@ -19,11 +19,17 @@
 		"kačiuku",
 		"kačiukais",
 		"kačiuke",
-		"kačiukuose"
+		"kačiukuose",
+		"kačiuk"
 	],
 	"facts": [
 		{
 			"key": "masculine"
+		},
+		{
+			"key": "derivedFrom",
+			"text": "katė̃",
+			"entry": "noun/kate"
 		}
 	],
 	"tables": [
@@ -51,7 +57,7 @@
 					"accusative": "kačiùką",
 					"instrumental": "kačiukù",
 					"locative": "kačiukè",
-					"vocative": "kačiùke"
+					"vocative": "kačiùk"
 				},
 				"plural": {
 					"nominative": "kačiùkai",
@@ -90,7 +96,7 @@
 					"accusative": "kačiuką",
 					"instrumental": "kačiuku",
 					"locative": "kačiuke",
-					"vocative": "kačiuke"
+					"vocative": "kačiuk"
 				},
 				"plural": {
 					"nominative": "kačiukai",
@@ -106,6 +112,7 @@
 	],
 	"participles": [],
 	"idioms": [],
+	"derivedNouns": [],
 	"categories": [
 		{
 			"id": "pets",

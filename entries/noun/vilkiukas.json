@@ -19,11 +19,17 @@
 		"vilkiuku",
 		"vilkiukais",
 		"vilkiuke",
-		"vilkiukuose"
+		"vilkiukuose",
+		"vilkiuk"
 	],
 	"facts": [
 		{
 			"key": "masculine"
+		},
+		{
+			"key": "derivedFrom",
+			"text": "vil̃kas",
+			"entry": "noun/vilkas"
 		}
 	],
 	"tables": [
@@ -51,7 +57,7 @@
 					"accusative": "vilkiùką",
 					"instrumental": "vilkiukù",
 					"locative": "vilkiukè",
-					"vocative": "vilkiùke"
+					"vocative": "vilkiùk"
 				},
 				"plural": {
 					"nominative": "vilkiùkai",
@@ -90,7 +96,7 @@
 					"accusative": "vilkiuką",
 					"instrumental": "vilkiuku",
 					"locative": "vilkiuke",
-					"vocative": "vilkiuke"
+					"vocative": "vilkiuk"
 				},
 				"plural": {
 					"nominative": "vilkiukai",
@@ -106,5 +112,6 @@
 	],
 	"participles": [],
 	"idioms": [],
+	"derivedNouns": [],
 	"categories": []
 }

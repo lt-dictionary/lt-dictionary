@@ -19,11 +19,17 @@
 		"ėriuku",
 		"ėriukais",
 		"ėriuke",
-		"ėriukuose"
+		"ėriukuose",
+		"ėriuk"
 	],
 	"facts": [
 		{
 			"key": "masculine"
+		},
+		{
+			"key": "derivedFrom",
+			"text": "ė́ras",
+			"entry": "noun/eras"
 		}
 	],
 	"tables": [
@@ -51,7 +57,7 @@
 					"accusative": "ėriùką",
 					"instrumental": "ėriukù",
 					"locative": "ėriukè",
-					"vocative": "ėriùke"
+					"vocative": "ėriùk"
 				},
 				"plural": {
 					"nominative": "ėriùkai",
@@ -90,7 +96,7 @@
 					"accusative": "ėriuką",
 					"instrumental": "ėriuku",
 					"locative": "ėriuke",
-					"vocative": "ėriuke"
+					"vocative": "ėriuk"
 				},
 				"plural": {
 					"nominative": "ėriukai",
@@ -106,5 +112,6 @@
 	],
 	"participles": [],
 	"idioms": [],
+	"derivedNouns": [],
 	"categories": []
 }

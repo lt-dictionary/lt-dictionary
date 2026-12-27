@@ -28,8 +28,8 @@
 				"type": "object",
 				"properties": {
 					"key": { "type": "string", "minLength": 1 },
-					"text": { "type": "string", "minLength": 1, "description": "For derivedFrom: the base form of the verb." },
-					"entry": { "$ref": "#/$defs/entryKey", "description": "For derivedFrom: the verb's entry, when the dictionary holds it." },
+					"text": { "type": "string", "minLength": 1, "description": "For derivedFrom: the base form of the verb a participle is derived from, or of the noun a noun is derived from." },
+					"entry": { "$ref": "#/$defs/entryKey", "description": "For derivedFrom: the entry of that verb or noun, when the dictionary holds it." },
 					"cases": { "type": "array", "items": { "type": "string" }, "description": "For governs: the cases a preposition governs." }
 				},
 				"required": ["key"],
@@ -59,6 +59,16 @@
 		"idioms": {
 			"type": "array",
 			"description": "For a verb: the idioms it heads that the dictionary holds.",
+			"items": {
+				"type": "object",
+				"properties": { "text": { "type": "string" }, "entry": { "$ref": "#/$defs/entryKey" } },
+				"required": ["text", "entry"],
+				"additionalProperties": false
+			}
+		},
+		"derivedNouns": {
+			"type": "array",
+			"description": "For a noun: the nouns made from it with a suffix, such as diminutives, that the dictionary holds.",
 			"items": {
 				"type": "object",
 				"properties": { "text": { "type": "string" }, "entry": { "$ref": "#/$defs/entryKey" } },
@@ -156,7 +166,7 @@
 			}
 		}
 	},
-	"required": ["key", "id", "pos", "baseForm", "plain", "stressedForms", "plainForms", "facts", "tables", "plainTables", "participles", "idioms", "categories"],
+	"required": ["key", "id", "pos", "baseForm", "plain", "stressedForms", "plainForms", "facts", "tables", "plainTables", "participles", "idioms", "derivedNouns", "categories"],
 	"additionalProperties": false,
 	"$defs": {
 		"table": {

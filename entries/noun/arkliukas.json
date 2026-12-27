@@ -19,11 +19,17 @@
 		"arkliuku",
 		"arkliukais",
 		"arkliuke",
-		"arkliukuose"
+		"arkliukuose",
+		"arkliuk"
 	],
 	"facts": [
 		{
 			"key": "masculine"
+		},
+		{
+			"key": "derivedFrom",
+			"text": "arklỹs",
+			"entry": "noun/arklys"
 		}
 	],
 	"tables": [
@@ -51,7 +57,7 @@
 					"accusative": "arkliùką",
 					"instrumental": "arkliukù",
 					"locative": "arkliukè",
-					"vocative": "arkliùke"
+					"vocative": "arkliùk"
 				},
 				"plural": {
 					"nominative": "arkliùkai",
@@ -90,7 +96,7 @@
 					"accusative": "arkliuką",
 					"instrumental": "arkliuku",
 					"locative": "arkliuke",
-					"vocative": "arkliuke"
+					"vocative": "arkliuk"
 				},
 				"plural": {
 					"nominative": "arkliukai",
@@ -106,5 +112,6 @@
 	],
 	"participles": [],
 	"idioms": [],
+	"derivedNouns": [],
 	"categories": []
 }

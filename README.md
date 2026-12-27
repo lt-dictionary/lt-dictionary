@@ -38,10 +38,11 @@ Every entry file validates against [`schema/entry.schema.json`](schema/entry.sch
 | `plain` | The base form without stress marks, letter case kept. Sort and group by it. |
 | `stressedForms` | Every form of the base cell with stress marks, the main form first: two when the word has two accepted stresses there. |
 | `plainForms` | Every form of the entry without stress marks, letter case kept, each once: the base cell, then the tables row by row. Index or search by it. |
-| `facts` | Grammatical facts: gender, participle type, reflexive, the verb a participle is derived from, aspect, pronoun type. |
+| `facts` | Grammatical facts: gender, participle type, reflexive, the verb a participle or the noun a noun is derived from, aspect, pronoun type. |
 | `tables` | Paradigm tables. `cells` maps a column to a row to a form. A cell with several forms separates them by a comma, the main form first. |
 | `plainTables` | The same tables with every form without stress marks, letter case kept. |
 | `participles`, `idioms` | For a verb: the participles derived from it and the idioms it heads, with their keys. |
+| `derivedNouns` | For a noun: the nouns made from it with a suffix (`kablẽlis` from `kablỹs`), with their keys. |
 | `frame` | For a verb with a frame: its slots in sentence order. Each slot gives its role (`PAT` object, `MEANS` means, `ROUTE` way or place passed, `DIR3` direction to, `LOC` place where), its case and number, the preposition of a slot after one, and the form each filler word takes there, with the filler's key when it has an entry. A noun used only in the plural is in the plural whatever the slot's number. |
 | `usedIn` | The verb slots this entry fills: the verb with its key, the slot's role and case, the preposition, and this entry's form there with its number. |
 | `translations` | Translations by language code (`en`, `ru`), each a list of texts. An entry without translations has no such field. |

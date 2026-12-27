@@ -2,10 +2,10 @@
 	"key": "noun/spintele",
 	"id": "01a1db16-77e4-703d-b341-e68ab7b57aef",
 	"pos": "noun",
-	"baseForm": "spiñtelė",
+	"baseForm": "spintẽlė",
 	"plain": "spintelė",
 	"stressedForms": [
-		"spiñtelė"
+		"spintẽlė"
 	],
 	"plainForms": [
 		"spintelė",
@@ -23,6 +23,11 @@
 	"facts": [
 		{
 			"key": "feminine"
+		},
+		{
+			"key": "derivedFrom",
+			"text": "spiñta",
+			"entry": "noun/spinta"
 		}
 	],
 	"tables": [
@@ -44,22 +49,22 @@
 			],
 			"cells": {
 				"singular": {
-					"nominative": "spiñtelė",
-					"genitive": "spiñtelės",
-					"dative": "spiñtelei",
-					"accusative": "spiñtelę",
-					"instrumental": "spiñtele",
-					"locative": "spiñtelėje",
-					"vocative": "spiñtele"
+					"nominative": "spintẽlė",
+					"genitive": "spintẽlės",
+					"dative": "spintẽlei",
+					"accusative": "spintẽlę",
+					"instrumental": "spintelè",
+					"locative": "spintẽlėje",
+					"vocative": "spintẽle"
 				},
 				"plural": {
-					"nominative": "spiñtelės",
-					"genitive": "spiñtelių",
-					"dative": "spiñtelėms",
-					"accusative": "spiñteles",
-					"instrumental": "spiñtelėmis",
-					"locative": "spiñtelėse",
-					"vocative": "spiñtelės"
+					"nominative": "spintẽlės",
+					"genitive": "spintẽlių",
+					"dative": "spintẽlėms",
+					"accusative": "spintelès",
+					"instrumental": "spintẽlėmis",
+					"locative": "spintẽlėse",
+					"vocative": "spintẽlės"
 				}
 			}
 		}
@@ -105,5 +110,6 @@
 	],
 	"participles": [],
 	"idioms": [],
+	"derivedNouns": [],
 	"categories": []
 }
