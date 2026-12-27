@@ -1,0 +1,234 @@
+{
+	"key": "verb/pykti",
+	"id": "01a2b905-90e1-7289-a832-bf3d2f34c7a4",
+	"pos": "verb",
+	"baseForm": "pỹkti",
+	"plain": "pykti",
+	"stressedForms": [
+		"pỹkti"
+	],
+	"plainForms": [
+		"pykti",
+		"pykstu",
+		"pykau",
+		"pykdavau",
+		"pyksiu",
+		"pykčiau",
+		"pyksti",
+		"pykai",
+		"pykdavai",
+		"pyksi",
+		"pyktum",
+		"pyktumei",
+		"pyksta",
+		"pyko",
+		"pykdavo",
+		"pyks",
+		"pyktų",
+		"pykstame",
+		"pykstam",
+		"pykome",
+		"pykom",
+		"pykdavome",
+		"pykdavom",
+		"pyksime",
+		"pyksim",
+		"pyktumėme",
+		"pyktumėm",
+		"pyktume",
+		"pykstate",
+		"pykstat",
+		"pykote",
+		"pykot",
+		"pykdavote",
+		"pykdavot",
+		"pyksite",
+		"pyksit",
+		"pyktumėte",
+		"pyktumėt",
+		"pyk",
+		"pyki",
+		"pykime",
+		"pykim",
+		"pykite",
+		"pykit"
+	],
+	"facts": [],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pykstù",
+					"secondSingular": "pykstì",
+					"thirdSingular": "pỹksta",
+					"firstPlural": "pỹkstame, pỹkstam",
+					"secondPlural": "pỹkstate, pỹkstat",
+					"thirdPlural": "pỹksta"
+				},
+				"past": {
+					"firstSingular": "pykaũ",
+					"secondSingular": "pykaĩ",
+					"thirdSingular": "pỹko",
+					"firstPlural": "pỹkome, pỹkom",
+					"secondPlural": "pỹkote, pỹkot",
+					"thirdPlural": "pỹko"
+				},
+				"pastFrequent": {
+					"firstSingular": "pỹkdavau",
+					"secondSingular": "pỹkdavai",
+					"thirdSingular": "pỹkdavo",
+					"firstPlural": "pỹkdavome, pỹkdavom",
+					"secondPlural": "pỹkdavote, pỹkdavot",
+					"thirdPlural": "pỹkdavo"
+				},
+				"future": {
+					"firstSingular": "pỹksiu",
+					"secondSingular": "pỹksi",
+					"thirdSingular": "pỹks",
+					"firstPlural": "pỹksime, pỹksim",
+					"secondPlural": "pỹksite, pỹksit",
+					"thirdPlural": "pỹks"
+				},
+				"conditional": {
+					"firstSingular": "pỹkčiau",
+					"secondSingular": "pỹktum, pỹktumei",
+					"thirdSingular": "pỹktų",
+					"firstPlural": "pỹktumėme, pỹktumėm, pỹktume",
+					"secondPlural": "pỹktumėte, pỹktumėt",
+					"thirdPlural": "pỹktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pỹk, pỹki",
+					"secondPlural": "pỹkite, pỹkit",
+					"firstPlural": "pỹkime, pỹkim"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "pykstu",
+					"secondSingular": "pyksti",
+					"thirdSingular": "pyksta",
+					"firstPlural": "pykstame, pykstam",
+					"secondPlural": "pykstate, pykstat",
+					"thirdPlural": "pyksta"
+				},
+				"past": {
+					"firstSingular": "pykau",
+					"secondSingular": "pykai",
+					"thirdSingular": "pyko",
+					"firstPlural": "pykome, pykom",
+					"secondPlural": "pykote, pykot",
+					"thirdPlural": "pyko"
+				},
+				"pastFrequent": {
+					"firstSingular": "pykdavau",
+					"secondSingular": "pykdavai",
+					"thirdSingular": "pykdavo",
+					"firstPlural": "pykdavome, pykdavom",
+					"secondPlural": "pykdavote, pykdavot",
+					"thirdPlural": "pykdavo"
+				},
+				"future": {
+					"firstSingular": "pyksiu",
+					"secondSingular": "pyksi",
+					"thirdSingular": "pyks",
+					"firstPlural": "pyksime, pyksim",
+					"secondPlural": "pyksite, pyksit",
+					"thirdPlural": "pyks"
+				},
+				"conditional": {
+					"firstSingular": "pykčiau",
+					"secondSingular": "pyktum, pyktumei",
+					"thirdSingular": "pyktų",
+					"firstPlural": "pyktumėme, pyktumėm, pyktume",
+					"secondPlural": "pyktumėte, pyktumėt",
+					"thirdPlural": "pyktų"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "pyk, pyki",
+					"secondPlural": "pykite, pykit",
+					"firstPlural": "pykime, pykim"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"derivedNouns": [],
+	"categories": [],
+	"translations": {
+		"en": [
+			"to be angry"
+		],
+		"ru": [
+			"сердиться",
+			"злиться"
+		]
+	}
+}

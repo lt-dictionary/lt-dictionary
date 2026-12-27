@@ -1,0 +1,225 @@
+{
+	"key": "verb/mokytis",
+	"id": "01a2b905-785a-73ea-ba1d-fdb2245b2457",
+	"pos": "verb",
+	"baseForm": "mókytis",
+	"plain": "mokytis",
+	"stressedForms": [
+		"mókytis"
+	],
+	"plainForms": [
+		"mokytis",
+		"mokausi",
+		"mokiausi",
+		"mokydavausi",
+		"mokysiuosi",
+		"mokyčiausi",
+		"mokaisi",
+		"mokeisi",
+		"mokydavaisi",
+		"mokysiesi",
+		"mokytumeisi",
+		"mokosi",
+		"mokėsi",
+		"mokydavosi",
+		"mokysis",
+		"mokytųsi",
+		"mokomės",
+		"mokėmės",
+		"mokydavomės",
+		"mokysimės",
+		"mokytumėmės",
+		"mokytumės",
+		"mokotės",
+		"mokėtės",
+		"mokydavotės",
+		"mokysitės",
+		"mokytumėtės",
+		"mokykis",
+		"mokykimės",
+		"mokykitės"
+	],
+	"facts": [
+		{
+			"key": "reflexive"
+		}
+	],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mókausi",
+					"secondSingular": "mókaisi",
+					"thirdSingular": "mókosi",
+					"firstPlural": "mókomės",
+					"secondPlural": "mókotės",
+					"thirdPlural": "mókosi"
+				},
+				"past": {
+					"firstSingular": "mókiausi",
+					"secondSingular": "mókeisi",
+					"thirdSingular": "mókėsi",
+					"firstPlural": "mókėmės",
+					"secondPlural": "mókėtės",
+					"thirdPlural": "mókėsi"
+				},
+				"pastFrequent": {
+					"firstSingular": "mókydavausi",
+					"secondSingular": "mókydavaisi",
+					"thirdSingular": "mókydavosi",
+					"firstPlural": "mókydavomės",
+					"secondPlural": "mókydavotės",
+					"thirdPlural": "mókydavosi"
+				},
+				"future": {
+					"firstSingular": "mókysiuosi",
+					"secondSingular": "mókysiesi",
+					"thirdSingular": "mókysis",
+					"firstPlural": "mókysimės",
+					"secondPlural": "mókysitės",
+					"thirdPlural": "mókysis"
+				},
+				"conditional": {
+					"firstSingular": "mókyčiausi",
+					"secondSingular": "mókytumeisi",
+					"thirdSingular": "mókytųsi",
+					"firstPlural": "mókytumėmės, mókytumės",
+					"secondPlural": "mókytumėtės",
+					"thirdPlural": "mókytųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mókykis",
+					"secondPlural": "mókykitės",
+					"firstPlural": "mókykimės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "mokausi",
+					"secondSingular": "mokaisi",
+					"thirdSingular": "mokosi",
+					"firstPlural": "mokomės",
+					"secondPlural": "mokotės",
+					"thirdPlural": "mokosi"
+				},
+				"past": {
+					"firstSingular": "mokiausi",
+					"secondSingular": "mokeisi",
+					"thirdSingular": "mokėsi",
+					"firstPlural": "mokėmės",
+					"secondPlural": "mokėtės",
+					"thirdPlural": "mokėsi"
+				},
+				"pastFrequent": {
+					"firstSingular": "mokydavausi",
+					"secondSingular": "mokydavaisi",
+					"thirdSingular": "mokydavosi",
+					"firstPlural": "mokydavomės",
+					"secondPlural": "mokydavotės",
+					"thirdPlural": "mokydavosi"
+				},
+				"future": {
+					"firstSingular": "mokysiuosi",
+					"secondSingular": "mokysiesi",
+					"thirdSingular": "mokysis",
+					"firstPlural": "mokysimės",
+					"secondPlural": "mokysitės",
+					"thirdPlural": "mokysis"
+				},
+				"conditional": {
+					"firstSingular": "mokyčiausi",
+					"secondSingular": "mokytumeisi",
+					"thirdSingular": "mokytųsi",
+					"firstPlural": "mokytumėmės, mokytumės",
+					"secondPlural": "mokytumėtės",
+					"thirdPlural": "mokytųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "mokykis",
+					"secondPlural": "mokykitės",
+					"firstPlural": "mokykimės"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"derivedNouns": [],
+	"categories": [],
+	"translations": {
+		"en": [
+			"to learn",
+			"to study"
+		],
+		"ru": [
+			"учить (что-либо)",
+			"учиться"
+		]
+	}
+}

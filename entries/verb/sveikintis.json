@@ -1,0 +1,224 @@
+{
+	"key": "verb/sveikintis",
+	"id": "01a2b905-91a2-735f-8856-f82a0ac6220f",
+	"pos": "verb",
+	"baseForm": "svéikintis",
+	"plain": "sveikintis",
+	"stressedForms": [
+		"svéikintis"
+	],
+	"plainForms": [
+		"sveikintis",
+		"sveikinuosi",
+		"sveikinausi",
+		"sveikindavausi",
+		"sveikinsiuosi",
+		"sveikinčiausi",
+		"sveikiniesi",
+		"sveikinaisi",
+		"sveikindavaisi",
+		"sveikinsiesi",
+		"sveikintumeisi",
+		"sveikinasi",
+		"sveikinosi",
+		"sveikindavosi",
+		"sveikinsis",
+		"sveikintųsi",
+		"sveikinamės",
+		"sveikinomės",
+		"sveikindavomės",
+		"sveikinsimės",
+		"sveikintumėmės",
+		"sveikintumės",
+		"sveikinatės",
+		"sveikinotės",
+		"sveikindavotės",
+		"sveikinsitės",
+		"sveikintumėtės",
+		"sveikinkis",
+		"sveikinkimės",
+		"sveikinkitės"
+	],
+	"facts": [
+		{
+			"key": "reflexive"
+		}
+	],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "svéikinuosi",
+					"secondSingular": "svéikiniesi",
+					"thirdSingular": "svéikinasi",
+					"firstPlural": "svéikinamės",
+					"secondPlural": "svéikinatės",
+					"thirdPlural": "svéikinasi"
+				},
+				"past": {
+					"firstSingular": "svéikinausi",
+					"secondSingular": "svéikinaisi",
+					"thirdSingular": "svéikinosi",
+					"firstPlural": "svéikinomės",
+					"secondPlural": "svéikinotės",
+					"thirdPlural": "svéikinosi"
+				},
+				"pastFrequent": {
+					"firstSingular": "svéikindavausi",
+					"secondSingular": "svéikindavaisi",
+					"thirdSingular": "svéikindavosi",
+					"firstPlural": "svéikindavomės",
+					"secondPlural": "svéikindavotės",
+					"thirdPlural": "svéikindavosi"
+				},
+				"future": {
+					"firstSingular": "svéikinsiuosi",
+					"secondSingular": "svéikinsiesi",
+					"thirdSingular": "svéikinsis",
+					"firstPlural": "svéikinsimės",
+					"secondPlural": "svéikinsitės",
+					"thirdPlural": "svéikinsis"
+				},
+				"conditional": {
+					"firstSingular": "svéikinčiausi",
+					"secondSingular": "svéikintumeisi",
+					"thirdSingular": "svéikintųsi",
+					"firstPlural": "svéikintumėmės, svéikintumės",
+					"secondPlural": "svéikintumėtės",
+					"thirdPlural": "svéikintųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "svéikinkis",
+					"secondPlural": "svéikinkitės",
+					"firstPlural": "svéikinkimės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "sveikinuosi",
+					"secondSingular": "sveikiniesi",
+					"thirdSingular": "sveikinasi",
+					"firstPlural": "sveikinamės",
+					"secondPlural": "sveikinatės",
+					"thirdPlural": "sveikinasi"
+				},
+				"past": {
+					"firstSingular": "sveikinausi",
+					"secondSingular": "sveikinaisi",
+					"thirdSingular": "sveikinosi",
+					"firstPlural": "sveikinomės",
+					"secondPlural": "sveikinotės",
+					"thirdPlural": "sveikinosi"
+				},
+				"pastFrequent": {
+					"firstSingular": "sveikindavausi",
+					"secondSingular": "sveikindavaisi",
+					"thirdSingular": "sveikindavosi",
+					"firstPlural": "sveikindavomės",
+					"secondPlural": "sveikindavotės",
+					"thirdPlural": "sveikindavosi"
+				},
+				"future": {
+					"firstSingular": "sveikinsiuosi",
+					"secondSingular": "sveikinsiesi",
+					"thirdSingular": "sveikinsis",
+					"firstPlural": "sveikinsimės",
+					"secondPlural": "sveikinsitės",
+					"thirdPlural": "sveikinsis"
+				},
+				"conditional": {
+					"firstSingular": "sveikinčiausi",
+					"secondSingular": "sveikintumeisi",
+					"thirdSingular": "sveikintųsi",
+					"firstPlural": "sveikintumėmės, sveikintumės",
+					"secondPlural": "sveikintumėtės",
+					"thirdPlural": "sveikintųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "sveikinkis",
+					"secondPlural": "sveikinkitės",
+					"firstPlural": "sveikinkimės"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"derivedNouns": [],
+	"categories": [],
+	"translations": {
+		"en": [
+			"to say hello",
+			"to greet each other"
+		],
+		"ru": [
+			"здороваться"
+		]
+	}
+}
