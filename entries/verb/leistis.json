@@ -1,0 +1,229 @@
+{
+	"key": "verb/leistis",
+	"id": "01a2bde0-9bfb-766c-b0eb-06d87786dba7",
+	"pos": "verb",
+	"baseForm": "léistis",
+	"plain": "leistis",
+	"stressedForms": [
+		"léistis"
+	],
+	"plainForms": [
+		"leistis",
+		"leidžiuosi",
+		"leidausi",
+		"leisdavausi",
+		"leisiuosi",
+		"leisčiausi",
+		"leidiesi",
+		"leidaisi",
+		"leisdavaisi",
+		"leisiesi",
+		"leistumeisi",
+		"leidžiasi",
+		"leidosi",
+		"leisdavosi",
+		"leisis",
+		"leistųsi",
+		"leidžiamės",
+		"leidomės",
+		"leisdavomės",
+		"leisimės",
+		"leistumėmės",
+		"leistumės",
+		"leidžiatės",
+		"leidotės",
+		"leisdavotės",
+		"leisitės",
+		"leistumėtės",
+		"leiskis",
+		"leiskimės",
+		"leiskitės"
+	],
+	"facts": [
+		{
+			"key": "reflexive"
+		}
+	],
+	"tables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "léidžiuosi",
+					"secondSingular": "léidiesi",
+					"thirdSingular": "léidžiasi",
+					"firstPlural": "léidžiamės",
+					"secondPlural": "léidžiatės",
+					"thirdPlural": "léidžiasi"
+				},
+				"past": {
+					"firstSingular": "léidausi",
+					"secondSingular": "léidaisi",
+					"thirdSingular": "léidosi",
+					"firstPlural": "léidomės",
+					"secondPlural": "léidotės",
+					"thirdPlural": "léidosi"
+				},
+				"pastFrequent": {
+					"firstSingular": "léisdavausi",
+					"secondSingular": "léisdavaisi",
+					"thirdSingular": "léisdavosi",
+					"firstPlural": "léisdavomės",
+					"secondPlural": "léisdavotės",
+					"thirdPlural": "léisdavosi"
+				},
+				"future": {
+					"firstSingular": "léisiuosi",
+					"secondSingular": "léisiesi",
+					"thirdSingular": "léisis",
+					"firstPlural": "léisimės",
+					"secondPlural": "léisitės",
+					"thirdPlural": "léisis"
+				},
+				"conditional": {
+					"firstSingular": "léisčiausi",
+					"secondSingular": "léistumeisi",
+					"thirdSingular": "léistųsi",
+					"firstPlural": "léistumėmės, léistumės",
+					"secondPlural": "léistumėtės",
+					"thirdPlural": "léistųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "léiskis",
+					"secondPlural": "léiskitės",
+					"firstPlural": "léiskimės"
+				}
+			}
+		}
+	],
+	"plainTables": [
+		{
+			"title": "conjugation",
+			"titleText": null,
+			"rows": [
+				"firstSingular",
+				"secondSingular",
+				"thirdSingular",
+				"firstPlural",
+				"secondPlural",
+				"thirdPlural"
+			],
+			"columns": [
+				"present",
+				"past",
+				"pastFrequent",
+				"future",
+				"conditional"
+			],
+			"cells": {
+				"present": {
+					"firstSingular": "leidžiuosi",
+					"secondSingular": "leidiesi",
+					"thirdSingular": "leidžiasi",
+					"firstPlural": "leidžiamės",
+					"secondPlural": "leidžiatės",
+					"thirdPlural": "leidžiasi"
+				},
+				"past": {
+					"firstSingular": "leidausi",
+					"secondSingular": "leidaisi",
+					"thirdSingular": "leidosi",
+					"firstPlural": "leidomės",
+					"secondPlural": "leidotės",
+					"thirdPlural": "leidosi"
+				},
+				"pastFrequent": {
+					"firstSingular": "leisdavausi",
+					"secondSingular": "leisdavaisi",
+					"thirdSingular": "leisdavosi",
+					"firstPlural": "leisdavomės",
+					"secondPlural": "leisdavotės",
+					"thirdPlural": "leisdavosi"
+				},
+				"future": {
+					"firstSingular": "leisiuosi",
+					"secondSingular": "leisiesi",
+					"thirdSingular": "leisis",
+					"firstPlural": "leisimės",
+					"secondPlural": "leisitės",
+					"thirdPlural": "leisis"
+				},
+				"conditional": {
+					"firstSingular": "leisčiausi",
+					"secondSingular": "leistumeisi",
+					"thirdSingular": "leistųsi",
+					"firstPlural": "leistumėmės, leistumės",
+					"secondPlural": "leistumėtės",
+					"thirdPlural": "leistųsi"
+				}
+			}
+		},
+		{
+			"title": "imperative",
+			"titleText": null,
+			"rows": [
+				"secondSingular",
+				"firstPlural",
+				"secondPlural"
+			],
+			"columns": [
+				"imperative"
+			],
+			"cells": {
+				"imperative": {
+					"secondSingular": "leiskis",
+					"secondPlural": "leiskitės",
+					"firstPlural": "leiskimės"
+				}
+			}
+		}
+	],
+	"participles": [],
+	"idioms": [],
+	"derivedNouns": [],
+	"categories": [],
+	"translations": {
+		"en": [
+			"to go down",
+			"to land",
+			"to set (of the sun)",
+			"to set off"
+		],
+		"ru": [
+			"спускаться",
+			"приземляться",
+			"садиться (о солнце)",
+			"отправляться (в путь)"
+		]
+	}
+}
